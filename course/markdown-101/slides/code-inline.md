@@ -2,7 +2,7 @@
 type: Slide
 ---
 
-## Code: Inline
+## Inline Code
 
 **You type:**
 

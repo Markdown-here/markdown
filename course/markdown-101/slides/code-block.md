@@ -2,7 +2,7 @@
 type: Slide
 ---
 
-## Code: Block
+## Code Block
 
 Three backticks ```` ``` ```` and a language name.
 

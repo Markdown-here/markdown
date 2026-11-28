@@ -2,7 +2,7 @@
 type: Slide
 ---
 
-## Lists: Bulleted
+## Bulleted Lists
 
 <style scoped>
 p { margin: 0.3em 0; }

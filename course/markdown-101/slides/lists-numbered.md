@@ -2,7 +2,7 @@
 type: Slide
 ---
 
-## Lists: Numbered
+## Numbered Lists
 
 **You type:**
 
