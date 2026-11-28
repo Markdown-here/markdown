@@ -1,0 +1,8 @@
+{{/* Page not found, in the site look. Hextra's own 404 page is a bare white
+   page outside the site layout. */}}
+{{ define "main" }}
+  <div class="hx:mx-auto hextra-max-content-width hx:px-6 mdh-404 content">
+    <h1>Page not found</h1>
+    <p>That page isn't here. Try <a href="{{ "courses/markdown-101/" | relURL }}">Markdown 101</a>, the <a href="{{ "courses/markdown-101/cheatsheet/" | relURL }}">cheat sheet</a>, or search.</p>
+  </div>
+{{ end }}

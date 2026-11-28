@@ -52,7 +52,8 @@ menu:
     - { name: People, pageRef: /people, weight: 4 }
     - { name: Organizations, pageRef: /organizations, weight: 5 }
     - { name: Search, weight: 7, params: { type: search } }
-    - { name: Light or dark, weight: 9, params: { type: theme-toggle } }
+    # The site is always dark. To bring the switch back, uncomment this and set theme.default to system.
+    # - { name: Light or dark, weight: 9, params: { type: theme-toggle } }
     - { name: GitHub, weight: 8, url: "https://github.com/Markdown-here/markdown", params: { icon: github } }
 
 params:
@@ -127,7 +128,7 @@ params:
     displayLogo: false
     width: wide
   theme:
-    default: system
+    default: dark
     displayToggle: false # the switch is in the top bar (menu above) instead
   footer:
     enable: true
