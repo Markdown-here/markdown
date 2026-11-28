@@ -98,6 +98,10 @@
   --mdh-green: #00ed64;
   --mdh-soft: #4fc98a;
   --mdh-line: #12404f;
+  /* Fonts: Asap for everything. For condensed headings set --mdh-display to
+     'Asap Condensed', var(--mdh-font) */
+  --mdh-font: 'Asap', 'Segoe UI', Arial, sans-serif;
+  --mdh-display: var(--mdh-font);
   /* Hextra's accent (sidebar, buttons) turns green: #00ed64 is hsl(145 100% 46%) */
   --primary-hue: 145deg;
   --primary-saturation: 100%;
@@ -116,7 +120,7 @@
 }
 :root .hextra-toc [class~="hx:dark:bg-dark"] { box-shadow: 0 -12px 16px var(--mdh-bg) !important; }
 :root body {
-  font-family: 'Asap Condensed', 'Segoe UI', Arial, sans-serif;
+  font-family: var(--mdh-font);
 }
 :root .content { color: var(--mdh-ink); font-size: 1.125rem; }
 :root .content :is(h1, h2, h3, h4) { color: #fff; }
@@ -196,3 +200,8 @@ a[class~="hx:bg-primary-600"]:is(:hover, :focus-visible) { background-color: var
 /* 404 page (layouts/404.html) */
 .mdh-404 { padding: 4rem 0; }
 .mdh-404 p { color: var(--mdh-muted); }
+
+/* Headings: the display font, and none of Hextra's negative letter-spacing,
+   which squeezed letters together ("Learn" read as "Leam") */
+.content :is(h1, h2, h3, h4), .mdh-hero h1, .hextra-feature-card h3 { font-family: var(--mdh-display); }
+[class~="hx:tracking-tighter"], [class~="hx:tracking-tight"], .content :is(h1, h2, h3, h4) { letter-spacing: normal !important; }

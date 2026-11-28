@@ -6,7 +6,7 @@
 
 Each media/<name>.mmd becomes media/<name>.svg. Commit both: the .mmd is the source,
 the .svg is what slides and GitHub show. Colors come from media/mermaid.json, the
-embedded Asap Condensed font from media/mermaid.css; the background is BACKGROUND below.
+embedded Asap font from media/mermaid.css; the background is BACKGROUND below.
 
 Needs `npm install` first (it uses @mermaid-js/mermaid-cli). It drives a browser:
 set CHROME_PATH to use one you already have, such as Edge on Windows:

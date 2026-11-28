@@ -2,7 +2,7 @@
   "theme": "base",
   "look": "classic",
   "themeVariables": {
-    "fontFamily": "'Asap Condensed', 'Segoe UI', Arial, sans-serif",
+    "fontFamily": "'Asap', 'Segoe UI', Arial, sans-serif",
     "fontSize": "22px",
     "background": "#001e2b",
     "primaryColor": "#0b3445",

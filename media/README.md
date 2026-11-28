@@ -18,7 +18,7 @@ Write diagrams in [Mermaid](../references/tools/mermaid.md) as `<name>.mmd`, the
 npm run media
 ```
 
-That turns each changed `.mmd` into a `.svg` in the slide colors: dark boxes, green arrows, off-white Asap Condensed text, on the slide background so it reads on light pages too. The colors are in [mermaid.json](mermaid.json). The font and a few tweaks are in [mermaid.css](mermaid.css), which the script adds to each SVG. Commit both files: the `.mmd` is the source, the `.svg` is what slides and GitHub show. `python scripts/render_media.py --all` re-renders everything.
+That turns each changed `.mmd` into a `.svg` in the slide colors: dark boxes, green arrows, off-white Asap text, on the slide background so it reads on light pages too. The colors are in [mermaid.json](mermaid.json). The font and a few tweaks are in [mermaid.css](mermaid.css), which the script adds to each SVG. Commit both files: the `.mmd` is the source, the `.svg` is what slides and GitHub show. `python scripts/render_media.py --all` re-renders everything.
 
 The renderer drives a browser. On a work laptop, point it at Edge instead of letting it download Chrome:
 
