@@ -15,6 +15,7 @@ All text uses Asap, including headings. Code uses Cascadia Code. Only the logo u
 | [markdown101.css](markdown101.css) | The base theme `markdown101`, light purple and amber. The other two build on it. `npm run slides:purple` builds the decks in it |
 | [logo/markdown-here-logo-green.svg](logo/markdown-here-logo-green.svg) | The wordmark for dark pages: green mark and dot, off-white text. Slides and website |
 | [logo/markdown-here-logo-ink-green.svg](logo/markdown-here-logo-ink-green.svg) | The wordmark for light pages: dark text, green mark and dot. Cheat sheets |
+| [../site/static/logo.jpg](../site/static/logo.jpg) | The green wordmark on the slide background, 1000×250. Served at `https://markdown.here/logo.jpg`, the web image in the Images lesson |
 | [logo/markdown-here-logo.svg](logo/markdown-here-logo.svg) | For the purple theme on light backgrounds: ink text, purple dot |
 | [logo/markdown-here-logo-white.svg](logo/markdown-here-logo-white.svg) | For the purple theme on purple backgrounds: white text, amber dot |
 
