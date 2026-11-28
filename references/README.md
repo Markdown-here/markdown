@@ -55,7 +55,7 @@ Each template also keeps its HAL_md-specific fields (`organizations`, `people`, 
 
 - **Platform:** `windows` `macos` `linux` `ios` `android` `web` `cli`
 - **Kind (tools):** `tool` (always) `editor` `notes` `converter` `linter` `renderer` `static-site` `diagram` `slides` `library`
-- **Resource type:** `spec` `guide` `tutorial` `cheatsheet` `video` `book` `article` `ai`
+- **Resource type:** `spec` `guide` `tutorial` `cheatsheet` `video` `book` `article` `ai` `service` (a hosted site you use, like JotBird)
 - **Cost:** `free` `paid` `freemium` `open-source`
 
 ## Adding an entry

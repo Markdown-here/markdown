@@ -9,7 +9,7 @@ url: https://www.mattcone.com/
 state: active
 source: "c:\notes"
 added: 2026-11-22
-updated: 2026-11-24
+updated: 2026-11-28
 organizations:
   - 
 tags:
@@ -30,6 +30,7 @@ tags:
 
 - [The Markdown Guide (book)](../resources/the-markdown-guide-book.md)
 - [Markdown Guide (website)](../resources/markdown-guide.md)
+- [JotBird](../resources/jotbird.md): publish Markdown as a web page
 
 ## Positions
 

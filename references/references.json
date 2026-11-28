@@ -316,7 +316,7 @@
     "state": "active",
     "source": "c:\notes",
     "added": "2026-11-22",
-    "updated": "2026-11-24",
+    "updated": "2026-11-28",
     "organizations": [],
     "tags": [],
     "id": "people/matt-cone",
@@ -605,6 +605,27 @@
     ],
     "id": "resources/introducing-markdown",
     "path": "references/resources/introducing-markdown.md"
+  },
+  {
+    "type": "Resource",
+    "slug": "jotbird",
+    "title": "JotBird",
+    "url": "https://www.jotbird.com/",
+    "people": [
+      "matt-cone"
+    ],
+    "organizations": [],
+    "state": "active",
+    "source": "personal use",
+    "added": "2026-11-28",
+    "updated": "",
+    "tags": [
+      "service",
+      "web",
+      "freemium"
+    ],
+    "id": "resources/jotbird",
+    "path": "references/resources/jotbird.md"
   },
   {
     "type": "Book",
