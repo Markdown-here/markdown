@@ -1,3 +1,6 @@
 {
-  "markdown.marp.themes": ["./design/markdown101.css"]
+  "markdown.marp.themes": [
+    "./design/markdown101.css",
+    "./design/markdown101-terminal.css"
+  ]
 }
