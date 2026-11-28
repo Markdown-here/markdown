@@ -67,7 +67,7 @@ params:
   branch: main
 
   # Courses: each deck becomes a lesson, one page per slide, in deck order.
-  # Slides marked `<!-- _class: lead -->` or `break` (title, questions,
+  # Slides marked `<!-- _class: lead -->` or `break` (title,
   # closing, section dividers) are for live sessions and are left out.
   # Speaker notes are left out too. The course's intro page is in site/content.
   courses:

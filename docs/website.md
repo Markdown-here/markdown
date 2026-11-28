@@ -42,7 +42,7 @@ You never edit web pages and you never commit them. The workflow builds them fre
 
 **Not on the site:** the course plans (`course/markdown-101/README.md`, `editions/microsoft.md`), `extending.md`, `docs/`, `RELEASING.md`, `references/README.md`, `inbox.md`, `templates/`, and the rest of `microsoft-atlassian/`. Links to them from the site open them on GitHub.
 
-**Slides left out of the lessons:** slides marked `<!-- _class: lead -->` (title, questions, closing) or `<!-- _class: break -->` (section dividers) are for live sessions. Speaker notes (`<!-- ... -->`) are left out too.
+**Slides left out of the lessons:** slides marked `<!-- _class: lead -->` (title, closing) or `<!-- _class: break -->` (section dividers) are for live sessions. Speaker notes (`<!-- ... -->`) are left out too.
 
 **Reference entries left out:** entries with `state: draft`, `broken`, or `retired`. The list is `hideStates` in [`hugo.yaml`](../hugo.yaml).
 
