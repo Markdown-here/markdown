@@ -1,5 +1,9 @@
 {{- /* Shown above the page content. Hextra calls this partial on every page. */ -}}
 
+{{- /* Course pages (lessons, intros, cheat sheets) look like the slides: always
+   dark green-screen. custom.css keys off this marker. */ -}}
+{{- if hasPrefix .RelPermalink "/courses/markdown-101" -}}<span class="mdh-course" hidden></span>{{- end -}}
+
 {{- /* Course downloads, from `downloads` in params.pages (hugo.yaml). The Course
    workflow builds them and attaches them to each release. */ -}}
 {{- with .Params.downloads -}}
