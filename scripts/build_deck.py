@@ -24,6 +24,11 @@ A deck can extend another one and change it:
 
 Paths are relative to the deck file that names them. Links and images in a slide
 are relative to the slide file; they're rewritten to work from the output folder.
+
+If the deck's `footer` links to the course on markdown.here, each slide's footer
+links to that slide's own lesson page instead (`<course URL><slide ID>/`), the way
+the website publishes them. Title and section slides (`_class: lead` or `break`)
+aren't on the site, so they keep the course link.
 """
 import argparse
 import os
@@ -40,6 +45,8 @@ FENCE_RE = re.compile(r"^ {0,3}(`{3,}|~{3,})")
 CODE_SPAN_RE = re.compile(r"(`+)(?:.+?)\1")
 LINK_RE = re.compile(r"(\]\()([^)\s]+)")
 SCHEME_RE = re.compile(r"^[a-zA-Z][a-zA-Z0-9+.-]*:")
+SITE_LINK_RE = re.compile(r"\]\((https://markdown\.here/courses/[^)\s]+/)\)")
+LIVE_ONLY_RE = re.compile(r"<!--\s*_class:\s*(lead|break)\b")
 
 
 class DeckError(Exception):
@@ -156,6 +163,15 @@ def rewrite_links(line, src_dir, out_dir):
     return "".join(LINK_RE.sub(fix, text) if rewrite else text for text, rewrite in parts)
 
 
+def slide_footer(footer, slide_id, body):
+    """Point the footer link at the slide's own page on markdown.here, if it has one."""
+    m = SITE_LINK_RE.search(footer or "")
+    if not m or LIVE_ONLY_RE.search(body):
+        return body
+    own = footer[:m.start(1)] + f"{m.group(1)}{slide_id}/" + footer[m.end(1):]
+    return f'<!-- _footer: "{own}" -->\n\n' + body
+
+
 def build(deck_path, out_dir=DIST):
     deck = load(deck_path)
     if not deck["output"]:
@@ -166,6 +182,7 @@ def build(deck_path, out_dir=DIST):
 
     sources = [find(s, deck["slide_dirs"]) for s in deck["slides"]]
     bodies = [read_slide(p, out_dir) for p in sources]
+    bodies = [slide_footer(deck["frontmatter"].get("footer"), sid, b) for sid, b in zip(deck["slides"], bodies)]
 
     fm = {"type": "Presentation", **{k: v for k, v in deck["frontmatter"].items() if k != "type"}}
     header = yaml.safe_dump(fm, sort_keys=False, allow_unicode=True, width=1000)

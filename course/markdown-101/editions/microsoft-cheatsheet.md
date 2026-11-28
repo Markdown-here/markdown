@@ -1,7 +1,7 @@
 ---
 type: Cheatsheet
 marp: true
-footer: "Markdown 101 · [markdown.here](https://markdown.here)"
+footer: "Markdown 101 [markdown.here](https://markdown.here/courses/markdown-101-microsoft/cheatsheet/)"
 theme: markdown101
 size: a4-portrait
 class: cheatsheet

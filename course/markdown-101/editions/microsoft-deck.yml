@@ -5,6 +5,7 @@ output: markdown-101-microsoft
 extends: ../deck.yml
 frontmatter:
   description: 30-minute hands-on Markdown course, Microsoft edition
+  footer: "Markdown 101 [markdown.here](https://markdown.here/courses/markdown-101-microsoft/)"
 slide_dirs: [microsoft-slides]
 insert:
   - after: hook

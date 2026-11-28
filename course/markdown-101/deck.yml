@@ -3,8 +3,8 @@ type: Deck
 output: markdown-101
 frontmatter:
   marp: true
-  footer: "Markdown 101 · [markdown.here](https://markdown.here)"
-  theme: markdown101
+  footer: "Markdown 101 [markdown.here](https://markdown.here/courses/markdown-101/)"
+  theme: markdown101-terminal
   paginate: true
   size: "16:9"
   title: Markdown 101

@@ -2,7 +2,7 @@
 
     python scripts/stamp_version.py v0.1
 
-Turns `footer: "Markdown 101 · ..."` into `footer: "Markdown 101 · v0.1 · ..."`.
+Turns `footer: "Markdown 101 ..."` into `footer: "Markdown 101 · v0.1 ..."`.
 Run it in CI only: it edits files in place and the result isn't meant to be committed.
 """
 import re
@@ -10,7 +10,7 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-FOOTER = re.compile(r'^(\s*footer: "Markdown 101)( ·)', re.M)
+FOOTER = re.compile(r'^(\s*footer: "Markdown 101)( )', re.M)
 
 
 def main():
