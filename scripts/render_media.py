@@ -5,7 +5,8 @@
     python scripts/render_media.py --check  # fail if any .svg is missing or older than its .mmd
 
 Each media/<name>.mmd becomes media/<name>.svg. Commit both: the .mmd is the source,
-the .svg is what slides and GitHub show. Colors come from media/mermaid.json.
+the .svg is what slides and GitHub show. Colors come from media/mermaid.json, the
+embedded Asap Condensed font from media/mermaid.css; the background is BACKGROUND below.
 
 Needs `npm install` first (it uses @mermaid-js/mermaid-cli). It drives a browser:
 set CHROME_PATH to use one you already have, such as Edge on Windows:
@@ -22,6 +23,10 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 MEDIA = ROOT / "media"
 CONFIG = MEDIA / "mermaid.json"
+FONT_CSS = MEDIA / "mermaid.css"
+# The slides are dark, so the diagrams carry the slide colour. That keeps them
+# readable on light pages too, like GitHub.
+BACKGROUND = "#001e2b"
 
 
 def stale(mmd):
@@ -29,16 +34,27 @@ def stale(mmd):
     return not svg.exists() or svg.stat().st_mtime < mmd.stat().st_mtime
 
 
+def embed_font(svg):
+    """mmdc lays the diagram out with the font, but leaves it out of the SVG. Put it in."""
+    text = svg.read_text(encoding="utf-8")
+    end = text.index(">", text.index("<svg")) + 1
+    # Mermaid sized the labels before the font loaded, so centre them in their boxes
+    centre = "foreignObject > div { display: block !important; width: 100% !important; text-align: center !important; }"
+    style = f"<style>{FONT_CSS.read_text(encoding='utf-8')}\n{centre}</style>"
+    svg.write_text(text[:end] + style + text[end:], encoding="utf-8", newline="\n")
+
+
 def render(mmd, puppeteer_config):
     svg = mmd.with_suffix(".svg")
     cmd = ["npx", "--no-install", "mmdc", "-i", str(mmd), "-o", str(svg),
-           "-c", str(CONFIG), "-b", "transparent", "--svgId", mmd.stem, "-q"]
+           "-c", str(CONFIG), "-C", str(FONT_CSS), "-b", BACKGROUND, "--svgId", mmd.stem, "-q"]
     if puppeteer_config:
         cmd += ["-p", puppeteer_config]
     result = subprocess.run(cmd, cwd=ROOT, shell=(os.name == "nt"), capture_output=True, text=True)
     if result.returncode:
         print(f"ERROR {mmd.relative_to(ROOT)}:\n{result.stderr.strip()}", file=sys.stderr)
         return False
+    embed_font(svg)
     print(f"rendered {svg.relative_to(ROOT)}")
     return True
 

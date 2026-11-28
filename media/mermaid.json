@@ -2,14 +2,15 @@
   "theme": "base",
   "look": "classic",
   "themeVariables": {
-    "fontFamily": "Inter, Segoe UI, Arial, sans-serif",
-    "fontSize": "20px",
-    "primaryColor": "#f1ebfd",
-    "primaryBorderColor": "#6b3fd4",
-    "primaryTextColor": "#221a3a",
-    "textColor": "#221a3a",
-    "lineColor": "#6b3fd4",
-    "edgeLabelBackground": "#fbfaf7"
+    "fontFamily": "'Asap Condensed', 'Segoe UI', Arial, sans-serif",
+    "fontSize": "22px",
+    "background": "#001e2b",
+    "primaryColor": "#0b3445",
+    "primaryBorderColor": "#4fc98a",
+    "primaryTextColor": "#e8ede9",
+    "textColor": "#e8ede9",
+    "lineColor": "#00ed64",
+    "edgeLabelBackground": "#001e2b"
   },
   "flowchart": {
     "wrappingWidth": 400
