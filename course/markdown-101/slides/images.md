@@ -13,7 +13,7 @@ type: Slide
 **Image on the Web**
 
 ```markdown
-![Team photo](https://example.com/images/team.png)
+![Logo](https://markdown.here/logo.jpg)
 ```
 
 - The `!` shows the image in the doc instead of linking to it

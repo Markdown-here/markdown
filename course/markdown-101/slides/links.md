@@ -7,12 +7,12 @@ type: Slide
 **You type:**
 
 ```markdown
-[Markdown Guide](https://www.markdownguide.org/)
+[Markdown Here](https://www.markdown.here/)
 ```
 
 **You get:**
 
-[Markdown Guide](https://www.markdownguide.org/)
+[Markdown Here](https://www.markdown.here/)
 
 - The text in `[]` is the label people click
 - The URL goes in `()`
