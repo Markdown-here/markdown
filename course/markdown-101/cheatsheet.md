@@ -2,7 +2,7 @@
 type: Cheatsheet
 marp: true
 footer: "Markdown 101 [markdown.here](https://markdown.here/courses/markdown-101/cheatsheet/)"
-theme: markdown101
+theme: markdown101-print
 size: a4-portrait
 class: cheatsheet
 ---
