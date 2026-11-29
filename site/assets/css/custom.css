@@ -295,3 +295,12 @@ a[class~="hx:bg-primary-600"]:is(:hover, :focus-visible) { background-color: var
 /* eol (end of life): discontinued or archived, in red wherever a tag shows */
 .content .mdh-tag.mdh-tag-eol, .mdh-card-tags .mdh-tag.mdh-tag-eol { color: #ff6b6b; background: #3a1418; border-color: #7a2a30; }
 .content a.mdh-tag.mdh-tag-eol:hover { color: #ff8f8f; border-color: #ff6b6b; }
+
+/* Header box links: quiet off-white with a matching icon, green on hover */
+.content .mdh-links a { color: var(--mdh-ink); text-decoration: none; }
+.content .mdh-links a .mdh-social { color: var(--mdh-ink); }
+.content .mdh-links a:hover, .content .mdh-links a:hover .mdh-social { color: var(--mdh-green); }
+.content .mdh-links a:hover { text-decoration: underline; }
+
+/* References list: plain links, no site icons */
+.content h2[data-hextra-search-id="references"] + ol .mdh-social { display: none; }
