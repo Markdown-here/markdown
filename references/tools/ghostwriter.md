@@ -6,7 +6,7 @@ aliases:
   - 
 url: https://ghostwriter.kde.org/
 organizations:
-  - 
+  - kde
 people:
   - 
 integrations:
@@ -40,3 +40,4 @@ Free, open source, distraction-free Markdown editor with live preview.
 ## Notes
 
 - Recommended in four of the books I read.
+- A [KDE](../organizations/kde.md) app.

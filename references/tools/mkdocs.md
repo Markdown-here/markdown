@@ -38,4 +38,4 @@ Static site generator for project documentation. Write pages in Markdown, list t
 
 ## Notes
 
--
+- [Material for MkDocs](material-for-mkdocs.md) is a popular theme for it.

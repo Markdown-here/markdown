@@ -26,7 +26,7 @@ tags:
 
 ## Summary
 
-Builds documentation sites and blogs from Markdown and MDX, so pages can include React components.
+Builds documentation sites and blogs from Markdown and [MDX](mdx.md), so pages can include React components.
 
 ## Quotes
 

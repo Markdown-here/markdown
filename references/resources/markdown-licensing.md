@@ -37,7 +37,7 @@ Why Markdown moved from the GPL to a BSD-style license in version 1.0.1, plus [G
 
 ## Notes
 
-- 
+- Names [MarsEdit](../tools/marsedit.md) and Ecto as weblog editors allowed to include Markdown before the license change.
 
 ## References
 

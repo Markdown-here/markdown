@@ -12,7 +12,7 @@ updated: 2026-11-24
 organizations:
   - 
 people:
-  - 
+  - david-anson
 integrations:
   - 
 tags:
@@ -43,4 +43,4 @@ Style and consistency checker for Markdown files; also available as a [VS Code](
 
 ## Notes
 
--
+- By [David Anson](../people/david-anson.md). Inspired by the Ruby [markdownlint](mdl.md), and parses with [micromark](micromark.md).

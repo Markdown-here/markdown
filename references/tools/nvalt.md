@@ -39,4 +39,4 @@ Keyboard-first notes app for the Mac: type to search, and a title with no match 
 
 ## Notes
 
--
+- The preview uses [Apex](apex.md).

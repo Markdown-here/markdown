@@ -38,4 +38,4 @@ Publishes a Markdown file, folder, or Obsidian vault as a website.
 
 ## Notes
 
--
+- [MarkdownDB](markdowndb.md) builds its docs with it.

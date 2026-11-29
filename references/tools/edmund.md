@@ -37,4 +37,4 @@ Minimal native Markdown editor for macOS with inline live preview.
 
 ## Notes
 
--
+- Its site points to [Awesome Markdown Editors](../resources/awesome-markdown-editors.md) for alternatives.

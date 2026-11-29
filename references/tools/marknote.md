@@ -6,7 +6,7 @@ aliases:
   - 
 url: https://apps.kde.org/marknote/
 organizations:
-  - 
+  - kde
 people:
   - 
 integrations:
@@ -38,4 +38,4 @@ KDE's Markdown notes app with WYSIWYG editing.
 
 ## Notes
 
--
+- A [KDE](../organizations/kde.md) app.

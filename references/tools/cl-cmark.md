@@ -38,4 +38,4 @@ Common Lisp library for parsing CommonMark documents and manipulating the docume
 
 ## Notes
 
--
+- Wraps [cmark](cmark.md), the CommonMark reference library.

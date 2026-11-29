@@ -1,0 +1,45 @@
+---
+type: Person
+first_name: David
+last_name: Anson
+aliases:
+  -
+slug: david-anson
+url: https://dlaa.me/
+github_id: DavidAnson
+state: active
+source: tools/markdownlint
+added: 2026-11-29
+updated:
+organizations:
+  - microsoft
+tags:
+  -
+---
+
+# David Anson
+
+## Bio
+
+> Software developer at [Microsoft](../organizations/microsoft.md) who made [markdownlint](../tools/markdownlint.md), markdownlint-cli2, and the markdownlint extension for [VS Code](../tools/vs-code.md). [1]
+
+## References
+
+1. <https://dlaa.me/>
+2. <https://github.com/DavidAnson>
+
+## Products
+
+- [markdownlint](../tools/markdownlint.md)
+
+## Positions
+
+-
+
+## People
+
+-
+
+## Notes
+
+-

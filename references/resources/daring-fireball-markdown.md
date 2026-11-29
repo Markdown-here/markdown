@@ -28,4 +28,4 @@ tags:
 
 ## Notes
 
--
+- Thanks [Aaron Swartz](../people/aaron-swartz.md) and recommends [Michel Fortin](../people/michel-fortin.md)'s [PHP Markdown](../tools/php-markdown.md).

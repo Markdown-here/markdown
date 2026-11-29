@@ -34,7 +34,7 @@ A beginner's guide focused on the handful of rules you need for places like Redd
 
 ## Notes
 
-- 
+- Suggests [Markdown Live Preview](../tools/markdown-live-preview.md) for practice, and mentions [Typora](../tools/typora.md) and [MarkdownPad](../tools/markdownpad.md).
 
 ## References
 

@@ -37,4 +37,4 @@ Turns Markdown into presentation slides as you type.
 
 ## Notes
 
--
+- Its site lists [Deckset](deckset.md) and [Hyperdeck](hyperdeck.md) among the alternatives.

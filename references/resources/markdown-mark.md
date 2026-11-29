@@ -1,0 +1,30 @@
+---
+type: Resource
+slug: markdown-mark
+title: Markdown Mark
+url: https://github.com/dcurtis/markdown-mark
+people:
+  - dustin-curtis
+organizations:
+  - 
+state: active
+source: tools/nppmarkdownpanel
+added: 2026-11-29
+updated:
+tags:
+  - free
+---
+
+# Markdown Mark
+
+## Summary
+
+The "M↓" logo for showing that a text box or file supports Markdown. Designed by [Dustin Curtis](../people/dustin-curtis.md) and dedicated to the public domain.
+
+## References
+
+1. <https://github.com/dcurtis/markdown-mark>
+
+## Notes
+
+- Credited in [NppMarkdownPanel](../tools/nppmarkdownpanel.md).

@@ -37,4 +37,4 @@ Notepad++ plugin that shows a live Markdown preview.
 
 ## Notes
 
--
+- Credits the [Markdown Mark](../resources/markdown-mark.md).

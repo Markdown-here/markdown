@@ -1,6 +1,26 @@
 [
   {
     "type": "Organization",
+    "slug": "answer-ai",
+    "title": "Answer.AI",
+    "aliases": [],
+    "url": "https://www.answer.ai/",
+    "x_id": "answerdotai",
+    "state": "active",
+    "source": "resources/llms-txt",
+    "added": "2026-11-29",
+    "updated": "",
+    "people": [
+      "jeremy-howard"
+    ],
+    "tags": [
+      "ai"
+    ],
+    "id": "organizations/answer-ai",
+    "path": "references/organizations/answer-ai.md"
+  },
+  {
+    "type": "Organization",
     "slug": "commonmark",
     "title": "CommonMark",
     "aliases": [],
@@ -73,6 +93,24 @@
   },
   {
     "type": "Organization",
+    "slug": "kde",
+    "title": "KDE",
+    "aliases": [],
+    "url": "https://kde.org/",
+    "state": "active",
+    "source": "tools/ghostwriter",
+    "added": "2026-11-29",
+    "updated": "",
+    "people": [],
+    "tags": [
+      "open-source",
+      "linux"
+    ],
+    "id": "organizations/kde",
+    "path": "references/organizations/kde.md"
+  },
+  {
+    "type": "Organization",
     "slug": "microsoft",
     "title": "Microsoft",
     "aliases": [],
@@ -88,6 +126,25 @@
   },
   {
     "type": "Organization",
+    "slug": "red-sweater",
+    "title": "Red Sweater",
+    "aliases": [],
+    "url": "https://redsweater.com/",
+    "state": "active",
+    "source": "tools/marsedit",
+    "added": "2026-11-29",
+    "updated": "",
+    "people": [
+      "daniel-jalkut"
+    ],
+    "tags": [
+      "macos"
+    ],
+    "id": "organizations/red-sweater",
+    "path": "references/organizations/red-sweater.md"
+  },
+  {
+    "type": "Organization",
     "slug": "stripe",
     "title": "Stripe",
     "aliases": [],
@@ -100,6 +157,21 @@
     "tags": [],
     "id": "organizations/stripe",
     "path": "references/organizations/stripe.md"
+  },
+  {
+    "type": "Organization",
+    "slug": "vivaldi-technologies",
+    "title": "Vivaldi Technologies",
+    "aliases": [],
+    "url": "https://vivaldi.com/",
+    "state": "active",
+    "source": "resources/what-is-markdown-vivaldi",
+    "added": "2026-11-29",
+    "updated": "",
+    "people": [],
+    "tags": [],
+    "id": "organizations/vivaldi-technologies",
+    "path": "references/organizations/vivaldi-technologies.md"
   },
   {
     "type": "Organization",
@@ -157,6 +229,24 @@
   },
   {
     "type": "Person",
+    "first_name": "Adam",
+    "last_name": "Pritchard",
+    "aliases": [],
+    "slug": "adam-pritchard",
+    "url": "https://adam-p.ca/",
+    "github_id": "adam-p",
+    "state": "active",
+    "source": "tools/markdown-here",
+    "added": "2026-11-29",
+    "updated": "",
+    "organizations": [],
+    "tags": [],
+    "id": "people/adam-pritchard",
+    "title": "Adam Pritchard",
+    "path": "references/people/adam-pritchard.md"
+  },
+  {
+    "type": "Person",
     "first_name": "Angela",
     "last_name": "Alcorn",
     "aliases": [],
@@ -171,6 +261,24 @@
     "id": "people/angela-alcorn",
     "title": "Angela Alcorn",
     "path": "references/people/angela-alcorn.md"
+  },
+  {
+    "type": "Person",
+    "first_name": "Anil",
+    "last_name": "Dash",
+    "aliases": [],
+    "slug": "anil-dash",
+    "url": "https://www.anildash.com/",
+    "linkedin_id": "anildash",
+    "state": "active",
+    "source": "tools/gitwriter",
+    "added": "2026-11-29",
+    "updated": "",
+    "organizations": [],
+    "tags": [],
+    "id": "people/anil-dash",
+    "title": "Anil Dash",
+    "path": "references/people/anil-dash.md"
   },
   {
     "type": "Person",
@@ -245,6 +353,23 @@
   },
   {
     "type": "Person",
+    "first_name": "Carsten",
+    "last_name": "Dominik",
+    "aliases": [],
+    "slug": "carsten-dominik",
+    "url": "https://staff.fnwi.uva.nl/c.dominik/",
+    "state": "active",
+    "source": "resources/org-mode",
+    "added": "2026-11-29",
+    "updated": "",
+    "organizations": [],
+    "tags": [],
+    "id": "people/carsten-dominik",
+    "title": "Carsten Dominik",
+    "path": "references/people/carsten-dominik.md"
+  },
+  {
+    "type": "Person",
     "first_name": "Chikhna",
     "last_name": "Diouf",
     "aliases": [],
@@ -259,6 +384,25 @@
     "id": "people/chikhna-diouf",
     "title": "Chikhna Diouf",
     "path": "references/people/chikhna-diouf.md"
+  },
+  {
+    "type": "Person",
+    "first_name": "Daniel",
+    "last_name": "Jalkut",
+    "aliases": [],
+    "slug": "daniel-jalkut",
+    "url": "https://redsweater.com/",
+    "state": "active",
+    "source": "tools/marsedit",
+    "added": "2026-11-29",
+    "updated": "",
+    "organizations": [
+      "red-sweater"
+    ],
+    "tags": [],
+    "id": "people/daniel-jalkut",
+    "title": "Daniel Jalkut",
+    "path": "references/people/daniel-jalkut.md"
   },
   {
     "type": "Person",
@@ -281,6 +425,26 @@
   {
     "type": "Person",
     "first_name": "David",
+    "last_name": "Anson",
+    "aliases": [],
+    "slug": "david-anson",
+    "url": "https://dlaa.me/",
+    "github_id": "DavidAnson",
+    "state": "active",
+    "source": "tools/markdownlint",
+    "added": "2026-11-29",
+    "updated": "",
+    "organizations": [
+      "microsoft"
+    ],
+    "tags": [],
+    "id": "people/david-anson",
+    "title": "David Anson",
+    "path": "references/people/david-anson.md"
+  },
+  {
+    "type": "Person",
+    "first_name": "David",
     "last_name": "Sparks",
     "aliases": [],
     "slug": "david-sparks",
@@ -294,6 +458,25 @@
     "id": "people/david-sparks",
     "title": "David Sparks",
     "path": "references/people/david-sparks.md"
+  },
+  {
+    "type": "Person",
+    "first_name": "Dustin",
+    "last_name": "Curtis",
+    "aliases": [],
+    "slug": "dustin-curtis",
+    "url": "https://dcurt.is/",
+    "github_id": "dcurtis",
+    "x_id": "dcurtis",
+    "state": "active",
+    "source": "tools/nppmarkdownpanel",
+    "added": "2026-11-29",
+    "updated": "",
+    "organizations": [],
+    "tags": [],
+    "id": "people/dustin-curtis",
+    "title": "Dustin Curtis",
+    "path": "references/people/dustin-curtis.md"
   },
   {
     "type": "Person",
@@ -350,6 +533,24 @@
   },
   {
     "type": "Person",
+    "first_name": "Jason",
+    "last_name": "Blevins",
+    "aliases": [],
+    "slug": "jason-blevins",
+    "url": "https://jblevins.org/",
+    "github_id": "jrblevin",
+    "state": "active",
+    "source": "tools/markdown-mode",
+    "added": "2026-11-29",
+    "updated": "",
+    "organizations": [],
+    "tags": [],
+    "id": "people/jason-blevins",
+    "title": "Jason Blevins",
+    "path": "references/people/jason-blevins.md"
+  },
+  {
+    "type": "Person",
     "first_name": "Jeff",
     "last_name": "Porter",
     "aliases": [
@@ -367,6 +568,25 @@
     "id": "people/jeff-porter",
     "title": "Jeff Porter",
     "path": "references/people/jeff-porter.md"
+  },
+  {
+    "type": "Person",
+    "first_name": "Jeremy",
+    "last_name": "Howard",
+    "aliases": [],
+    "slug": "jeremy-howard",
+    "url": "https://jeremy.fast.ai/",
+    "state": "active",
+    "source": "resources/llms-txt",
+    "added": "2026-11-29",
+    "updated": "",
+    "organizations": [
+      "answer-ai"
+    ],
+    "tags": [],
+    "id": "people/jeremy-howard",
+    "title": "Jeremy Howard",
+    "path": "references/people/jeremy-howard.md"
   },
   {
     "type": "Person",
@@ -460,6 +680,41 @@
   },
   {
     "type": "Person",
+    "first_name": "Marijn",
+    "last_name": "Haverbeke",
+    "aliases": [],
+    "slug": "marijn-haverbeke",
+    "url": "https://marijnhaverbeke.nl/",
+    "state": "active",
+    "source": "tools/prosemirror",
+    "added": "2026-11-29",
+    "updated": "",
+    "organizations": [],
+    "tags": [],
+    "id": "people/marijn-haverbeke",
+    "title": "Marijn Haverbeke",
+    "path": "references/people/marijn-haverbeke.md"
+  },
+  {
+    "type": "Person",
+    "first_name": "Martin",
+    "last_name": "Donath",
+    "aliases": [],
+    "slug": "martin-donath",
+    "url": "https://github.com/squidfunk",
+    "github_id": "squidfunk",
+    "state": "active",
+    "source": "resources/yaml",
+    "added": "2026-11-29",
+    "updated": "",
+    "organizations": [],
+    "tags": [],
+    "id": "people/martin-donath",
+    "title": "Martin Donath",
+    "path": "references/people/martin-donath.md"
+  },
+  {
+    "type": "Person",
     "first_name": "Matt",
     "last_name": "Cone",
     "aliases": [],
@@ -493,6 +748,24 @@
     "id": "people/matt-gemmell",
     "title": "Matt Gemmell",
     "path": "references/people/matt-gemmell.md"
+  },
+  {
+    "type": "Person",
+    "first_name": "Michel",
+    "last_name": "Fortin",
+    "aliases": [],
+    "slug": "michel-fortin",
+    "url": "https://michelf.ca/",
+    "github_id": "michelf",
+    "state": "active",
+    "source": "resources/daring-fireball-markdown",
+    "added": "2026-11-29",
+    "updated": "",
+    "organizations": [],
+    "tags": [],
+    "id": "people/michel-fortin",
+    "title": "Michel Fortin",
+    "path": "references/people/michel-fortin.md"
   },
   {
     "type": "Person",
@@ -568,6 +841,24 @@
   },
   {
     "type": "Person",
+    "first_name": "Titus",
+    "last_name": "Wormer",
+    "aliases": [],
+    "slug": "titus-wormer",
+    "url": "https://wooorm.com/",
+    "github_id": "wooorm",
+    "state": "active",
+    "source": "tools/micromark",
+    "added": "2026-11-29",
+    "updated": "",
+    "organizations": [],
+    "tags": [],
+    "id": "people/titus-wormer",
+    "title": "Titus Wormer",
+    "path": "references/people/titus-wormer.md"
+  },
+  {
+    "type": "Person",
     "first_name": "V.",
     "last_name": "Subhash",
     "aliases": [],
@@ -601,6 +892,41 @@
     "id": "people/william-dyer",
     "title": "William Dyer",
     "path": "references/people/william-dyer.md"
+  },
+  {
+    "type": "Technology",
+    "slug": "asciidoc",
+    "title": "AsciiDoc",
+    "url": "https://asciidoc.org/",
+    "people": [],
+    "organizations": [],
+    "state": "active",
+    "source": "resources/gfm-spec",
+    "added": "2026-11-29",
+    "updated": "",
+    "tags": [
+      "format"
+    ],
+    "id": "resources/asciidoc",
+    "path": "references/resources/asciidoc.md"
+  },
+  {
+    "type": "Resource",
+    "slug": "awesome-markdown-editors",
+    "title": "Awesome Markdown Editors",
+    "url": "https://github.com/mundimark/awesome-markdown-editors",
+    "people": [],
+    "organizations": [],
+    "state": "active",
+    "source": "tools/edmund",
+    "added": "2026-11-29",
+    "updated": "",
+    "tags": [
+      "guide",
+      "free"
+    ],
+    "id": "resources/awesome-markdown-editors",
+    "path": "references/resources/awesome-markdown-editors.md"
   },
   {
     "type": "Article",
@@ -673,6 +999,27 @@
     ],
     "id": "resources/commonmark-spec",
     "path": "references/resources/commonmark-spec.md"
+  },
+  {
+    "type": "Resource",
+    "slug": "commonmark-tutorial",
+    "title": "CommonMark Markdown Tutorial",
+    "url": "https://commonmark.org/help/tutorial/",
+    "people": [],
+    "organizations": [
+      "commonmark"
+    ],
+    "state": "active",
+    "source": "c:\notes",
+    "added": "2026-11-29",
+    "updated": "",
+    "tags": [
+      "tutorial",
+      "beginner",
+      "free"
+    ],
+    "id": "resources/commonmark-tutorial",
+    "path": "references/resources/commonmark-tutorial.md"
   },
   {
     "type": "Resource",
@@ -756,6 +1103,49 @@
     ],
     "id": "resources/gfm-spec",
     "path": "references/resources/gfm-spec.md"
+  },
+  {
+    "type": "Article",
+    "slug": "github-for-beginners-markdown",
+    "title": "GitHub for Beginners: Getting Started with Markdown",
+    "url": "https://github.blog/developer-skills/github/github-for-beginners-getting-started-with-markdown/",
+    "people": [],
+    "organizations": [
+      "github"
+    ],
+    "state": "active",
+    "source": "c:\notes",
+    "added": "2026-11-29",
+    "updated": "",
+    "tags": [
+      "article",
+      "tutorial",
+      "beginner"
+    ],
+    "id": "resources/github-for-beginners-markdown",
+    "path": "references/resources/github-for-beginners-markdown.md"
+  },
+  {
+    "type": "Post",
+    "slug": "how-markdown-took-over-the-world",
+    "title": "How Markdown Took Over the World",
+    "url": "https://www.anildash.com/2026/01/09/how-markdown-took-over-the-world/",
+    "people": [
+      "anil-dash",
+      "john-gruber",
+      "aaron-swartz"
+    ],
+    "organizations": [],
+    "state": "active",
+    "source": "tools/gitwriter",
+    "added": "2026-11-29",
+    "updated": "",
+    "tags": [
+      "article",
+      "history"
+    ],
+    "id": "resources/how-markdown-took-over-the-world",
+    "path": "references/resources/how-markdown-took-over-the-world.md"
   },
   {
     "type": "Article",
@@ -858,8 +1248,12 @@
     "source": "personal use",
     "added": "2026-11-22",
     "updated": "",
-    "people": [],
-    "organizations": [],
+    "people": [
+      "jeremy-howard"
+    ],
+    "organizations": [
+      "answer-ai"
+    ],
     "tags": [
       "spec",
       "ai",
@@ -1053,6 +1447,46 @@
     "path": "references/resources/markdown-licensing.md"
   },
   {
+    "type": "Resource",
+    "slug": "markdown-mark",
+    "title": "Markdown Mark",
+    "url": "https://github.com/dcurtis/markdown-mark",
+    "people": [
+      "dustin-curtis"
+    ],
+    "organizations": [],
+    "state": "active",
+    "source": "tools/nppmarkdownpanel",
+    "added": "2026-11-29",
+    "updated": "",
+    "tags": [
+      "free"
+    ],
+    "id": "resources/markdown-mark",
+    "path": "references/resources/markdown-mark.md"
+  },
+  {
+    "type": "Book",
+    "slug": "markdown-mode-book",
+    "title": "Guide to Markdown Mode for Emacs",
+    "url": "https://leanpub.com/markdown-mode",
+    "people": [
+      "jason-blevins"
+    ],
+    "organizations": [],
+    "format": "ebook",
+    "state": "active",
+    "source": "tools/markdown-mode",
+    "added": "2026-11-29",
+    "updated": "",
+    "tags": [
+      "book",
+      "paid"
+    ],
+    "id": "resources/markdown-mode-book",
+    "path": "references/resources/markdown-mode-book.md"
+  },
+  {
     "type": "Article",
     "slug": "markdown-yaml-cheat-sheet",
     "title": "Markdown & YAML Cheat Sheet",
@@ -1137,7 +1571,9 @@
     "slug": "org-mode",
     "title": "Org mode",
     "url": "https://orgmode.org/",
-    "people": [],
+    "people": [
+      "carsten-dominik"
+    ],
     "organizations": [],
     "state": "draft",
     "source": "c:\notes",
@@ -1230,6 +1666,23 @@
     ],
     "id": "resources/slidev-vs-marp-vs-revealjs",
     "path": "references/resources/slidev-vs-marp-vs-revealjs.md"
+  },
+  {
+    "type": "Technology",
+    "slug": "textile",
+    "title": "Textile",
+    "url": "https://textile-lang.com/",
+    "people": [],
+    "organizations": [],
+    "state": "active",
+    "source": "resources/introducing-markdown",
+    "added": "2026-11-29",
+    "updated": "",
+    "tags": [
+      "format"
+    ],
+    "id": "resources/textile",
+    "path": "references/resources/textile.md"
   },
   {
     "type": "Article",
@@ -1329,7 +1782,9 @@
     "title": "What Is Markdown and Why Should You Care",
     "url": "https://vivaldi.com/blog/markdown-in-vivaldi-notes/",
     "people": [],
-    "organizations": [],
+    "organizations": [
+      "vivaldi-technologies"
+    ],
     "date": "",
     "state": "active",
     "source": "c:\notes",
@@ -1554,6 +2009,32 @@
     ],
     "id": "tools/anyslate",
     "path": "references/tools/anyslate.md"
+  },
+  {
+    "type": "App",
+    "slug": "apex",
+    "title": "Apex",
+    "aliases": [
+      "Apex Markdown"
+    ],
+    "url": "https://apexmarkdown.org/",
+    "organizations": [],
+    "people": [],
+    "integrations": [],
+    "state": "active",
+    "source": "tools/nvalt",
+    "added": "2026-11-29",
+    "updated": "",
+    "tags": [
+      "tool",
+      "converter",
+      "cli",
+      "macos",
+      "linux",
+      "open-source"
+    ],
+    "id": "tools/apex",
+    "path": "references/tools/apex.md"
   },
   {
     "type": "App",
@@ -1985,12 +2466,40 @@
   },
   {
     "type": "Technology",
+    "slug": "cmark",
+    "title": "cmark",
+    "aliases": [],
+    "url": "https://github.com/commonmark/cmark",
+    "organizations": [
+      "commonmark"
+    ],
+    "people": [
+      "john-macfarlane"
+    ],
+    "integrations": [],
+    "state": "active",
+    "source": "tools/cl-cmark",
+    "added": "2026-11-29",
+    "updated": "",
+    "tags": [
+      "tool",
+      "library",
+      "cli",
+      "open-source"
+    ],
+    "id": "tools/cmark",
+    "path": "references/tools/cmark.md"
+  },
+  {
+    "type": "Technology",
     "slug": "codemirror",
     "title": "CodeMirror 6",
     "aliases": [],
     "url": "https://codemirror.net/",
     "organizations": [],
-    "people": [],
+    "people": [
+      "marijn-haverbeke"
+    ],
     "integrations": [],
     "state": "draft",
     "source": "c:\notes",
@@ -2261,6 +2770,29 @@
     "path": "references/tools/deckless.md"
   },
   {
+    "type": "App",
+    "slug": "deckset",
+    "title": "Deckset",
+    "aliases": [],
+    "url": "https://www.deckset.com/",
+    "organizations": [],
+    "people": [],
+    "integrations": [],
+    "state": "active",
+    "source": "tools/deckless",
+    "added": "2026-11-29",
+    "updated": "",
+    "tags": [
+      "tool",
+      "slides",
+      "macos",
+      "ios",
+      "paid"
+    ],
+    "id": "tools/deckset",
+    "path": "references/tools/deckset.md"
+  },
+  {
     "type": "Service",
     "slug": "defuddle",
     "title": "Defuddle",
@@ -2499,6 +3031,29 @@
     ],
     "id": "tools/edgemark",
     "path": "references/tools/edgemark.md"
+  },
+  {
+    "type": "Technology",
+    "slug": "editor-md",
+    "title": "Editor.md",
+    "aliases": [],
+    "url": "https://pandao.github.io/editor.md/en.html",
+    "organizations": [],
+    "people": [],
+    "integrations": [],
+    "state": "active",
+    "source": "resources/getting-started-with-markdown",
+    "added": "2026-11-29",
+    "updated": "",
+    "tags": [
+      "tool",
+      "editor",
+      "library",
+      "web",
+      "open-source"
+    ],
+    "id": "tools/editor-md",
+    "path": "references/tools/editor-md.md"
   },
   {
     "type": "App",
@@ -2789,7 +3344,9 @@
     "title": "ghostwriter",
     "aliases": [],
     "url": "https://ghostwriter.kde.org/",
-    "organizations": [],
+    "organizations": [
+      "kde"
+    ],
     "people": [],
     "integrations": [],
     "state": "active",
@@ -2916,6 +3473,36 @@
     ],
     "id": "tools/glyph",
     "path": "references/tools/glyph.md"
+  },
+  {
+    "type": "App",
+    "slug": "gnu-emacs",
+    "title": "GNU Emacs",
+    "aliases": [
+      "Emacs"
+    ],
+    "url": "https://www.gnu.org/software/emacs/",
+    "organizations": [],
+    "people": [],
+    "integrations": [
+      "markdown-mode"
+    ],
+    "state": "active",
+    "source": "resources/org-mode",
+    "added": "2026-11-29",
+    "updated": "",
+    "tags": [
+      "tool",
+      "editor",
+      "windows",
+      "macos",
+      "linux",
+      "android",
+      "free",
+      "open-source"
+    ],
+    "id": "tools/gnu-emacs",
+    "path": "references/tools/gnu-emacs.md"
   },
   {
     "type": "App",
@@ -3135,6 +3722,28 @@
   },
   {
     "type": "App",
+    "slug": "hugo",
+    "title": "Hugo",
+    "aliases": [],
+    "url": "https://gohugo.io/",
+    "organizations": [],
+    "people": [],
+    "integrations": [],
+    "state": "active",
+    "source": "c:\notes",
+    "added": "2026-11-29",
+    "updated": "",
+    "tags": [
+      "tool",
+      "static-site",
+      "cli",
+      "open-source"
+    ],
+    "id": "tools/hugo",
+    "path": "references/tools/hugo.md"
+  },
+  {
+    "type": "App",
     "slug": "hydephp",
     "title": "HydePHP",
     "aliases": [],
@@ -3154,6 +3763,28 @@
     ],
     "id": "tools/hydephp",
     "path": "references/tools/hydephp.md"
+  },
+  {
+    "type": "App",
+    "slug": "hyperdeck",
+    "title": "Hyperdeck",
+    "aliases": [],
+    "url": "https://hyperdeck.io/",
+    "organizations": [],
+    "people": [],
+    "integrations": [],
+    "state": "active",
+    "source": "tools/deckless",
+    "added": "2026-11-29",
+    "updated": "",
+    "tags": [
+      "tool",
+      "slides",
+      "macos",
+      "ios"
+    ],
+    "id": "tools/hyperdeck",
+    "path": "references/tools/hyperdeck.md"
   },
   {
     "type": "Technology",
@@ -3300,6 +3931,31 @@
     "path": "references/tools/joplin.md"
   },
   {
+    "type": "App",
+    "slug": "jotterpad",
+    "title": "JotterPad",
+    "aliases": [],
+    "url": "https://jotterpad.app/",
+    "organizations": [],
+    "people": [],
+    "integrations": [
+      "fountain"
+    ],
+    "state": "active",
+    "source": "c:\notes",
+    "added": "2026-11-29",
+    "updated": "",
+    "tags": [
+      "tool",
+      "editor",
+      "web",
+      "android",
+      "freemium"
+    ],
+    "id": "tools/jotterpad",
+    "path": "references/tools/jotterpad.md"
+  },
+  {
     "type": "Service",
     "slug": "jottit",
     "title": "Jottit",
@@ -3414,6 +4070,28 @@
     "path": "references/tools/kova.md"
   },
   {
+    "type": "Technology",
+    "slug": "kramdown",
+    "title": "kramdown",
+    "aliases": [],
+    "url": "https://kramdown.gettalong.org/",
+    "organizations": [],
+    "people": [],
+    "integrations": [],
+    "state": "active",
+    "source": "c:\notes",
+    "added": "2026-11-29",
+    "updated": "",
+    "tags": [
+      "tool",
+      "library",
+      "converter",
+      "open-source"
+    ],
+    "id": "tools/kramdown",
+    "path": "references/tools/kramdown.md"
+  },
+  {
     "type": "App",
     "slug": "landslide",
     "title": "Landslide",
@@ -3434,6 +4112,27 @@
     ],
     "id": "tools/landslide",
     "path": "references/tools/landslide.md"
+  },
+  {
+    "type": "Service",
+    "slug": "leanpub",
+    "title": "Leanpub",
+    "aliases": [],
+    "url": "https://leanpub.com/",
+    "organizations": [],
+    "people": [],
+    "integrations": [],
+    "state": "active",
+    "source": "c:\notes",
+    "added": "2026-11-29",
+    "updated": "",
+    "tags": [
+      "tool",
+      "web",
+      "freemium"
+    ],
+    "id": "tools/leanpub",
+    "path": "references/tools/leanpub.md"
   },
   {
     "type": "Technology",
@@ -3811,6 +4510,29 @@
   },
   {
     "type": "Technology",
+    "slug": "markdeditor",
+    "title": "MarkDEditor",
+    "aliases": [],
+    "url": "https://github.com/bxute/MarkDEditor",
+    "organizations": [],
+    "people": [],
+    "integrations": [],
+    "state": "draft",
+    "source": "c:\notes",
+    "added": "2026-11-29",
+    "updated": "",
+    "tags": [
+      "tool",
+      "editor",
+      "library",
+      "android",
+      "open-source"
+    ],
+    "id": "tools/markdeditor",
+    "path": "references/tools/markdeditor.md"
+  },
+  {
+    "type": "Technology",
     "slug": "markdig",
     "title": "Markdig",
     "aliases": [],
@@ -3857,6 +4579,31 @@
     "path": "references/tools/markdoc.md"
   },
   {
+    "type": "App",
+    "slug": "markdown-here",
+    "title": "Markdown Here",
+    "aliases": [],
+    "url": "https://github.com/adam-p/markdown-here",
+    "organizations": [],
+    "people": [
+      "adam-pritchard"
+    ],
+    "integrations": [],
+    "state": "active",
+    "source": "resources/best-markdown-editors-linux-itsfoss",
+    "added": "2026-11-29",
+    "updated": "",
+    "tags": [
+      "tool",
+      "converter",
+      "web",
+      "free",
+      "open-source"
+    ],
+    "id": "tools/markdown-here",
+    "path": "references/tools/markdown-here.md"
+  },
+  {
     "type": "Technology",
     "slug": "markdown-it",
     "title": "markdown-it",
@@ -3880,12 +4627,36 @@
   },
   {
     "type": "App",
+    "slug": "markdown-live-preview",
+    "title": "Markdown Live Preview",
+    "aliases": [],
+    "url": "https://markdownlivepreview.com/",
+    "organizations": [],
+    "people": [],
+    "integrations": [],
+    "state": "active",
+    "source": "resources/how-to-use-markdown",
+    "added": "2026-11-29",
+    "updated": "",
+    "tags": [
+      "tool",
+      "editor",
+      "web",
+      "free"
+    ],
+    "id": "tools/markdown-live-preview",
+    "path": "references/tools/markdown-live-preview.md"
+  },
+  {
+    "type": "App",
     "slug": "markdown-mode",
     "title": "markdown-mode",
     "aliases": [],
     "url": "https://github.com/jrblevin/markdown-mode",
     "organizations": [],
-    "people": [],
+    "people": [
+      "jason-blevins"
+    ],
     "integrations": [],
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-55/",
@@ -3963,6 +4734,49 @@
     "path": "references/tools/markdown-outliner.md"
   },
   {
+    "type": "Technology",
+    "slug": "markdown-to-pdf",
+    "title": "markdown-to-pdf (GitHub Action)",
+    "aliases": [],
+    "url": "https://bryanpaget.com/markdown-to-pdf/",
+    "organizations": [],
+    "people": [],
+    "integrations": [],
+    "state": "active",
+    "source": "c:\notes",
+    "added": "2026-11-29",
+    "updated": "",
+    "tags": [
+      "tool",
+      "converter",
+      "open-source"
+    ],
+    "id": "tools/markdown-to-pdf",
+    "path": "references/tools/markdown-to-pdf.md"
+  },
+  {
+    "type": "Technology",
+    "slug": "markdowndb",
+    "title": "MarkdownDB",
+    "aliases": [],
+    "url": "https://markdowndb.com/",
+    "organizations": [],
+    "people": [],
+    "integrations": [],
+    "state": "active",
+    "source": "tools/flowershow",
+    "added": "2026-11-29",
+    "updated": "",
+    "tags": [
+      "tool",
+      "library",
+      "cli",
+      "open-source"
+    ],
+    "id": "tools/markdowndb",
+    "path": "references/tools/markdowndb.md"
+  },
+  {
     "type": "App",
     "slug": "markdownlint",
     "title": "markdownlint",
@@ -3973,7 +4787,9 @@
     "added": "2026-11-22",
     "updated": "2026-11-24",
     "organizations": [],
-    "people": [],
+    "people": [
+      "david-anson"
+    ],
     "integrations": [],
     "tags": [
       "tool",
@@ -4011,6 +4827,71 @@
   },
   {
     "type": "App",
+    "slug": "markdownpad",
+    "title": "MarkdownPad",
+    "aliases": [],
+    "url": "http://markdownpad.com/",
+    "organizations": [],
+    "people": [],
+    "integrations": [],
+    "state": "stale",
+    "source": "resources/how-to-use-markdown",
+    "added": "2026-11-29",
+    "updated": "",
+    "tags": [
+      "tool",
+      "editor",
+      "windows",
+      "freemium"
+    ],
+    "id": "tools/markdownpad",
+    "path": "references/tools/markdownpad.md"
+  },
+  {
+    "type": "Service",
+    "slug": "markdowntopdf",
+    "title": "Markdown to PDF",
+    "aliases": [],
+    "url": "https://www.markdowntopdf.com/",
+    "organizations": [],
+    "people": [],
+    "integrations": [],
+    "state": "active",
+    "source": "c:\notes",
+    "added": "2026-11-29",
+    "updated": "",
+    "tags": [
+      "tool",
+      "converter",
+      "web",
+      "paid"
+    ],
+    "id": "tools/markdowntopdf",
+    "path": "references/tools/markdowntopdf.md"
+  },
+  {
+    "type": "Service",
+    "slug": "markdownutils-diff",
+    "title": "Markdown Utils Diff",
+    "aliases": [],
+    "url": "https://markdownutils.com/markdown-diff/",
+    "organizations": [],
+    "people": [],
+    "integrations": [],
+    "state": "active",
+    "source": "c:\notes",
+    "added": "2026-11-29",
+    "updated": "",
+    "tags": [
+      "tool",
+      "web",
+      "free"
+    ],
+    "id": "tools/markdownutils-diff",
+    "path": "references/tools/markdownutils-diff.md"
+  },
+  {
+    "type": "App",
     "slug": "marked",
     "title": "Marked",
     "aliases": [],
@@ -4031,6 +4912,30 @@
     ],
     "id": "tools/marked",
     "path": "references/tools/marked.md"
+  },
+  {
+    "type": "Technology",
+    "slug": "marked-js",
+    "title": "Marked (JavaScript)",
+    "aliases": [
+      "marked.js"
+    ],
+    "url": "https://marked.js.org/",
+    "organizations": [],
+    "people": [],
+    "integrations": [],
+    "state": "active",
+    "source": "resources/whats-up-with-markdown",
+    "added": "2026-11-29",
+    "updated": "",
+    "tags": [
+      "tool",
+      "library",
+      "cli",
+      "open-source"
+    ],
+    "id": "tools/marked-js",
+    "path": "references/tools/marked-js.md"
   },
   {
     "type": "App",
@@ -4151,7 +5056,9 @@
     "title": "Marknote",
     "aliases": [],
     "url": "https://apps.kde.org/marknote/",
-    "organizations": [],
+    "organizations": [
+      "kde"
+    ],
     "people": [],
     "integrations": [],
     "state": "active",
@@ -4166,6 +5073,29 @@
     ],
     "id": "tools/marknote",
     "path": "references/tools/marknote.md"
+  },
+  {
+    "type": "App",
+    "slug": "markor",
+    "title": "Markor",
+    "aliases": [],
+    "url": "https://github.com/gsantner/markor",
+    "organizations": [],
+    "people": [],
+    "integrations": [],
+    "state": "active",
+    "source": "c:\notes",
+    "added": "2026-11-29",
+    "updated": "",
+    "tags": [
+      "tool",
+      "editor",
+      "notes",
+      "android",
+      "open-source"
+    ],
+    "id": "tools/markor",
+    "path": "references/tools/markor.md"
   },
   {
     "type": "App",
@@ -4301,6 +5231,30 @@
   },
   {
     "type": "App",
+    "slug": "markview",
+    "title": "MarkView",
+    "aliases": [],
+    "url": "https://markview.io/",
+    "organizations": [],
+    "people": [],
+    "integrations": [],
+    "state": "active",
+    "source": "c:\notes",
+    "added": "2026-11-29",
+    "updated": "",
+    "tags": [
+      "tool",
+      "renderer",
+      "windows",
+      "macos",
+      "linux",
+      "free"
+    ],
+    "id": "tools/markview",
+    "path": "references/tools/markview.md"
+  },
+  {
+    "type": "App",
     "slug": "markwhen",
     "title": "Markwhen",
     "aliases": [],
@@ -4378,6 +5332,30 @@
   },
   {
     "type": "App",
+    "slug": "marsedit",
+    "title": "MarsEdit",
+    "aliases": [],
+    "url": "https://redsweater.com/marsedit/",
+    "organizations": [
+      "red-sweater"
+    ],
+    "people": [],
+    "integrations": [],
+    "state": "active",
+    "source": "resources/markdown-licensing",
+    "added": "2026-11-29",
+    "updated": "",
+    "tags": [
+      "tool",
+      "editor",
+      "macos",
+      "paid"
+    ],
+    "id": "tools/marsedit",
+    "path": "references/tools/marsedit.md"
+  },
+  {
+    "type": "App",
     "slug": "masscode",
     "title": "massCode",
     "aliases": [],
@@ -4399,6 +5377,122 @@
     ],
     "id": "tools/masscode",
     "path": "references/tools/masscode.md"
+  },
+  {
+    "type": "App",
+    "slug": "material-for-mkdocs",
+    "title": "Material for MkDocs",
+    "aliases": [],
+    "url": "https://squidfunk.github.io/mkdocs-material/",
+    "organizations": [],
+    "people": [
+      "martin-donath"
+    ],
+    "integrations": [
+      "mkdocs"
+    ],
+    "state": "active",
+    "source": "resources/yaml",
+    "added": "2026-11-29",
+    "updated": "",
+    "tags": [
+      "tool",
+      "static-site",
+      "open-source"
+    ],
+    "id": "tools/material-for-mkdocs",
+    "path": "references/tools/material-for-mkdocs.md"
+  },
+  {
+    "type": "App",
+    "slug": "md-studio",
+    "title": "MD Studio",
+    "aliases": [],
+    "url": "https://releases.jonbarnes.dev/md-studio/",
+    "organizations": [],
+    "people": [],
+    "integrations": [],
+    "state": "active",
+    "source": "c:\notes",
+    "added": "2026-11-29",
+    "updated": "",
+    "tags": [
+      "tool",
+      "editor",
+      "windows",
+      "macos",
+      "linux",
+      "free"
+    ],
+    "id": "tools/md-studio",
+    "path": "references/tools/md-studio.md"
+  },
+  {
+    "type": "Service",
+    "slug": "mdconvert-diff",
+    "title": "MDConvert Markdown Diff",
+    "aliases": [],
+    "url": "https://mdconvert.app/diff",
+    "organizations": [],
+    "people": [],
+    "integrations": [],
+    "state": "active",
+    "source": "c:\notes",
+    "added": "2026-11-29",
+    "updated": "",
+    "tags": [
+      "tool",
+      "web",
+      "free"
+    ],
+    "id": "tools/mdconvert-diff",
+    "path": "references/tools/mdconvert-diff.md"
+  },
+  {
+    "type": "App",
+    "slug": "mdl",
+    "title": "markdownlint (Ruby)",
+    "aliases": [
+      "mdl"
+    ],
+    "url": "https://github.com/markdownlint/markdownlint",
+    "organizations": [],
+    "people": [],
+    "integrations": [],
+    "state": "active",
+    "source": "tools/markdownlint",
+    "added": "2026-11-29",
+    "updated": "",
+    "tags": [
+      "tool",
+      "linter",
+      "cli",
+      "open-source"
+    ],
+    "id": "tools/mdl",
+    "path": "references/tools/mdl.md"
+  },
+  {
+    "type": "App",
+    "slug": "mdnote",
+    "title": "mdNote",
+    "aliases": [],
+    "url": "https://alekseychan.github.io/mdNote/",
+    "organizations": [],
+    "people": [],
+    "integrations": [],
+    "state": "draft",
+    "source": "c:\notes",
+    "added": "2026-11-29",
+    "updated": "",
+    "tags": [
+      "tool",
+      "editor",
+      "windows",
+      "android"
+    ],
+    "id": "tools/mdnote",
+    "path": "references/tools/mdnote.md"
   },
   {
     "type": "App",
@@ -4446,6 +5540,27 @@
     "path": "references/tools/mdterm.md"
   },
   {
+    "type": "Technology",
+    "slug": "mdx",
+    "title": "MDX",
+    "aliases": [],
+    "url": "https://mdxjs.com/",
+    "organizations": [],
+    "people": [],
+    "integrations": [],
+    "state": "active",
+    "source": "tools/docusaurus",
+    "added": "2026-11-29",
+    "updated": "",
+    "tags": [
+      "tool",
+      "library",
+      "open-source"
+    ],
+    "id": "tools/mdx",
+    "path": "references/tools/mdx.md"
+  },
+  {
     "type": "App",
     "slug": "memos",
     "title": "Memos",
@@ -4466,6 +5581,28 @@
     ],
     "id": "tools/memos",
     "path": "references/tools/memos.md"
+  },
+  {
+    "type": "App",
+    "slug": "merge2md",
+    "title": "merge2md",
+    "aliases": [],
+    "url": "https://ms-soft.jp/en/tools/merge2md/",
+    "organizations": [],
+    "people": [],
+    "integrations": [],
+    "state": "active",
+    "source": "c:\notes",
+    "added": "2026-11-29",
+    "updated": "",
+    "tags": [
+      "tool",
+      "converter",
+      "web",
+      "free"
+    ],
+    "id": "tools/merge2md",
+    "path": "references/tools/merge2md.md"
   },
   {
     "type": "App",
@@ -4512,6 +5649,29 @@
     ],
     "id": "tools/miaoyan",
     "path": "references/tools/miaoyan.md"
+  },
+  {
+    "type": "Technology",
+    "slug": "micromark",
+    "title": "micromark",
+    "aliases": [],
+    "url": "https://github.com/micromark/micromark",
+    "organizations": [],
+    "people": [
+      "titus-wormer"
+    ],
+    "integrations": [],
+    "state": "active",
+    "source": "tools/markdownlint",
+    "added": "2026-11-29",
+    "updated": "",
+    "tags": [
+      "tool",
+      "library",
+      "open-source"
+    ],
+    "id": "tools/micromark",
+    "path": "references/tools/micromark.md"
   },
   {
     "type": "Technology",
@@ -4641,6 +5801,28 @@
     ],
     "id": "tools/mkeditor",
     "path": "references/tools/mkeditor.md"
+  },
+  {
+    "type": "App",
+    "slug": "monoleaf",
+    "title": "Monoleaf",
+    "aliases": [],
+    "url": "https://github.com/vibingbiochemist/Monoleaf",
+    "organizations": [],
+    "people": [],
+    "integrations": [],
+    "state": "active",
+    "source": "c:\notes",
+    "added": "2026-11-29",
+    "updated": "",
+    "tags": [
+      "tool",
+      "editor",
+      "windows",
+      "open-source"
+    ],
+    "id": "tools/monoleaf",
+    "path": "references/tools/monoleaf.md"
   },
   {
     "type": "App",
@@ -4888,6 +6070,30 @@
     ],
     "id": "tools/nota",
     "path": "references/tools/nota.md"
+  },
+  {
+    "type": "App",
+    "slug": "notable",
+    "title": "Notable",
+    "aliases": [],
+    "url": "https://notable.app/",
+    "organizations": [],
+    "people": [],
+    "integrations": [],
+    "state": "active",
+    "source": "c:\notes",
+    "added": "2026-11-29",
+    "updated": "",
+    "tags": [
+      "tool",
+      "notes",
+      "editor",
+      "windows",
+      "linux",
+      "free"
+    ],
+    "id": "tools/notable",
+    "path": "references/tools/notable.md"
   },
   {
     "type": "App",
@@ -5516,6 +6722,33 @@
     "path": "references/tools/pellet.md"
   },
   {
+    "type": "Technology",
+    "slug": "php-markdown",
+    "title": "PHP Markdown",
+    "aliases": [
+      "PHP Markdown Extra",
+      "PHP Markdown Lib"
+    ],
+    "url": "https://michelf.ca/projects/php-markdown/",
+    "organizations": [],
+    "people": [
+      "michel-fortin"
+    ],
+    "integrations": [],
+    "state": "active",
+    "source": "resources/daring-fireball-markdown",
+    "added": "2026-11-29",
+    "updated": "",
+    "tags": [
+      "tool",
+      "library",
+      "converter",
+      "open-source"
+    ],
+    "id": "tools/php-markdown",
+    "path": "references/tools/php-markdown.md"
+  },
+  {
     "type": "App",
     "slug": "pixel-and-paper",
     "title": "Pixel and Paper",
@@ -5535,6 +6768,30 @@
     ],
     "id": "tools/pixel-and-paper",
     "path": "references/tools/pixel-and-paper.md"
+  },
+  {
+    "type": "App",
+    "slug": "plainva",
+    "title": "Plainva",
+    "aliases": [],
+    "url": "https://plainva.com/",
+    "organizations": [],
+    "people": [],
+    "integrations": [],
+    "state": "active",
+    "source": "c:\notes",
+    "added": "2026-11-29",
+    "updated": "",
+    "tags": [
+      "tool",
+      "notes",
+      "windows",
+      "macos",
+      "linux",
+      "open-source"
+    ],
+    "id": "tools/plainva",
+    "path": "references/tools/plainva.md"
   },
   {
     "type": "Service",
@@ -5605,6 +6862,31 @@
     "path": "references/tools/presenterm.md"
   },
   {
+    "type": "Technology",
+    "slug": "prosemirror",
+    "title": "ProseMirror",
+    "aliases": [],
+    "url": "https://prosemirror.net/",
+    "organizations": [],
+    "people": [
+      "marijn-haverbeke"
+    ],
+    "integrations": [],
+    "state": "active",
+    "source": "tools/milkdown",
+    "added": "2026-11-29",
+    "updated": "",
+    "tags": [
+      "tool",
+      "library",
+      "editor",
+      "web",
+      "open-source"
+    ],
+    "id": "tools/prosemirror",
+    "path": "references/tools/prosemirror.md"
+  },
+  {
     "type": "App",
     "slug": "pure-blog",
     "title": "Pure Blog",
@@ -5626,6 +6908,29 @@
     ],
     "id": "tools/pure-blog",
     "path": "references/tools/pure-blog.md"
+  },
+  {
+    "type": "Technology",
+    "slug": "python-markdown",
+    "title": "Python-Markdown",
+    "aliases": [],
+    "url": "https://python-markdown.github.io/",
+    "organizations": [],
+    "people": [],
+    "integrations": [],
+    "state": "active",
+    "source": "tools/landslide",
+    "added": "2026-11-29",
+    "updated": "",
+    "tags": [
+      "tool",
+      "library",
+      "converter",
+      "cli",
+      "open-source"
+    ],
+    "id": "tools/python-markdown",
+    "path": "references/tools/python-markdown.md"
   },
   {
     "type": "App",
@@ -5749,6 +7054,27 @@
   },
   {
     "type": "Technology",
+    "slug": "redcarpet",
+    "title": "Redcarpet",
+    "aliases": [],
+    "url": "https://github.com/vmg/redcarpet",
+    "organizations": [],
+    "people": [],
+    "integrations": [],
+    "state": "active",
+    "source": "c:\notes",
+    "added": "2026-11-29",
+    "updated": "",
+    "tags": [
+      "tool",
+      "library",
+      "open-source"
+    ],
+    "id": "tools/redcarpet",
+    "path": "references/tools/redcarpet.md"
+  },
+  {
+    "type": "Technology",
     "slug": "remark",
     "title": "remark (slideshow)",
     "aliases": [
@@ -5862,6 +7188,29 @@
     ],
     "id": "tools/reveal-js",
     "path": "references/tools/reveal-js.md"
+  },
+  {
+    "type": "App",
+    "slug": "rich-markdown-diff",
+    "title": "Rich Markdown Diff",
+    "aliases": [],
+    "url": "https://marketplace.visualstudio.com/items?itemName=phine-apps.rich-markdown-diff",
+    "organizations": [],
+    "people": [],
+    "integrations": [
+      "vs-code"
+    ],
+    "state": "active",
+    "source": "c:\notes",
+    "added": "2026-11-29",
+    "updated": "",
+    "tags": [
+      "tool",
+      "renderer",
+      "free"
+    ],
+    "id": "tools/rich-markdown-diff",
+    "path": "references/tools/rich-markdown-diff.md"
   },
   {
     "type": "App",
@@ -6045,6 +7394,33 @@
   },
   {
     "type": "App",
+    "slug": "simplenote",
+    "title": "Simplenote",
+    "aliases": [],
+    "url": "https://simplenote.com/",
+    "organizations": [],
+    "people": [],
+    "integrations": [],
+    "state": "active",
+    "source": "c:\notes",
+    "added": "2026-11-29",
+    "updated": "",
+    "tags": [
+      "tool",
+      "notes",
+      "windows",
+      "macos",
+      "linux",
+      "ios",
+      "android",
+      "web",
+      "free"
+    ],
+    "id": "tools/simplenote",
+    "path": "references/tools/simplenote.md"
+  },
+  {
+    "type": "App",
     "slug": "siyuan",
     "title": "SiYuan",
     "aliases": [],
@@ -6202,6 +7578,29 @@
   },
   {
     "type": "App",
+    "slug": "subethaedit",
+    "title": "SubEthaEdit",
+    "aliases": [],
+    "url": "https://subethaedit.net/",
+    "organizations": [],
+    "people": [],
+    "integrations": [],
+    "state": "active",
+    "source": "resources/marcia-marcia-markdown",
+    "added": "2026-11-29",
+    "updated": "",
+    "tags": [
+      "tool",
+      "editor",
+      "macos",
+      "free",
+      "open-source"
+    ],
+    "id": "tools/subethaedit",
+    "path": "references/tools/subethaedit.md"
+  },
+  {
+    "type": "App",
     "slug": "sublime-text",
     "title": "Sublime Text",
     "aliases": [],
@@ -6331,6 +7730,29 @@
     ],
     "id": "tools/tables-generator",
     "path": "references/tools/tables-generator.md"
+  },
+  {
+    "type": "App",
+    "slug": "taio",
+    "title": "Taio",
+    "aliases": [],
+    "url": "https://taio.app/",
+    "organizations": [],
+    "people": [],
+    "integrations": [],
+    "state": "active",
+    "source": "c:\notes",
+    "added": "2026-11-29",
+    "updated": "",
+    "tags": [
+      "tool",
+      "editor",
+      "macos",
+      "ios",
+      "freemium"
+    ],
+    "id": "tools/taio",
+    "path": "references/tools/taio.md"
   },
   {
     "type": "App",
@@ -6529,6 +7951,30 @@
     ],
     "id": "tools/trilium-notes",
     "path": "references/tools/trilium-notes.md"
+  },
+  {
+    "type": "Technology",
+    "slug": "turndown",
+    "title": "Turndown",
+    "aliases": [
+      "to-markdown"
+    ],
+    "url": "https://github.com/mixmark-io/turndown",
+    "organizations": [],
+    "people": [],
+    "integrations": [],
+    "state": "active",
+    "source": "c:\notes",
+    "added": "2026-11-29",
+    "updated": "",
+    "tags": [
+      "tool",
+      "converter",
+      "library",
+      "open-source"
+    ],
+    "id": "tools/turndown",
+    "path": "references/tools/turndown.md"
   },
   {
     "type": "App",
@@ -6963,7 +8409,9 @@
     "aliases": [],
     "url": "https://github.com/zensical/zensical",
     "organizations": [],
-    "people": [],
+    "people": [
+      "martin-donath"
+    ],
     "integrations": [],
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-25/",

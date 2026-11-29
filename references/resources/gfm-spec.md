@@ -30,3 +30,4 @@ tags:
 
 - 2022-10-16: first heard about GFM.
 - Also used by [GitLab](../organizations/gitlab.md) and [iA Writer](../tools/ia-writer.md), per [Professional Markdown](professional-markdown.md).
+- Compares Markdown with [AsciiDoc](asciidoc.md) to show why Markdown reads better as plain text.

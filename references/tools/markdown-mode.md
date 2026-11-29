@@ -8,7 +8,7 @@ url: https://github.com/jrblevin/markdown-mode
 organizations:
   - 
 people:
-  - 
+  - jason-blevins
 integrations:
   - 
 state: active
@@ -37,4 +37,4 @@ Emacs major mode for editing Markdown.
 
 ## Notes
 
--
+- By [Jason Blevins](../people/jason-blevins.md), who also wrote the [Guide to Markdown Mode for Emacs](../resources/markdown-mode-book.md). Runs in [GNU Emacs](gnu-emacs.md).

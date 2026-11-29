@@ -1,0 +1,41 @@
+---
+type: Technology
+slug: kramdown
+title: kramdown
+aliases:
+  - 
+url: https://kramdown.gettalong.org/
+organizations:
+  - 
+people:
+  - 
+integrations:
+  - 
+state: active
+source: "c:\notes"
+added: 2026-11-29
+updated:
+tags:
+  - tool
+  - library
+  - converter
+  - open-source
+---
+
+# kramdown
+
+## Summary
+
+Fast Markdown converter written in pure Ruby. Supports standard Markdown plus extensions made popular by [PHP Markdown](php-markdown.md) Extra and Maruku. MIT licensed, by Thomas Leitner.
+
+## Quotes
+
+>
+
+## References
+
+1. <https://kramdown.gettalong.org/>
+
+## Notes
+
+- Listed under flavors in [inbox.md](../inbox.md). [Apex](apex.md) has a kramdown mode.

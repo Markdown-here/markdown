@@ -35,7 +35,7 @@ A beginner's tour of the basic syntax with a cheat sheet at the end.
 
 ## Notes
 
-- 
+- Recommends three online editors: Gruber's Dingus, [Editor.md](../tools/editor-md.md), and [Dillinger](../tools/dillinger.md).
 
 ## References
 

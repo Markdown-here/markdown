@@ -8,9 +8,9 @@ source: personal use
 added: 2026-11-22
 updated: 
 people:
-  - 
+  - jeremy-howard
 organizations:
-  - 
+  - answer-ai
 tags:
   - spec
   - ai
@@ -29,4 +29,4 @@ A proposal for sites to publish a Markdown file that helps LLMs understand them.
 
 ## Notes
 
--
+- Proposed by [Jeremy Howard](../people/jeremy-howard.md) of [Answer.AI](../organizations/answer-ai.md) in September 2024.

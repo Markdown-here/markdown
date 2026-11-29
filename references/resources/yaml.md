@@ -34,3 +34,4 @@ tags:
 - `~` or `null` means no value.
 - Most JSON converts to YAML and back.
 - Python: PyYAML loads a YAML file into a dictionary (use `yaml.safe_load`).
+- The YAML site is built with [Material for MkDocs](../tools/material-for-mkdocs.md).

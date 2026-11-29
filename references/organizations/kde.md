@@ -1,0 +1,40 @@
+---
+type: Organization
+slug: kde
+title: KDE
+aliases:
+  -
+url: https://kde.org/
+state: active
+source: tools/ghostwriter
+added: 2026-11-29
+updated:
+people:
+  - 
+tags:
+  - open-source
+  - linux
+---
+
+# KDE
+
+## Summary
+
+International community that makes free and open source software: the Plasma desktop and more than 200 apps. Its Markdown apps include [ghostwriter](../tools/ghostwriter.md) and [Marknote](../tools/marknote.md). [1]
+
+## References
+
+1. <https://kde.org/>
+
+## Products
+
+- [ghostwriter](../tools/ghostwriter.md)
+- [Marknote](../tools/marknote.md)
+
+## People
+
+-
+
+## Notes
+
+-

@@ -4,7 +4,7 @@ slug: org-mode
 title: Org mode
 url: https://orgmode.org/
 people:
-  - 
+  - carsten-dominik
 organizations:
   - 
 state: draft
@@ -27,4 +27,4 @@ Emacs's plain-text format for notes, outlines, and planning. A cousin of Markdow
 
 ## Notes
 
--
+- Created by [Carsten Dominik](../people/carsten-dominik.md) in 2003. Built into [GNU Emacs](../tools/gnu-emacs.md).

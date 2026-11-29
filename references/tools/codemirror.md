@@ -8,7 +8,7 @@ url: https://codemirror.net/
 organizations:
   - 
 people:
-  - 
+  - marijn-haverbeke
 integrations:
   - 
 state: draft
@@ -39,4 +39,4 @@ Browser-based code editor component with Markdown support; the editor inside man
 
 ## Notes
 
--
+- By [Marijn Haverbeke](../people/marijn-haverbeke.md), who also made [ProseMirror](prosemirror.md).

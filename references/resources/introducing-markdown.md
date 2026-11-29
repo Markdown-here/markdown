@@ -35,7 +35,7 @@ tags:
 
 ## Notes
 
-- 
+- More on [Textile](textile.md).
 
 ## References
 

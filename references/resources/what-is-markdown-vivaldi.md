@@ -6,7 +6,7 @@ url: https://vivaldi.com/blog/markdown-in-vivaldi-notes/
 people:
   - 
 organizations:
-  - 
+  - vivaldi-technologies
 date: 
 state: active
 source: "c:\notes"
@@ -21,7 +21,7 @@ tags:
 
 ## Summary
 
-A short explainer from the Vivaldi browser team, written for Markdown support in Vivaldi Notes.
+A short explainer from the Vivaldi browser team at [Vivaldi Technologies](../organizations/vivaldi-technologies.md), written for Markdown support in Vivaldi Notes.
 
 ## Key takeaways
 

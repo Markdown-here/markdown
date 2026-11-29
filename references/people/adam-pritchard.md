@@ -1,0 +1,44 @@
+---
+type: Person
+first_name: Adam
+last_name: Pritchard
+aliases:
+  -
+slug: adam-pritchard
+url: https://adam-p.ca/
+github_id: adam-p
+state: active
+source: tools/markdown-here
+added: 2026-11-29
+updated:
+organizations:
+  - 
+tags:
+  -
+---
+
+# Adam Pritchard
+
+## Bio
+
+> Developer in Toronto who made [Markdown Here](../tools/markdown-here.md). [1]
+
+## References
+
+1. <https://github.com/adam-p>
+
+## Products
+
+- [Markdown Here](../tools/markdown-here.md)
+
+## Positions
+
+-
+
+## People
+
+-
+
+## Notes
+
+-

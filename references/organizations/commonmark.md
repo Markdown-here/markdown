@@ -29,6 +29,8 @@ Community effort that produced a standard, unambiguous [Markdown spec](../resour
 ## Products
 
 - [CommonMark Spec](../resources/commonmark-spec.md)
+- [cmark](../tools/cmark.md)
+- [CommonMark Markdown Tutorial](../resources/commonmark-tutorial.md)
 
 ## People
 

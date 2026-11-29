@@ -35,7 +35,7 @@ A release note for Markdown 1.0b4, and the first pointer to going the other way:
 
 ## Notes
 
-- 
+- HumaneText made Markdown available in Services-aware apps such as [SubEthaEdit](../tools/subethaedit.md) and TextEdit.
 
 ## References
 

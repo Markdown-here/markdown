@@ -41,4 +41,4 @@ Local-first Markdown editor with live preview that can bundle notes for AI.
 
 ## Notes
 
--
+- Listed in [Awesome Markdown Editors](../resources/awesome-markdown-editors.md).

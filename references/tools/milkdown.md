@@ -38,4 +38,4 @@ Plugin-based WYSIWYG Markdown editor framework for the web.
 
 ## Notes
 
--
+- Built on [ProseMirror](prosemirror.md).

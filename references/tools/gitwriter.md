@@ -38,4 +38,4 @@ Mobile Markdown editor that syncs with GitHub repositories.
 
 ## Notes
 
--
+- Its site links to [How Markdown Took Over the World](../resources/how-markdown-took-over-the-world.md).

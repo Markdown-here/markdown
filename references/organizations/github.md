@@ -28,6 +28,7 @@ Maintains [GitHub Flavored Markdown](../resources/gfm-spec.md), likely the most 
 ## Products
 
 - [GFM Spec](../resources/gfm-spec.md)
+- [GitHub for Beginners: Getting Started with Markdown](../resources/github-for-beginners-markdown.md)
 
 ## People
 
