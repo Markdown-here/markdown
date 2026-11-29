@@ -15,7 +15,6 @@ People who created, shaped, or teach Markdown. 63 entries. Schema: [README.md](R
 | [Abhishek Prakash](people/abhishek-prakash.md) | Person | active |  | <https://itsfoss.com/author/abhishek/> |
 | [Adam Pritchard](people/adam-pritchard.md) | Person | active |  | <https://adam-p.ca/> |
 | [Ammar Ahmed](people/ammar-ahmed.md) | Person | active |  | <https://github.com/ammarahm-ed> |
-| [Angela Alcorn](people/angela-alcorn.md) | Person | active |  |  |
 | [Anil Dash](people/anil-dash.md) | Person | active |  | <https://www.anildash.com/> |
 | [Antonio Scandurra](people/antonio-scandurra.md) | Person | active |  | <https://zed.dev/team> |
 | [Arumugam Jeganathan](people/arumugam-jeganathan.md) | Person | active |  | <https://arumugam.net/> |

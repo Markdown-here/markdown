@@ -404,10 +404,10 @@
     "aliases": [],
     "slug": "angela-alcorn",
     "url": "",
-    "state": "active",
+    "state": "retired",
     "source": "c:\notes",
     "added": "2026-11-22",
-    "updated": "2026-11-24",
+    "updated": "2026-11-29",
     "organizations": [],
     "tags": [],
     "id": "people/angela-alcorn",
@@ -1784,8 +1784,7 @@
     "url": "",
     "people": [
       "bakari-chavanu",
-      "justin-pot",
-      "angela-alcorn"
+      "justin-pot"
     ],
     "organizations": [],
     "year": "",
