@@ -1,0 +1,44 @@
+---
+type: App
+slug: marka-md
+title: marka.md
+aliases:
+  - 
+url: https://markamd.vercel.app/
+organizations:
+  - 
+people:
+  - 
+integrations:
+  - 
+state: active
+source: https://md-handbook.com/blog/markdown-link-no-36/
+added: 2026-11-29
+updated: 
+tags:
+  - tool
+  - editor
+  - windows
+  - macos
+  - linux
+  - free
+  - open-source
+---
+
+# marka.md
+
+## Summary
+
+Local-first Markdown editor with live preview that can bundle notes for AI.
+
+## Quotes
+
+> 
+
+## References
+
+1. <https://markamd.vercel.app/>
+
+## Notes
+
+-

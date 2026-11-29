@@ -1,0 +1,40 @@
+---
+type: App
+slug: scratch
+title: Scratch
+aliases:
+  - 
+url: https://github.com/erictli/scratch
+organizations:
+  - 
+people:
+  - 
+integrations:
+  - 
+state: active
+source: https://md-handbook.com/blog/markdown-link-no-37/
+added: 2026-11-29
+updated: 
+tags:
+  - tool
+  - notes
+  - open-source
+---
+
+# Scratch
+
+## Summary
+
+Minimal, offline-first Markdown notes.
+
+## Quotes
+
+> 
+
+## References
+
+1. <https://github.com/erictli/scratch>
+
+## Notes
+
+-

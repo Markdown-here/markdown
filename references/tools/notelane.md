@@ -1,0 +1,41 @@
+---
+type: App
+slug: notelane
+title: Notelane
+aliases:
+  - 
+url: https://notelane.app/
+organizations:
+  - 
+people:
+  - 
+integrations:
+  - 
+state: active
+source: https://md-handbook.com/blog/markdown-link-no-34/
+added: 2026-11-29
+updated: 
+tags:
+  - tool
+  - notes
+  - ios
+  - free
+---
+
+# Notelane
+
+## Summary
+
+Free iPhone and iPad notes app that saves standard .md files in a folder you pick.
+
+## Quotes
+
+> 
+
+## References
+
+1. <https://notelane.app/>
+
+## Notes
+
+-

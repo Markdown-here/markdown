@@ -1,0 +1,41 @@
+---
+type: App
+slug: editorial
+title: Editorial
+aliases:
+  - 
+url: https://www.omz-software.com/editorial/
+organizations:
+  - 
+people:
+  - 
+integrations:
+  - 
+state: active
+source: https://md-handbook.com/blog/markdown-link-no-40/
+added: 2026-11-29
+updated: 
+tags:
+  - tool
+  - editor
+  - ios
+  - paid
+---
+
+# Editorial
+
+## Summary
+
+iPad plain text and Markdown editor with automation workflows.
+
+## Quotes
+
+> 
+
+## References
+
+1. <https://www.omz-software.com/editorial/>
+
+## Notes
+
+-

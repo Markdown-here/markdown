@@ -1,0 +1,41 @@
+---
+type: App
+slug: zensical
+title: Zensical
+aliases:
+  - 
+url: https://github.com/zensical/zensical
+organizations:
+  - 
+people:
+  - 
+integrations:
+  - 
+state: active
+source: https://md-handbook.com/blog/markdown-link-no-25/
+added: 2026-11-29
+updated: 
+tags:
+  - tool
+  - static-site
+  - cli
+  - open-source
+---
+
+# Zensical
+
+## Summary
+
+Static site generator from the team behind Material for MkDocs.
+
+## Quotes
+
+> 
+
+## References
+
+1. <https://github.com/zensical/zensical>
+
+## Notes
+
+-

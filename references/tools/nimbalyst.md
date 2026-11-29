@@ -1,0 +1,41 @@
+---
+type: App
+slug: nimbalyst
+title: Nimbalyst
+aliases:
+  - 
+url: https://nimbalyst.com/
+organizations:
+  - 
+people:
+  - 
+integrations:
+  - 
+state: active
+source: https://md-handbook.com/blog/markdown-link-no-25/
+added: 2026-11-29
+updated: 
+tags:
+  - tool
+  - editor
+  - ai
+  - open-source
+---
+
+# Nimbalyst
+
+## Summary
+
+Visual workspace for working with coding agents, with Markdown docs, tasks, and diagrams side by side.
+
+## Quotes
+
+> 
+
+## References
+
+1. <https://nimbalyst.com/>
+
+## Notes
+
+-

@@ -1,0 +1,41 @@
+---
+type: Service
+slug: sveltemark
+title: SvelteMark
+aliases:
+  - 
+url: https://sm.fana.my.id/
+organizations:
+  - 
+people:
+  - 
+integrations:
+  - 
+state: active
+source: https://md-handbook.com/blog/markdown-link-no-25/
+added: 2026-11-29
+updated: 
+tags:
+  - tool
+  - editor
+  - web
+  - free
+---
+
+# SvelteMark
+
+## Summary
+
+Offline browser editor and viewer for Markdown, handy for rendering AI output. Supports Mermaid and math.
+
+## Quotes
+
+> 
+
+## References
+
+1. <https://sm.fana.my.id/>
+
+## Notes
+
+-
