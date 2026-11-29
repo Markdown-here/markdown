@@ -52,6 +52,27 @@
   },
   {
     "type": "Organization",
+    "slug": "its-foss",
+    "title": "It's FOSS",
+    "aliases": [],
+    "url": "https://itsfoss.com/",
+    "github_id": "itsfoss",
+    "x_id": "itsfoss",
+    "state": "active",
+    "source": "resources/best-markdown-editors-linux-itsfoss",
+    "added": "2026-11-29",
+    "updated": "",
+    "people": [
+      "abhishek-prakash"
+    ],
+    "tags": [
+      "linux"
+    ],
+    "id": "organizations/its-foss",
+    "path": "references/organizations/its-foss.md"
+  },
+  {
+    "type": "Organization",
     "slug": "microsoft",
     "title": "Microsoft",
     "aliases": [],
@@ -113,6 +134,26 @@
     "id": "people/aaron-swartz",
     "title": "Aaron Swartz",
     "path": "references/people/aaron-swartz.md"
+  },
+  {
+    "type": "Person",
+    "first_name": "Abhishek",
+    "last_name": "Prakash",
+    "aliases": [],
+    "slug": "abhishek-prakash",
+    "url": "https://itsfoss.com/author/abhishek/",
+    "x_id": "abhishek_foss",
+    "state": "active",
+    "source": "resources/best-markdown-editors-linux-itsfoss",
+    "added": "2026-11-29",
+    "updated": "",
+    "organizations": [
+      "its-foss"
+    ],
+    "tags": [],
+    "id": "people/abhishek-prakash",
+    "title": "Abhishek Prakash",
+    "path": "references/people/abhishek-prakash.md"
   },
   {
     "type": "Person",
@@ -560,6 +601,28 @@
     "id": "people/william-dyer",
     "title": "William Dyer",
     "path": "references/people/william-dyer.md"
+  },
+  {
+    "type": "Article",
+    "slug": "best-markdown-editors-linux-itsfoss",
+    "title": "11 Best Markdown Editors for Linux",
+    "url": "https://itsfoss.com/best-markdown-editors-linux/",
+    "people": [
+      "abhishek-prakash"
+    ],
+    "organizations": [
+      "its-foss"
+    ],
+    "state": "active",
+    "source": "personal use",
+    "added": "2026-11-29",
+    "updated": "",
+    "tags": [
+      "article",
+      "linux"
+    ],
+    "id": "resources/best-markdown-editors-linux-itsfoss",
+    "path": "references/resources/best-markdown-editors-linux-itsfoss.md"
   },
   {
     "type": "Book",
@@ -1342,6 +1405,27 @@
     ],
     "id": "resources/yaml",
     "path": "references/resources/yaml.md"
+  },
+  {
+    "type": "App",
+    "slug": "abricotine",
+    "title": "Abricotine",
+    "aliases": [],
+    "url": "https://github.com/brrd/abricotine",
+    "organizations": [],
+    "people": [],
+    "integrations": [],
+    "state": "stale",
+    "source": "resources/best-markdown-editors-linux-itsfoss",
+    "added": "2026-11-29",
+    "updated": "",
+    "tags": [
+      "tool",
+      "editor",
+      "open-source"
+    ],
+    "id": "tools/abricotine",
+    "path": "references/tools/abricotine.md"
   },
   {
     "type": "App",
@@ -2723,6 +2807,28 @@
     "path": "references/tools/ghostwriter.md"
   },
   {
+    "type": "Service",
+    "slug": "gitbook",
+    "title": "GitBook",
+    "aliases": [],
+    "url": "https://www.gitbook.com/",
+    "organizations": [],
+    "people": [],
+    "integrations": [],
+    "state": "active",
+    "source": "resources/best-markdown-editors-linux-itsfoss",
+    "added": "2026-11-29",
+    "updated": "",
+    "tags": [
+      "tool",
+      "static-site",
+      "web",
+      "freemium"
+    ],
+    "id": "tools/gitbook",
+    "path": "references/tools/gitbook.md"
+  },
+  {
     "type": "Technology",
     "slug": "github-markdown-css",
     "title": "github-markdown-css",
@@ -3609,6 +3715,28 @@
     ],
     "id": "tools/margin",
     "path": "references/tools/margin.md"
+  },
+  {
+    "type": "App",
+    "slug": "mark-my-words",
+    "title": "Mark My Words",
+    "aliases": [],
+    "url": "https://github.com/voldyman/MarkMyWords",
+    "organizations": [],
+    "people": [],
+    "integrations": [],
+    "state": "stale",
+    "source": "resources/best-markdown-editors-linux-itsfoss",
+    "added": "2026-11-29",
+    "updated": "",
+    "tags": [
+      "tool",
+      "editor",
+      "linux",
+      "open-source"
+    ],
+    "id": "tools/mark-my-words",
+    "path": "references/tools/mark-my-words.md"
   },
   {
     "type": "App",
@@ -5646,6 +5774,29 @@
     "path": "references/tools/remark.md"
   },
   {
+    "type": "App",
+    "slug": "remarkable",
+    "title": "Remarkable",
+    "aliases": [],
+    "url": "https://remarkableapp.github.io/",
+    "organizations": [],
+    "people": [],
+    "integrations": [],
+    "state": "active",
+    "source": "resources/best-markdown-editors-linux-itsfoss",
+    "added": "2026-11-29",
+    "updated": "",
+    "tags": [
+      "tool",
+      "editor",
+      "linux",
+      "windows",
+      "open-source"
+    ],
+    "id": "tools/remarkable",
+    "path": "references/tools/remarkable.md"
+  },
+  {
     "type": "Service",
     "slug": "rendermd",
     "title": "RenderMD",
@@ -6604,6 +6755,27 @@
     ],
     "id": "tools/word-to-markdown",
     "path": "references/tools/word-to-markdown.md"
+  },
+  {
+    "type": "App",
+    "slug": "wordmark",
+    "title": "WordMark",
+    "aliases": [],
+    "url": "https://github.com/wordmark/wordmark",
+    "organizations": [],
+    "people": [],
+    "integrations": [],
+    "state": "stale",
+    "source": "resources/best-markdown-editors-linux-itsfoss",
+    "added": "2026-11-29",
+    "updated": "",
+    "tags": [
+      "tool",
+      "editor",
+      "linux"
+    ],
+    "id": "tools/wordmark",
+    "path": "references/tools/wordmark.md"
   },
   {
     "type": "App",
