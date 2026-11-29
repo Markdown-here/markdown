@@ -37,7 +37,7 @@ tags:
 
 ## Notes
 
-- Released as a plug-in for Movable Type and Blosxom, and as a standalone Perl script (usable as a BBEdit text filter).
+- Released as a plug-in for Movable Type and Blosxom, and as a standalone Perl script (usable as a [BBEdit](../tools/bbedit.md) text filter).
 - Originally licensed under the GPL.
 - Came with a syntax page and an online demo, the Dingus.
 - More on [Textile](textile.md).

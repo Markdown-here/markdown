@@ -21,6 +21,23 @@
   },
   {
     "type": "Organization",
+    "slug": "bare-bones-software",
+    "title": "Bare Bones Software",
+    "aliases": [],
+    "url": "https://www.barebones.com/",
+    "state": "active",
+    "source": "tools/bbedit",
+    "added": "2026-11-29",
+    "updated": "",
+    "people": [],
+    "tags": [
+      "macos"
+    ],
+    "id": "organizations/bare-bones-software",
+    "path": "references/organizations/bare-bones-software.md"
+  },
+  {
+    "type": "Organization",
     "slug": "bright-light",
     "title": "Bright Light",
     "aliases": [],
@@ -2784,6 +2801,30 @@
     ],
     "id": "tools/babelmark-2",
     "path": "references/tools/babelmark-2.md"
+  },
+  {
+    "type": "App",
+    "slug": "bbedit",
+    "title": "BBEdit",
+    "aliases": [],
+    "url": "https://www.barebones.com/products/bbedit/",
+    "organizations": [
+      "bare-bones-software"
+    ],
+    "people": [],
+    "integrations": [],
+    "state": "active",
+    "source": "resources/introducing-markdown",
+    "added": "2026-11-29",
+    "updated": "",
+    "tags": [
+      "tool",
+      "editor",
+      "macos",
+      "freemium"
+    ],
+    "id": "tools/bbedit",
+    "path": "references/tools/bbedit.md"
   },
   {
     "type": "App",
