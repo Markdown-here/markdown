@@ -45,5 +45,11 @@
     {{- $isExternal = true -}}
   {{- end -}}
 {{- end -}}
-<a href="{{ $dest | safeURL }}"{{ with .Title }} title="{{ . }}"{{ end }}{{ if $isExternal }} target="_blank" rel="noopener"{{ end }}>{{ if $u.IsAbs }}{{ partial "social-icon.html" .Destination }}{{ end }}{{ .Text }}</a>
+{{- /* A bare URL (<https://...>) shows short, like a GitHub profile's name.
+   See _partials/short-url.html. */ -}}
+{{- $text := .Text -}}
+{{- if and $u.IsAbs (eq (string .PlainText) .Destination) -}}
+  {{- $text = htmlEscape (partial "short-url.html" .Destination) -}}
+{{- end -}}
+<a href="{{ $dest | safeURL }}"{{ with .Title }} title="{{ . }}"{{ end }}{{ if $isExternal }} target="_blank" rel="noopener"{{ end }}>{{ if $u.IsAbs }}{{ partial "social-icon.html" .Destination }}{{ end }}{{ $text }}</a>
 {{- /* no trailing newline */ -}}

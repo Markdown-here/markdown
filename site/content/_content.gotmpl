@@ -184,6 +184,12 @@
     {{- $description := "" -}}
     {{- if and $isRef (ne $docType "List") -}}
       {{- $description = partial "summary.html" $content -}}
+      {{- /* The entry's own url is shown under the title, so drop it from References.
+           The other items keep their numbers, so citations like [2] still match. */ -}}
+      {{- with $fm.url -}}
+        {{- $bare := strings.TrimSuffix "/" (replaceRE `^https?://(www\.)?` "" .) -}}
+        {{- $content = replaceRE (printf `(?m)^\d+\. <https?://(?:www\.)?%s/?>[ \t]*\n?` (replaceRE `([.?+*()\[\]{}|^$\\])` `\$1` $bare)) "" $content -}}
+      {{- end -}}
       {{- $parts := split $content "\n## " -}}
       {{- $kept := slice (index $parts 0) -}}
       {{- range after 1 $parts -}}

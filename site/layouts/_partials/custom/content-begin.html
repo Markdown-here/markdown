@@ -18,9 +18,7 @@
 <p class="mdh-tags">{{ range . }}{{ if ne .LinkTitle "tool" }}<a class="mdh-tag" href="{{ .RelPermalink }}">{{ .LinkTitle }}</a>{{ end }}{{ end }}</p>
   {{- end }}
   {{- with .Params.url }}
-    {{- $u := urls.Parse . -}}
-    {{- $short := printf "%s%s" (strings.TrimPrefix "www." $u.Host) (strings.TrimSuffix "/" $u.Path) }}
-<p class="mdh-link"><a href="{{ . }}" target="_blank" rel="noopener">{{ partial "social-icon.html" (dict "url" . "any" true) }}{{ $short }}</a></p>
+<p class="mdh-link"><a href="{{ . }}" target="_blank" rel="noopener">{{ partial "social-icon.html" (dict "url" . "any" true) }}{{ partial "short-url.html" . }}</a></p>
   {{- end }}
   {{- /* The state is for curators, except stale: worth a warning before you install it */ -}}
   {{- if eq .Params.state "stale" }}
@@ -51,7 +49,8 @@
   {{- end -}}
   {{- /* People and organizations: the resources and tools that name them */ -}}
   {{- $kind := path.Base (path.Dir $source) -}}
-  {{- if and (in (slice "people" "organizations") $kind) .Params.slug -}}
+  {{- /* Skipped when the page lists them itself under ## Products */ -}}
+  {{- if and (in (slice "people" "organizations") $kind) .Params.slug (not (findRE `(?m)^## Products\s*\n+\s*- \S` .RawContent)) -}}
     {{- $named := where site.RegularPages (printf "Params.%s" $kind) "intersect" (slice .Params.slug) -}}
     {{- $named = where $named "Section" "in" (slice "resources" "tools") -}}
     {{- with sort $named "Title" -}}
