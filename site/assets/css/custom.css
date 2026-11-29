@@ -255,6 +255,10 @@ a[class~="hx:bg-primary-600"]:is(:hover, :focus-visible) { background-color: var
 .mdh-card-body { display: flex; flex-direction: column; gap: 0.3rem; min-width: 0; flex: 1; }
 .mdh-card-name { font-family: var(--mdh-display); font-size: 1.2rem; font-weight: 700; line-height: 1.2; color: #fff; }
 .mdh-card-desc { font-size: 0.9rem; line-height: 1.4; color: var(--mdh-muted); }
+.mdh-card-url { display: flex; align-items: center; gap: 0.35em; font-size: 0.85rem; color: var(--mdh-soft); overflow-wrap: anywhere; }
+.mdh-card-url .mdh-social { width: 1.1em; height: 1.1em; margin: 0; flex: none; }
+/* Tags index: smaller cards, three or four across */
+.mdh-cards-small { grid-template-columns: repeat(auto-fill, minmax(10.5rem, 1fr)); }
 .mdh-card-tags { display: flex; flex-wrap: wrap; gap: 0.25rem; }
 .mdh-card-tags .mdh-tag {
   display: inline-block;

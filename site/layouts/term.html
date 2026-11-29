@@ -14,7 +14,7 @@
             {{- range sort .Pages "Title" }}
             {{- $desc := .Params.description | default "" -}}
             {{- with findRESubmatch `^(.+?[.!?])(\s|$)` $desc 1 }}{{ $desc = index (index . 0) 1 }}{{ end -}}
-            {{ partial "card.html" (dict "href" .RelPermalink "title" .Title "desc" $desc "tags" (.Params.tags | default slice) "logo" (partial "logo-path.html" (printf "%s/%s" .Section (.Params.slug | default "")))) | safeHTML }}
+            {{ partial "card.html" (dict "href" .RelPermalink "title" .Title "desc" $desc "url" (.Params.url | default "") "tags" (.Params.tags | default slice) "logo" (partial "logo-path.html" (printf "%s/%s" .Section (.Params.slug | default "")))) | safeHTML }}
             {{- end }}
           </div>
         </div>
