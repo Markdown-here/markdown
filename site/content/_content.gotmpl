@@ -114,7 +114,44 @@
     {{- end -}}
 
     {{- /* Reference lists: a table built from references.json */ -}}
-    {{- if and $isRef (eq $docType "List") -}}
+    {{- /* Tools: too many for a table, so cards grouped by type (App, Service,
+         Technology), each with its logo if media/logos/<slug>.* exists, the first
+         sentence of its summary, and its tags. Tool pages link to the group from
+         their breadcrumb (see _partials/breadcrumb.html). */ -}}
+    {{- if and $isRef (eq $docType "List") (eq (path.Base $target.path) "tools") -}}
+      {{- $intro := "" -}}
+      {{- with findRESubmatch `(?m)^(.+?) \d+ entries\.` $content 1 -}}{{- $intro = index (index . 0) 1 -}}{{- end -}}
+      {{- $groups := slice (dict "type" "App" "title" "Apps") (dict "type" "Service" "title" "Services") (dict "type" "Technology" "title" "Technologies") -}}
+      {{- $out := slice $intro -}}
+      {{- range $groups -}}
+        {{- $g := . -}}
+        {{- $cards := slice -}}
+        {{- range $refs -}}
+          {{- if and (hasPrefix .id "tools/") (eq .type $g.type) (not (in $hide .state)) -}}
+            {{- $e := . -}}
+            {{- $entry := partial "parse.html" (resources.Get (printf "src/%s" $e.path)).Content -}}
+            {{- $summary := partial "summary.html" $entry.body | replaceRE `\[([^\]]+)\]\([^)]*\)` "$1" | replaceRE "[`*]" "" -}}
+            {{- with findRESubmatch `^(.+?[.!?])(\s|$)` $summary 1 -}}{{- $summary = index (index . 0) 1 -}}{{- end -}}
+            {{- $logo := "" -}}
+            {{- range slice "svg" "png" "jpg" -}}
+              {{- $f := printf "media/logos/%s.%s" $e.slug . -}}
+              {{- if and (not $logo) (fileExists $f) -}}{{- $logo = printf "/media/logos/%s.%s" $e.slug . -}}{{- end -}}
+            {{- end -}}
+            {{- $tags := slice -}}
+            {{- range $e.tags -}}{{- if and . (ne . "tool") -}}{{- $tags = $tags | append (printf `<span class="mdh-tag">%s</span>` .) -}}{{- end -}}{{- end -}}
+            {{- $img := cond (ne $logo "") (printf `<img class="mdh-card-logo" src="%s" alt="" loading="lazy">` (relURL (strings.TrimPrefix "/" $logo))) `<span class="mdh-card-logo mdh-card-nologo"></span>` -}}
+            {{- $card := printf `<a class="mdh-card" href="%s">%s<span class="mdh-card-body"><span class="mdh-card-name">%s</span><span class="mdh-card-desc">%s</span><span class="mdh-card-tags">%s</span></span></a>` (relURL (printf "%s/" $e.id)) $img (htmlEscape $e.title) (htmlEscape $summary) (delimit $tags "") -}}
+            {{- $cards = $cards | append (dict "sort" (lower $e.title) "card" $card) -}}
+          {{- end -}}
+        {{- end -}}
+        {{- with $cards -}}
+          {{- $html := slice -}}
+          {{- range sort . "sort" -}}{{- $html = $html | append .card -}}{{- end -}}
+          {{- $out = $out | append "" (printf "## %s" $g.title) "" (printf `<div class="mdh-cards">%s</div>` (delimit $html "")) -}}
+        {{- end -}}
+      {{- end -}}
+      {{- $content = delimit $out "\n" -}}
+    {{- else if and $isRef (eq $docType "List") -}}
       {{- $folder := path.Base $target.path -}}
       {{- $intro := "" -}}
       {{- with findRESubmatch `(?m)^(.+?) \d+ entries\.` $content 1 -}}{{- $intro = index (index . 0) 1 -}}{{- end -}}

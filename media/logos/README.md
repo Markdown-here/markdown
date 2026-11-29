@@ -1,0 +1,137 @@
+---
+type: Readme
+---
+
+# Tool logos
+
+Each tool's own icon, shown on its card in the [Tools](../../references/tools.md) list. The file name is the tool's slug.
+
+- **Where they come from:** only the icon the tool's own website declares (its `apple-touch-icon` or `icon` link). Nothing from search results or logo sites.
+- **None for:** tools hosted on GitHub or app stores, sites with no usable icon, and sites whose icon is the maker's, not the tool's. Those cards show no logo.
+- **Size:** PNGs are scaled to 128 x 128. SVGs are kept as the site serves them.
+- **Trademarks:** the logos belong to their owners. We use them only to identify each tool. If an owner asks, remove the file.
+
+To add one, save it here as `<slug>.svg`, `<slug>.png`, or `<slug>.jpg` and note the source below.
+
+## Sources
+
+| Slug | Source |
+|---|---|
+| abyss | <https://abyss.md/apple-touch-icon.png> |
+| annexedit | <https://annexedit.com/assets/images/products/annexedit-appicon-basic.png?v=1792064512> |
+| anyslate | <https://AnySlate.io/apple-touch-icon.png> |
+| autype | <https://autype.com/apple-touch-icon.png> |
+| bear | <https://bear.app/images/website-icons/apple-touch-icon.png> |
+| binderus | <https://www.binderus.com/apple-touch-icon.png> |
+| bokuchi | <https://bokuchi.com/favicon.svg> |
+| caliu | <https://caliuapp.com/apple-icon.png?apple-icon.557b9dd5.png> |
+| cirrus | <https://trycirrus.app/apple-icon.png?apple-icon.0pxfvy52dme03.png> |
+| clearly | <https://clearly.md/apple-touch-icon.png> |
+| cogito | <https://cogito.md/apple-icon-light.png> |
+| composer-md | <https://usecomposer.md/favicon.svg> |
+| csv-to-markdown | <https://csvtomarkdown.com/apple-touch-icon.png> |
+| cyberwriter | <https://cyberwriter.app/images/icon.png> |
+| dackel | <https://dackelapp.com/assets/dackel-apple-touch-icon-c06fd930.png> |
+| deckless | <https://deckless.app/apple-touch-icon.png> |
+| dillinger | <https://dillinger.io/apple-touch-icon.png> |
+| dinkus | <https://dinkus.textualize.io/assets/img/apple-touch-icon.png> |
+| divan | <https://divan.lumaform.xyz/apple-touch-icon.png> |
+| docusaurus | <https://docusaurus.io/img/docusaurus.png> |
+| dodeca | <https://dodeca.bearcove.eu/favicon.634o024e1e41.svg> |
+| downright | <https://downright.cc/apple-touch-icon.png> |
+| editxr | <https://editxr.org/editxr.png> |
+| edmund | <https://edmund.md/apple-touch-icon.png> |
+| fountain | <https://fountain.io/wp-content/uploads/2023/05/fountain-sign-164.png> |
+| futo-notes | <https://notes.futo.tech/screenshots/icon.svg> |
+| gitbook | <https://framerusercontent.com/images/RixubGcwFjRRIx4k36fKy7kV8Y.png> |
+| header | <https://headernotes.com/assets/header-mark.png> |
+| hermesmarkdown | <https://hermesmarkdown.com/apple-icon.png?apple-icon.0j3urgrjkk0jg.png> |
+| hexo | <https://hexo.io/icon/apple-touch-icon-152x152.png> |
+| hotdog-cms | <https://hotdogcms.org/favicon.svg> |
+| hypermarkdown | <https://hypermarkdown.org/wiki/assets/favicon.svg> |
+| ia-writer | <https://static.ia.net/favicon-192.png> |
+| kept | <https://kept.work/static/logo.png> |
+| kolada | <https://kolada.app/logo.svg> |
+| kova | <https://kova.md/assets/apple-touch-icon.png> |
+| localeditor | <https://localeditor.app/assets/localeditor-icon-256.png> |
+| logseq | <https://asset.logseq.com/static/img/logo.png> |
+| lumen | <https://lumentodo.com/assets/app-icon.png> |
+| lumina | <https://www.luminaeditor.com/apple-icon.png> |
+| lydie | <https://lydie.co/apple-touch-icon.png> |
+| macdown | <https://macdown.app/assets/images/logo-160.png> |
+| macmd-viewer | <https://macmdviewer.com/apple-icon.png?apple-icon.1k_o43dvpxi3y.png> |
+| margin | <https://gomargin.app/icon.png> |
+| marka | <https://marka.webcms.lu/icon.png> |
+| marka-md | <https://markamd.vercel.app/mascot/logo.png> |
+| markdown-monster | <https://markdownmonster.west-wind.com/favicon-192x192.png> |
+| markdownmate | <https://markdownmate.homielab.com/assets/app-icon.png?v=2> |
+| markjason | <https://markjason.sh/favicon.svg> |
+| markpad | <https://markpad.sftwr.dev/icon.png> |
+| markup-editor | <https://storage.ghost.io/c/2f/c4/2fc40fad-901f-42f0-af44-0b89a10cdbe0/content/images/size/w256h256/2026/10/favicon-padded-512.png> |
+| marp | <https://marp.app/apple-touch-icon-180x180.png> |
+| memos | <https://usememos.com/brand/apple-touch-icon.png?v=celadon> |
+| milkdown | <https://milkdown.dev/apple-touch-icon.png> |
+| mote | <https://www.getmote.md/icon.png> |
+| mweb | <https://www.mweb.im/asset/icon_192.png> |
+| nimbalyst | <https://nimbalyst.com/apple-touch-icon.png> |
+| nodes | <https://nodes-web.com/favicon.svg> |
+| nota | <https://nota.md/assets/icon-safari.png> |
+| notanic | <https://notanic.com/logoOnWhite.svg> |
+| notchpad | <https://notchpad.cashewcrate.com/favicon.svg> |
+| notebooks | <https://www.notebooksapp.com/wp-content/uploads/2026/02/cropped-Header-Logo-2026-light@2x-1-180x180.png> |
+| notelane | <https://notelane.app/assets/images/apple-touch-icon.png?v=0f4753f7> |
+| notepad-plus-plus | <https://notepad-plus-plus.org/apple-touch-icon.png> |
+| notepadmd | <https://notepadmd.com/images/NotepadMDIconSmall.p939xj2ajt.png> |
+| notesme | <https://notesme.cloud/logo.svg> |
+| nvultra | <https://nvultra.com/favicon/apple-icon-180x180.png?ckcachebust=327F396DADDF7E5951B1F9033DD237DC> |
+| obsidian | <https://obsidian.md/apple-touch-icon.png> |
+| octarine | <https://octarine.app/img/meta/apple-touch-icon.png> |
+| openknowledge | <https://openknowledge.ai/marketing-assets/ok-logo.png> |
+| openmarkdown | <https://openmarkdown.dev/assets/apple-touch-icon.png> |
+| otterwiki | <https://otterwiki.com/static/img/otterhead-up-180.png> |
+| outl | <https://outl.app/apple-touch-icon.png> |
+| pandoc | <https://pandoc.org/pandoc-icon.svg?v=20261007184000> |
+| paper | <https://paper.pro/favicon-1024.png> |
+| pellet | <https://getpellet.app/favicon.svg> |
+| poe | <https://poemd.dev/apple-touch-icon.png> |
+| qownnotes | <https://www.qownnotes.org/favicon.png> |
+| quarkdown | <https://quarkdown.com/apple-touch-icon.png> |
+| read-the-docs | <https://about.readthedocs.com/theme/img/apple-touch-icon.png> |
+| readdown | <https://heya.studio/readdown/icon.png> |
+| rendermd | <https://www.rendermd.link/icon.png?icon.2qujp74ymy0r1.png> |
+| reveal-js | <https://revealjs.com/images/favicon.svg> |
+| sarala | <https://sarala.solancer.com/assets/icon-180.png> |
+| scrivener | <https://www.literatureandlatte.com/wp-content/uploads/2023/05/favicon.svg> |
+| sidenotes | <https://www.apptorium.com/public/products/sidenotes/icon-700.png> |
+| silverbullet | <https://silverbullet.md/apple-touch-icon.png> |
+| skein | <https://www.skeinnotes.app/apple-touch-icon.png> |
+| slidev | <https://sli.dev/favicon.png> |
+| smolpad | <https://www.smolpad.com/assets/apple-touch-icon.png> |
+| solomd | <https://solomd.app/favicon.svg?v=4.11.4> |
+| soot | <https://sootsync.com/apple-touch-icon.png> |
+| sublime-text | <https://www.sublimetext.com/images/icon.png> |
+| supernotes | <https://supernotes.app/icons/icon-512x512.png?v=550124671f228f529f9a4ac5da88675b> |
+| tablacognita | <https://www.tablacognita.com/favicon.svg> |
+| tangent-notes | <https://www.tangentnotes.com/favicon.svg> |
+| tape | <https://tape.a2n.dev/favicons/apple-touch-icon.png> |
+| telescopo | <https://www.telescopo.app/images/apple-touch-icon.png> |
+| textexpander | <https://textexpander.com/wp-content/themes/textexpander-web/images/icons/apple-touch-icon-180x180.png> |
+| tine | <https://tine.page/favicon.svg> |
+| tiptap | <https://cdn.prod.website-files.com/645a9acecda2e0594fac6126/657b06d9fe0642a8d7efeabc_tiptap_webclip.png> |
+| tolaria | <https://tolaria.md/apple-touch-icon.png> |
+| typemill | <https://typemill.net/media/custom/favicon-180x180.png> |
+| typen | <https://typen.ink/apple-icon.png> |
+| typora | <https://typora.io/img/favicon-128.png> |
+| typst | <https://typst.app/assets/apple-touch-icon.png> |
+| ulysses | <https://ulysses.app/assets/images/favicon/apple-touch-icon.png?v1> |
+| voiden | <https://voiden.md/icon-192.png> |
+| vs-code | <https://code.visualstudio.com/assets/apple-touch-icon.png> |
+| vuepress | <https://vuepress.vuejs.org/images/icons/apple-touch-icon.png> |
+| wander | <https://wander.md/apple-touch-icon.png> |
+| word-to-markdown | <https://word2md.com/apple-touch-icon.png> |
+| wrangle | <https://www.wrangleapp.dev/images/wrangle-logo-13.png> |
+| writeroom | <https://www.hogbaysoftware.com/apple-touch-icon.png> |
+| yay | <https://yay.myanmars.app/logo-1024x1024@1x.png> |
+| yiana-writer | <https://yiana.dev/icon_512x512.png> |
+| zennotes | <https://zennotes.org/apple-touch-icon.png?v=2> |
+| zettlr | <https://zettlr.com/themes/zettlr/assets/img/256x256.png> |

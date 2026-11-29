@@ -211,3 +211,46 @@ a[class~="hx:bg-primary-600"]:is(:hover, :focus-visible) { background-color: var
 .mdh-social { display: inline-block; width: 1.05em; height: 1.05em; margin-right: 0.3em; vertical-align: -0.15em; color: var(--mdh-green); }
 .mdh-profiles a { margin-right: 0.5em; }
 .mdh-profiles .mdh-social { width: 1.4em; height: 1.4em; margin-right: 0; }
+
+/* Reference entry header: tags under the title, then the link with its icon.
+   From _partials/custom/content-begin.html */
+.content .mdh-tags { display: flex; flex-wrap: wrap; gap: 0.35rem; margin: 0 0 0.75rem; }
+.content .mdh-link { margin: 0 0 1.25rem; overflow-wrap: anywhere; }
+.content .mdh-link .mdh-social { width: 1.2em; height: 1.2em; }
+
+/* Tools index: cards grouped by type, from site/content/_content.gotmpl */
+.mdh-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(15rem, 1fr));
+  gap: 0.75rem;
+  margin: 1rem 0 2rem;
+}
+.content a.mdh-card {
+  display: flex;
+  gap: 0.75rem;
+  align-items: flex-start;
+  padding: 0.9rem 1rem;
+  border: 1px solid var(--mdh-line);
+  border-radius: 0.75rem;
+  background: #00283a;
+  color: var(--mdh-ink);
+  text-decoration: none;
+}
+.content a.mdh-card:hover { border-color: var(--mdh-green); }
+.mdh-card-logo { flex: none; width: 2.5rem; height: 2.5rem; border-radius: 0.5rem; object-fit: contain; background: #fff; }
+.content .mdh-card img.mdh-card-logo { margin: 0; }
+.mdh-card-nologo { display: none; }
+.mdh-card-body { display: flex; flex-direction: column; gap: 0.3rem; min-width: 0; }
+.mdh-card-name { font-family: var(--mdh-display); font-size: 1.2rem; font-weight: 700; line-height: 1.2; color: #fff; }
+.mdh-card-desc { font-size: 0.9rem; line-height: 1.4; color: var(--mdh-muted); }
+.mdh-card-tags { display: flex; flex-wrap: wrap; gap: 0.25rem; }
+.mdh-card-tags .mdh-tag {
+  display: inline-block;
+  padding: 0 0.45rem;
+  border-radius: 999px;
+  font-size: 0.75rem;
+  line-height: 1.6;
+  color: var(--mdh-soft);
+  background: #08303f;
+  border: 1px solid var(--mdh-line);
+}

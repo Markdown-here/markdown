@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" role="img" aria-label="Pellet">
+  <!--
+    Pellet's favicon: the app icon, at tab size.
+
+    GENERATED from build/icon.svg by scripts/icons/build.cjs — edit that,
+    then run `npm run icons`. Editing this file by hand means the tab and
+    the Dock quietly stop matching, which is the one thing a favicon must
+    not do; test:iconsync fails if they diverge.
+
+    It carries its own opaque ground, so unlike the dot it replaced it needs
+    no prefers-color-scheme adaptation to hold on light and dark chrome.
+  -->
+  <rect width="1024" height="1024" rx="225" fill="#121212"/>
+  <path d="M249.4 1024V202H572.3Q638.8 202 683.5 226.9Q728.2 251.8 751.4 296.6Q774.6 341.4 774.6 403.1Q774.6 464.4 750.6 510Q726.6 555.7 680.5 580.8Q634.4 605.9 567.4 605.9H384.7V1024ZM384.7 495.9H550Q592.2 495.9 615.1 471.5Q638 447.1 638 403.5Q638 374 628 354Q618.1 334 598.8 323.2Q579.5 312.5 550 312.5H384.7Z" fill="#7fd4b6"/>
+  <circle cx="511" cy="404" r="72" fill="#ffffff"/>
+</svg>

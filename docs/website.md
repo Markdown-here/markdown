@@ -35,7 +35,8 @@ You never edit web pages and you never commit them. The workflow builds them fre
 | `/courses/markdown-101/exercise-before/`, `exercise-after/` | The exercise files, shown as text to copy |
 | `/courses/markdown-101/cheatsheet/` | [`cheatsheet.md`](../course/markdown-101/cheatsheet.md) |
 | `/courses/markdown-101-microsoft/…` | The same, from the Microsoft edition's deck, slides, cheat sheet, and Teams recap exercise |
-| `/tools/`, `/resources/`, `/people/`, `/organizations/` | A table built from [`references.json`](../references/references.json), with each entry's summary |
+| `/tools/` | Cards built from [`references.json`](../references/references.json), grouped by type (Apps, Services, Technologies): the tool's logo from [`media/logos/`](../media/logos/README.md) if there is one, its name, the first sentence of its summary, and its tags |
+| `/resources/`, `/people/`, `/organizations/` | A table built from [`references.json`](../references/references.json), with each entry's summary |
 | `/tools/pandoc/` and the other entries | Each entry file in `references/` |
 | `/resources/what-works-where/` | [`markdown-support.md`](../microsoft-atlassian/markdown-support.md), pinned to the top of the Resources list |
 | `/` | The home page in [`site/content/_index.md`](../site/content/_index.md) |
@@ -43,6 +44,8 @@ You never edit web pages and you never commit them. The workflow builds them fre
 **Not on the site:** the course plans (`course/markdown-101/README.md`, `editions/microsoft.md`), `extending.md`, `docs/`, `RELEASING.md`, `references/README.md`, `inbox.md`, `templates/`, and the rest of `microsoft-atlassian/`. Links to them from the site open them on GitHub.
 
 **Slides left out of the lessons:** slides marked `<!-- _class: lead -->` (title, closing) or `<!-- _class: break -->` (section dividers) are for live sessions. Speaker notes (`<!-- ... -->`) are left out too.
+
+**Reference entry pages:** tags sit under the title, then the entry's link with its icon (GitHub, LinkedIn and so on, or a globe), then a facts box with people, organizations, profiles, and work. The type (App, Book, and so on) is in the breadcrumb, like Tools > Apps > Haptic.
 
 **Reference entries left out:** entries with `state: draft`, `broken`, or `retired`. The list is `hideStates` in [`hugo.yaml`](../hugo.yaml).
 

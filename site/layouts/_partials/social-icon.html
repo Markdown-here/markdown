@@ -2,8 +2,12 @@
   A green icon for a link to a social profile or code host, or nothing.
   Takes a URL. The paths are the Material Design brand icons that MUI uses.
   Used by render-link.html and by the facts box in content-begin.html.
+  Or takes dict "url" URL "any" true: then any other site gets a globe icon
+  (MUI's Language icon), for a reference entry's own link.
 */ -}}
-{{- $u := urls.Parse . -}}
+{{- $url := . -}}{{- $any := false -}}
+{{- if reflect.IsMap . -}}{{- $url = .url -}}{{- $any = .any -}}{{- end -}}
+{{- $u := urls.Parse $url -}}
 {{- $host := strings.TrimPrefix "www." (lower $u.Host) -}}
 {{- if strings.HasSuffix $host ".linkedin.com" }}{{ $host = "linkedin.com" }}{{ end -}}
 {{- $icons := dict
@@ -15,6 +19,10 @@
   "youtube.com" (dict "name" "YouTube" "d" "M10 15l5.19-3L10 9v6m11.56-7.83c.13.47.22 1.1.28 1.9.07.8.1 1.49.1 2.09L22 12c0 2.19-.16 3.8-.44 4.83-.25.9-.83 1.48-1.73 1.73-.47.13-1.33.22-2.65.28-1.3.07-2.49.1-3.59.1L12 19c-4.19 0-6.8-.16-7.83-.44-.9-.25-1.48-.83-1.73-1.73-.13-.47-.22-1.1-.28-1.9-.07-.8-.1-1.49-.1-2.09L2 12c0-2.19.16-3.8.44-4.83.25-.9.83-1.48 1.73-1.73.47-.13 1.33-.22 2.65-.28 1.3-.07 2.49-.1 3.59-.1L12 5c4.19 0 6.8.16 7.83.44.9.25 1.48.83 1.73 1.73z")
   "facebook.com" (dict "name" "Facebook" "d" "M5 3h14a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2m13 2h-2.5A3.5 3.5 0 0 0 12 8.5V11h-2v3h2v7h3v-7h3v-3h-3V9a1 1 0 0 1 1-1h2V5z")
 -}}
-{{- with index $icons $host -}}
+{{- $icon := index $icons $host -}}
+{{- if and (not $icon) $any -}}
+  {{- $icon = dict "name" "Website" "d" "M11.99 2C6.47 2 2 6.48 2 12s4.47 10 9.99 10C17.52 22 22 17.52 22 12S17.52 2 11.99 2zm6.93 6h-2.95c-.32-1.25-.78-2.45-1.38-3.56 1.84.63 3.37 1.91 4.33 3.56zM12 4.04c.83 1.2 1.48 2.53 1.91 3.96h-3.82c.43-1.43 1.08-2.76 1.91-3.96zM4.26 14C4.1 13.36 4 12.69 4 12s.1-1.36.26-2h3.38c-.08.66-.14 1.32-.14 2s.06 1.34.14 2H4.26zm.82 2h2.95c.32 1.25.78 2.45 1.38 3.56-1.84-.63-3.37-1.9-4.33-3.56zm2.95-8H5.08c.96-1.66 2.49-2.93 4.33-3.56C8.81 5.55 8.35 6.75 8.03 8zM12 19.96c-.83-1.2-1.48-2.53-1.91-3.96h3.82c-.43 1.43-1.08 2.76-1.91 3.96zM14.34 14H9.66c-.09-.66-.16-1.32-.16-2s.07-1.35.16-2h4.68c.09.65.16 1.32.16 2s-.07 1.34-.16 2zm.25 5.56c.6-1.11 1.06-2.31 1.38-3.56h2.95c-.96 1.65-2.49 2.93-4.33 3.56zM16.36 14c.08-.66.14-1.32.14-2s-.06-1.34-.14-2h3.38c.16.64.26 1.31.26 2s-.1 1.36-.26 2h-3.38z" -}}
+{{- end -}}
+{{- with $icon -}}
 <svg class="mdh-social" viewBox="0 0 24 24" width="1em" height="1em" aria-label="{{ .name }}" role="img"><path fill="currentColor" d="{{ .d }}"/></svg>
 {{- end -}}
