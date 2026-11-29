@@ -7,6 +7,7 @@ aliases:
 slug: adam-pritchard
 url: https://adam-p.ca/
 github_id: adam-p
+linkedin_id: adampritchard
 state: active
 source: tools/markdown-here
 added: 2026-11-29
