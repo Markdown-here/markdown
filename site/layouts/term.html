@@ -1,5 +1,6 @@
 {{- /* One tag, like /tags/article/ (no "#": tags show as pills elsewhere): cards like the reference lists, so it looks like
-   the rest of the site. Replaces Hextra's blog-style term page. */ -}}
+   the rest of the site, and beside them "See also": the other tags on these entries, most shared first, with how many
+   entries share each. Replaces Hextra's blog-style term page. */ -}}
 {{ define "main" }}
   <div class="hx:mx-auto hx:flex hextra-max-page-width">
     {{ partial "sidebar.html" (dict "context" . "disableSidebar" true "displayPlaceholder" true) }}
@@ -10,12 +11,39 @@
         <div class="content">
           <h1>{{ .Title }}</h1>
           <p>{{ len .Pages }} {{ cond (eq (len .Pages) 1) "entry" "entries" }}.</p>
+          {{- /* Related tags: count how often each other tag appears on this tag's entries */ -}}
+          {{- $me := .Data.Term -}}
+          {{- $counts := dict -}}
+          {{- range .Pages -}}
+            {{- range .Params.tags -}}
+              {{- if and . (ne . $me) (ne . "tool") -}}
+                {{- $counts = merge $counts (dict . (add (index $counts . | default 0) 1)) -}}
+              {{- end -}}
+            {{- end -}}
+          {{- end -}}
+          {{- $related := slice -}}
+          {{- range $t, $n := $counts }}{{ $related = $related | append (dict "tag" $t "n" $n) }}{{ end -}}
+          <div class="mdh-tag-layout">
           <div class="mdh-cards">
             {{- range sort .Pages "Title" }}
             {{- $desc := .Params.description | default "" -}}
             {{- with findRESubmatch `^(.+?[.!?])(\s|$)` $desc 1 }}{{ $desc = index (index . 0) 1 }}{{ end -}}
             {{ partial "card.html" (dict "href" .RelPermalink "title" .Title "desc" $desc "tags" (.Params.tags | default slice) "logo" (partial "logo-path.html" (printf "%s/%s" .Section (.Params.slug | default "")))) | safeHTML }}
             {{- end }}
+          </div>
+          {{- with $related }}
+          <aside class="mdh-related">
+            <h2>See also</h2>
+            <ul>
+              {{- range first 15 (sort (sort . "tag") "n" "desc") }}
+              {{- $n := .n }}
+              {{- with site.GetPage (printf "/tags/%s" (urlize .tag)) }}
+              <li><a class="mdh-tag" href="{{ .RelPermalink }}">{{ .Title }}</a><span class="mdh-related-n">{{ $n }}</span></li>
+              {{- end }}
+              {{- end }}
+            </ul>
+          </aside>
+          {{- end }}
           </div>
         </div>
       </main>

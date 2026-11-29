@@ -277,3 +277,17 @@ a[class~="hx:bg-primary-600"]:is(:hover, :focus-visible) { background-color: var
   font-size: 0.95em;
 }
 .content .tip p { margin: 0; }
+
+/* Tag pages: cards on the left, "See also" (related tags with counts) on the
+   right. Below the cards on narrow screens. From layouts/term.html */
+.mdh-tag-layout { display: grid; grid-template-columns: 1fr; gap: 1.5rem; }
+@media (min-width: 1024px) {
+  .mdh-tag-layout { grid-template-columns: minmax(0, 1fr) 13rem; align-items: start; }
+  .mdh-related { position: sticky; top: calc(var(--hextra-navbar-height, 4rem) + 1rem); }
+}
+.mdh-tag-layout .mdh-cards { margin-top: 0; }
+.mdh-related { padding: 1rem 1.1rem; border: 1px solid var(--mdh-line); border-radius: 0.75rem; background: #00283a; }
+.content .mdh-related h2 { margin: 0 0 0.75rem; padding: 0; border: 0; font-size: 1.1rem; }
+.content .mdh-related ul { list-style: none; margin: 0; padding: 0; }
+.content .mdh-related li { display: flex; align-items: center; justify-content: space-between; gap: 0.5rem; margin: 0 0 0.4rem; }
+.mdh-related-n { font-size: 0.85rem; color: var(--mdh-muted); }
