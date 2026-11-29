@@ -9,7 +9,7 @@ class: cheatsheet
 
 # Markdown cheat sheet
 
-Plain text with a few symbols. Save as `.md`.
+Plain text with a few symbols.
 
 ## Where to write it
 
