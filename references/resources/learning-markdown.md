@@ -35,7 +35,7 @@ A MakeUseOf guide to Markdown for people who write for the web: the basic syntax
 - You can write Markdown in any plain-text editor, even Notepad, and preview or export it elsewhere.
 - [MultiMarkdown](../tools/multimarkdown.md), by [Fletcher Penney](../people/fletcher-penney.md), adds tables, footnotes, and more.
 - Hard line break: end a line with two or more spaces.
-- Text expanders and macro tools (TextExpander, Keyboard Maestro) can type Markdown syntax for you.
+- Text expanders and macro tools ([TextExpander](../tools/textexpander.md), [Keyboard Maestro](../tools/keyboard-maestro.md)) can type Markdown syntax for you.
 - Pick an editor with live preview when you're learning.
 
 ## Quotes

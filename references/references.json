@@ -1704,6 +1704,27 @@
   },
   {
     "type": "App",
+    "slug": "keyboard-maestro",
+    "title": "Keyboard Maestro",
+    "aliases": [],
+    "url": "https://www.keyboardmaestro.com/",
+    "organizations": [],
+    "people": [],
+    "integrations": [],
+    "state": "active",
+    "source": "resources/learning-markdown",
+    "added": "2026-11-29",
+    "updated": "",
+    "tags": [
+      "tool",
+      "macos",
+      "paid"
+    ],
+    "id": "tools/keyboard-maestro",
+    "path": "references/tools/keyboard-maestro.md"
+  },
+  {
+    "type": "App",
     "slug": "landslide",
     "title": "Landslide",
     "aliases": [],
@@ -2352,6 +2373,29 @@
     ],
     "id": "tools/sublime-text",
     "path": "references/tools/sublime-text.md"
+  },
+  {
+    "type": "App",
+    "slug": "textexpander",
+    "title": "TextExpander",
+    "aliases": [],
+    "url": "https://textexpander.com/",
+    "organizations": [],
+    "people": [],
+    "integrations": [],
+    "state": "active",
+    "source": "resources/learning-markdown",
+    "added": "2026-11-29",
+    "updated": "",
+    "tags": [
+      "tool",
+      "windows",
+      "macos",
+      "ios",
+      "freemium"
+    ],
+    "id": "tools/textexpander",
+    "path": "references/tools/textexpander.md"
   },
   {
     "type": "App",
