@@ -28,4 +28,4 @@ A video on converting Markdown to HTML in a Power Automate flow.
 
 ## Notes
 
-- Relevant to publishing Markdown into Microsoft 365.
+- Relevant to publishing Markdown into [Microsoft](../organizations/microsoft.md) 365.

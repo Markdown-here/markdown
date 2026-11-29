@@ -26,7 +26,7 @@ A short explainer from the Vivaldi browser team, written for Markdown support in
 ## Key takeaways
 
 - Markdown keeps you in a writing flow: no reaching for the mouse to click formatting buttons.
-- Big companies got together to create a spec, CommonMark.
+- Big companies got together to create a spec, [CommonMark](../organizations/commonmark.md).
 
 ## Quotes
 

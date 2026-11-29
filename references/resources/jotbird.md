@@ -21,7 +21,7 @@ tags:
 
 ## Summary
 
-Paste Markdown, click Publish, and get a shareable web page. No account needed. Renders code, tables, footnotes, math, and Mermaid diagrams. Pages are unlisted by default. Pro ($29 a year) adds permanent links, custom URLs, themes, and passwords.
+Paste Markdown, click Publish, and get a shareable web page. No account needed. Renders code, tables, footnotes, math, and [Mermaid](../tools/mermaid.md) diagrams. Pages are unlisted by default. Pro ($29 a year) adds permanent links, custom URLs, themes, and passwords.
 
 ## References
 

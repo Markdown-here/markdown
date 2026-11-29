@@ -25,7 +25,7 @@ A release note for Markdown 1.0b4, and the first pointer to going the other way:
 
 ## Key takeaways
 
-- html2text turns HTML into readable plain text that happens to be valid Markdown.
+- [html2text](../tools/html2text.md) turns HTML into readable plain text that happens to be valid Markdown.
 - Round-tripping Markdown → HTML → Markdown can't give back exactly the same document, but it comes close.
 - Markdown and html2text were usable from the Mac OS X Services menu via HumaneText.
 

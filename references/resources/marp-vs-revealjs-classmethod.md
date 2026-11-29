@@ -21,7 +21,7 @@ tags:
 
 ## Summary
 
-DevelopersIO (Classmethod) builds the same deck in [Marp](../tools/marp.md) and in [reveal.js](../tools/reveal-js.md) and compares them. Marp's source stays readable on GitHub or in VS Code, and PDF export is built in. reveal.js's HTML source needs a browser to make sense of, and PDF export needs extra tools.
+DevelopersIO (Classmethod) builds the same deck in [Marp](../tools/marp.md) and in [reveal.js](../tools/reveal-js.md) and compares them. Marp's source stays readable on [GitHub](../organizations/github.md) or in VS Code, and PDF export is built in. [reveal.js](../tools/reveal-js.md)'s HTML source needs a browser to make sense of, and PDF export needs extra tools.
 
 ## Quotes
 

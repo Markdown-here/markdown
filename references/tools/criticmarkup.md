@@ -1,0 +1,39 @@
+---
+type: Technology
+slug: criticmarkup
+title: CriticMarkup
+aliases:
+  - 
+url: https://github.com/CriticMarkup/CriticMarkup-toolkit
+organizations:
+  - 
+people:
+  - 
+integrations:
+  - 
+state: active
+source: https://md-handbook.com/
+added: 2026-11-29
+updated: 
+tags:
+  - tool
+  - open-source
+---
+
+# CriticMarkup
+
+## Summary
+
+Plain text marks for editing and review: additions, deletions, substitutions, comments, and highlights, written right in the Markdown.
+
+## Quotes
+
+> 
+
+## References
+
+1. <https://github.com/CriticMarkup/CriticMarkup-toolkit>
+
+## Notes
+
+-

@@ -33,8 +33,8 @@ The book version of the [Markdown Guide](markdown-guide.md) website: what Markdo
 - The process: write a `.md` file, open it in a Markdown app, convert to HTML, view it or export to another format.
 - Almost every app implements a slightly different version of Markdown. These are called flavors.
 - For compatibility: use asterisks, not underscores, for emphasis inside a word; put blank lines around blockquotes; put pipes at both ends of table rows.
-- Trailing-space line breaks are hard to see; a backslash works in CommonMark but not everywhere.
-- Docs tooling built on Markdown: Read the Docs, MkDocs, Docusaurus, VuePress, Jekyll (free hosting on GitHub Pages).
+- Trailing-space line breaks are hard to see; a backslash works in [CommonMark](../organizations/commonmark.md) but not everywhere.
+- Docs tooling built on Markdown: [Read the Docs](../tools/read-the-docs.md), [MkDocs](../tools/mkdocs.md), [Docusaurus](../tools/docusaurus.md), [VuePress](../tools/vuepress.md), [Jekyll](../tools/jekyll.md) (free hosting on [GitHub Pages](../tools/github-pages.md)).
 - Extended syntax: tables, fenced code blocks, footnotes, heading IDs, definition lists, strikethrough, task lists, emoji.
 
 ## Quotes

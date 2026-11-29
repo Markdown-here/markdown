@@ -27,4 +27,4 @@ The Markdown subreddit: questions, new tools, and occasional answers from the pe
 
 ## Notes
 
-- MultiMarkdown's author answers questions there, for example on why Markdown has no built-in math.
+- [MultiMarkdown](../tools/multimarkdown.md)'s author answers questions there, for example on why Markdown has no built-in math.

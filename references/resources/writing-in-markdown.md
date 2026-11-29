@@ -44,5 +44,5 @@ A short, opinionated guide for writers. Best known for its suggested style rules
 
 ## References
 
-1. [Writing in Markdown](https://mattgemmell.com/books/writing-in-markdown/), the book's page on Matt Gemmell's site
+1. [Writing in Markdown](https://mattgemmell.com/books/writing-in-markdown/), the book's page on [Matt Gemmell](../people/matt-gemmell.md)'s site
 2. [Writing in Markdown on Goodreads](https://www.goodreads.com/book/show/29811282-writing-in-markdown)

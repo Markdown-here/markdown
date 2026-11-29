@@ -29,9 +29,9 @@ A short book for developers covering flavors, parsers, syntax, and tools. Thin o
 
 ## Key takeaways
 
-- Flavors: CommonMark, and GitHub Flavored Markdown (also used by GitLab and iA Writer).
-- A parser converts Markdown to HTML: markdown-it in the browser, Pandoc on the server.
-- Babelmark compares how many parsers render the same input. Babelmark 2 is unmaintained; use Babelmark 3.
+- Flavors: [CommonMark](../organizations/commonmark.md), and [GitHub](../organizations/github.md) Flavored Markdown (also used by GitLab and [iA Writer](../tools/ia-writer.md)).
+- A parser converts Markdown to HTML: [markdown-it](../tools/markdown-it.md) in the browser, [Pandoc](../tools/pandoc.md) on the server.
+- Babelmark compares how many parsers render the same input. Babelmark 2 is unmaintained; use [Babelmark 3](../tools/babelmark.md).
 - Align table columns with colons in the divider row: `:---` left, `---:` right, `:---:` centered.
 - Also covers reference links, footnotes, and definition lists.
 

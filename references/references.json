@@ -1235,6 +1235,30 @@
   },
   {
     "type": "App",
+    "slug": "atom",
+    "title": "Atom",
+    "aliases": [],
+    "url": "https://github.com/atom/atom",
+    "organizations": [],
+    "people": [],
+    "integrations": [],
+    "state": "stale",
+    "source": "https://md-handbook.com/",
+    "added": "2026-11-29",
+    "updated": "",
+    "tags": [
+      "tool",
+      "editor",
+      "windows",
+      "macos",
+      "linux",
+      "open-source"
+    ],
+    "id": "tools/atom",
+    "path": "references/tools/atom.md"
+  },
+  {
+    "type": "App",
     "slug": "babelmark",
     "title": "Babelmark 3",
     "aliases": [],
@@ -1253,6 +1277,30 @@
     ],
     "id": "tools/babelmark",
     "path": "references/tools/babelmark.md"
+  },
+  {
+    "type": "App",
+    "slug": "caret",
+    "title": "Caret",
+    "aliases": [],
+    "url": "https://caret.io/",
+    "organizations": [],
+    "people": [],
+    "integrations": [],
+    "state": "active",
+    "source": "https://md-handbook.com/",
+    "added": "2026-11-29",
+    "updated": "",
+    "tags": [
+      "tool",
+      "editor",
+      "windows",
+      "macos",
+      "linux",
+      "paid"
+    ],
+    "id": "tools/caret",
+    "path": "references/tools/caret.md"
   },
   {
     "type": "Technology",
@@ -1300,6 +1348,26 @@
     "path": "references/tools/codemirror.md"
   },
   {
+    "type": "Technology",
+    "slug": "criticmarkup",
+    "title": "CriticMarkup",
+    "aliases": [],
+    "url": "https://github.com/CriticMarkup/CriticMarkup-toolkit",
+    "organizations": [],
+    "people": [],
+    "integrations": [],
+    "state": "active",
+    "source": "https://md-handbook.com/",
+    "added": "2026-11-29",
+    "updated": "",
+    "tags": [
+      "tool",
+      "open-source"
+    ],
+    "id": "tools/criticmarkup",
+    "path": "references/tools/criticmarkup.md"
+  },
+  {
     "type": "App",
     "slug": "dillinger",
     "title": "Dillinger",
@@ -1320,6 +1388,28 @@
     ],
     "id": "tools/dillinger",
     "path": "references/tools/dillinger.md"
+  },
+  {
+    "type": "App",
+    "slug": "docusaurus",
+    "title": "Docusaurus",
+    "aliases": [],
+    "url": "https://docusaurus.io/",
+    "organizations": [],
+    "people": [],
+    "integrations": [],
+    "state": "active",
+    "source": "https://md-handbook.com/",
+    "added": "2026-11-29",
+    "updated": "",
+    "tags": [
+      "tool",
+      "static-site",
+      "cli",
+      "open-source"
+    ],
+    "id": "tools/docusaurus",
+    "path": "references/tools/docusaurus.md"
   },
   {
     "type": "Technology",
@@ -1345,6 +1435,26 @@
     "path": "references/tools/easymark.md"
   },
   {
+    "type": "Technology",
+    "slug": "fountain",
+    "title": "Fountain",
+    "aliases": [],
+    "url": "https://fountain.io/",
+    "organizations": [],
+    "people": [],
+    "integrations": [],
+    "state": "active",
+    "source": "https://md-handbook.com/",
+    "added": "2026-11-29",
+    "updated": "",
+    "tags": [
+      "tool",
+      "open-source"
+    ],
+    "id": "tools/fountain",
+    "path": "references/tools/fountain.md"
+  },
+  {
     "type": "App",
     "slug": "ghostwriter",
     "title": "ghostwriter",
@@ -1366,6 +1476,28 @@
     ],
     "id": "tools/ghostwriter",
     "path": "references/tools/ghostwriter.md"
+  },
+  {
+    "type": "Service",
+    "slug": "github-pages",
+    "title": "GitHub Pages",
+    "aliases": [],
+    "url": "https://pages.github.com/",
+    "organizations": [],
+    "people": [],
+    "integrations": [],
+    "state": "active",
+    "source": "https://md-handbook.com/",
+    "added": "2026-11-29",
+    "updated": "",
+    "tags": [
+      "tool",
+      "static-site",
+      "web",
+      "free"
+    ],
+    "id": "tools/github-pages",
+    "path": "references/tools/github-pages.md"
   },
   {
     "type": "Technology",
@@ -1415,6 +1547,28 @@
     ],
     "id": "tools/ia-writer",
     "path": "references/tools/ia-writer.md"
+  },
+  {
+    "type": "App",
+    "slug": "jekyll",
+    "title": "Jekyll",
+    "aliases": [],
+    "url": "https://jekyllrb.com/",
+    "organizations": [],
+    "people": [],
+    "integrations": [],
+    "state": "active",
+    "source": "https://md-handbook.com/",
+    "added": "2026-11-29",
+    "updated": "",
+    "tags": [
+      "tool",
+      "static-site",
+      "cli",
+      "open-source"
+    ],
+    "id": "tools/jekyll",
+    "path": "references/tools/jekyll.md"
   },
   {
     "type": "App",
@@ -1753,6 +1907,28 @@
     "path": "references/tools/mixplorer.md"
   },
   {
+    "type": "App",
+    "slug": "mkdocs",
+    "title": "MkDocs",
+    "aliases": [],
+    "url": "https://www.mkdocs.org/",
+    "organizations": [],
+    "people": [],
+    "integrations": [],
+    "state": "active",
+    "source": "https://md-handbook.com/",
+    "added": "2026-11-29",
+    "updated": "",
+    "tags": [
+      "tool",
+      "static-site",
+      "cli",
+      "open-source"
+    ],
+    "id": "tools/mkdocs",
+    "path": "references/tools/mkdocs.md"
+  },
+  {
     "type": "Technology",
     "slug": "multimarkdown",
     "title": "MultiMarkdown",
@@ -1911,6 +2087,28 @@
     "path": "references/tools/quarto.md"
   },
   {
+    "type": "Service",
+    "slug": "read-the-docs",
+    "title": "Read the Docs",
+    "aliases": [],
+    "url": "https://about.readthedocs.com/",
+    "organizations": [],
+    "people": [],
+    "integrations": [],
+    "state": "active",
+    "source": "https://md-handbook.com/",
+    "added": "2026-11-29",
+    "updated": "",
+    "tags": [
+      "tool",
+      "static-site",
+      "web",
+      "freemium"
+    ],
+    "id": "tools/read-the-docs",
+    "path": "references/tools/read-the-docs.md"
+  },
+  {
     "type": "Technology",
     "slug": "remark",
     "title": "remark (slideshow)",
@@ -2006,6 +2204,30 @@
   },
   {
     "type": "App",
+    "slug": "sublime-text",
+    "title": "Sublime Text",
+    "aliases": [],
+    "url": "https://www.sublimetext.com/",
+    "organizations": [],
+    "people": [],
+    "integrations": [],
+    "state": "active",
+    "source": "https://md-handbook.com/",
+    "added": "2026-11-29",
+    "updated": "",
+    "tags": [
+      "tool",
+      "editor",
+      "windows",
+      "macos",
+      "linux",
+      "paid"
+    ],
+    "id": "tools/sublime-text",
+    "path": "references/tools/sublime-text.md"
+  },
+  {
+    "type": "App",
     "slug": "typora",
     "title": "Typora",
     "aliases": [],
@@ -2054,6 +2276,28 @@
     ],
     "id": "tools/vs-code",
     "path": "references/tools/vs-code.md"
+  },
+  {
+    "type": "App",
+    "slug": "vuepress",
+    "title": "VuePress",
+    "aliases": [],
+    "url": "https://vuepress.vuejs.org/",
+    "organizations": [],
+    "people": [],
+    "integrations": [],
+    "state": "active",
+    "source": "https://md-handbook.com/",
+    "added": "2026-11-29",
+    "updated": "",
+    "tags": [
+      "tool",
+      "static-site",
+      "cli",
+      "open-source"
+    ],
+    "id": "tools/vuepress",
+    "path": "references/tools/vuepress.md"
   },
   {
     "type": "App",
