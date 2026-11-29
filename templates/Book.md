@@ -25,17 +25,9 @@ tags:
 
 ## Summary
 
-## Key takeaways
-
-- 
-
 ## Quotes
 
 > 
-
-## Notes
-
-- 
 
 ## References
 
@@ -48,3 +40,7 @@ tags:
 ## Organizations
 
 - [Name](../organizations/slug.md) - publisher
+
+## Notes
+
+- 
