@@ -7,6 +7,7 @@ aliases:
 slug: abdullah-atta
 url: https://github.com/thecodrr
 github_id: thecodrr
+x_id: thecodrr
 state: active
 source: https://www.noteapps.ca/
 added: 2026-11-29
