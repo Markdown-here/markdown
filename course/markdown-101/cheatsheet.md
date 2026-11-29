@@ -27,7 +27,7 @@ Plain text with a few symbols. Save as `.md`.
 | Paragraph | A **blank line** between |
 | Bold | `**bold**` |
 | Italic | `*italic*` or `_italic_` |
-| Bullets | `- item` |
+| Bullets | `- item` or `* item` |
 | Numbers | `1. item` |
 | Link | `[text](url)` |
 | Image | `![alt text](pic.png)` |
