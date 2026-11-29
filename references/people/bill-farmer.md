@@ -1,0 +1,46 @@
+---
+type: Person
+first_name: Bill
+last_name: Farmer
+aliases:
+  -
+slug: bill-farmer
+url: https://billthefarmer.github.io/
+github_id: billthefarmer
+state: active
+source: https://www.noteapps.ca/
+added: 2026-11-29
+updated:
+organizations:
+  - 
+tags:
+  -
+---
+
+# Bill Farmer
+
+## Bio
+
+> Developer in the UK who makes free, open source Android apps, including [Diary](../tools/diary-bill-farmer.md) and [Notes](../tools/notes-bill-farmer.md). [1] [2]
+
+## References
+
+1. <https://github.com/billthefarmer>
+2. <https://billthefarmer.github.io/notes/>
+
+## Products
+
+- [Diary](../tools/diary-bill-farmer.md) - Markdown diary
+- [Notes](../tools/notes-bill-farmer.md) - Markdown notebook
+
+## Positions
+
+-
+
+## People
+
+-
+
+## Notes
+
+-

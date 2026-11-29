@@ -40,7 +40,10 @@ Free notes app that syncs across iOS, Android, Mac, Windows, Linux, and the web.
 ## References
 
 1. <https://simplenote.com/>
+2. [Simplenote review on NoteApps.ca](https://www.noteapps.ca/simplenote/)
 
 ## Notes
 
 - [Notational Velocity](notational-velocity.md) could sync with it.
+- Reviewed on [NoteApps.ca](noteapps.md). Read the [Simplenote review](https://www.noteapps.ca/simplenote/) for how its sync, note links, and revision history hold up.
+

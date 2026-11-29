@@ -6,7 +6,7 @@ aliases:
   - 
 url: https://ia.net/writer
 organizations:
-  - 
+  - information-architects
 people:
   - 
 integrations:
@@ -14,7 +14,7 @@ integrations:
 state: active
 source: "c:\notes"
 added: 2026-11-22
-updated: 
+updated: 2026-11-29
 tags:
   - tool
   - editor
@@ -38,7 +38,13 @@ Minimal writing app focused on distraction-free writing in Markdown.
 ## References
 
 1. <https://ia.net/writer>
+2. [iA Writer review on NoteApps.ca](https://www.noteapps.ca/iawriter/)
+
+## Organizations
+
+- [Information Architects](../organizations/information-architects.md) - maker
 
 ## Notes
 
--
+- Reviewed on [NoteApps.ca](noteapps.md). Read the [iA Writer review](https://www.noteapps.ca/iawriter/) for how the Android version does as a fast, clean Markdown editor.
+

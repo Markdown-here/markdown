@@ -58,6 +58,21 @@
   },
   {
     "type": "Organization",
+    "slug": "easy4u",
+    "title": "Easy4U",
+    "aliases": [],
+    "url": "https://play.google.com/store/apps/details?id=co.easy4u.writer",
+    "state": "active",
+    "source": "https://www.noteapps.ca/",
+    "added": "2026-11-29",
+    "updated": "",
+    "people": [],
+    "tags": [],
+    "id": "organizations/easy4u",
+    "path": "references/organizations/easy4u.md"
+  },
+  {
+    "type": "Organization",
     "slug": "github",
     "title": "GitHub",
     "aliases": [],
@@ -86,6 +101,21 @@
     "tags": [],
     "id": "organizations/gitlab",
     "path": "references/organizations/gitlab.md"
+  },
+  {
+    "type": "Organization",
+    "slug": "information-architects",
+    "title": "Information Architects",
+    "aliases": [],
+    "url": "https://ia.net/",
+    "state": "active",
+    "source": "https://www.noteapps.ca/",
+    "added": "2026-11-29",
+    "updated": "",
+    "people": [],
+    "tags": [],
+    "id": "organizations/information-architects",
+    "path": "references/organizations/information-architects.md"
   },
   {
     "type": "Organization",
@@ -143,6 +173,21 @@
   },
   {
     "type": "Organization",
+    "slug": "nextcloud",
+    "title": "Nextcloud",
+    "aliases": [],
+    "url": "https://nextcloud.com/",
+    "state": "active",
+    "source": "https://www.noteapps.ca/",
+    "added": "2026-11-29",
+    "updated": "",
+    "people": [],
+    "tags": [],
+    "id": "organizations/nextcloud",
+    "path": "references/organizations/nextcloud.md"
+  },
+  {
+    "type": "Organization",
     "slug": "red-sweater",
     "title": "Red Sweater",
     "aliases": [],
@@ -162,6 +207,24 @@
   },
   {
     "type": "Organization",
+    "slug": "streetwriters",
+    "title": "Streetwriters",
+    "aliases": [],
+    "url": "https://streetwriters.co/",
+    "state": "active",
+    "source": "https://www.noteapps.ca/",
+    "added": "2026-11-29",
+    "updated": "",
+    "people": [
+      "abdullah-atta",
+      "ammar-ahmed"
+    ],
+    "tags": [],
+    "id": "organizations/streetwriters",
+    "path": "references/organizations/streetwriters.md"
+  },
+  {
+    "type": "Organization",
     "slug": "stripe",
     "title": "Stripe",
     "aliases": [],
@@ -174,6 +237,21 @@
     "tags": [],
     "id": "organizations/stripe",
     "path": "references/organizations/stripe.md"
+  },
+  {
+    "type": "Organization",
+    "slug": "two-app-studio",
+    "title": "Two App Studio",
+    "aliases": [],
+    "url": "https://2appstudio.com/",
+    "state": "active",
+    "source": "https://www.noteapps.ca/",
+    "added": "2026-11-29",
+    "updated": "",
+    "people": [],
+    "tags": [],
+    "id": "organizations/two-app-studio",
+    "path": "references/organizations/two-app-studio.md"
   },
   {
     "type": "Organization",
@@ -226,6 +304,24 @@
   },
   {
     "type": "Person",
+    "first_name": "Abdullah",
+    "last_name": "Atta",
+    "aliases": [],
+    "slug": "abdullah-atta",
+    "url": "https://github.com/thecodrr",
+    "github_id": "thecodrr",
+    "state": "active",
+    "source": "https://www.noteapps.ca/",
+    "added": "2026-11-29",
+    "updated": "",
+    "organizations": [],
+    "tags": [],
+    "id": "people/abdullah-atta",
+    "title": "Abdullah Atta",
+    "path": "references/people/abdullah-atta.md"
+  },
+  {
+    "type": "Person",
     "first_name": "Abhishek",
     "last_name": "Prakash",
     "aliases": [],
@@ -264,6 +360,24 @@
   },
   {
     "type": "Person",
+    "first_name": "Ammar",
+    "last_name": "Ahmed",
+    "aliases": [],
+    "slug": "ammar-ahmed",
+    "url": "https://github.com/ammarahm-ed",
+    "github_id": "ammarahm-ed",
+    "state": "active",
+    "source": "https://www.noteapps.ca/",
+    "added": "2026-11-29",
+    "updated": "",
+    "organizations": [],
+    "tags": [],
+    "id": "people/ammar-ahmed",
+    "title": "Ammar Ahmed",
+    "path": "references/people/ammar-ahmed.md"
+  },
+  {
+    "type": "Person",
     "first_name": "Angela",
     "last_name": "Alcorn",
     "aliases": [],
@@ -296,6 +410,24 @@
     "id": "people/anil-dash",
     "title": "Anil Dash",
     "path": "references/people/anil-dash.md"
+  },
+  {
+    "type": "Person",
+    "first_name": "Arumugam",
+    "last_name": "Jeganathan",
+    "aliases": [],
+    "slug": "arumugam-jeganathan",
+    "url": "https://arumugam.net/",
+    "github_id": "jsixface",
+    "state": "active",
+    "source": "https://www.noteapps.ca/",
+    "added": "2026-11-29",
+    "updated": "",
+    "organizations": [],
+    "tags": [],
+    "id": "people/arumugam-jeganathan",
+    "title": "Arumugam Jeganathan",
+    "path": "references/people/arumugam-jeganathan.md"
   },
   {
     "type": "Person",
@@ -333,6 +465,24 @@
   },
   {
     "type": "Person",
+    "first_name": "Bill",
+    "last_name": "Farmer",
+    "aliases": [],
+    "slug": "bill-farmer",
+    "url": "https://billthefarmer.github.io/",
+    "github_id": "billthefarmer",
+    "state": "active",
+    "source": "https://www.noteapps.ca/",
+    "added": "2026-11-29",
+    "updated": "",
+    "organizations": [],
+    "tags": [],
+    "id": "people/bill-farmer",
+    "title": "Bill Farmer",
+    "path": "references/people/bill-farmer.md"
+  },
+  {
+    "type": "Person",
     "first_name": "Bob",
     "last_name": "German",
     "aliases": [],
@@ -349,6 +499,24 @@
     "id": "people/bob-german",
     "title": "Bob German",
     "path": "references/people/bob-german.md"
+  },
+  {
+    "type": "Person",
+    "first_name": "Braden",
+    "last_name": "Farmer",
+    "aliases": [],
+    "slug": "braden-farmer",
+    "url": "https://github.com/farmerbb",
+    "github_id": "farmerbb",
+    "state": "active",
+    "source": "https://www.noteapps.ca/",
+    "added": "2026-11-29",
+    "updated": "",
+    "organizations": [],
+    "tags": [],
+    "id": "people/braden-farmer",
+    "title": "Braden Farmer",
+    "path": "references/people/braden-farmer.md"
   },
   {
     "type": "Person",
@@ -514,6 +682,23 @@
   },
   {
     "type": "Person",
+    "first_name": "Erica",
+    "last_name": "Xu",
+    "aliases": [],
+    "slug": "erica-xu",
+    "url": "https://obsidian.md/about",
+    "state": "active",
+    "source": "https://www.noteapps.ca/",
+    "added": "2026-11-29",
+    "updated": "",
+    "organizations": [],
+    "tags": [],
+    "id": "people/erica-xu",
+    "title": "Erica Xu",
+    "path": "references/people/erica-xu.md"
+  },
+  {
+    "type": "Person",
     "first_name": "Fletcher",
     "last_name": "Penney",
     "aliases": [],
@@ -530,6 +715,24 @@
     "id": "people/fletcher-penney",
     "title": "Fletcher Penney",
     "path": "references/people/fletcher-penney.md"
+  },
+  {
+    "type": "Person",
+    "first_name": "Gregor",
+    "last_name": "Santner",
+    "aliases": [],
+    "slug": "gregor-santner",
+    "url": "https://gsantner.net/",
+    "github_id": "gsantner",
+    "state": "active",
+    "source": "https://www.noteapps.ca/",
+    "added": "2026-11-29",
+    "updated": "",
+    "organizations": [],
+    "tags": [],
+    "id": "people/gregor-santner",
+    "title": "Gregor Santner",
+    "path": "references/people/gregor-santner.md"
   },
   {
     "type": "Person",
@@ -697,6 +900,24 @@
   },
   {
     "type": "Person",
+    "first_name": "Laurent",
+    "last_name": "Cozic",
+    "aliases": [],
+    "slug": "laurent-cozic",
+    "url": "https://github.com/laurent22",
+    "github_id": "laurent22",
+    "state": "active",
+    "source": "https://www.noteapps.ca/",
+    "added": "2026-11-29",
+    "updated": "",
+    "organizations": [],
+    "tags": [],
+    "id": "people/laurent-cozic",
+    "title": "Laurent Cozic",
+    "path": "references/people/laurent-cozic.md"
+  },
+  {
+    "type": "Person",
     "first_name": "Marijn",
     "last_name": "Haverbeke",
     "aliases": [],
@@ -749,6 +970,24 @@
     "id": "people/martin-donath",
     "title": "Martin Donath",
     "path": "references/people/martin-donath.md"
+  },
+  {
+    "type": "Person",
+    "first_name": "Martin",
+    "last_name": "Stoeckli",
+    "aliases": [],
+    "slug": "martin-stoeckli",
+    "url": "https://www.martinstoeckli.ch/",
+    "github_id": "martinstoeckli",
+    "state": "active",
+    "source": "https://www.noteapps.ca/",
+    "added": "2026-11-29",
+    "updated": "",
+    "organizations": [],
+    "tags": [],
+    "id": "people/martin-stoeckli",
+    "title": "Martin Stoeckli",
+    "path": "references/people/martin-stoeckli.md"
   },
   {
     "type": "Person",
@@ -842,6 +1081,41 @@
   },
   {
     "type": "Person",
+    "first_name": "Shida",
+    "last_name": "Li",
+    "aliases": [],
+    "slug": "shida-li",
+    "url": "https://obsidian.md/about",
+    "state": "active",
+    "source": "https://www.noteapps.ca/",
+    "added": "2026-11-29",
+    "updated": "",
+    "organizations": [],
+    "tags": [],
+    "id": "people/shida-li",
+    "title": "Shida Li",
+    "path": "references/people/shida-li.md"
+  },
+  {
+    "type": "Person",
+    "first_name": "Shouheng",
+    "last_name": "Wang",
+    "aliases": [],
+    "slug": "shouheng-wang",
+    "url": "https://github.com/Shouheng88",
+    "github_id": "Shouheng88",
+    "state": "active",
+    "source": "https://www.noteapps.ca/",
+    "added": "2026-11-29",
+    "updated": "",
+    "organizations": [],
+    "tags": [],
+    "id": "people/shouheng-wang",
+    "title": "Shouheng Wang",
+    "path": "references/people/shouheng-wang.md"
+  },
+  {
+    "type": "Person",
     "first_name": "Simon",
     "last_name": "Carstensen",
     "aliases": [],
@@ -899,6 +1173,24 @@
   },
   {
     "type": "Person",
+    "first_name": "Takuya",
+    "last_name": "Matsuyama",
+    "aliases": [],
+    "slug": "takuya-matsuyama",
+    "url": "https://www.craftz.dog/",
+    "github_id": "craftzdog",
+    "state": "active",
+    "source": "https://www.noteapps.ca/",
+    "added": "2026-11-29",
+    "updated": "",
+    "organizations": [],
+    "tags": [],
+    "id": "people/takuya-matsuyama",
+    "title": "Takuya Matsuyama",
+    "path": "references/people/takuya-matsuyama.md"
+  },
+  {
+    "type": "Person",
     "first_name": "The PHM",
     "last_name": "",
     "aliases": [],
@@ -952,6 +1244,24 @@
   },
   {
     "type": "Person",
+    "first_name": "Vishesh",
+    "last_name": "Handa",
+    "aliases": [],
+    "slug": "vishesh-handa",
+    "url": "http://vhanda.in/",
+    "github_id": "vhanda",
+    "state": "active",
+    "source": "https://www.noteapps.ca/",
+    "added": "2026-11-29",
+    "updated": "",
+    "organizations": [],
+    "tags": [],
+    "id": "people/vishesh-handa",
+    "title": "Vishesh Handa",
+    "path": "references/people/vishesh-handa.md"
+  },
+  {
+    "type": "Person",
     "first_name": "William",
     "last_name": "Dyer",
     "aliases": [
@@ -968,6 +1278,24 @@
     "id": "people/william-dyer",
     "title": "William Dyer",
     "path": "references/people/william-dyer.md"
+  },
+  {
+    "type": "Person",
+    "first_name": "Xavier",
+    "last_name": "Tobin",
+    "aliases": [],
+    "slug": "xavier-tobin",
+    "url": "https://www.reveried.com/",
+    "github_id": "xaviertobin",
+    "state": "active",
+    "source": "https://www.noteapps.ca/",
+    "added": "2026-11-29",
+    "updated": "",
+    "organizations": [],
+    "tags": [],
+    "id": "people/xavier-tobin",
+    "title": "Xavier Tobin",
+    "path": "references/people/xavier-tobin.md"
   },
   {
     "type": "Person",
@@ -1520,6 +1848,28 @@
     "path": "references/resources/markdown-guide.md"
   },
   {
+    "type": "Post",
+    "slug": "markdown-in-onedrive-and-sharepoint",
+    "title": "What I Missed: Markdown in OneDrive and SharePoint",
+    "url": "https://www.noteapps.ca/what-i-missed-markdown-in-onedrive-and-sharepoint/",
+    "people": [
+      "stone"
+    ],
+    "organizations": [
+      "microsoft"
+    ],
+    "state": "active",
+    "source": "https://www.noteapps.ca/",
+    "added": "2026-11-29",
+    "updated": "",
+    "tags": [
+      "article",
+      "microsoft"
+    ],
+    "id": "resources/markdown-in-onedrive-and-sharepoint",
+    "path": "references/resources/markdown-in-onedrive-and-sharepoint.md"
+  },
+  {
     "type": "Article",
     "slug": "markdown-licensing",
     "title": "Markdown Licensing",
@@ -2020,6 +2370,27 @@
   },
   {
     "type": "App",
+    "slug": "amplenote",
+    "title": "Amplenote",
+    "aliases": [],
+    "url": "https://www.amplenote.com/",
+    "organizations": [],
+    "people": [],
+    "integrations": [],
+    "state": "active",
+    "source": "https://www.noteapps.ca/",
+    "added": "2026-11-29",
+    "updated": "",
+    "tags": [
+      "tool",
+      "notes",
+      "freemium"
+    ],
+    "id": "tools/amplenote",
+    "path": "references/tools/amplenote.md"
+  },
+  {
+    "type": "App",
     "slug": "annexedit",
     "title": "AnnexEdit",
     "aliases": [],
@@ -2397,6 +2768,30 @@
     ],
     "id": "tools/bokuchi",
     "path": "references/tools/bokuchi.md"
+  },
+  {
+    "type": "App",
+    "slug": "bundled-notes",
+    "title": "Bundled Notes",
+    "aliases": [],
+    "url": "https://bundlednotes.com/",
+    "organizations": [],
+    "people": [
+      "xavier-tobin"
+    ],
+    "integrations": [],
+    "state": "active",
+    "source": "https://www.noteapps.ca/",
+    "added": "2026-11-29",
+    "updated": "",
+    "tags": [
+      "tool",
+      "notes",
+      "android",
+      "web"
+    ],
+    "id": "tools/bundled-notes",
+    "path": "references/tools/bundled-notes.md"
   },
   {
     "type": "App",
@@ -2910,6 +3305,30 @@
   },
   {
     "type": "App",
+    "slug": "diary-bill-farmer",
+    "title": "Diary (Bill Farmer)",
+    "aliases": [],
+    "url": "https://billthefarmer.github.io/diary/",
+    "organizations": [],
+    "people": [
+      "bill-farmer"
+    ],
+    "integrations": [],
+    "state": "active",
+    "source": "https://www.noteapps.ca/",
+    "added": "2026-11-29",
+    "updated": "",
+    "tags": [
+      "tool",
+      "notes",
+      "android",
+      "open-source"
+    ],
+    "id": "tools/diary-bill-farmer",
+    "path": "references/tools/diary-bill-farmer.md"
+  },
+  {
+    "type": "App",
     "slug": "dillinger",
     "title": "Dillinger",
     "aliases": [],
@@ -3060,6 +3479,30 @@
     ],
     "id": "tools/downright",
     "path": "references/tools/downright.md"
+  },
+  {
+    "type": "App",
+    "slug": "drafting",
+    "title": "Drafting",
+    "aliases": [],
+    "url": "https://thedrafting.app/",
+    "organizations": [],
+    "people": [],
+    "integrations": [
+      "obsidian"
+    ],
+    "state": "active",
+    "source": "https://www.noteapps.ca/",
+    "added": "2026-11-29",
+    "updated": "",
+    "tags": [
+      "tool",
+      "notes",
+      "editor",
+      "android"
+    ],
+    "id": "tools/drafting",
+    "path": "references/tools/drafting.md"
   },
   {
     "type": "App",
@@ -3216,6 +3659,31 @@
   },
   {
     "type": "App",
+    "slug": "effie",
+    "title": "Effie",
+    "aliases": [],
+    "url": "https://www.effie.pro/",
+    "organizations": [],
+    "people": [],
+    "integrations": [],
+    "state": "active",
+    "source": "https://www.noteapps.ca/",
+    "added": "2026-11-29",
+    "updated": "",
+    "tags": [
+      "tool",
+      "editor",
+      "notes",
+      "macos",
+      "windows",
+      "ios",
+      "android"
+    ],
+    "id": "tools/effie",
+    "path": "references/tools/effie.md"
+  },
+  {
+    "type": "App",
     "slug": "ekphos",
     "title": "Ekphos",
     "aliases": [],
@@ -3235,6 +3703,29 @@
     ],
     "id": "tools/ekphos",
     "path": "references/tools/ekphos.md"
+  },
+  {
+    "type": "App",
+    "slug": "enwrite",
+    "title": "Enwrite",
+    "aliases": [
+      "Unreal Notepad"
+    ],
+    "url": "https://play.google.com/store/apps/details?id=com.chuck.unrealnotepad",
+    "organizations": [],
+    "people": [],
+    "integrations": [],
+    "state": "active",
+    "source": "https://www.noteapps.ca/",
+    "added": "2026-11-29",
+    "updated": "",
+    "tags": [
+      "tool",
+      "notes",
+      "android"
+    ],
+    "id": "tools/enwrite",
+    "path": "references/tools/enwrite.md"
   },
   {
     "type": "App",
@@ -3524,6 +4015,31 @@
     ],
     "id": "tools/github-pages",
     "path": "references/tools/github-pages.md"
+  },
+  {
+    "type": "App",
+    "slug": "gitjournal",
+    "title": "GitJournal",
+    "aliases": [],
+    "url": "https://gitjournal.io/",
+    "organizations": [],
+    "people": [
+      "vishesh-handa"
+    ],
+    "integrations": [],
+    "state": "active",
+    "source": "https://www.noteapps.ca/",
+    "added": "2026-11-29",
+    "updated": "",
+    "tags": [
+      "tool",
+      "notes",
+      "android",
+      "ios",
+      "open-source"
+    ],
+    "id": "tools/gitjournal",
+    "path": "references/tools/gitjournal.md"
   },
   {
     "type": "App",
@@ -3934,13 +4450,15 @@
     "title": "iA Writer",
     "aliases": [],
     "url": "https://ia.net/writer",
-    "organizations": [],
+    "organizations": [
+      "information-architects"
+    ],
     "people": [],
     "integrations": [],
     "state": "active",
     "source": "c:\notes",
     "added": "2026-11-22",
-    "updated": "",
+    "updated": "2026-11-29",
     "tags": [
       "tool",
       "editor",
@@ -3960,12 +4478,14 @@
     "aliases": [],
     "url": "https://www.inkdrop.app/",
     "organizations": [],
-    "people": [],
+    "people": [
+      "takuya-matsuyama"
+    ],
     "integrations": [],
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-10/",
     "added": "2026-11-29",
-    "updated": "",
+    "updated": "2026-11-29",
     "tags": [
       "tool",
       "notes",
@@ -4032,12 +4552,14 @@
     "aliases": [],
     "url": "https://joplinapp.org/",
     "organizations": [],
-    "people": [],
+    "people": [
+      "laurent-cozic"
+    ],
     "integrations": [],
     "state": "active",
     "source": "c:\notes",
     "added": "2026-11-22",
-    "updated": "",
+    "updated": "2026-11-29",
     "tags": [
       "tool",
       "notes",
@@ -4058,7 +4580,9 @@
     "title": "JotterPad",
     "aliases": [],
     "url": "https://jotterpad.app/",
-    "organizations": [],
+    "organizations": [
+      "two-app-studio"
+    ],
     "people": [],
     "integrations": [
       "fountain"
@@ -4236,6 +4760,29 @@
     "path": "references/tools/landslide.md"
   },
   {
+    "type": "App",
+    "slug": "leaf-note",
+    "title": "Leaf Note",
+    "aliases": [],
+    "url": "https://play.google.com/store/apps/details?id=me.shouheng.leafnote",
+    "organizations": [],
+    "people": [
+      "shouheng-wang"
+    ],
+    "integrations": [],
+    "state": "active",
+    "source": "https://www.noteapps.ca/",
+    "added": "2026-11-29",
+    "updated": "",
+    "tags": [
+      "tool",
+      "notes",
+      "android"
+    ],
+    "id": "tools/leaf-note",
+    "path": "references/tools/leaf-note.md"
+  },
+  {
     "type": "Service",
     "slug": "leanpub",
     "title": "Leanpub",
@@ -4337,7 +4884,7 @@
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-49/",
     "added": "2026-11-29",
-    "updated": "",
+    "updated": "2026-11-29",
     "tags": [
       "tool",
       "notes",
@@ -5235,12 +5782,38 @@
   },
   {
     "type": "App",
+    "slug": "marknote-android",
+    "title": "MarkNote (Android)",
+    "aliases": [],
+    "url": "https://github.com/Shouheng88/MarkNote",
+    "organizations": [],
+    "people": [
+      "shouheng-wang"
+    ],
+    "integrations": [],
+    "state": "active",
+    "source": "https://www.noteapps.ca/",
+    "added": "2026-11-29",
+    "updated": "",
+    "tags": [
+      "tool",
+      "notes",
+      "android",
+      "open-source"
+    ],
+    "id": "tools/marknote-android",
+    "path": "references/tools/marknote-android.md"
+  },
+  {
+    "type": "App",
     "slug": "markor",
     "title": "Markor",
     "aliases": [],
     "url": "https://github.com/gsantner/markor",
     "organizations": [],
-    "people": [],
+    "people": [
+      "gregor-santner"
+    ],
     "integrations": [],
     "state": "active",
     "source": "c:\notes",
@@ -6147,6 +6720,28 @@
   },
   {
     "type": "App",
+    "slug": "neutrinote",
+    "title": "neutriNote",
+    "aliases": [],
+    "url": "https://github.com/appml/neutrinote",
+    "organizations": [],
+    "people": [],
+    "integrations": [],
+    "state": "active",
+    "source": "https://www.noteapps.ca/",
+    "added": "2026-11-29",
+    "updated": "",
+    "tags": [
+      "tool",
+      "notes",
+      "android",
+      "open-source"
+    ],
+    "id": "tools/neutrinote",
+    "path": "references/tools/neutrinote.md"
+  },
+  {
+    "type": "App",
     "slug": "neverwrite",
     "title": "NeverWrite",
     "aliases": [],
@@ -6166,6 +6761,31 @@
     ],
     "id": "tools/neverwrite",
     "path": "references/tools/neverwrite.md"
+  },
+  {
+    "type": "App",
+    "slug": "nextcloud-notes",
+    "title": "Nextcloud Notes",
+    "aliases": [],
+    "url": "https://github.com/nextcloud/notes",
+    "organizations": [
+      "nextcloud"
+    ],
+    "people": [],
+    "integrations": [],
+    "state": "active",
+    "source": "https://www.noteapps.ca/",
+    "added": "2026-11-29",
+    "updated": "",
+    "tags": [
+      "tool",
+      "notes",
+      "web",
+      "android",
+      "open-source"
+    ],
+    "id": "tools/nextcloud-notes",
+    "path": "references/tools/nextcloud-notes.md"
   },
   {
     "type": "App",
@@ -6460,6 +7080,30 @@
   },
   {
     "type": "App",
+    "slug": "notepad-farmerbb",
+    "title": "Notepad (Braden Farmer)",
+    "aliases": [],
+    "url": "https://github.com/farmerbb/Notepad",
+    "organizations": [],
+    "people": [
+      "braden-farmer"
+    ],
+    "integrations": [],
+    "state": "active",
+    "source": "https://www.noteapps.ca/",
+    "added": "2026-11-29",
+    "updated": "",
+    "tags": [
+      "tool",
+      "notes",
+      "android",
+      "open-source"
+    ],
+    "id": "tools/notepad-farmerbb",
+    "path": "references/tools/notepad-farmerbb.md"
+  },
+  {
+    "type": "App",
     "slug": "notepad-plus-plus",
     "title": "Notepad++",
     "aliases": [],
@@ -6505,6 +7149,30 @@
   },
   {
     "type": "App",
+    "slug": "notes-bill-farmer",
+    "title": "Notes (Bill Farmer)",
+    "aliases": [],
+    "url": "https://billthefarmer.github.io/notes/",
+    "organizations": [],
+    "people": [
+      "bill-farmer"
+    ],
+    "integrations": [],
+    "state": "active",
+    "source": "https://www.noteapps.ca/",
+    "added": "2026-11-29",
+    "updated": "",
+    "tags": [
+      "tool",
+      "notes",
+      "android",
+      "open-source"
+    ],
+    "id": "tools/notes-bill-farmer",
+    "path": "references/tools/notes-bill-farmer.md"
+  },
+  {
+    "type": "App",
     "slug": "notes-widget-for-markdown",
     "title": "Notes Widget for Markdown",
     "aliases": [],
@@ -6523,6 +7191,30 @@
     ],
     "id": "tools/notes-widget-for-markdown",
     "path": "references/tools/notes-widget-for-markdown.md"
+  },
+  {
+    "type": "App",
+    "slug": "noteshub",
+    "title": "NotesHub",
+    "aliases": [],
+    "url": "https://www.noteshub.app/",
+    "organizations": [],
+    "people": [],
+    "integrations": [],
+    "state": "active",
+    "source": "https://www.noteapps.ca/",
+    "added": "2026-11-29",
+    "updated": "",
+    "tags": [
+      "tool",
+      "notes",
+      "editor",
+      "android",
+      "ios",
+      "windows"
+    ],
+    "id": "tools/noteshub",
+    "path": "references/tools/noteshub.md"
   },
   {
     "type": "App",
@@ -6552,13 +7244,18 @@
     "title": "Notesnook",
     "aliases": [],
     "url": "https://notesnook.com/",
-    "organizations": [],
-    "people": [],
+    "organizations": [
+      "streetwriters"
+    ],
+    "people": [
+      "abdullah-atta",
+      "ammar-ahmed"
+    ],
     "integrations": [],
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-33/",
     "added": "2026-11-29",
-    "updated": "",
+    "updated": "2026-11-29",
     "tags": [
       "tool",
       "notes",
@@ -6653,9 +7350,12 @@
     "state": "active",
     "source": "personal use",
     "added": "2026-11-22",
-    "updated": "",
+    "updated": "2026-11-29",
     "organizations": [],
-    "people": [],
+    "people": [
+      "shida-li",
+      "erica-xu"
+    ],
     "integrations": [],
     "tags": [
       "tool",
@@ -7119,6 +7819,30 @@
     "path": "references/tools/pure-blog.md"
   },
   {
+    "type": "App",
+    "slug": "pure-writer",
+    "title": "Pure Writer",
+    "aliases": [
+      "PureWriter"
+    ],
+    "url": "https://writer.drakeet.com/",
+    "organizations": [],
+    "people": [],
+    "integrations": [],
+    "state": "active",
+    "source": "https://www.noteapps.ca/",
+    "added": "2026-11-29",
+    "updated": "",
+    "tags": [
+      "tool",
+      "editor",
+      "android",
+      "ios"
+    ],
+    "id": "tools/pure-writer",
+    "path": "references/tools/pure-writer.md"
+  },
+  {
     "type": "Technology",
     "slug": "python-markdown",
     "title": "Python-Markdown",
@@ -7218,6 +7942,52 @@
     ],
     "id": "tools/quarto",
     "path": "references/tools/quarto.md"
+  },
+  {
+    "type": "App",
+    "slug": "quillnote",
+    "title": "Quillnote",
+    "aliases": [],
+    "url": "https://github.com/msoultanidis/quillnote",
+    "organizations": [],
+    "people": [],
+    "integrations": [],
+    "state": "stale",
+    "source": "https://www.noteapps.ca/",
+    "added": "2026-11-29",
+    "updated": "",
+    "tags": [
+      "tool",
+      "notes",
+      "android",
+      "open-source"
+    ],
+    "id": "tools/quillnote",
+    "path": "references/tools/quillnote.md"
+  },
+  {
+    "type": "App",
+    "slug": "quillpad",
+    "title": "Quillpad",
+    "aliases": [],
+    "url": "https://quillpad.github.io/",
+    "organizations": [],
+    "people": [
+      "arumugam-jeganathan"
+    ],
+    "integrations": [],
+    "state": "active",
+    "source": "https://www.noteapps.ca/",
+    "added": "2026-11-29",
+    "updated": "",
+    "tags": [
+      "tool",
+      "notes",
+      "android",
+      "open-source"
+    ],
+    "id": "tools/quillpad",
+    "path": "references/tools/quillpad.md"
   },
   {
     "type": "Service",
@@ -7423,6 +8193,30 @@
   },
   {
     "type": "App",
+    "slug": "ruslin",
+    "title": "Ruslin",
+    "aliases": [],
+    "url": "https://github.com/ruslin-note/ruslin-android",
+    "organizations": [],
+    "people": [],
+    "integrations": [
+      "joplin"
+    ],
+    "state": "stale",
+    "source": "https://www.noteapps.ca/",
+    "added": "2026-11-29",
+    "updated": "",
+    "tags": [
+      "tool",
+      "notes",
+      "android",
+      "open-source"
+    ],
+    "id": "tools/ruslin",
+    "path": "references/tools/ruslin.md"
+  },
+  {
+    "type": "App",
     "slug": "sarala",
     "title": "Sarala",
     "aliases": [],
@@ -7590,12 +8384,14 @@
     "aliases": [],
     "url": "https://www.martinstoeckli.ch/silentnotes/",
     "organizations": [],
-    "people": [],
+    "people": [
+      "martin-stoeckli"
+    ],
     "integrations": [],
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-9/",
     "added": "2026-11-29",
-    "updated": "",
+    "updated": "2026-11-29",
     "tags": [
       "tool",
       "notes",
@@ -7844,6 +8640,28 @@
   },
   {
     "type": "App",
+    "slug": "standard-notes",
+    "title": "Standard Notes",
+    "aliases": [],
+    "url": "https://standardnotes.com/",
+    "organizations": [],
+    "people": [],
+    "integrations": [],
+    "state": "active",
+    "source": "https://www.noteapps.ca/",
+    "added": "2026-11-29",
+    "updated": "",
+    "tags": [
+      "tool",
+      "notes",
+      "web",
+      "freemium"
+    ],
+    "id": "tools/standard-notes",
+    "path": "references/tools/standard-notes.md"
+  },
+  {
+    "type": "App",
     "slug": "subethaedit",
     "title": "SubEthaEdit",
     "aliases": [],
@@ -7901,7 +8719,7 @@
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-37/",
     "added": "2026-11-29",
-    "updated": "",
+    "updated": "2026-11-29",
     "tags": [
       "tool",
       "notes",
@@ -7996,6 +8814,33 @@
     ],
     "id": "tools/tables-generator",
     "path": "references/tools/tables-generator.md"
+  },
+  {
+    "type": "App",
+    "slug": "tagspaces",
+    "title": "TagSpaces",
+    "aliases": [],
+    "url": "https://www.tagspaces.org/",
+    "organizations": [],
+    "people": [],
+    "integrations": [],
+    "state": "active",
+    "source": "https://www.noteapps.ca/",
+    "added": "2026-11-29",
+    "updated": "",
+    "tags": [
+      "tool",
+      "notes",
+      "windows",
+      "macos",
+      "linux",
+      "ios",
+      "android",
+      "web",
+      "open-source"
+    ],
+    "id": "tools/tagspaces",
+    "path": "references/tools/tagspaces.md"
   },
   {
     "type": "App",
@@ -8355,6 +9200,27 @@
   },
   {
     "type": "App",
+    "slug": "upnote",
+    "title": "UpNote",
+    "aliases": [],
+    "url": "https://getupnote.com/",
+    "organizations": [],
+    "people": [],
+    "integrations": [],
+    "state": "active",
+    "source": "https://www.noteapps.ca/",
+    "added": "2026-11-29",
+    "updated": "",
+    "tags": [
+      "tool",
+      "notes",
+      "freemium"
+    ],
+    "id": "tools/upnote",
+    "path": "references/tools/upnote.md"
+  },
+  {
+    "type": "App",
     "slug": "voiden",
     "title": "Voiden",
     "aliases": [],
@@ -8536,6 +9402,31 @@
   },
   {
     "type": "App",
+    "slug": "writer-plus",
+    "title": "Writer Plus",
+    "aliases": [
+      "WriterPlus"
+    ],
+    "url": "https://play.google.com/store/apps/details?id=co.easy4u.writer",
+    "organizations": [
+      "easy4u"
+    ],
+    "people": [],
+    "integrations": [],
+    "state": "active",
+    "source": "https://www.noteapps.ca/",
+    "added": "2026-11-29",
+    "updated": "",
+    "tags": [
+      "tool",
+      "editor",
+      "android"
+    ],
+    "id": "tools/writer-plus",
+    "path": "references/tools/writer-plus.md"
+  },
+  {
+    "type": "App",
     "slug": "writeroom",
     "title": "WriteRoom",
     "aliases": [],
@@ -8691,6 +9582,28 @@
     ],
     "id": "tools/zensical",
     "path": "references/tools/zensical.md"
+  },
+  {
+    "type": "App",
+    "slug": "zettel-notes",
+    "title": "Zettel Notes",
+    "aliases": [],
+    "url": "https://www.zettelnotes.com/",
+    "organizations": [],
+    "people": [],
+    "integrations": [],
+    "state": "active",
+    "source": "https://www.noteapps.ca/",
+    "added": "2026-11-29",
+    "updated": "",
+    "tags": [
+      "tool",
+      "notes",
+      "editor",
+      "android"
+    ],
+    "id": "tools/zettel-notes",
+    "path": "references/tools/zettel-notes.md"
   },
   {
     "type": "App",

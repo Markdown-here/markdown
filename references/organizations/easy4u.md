@@ -1,0 +1,38 @@
+---
+type: Organization
+slug: easy4u
+title: Easy4U
+aliases:
+  -
+url: https://play.google.com/store/apps/details?id=co.easy4u.writer
+state: active
+source: https://www.noteapps.ca/
+added: 2026-11-29
+updated:
+people:
+  - 
+tags:
+  - 
+---
+
+# Easy4U
+
+## Summary
+
+Company that publishes [Writer Plus](../tools/writer-plus.md) on Google Play as Easy4U Ltd. [1]
+
+## References
+
+1. <https://play.google.com/store/apps/details?id=co.easy4u.writer>
+
+## Products
+
+- [Writer Plus](../tools/writer-plus.md) - Android Markdown writing app
+
+## People
+
+-
+
+## Notes
+
+-

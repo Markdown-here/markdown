@@ -8,7 +8,7 @@ url: https://github.com/gsantner/markor
 organizations:
   - 
 people:
-  - 
+  - gregor-santner
 integrations:
   - 
 state: active
@@ -36,7 +36,13 @@ Lightweight open source text editor for Android that handles Markdown, todo.txt,
 ## References
 
 1. <https://github.com/gsantner/markor>
+2. [Markor review on NoteApps.ca](https://www.noteapps.ca/markor/)
+
+## People
+
+- [Gregor Santner](../people/gregor-santner.md) - creator
 
 ## Notes
 
--
+- Reviewed on [NoteApps.ca](noteapps.md). Read the [Markor review](https://www.noteapps.ca/markor/), titled "Markor, just use it", for why a local, ad-free Android editor earned that headline.
+

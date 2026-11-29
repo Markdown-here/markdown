@@ -1,0 +1,46 @@
+---
+type: App
+slug: writer-plus
+title: Writer Plus
+aliases:
+  - WriterPlus
+url: https://play.google.com/store/apps/details?id=co.easy4u.writer
+organizations:
+  - easy4u
+people:
+  - 
+integrations:
+  - 
+state: active
+source: https://www.noteapps.ca/
+added: 2026-11-29
+updated:
+tags:
+  - tool
+  - editor
+  - android
+---
+
+# Writer Plus
+
+## Summary
+
+Android writing app for quick ideas, saved as plain-text files, with Markdown, folders, and word count.
+
+## Quotes
+
+>
+
+## References
+
+1. <https://play.google.com/store/apps/details?id=co.easy4u.writer>
+2. [Writer Plus review on NoteApps.ca](https://www.noteapps.ca/writerplus/)
+
+## Organizations
+
+- [Easy4U](../organizations/easy4u.md) - maker
+
+## Notes
+
+- Reviewed on [NoteApps.ca](noteapps.md). Read the [WriterPlus review](https://www.noteapps.ca/writerplus/) for why it stays on the home screen as a quick Markdown editor.
+

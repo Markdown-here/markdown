@@ -14,7 +14,7 @@ integrations:
 state: active
 source: https://md-handbook.com/blog/markdown-link-no-49/
 added: 2026-11-29
-updated: 
+updated: 2026-11-29
 tags:
   - tool
   - notes
@@ -39,7 +39,9 @@ Privacy-first, open source outliner and knowledge base that stores pages as Mark
 ## References
 
 1. <https://logseq.com/>
+2. [Logseq review on NoteApps.ca](https://www.noteapps.ca/logseq/)
 
 ## Notes
 
--
+- Reviewed on [NoteApps.ca](noteapps.md). Read the [Logseq review](https://www.noteapps.ca/logseq/) for a first look at the outliner on Android.
+

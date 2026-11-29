@@ -8,13 +8,13 @@ url: https://joplinapp.org/
 organizations:
   - 
 people:
-  - 
+  - laurent-cozic
 integrations:
   - 
 state: active
 source: "c:\notes"
 added: 2026-11-22
-updated: 
+updated: 2026-11-29
 tags:
   - tool
   - notes
@@ -40,7 +40,13 @@ Open source note-taking and to-do app using Markdown, with sync to OneDrive, Dro
 ## References
 
 1. <https://joplinapp.org/>
+2. [Joplin review on NoteApps.ca](https://www.noteapps.ca/joplin/)
+
+## People
+
+- [Laurent Cozic](../people/laurent-cozic.md) - creator
 
 ## Notes
 
--
+- Reviewed on [NoteApps.ca](noteapps.md). Read the [Joplin review](https://www.noteapps.ca/joplin/) for how the Android app handles Markdown, images, and its many sync options.
+

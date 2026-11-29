@@ -1,0 +1,44 @@
+---
+type: Person
+first_name: Ammar
+last_name: Ahmed
+aliases:
+  -
+slug: ammar-ahmed
+url: https://github.com/ammarahm-ed
+github_id: ammarahm-ed
+state: active
+source: https://www.noteapps.ca/
+added: 2026-11-29
+updated:
+organizations:
+  - 
+tags:
+  -
+---
+
+# Ammar Ahmed
+
+## Bio
+
+> Developer at [Streetwriters](../organizations/streetwriters.md), which makes [Notesnook](../tools/notesnook.md). [1]
+
+## References
+
+1. <https://github.com/ammarahm-ed>
+
+## Products
+
+- [Notesnook](../tools/notesnook.md) - encrypted notes app
+
+## Positions
+
+-
+
+## People
+
+-
+
+## Notes
+
+-

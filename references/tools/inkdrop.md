@@ -8,13 +8,13 @@ url: https://www.inkdrop.app/
 organizations:
   - 
 people:
-  - 
+  - takuya-matsuyama
 integrations:
   - 
 state: active
 source: https://md-handbook.com/blog/markdown-link-no-10/
 added: 2026-11-29
-updated: 
+updated: 2026-11-29
 tags:
   - tool
   - notes
@@ -39,7 +39,13 @@ Markdown notes app for developers, with encrypted sync across platforms.
 ## References
 
 1. <https://www.inkdrop.app/>
+2. [Inkdrop review on NoteApps.ca](https://www.noteapps.ca/inkdrop/)
+
+## People
+
+- [Takuya Matsuyama](../people/takuya-matsuyama.md) - creator
 
 ## Notes
 
--
+- Reviewed on [NoteApps.ca](noteapps.md). Read the [Inkdrop review](https://www.noteapps.ca/inkdrop/) for its take on GitHub Flavored Markdown, end-to-end encryption, and the plugin ecosystem on Android.
+
