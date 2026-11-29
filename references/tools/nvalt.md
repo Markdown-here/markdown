@@ -27,7 +27,7 @@ tags:
 
 ## Summary
 
-Keyboard-first notes app for the Mac: type to search, and a title with no match becomes a new note. Notes stay plain text with a Markdown preview. A free fork of [Notational Velocity](notational-velocity.md), maintained by Brett Terpstra. nvALT 3 needs macOS 12 or later.
+Keyboard-first notes app for the Mac: type to search, and a title with no match becomes a new note. Notes stay plain text with a Markdown preview. A free fork of [Notational Velocity](notational-velocity.md), maintained by [Brett Terpstra](../people/brett-terpstra.md). nvALT 3 needs macOS 12 or later.
 
 ## Quotes
 
