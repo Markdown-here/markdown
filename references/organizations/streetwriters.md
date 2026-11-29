@@ -32,8 +32,8 @@ The company behind [Notesnook](../tools/notesnook.md). [1]
 
 ## People
 
-- [Abdullah Atta](../people/abdullah-atta.md)
-- [Ammar Ahmed](../people/ammar-ahmed.md)
+- [Abdullah Atta](../people/abdullah-atta.md) - Developer
+- [Ammar Ahmed](../people/ammar-ahmed.md) - Developer
 
 ## Notes
 
