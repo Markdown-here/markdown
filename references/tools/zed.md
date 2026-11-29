@@ -30,7 +30,7 @@ tags:
 
 ## Summary
 
-Fast, collaborative code editor from the makers of Atom. Handles Markdown with preview.
+Fast, collaborative code editor from the makers of [Atom](atom.md). Handles Markdown with preview.
 
 ## Quotes
 

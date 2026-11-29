@@ -54,5 +54,5 @@ A MakeUseOf guide to Markdown for people who write for the web: the basic syntax
 ## People
 
 - [Bakari Chavanu](../people/bakari-chavanu.md) - author
-- [Justin Pot](../people/justin-pot.md) - author
-- [Angela Alcorn](../people/angela-alcorn.md) - author
+- [Justin Pot](../people/justin-pot.md) - editor
+- [Angela Alcorn](../people/angela-alcorn.md) - editor

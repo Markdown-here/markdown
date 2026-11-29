@@ -20,7 +20,7 @@ tags:
 
 ## Bio
 
-> Co-author of *[Learning Markdown](../resources/learning-markdown.md)* (MakeUseOf).
+> Author of the eBook *[Learning Markdown](../resources/learning-markdown.md)* (MakeUseOf).
 
 ## References
 

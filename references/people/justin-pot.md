@@ -20,7 +20,7 @@ tags:
 
 ## Bio
 
-> Tech writer; co-author of *[Learning Markdown](../resources/learning-markdown.md)* and author of [Wired](../organizations/wired.md)'s *[How to Use Markdown](../resources/how-to-use-markdown.md)*.
+> Tech writer; editor of *[Learning Markdown](../resources/learning-markdown.md)* and author of [Wired](../organizations/wired.md)'s *[How to Use Markdown](../resources/how-to-use-markdown.md)*.
 
 ## References
 
