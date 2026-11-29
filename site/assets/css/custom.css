@@ -205,3 +205,9 @@ a[class~="hx:bg-primary-600"]:is(:hover, :focus-visible) { background-color: var
    which squeezed letters together ("Learn" read as "Leam") */
 .content :is(h1, h2, h3, h4), .mdh-hero h1, .hextra-feature-card h3 { font-family: var(--mdh-display); }
 [class~="hx:tracking-tighter"], [class~="hx:tracking-tight"], .content :is(h1, h2, h3, h4) { letter-spacing: normal !important; }
+
+/* Social and code-host links (GitHub, LinkedIn, Instagram, X, YouTube,
+   Facebook): a green icon before the link text. See _partials/social-icon.html */
+.mdh-social { display: inline-block; width: 1.05em; height: 1.05em; margin-right: 0.3em; vertical-align: -0.15em; color: var(--mdh-green); }
+.mdh-profiles a { margin-right: 0.5em; }
+.mdh-profiles .mdh-social { width: 1.4em; height: 1.4em; margin-right: 0; }

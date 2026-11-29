@@ -17,6 +17,7 @@ url:
 email: 
 linkedin_id: 
 x_id: 
+instagram_id: 
 github_id: 
 city: 
 province: 

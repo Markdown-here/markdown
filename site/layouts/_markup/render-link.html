@@ -45,5 +45,5 @@
     {{- $isExternal = true -}}
   {{- end -}}
 {{- end -}}
-<a href="{{ $dest | safeURL }}"{{ with .Title }} title="{{ . }}"{{ end }}{{ if $isExternal }} target="_blank" rel="noopener"{{ end }}>{{ .Text }}</a>
+<a href="{{ $dest | safeURL }}"{{ with .Title }} title="{{ . }}"{{ end }}{{ if $isExternal }} target="_blank" rel="noopener"{{ end }}>{{ if $u.IsAbs }}{{ partial "social-icon.html" .Destination }}{{ end }}{{ .Text }}</a>
 {{- /* no trailing newline */ -}}

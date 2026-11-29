@@ -13,7 +13,16 @@
 {{- if and (hasPrefix $source "references/") (ne (path.Base $source) "README.md") (strings.Contains (strings.TrimPrefix "references/" $source) "/") -}}
 <dl class="mdh-facts">
   {{- with .Params.url }}
-  <dt>Link</dt><dd><a href="{{ . }}" target="_blank" rel="noopener">{{ . }}</a></dd>
+  <dt>Link</dt><dd><a href="{{ . }}" target="_blank" rel="noopener">{{ partial "social-icon.html" . }}{{ . }}</a></dd>
+  {{- end }}
+  {{- /* Profiles: github_id, linkedin_id, x_id, instagram_id, each as a green icon */ -}}
+  {{- $profiles := slice -}}
+  {{- with .Params.github_id }}{{ $profiles = $profiles | append (printf "https://github.com/%s" .) }}{{ end -}}
+  {{- with .Params.linkedin_id }}{{ $profiles = $profiles | append (printf "https://www.linkedin.com/%s/%s" (cond (eq $.Params.docType "Organization") "company" "in") .) }}{{ end -}}
+  {{- with .Params.x_id }}{{ $profiles = $profiles | append (printf "https://x.com/%s" .) }}{{ end -}}
+  {{- with .Params.instagram_id }}{{ $profiles = $profiles | append (printf "https://www.instagram.com/%s/" .) }}{{ end -}}
+  {{- with $profiles }}
+  <dt>Profiles</dt><dd class="mdh-profiles">{{ range . }}<a href="{{ . }}" target="_blank" rel="noopener" title="{{ . }}">{{ partial "social-icon.html" . }}</a>{{ end }}</dd>
   {{- end }}
   {{- /* Type, unless it only repeats the section (Resource, Person, Organization) */ -}}
   {{- with .Params.docType }}{{ if not (in (slice "Resource" "Person" "Organization") .) }}<dt>Type</dt><dd>{{ . }}</dd>{{ end }}{{ end }}

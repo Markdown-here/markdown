@@ -6,6 +6,8 @@ aliases:
   - 
 slug: matt-cone
 url: https://www.mattcone.com/
+linkedin_id: matthewcone
+github_id: mattcone
 state: active
 source: "c:\notes"
 added: 2026-11-22
@@ -25,6 +27,8 @@ tags:
 ## References
 
 1. <https://www.mattcone.com/>
+2. <https://github.com/mattcone>
+3. <https://www.linkedin.com/in/matthewcone>
 
 ## Products
 

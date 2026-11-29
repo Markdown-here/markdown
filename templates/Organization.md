@@ -8,6 +8,7 @@ url:
 email: 
 linkedin_id: 
 x_id: 
+instagram_id: 
 city: 
 province: 
 country: 
