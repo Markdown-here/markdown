@@ -10,22 +10,22 @@ pre { margin: 0.3em 0 0.5em; }
 li { margin: 0.05em 0; }
 </style>
 
-Lists are super easy. To indent a bullet, enter two spaces before the `-`.
+Lists are super easy. For a sub-bullet (a nested list), enter four spaces before the `-`.
 
 **You type:**
 
 ```markdown
 - Milk
 - Eggs
-  - Free range
+    - Free range
 ```
 
 **You get:**
 
 - Milk
 - Eggs
-  - Free range
+    - Free range
 
 <!--
-Point at "Free range": indent two spaces to nest a list.
+Point at "Free range": indent four spaces to nest a list.
 -->

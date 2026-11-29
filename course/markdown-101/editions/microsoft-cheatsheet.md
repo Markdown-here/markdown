@@ -58,7 +58,7 @@ In Teams chats, stick to bold, italic, and code. **(verify)** every row in Teams
 ## Gotchas
 
 - **No blank line, no new paragraph.** Two lines in a row join into one.
-- **Nest a list** by indenting two spaces.
+- **Nest a list** (sub-bullets) by indenting four spaces.
 - **Put a space after the symbol:** `# Title`, not `#Title`.
 - **Show a symbol as-is** with a backslash: `\*not italic\*`.
 

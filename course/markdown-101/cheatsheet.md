@@ -50,7 +50,7 @@ Works on GitHub and in most editors, but not always in chat apps.
 ## Gotchas
 
 - **No blank line, no new paragraph.** Two lines in a row join into one.
-- **Nest a list** by indenting two spaces.
+- **Nest a list** (sub-bullets) by indenting four spaces.
 - **Put a space after the symbol:** `# Title`, not `#Title`.
 - **Show a symbol as-is** with a backslash: `\*not italic\*`.
 - **Chat apps have their own rules.** The same characters can mean something else there.
