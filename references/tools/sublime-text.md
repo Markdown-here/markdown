@@ -12,7 +12,7 @@ people:
 integrations:
   - 
 state: active
-source: https://md-handbook.com/
+source: resources/using-markdown
 added: 2026-11-29
 updated: 
 tags:

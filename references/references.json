@@ -1243,7 +1243,7 @@
     "people": [],
     "integrations": [],
     "state": "stale",
-    "source": "https://md-handbook.com/",
+    "source": "resources/using-markdown",
     "added": "2026-11-29",
     "updated": "",
     "tags": [
@@ -1288,7 +1288,7 @@
     "people": [],
     "integrations": [],
     "state": "active",
-    "source": "https://md-handbook.com/",
+    "source": "resources/using-markdown",
     "added": "2026-11-29",
     "updated": "",
     "tags": [
@@ -1357,7 +1357,7 @@
     "people": [],
     "integrations": [],
     "state": "active",
-    "source": "https://md-handbook.com/",
+    "source": "resources/using-markdown",
     "added": "2026-11-29",
     "updated": "",
     "tags": [
@@ -1366,6 +1366,28 @@
     ],
     "id": "tools/criticmarkup",
     "path": "references/tools/criticmarkup.md"
+  },
+  {
+    "type": "App",
+    "slug": "daux-io",
+    "title": "Daux.io",
+    "aliases": [],
+    "url": "https://daux.io/",
+    "organizations": [],
+    "people": [],
+    "integrations": [],
+    "state": "active",
+    "source": "resources/markdown-101-ramsl",
+    "added": "2026-11-29",
+    "updated": "",
+    "tags": [
+      "tool",
+      "static-site",
+      "cli",
+      "open-source"
+    ],
+    "id": "tools/daux-io",
+    "path": "references/tools/daux-io.md"
   },
   {
     "type": "App",
@@ -1399,7 +1421,7 @@
     "people": [],
     "integrations": [],
     "state": "active",
-    "source": "https://md-handbook.com/",
+    "source": "resources/the-markdown-guide-book",
     "added": "2026-11-29",
     "updated": "",
     "tags": [
@@ -1444,7 +1466,7 @@
     "people": [],
     "integrations": [],
     "state": "active",
-    "source": "https://md-handbook.com/",
+    "source": "resources/using-markdown",
     "added": "2026-11-29",
     "updated": "",
     "tags": [
@@ -1487,7 +1509,7 @@
     "people": [],
     "integrations": [],
     "state": "active",
-    "source": "https://md-handbook.com/",
+    "source": "resources/the-markdown-guide-book",
     "added": "2026-11-29",
     "updated": "",
     "tags": [
@@ -1498,6 +1520,28 @@
     ],
     "id": "tools/github-pages",
     "path": "references/tools/github-pages.md"
+  },
+  {
+    "type": "App",
+    "slug": "hackmyresume",
+    "title": "HackMyResume",
+    "aliases": [],
+    "url": "https://github.com/hacksalot/HackMyResume",
+    "organizations": [],
+    "people": [],
+    "integrations": [],
+    "state": "stale",
+    "source": "resources/markdown-101-ramsl",
+    "added": "2026-11-29",
+    "updated": "",
+    "tags": [
+      "tool",
+      "converter",
+      "cli",
+      "open-source"
+    ],
+    "id": "tools/hackmyresume",
+    "path": "references/tools/hackmyresume.md"
   },
   {
     "type": "Technology",
@@ -1558,7 +1602,7 @@
     "people": [],
     "integrations": [],
     "state": "active",
-    "source": "https://md-handbook.com/",
+    "source": "resources/the-markdown-guide-book",
     "added": "2026-11-29",
     "updated": "",
     "tags": [
@@ -1620,6 +1664,28 @@
     ],
     "id": "tools/jottit",
     "path": "references/tools/jottit.md"
+  },
+  {
+    "type": "App",
+    "slug": "landslide",
+    "title": "Landslide",
+    "aliases": [],
+    "url": "https://github.com/adamzap/landslide",
+    "organizations": [],
+    "people": [],
+    "integrations": [],
+    "state": "stale",
+    "source": "resources/markdown-101-ramsl",
+    "added": "2026-11-29",
+    "updated": "",
+    "tags": [
+      "tool",
+      "slides",
+      "cli",
+      "open-source"
+    ],
+    "id": "tools/landslide",
+    "path": "references/tools/landslide.md"
   },
   {
     "type": "Technology",
@@ -1842,6 +1908,30 @@
   },
   {
     "type": "App",
+    "slug": "mdp",
+    "title": "mdp",
+    "aliases": [],
+    "url": "https://github.com/visit1985/mdp",
+    "organizations": [],
+    "people": [],
+    "integrations": [],
+    "state": "active",
+    "source": "resources/markdown-101-ramsl",
+    "added": "2026-11-29",
+    "updated": "",
+    "tags": [
+      "tool",
+      "slides",
+      "cli",
+      "linux",
+      "macos",
+      "open-source"
+    ],
+    "id": "tools/mdp",
+    "path": "references/tools/mdp.md"
+  },
+  {
+    "type": "App",
     "slug": "mermaid",
     "title": "Mermaid",
     "aliases": [],
@@ -1916,7 +2006,7 @@
     "people": [],
     "integrations": [],
     "state": "active",
-    "source": "https://md-handbook.com/",
+    "source": "resources/the-markdown-guide-book",
     "added": "2026-11-29",
     "updated": "",
     "tags": [
@@ -2096,7 +2186,7 @@
     "people": [],
     "integrations": [],
     "state": "active",
-    "source": "https://md-handbook.com/",
+    "source": "resources/the-markdown-guide-book",
     "added": "2026-11-29",
     "updated": "",
     "tags": [
@@ -2212,7 +2302,7 @@
     "people": [],
     "integrations": [],
     "state": "active",
-    "source": "https://md-handbook.com/",
+    "source": "resources/using-markdown",
     "added": "2026-11-29",
     "updated": "",
     "tags": [
@@ -2287,7 +2377,7 @@
     "people": [],
     "integrations": [],
     "state": "active",
-    "source": "https://md-handbook.com/",
+    "source": "resources/the-markdown-guide-book",
     "added": "2026-11-29",
     "updated": "",
     "tags": [

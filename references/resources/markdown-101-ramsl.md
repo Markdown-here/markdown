@@ -32,7 +32,7 @@ A short introduction to Markdown that's mostly valuable as a list of links: onli
 - Markdown is a *writing* format; HTML is a *publishing* format.
 - Markdown's pitch over word processors: more efficient, faster, platform-independent, and versatile.
 - Ordered and unordered lists can be combined in one list.
-- Markdown is used well beyond notes: slideshows (remark, mdp, landslide), résumés (HackMyResume), and documentation sites ([MkDocs](../tools/mkdocs.md), daux.io).
+- Markdown is used well beyond notes: slideshows ([remark](../tools/remark.md), [mdp](../tools/mdp.md), [landslide](../tools/landslide.md)), résumés ([HackMyResume](../tools/hackmyresume.md)), and documentation sites ([MkDocs](../tools/mkdocs.md), [daux.io](../tools/daux-io.md)).
 
 ## Quotes
 
