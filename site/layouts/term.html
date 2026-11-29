@@ -38,7 +38,7 @@
               {{- range first 15 (sort (sort . "tag") "n" "desc") }}
               {{- $n := .n }}
               {{- with site.GetPage (printf "/tags/%s" (urlize .tag)) }}
-              <li><a class="mdh-tag{{ if eq .Title "eol" }} mdh-tag-eol{{ end }}" href="{{ .RelPermalink }}">{{ .Title }}</a><span class="mdh-related-n">{{ $n }}</span></li>
+              <li><a class="mdh-tag{{ if in (slice "eol" "deceased") .Title }} mdh-tag-alert{{ end }}" href="{{ .RelPermalink }}">{{ .Title }}</a><span class="mdh-related-n">{{ $n }}</span></li>
               {{- end }}
               {{- end }}
             </ul>

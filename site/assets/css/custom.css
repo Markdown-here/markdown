@@ -292,9 +292,9 @@ a[class~="hx:bg-primary-600"]:is(:hover, :focus-visible) { background-color: var
 .content .mdh-related li { display: flex; align-items: center; justify-content: space-between; gap: 0.5rem; margin: 0 0 0.4rem; }
 .mdh-related-n { font-size: 0.85rem; color: var(--mdh-muted); }
 
-/* eol (end of life): discontinued or archived, in red wherever a tag shows */
-.content .mdh-tag.mdh-tag-eol, .mdh-card-tags .mdh-tag.mdh-tag-eol { color: #ff6b6b; background: #3a1418; border-color: #7a2a30; }
-.content a.mdh-tag.mdh-tag-eol:hover { color: #ff8f8f; border-color: #ff6b6b; }
+/* eol (end of life) and deceased: a muted coral wherever a tag shows */
+.content .mdh-tag.mdh-tag-alert, .mdh-card-tags .mdh-tag.mdh-tag-alert { color: #e9967a; background: #2b1d1f; border-color: #5c3b38; }
+.content a.mdh-tag.mdh-tag-alert:hover { color: #f2b09a; border-color: #e9967a; }
 
 /* Header box links: quiet off-white with a matching icon, green on hover */
 .content .mdh-links a { color: var(--mdh-ink); text-decoration: none; }
