@@ -922,6 +922,24 @@
   },
   {
     "type": "Person",
+    "first_name": "The PHM",
+    "last_name": "",
+    "aliases": [],
+    "slug": "the-phm",
+    "url": "https://github.com/thephm",
+    "github_id": "thephm",
+    "state": "active",
+    "source": "personal use",
+    "added": "2026-11-29",
+    "updated": "",
+    "organizations": [],
+    "tags": [],
+    "id": "people/the-phm",
+    "title": "The PHM",
+    "path": "references/people/the-phm.md"
+  },
+  {
+    "type": "Person",
     "first_name": "Titus",
     "last_name": "Wormer",
     "aliases": [],
@@ -3608,6 +3626,33 @@
     "path": "references/tools/hackmyresume.md"
   },
   {
+    "type": "Technology",
+    "slug": "hal-md",
+    "title": "hal_md",
+    "aliases": [],
+    "url": "https://github.com/thephm/hal_md",
+    "organizations": [],
+    "people": [
+      "the-phm"
+    ],
+    "integrations": [
+      "obsidian",
+      "silverbullet"
+    ],
+    "state": "active",
+    "source": "personal use",
+    "added": "2026-11-29",
+    "updated": "",
+    "tags": [
+      "tool",
+      "library",
+      "notes",
+      "open-source"
+    ],
+    "id": "tools/hal-md",
+    "path": "references/tools/hal-md.md"
+  },
+  {
     "type": "App",
     "slug": "haptic",
     "title": "Haptic",
@@ -4214,6 +4259,33 @@
     ],
     "id": "tools/leanpub",
     "path": "references/tools/leanpub.md"
+  },
+  {
+    "type": "App",
+    "slug": "linkedin-md",
+    "title": "linkedin_md",
+    "aliases": [],
+    "url": "https://github.com/thephm/linkedin_md",
+    "organizations": [],
+    "people": [
+      "the-phm"
+    ],
+    "integrations": [
+      "message-md",
+      "hal-md"
+    ],
+    "state": "active",
+    "source": "personal use",
+    "added": "2026-11-29",
+    "updated": "",
+    "tags": [
+      "tool",
+      "converter",
+      "cli",
+      "open-source"
+    ],
+    "id": "tools/linkedin-md",
+    "path": "references/tools/linkedin-md.md"
   },
   {
     "type": "Technology",
@@ -5717,6 +5789,30 @@
     ],
     "id": "tools/mermaid",
     "path": "references/tools/mermaid.md"
+  },
+  {
+    "type": "Technology",
+    "slug": "message-md",
+    "title": "message_md",
+    "aliases": [],
+    "url": "https://github.com/thephm/message_md",
+    "organizations": [],
+    "people": [
+      "the-phm"
+    ],
+    "integrations": [],
+    "state": "active",
+    "source": "personal use",
+    "added": "2026-11-29",
+    "updated": "",
+    "tags": [
+      "tool",
+      "library",
+      "converter",
+      "open-source"
+    ],
+    "id": "tools/message-md",
+    "path": "references/tools/message-md.md"
   },
   {
     "type": "App",
@@ -7439,6 +7535,34 @@
   },
   {
     "type": "App",
+    "slug": "signal-jsonl-md",
+    "title": "signal_jsonl_md",
+    "aliases": [],
+    "url": "https://github.com/thephm/signal_jsonl_md",
+    "organizations": [],
+    "people": [
+      "the-phm"
+    ],
+    "integrations": [
+      "message-md",
+      "hal-md",
+      "obsidian"
+    ],
+    "state": "active",
+    "source": "personal use",
+    "added": "2026-11-29",
+    "updated": "",
+    "tags": [
+      "tool",
+      "converter",
+      "cli",
+      "open-source"
+    ],
+    "id": "tools/signal-jsonl-md",
+    "path": "references/tools/signal-jsonl-md.md"
+  },
+  {
+    "type": "App",
     "slug": "silentnotes",
     "title": "SilentNotes",
     "aliases": [],
@@ -7596,6 +7720,33 @@
     ],
     "id": "tools/smolpad",
     "path": "references/tools/smolpad.md"
+  },
+  {
+    "type": "App",
+    "slug": "sms-backup-md",
+    "title": "sms_backup_md",
+    "aliases": [],
+    "url": "https://github.com/thephm/sms_backup_md",
+    "organizations": [],
+    "people": [
+      "the-phm"
+    ],
+    "integrations": [
+      "message-md"
+    ],
+    "state": "active",
+    "source": "personal use",
+    "added": "2026-11-29",
+    "updated": "",
+    "tags": [
+      "tool",
+      "converter",
+      "cli",
+      "android",
+      "open-source"
+    ],
+    "id": "tools/sms-backup-md",
+    "path": "references/tools/sms-backup-md.md"
   },
   {
     "type": "App",

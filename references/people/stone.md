@@ -24,7 +24,7 @@ tags:
 
 ## Bio
 
-> Made [markdown.here](https://markdown.here) and [NoteApps.ca](../organizations/noteapps.md), which reviews mobile note-taking apps, a new one each week. Writes small open source tools that turn exports from Signal, LinkedIn, and SMS backups into Markdown files, plus [hal_md](https://github.com/thephm/hal_md) for keeping track of people in Markdown. Lives in the Toronto area. [1]
+> Made [NoteApps.ca](../organizations/noteapps.md), which reviews mobile note-taking apps, a new one each week, and [WordCanvas.ca](https://wordcanvas.ca). Lives in the Toronto area. [1]
 
 ## References
 
@@ -32,14 +32,8 @@ tags:
 
 ## Products
 
-- [markdown.here](https://markdown.here)
 - [NoteApps.ca](../organizations/noteapps.md): mobile note-taking app reviews
 - [WordCanvas.ca](https://wordcanvas.ca)
-- [hal_md](https://github.com/thephm/hal_md): personal relationship management in Markdown files, and the templates this site's references use
-- [signal_jsonl_md](https://github.com/thephm/signal_jsonl_md): Signal JSON export to Markdown
-- [linkedin_md](https://github.com/thephm/linkedin_md): LinkedIn export to Markdown
-- [sms_backup_md](https://github.com/thephm/sms_backup_md): SMS Backup & Restore files to Markdown
-- [message_md](https://github.com/thephm/message_md): the shared message classes the converters use
 
 ## Positions
 

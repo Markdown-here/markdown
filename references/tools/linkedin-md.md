@@ -1,0 +1,47 @@
+---
+type: App
+slug: linkedin-md
+title: linkedin_md
+aliases:
+  - 
+url: https://github.com/thephm/linkedin_md
+organizations:
+  - 
+people:
+  - the-phm
+integrations:
+  - message-md
+  - hal-md
+state: active
+source: personal use
+added: 2026-11-29
+updated:
+tags:
+  - tool
+  - converter
+  - cli
+  - open-source
+---
+
+# linkedin_md
+
+## Summary
+
+Converts the CSV files from a LinkedIn data export into Markdown files. A second script reads your LinkedIn connections export and updates each person's Markdown profile with their current position. Needs Python 3 and PyYAML. MIT licensed.
+
+## Quotes
+
+>
+
+## References
+
+1. <https://github.com/thephm/linkedin_md>
+
+## People
+
+- [The PHM](../people/the-phm.md)
+
+## Notes
+
+- Depends on [message_md](message-md.md). The positions script works on [hal_md](hal-md.md)-style person files with a `## Positions` section.
+- Doesn't handle attachments.
