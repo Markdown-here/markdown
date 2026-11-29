@@ -8,7 +8,7 @@ url: https://pages.github.com/
 organizations:
   - github
 people:
-  - 
+  - ben-balter
 integrations:
   - 
 state: active
@@ -35,6 +35,10 @@ Free website hosting from a GitHub repository. Push Markdown or HTML and the sit
 ## References
 
 1. <https://pages.github.com/>
+
+## People
+
+- [Ben Balter](../people/ben-balter.md) - rewrote it at GitHub
 
 ## Organizations
 

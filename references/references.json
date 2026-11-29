@@ -4161,7 +4161,9 @@
     "organizations": [
       "github"
     ],
-    "people": [],
+    "people": [
+      "ben-balter"
+    ],
     "integrations": [],
     "state": "active",
     "source": "resources/the-markdown-guide-book",
@@ -4690,12 +4692,14 @@
     "aliases": [],
     "url": "https://jekyllrb.com/",
     "organizations": [],
-    "people": [],
+    "people": [
+      "ben-balter"
+    ],
     "integrations": [],
     "state": "active",
     "source": "resources/the-markdown-guide-book",
     "added": "2026-11-29",
-    "updated": "",
+    "updated": "2026-11-29",
     "tags": [
       "tool",
       "static-site",

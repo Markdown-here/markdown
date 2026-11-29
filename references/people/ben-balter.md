@@ -24,7 +24,7 @@ tags:
 
 ## Bio
 
-> Creator of [Word to Markdown](../tools/word-to-markdown.md).
+> Principal PM, API Experience at Cloudflare. 10+ years at [GitHub](../organizations/github.md): trust and safety PM, rewrote [GitHub Pages](../tools/github-pages.md), maintained [Jekyll](../tools/jekyll.md). Built [word2md.com](../tools/word-to-markdown.md). Author of Open and Async. Lawyer who ships code. Former Presidential Innovation Fellow.
 
 ## References
 
@@ -37,6 +37,8 @@ tags:
 ## Products
 
 - [Word to Markdown](../tools/word-to-markdown.md) - App
+- [GitHub Pages](../tools/github-pages.md) - Service, rewrote it at GitHub
+- [Jekyll](../tools/jekyll.md) - App, maintained it
 
 ## Positions
 
