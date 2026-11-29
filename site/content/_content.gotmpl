@@ -114,69 +114,53 @@
     {{- end -}}
 
     {{- /* Reference lists: a table built from references.json */ -}}
-    {{- /* Tools: too many for a table, so cards grouped by type (App, Service,
-         Technology), each with its logo if media/logos/<slug>.* exists, the first
-         sentence of its summary, and its tags. Tool pages link to the group from
-         their breadcrumb (see _partials/breadcrumb.html). */ -}}
-    {{- if and $isRef (eq $docType "List") (eq (path.Base $target.path) "tools") -}}
+    {{- /* Reference lists (Tools, Resources, People, Organizations): cards built from
+         references.json, each with its cached logo (media/logos/<section>/<slug>.*),
+         the first sentence of its summary, and its tags. Tools and resources are
+         grouped by type; an entry page's breadcrumb links to its group. Pages pinned
+         with `list:` in params.pages come first. */ -}}
+    {{- if and $isRef (eq $docType "List") -}}
+      {{- $folder := path.Base $target.path -}}
       {{- $intro := "" -}}
       {{- with findRESubmatch `(?m)^(.+?) \d+ entries\.` $content 1 -}}{{- $intro = index (index . 0) 1 -}}{{- end -}}
-      {{- $groups := slice (dict "type" "App" "title" "Apps") (dict "type" "Service" "title" "Services") (dict "type" "Technology" "title" "Technologies") -}}
+      {{- $groups := slice (dict "types" slice "title" "") -}}
+      {{- if eq $folder "tools" -}}
+        {{- $groups = slice (dict "types" (slice "App") "title" "Apps") (dict "types" (slice "Service") "title" "Services") (dict "types" (slice "Technology") "title" "Technologies") -}}
+      {{- else if eq $folder "resources" -}}
+        {{- $groups = slice (dict "types" (slice "Resource" "Technology") "title" "Guides and references") (dict "types" (slice "Book") "title" "Books") (dict "types" (slice "Article" "Post") "title" "Articles and posts") (dict "types" (slice "Video") "title" "Videos") -}}
+      {{- end -}}
       {{- $out := slice $intro -}}
+      {{- /* Pinned pages */ -}}
+      {{- $pinned := slice -}}
+      {{- range $key, $page := site.Params.pages -}}
+        {{- if eq $page.list $folder -}}
+          {{- $p := partial "site-path.html" $key -}}
+          {{- $desc := $page.summary | default "" | replaceRE `\[([^\]]+)\]\([^)]*\)` "$1" -}}
+          {{- $pinned = $pinned | append (partial "card.html" (dict "href" (relURL (printf "%s/" $p.path)) "title" $page.title "desc" $desc "tags" slice "logo" "")) -}}
+        {{- end -}}
+      {{- end -}}
+      {{- with $pinned }}{{ $out = $out | append "" (printf `<div class="mdh-cards">%s</div>` (delimit . "")) }}{{ end -}}
       {{- range $groups -}}
         {{- $g := . -}}
         {{- $cards := slice -}}
         {{- range $refs -}}
-          {{- if and (hasPrefix .id "tools/") (eq .type $g.type) (not (in $hide .state)) -}}
+          {{- if and (hasPrefix .id (printf "%s/" $folder)) (or (not $g.types) (in $g.types .type)) (not (in $hide .state)) -}}
             {{- $e := . -}}
             {{- $entry := partial "parse.html" (resources.Get (printf "src/%s" $e.path)).Content -}}
             {{- $summary := partial "summary.html" $entry.body | replaceRE `\[([^\]]+)\]\([^)]*\)` "$1" | replaceRE "[`*]" "" -}}
             {{- with findRESubmatch `^(.+?[.!?])(\s|$)` $summary 1 -}}{{- $summary = index (index . 0) 1 -}}{{- end -}}
-            {{- $logo := "" -}}
-            {{- range slice "svg" "png" "jpg" -}}
-              {{- $f := printf "media/logos/%s.%s" $e.slug . -}}
-              {{- if and (not $logo) (fileExists $f) -}}{{- $logo = printf "/media/logos/%s.%s" $e.slug . -}}{{- end -}}
-            {{- end -}}
-            {{- $tags := slice -}}
-            {{- range $e.tags -}}{{- if and . (ne . "tool") -}}{{- $tags = $tags | append (printf `<span class="mdh-tag">%s</span>` .) -}}{{- end -}}{{- end -}}
-            {{- $img := cond (ne $logo "") (printf `<img class="mdh-card-logo" src="%s" alt="" loading="lazy">` (relURL (strings.TrimPrefix "/" $logo))) `<span class="mdh-card-logo mdh-card-nologo"></span>` -}}
-            {{- $card := printf `<a class="mdh-card" href="%s">%s<span class="mdh-card-body"><span class="mdh-card-name">%s</span><span class="mdh-card-desc">%s</span><span class="mdh-card-tags">%s</span></span></a>` (relURL (printf "%s/" $e.id)) $img (htmlEscape $e.title) (htmlEscape $summary) (delimit $tags "") -}}
+            {{- $card := partial "card.html" (dict "href" (relURL (printf "%s/" $e.id)) "title" $e.title "desc" $summary "tags" ($e.tags | default slice) "logo" (partial "logo-path.html" $e.id)) -}}
             {{- $cards = $cards | append (dict "sort" (lower $e.title) "card" $card) -}}
           {{- end -}}
         {{- end -}}
         {{- with $cards -}}
           {{- $html := slice -}}
           {{- range sort . "sort" -}}{{- $html = $html | append .card -}}{{- end -}}
-          {{- $out = $out | append "" (printf "## %s" $g.title) "" (printf `<div class="mdh-cards">%s</div>` (delimit $html "")) -}}
+          {{- with $g.title }}{{ $out = $out | append "" (printf "## %s" .) }}{{ end -}}
+          {{- $out = $out | append "" (printf `<div class="mdh-cards">%s</div>` (delimit $html "")) -}}
         {{- end -}}
       {{- end -}}
       {{- $content = delimit $out "\n" -}}
-    {{- else if and $isRef (eq $docType "List") -}}
-      {{- $folder := path.Base $target.path -}}
-      {{- $intro := "" -}}
-      {{- with findRESubmatch `(?m)^(.+?) \d+ entries\.` $content 1 -}}{{- $intro = index (index . 0) 1 -}}{{- end -}}
-      {{- $rows := slice -}}
-      {{- range $refs -}}
-        {{- if and (hasPrefix .id (printf "%s/" $folder)) (not (in $hide .state)) -}}
-          {{- $e := . -}}
-          {{- $entry := partial "parse.html" (resources.Get (printf "src/%s" $e.path)).Content -}}
-          {{- $summary := partial "summary.html" $entry.body -}}
-          {{- $summary = partial "site-links.html" (dict "text" $summary "source" $e.path "published" $published) -}}
-          {{- $summary = replace $summary "|" "\\|" -}}
-          {{- $rows = $rows | append (dict "sort" (lower $e.title) "row" (printf "| [%s](/%s/) | %s |" $e.title $e.id $summary)) -}}
-        {{- end -}}
-      {{- end -}}
-      {{- $column := cond (eq $folder "people") "Who they are" "What it is" -}}
-      {{- $lines := slice $intro "" (printf "| Name | %s |" $column) "|---|---|" -}}
-      {{- /* Pages pinned to this list with `list:` in params.pages */ -}}
-      {{- range $key, $page := site.Params.pages -}}
-        {{- if eq $page.list $folder -}}
-          {{- $pinned := partial "site-path.html" $key -}}
-          {{- $lines = $lines | append (printf "| [%s](/%s/) | %s |" $page.title $pinned.path ($page.summary | default "")) -}}
-        {{- end -}}
-      {{- end -}}
-      {{- range sort $rows "sort" -}}{{- $lines = $lines | append .row -}}{{- end -}}
-      {{- $content = delimit $lines "\n" -}}
     {{- end -}}
 
     {{- /* Reference entries: drop sections that only hold an empty "-", "1.", or ">", and

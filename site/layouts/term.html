@@ -1,5 +1,5 @@
-{{- /* One tag, like /tags/article/ (no "#": tags show as pills elsewhere): a table like the reference lists (name and
-   summary, with its links), so it looks like the rest of the site. Replaces Hextra's blog-style term page. */ -}}
+{{- /* One tag, like /tags/article/ (no "#": tags show as pills elsewhere): cards like the reference lists, so it looks like
+   the rest of the site. Replaces Hextra's blog-style term page. */ -}}
 {{ define "main" }}
   <div class="hx:mx-auto hx:flex hextra-max-page-width">
     {{ partial "sidebar.html" (dict "context" . "disableSidebar" true "displayPlaceholder" true) }}
@@ -10,17 +10,13 @@
         <div class="content">
           <h1>{{ .Title }}</h1>
           <p>{{ len .Pages }} {{ cond (eq (len .Pages) 1) "entry" "entries" }}.</p>
-          <table>
-            <thead><tr><th>Name</th><th>What it is</th></tr></thead>
-            <tbody>
-              {{- range sort .Pages "Title" }}
-              <tr>
-                <td><a href="{{ .RelPermalink }}">{{ .Title }}</a></td>
-                <td>{{ .Params.summary | markdownify }}</td>
-              </tr>
-              {{- end }}
-            </tbody>
-          </table>
+          <div class="mdh-cards">
+            {{- range sort .Pages "Title" }}
+            {{- $desc := .Params.description | default "" -}}
+            {{- with findRESubmatch `^(.+?[.!?])(\s|$)` $desc 1 }}{{ $desc = index (index . 0) 1 }}{{ end -}}
+            {{ partial "card.html" (dict "href" .RelPermalink "title" .Title "desc" $desc "tags" (.Params.tags | default slice) "logo" (partial "logo-path.html" (printf "%s/%s" .Section (.Params.slug | default "")))) | safeHTML }}
+            {{- end }}
+          </div>
         </div>
       </main>
     </article>

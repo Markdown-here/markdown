@@ -1,0 +1,10 @@
+{{- /* The cached logo for a reference entry, as a site path, or "".
+   Takes an entry id like tools/bear: looks for media/logos/tools/bear.svg,
+   .png, or .jpg. See media/logos/README.md. */ -}}
+{{- $logo := "" -}}
+{{- range slice "svg" "png" "jpg" -}}
+  {{- if and (not $logo) (fileExists (printf "media/logos/%s.%s" $ .)) -}}
+    {{- $logo = printf "/media/logos/%s.%s" $ . -}}
+  {{- end -}}
+{{- end -}}
+{{- return $logo -}}

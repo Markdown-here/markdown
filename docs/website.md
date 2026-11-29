@@ -35,8 +35,8 @@ You never edit web pages and you never commit them. The workflow builds them fre
 | `/courses/markdown-101/exercise-before/`, `exercise-after/` | The exercise files, shown as text to copy |
 | `/courses/markdown-101/cheatsheet/` | [`cheatsheet.md`](../course/markdown-101/cheatsheet.md) |
 | `/courses/markdown-101-microsoft/…` | The same, from the Microsoft edition's deck, slides, cheat sheet, and Teams recap exercise |
-| `/tools/` | Cards built from [`references.json`](../references/references.json), grouped by type (Apps, Services, Technologies): the tool's logo from [`media/logos/`](../media/logos/README.md) if there is one, its name, the first sentence of its summary, and its tags |
-| `/resources/`, `/people/`, `/organizations/` | A table built from [`references.json`](../references/references.json), with each entry's summary |
+| `/tools/`, `/resources/`, `/people/`, `/organizations/` | Cards built from [`references.json`](../references/references.json): the cached logo from [`media/logos/`](../media/logos/README.md) if there is one, the name, the first sentence of the summary, and the tags. Tools and resources are grouped by type |
+| `/tags/`, `/courses/` | Cards too: one per tag with its count, one per course |
 | `/tools/pandoc/` and the other entries | Each entry file in `references/` |
 | `/resources/what-works-where/` | [`markdown-support.md`](../microsoft-atlassian/markdown-support.md), pinned to the top of the Resources list |
 | `/` | The home page in [`site/content/_index.md`](../site/content/_index.md) |

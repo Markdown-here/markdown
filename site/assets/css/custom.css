@@ -17,18 +17,34 @@
 .mdh-muted { font-size: 0.875rem; opacity: 0.8; }
 
 
+/* Reference entry header: one box with tags, links, and facts */
+.mdh-head {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  margin: 1.25rem 0 2rem;
+  padding: 1rem 1.25rem;
+  border: 1px solid var(--mdh-line);
+  border-radius: 0.75rem;
+  background: #00283a;
+  overflow-wrap: anywhere;
+}
+.content .mdh-head p { margin: 0; }
+.content .mdh-head .mdh-tags { display: flex; flex-wrap: wrap; gap: 0.35rem; margin: 0; }
+.mdh-links { display: flex; flex-wrap: wrap; gap: 0.35rem 1.25rem; }
+.content .mdh-links a { display: inline-flex; align-items: center; gap: 0.4em; }
+.mdh-links .mdh-social { width: 1.2em; height: 1.2em; margin-right: 0; flex: none; }
 .mdh-facts {
   display: grid;
   grid-template-columns: max-content 1fr;
   gap: 0.25rem 1rem;
-  margin: 1rem 0 1.5rem;
-  padding: 0.75rem 1rem;
-  border-radius: 0.5rem;
-  background: #002434;
-  overflow-wrap: anywhere;
+  margin: 0;
 }
 .content .mdh-facts dt { font-weight: 600; margin: 0; }
 .content .mdh-facts dd { margin: 0; padding: 0; }
+
+/* Room above every page title */
+.content h1 { margin-top: 1.5rem; }
 
 
 /* Exercise files: wrap long lines so the whole file is visible */
@@ -209,15 +225,9 @@ a[class~="hx:bg-primary-600"]:is(:hover, :focus-visible) { background-color: var
 /* Social and code-host links (GitHub, LinkedIn, Instagram, X, YouTube,
    Facebook): a green icon before the link text. See _partials/social-icon.html */
 .mdh-social { display: inline-block; width: 1.05em; height: 1.05em; margin-right: 0.3em; vertical-align: -0.15em; color: var(--mdh-green); }
-.mdh-profiles { display: flex; flex-wrap: wrap; gap: 0.25rem 1.1rem; }
-.content .mdh-profiles a { display: inline-flex; align-items: center; gap: 0.35em; overflow-wrap: anywhere; }
-.mdh-profiles .mdh-social { width: 1.2em; height: 1.2em; margin-right: 0; flex: none; }
 
 /* Reference entry header: tags under the title, then the link with its icon.
    From _partials/custom/content-begin.html */
-.content .mdh-tags { display: flex; flex-wrap: wrap; gap: 0.35rem; margin: 0 0 0.75rem; }
-.content .mdh-link { margin: 0 0 1.25rem; overflow-wrap: anywhere; }
-.content .mdh-link .mdh-social { width: 1.2em; height: 1.2em; }
 
 /* Tools index: cards grouped by type, from site/content/_content.gotmpl */
 .mdh-cards {

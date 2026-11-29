@@ -4,16 +4,18 @@ type: Readme
 
 # Tool logos
 
-Each tool's own icon, shown on its card in the [Tools](../../references/tools.md) list. The file name is the tool's slug.
+The icons on the site's cards: tools, resources, people, and organizations. Each section has its own folder, and the file name is the entry's slug, like `tools/bear.png`.
 
-- **Where they come from:** only the icon the tool's own website declares (its `apple-touch-icon` or `icon` link). Nothing from search results or logo sites.
-- **None for:** tools hosted on GitHub or app stores, sites with no usable icon, and sites whose icon is the maker's, not the tool's. Those cards show no logo.
+- **Where they come from:** only the icon the entry's own website declares (its `apple-touch-icon` or `icon` link), or for a person with a `github_id`, their GitHub profile picture. Nothing from search results or logo sites.
+- **None for:** entries hosted on big platforms (GitHub, app stores, Wikipedia, Amazon), sites with no usable icon, and icons that aren't the entry's own (a maker's icon on a tool, a generic WordPress icon). Those cards show no logo.
 - **Size:** PNGs are scaled to 128 x 128. SVGs are kept as the site serves them.
-- **Trademarks:** the logos belong to their owners. We use them only to identify each tool. If an owner asks, remove the file.
+- **Trademarks:** the logos belong to their owners. We use them only to identify each entry. If an owner asks, remove the file.
 
-To add one, save it here as `<slug>.svg`, `<slug>.png`, or `<slug>.jpg` and note the source below.
+To add one, save it in its section's folder as `<slug>.svg`, `<slug>.png`, or `<slug>.jpg` and note the source below.
 
 ## Sources
+
+### Tools
 
 | Slug | Source |
 |---|---|
@@ -135,3 +137,55 @@ To add one, save it here as `<slug>.svg`, `<slug>.png`, or `<slug>.jpg` and note
 | yiana-writer | <https://yiana.dev/icon_512x512.png> |
 | zennotes | <https://zennotes.org/apple-touch-icon.png?v=2> |
 | zettlr | <https://zettlr.com/themes/zettlr/assets/img/256x256.png> |
+
+### Resources
+
+| Slug | Source |
+|---|---|
+| best-markdown-editors-linux-itsfoss | <https://itsfoss.com/content/images/size/w256h256/2025/11/android-chrome-512x512.png> |
+| daring-fireball-markdown | <https://daringfireball.net/graphics/apple-touch-icon.png> |
+| dive-into-markdown | <https://daringfireball.net/graphics/apple-touch-icon.png> |
+| getting-started-with-markdown | <https://itsfoss.com/content/images/size/w256h256/2025/11/android-chrome-512x512.png> |
+| introducing-markdown | <https://daringfireball.net/graphics/apple-touch-icon.png> |
+| jotbird | <https://www.jotbird.com/apple-touch-icon.png> |
+| macsparky-markdown-field-guide | <https://www.macsparky.com/wp-content/uploads/2026/05/cropped-MacSparky-Bolt-1-180x180.png> |
+| marcia-marcia-markdown | <https://daringfireball.net/graphics/apple-touch-icon.png> |
+| markdown-1-0 | <https://daringfireball.net/graphics/apple-touch-icon.png> |
+| markdown-guide | <https://www.markdownguide.org/assets/favicons/apple-touch-icon.png> |
+| markdown-licensing | <https://daringfireball.net/graphics/apple-touch-icon.png> |
+| markdown-yaml-cheat-sheet | <https://learn-the-web.algonquindesign.ca/favicon-cheat-sheet.png> |
+| org-mode | <https://orgmode.org/resources/img/favicons/apple-touch-icon.png> |
+| slidev-vs-marp-vs-revealjs | <https://www.pkgpulse.com/apple-icon.png?apple-icon.0ztm5k_6njirf.png> |
+| unordered-lists-in-markdown | <https://daringfireball.net/graphics/apple-touch-icon.png> |
+| what-is-markdown-vivaldi | <https://vivaldi.com/wp-content/uploads/cropped-favicon-180x180.png> |
+| writing-in-markdown | <https://mattgemmell.com/images/favicon-192.png> |
+| yaml | <https://yaml.org/assets/favicon.svg> |
+
+### People
+
+| Slug | Source |
+|---|---|
+| abhishek-prakash | <https://itsfoss.com/content/images/size/w256h256/2025/11/android-chrome-512x512.png> |
+| ben-balter | <https://ben.balter.com/apple-touch-icon.png> |
+| brett-terpstra | <https://github.com/ttscoff.png> |
+| dave-pearson | <https://github.com/davep.png> |
+| david-sparks | <https://www.macsparky.com/wp-content/uploads/2026/05/cropped-MacSparky-Bolt-1-180x180.png> |
+| fletcher-penney | <https://github.com/fletcher.png> |
+| jeff-porter | <https://github.com/Wordius.png> |
+| jesse-grosjean | <https://github.com/jessegrosjean.png> |
+| john-gruber | <https://daringfireball.net/graphics/apple-touch-icon.png> |
+| justin-pot | <https://justinpot.com/wp-content/uploads/2024/08/cropped-headshot-sunglasses-180x180.jpg> |
+| kev-quirk | <https://github.com/kevquirk.png> |
+| matt-cone | <https://github.com/mattcone.png> |
+| matt-gemmell | <https://mattgemmell.com/images/favicon-192.png> |
+| sindre-sorhus | <https://github.com/sindresorhus.png> |
+| william-dyer | <http://www.dyrobooks.com/apple-touch-icon.png> |
+
+### Organizations
+
+| Slug | Source |
+|---|---|
+| commonmark | <https://commonmark.org/images/markdown-mark-apple-touch.png> |
+| gitlab | <https://about.gitlab.com/images/ico/favicon-192x192.png> |
+| its-foss | <https://github.com/itsfoss.png> |
+| stripe | <https://images.stripeassets.com/fzn2n1nzq965/1hgcBNd12BfT9VLgbId7By/01d91920114b124fb4cf6d448f9f06eb/favicon.svg> |
