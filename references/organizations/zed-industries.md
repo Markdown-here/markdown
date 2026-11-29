@@ -23,7 +23,7 @@ tags:
 
 ## Summary
 
-Makes the [Zed](../tools/zed.md) editor. In their words: "We’re Zed Industries, a small and passionate team with a vision for building the world’s best text editor" [1]
+Makes the [Zed](../tools/zed.md) editor. In their words: "We’re Zed Industries, a small and passionate team with a vision for building the world’s best text editor—for you, and for your team." [1]
 
 ## References
 
