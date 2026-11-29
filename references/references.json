@@ -142,6 +142,9 @@
     "url": "https://itsfoss.com/",
     "github_id": "itsfoss",
     "x_id": "itsfoss",
+    "instagram_id": "itsfoss",
+    "bsky_id": "itsfoss.bsky.social",
+    "youtube_id": "itsfoss",
     "state": "active",
     "source": "resources/best-markdown-editors-linux-itsfoss",
     "added": "2026-11-29",
@@ -1660,7 +1663,9 @@
     "people": [
       "william-dyer"
     ],
-    "organizations": [],
+    "organizations": [
+      "its-foss"
+    ],
     "date": "2021-04-27",
     "state": "active",
     "source": "c:\notes",

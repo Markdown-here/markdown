@@ -7,6 +7,9 @@ aliases:
 url: https://itsfoss.com/
 github_id: itsfoss
 x_id: itsfoss
+instagram_id: itsfoss
+bsky_id: itsfoss.bsky.social
+youtube_id: itsfoss
 state: active
 source: resources/best-markdown-editors-linux-itsfoss
 added: 2026-11-29
@@ -30,6 +33,7 @@ Website about open source software and desktop Linux, written with beginners in 
 ## Products
 
 - [11 Best Markdown Editors for Linux](../resources/best-markdown-editors-linux-itsfoss.md) - Article
+- [Getting Started With Markdown](../resources/getting-started-with-markdown.md) - Article
 
 ## People
 

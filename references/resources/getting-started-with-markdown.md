@@ -6,7 +6,7 @@ url: https://itsfoss.com/markdown-guide/
 people:
   - william-dyer
 organizations:
-  - 
+  - its-foss
 date: 2021-04-27
 state: active
 source: "c:\notes"
@@ -35,6 +35,10 @@ A beginner's tour of the basic syntax with a cheat sheet at the end.
 ## People
 
 - [William Dyer](../people/william-dyer.md) - author
+
+## Organizations
+
+- [It's FOSS](../organizations/its-foss.md) - publisher
 
 ## Notes
 
