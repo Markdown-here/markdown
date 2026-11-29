@@ -209,8 +209,9 @@ a[class~="hx:bg-primary-600"]:is(:hover, :focus-visible) { background-color: var
 /* Social and code-host links (GitHub, LinkedIn, Instagram, X, YouTube,
    Facebook): a green icon before the link text. See _partials/social-icon.html */
 .mdh-social { display: inline-block; width: 1.05em; height: 1.05em; margin-right: 0.3em; vertical-align: -0.15em; color: var(--mdh-green); }
-.mdh-profiles a { margin-right: 0.5em; }
-.mdh-profiles .mdh-social { width: 1.4em; height: 1.4em; margin-right: 0; }
+.mdh-profiles { display: flex; flex-wrap: wrap; gap: 0.25rem 1.1rem; }
+.content .mdh-profiles a { display: inline-flex; align-items: center; gap: 0.35em; overflow-wrap: anywhere; }
+.mdh-profiles .mdh-social { width: 1.2em; height: 1.2em; margin-right: 0; flex: none; }
 
 /* Reference entry header: tags under the title, then the link with its icon.
    From _partials/custom/content-begin.html */

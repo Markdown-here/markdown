@@ -17,7 +17,11 @@
   {{- with .GetTerms "tags" }}
 <p class="mdh-tags">{{ range . }}{{ if ne .LinkTitle "tool" }}<a class="mdh-tag" href="{{ .RelPermalink }}">{{ .LinkTitle }}</a>{{ end }}{{ end }}</p>
   {{- end }}
-  {{- with .Params.url }}
+  {{- $kind := path.Base (path.Dir $source) -}}
+  {{- $isWho := in (slice "people" "organizations") $kind -}}
+  {{- /* Tools and resources: the link under the title. People and organizations:
+       it goes in the Profiles row with their other profiles. */ -}}
+  {{- with and (not $isWho) .Params.url }}
 <p class="mdh-link"><a href="{{ . }}" target="_blank" rel="noopener">{{ partial "social-icon.html" (dict "url" . "any" true) }}{{ partial "short-url.html" . }}</a></p>
   {{- end }}
   {{- /* The state is for curators, except stale: worth a warning before you install it */ -}}
@@ -36,19 +40,20 @@
     {{- end -}}
     {{- with $links }}{{ $rows = $rows | append (printf `<dt>%s</dt><dd>%s</dd>` (humanize $field) (delimit . ", ")) }}{{ end -}}
   {{- end -}}
-  {{- /* Profiles: github_id, linkedin_id, x_id, instagram_id, each as a green icon */ -}}
+  {{- /* Profiles: for people and organizations their own site first, then github_id,
+       linkedin_id, x_id, instagram_id. Each is a green icon and a short name. */ -}}
   {{- $profiles := slice -}}
+  {{- if $isWho }}{{ with .Params.url }}{{ $profiles = $profiles | append . }}{{ end }}{{ end -}}
   {{- with .Params.github_id }}{{ $profiles = $profiles | append (printf "https://github.com/%s" .) }}{{ end -}}
   {{- with .Params.linkedin_id }}{{ $profiles = $profiles | append (printf "https://www.linkedin.com/%s/%s" (cond (eq $.Params.docType "Organization") "company" "in") .) }}{{ end -}}
   {{- with .Params.x_id }}{{ $profiles = $profiles | append (printf "https://x.com/%s" .) }}{{ end -}}
   {{- with .Params.instagram_id }}{{ $profiles = $profiles | append (printf "https://www.instagram.com/%s/" .) }}{{ end -}}
   {{- with $profiles -}}
     {{- $icons := slice -}}
-    {{- range . }}{{ $icons = $icons | append (printf `<a href="%s" target="_blank" rel="noopener" title="%s">%s</a>` . . (partial "social-icon.html" .)) }}{{ end -}}
+    {{- range . }}{{ $icons = $icons | append (printf `<a href="%s" target="_blank" rel="noopener">%s%s</a>` . (partial "social-icon.html" (dict "url" . "any" true)) (partial "short-url.html" .)) }}{{ end -}}
     {{- $rows = $rows | append (printf `<dt>Profiles</dt><dd class="mdh-profiles">%s</dd>` (delimit $icons "")) -}}
   {{- end -}}
   {{- /* People and organizations: the resources and tools that name them */ -}}
-  {{- $kind := path.Base (path.Dir $source) -}}
   {{- /* Skipped when the page lists them itself under ## Products */ -}}
   {{- if and (in (slice "people" "organizations") $kind) .Params.slug (not (findRE `(?m)^## Products\s*\n+\s*- \S` .RawContent)) -}}
     {{- $named := where site.RegularPages (printf "Params.%s" $kind) "intersect" (slice .Params.slug) -}}

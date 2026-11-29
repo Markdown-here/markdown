@@ -184,11 +184,18 @@
     {{- $description := "" -}}
     {{- if and $isRef (ne $docType "List") -}}
       {{- $description = partial "summary.html" $content -}}
-      {{- /* The entry's own url is shown under the title, so drop it from References.
-           The other items keep their numbers, so citations like [2] still match. */ -}}
-      {{- with $fm.url -}}
+      {{- /* The entry's own url and its profiles (github_id and so on) are shown at the
+           top, so drop them from References. The other items keep their numbers, so
+           citations like [2] still match. */ -}}
+      {{- $shown := slice -}}
+      {{- with $fm.url }}{{ $shown = $shown | append . }}{{ end -}}
+      {{- with $fm.github_id }}{{ $shown = $shown | append (printf "github.com/%s" .) }}{{ end -}}
+      {{- with $fm.linkedin_id }}{{ $shown = $shown | append (printf "linkedin.com/in/%s" .) (printf "linkedin.com/company/%s" .) }}{{ end -}}
+      {{- with $fm.x_id }}{{ $shown = $shown | append (printf "x.com/%s" .) (printf "twitter.com/%s" .) }}{{ end -}}
+      {{- with $fm.instagram_id }}{{ $shown = $shown | append (printf "instagram.com/%s" .) }}{{ end -}}
+      {{- range $shown -}}
         {{- $bare := strings.TrimSuffix "/" (replaceRE `^https?://(www\.)?` "" .) -}}
-        {{- $content = replaceRE (printf `(?m)^\d+\. <https?://(?:www\.)?%s/?>[ \t]*\n?` (replaceRE `([.?+*()\[\]{}|^$\\])` `\$1` $bare)) "" $content -}}
+        {{- $content = replaceRE (printf `(?mi)^\d+\. <https?://(?:www\.)?%s/?>[ \t]*\n?` (replaceRE `([.?+*()\[\]{}|^$\\])` `\$1` $bare)) "" $content -}}
       {{- end -}}
       {{- $parts := split $content "\n## " -}}
       {{- $kept := slice (index $parts 0) -}}

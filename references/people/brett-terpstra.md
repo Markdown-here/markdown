@@ -21,7 +21,7 @@ tags:
 
 ## Bio
 
-> Mac developer and writer who makes tools for Markdown and plain-text work, including [nvALT](../tools/nvalt.md), [Marked](../tools/marked.md), and [Cheaters](../tools/cheaters.md). Also building [nvUltra](../tools/nvultra.md) with [Fletcher Penney](fletcher-penney.md). [1]
+> Mac developer and writer who makes tools for Markdown and plain-text work. Building [nvUltra](../tools/nvultra.md) with [Fletcher Penney](fletcher-penney.md). [1]
 
 ## References
 
