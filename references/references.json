@@ -21,6 +21,23 @@
   },
   {
     "type": "Organization",
+    "slug": "bright-light",
+    "title": "Bright Light",
+    "aliases": [],
+    "url": "https://brightlight.rocks/",
+    "state": "active",
+    "source": "tools/mark-us-down",
+    "added": "2026-11-29",
+    "updated": "",
+    "people": [
+      "markus-hofer"
+    ],
+    "tags": [],
+    "id": "organizations/bright-light",
+    "path": "references/organizations/bright-light.md"
+  },
+  {
+    "type": "Organization",
     "slug": "commonmark",
     "title": "CommonMark",
     "aliases": [],
@@ -694,6 +711,26 @@
     "id": "people/marijn-haverbeke",
     "title": "Marijn Haverbeke",
     "path": "references/people/marijn-haverbeke.md"
+  },
+  {
+    "type": "Person",
+    "first_name": "Markus",
+    "last_name": "Hofer",
+    "aliases": [],
+    "slug": "markus-hofer",
+    "url": "https://markus.hofer.rocks/",
+    "github_id": "col000r",
+    "state": "active",
+    "source": "tools/mark-us-down",
+    "added": "2026-11-29",
+    "updated": "",
+    "organizations": [
+      "bright-light"
+    ],
+    "tags": [],
+    "id": "people/markus-hofer",
+    "title": "Markus Hofer",
+    "path": "references/people/markus-hofer.md"
   },
   {
     "type": "Person",
@@ -4441,18 +4478,28 @@
     "type": "App",
     "slug": "mark-us-down",
     "title": "Mark Us Down",
-    "aliases": [],
-    "url": "https://github.com/col000r/Mark-us-Down",
-    "organizations": [],
-    "people": [],
+    "aliases": [
+      "Mark-us-Down"
+    ],
+    "url": "https://mark-us-down.brightlight.rocks/",
+    "organizations": [
+      "bright-light"
+    ],
+    "people": [
+      "markus-hofer"
+    ],
     "integrations": [],
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-25/",
     "added": "2026-11-29",
-    "updated": "",
+    "updated": "2026-11-29",
     "tags": [
       "tool",
       "editor",
+      "windows",
+      "macos",
+      "linux",
+      "free",
       "open-source"
     ],
     "id": "tools/mark-us-down",

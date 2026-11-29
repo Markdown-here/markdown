@@ -128,7 +128,7 @@ Editors, converters, libraries, and services. 295 entries. Schema: [README.md](R
 | [Marco](tools/marco.md) | App | active | `#editor` `#open-source` | <https://github.com/Ranrar/Marco> |
 | [Margin](tools/margin.md) | App | active | `#notes` `#macos` | <https://gomargin.app/> |
 | [Mark My Words](tools/mark-my-words.md) | App | stale | `#editor` `#linux` `#open-source` | <https://github.com/voldyman/MarkMyWords> |
-| [Mark Us Down](tools/mark-us-down.md) | App | active | `#editor` `#open-source` | <https://github.com/col000r/Mark-us-Down> |
+| [Mark Us Down](tools/mark-us-down.md) | App | active | `#editor` `#windows` `#macos` `#linux` `#free` `#open-source` | <https://mark-us-down.brightlight.rocks/> |
 | [Marka](tools/marka.md) | App | active | `#editor` `#windows` `#macos` `#linux` `#free` `#open-source` | <https://marka.webcms.lu/> |
 | [marka.md](tools/marka-md.md) | App | active | `#editor` `#windows` `#macos` `#linux` `#free` `#open-source` | <https://markamd.vercel.app/> |
 | [MarkDEditor](tools/markdeditor.md) | Technology | draft | `#editor` `#library` `#android` `#open-source` | <https://github.com/bxute/MarkDEditor> |
