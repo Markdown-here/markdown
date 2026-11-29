@@ -6,10 +6,12 @@ aliases:
   - 
 slug: fletcher-penney
 url: https://fletcherpenney.net/
+github_id: fletcher
+x_id: multimarkdown
 state: active
 source: "c:\notes"
 added: 2026-11-22
-updated: 2026-11-24
+updated: 2026-11-29
 organizations:
   - 
 tags:
@@ -20,15 +22,18 @@ tags:
 
 ## Bio
 
-> Creator of [MultiMarkdown](../tools/multimarkdown.md).
+> Creator of [MultiMarkdown](../tools/multimarkdown.md), which adds tables, footnotes, citations, and more to Markdown, and of the [MultiMarkdown Composer](../tools/multimarkdown-composer.md) editor. MultiMarkdown 7 came out in November 2025. His own site uses MultiMarkdown as its content system. [1]
 
 ## References
 
 1. <https://fletcherpenney.net/>
+2. <https://github.com/fletcher>
+3. <https://multimarkdown.com/>
 
 ## Products
 
 - [MultiMarkdown](../tools/multimarkdown.md)
+- [MultiMarkdown Composer](../tools/multimarkdown-composer.md)
 
 ## Positions
 

@@ -1,0 +1,42 @@
+---
+type: App
+slug: multimarkdown-composer
+title: MultiMarkdown Composer
+aliases:
+  - 
+url: https://multimarkdown.com/
+organizations:
+  - 
+people:
+  - fletcher-penney
+integrations:
+  - 
+state: active
+source: people/fletcher-penney
+added: 2026-11-29
+updated: 
+tags:
+  - tool
+  - editor
+  - macos
+  - ios
+  - paid
+---
+
+# MultiMarkdown Composer
+
+## Summary
+
+Mac and iOS text editor built around MultiMarkdown by its creator, with syntax highlighting, a live preview, and export through MultiMarkdown.
+
+## Quotes
+
+> 
+
+## References
+
+1. <https://multimarkdown.com/>
+
+## Notes
+
+-

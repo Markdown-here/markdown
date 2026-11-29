@@ -242,10 +242,12 @@
     "aliases": [],
     "slug": "fletcher-penney",
     "url": "https://fletcherpenney.net/",
+    "github_id": "fletcher",
+    "x_id": "multimarkdown",
     "state": "active",
     "source": "c:\notes",
     "added": "2026-11-22",
-    "updated": "2026-11-24",
+    "updated": "2026-11-29",
     "organizations": [],
     "tags": [],
     "id": "people/fletcher-penney",
@@ -2099,6 +2101,31 @@
     ],
     "id": "tools/multimarkdown",
     "path": "references/tools/multimarkdown.md"
+  },
+  {
+    "type": "App",
+    "slug": "multimarkdown-composer",
+    "title": "MultiMarkdown Composer",
+    "aliases": [],
+    "url": "https://multimarkdown.com/",
+    "organizations": [],
+    "people": [
+      "fletcher-penney"
+    ],
+    "integrations": [],
+    "state": "active",
+    "source": "people/fletcher-penney",
+    "added": "2026-11-29",
+    "updated": "",
+    "tags": [
+      "tool",
+      "editor",
+      "macos",
+      "ios",
+      "paid"
+    ],
+    "id": "tools/multimarkdown-composer",
+    "path": "references/tools/multimarkdown-composer.md"
   },
   {
     "type": "Technology",
