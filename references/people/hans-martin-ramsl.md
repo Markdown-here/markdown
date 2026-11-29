@@ -28,7 +28,7 @@ tags:
 
 ## Products
 
-- [Markdown 101](../resources/markdown-101-ramsl.md)
+- [Markdown 101](../resources/markdown-101-ramsl.md) - Book
 
 ## Positions
 

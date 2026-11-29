@@ -29,7 +29,7 @@ tags:
 
 ## Products
 
-- [Org mode](../resources/org-mode.md)
+- [Org mode](../resources/org-mode.md) - Technology
 
 ## Positions
 

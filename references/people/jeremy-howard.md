@@ -29,7 +29,7 @@ tags:
 
 ## Products
 
-- [llms.txt](../resources/llms-txt.md)
+- [llms.txt](../resources/llms-txt.md) - Resource
 
 ## Positions
 

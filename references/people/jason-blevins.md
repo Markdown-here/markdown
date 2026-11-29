@@ -30,8 +30,8 @@ tags:
 
 ## Products
 
-- [markdown-mode](../tools/markdown-mode.md)
-- [Guide to Markdown Mode for Emacs](../resources/markdown-mode-book.md)
+- [markdown-mode](../tools/markdown-mode.md) - App
+- [Guide to Markdown Mode for Emacs](../resources/markdown-mode-book.md) - Book
 
 ## Positions
 

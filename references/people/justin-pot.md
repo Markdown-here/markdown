@@ -28,8 +28,8 @@ tags:
 
 ## Products
 
-- [Learning Markdown](../resources/learning-markdown.md)
-- [How to Use Markdown](../resources/how-to-use-markdown.md)
+- [Learning Markdown](../resources/learning-markdown.md) - Book
+- [How to Use Markdown](../resources/how-to-use-markdown.md) - Article
 
 ## Positions
 

@@ -30,7 +30,7 @@ tags:
 
 ## Products
 
-- [micromark](../tools/micromark.md)
+- [micromark](../tools/micromark.md) - Technology
 
 ## Positions
 

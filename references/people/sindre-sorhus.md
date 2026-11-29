@@ -31,7 +31,7 @@ tags:
 
 ## Products
 
-- [github-markdown-css](../tools/github-markdown-css.md)
+- [github-markdown-css](../tools/github-markdown-css.md) - Technology
 
 ## Positions
 

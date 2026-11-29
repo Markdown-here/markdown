@@ -1,5 +1,5 @@
 ---
-type: Post
+type: Article
 slug: how-markdown-took-over-the-world
 title: How Markdown Took Over the World
 url: https://www.anildash.com/2026/01/09/how-markdown-took-over-the-world/

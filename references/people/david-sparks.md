@@ -28,7 +28,7 @@ tags:
 
 ## Products
 
-- [The MacSparky Markdown Field Guide](../resources/macsparky-markdown-field-guide.md)
+- [The MacSparky Markdown Field Guide](../resources/macsparky-markdown-field-guide.md) - Book
 
 ## Positions
 

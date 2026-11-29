@@ -31,7 +31,7 @@ tags:
 
 ## Products
 
-- [The Markdown Handbook](../resources/md-handbook.md)
+- [The Markdown Handbook](../resources/md-handbook.md) - Resource
 
 ## Positions
 

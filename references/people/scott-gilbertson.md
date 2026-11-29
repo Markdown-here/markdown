@@ -28,7 +28,7 @@ tags:
 
 ## Products
 
-- [The Eternal Truth of Markdown](../resources/the-eternal-truth-of-markdown.md)
+- [The Eternal Truth of Markdown](../resources/the-eternal-truth-of-markdown.md) - Article
 
 ## Positions
 

@@ -28,7 +28,7 @@ tags:
 
 ## Products
 
-- [Writing in Markdown](../resources/writing-in-markdown.md)
+- [Writing in Markdown](../resources/writing-in-markdown.md) - Book
 
 ## Positions
 

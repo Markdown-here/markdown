@@ -28,7 +28,7 @@ tags:
 
 ## Products
 
-- [Professional Markdown](../resources/professional-markdown.md)
+- [Professional Markdown](../resources/professional-markdown.md) - Book
 
 ## Positions
 

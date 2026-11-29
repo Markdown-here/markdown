@@ -27,8 +27,8 @@ Technology magazine that has published several pieces on Markdown.
 
 ## Products
 
-- [The Eternal Truth of Markdown](../resources/the-eternal-truth-of-markdown.md)
-- [How to Use Markdown](../resources/how-to-use-markdown.md)
+- [The Eternal Truth of Markdown](../resources/the-eternal-truth-of-markdown.md) - Article
+- [How to Use Markdown](../resources/how-to-use-markdown.md) - Article
 
 ## People
 

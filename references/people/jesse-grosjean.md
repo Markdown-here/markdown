@@ -31,7 +31,7 @@ tags:
 
 ## Products
 
-- [WriteRoom](../tools/writeroom.md)
+- [WriteRoom](../tools/writeroom.md) - App
 
 ## Positions
 

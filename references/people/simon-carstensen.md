@@ -28,7 +28,7 @@ tags:
 
 ## Products
 
-- [Jottit](../tools/jottit.md)
+- [Jottit](../tools/jottit.md) - Service
 
 ## Positions
 

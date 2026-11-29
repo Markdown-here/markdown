@@ -31,7 +31,7 @@ tags:
 
 ## Products
 
-- [Markdown Mark](../resources/markdown-mark.md)
+- [Markdown Mark](../resources/markdown-mark.md) - Resource
 
 ## Positions
 

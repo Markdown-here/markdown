@@ -30,10 +30,10 @@ tags:
 
 ## Products
 
-- [nvALT](../tools/nvalt.md)
-- [nvUltra](../tools/nvultra.md)
-- [Marked](../tools/marked.md)
-- [Cheaters](../tools/cheaters.md)
+- [nvALT](../tools/nvalt.md) - App
+- [nvUltra](../tools/nvultra.md) - App
+- [Marked](../tools/marked.md) - App
+- [Cheaters](../tools/cheaters.md) - App
 - [Apex](../tools/apex.md) - Markdown processor
 
 ## Positions

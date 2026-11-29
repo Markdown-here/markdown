@@ -30,8 +30,8 @@ tags:
 
 ## Products
 
-- [Hike](../tools/hike.md)
-- [BlogMore](../tools/blogmore.md)
+- [Hike](../tools/hike.md) - App
+- [BlogMore](../tools/blogmore.md) - App
 
 ## Positions
 

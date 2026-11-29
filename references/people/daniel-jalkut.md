@@ -28,7 +28,7 @@ tags:
 
 ## Products
 
-- [MarsEdit](../tools/marsedit.md)
+- [MarsEdit](../tools/marsedit.md) - App
 
 ## Positions
 

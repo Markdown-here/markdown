@@ -42,7 +42,7 @@ tags:
 
 ## Products
 
-- 
+- [Name](../tools/slug.md) - App
 
 ## Positions
 

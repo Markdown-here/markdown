@@ -28,9 +28,9 @@ tags:
 
 ## Products
 
-- [Pandoc](../tools/pandoc.md)
-- [CommonMark Spec](../resources/commonmark-spec.md)
-- [cmark](../tools/cmark.md)
+- [Pandoc](../tools/pandoc.md) - App
+- [CommonMark Spec](../resources/commonmark-spec.md) - Resource
+- [cmark](../tools/cmark.md) - Technology
 
 ## Positions
 

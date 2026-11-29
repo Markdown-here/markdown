@@ -28,7 +28,7 @@ tags:
 
 ## Products
 
-- [What's Up With Markdown](../resources/whats-up-with-markdown.md)
+- [What's Up With Markdown](../resources/whats-up-with-markdown.md) - Article
 
 ## Positions
 

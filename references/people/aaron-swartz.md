@@ -28,9 +28,9 @@ tags:
 
 ## Products
 
-- [Markdown](../resources/daring-fireball-markdown.md)
-- [html2text](../tools/html2text.md)
-- [Jottit](../tools/jottit.md)
+- [Markdown](../resources/daring-fireball-markdown.md) - Resource
+- [html2text](../tools/html2text.md) - Technology
+- [Jottit](../tools/jottit.md) - Service
 
 ## Positions
 

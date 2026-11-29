@@ -27,7 +27,7 @@ Small Mac software company, founded by [Daniel Jalkut](../people/daniel-jalkut.m
 
 ## Products
 
-- [MarsEdit](../tools/marsedit.md)
+- [MarsEdit](../tools/marsedit.md) - App
 
 ## People
 

@@ -28,7 +28,7 @@ tags:
 
 ## Products
 
-- [Word to Markdown](../tools/word-to-markdown.md)
+- [Word to Markdown](../tools/word-to-markdown.md) - App
 
 ## Positions
 

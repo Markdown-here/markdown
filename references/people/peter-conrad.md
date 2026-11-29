@@ -28,7 +28,7 @@ tags:
 
 ## Products
 
-- [Markdown Dreams](../resources/markdown-dreams.md)
+- [Markdown Dreams](../resources/markdown-dreams.md) - Book
 
 ## Positions
 

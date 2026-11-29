@@ -28,7 +28,7 @@ AI research and development lab that builds practical products. Published the [l
 
 ## Products
 
-- [llms.txt](../resources/llms-txt.md)
+- [llms.txt](../resources/llms-txt.md) - Resource
 
 ## People
 

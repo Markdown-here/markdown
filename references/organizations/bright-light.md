@@ -28,7 +28,7 @@ Independent studio in Kerikeri, New Zealand, that makes games, apps, and free op
 
 ## Products
 
-- [Mark-us-Down](../tools/mark-us-down.md)
+- [Mark-us-Down](../tools/mark-us-down.md) - App
 
 ## People
 

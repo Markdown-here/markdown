@@ -27,7 +27,7 @@ Independent company that makes the Vivaldi web browser, whose built-in Notes sup
 
 ## Products
 
-- [What Is Markdown and Why Should You Care](../resources/what-is-markdown-vivaldi.md)
+- [What Is Markdown and Why Should You Care](../resources/what-is-markdown-vivaldi.md) - Article
 
 ## People
 

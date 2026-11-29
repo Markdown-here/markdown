@@ -25,6 +25,7 @@ Everything is also exported to [`references.json`](references.json) for AI agent
 - Cross-references use slugs: `people: [john-macfarlane]`, `organizations: [commonmark]`. The build fails if a slug doesn't exist.
 - Every entry with `people:` also has a `## People` section, after `## References`, with one line per person and their role, like `- [Kev Quirk](../people/kev-quirk.md) - creator`. Use a role the sources support (author, creator, maintainer, editor) or leave it off. The site shows people there, not in the box under the title.
 - Likewise, every entry with `organizations:` has a `## Organizations` section, after `## People` (or `## References`), like `- [Microsoft](../organizations/microsoft.md) - maker`. Roles: publisher, maker, maintainer, founder, and so on, only where the sources support them.
+- Each line under `## Products` on a person or organization ends with what the work is, using its `type`, like `- [How Markdown Took Over the World](../resources/how-markdown-took-over-the-world.md) - Article`. A short description can follow, as in `- App, with Brett Terpstra`.
 
 ## Common fields
 

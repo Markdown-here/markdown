@@ -29,8 +29,8 @@ tags:
 
 ## Products
 
-- [Material for MkDocs](../tools/material-for-mkdocs.md)
-- [Zensical](../tools/zensical.md)
+- [Material for MkDocs](../tools/material-for-mkdocs.md) - App
+- [Zensical](../tools/zensical.md) - App
 
 ## Positions
 

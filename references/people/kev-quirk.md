@@ -30,7 +30,7 @@ tags:
 
 ## Products
 
-- [Pure Blog](../tools/pure-blog.md)
+- [Pure Blog](../tools/pure-blog.md) - App
 
 ## Positions
 

@@ -29,7 +29,7 @@ Website about open source software and desktop Linux, written with beginners in 
 
 ## Products
 
-- [11 Best Markdown Editors for Linux](../resources/best-markdown-editors-linux-itsfoss.md)
+- [11 Best Markdown Editors for Linux](../resources/best-markdown-editors-linux-itsfoss.md) - Article
 
 ## People
 

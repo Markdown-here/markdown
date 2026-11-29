@@ -28,8 +28,8 @@ International community that makes free and open source software: the Plasma des
 
 ## Products
 
-- [ghostwriter](../tools/ghostwriter.md)
-- [Marknote](../tools/marknote.md)
+- [ghostwriter](../tools/ghostwriter.md) - App
+- [Marknote](../tools/marknote.md) - App
 
 ## People
 

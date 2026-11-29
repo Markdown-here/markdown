@@ -28,8 +28,8 @@ tags:
 
 ## Products
 
-- [Using Markdown](../resources/using-markdown.md)
-- [Getting Started With Markdown](../resources/getting-started-with-markdown.md)
+- [Using Markdown](../resources/using-markdown.md) - Book
+- [Getting Started With Markdown](../resources/getting-started-with-markdown.md) - Article
 
 ## Positions
 

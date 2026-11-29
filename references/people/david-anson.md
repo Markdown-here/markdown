@@ -30,7 +30,7 @@ tags:
 
 ## Products
 
-- [markdownlint](../tools/markdownlint.md)
+- [markdownlint](../tools/markdownlint.md) - App
 
 ## Positions
 

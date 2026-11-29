@@ -30,7 +30,7 @@ tags:
 
 ## Products
 
-- [How Markdown Took Over the World](../resources/how-markdown-took-over-the-world.md)
+- [How Markdown Took Over the World](../resources/how-markdown-took-over-the-world.md) - Article
 
 ## Positions
 

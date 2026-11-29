@@ -27,7 +27,7 @@ Maker of [Visual Studio Code](../tools/vs-code.md), one of the most popular Mark
 
 ## Products
 
-- [Visual Studio Code](../tools/vs-code.md)
+- [Visual Studio Code](../tools/vs-code.md) - App
 
 ## People
 

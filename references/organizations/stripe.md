@@ -27,7 +27,7 @@ Payments company that created [Markdoc](../tools/markdoc.md) to power its public
 
 ## Products
 
-- [Markdoc](../tools/markdoc.md)
+- [Markdoc](../tools/markdoc.md) - Technology
 
 ## People
 

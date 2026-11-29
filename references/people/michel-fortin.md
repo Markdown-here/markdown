@@ -30,7 +30,7 @@ tags:
 
 ## Products
 
-- [PHP Markdown](../tools/php-markdown.md)
+- [PHP Markdown](../tools/php-markdown.md) - Technology
 
 ## Positions
 

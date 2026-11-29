@@ -28,8 +28,8 @@ tags:
 
 ## Products
 
-- [CodeMirror](../tools/codemirror.md)
-- [ProseMirror](../tools/prosemirror.md)
+- [CodeMirror](../tools/codemirror.md) - Technology
+- [ProseMirror](../tools/prosemirror.md) - Technology
 
 ## Positions
 

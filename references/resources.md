@@ -22,7 +22,7 @@ Books, specs, guides, articles, and videos about Markdown. 46 entries. Schema: [
 | [GitHub Flavored Markdown Spec](resources/gfm-spec.md) | Resource | active | `#spec` `#free` | <https://github.github.com/gfm/> |
 | [GitHub for Beginners: Getting Started with Markdown](resources/github-for-beginners-markdown.md) | Article | active | `#article` `#tutorial` `#beginner` | <https://github.blog/developer-skills/github/github-for-beginners-getting-started-with-markdown/> |
 | [Guide to Markdown Mode for Emacs](resources/markdown-mode-book.md) | Book | active | `#book` `#paid` | <https://leanpub.com/markdown-mode> |
-| [How Markdown Took Over the World](resources/how-markdown-took-over-the-world.md) | Post | active | `#article` `#history` | <https://www.anildash.com/2026/01/09/how-markdown-took-over-the-world/> |
+| [How Markdown Took Over the World](resources/how-markdown-took-over-the-world.md) | Article | active | `#article` `#history` | <https://www.anildash.com/2026/01/09/how-markdown-took-over-the-world/> |
 | [How to Use Markdown](resources/how-to-use-markdown.md) | Article | active | `#article` `#beginner` | <https://www.wired.com/story/how-to-use-markdown/> |
 | [I compared Marp and Reveal.js with the same content](resources/marp-vs-revealjs-classmethod.md) | Article | broken | `#article` `#slides` | <https://dev.classmethod.jp/articles/marp-vs-revealjs-markdown-presentation-tools-comparison/> |
 | [Introducing Markdown](resources/introducing-markdown.md) | Article | active | `#article` `#history` | <https://daringfireball.net/2004/03/introducing_markdown> |

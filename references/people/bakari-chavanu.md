@@ -28,7 +28,7 @@ tags:
 
 ## Products
 
-- [Learning Markdown](../resources/learning-markdown.md)
+- [Learning Markdown](../resources/learning-markdown.md) - Book
 
 ## Positions
 

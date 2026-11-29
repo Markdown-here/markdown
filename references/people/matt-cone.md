@@ -32,9 +32,9 @@ tags:
 
 ## Products
 
-- [The Markdown Guide (book)](../resources/the-markdown-guide-book.md)
-- [Markdown Guide (website)](../resources/markdown-guide.md)
-- [JotBird](../resources/jotbird.md): publish Markdown as a web page
+- [The Markdown Guide (book)](../resources/the-markdown-guide-book.md) - Book
+- [Markdown Guide (website)](../resources/markdown-guide.md) - Resource
+- [JotBird](../resources/jotbird.md) - Resource for publishing Markdown as a web page
 
 ## Positions
 

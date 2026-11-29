@@ -36,7 +36,7 @@ tags:
 
 ## Products
 
-- 
+- [Name](../tools/slug.md) - App
 
 ## People
 

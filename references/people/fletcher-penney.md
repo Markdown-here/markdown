@@ -32,9 +32,9 @@ tags:
 
 ## Products
 
-- [MultiMarkdown](../tools/multimarkdown.md)
-- [MultiMarkdown Composer](../tools/multimarkdown-composer.md)
-- [nvUltra](../tools/nvultra.md), with [Brett Terpstra](brett-terpstra.md)
+- [MultiMarkdown](../tools/multimarkdown.md) - Technology
+- [MultiMarkdown Composer](../tools/multimarkdown-composer.md) - App
+- [nvUltra](../tools/nvultra.md) - App, with [Brett Terpstra](brett-terpstra.md)
 
 ## Positions
 

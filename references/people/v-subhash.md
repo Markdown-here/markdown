@@ -28,7 +28,7 @@ tags:
 
 ## Products
 
-- [CommonMark Ready Reference](../resources/commonmark-ready-reference.md)
+- [CommonMark Ready Reference](../resources/commonmark-ready-reference.md) - Book
 
 ## Positions
 
