@@ -22,7 +22,7 @@ tags:
 
 ## Bio
 
-> Creator of [MultiMarkdown](../tools/multimarkdown.md), which adds tables, footnotes, citations, and more to Markdown, and of the [MultiMarkdown Composer](../tools/multimarkdown-composer.md) editor. MultiMarkdown 7 came out in November 2025. His own site uses MultiMarkdown as its content system. [1]
+> Creator of [MultiMarkdown](../tools/multimarkdown.md), which adds tables, footnotes, citations, and more to Markdown, and of the [MultiMarkdown Composer](../tools/multimarkdown-composer.md) editor. MultiMarkdown 7 came out in November 2025. The fletcherpenney.net site itself runs on MultiMarkdown. [1]
 
 ## References
 
