@@ -326,7 +326,7 @@ Editors, converters, libraries, and services. 324 entries. Schema: [README.md](R
 | [WriteRoom](tools/writeroom.md) | App | active | `#editor` `#macos` `#paid` | <https://www.hogbaysoftware.com/writeroom/> |
 | [Yank Note](tools/yank-note.md) | App | active | `#editor` `#windows` `#macos` `#linux` `#open-source` | <https://yank-note.com/> |
 | [Yay](tools/yay.md) | App | active | `#editor` `#macos` `#free` | <https://yay.myanmars.app/> |
-| [Yiana Writer](tools/yiana-writer.md) | App | active | `#editor` | <https://yiana.dev/> |
+| [Yiana Writer](tools/yiana-writer.md) | App | active | `#editor` `#macos` | <https://yiana.dev/> |
 | [Zed](tools/zed.md) | App | active | `#editor` `#windows` `#macos` `#linux` `#open-source` | <https://zed.dev/> |
 | [ZenNotes](tools/zennotes.md) | App | active | `#notes` | <https://zennotes.org/> |
 | [Zensical](tools/zensical.md) | App | active | `#static-site` `#cli` `#open-source` | <https://github.com/zensical/zensical> |

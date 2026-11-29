@@ -284,6 +284,27 @@
     "path": "references/organizations/wired.md"
   },
   {
+    "type": "Organization",
+    "slug": "zed-industries",
+    "title": "Zed Industries",
+    "aliases": [],
+    "url": "https://zed.dev/",
+    "x_id": "zeddotdev",
+    "instagram_id": "zed.industries",
+    "state": "active",
+    "source": "personal use",
+    "added": "2026-11-29",
+    "updated": "",
+    "people": [
+      "nathan-sobo",
+      "antonio-scandurra",
+      "max-brunsfeld"
+    ],
+    "tags": [],
+    "id": "organizations/zed-industries",
+    "path": "references/organizations/zed-industries.md"
+  },
+  {
     "type": "Person",
     "first_name": "Aaron",
     "last_name": "Swartz",
@@ -410,6 +431,28 @@
     "id": "people/anil-dash",
     "title": "Anil Dash",
     "path": "references/people/anil-dash.md"
+  },
+  {
+    "type": "Person",
+    "first_name": "Antonio",
+    "last_name": "Scandurra",
+    "aliases": [],
+    "slug": "antonio-scandurra",
+    "url": "https://zed.dev/team",
+    "linkedin_id": "antonio-scandurra-41975b26a",
+    "x_id": "as__cii",
+    "github_id": "as-cii",
+    "state": "active",
+    "source": "personal use",
+    "added": "2026-11-29",
+    "updated": "",
+    "organizations": [
+      "zed-industries"
+    ],
+    "tags": [],
+    "id": "people/antonio-scandurra",
+    "title": "Antonio Scandurra",
+    "path": "references/people/antonio-scandurra.md"
   },
   {
     "type": "Person",
@@ -753,6 +796,25 @@
   },
   {
     "type": "Person",
+    "first_name": "Ian",
+    "last_name": "Chen",
+    "aliases": [],
+    "slug": "ian-chen",
+    "url": "https://www.linkedin.com/in/ianchen83/",
+    "linkedin_id": "ianchen83",
+    "country": "Singapore",
+    "state": "active",
+    "source": "personal use",
+    "added": "2026-11-29",
+    "updated": "",
+    "organizations": [],
+    "tags": [],
+    "id": "people/ian-chen",
+    "title": "Ian Chen",
+    "path": "references/people/ian-chen.md"
+  },
+  {
+    "type": "Person",
     "first_name": "Jason",
     "last_name": "Blevins",
     "aliases": [],
@@ -1027,6 +1089,27 @@
   },
   {
     "type": "Person",
+    "first_name": "Max",
+    "last_name": "Brunsfeld",
+    "aliases": [],
+    "slug": "max-brunsfeld",
+    "url": "https://zed.dev/team",
+    "linkedin_id": "max-brunsfeld-12528840",
+    "x_id": "maxbrunsfeld",
+    "state": "active",
+    "source": "personal use",
+    "added": "2026-11-29",
+    "updated": "",
+    "organizations": [
+      "zed-industries"
+    ],
+    "tags": [],
+    "id": "people/max-brunsfeld",
+    "title": "Max Brunsfeld",
+    "path": "references/people/max-brunsfeld.md"
+  },
+  {
+    "type": "Person",
     "first_name": "Michel",
     "last_name": "Fortin",
     "aliases": [],
@@ -1042,6 +1125,27 @@
     "id": "people/michel-fortin",
     "title": "Michel Fortin",
     "path": "references/people/michel-fortin.md"
+  },
+  {
+    "type": "Person",
+    "first_name": "Nathan",
+    "last_name": "Sobo",
+    "aliases": [],
+    "slug": "nathan-sobo",
+    "url": "https://zed.dev/team",
+    "linkedin_id": "nathan-sobo-92b46720",
+    "x_id": "nathansobo",
+    "state": "active",
+    "source": "personal use",
+    "added": "2026-11-29",
+    "updated": "",
+    "organizations": [
+      "zed-industries"
+    ],
+    "tags": [],
+    "id": "people/nathan-sobo",
+    "title": "Nathan Sobo",
+    "path": "references/people/nathan-sobo.md"
   },
   {
     "type": "Person",
@@ -1225,6 +1329,25 @@
     "id": "people/the-phm",
     "title": "The PHM",
     "path": "references/people/the-phm.md"
+  },
+  {
+    "type": "Person",
+    "first_name": "Thomas",
+    "last_name": "Brouard",
+    "aliases": [],
+    "slug": "thomas-brouard",
+    "url": "https://brrd.fr/",
+    "github_id": "brrd",
+    "country": "France",
+    "state": "active",
+    "source": "personal use",
+    "added": "2026-11-29",
+    "updated": "",
+    "organizations": [],
+    "tags": [],
+    "id": "people/thomas-brouard",
+    "title": "Thomas Brouard",
+    "path": "references/people/thomas-brouard.md"
   },
   {
     "type": "Person",
@@ -2331,12 +2454,14 @@
     "aliases": [],
     "url": "https://github.com/brrd/abricotine",
     "organizations": [],
-    "people": [],
+    "people": [
+      "thomas-brouard"
+    ],
     "integrations": [],
     "state": "stale",
     "source": "resources/best-markdown-editors-linux-itsfoss",
     "added": "2026-11-29",
-    "updated": "",
+    "updated": "2026-11-29",
     "tags": [
       "tool",
       "editor",
@@ -9525,16 +9650,20 @@
     "title": "Yiana Writer",
     "aliases": [],
     "url": "https://yiana.dev/",
+    "x_id": "YianaWriter",
     "organizations": [],
-    "people": [],
+    "people": [
+      "ian-chen"
+    ],
     "integrations": [],
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-63/",
     "added": "2026-11-29",
-    "updated": "",
+    "updated": "2026-11-29",
     "tags": [
       "tool",
-      "editor"
+      "editor",
+      "macos"
     ],
     "id": "tools/yiana-writer",
     "path": "references/tools/yiana-writer.md"
@@ -9545,13 +9674,19 @@
     "title": "Zed",
     "aliases": [],
     "url": "https://zed.dev/",
-    "organizations": [],
-    "people": [],
+    "organizations": [
+      "zed-industries"
+    ],
+    "people": [
+      "nathan-sobo",
+      "antonio-scandurra",
+      "max-brunsfeld"
+    ],
     "integrations": [],
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-41/",
     "added": "2026-11-29",
-    "updated": "",
+    "updated": "2026-11-29",
     "tags": [
       "tool",
       "editor",

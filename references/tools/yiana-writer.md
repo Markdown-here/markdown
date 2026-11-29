@@ -5,19 +5,21 @@ title: Yiana Writer
 aliases:
   - 
 url: https://yiana.dev/
+x_id: YianaWriter
 organizations:
   - 
 people:
-  - 
+  - ian-chen
 integrations:
   - 
 state: active
 source: https://md-handbook.com/blog/markdown-link-no-63/
 added: 2026-11-29
-updated: 
+updated: 2026-11-29
 tags:
   - tool
   - editor
+  - macos
 ---
 
 # Yiana Writer
@@ -33,6 +35,12 @@ Markdown editor that hides the syntax while you write and review.
 ## References
 
 1. <https://yiana.dev/>
+2. <https://discord.com/invite/B96QARKwMw>
+3. <https://www.youtube.com/@YianaWriter>
+
+## People
+
+- [Ian Chen](../people/ian-chen.md) - creator
 
 ## Notes
 

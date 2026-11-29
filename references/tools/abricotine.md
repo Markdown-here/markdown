@@ -8,13 +8,13 @@ url: https://github.com/brrd/abricotine
 organizations:
   - 
 people:
-  - 
+  - thomas-brouard
 integrations:
   - 
 state: stale
 source: resources/best-markdown-editors-linux-itsfoss
 added: 2026-11-29
-updated: 
+updated: 2026-11-29
 tags:
   - tool
   - editor
@@ -34,6 +34,10 @@ Markdown editor that shows the preview inline, in the same pane you type in. Arc
 ## References
 
 1. <https://github.com/brrd/abricotine>
+
+## People
+
+- [Thomas Brouard](../people/thomas-brouard.md) - creator
 
 ## Notes
 
