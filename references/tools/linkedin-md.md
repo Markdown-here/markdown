@@ -39,7 +39,7 @@ Converts the CSV files from a LinkedIn data export into Markdown files. A second
 
 ## People
 
-- [The PHM](../people/the-phm.md)
+- [The PHM](../people/the-phm.md) - creator
 
 ## Notes
 

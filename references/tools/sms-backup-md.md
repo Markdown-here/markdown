@@ -39,7 +39,7 @@ Converts the XML file from the Android app SMS Backup & Restore into Markdown fi
 
 ## People
 
-- [The PHM](../people/the-phm.md)
+- [The PHM](../people/the-phm.md) - creator
 
 ## Notes
 

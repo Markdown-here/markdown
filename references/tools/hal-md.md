@@ -27,7 +27,7 @@ tags:
 
 ## Summary
 
-Personal relationship management in plain Markdown files, like a personal CRM you own forever. It is a set of templates (Person, Organization, Place, Chat, Call, Post, Product, Video) with YAML frontmatter and instructions, meant for a notes app such as [Obsidian](obsidian.md) or [SilverBullet](silverbullet.md). People link to each other with wikilinks, so the graph view becomes a map of your network. It also includes Python helper modules and tools. MIT licensed.
+Personal relationship management in plain Markdown files, like a personal CRM you own forever. It is a set of templates (Person, Organization, Place, Chat, Call, Post, Product, Video) with YAML frontmatter and instructions, meant for a notes app such as [Obsidian](obsidian.md) or [SilverBullet](silverbullet.md). People link to each other with `[[wikilinks]]`, so the graph view becomes a map of your network. It also includes Python helper modules and tools. MIT licensed.
 
 ## Quotes
 
@@ -39,7 +39,7 @@ Personal relationship management in plain Markdown files, like a personal CRM yo
 
 ## People
 
-- [The PHM](../people/the-phm.md)
+- [The PHM](../people/the-phm.md) - creator
 
 ## Notes
 

@@ -38,7 +38,7 @@ Python library that holds messages and converts them to Markdown, with the suppo
 
 ## People
 
-- [The PHM](../people/the-phm.md)
+- [The PHM](../people/the-phm.md) - creator
 
 ## Notes
 

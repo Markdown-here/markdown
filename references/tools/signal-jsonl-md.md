@@ -40,7 +40,7 @@ Converts a Signal Android chat export (`main.jsonl` plus its media files) into o
 
 ## People
 
-- [The PHM](../people/the-phm.md)
+- [The PHM](../people/the-phm.md) - creator
 
 ## Notes
 
