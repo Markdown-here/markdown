@@ -201,6 +201,22 @@
           {{- $content = replaceRE (printf ` ?\[%s\]([^(:]|$)` (index . 1)) "${1}" $content -}}
         {{- end -}}
       {{- end -}}
+      {{- /* Then number what's left from 1, and point the citations at the new
+           numbers, so a page never starts its References at 2. Two passes through
+           a placeholder, so [2]->[1] and [1]->... can't collide. */ -}}
+      {{- with findRESubmatch `(?s)\n## References\n(.*?)(?:\n## |\z)` $content 1 -}}
+        {{- $old := index (index . 0) 1 -}}
+        {{- $new := $old -}}
+        {{- range $i, $n := $listed -}}
+          {{- $to := string (add $i 1) -}}
+          {{- if ne $n $to -}}
+            {{- $new = replaceRE (printf `(?m)^%s\. ` $n) (printf "§%s§. " $to) $new -}}
+            {{- $content = replaceRE (printf `\[%s\]([^(:]|$)` $n) (printf "[§%s§]${1}" $to) $content -}}
+          {{- end -}}
+        {{- end -}}
+        {{- $content = replace $content $old $new -}}
+        {{- $content = replaceRE "§(\\d+)§" "${1}" $content -}}
+      {{- end -}}
       {{- $parts := split $content "\n## " -}}
       {{- $kept := slice (index $parts 0) -}}
       {{- range after 1 $parts -}}
