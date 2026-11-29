@@ -10,7 +10,7 @@ Editors, converters, libraries, and services. 324 entries. Schema: [README.md](R
 
 | Name | Type | State | Tags | Link |
 |:---|:---|:---|:---|:---|
-| [Abricotine](tools/abricotine.md) | App | stale | `#editor` `#open-source` | <https://github.com/brrd/abricotine> |
+| [Abricotine](tools/abricotine.md) | App | stale | `#eol` `#editor` `#open-source` | <https://github.com/brrd/abricotine> |
 | [Abyss](tools/abyss.md) | App | active | `#editor` `#macos` `#ios` | <https://abyss.md/> |
 | [acreom](tools/acreom.md) | App | active | `#notes` | <https://acreom.com/> |
 | [Advanced Slides](tools/obsidian-advanced-slides.md) | App | active | `#slides` `#open-source` | <https://github.com/MSzturc/obsidian-advanced-slides> |
@@ -23,9 +23,9 @@ Editors, converters, libraries, and services. 324 entries. Schema: [README.md](R
 | [Apex](tools/apex.md) | App | active | `#converter` `#cli` `#macos` `#linux` `#open-source` | <https://apexmarkdown.org/> |
 | [Apostrophe](tools/apostrophe.md) | App | active | `#editor` `#linux` `#open-source` | <https://apps.gnome.org/Apostrophe/> |
 | [Aster](tools/aster.md) | App | active | `#editor` `#open-source` | <https://github.com/kumarUjjawal/aster> |
-| [Atom](tools/atom.md) | App | stale | `#editor` `#windows` `#macos` `#linux` `#open-source` | <https://github.com/atom/atom> |
+| [Atom](tools/atom.md) | App | stale | `#eol` `#editor` `#windows` `#macos` `#linux` `#open-source` | <https://github.com/atom/atom> |
 | [Autype](tools/autype.md) | Service | active | `#web` | <https://autype.com/> |
-| [Babelmark 2](tools/babelmark-2.md) | App | stale | `#web` | <https://johnmacfarlane.net/babelmark2/> |
+| [Babelmark 2](tools/babelmark-2.md) | App | stale | `#eol` `#web` | <https://johnmacfarlane.net/babelmark2/> |
 | [Babelmark 3](tools/babelmark.md) | App | active | `#web` `#free` | <https://babelmark.github.io/> |
 | [Bear](tools/bear.md) | App | active | `#notes` `#macos` `#ios` `#web` `#freemium` | <https://bear.app/> |
 | [Binderus](tools/binderus.md) | App | active | `#notes` `#windows` `#macos` `#linux` `#open-source` | <https://www.binderus.com/> |
@@ -258,7 +258,7 @@ Editors, converters, libraries, and services. 324 entries. Schema: [README.md](R
 | [QOwnNotes](tools/qownnotes.md) | App | active | `#notes` `#windows` `#macos` `#linux` `#open-source` | <https://www.qownnotes.org/> |
 | [Quarkdown](tools/quarkdown.md) | Technology | active | `#slides` `#static-site` `#open-source` | <https://quarkdown.com/> |
 | [Quarto](tools/quarto.md) | App | watch | `#slides` `#converter` `#static-site` `#windows` `#macos` `#linux` `#cli` `#free` `#open-source` | <https://quarto.org/> |
-| [Quillnote](tools/quillnote.md) | App | stale | `#notes` `#android` `#open-source` | <https://github.com/msoultanidis/quillnote> |
+| [Quillnote](tools/quillnote.md) | App | stale | `#eol` `#notes` `#android` `#open-source` | <https://github.com/msoultanidis/quillnote> |
 | [Quillpad](tools/quillpad.md) | App | active | `#notes` `#android` `#open-source` | <https://quillpad.github.io/> |
 | [Read the Docs](tools/read-the-docs.md) | Service | active | `#static-site` `#web` `#freemium` | <https://about.readthedocs.com/> |
 | [Readdown](tools/readdown.md) | App | active | `#macos` | <https://heya.studio/readdown/> |
@@ -269,7 +269,7 @@ Editors, converters, libraries, and services. 324 entries. Schema: [README.md](R
 | [ReText](tools/retext.md) | App | active | `#editor` `#linux` `#open-source` | <https://github.com/retext-project/retext> |
 | [reveal.js](tools/reveal-js.md) | Technology | watch | `#slides` `#library` `#web` `#free` `#open-source` | <https://revealjs.com/> |
 | [Rich Markdown Diff](tools/rich-markdown-diff.md) | App | active | `#renderer` `#free` | <https://marketplace.visualstudio.com/items?itemName=phine-apps.rich-markdown-diff> |
-| [Ruslin](tools/ruslin.md) | App | stale | `#notes` `#android` `#open-source` | <https://github.com/ruslin-note/ruslin-android> |
+| [Ruslin](tools/ruslin.md) | App | stale | `#eol` `#notes` `#android` `#open-source` | <https://github.com/ruslin-note/ruslin-android> |
 | [Sarala](tools/sarala.md) | App | active | `#editor` `#windows` `#macos` `#linux` `#free` `#open-source` | <https://sarala.solancer.com/> |
 | [Scratch](tools/scratch.md) | App | active | `#notes` `#open-source` | <https://github.com/erictli/scratch> |
 | [Scrivener](tools/scrivener.md) | App | active | `#editor` `#windows` `#macos` `#ios` `#paid` | <https://www.literatureandlatte.com/scrivener/overview> |

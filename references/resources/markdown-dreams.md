@@ -27,20 +27,9 @@ tags:
 
 A practical survey of Markdown tooling from a working documentation writer, with the most useful part being a breakdown of the kinds of Markdown editors and a platform-by-platform list of them.
 
-## Key takeaways
-
-- Four kinds of editor: dedicated Markdown editors, code editors, general text editors, and browser-based tools.
-- For documentation or other big writing projects, install a dedicated editor; developers can stay in their code editor.
-- Static site tools like Hugo and [MkDocs](../tools/mkdocs.md) add their own extensions on top of Markdown (shortcodes, Python-Markdown Extensions).
-- Editors called out: [Typora](../tools/typora.md) (WYSIWYG), [Joplin](../tools/joplin.md) (notes and to-dos, syncs to OneDrive), [Ghostwriter](../tools/ghostwriter.md), [iA Writer](../tools/ia-writer.md), [Byword](../tools/byword.md), [Caret](../tools/caret.md), [MacDown](../tools/macdown.md).
-
 ## Quotes
 
 > 
-
-## Notes
-
-- 
 
 ## References
 
@@ -49,3 +38,10 @@ A practical survey of Markdown tooling from a working documentation writer, with
 ## People
 
 - [Peter Conrad](../people/peter-conrad.md) - author
+
+## Notes
+
+- Four kinds of editor: dedicated Markdown editors, code editors, general text editors, and browser-based tools.
+- For documentation or other big writing projects, install a dedicated editor; developers can stay in their code editor.
+- Static site tools like Hugo and [MkDocs](../tools/mkdocs.md) add their own extensions on top of Markdown (shortcodes, Python-Markdown Extensions).
+- Editors called out: [Typora](../tools/typora.md) (WYSIWYG), [Joplin](../tools/joplin.md) (notes and to-dos, syncs to OneDrive), [Ghostwriter](../tools/ghostwriter.md), [iA Writer](../tools/ia-writer.md), [Byword](../tools/byword.md), [Caret](../tools/caret.md), [MacDown](../tools/macdown.md).

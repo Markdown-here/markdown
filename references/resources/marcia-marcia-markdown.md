@@ -23,19 +23,9 @@ tags:
 
 A release note for Markdown 1.0b4, and the first pointer to going the other way: HTML back to Markdown with [Aaron Swartz](../people/aaron-swartz.md)'s [html2text](../tools/html2text.md).
 
-## Key takeaways
-
-- [html2text](../tools/html2text.md) turns HTML into readable plain text that happens to be valid Markdown.
-- Round-tripping Markdown → HTML → Markdown can't give back exactly the same document, but it comes close.
-- Markdown and html2text were usable from the Mac OS X Services menu via HumaneText.
-
 ## Quotes
 
 > 
-
-## Notes
-
-- HumaneText made Markdown available in Services-aware apps such as [SubEthaEdit](../tools/subethaedit.md) and TextEdit.
 
 ## References
 
@@ -44,3 +34,10 @@ A release note for Markdown 1.0b4, and the first pointer to going the other way:
 ## People
 
 - [John Gruber](../people/john-gruber.md) - author
+
+## Notes
+
+- [html2text](../tools/html2text.md) turns HTML into readable plain text that happens to be valid Markdown.
+- Round-tripping Markdown → HTML → Markdown can't give back exactly the same document, but it comes close.
+- Markdown and html2text were usable from the Mac OS X Services menu via HumaneText.
+- HumaneText made Markdown available in Services-aware apps such as [SubEthaEdit](../tools/subethaedit.md) and TextEdit.

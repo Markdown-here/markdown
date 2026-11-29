@@ -30,17 +30,9 @@ tags:
 
 An interactive e-book about Markdown for Mac and iOS users, with screencasts and interviews. [John Gruber](../people/john-gruber.md) linked to it approvingly when it came out in 2013.
 
-## Key takeaways
-
-- Markdown started as a clever way to write for the web but has become much more than that.
-
 ## Quotes
 
 > 
-
-## Notes
-
-- 
 
 ## References
 
@@ -50,3 +42,7 @@ An interactive e-book about Markdown for Mac and iOS users, with screencasts and
 
 - [David Sparks](../people/david-sparks.md) - author
 - [Eddie Smith](../people/eddie-smith.md) - author
+
+## Notes
+
+- Markdown started as a clever way to write for the web but has become much more than that.

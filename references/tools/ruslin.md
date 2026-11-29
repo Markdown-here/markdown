@@ -16,6 +16,7 @@ source: https://www.noteapps.ca/
 added: 2026-11-29
 updated:
 tags:
+  - eol
   - tool
   - notes
   - android

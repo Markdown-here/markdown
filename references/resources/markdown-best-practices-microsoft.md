@@ -24,21 +24,9 @@ tags:
 
 The Markdown rules [Microsoft](../organizations/microsoft.md)'s PowerShell documentation team writes by. Not a tutorial: a concrete, enforceable style guide.
 
-## Key takeaways
-
-- [Microsoft](../organizations/microsoft.md)'s docs platform uses [Markdig](../tools/markdig.md), which follows the [CommonMark](../organizations/commonmark.md) spec.
-- Style is enforced with the [markdownlint](../tools/markdownlint.md) VS Code extension (part of the Learn Authoring Pack).
-- One blank line between blocks, never more; no trailing spaces; spaces, not tabs.
-- ATX headings only, in sentence case, one H1 per file, and don't skip levels.
-- Limit lines to 100 characters so Git diffs stay readable.
-
 ## Quotes
 
 > 
-
-## Notes
-
-- 
 
 ## References
 
@@ -47,3 +35,11 @@ The Markdown rules [Microsoft](../organizations/microsoft.md)'s PowerShell docum
 ## Organizations
 
 - [Microsoft](../organizations/microsoft.md) - publisher
+
+## Notes
+
+- [Microsoft](../organizations/microsoft.md)'s docs platform uses [Markdig](../tools/markdig.md), which follows the [CommonMark](../organizations/commonmark.md) spec.
+- Style is enforced with the [markdownlint](../tools/markdownlint.md) VS Code extension (part of the Learn Authoring Pack).
+- One blank line between blocks, never more; no trailing spaces; spaces, not tabs.
+- ATX headings only, in sentence case, one H1 per file, and don't skip levels.
+- Limit lines to 100 characters so Git diffs stay readable.

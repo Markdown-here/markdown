@@ -24,21 +24,17 @@ tags:
 
 A one-page cheat sheet covering Markdown basics and the [YAML](yaml.md) you need for frontmatter.
 
-## Key takeaways
+## Quotes
+
+> 
+
+## References
+
+1. <https://learn-the-web.algonquindesign.ca/topics/markdown-yaml-cheat-sheet/>
+
+## Notes
 
 - [YAML](yaml.md): indent with two spaces; `key: value` pairs; `- ` for list items.
 - `>` folds a multi-line string into one line; `|` keeps the line breaks.
 - Quote strings when in doubt to avoid escaping surprises.
 - YAML at the top of a Markdown file adds structured data: frontmatter.
-
-## Quotes
-
-> 
-
-## Notes
-
-- 
-
-## References
-
-1. <https://learn-the-web.algonquindesign.ca/topics/markdown-yaml-cheat-sheet/>

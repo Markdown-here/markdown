@@ -5,7 +5,7 @@
    Takes dict: href, title, desc (plain text), tags (slice of strings), logo
    (site path like /media/logos/tools/bear.png, or ""). */ -}}
 {{- $tags := slice -}}
-{{- range .tags -}}{{- if and . (ne . "tool") -}}{{- $tags = $tags | append (printf `<span class="mdh-tag">%s</span>` (htmlEscape .)) -}}{{- end -}}{{- end -}}
+{{- range .tags -}}{{- if and . (ne . "tool") -}}{{- $tags = $tags | append (printf `<span class="mdh-tag%s">%s</span>` (cond (eq . "eol") " mdh-tag-eol" "") (htmlEscape .)) -}}{{- end -}}{{- end -}}
 {{- $img := "" -}}
 {{- with .logo -}}{{- $img = printf `<img class="mdh-card-logo" src="%s" alt="" loading="lazy">` (relURL (strings.TrimPrefix "/" .)) -}}{{- end -}}
 {{- $desc := "" -}}

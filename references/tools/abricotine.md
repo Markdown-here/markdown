@@ -16,6 +16,7 @@ source: resources/best-markdown-editors-linux-itsfoss
 added: 2026-11-29
 updated: 2026-11-29
 tags:
+  - eol
   - tool
   - editor
   - open-source

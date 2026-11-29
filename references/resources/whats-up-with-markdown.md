@@ -23,19 +23,9 @@ tags:
 
 Markdown from a [Microsoft](../organizations/microsoft.md) 365 point of view: where it already shows up across Microsoft's products, and why it isn't a single standard.
 
-## Key takeaways
-
-- Markdown works in Teams chat, the SharePoint Markdown web part, Adaptive Cards, Power Automate approvals, Bot Composer, and QnA Maker.
-- Nearly every [GitHub](../organizations/github.md) repo starts with a `README.md`.
-- Markdown isn't a formal standard. SharePoint's web part uses the [Marked](../tools/marked-js.md) syntax; GitHub uses GFM.
-
 ## Quotes
 
 > 
-
-## Notes
-
-- Great source for the Microsoft edition of Markdown 101.
 
 ## References
 
@@ -44,3 +34,10 @@ Markdown from a [Microsoft](../organizations/microsoft.md) 365 point of view: wh
 ## People
 
 - [Bob German](../people/bob-german.md) - author
+
+## Notes
+
+- Markdown works in Teams chat, the SharePoint Markdown web part, Adaptive Cards, Power Automate approvals, Bot Composer, and QnA Maker.
+- Nearly every [GitHub](../organizations/github.md) repo starts with a `README.md`.
+- Markdown isn't a formal standard. SharePoint's web part uses the [Marked](../tools/marked-js.md) syntax; GitHub uses GFM.
+- Great source for the Microsoft edition of Markdown 101.

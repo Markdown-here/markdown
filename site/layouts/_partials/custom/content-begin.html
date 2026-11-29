@@ -19,7 +19,7 @@
 
   {{- /* Tags */ -}}
   {{- $tags := slice -}}
-  {{- range .GetTerms "tags" }}{{ if ne .LinkTitle "tool" }}{{ $tags = $tags | append (printf `<a class="mdh-tag" href="%s">%s</a>` .RelPermalink .LinkTitle) }}{{ end }}{{ end -}}
+  {{- range .GetTerms "tags" }}{{ if ne .LinkTitle "tool" }}{{ $tags = $tags | append (printf `<a class="mdh-tag%s" href="%s">%s</a>` (cond (eq .LinkTitle "eol") " mdh-tag-eol" "") .RelPermalink .LinkTitle) }}{{ end }}{{ end -}}
 
   {{- /* Links: the entry's own url, then github_id, linkedin_id, x_id, instagram_id */ -}}
   {{- $urls := slice -}}

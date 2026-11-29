@@ -27,7 +27,19 @@ tags:
 
 A thorough, friendly walkthrough of the original Markdown syntax, from an author who caught the Markdown bug restoring old texts. Strongest on links (inline, reference, and automatic) and on the editors the author actually uses.
 
-## Key takeaways
+## Quotes
+
+> 
+
+## References
+
+1.
+
+## People
+
+- [William Dyer](../people/william-dyer.md) - author
+
+## Notes
 
 - Gruber created Markdown; [Aaron Swartz](../people/aaron-swartz.md) was its beta tester and contributor.
 - Markdown makes prose easier to read, write, and edit. It's a writing format; HTML is a publishing format.
@@ -38,19 +50,4 @@ A thorough, friendly walkthrough of the original Markdown syntax, from an author
 - Host your own copy of images rather than hot-linking someone else's.
 - Editors the author uses: [Ghostwriter](../tools/ghostwriter.md) (Windows, Linux), [Typora](../tools/typora.md) and [Caret](../tools/caret.md) (cross-platform), [Sublime](../tools/sublime-text.md) and [Atom](../tools/atom.md) for code.
 - Beyond Markdown: [MultiMarkdown](../tools/multimarkdown.md), [Pandoc](../tools/pandoc.md), [Fountain](../tools/fountain.md) (screenplays), [CriticMarkup](../tools/criticmarkup.md) (review marks).
-
-## Quotes
-
-> 
-
-## Notes
-
 - Gruber's original online demo, the Dingus, may be the first online Markdown editor.
-
-## References
-
-1.
-
-## People
-
-- [William Dyer](../people/william-dyer.md) - author

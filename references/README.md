@@ -61,6 +61,7 @@ Each template also keeps its HAL_md-specific fields (`organizations`, `people`, 
 - **Kind (tools):** `tool` (always) `editor` `notes` `converter` `linter` `renderer` `static-site` `diagram` `slides` `library`
 - **Resource type:** `spec` `guide` `tutorial` `cheatsheet` `video` `book` `article` `ai` `service` (a hosted site you use, like JotBird)
 - **Cost:** `free` `paid` `freemium` `open-source`
+- **Status:** `eol` (end of life: its own site or repository says it's discontinued, archived, or no longer maintained). The site shows it in red
 
 ## Adding an entry
 
@@ -80,7 +81,7 @@ Books use `type: Book` and the `book` tag, using [Book.md](../templates/Book.md)
 
 - `people` lists the authors' slugs, `organizations` the publisher's. (In a HAL_md vault, book notes put the author in `slug`; here `slug` is always the entry's own ID.)
 - `read` is the date you finished it (`YYYY-MM-DD`), `rating` is 1–5, `format` is `ebook`, `print`, or `audio`.
-- Your notes go in the body: **Summary**, **Key takeaways**, **Quotes**, **Notes**.
+- Your notes go in the body: **Summary**, **Quotes**, and **Notes** at the bottom.
 
 ## Editing in Obsidian
 

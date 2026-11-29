@@ -23,18 +23,9 @@ tags:
 
 A beginner's guide focused on the handful of rules you need for places like Reddit and Discord, then why Markdown is worth learning and where to go next.
 
-## Key takeaways
-
-- Five basics cover most chat and forum posts: italic, bold, links, images, and blank-line paragraphs.
-- Learn only the rules for the formatting you actually use.
-
 ## Quotes
 
 > 
-
-## Notes
-
-- Suggests [Markdown Live Preview](../tools/markdown-live-preview.md) for practice, and mentions [Typora](../tools/typora.md) and [MarkdownPad](../tools/markdownpad.md).
 
 ## References
 
@@ -47,3 +38,9 @@ A beginner's guide focused on the handful of rules you need for places like Redd
 ## Organizations
 
 - [Wired](../organizations/wired.md) - publisher
+
+## Notes
+
+- Five basics cover most chat and forum posts: italic, bold, links, images, and blank-line paragraphs.
+- Learn only the rules for the formatting you actually use.
+- Suggests [Markdown Live Preview](../tools/markdown-live-preview.md) for practice, and mentions [Typora](../tools/typora.md) and [MarkdownPad](../tools/markdownpad.md).
