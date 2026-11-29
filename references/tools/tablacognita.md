@@ -1,0 +1,41 @@
+---
+type: Service
+slug: tablacognita
+title: TablaCognita
+aliases:
+  - 
+url: https://www.tablacognita.com/
+organizations:
+  - 
+people:
+  - 
+integrations:
+  - 
+state: active
+source: https://md-handbook.com/blog/markdown-link-no-11/
+added: 2026-11-29
+updated: 
+tags:
+  - tool
+  - editor
+  - web
+  - ai
+---
+
+# TablaCognita
+
+## Summary
+
+Browser Markdown editor where you and an AI assistant edit the same document live, via MCP.
+
+## Quotes
+
+> 
+
+## References
+
+1. <https://www.tablacognita.com/>
+
+## Notes
+
+-

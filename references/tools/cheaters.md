@@ -1,0 +1,40 @@
+---
+type: App
+slug: cheaters
+title: Cheaters
+aliases:
+  - 
+url: https://brettterpstra.com/projects/cheaters/
+organizations:
+  - 
+people:
+  - 
+integrations:
+  - 
+state: active
+source: https://md-handbook.com/blog/markdown-link-no-4/
+added: 2026-11-29
+updated: 
+tags:
+  - tool
+  - macos
+  - open-source
+---
+
+# Cheaters
+
+## Summary
+
+Brett Terpstra's collection of HTML cheat sheets, Markdown included, shown in a floating window on the Mac.
+
+## Quotes
+
+> 
+
+## References
+
+1. <https://brettterpstra.com/projects/cheaters/>
+
+## Notes
+
+-
