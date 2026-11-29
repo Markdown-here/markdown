@@ -8,7 +8,8 @@ url: https://nvultra.com/
 organizations:
   - 
 people:
-  - 
+  - brett-terpstra
+  - fletcher-penney
 integrations:
   - 
 state: active
@@ -26,7 +27,7 @@ tags:
 
 ## Summary
 
-Fast, searchable MultiMarkdown notes for Mac, from the makers of nvALT.
+Fast, searchable MultiMarkdown notes for Mac, by Brett Terpstra and Fletcher Penney.
 
 ## Quotes
 

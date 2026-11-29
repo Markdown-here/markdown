@@ -8,7 +8,7 @@ url: https://kevquirk.com/blog/introducing-pure-blog/
 organizations:
   - 
 people:
-  - 
+  - kev-quirk
 integrations:
   - 
 state: active

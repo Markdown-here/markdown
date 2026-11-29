@@ -8,7 +8,7 @@ url: https://github.com/sindresorhus/github-markdown-css
 organizations:
   - 
 people:
-  - 
+  - sindre-sorhus
 integrations:
   - 
 state: active

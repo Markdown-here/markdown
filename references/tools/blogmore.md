@@ -8,7 +8,7 @@ url: https://blogmore.davep.dev/
 organizations:
   - 
 people:
-  - 
+  - dave-pearson
 integrations:
   - 
 state: active

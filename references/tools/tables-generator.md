@@ -19,7 +19,6 @@ tags:
   - tool
   - converter
   - web
-  - free
 ---
 
 # Tables Generator

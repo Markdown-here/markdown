@@ -34,6 +34,7 @@ tags:
 
 - [MultiMarkdown](../tools/multimarkdown.md)
 - [MultiMarkdown Composer](../tools/multimarkdown-composer.md)
+- [nvUltra](../tools/nvultra.md), with [Brett Terpstra](brett-terpstra.md)
 
 ## Positions
 

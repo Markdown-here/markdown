@@ -18,7 +18,6 @@ updated:
 tags:
   - tool
   - web
-  - free
 ---
 
 # Babelmark 2

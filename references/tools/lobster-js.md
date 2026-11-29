@@ -19,7 +19,6 @@ tags:
   - tool
   - library
   - web
-  - open-source
 ---
 
 # Lobster.js

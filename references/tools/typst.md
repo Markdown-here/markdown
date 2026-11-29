@@ -25,7 +25,7 @@ tags:
 
 ## Summary
 
-Markup-based typesetting system, a modern alternative to LaTeX. Not Markdown, but often compared with it.
+Markup-based typesetting system, an alternative to LaTeX. Its markup is its own, not Markdown.
 
 ## Quotes
 

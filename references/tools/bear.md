@@ -27,7 +27,7 @@ tags:
 
 ## Summary
 
-Markdown notes app for Mac, iPhone, and iPad, known for its design and tags.
+Markdown notes app for Mac, iPhone, and iPad, organized with tags.
 
 ## Quotes
 

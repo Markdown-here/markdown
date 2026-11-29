@@ -20,7 +20,6 @@ tags:
   - editor
   - macos
   - ios
-  - paid
 ---
 
 # MultiMarkdown Composer

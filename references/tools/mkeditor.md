@@ -19,7 +19,6 @@ tags:
   - tool
   - editor
   - web
-  - open-source
 ---
 
 # MKEditor

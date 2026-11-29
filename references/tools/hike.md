@@ -8,7 +8,7 @@ url: https://hike.davep.dev/
 organizations:
   - 
 people:
-  - 
+  - dave-pearson
 integrations:
   - 
 state: active

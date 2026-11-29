@@ -8,7 +8,7 @@ url: https://brettterpstra.com/projects/cheaters/
 organizations:
   - 
 people:
-  - 
+  - brett-terpstra
 integrations:
   - 
 state: active

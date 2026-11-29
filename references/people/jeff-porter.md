@@ -21,7 +21,7 @@ tags:
 
 ## Bio
 
-> Journalist who has written in Markdown since 2011. He runs [The Markdown Handbook](../resources/md-handbook.md) and blogs about second-hand Apple gear and software at Wordius. [1][2]
+> Journalist who has written in Markdown since 2011. Runs [The Markdown Handbook](../resources/md-handbook.md) and blogs about second-hand Apple gear and software at Wordius. [1][2]
 
 ## References
 

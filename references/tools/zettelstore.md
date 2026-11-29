@@ -25,7 +25,7 @@ tags:
 
 ## Summary
 
-Software for collecting and linking notes (zettels), with its own markup and Markdown support.
+Software for collecting and linking notes (zettels), with its own markup.
 
 ## Quotes
 

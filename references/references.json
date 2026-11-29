@@ -186,6 +186,24 @@
   },
   {
     "type": "Person",
+    "first_name": "Brett",
+    "last_name": "Terpstra",
+    "aliases": [],
+    "slug": "brett-terpstra",
+    "url": "https://brettterpstra.com/",
+    "github_id": "ttscoff",
+    "state": "active",
+    "source": "https://md-handbook.com/",
+    "added": "2026-11-29",
+    "updated": "",
+    "organizations": [],
+    "tags": [],
+    "id": "people/brett-terpstra",
+    "title": "Brett Terpstra",
+    "path": "references/people/brett-terpstra.md"
+  },
+  {
+    "type": "Person",
     "first_name": "Chikhna",
     "last_name": "Diouf",
     "aliases": [],
@@ -200,6 +218,24 @@
     "id": "people/chikhna-diouf",
     "title": "Chikhna Diouf",
     "path": "references/people/chikhna-diouf.md"
+  },
+  {
+    "type": "Person",
+    "first_name": "Dave",
+    "last_name": "Pearson",
+    "aliases": [],
+    "slug": "dave-pearson",
+    "url": "https://davep.at/",
+    "github_id": "davep",
+    "state": "active",
+    "source": "https://md-handbook.com/",
+    "added": "2026-11-29",
+    "updated": "",
+    "organizations": [],
+    "tags": [],
+    "id": "people/dave-pearson",
+    "title": "Dave Pearson",
+    "path": "references/people/dave-pearson.md"
   },
   {
     "type": "Person",
@@ -293,6 +329,25 @@
   },
   {
     "type": "Person",
+    "first_name": "Jesse",
+    "last_name": "Grosjean",
+    "aliases": [],
+    "slug": "jesse-grosjean",
+    "url": "https://www.hogbaysoftware.com/",
+    "github_id": "jessegrosjean",
+    "x_id": "jessegrosjean",
+    "state": "active",
+    "source": "https://md-handbook.com/",
+    "added": "2026-11-29",
+    "updated": "",
+    "organizations": [],
+    "tags": [],
+    "id": "people/jesse-grosjean",
+    "title": "Jesse Grosjean",
+    "path": "references/people/jesse-grosjean.md"
+  },
+  {
+    "type": "Person",
     "first_name": "John",
     "last_name": "Gruber",
     "aliases": [],
@@ -343,6 +398,24 @@
     "id": "people/justin-pot",
     "title": "Justin Pot",
     "path": "references/people/justin-pot.md"
+  },
+  {
+    "type": "Person",
+    "first_name": "Kev",
+    "last_name": "Quirk",
+    "aliases": [],
+    "slug": "kev-quirk",
+    "url": "https://kevquirk.com/",
+    "github_id": "kevquirk",
+    "state": "active",
+    "source": "https://md-handbook.com/",
+    "added": "2026-11-29",
+    "updated": "",
+    "organizations": [],
+    "tags": [],
+    "id": "people/kev-quirk",
+    "title": "Kev Quirk",
+    "path": "references/people/kev-quirk.md"
   },
   {
     "type": "Person",
@@ -432,6 +505,25 @@
     "id": "people/simon-carstensen",
     "title": "Simon Carstensen",
     "path": "references/people/simon-carstensen.md"
+  },
+  {
+    "type": "Person",
+    "first_name": "Sindre",
+    "last_name": "Sorhus",
+    "aliases": [],
+    "slug": "sindre-sorhus",
+    "url": "https://sindresorhus.com/",
+    "github_id": "sindresorhus",
+    "x_id": "sindresorhus",
+    "state": "active",
+    "source": "https://md-handbook.com/",
+    "added": "2026-11-29",
+    "updated": "",
+    "organizations": [],
+    "tags": [],
+    "id": "people/sindre-sorhus",
+    "title": "Sindre Sorhus",
+    "path": "references/people/sindre-sorhus.md"
   },
   {
     "type": "Person",
@@ -1253,6 +1345,28 @@
   },
   {
     "type": "App",
+    "slug": "abyss",
+    "title": "Abyss",
+    "aliases": [],
+    "url": "https://abyss.md/",
+    "organizations": [],
+    "people": [],
+    "integrations": [],
+    "state": "active",
+    "source": "https://md-handbook.com/blog/markdown-link-no-64/",
+    "added": "2026-11-29",
+    "updated": "",
+    "tags": [
+      "tool",
+      "editor",
+      "macos",
+      "ios"
+    ],
+    "id": "tools/abyss",
+    "path": "references/tools/abyss.md"
+  },
+  {
+    "type": "App",
     "slug": "acreom",
     "title": "acreom",
     "aliases": [],
@@ -1270,6 +1384,70 @@
     ],
     "id": "tools/acreom",
     "path": "references/tools/acreom.md"
+  },
+  {
+    "type": "App",
+    "slug": "annexedit",
+    "title": "AnnexEdit",
+    "aliases": [],
+    "url": "https://annexedit.com/",
+    "organizations": [],
+    "people": [],
+    "integrations": [],
+    "state": "active",
+    "source": "https://md-handbook.com/blog/markdown-link-no-61/",
+    "added": "2026-11-29",
+    "updated": "",
+    "tags": [
+      "tool",
+      "editor",
+      "macos",
+      "paid"
+    ],
+    "id": "tools/annexedit",
+    "path": "references/tools/annexedit.md"
+  },
+  {
+    "type": "App",
+    "slug": "anql",
+    "title": "Anql",
+    "aliases": [],
+    "url": "https://github.com/anqlproject/anql",
+    "organizations": [],
+    "people": [],
+    "integrations": [],
+    "state": "active",
+    "source": "https://md-handbook.com/blog/markdown-link-no-54/",
+    "added": "2026-11-29",
+    "updated": "",
+    "tags": [
+      "tool",
+      "open-source"
+    ],
+    "id": "tools/anql",
+    "path": "references/tools/anql.md"
+  },
+  {
+    "type": "App",
+    "slug": "antalogy",
+    "title": "Antalogy",
+    "aliases": [],
+    "url": "https://antalogy.com/",
+    "organizations": [],
+    "people": [],
+    "integrations": [],
+    "state": "active",
+    "source": "https://md-handbook.com/blog/markdown-link-no-53/",
+    "added": "2026-11-29",
+    "updated": "",
+    "tags": [
+      "tool",
+      "editor",
+      "windows",
+      "free"
+    ],
+    "id": "tools/antalogy",
+    "path": "references/tools/antalogy.md"
   },
   {
     "type": "Service",
@@ -1416,8 +1594,7 @@
     "updated": "",
     "tags": [
       "tool",
-      "web",
-      "free"
+      "web"
     ],
     "id": "tools/babelmark-2",
     "path": "references/tools/babelmark-2.md"
@@ -1498,7 +1675,9 @@
     "aliases": [],
     "url": "https://blogmore.davep.dev/",
     "organizations": [],
-    "people": [],
+    "people": [
+      "dave-pearson"
+    ],
     "integrations": [],
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-14/",
@@ -1576,11 +1755,34 @@
       "tool",
       "editor",
       "macos",
-      "ios",
-      "paid"
+      "ios"
     ],
     "id": "tools/byword",
     "path": "references/tools/byword.md"
+  },
+  {
+    "type": "App",
+    "slug": "caliu",
+    "title": "Caliu",
+    "aliases": [],
+    "url": "https://caliuapp.com/",
+    "organizations": [],
+    "people": [],
+    "integrations": [],
+    "state": "active",
+    "source": "https://md-handbook.com/blog/markdown-link-no-60/",
+    "added": "2026-11-29",
+    "updated": "",
+    "tags": [
+      "tool",
+      "notes",
+      "macos",
+      "ios",
+      "android",
+      "web"
+    ],
+    "id": "tools/caliu",
+    "path": "references/tools/caliu.md"
   },
   {
     "type": "App",
@@ -1613,7 +1815,9 @@
     "aliases": [],
     "url": "https://brettterpstra.com/projects/cheaters/",
     "organizations": [],
-    "people": [],
+    "people": [
+      "brett-terpstra"
+    ],
     "integrations": [],
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-4/",
@@ -1626,6 +1830,28 @@
     ],
     "id": "tools/cheaters",
     "path": "references/tools/cheaters.md"
+  },
+  {
+    "type": "App",
+    "slug": "cirrus",
+    "title": "Cirrus",
+    "aliases": [],
+    "url": "https://trycirrus.app/",
+    "organizations": [],
+    "people": [],
+    "integrations": [],
+    "state": "active",
+    "source": "https://md-handbook.com/blog/markdown-link-no-55/",
+    "added": "2026-11-29",
+    "updated": "",
+    "tags": [
+      "tool",
+      "notes",
+      "macos",
+      "freemium"
+    ],
+    "id": "tools/cirrus",
+    "path": "references/tools/cirrus.md"
   },
   {
     "type": "Technology",
@@ -1760,6 +1986,49 @@
     "path": "references/tools/collabmd.md"
   },
   {
+    "type": "Service",
+    "slug": "composer-md",
+    "title": "Composer",
+    "aliases": [],
+    "url": "https://usecomposer.md/",
+    "organizations": [],
+    "people": [],
+    "integrations": [],
+    "state": "active",
+    "source": "https://md-handbook.com/blog/markdown-link-no-59/",
+    "added": "2026-11-29",
+    "updated": "",
+    "tags": [
+      "tool",
+      "editor",
+      "web",
+      "ai"
+    ],
+    "id": "tools/composer-md",
+    "path": "references/tools/composer-md.md"
+  },
+  {
+    "type": "App",
+    "slug": "cordelia",
+    "title": "Cordelia",
+    "aliases": [],
+    "url": "https://cordelia.ink/",
+    "organizations": [],
+    "people": [],
+    "integrations": [],
+    "state": "active",
+    "source": "https://md-handbook.com/blog/markdown-link-no-48/",
+    "added": "2026-11-29",
+    "updated": "",
+    "tags": [
+      "tool",
+      "editor",
+      "macos"
+    ],
+    "id": "tools/cordelia",
+    "path": "references/tools/cordelia.md"
+  },
+  {
     "type": "Technology",
     "slug": "criticmarkup",
     "title": "CriticMarkup",
@@ -1825,6 +2094,47 @@
   },
   {
     "type": "App",
+    "slug": "dackel",
+    "title": "Dackel",
+    "aliases": [],
+    "url": "https://dackelapp.com/",
+    "organizations": [],
+    "people": [],
+    "integrations": [],
+    "state": "active",
+    "source": "https://md-handbook.com/blog/markdown-link-no-66/",
+    "added": "2026-11-29",
+    "updated": "",
+    "tags": [
+      "tool",
+      "editor"
+    ],
+    "id": "tools/dackel",
+    "path": "references/tools/dackel.md"
+  },
+  {
+    "type": "Service",
+    "slug": "daracms",
+    "title": "DaraCMS",
+    "aliases": [],
+    "url": "https://daracms.com/",
+    "organizations": [],
+    "people": [],
+    "integrations": [],
+    "state": "active",
+    "source": "https://md-handbook.com/blog/markdown-link-no-70/",
+    "added": "2026-11-29",
+    "updated": "",
+    "tags": [
+      "tool",
+      "static-site",
+      "web"
+    ],
+    "id": "tools/daracms",
+    "path": "references/tools/daracms.md"
+  },
+  {
+    "type": "App",
     "slug": "daux-io",
     "title": "Daux.io",
     "aliases": [],
@@ -1882,8 +2192,7 @@
     "tags": [
       "tool",
       "converter",
-      "web",
-      "free"
+      "web"
     ],
     "id": "tools/defuddle",
     "path": "references/tools/defuddle.md"
@@ -1909,6 +2218,50 @@
     ],
     "id": "tools/dillinger",
     "path": "references/tools/dillinger.md"
+  },
+  {
+    "type": "App",
+    "slug": "dinkus",
+    "title": "Dinkus",
+    "aliases": [],
+    "url": "https://dinkus.textualize.io/",
+    "organizations": [],
+    "people": [],
+    "integrations": [],
+    "state": "active",
+    "source": "https://md-handbook.com/blog/markdown-link-no-44/",
+    "added": "2026-11-29",
+    "updated": "",
+    "tags": [
+      "tool",
+      "editor",
+      "macos"
+    ],
+    "id": "tools/dinkus",
+    "path": "references/tools/dinkus.md"
+  },
+  {
+    "type": "App",
+    "slug": "divan",
+    "title": "Divan",
+    "aliases": [],
+    "url": "https://divan.lumaform.xyz/",
+    "organizations": [],
+    "people": [],
+    "integrations": [],
+    "state": "active",
+    "source": "https://md-handbook.com/blog/markdown-link-no-55/",
+    "added": "2026-11-29",
+    "updated": "",
+    "tags": [
+      "tool",
+      "editor",
+      "macos",
+      "free",
+      "open-source"
+    ],
+    "id": "tools/divan",
+    "path": "references/tools/divan.md"
   },
   {
     "type": "App",
@@ -1973,6 +2326,29 @@
     ],
     "id": "tools/dodeca",
     "path": "references/tools/dodeca.md"
+  },
+  {
+    "type": "App",
+    "slug": "downright",
+    "title": "Downright",
+    "aliases": [],
+    "url": "https://downright.cc/",
+    "organizations": [],
+    "people": [],
+    "integrations": [],
+    "state": "active",
+    "source": "https://md-handbook.com/blog/markdown-link-no-43/",
+    "added": "2026-11-29",
+    "updated": "",
+    "tags": [
+      "tool",
+      "editor",
+      "macos",
+      "free",
+      "open-source"
+    ],
+    "id": "tools/downright",
+    "path": "references/tools/downright.md"
   },
   {
     "type": "App",
@@ -2085,6 +2461,49 @@
   },
   {
     "type": "App",
+    "slug": "edmund",
+    "title": "Edmund",
+    "aliases": [],
+    "url": "https://edmund.md/",
+    "organizations": [],
+    "people": [],
+    "integrations": [],
+    "state": "active",
+    "source": "https://md-handbook.com/blog/markdown-link-no-52/",
+    "added": "2026-11-29",
+    "updated": "",
+    "tags": [
+      "tool",
+      "editor",
+      "macos"
+    ],
+    "id": "tools/edmund",
+    "path": "references/tools/edmund.md"
+  },
+  {
+    "type": "App",
+    "slug": "ekphos",
+    "title": "Ekphos",
+    "aliases": [],
+    "url": "https://github.com/nostacks/ekphos",
+    "organizations": [],
+    "people": [],
+    "integrations": [],
+    "state": "active",
+    "source": "https://md-handbook.com/blog/markdown-link-no-54/",
+    "added": "2026-11-29",
+    "updated": "",
+    "tags": [
+      "tool",
+      "notes",
+      "cli",
+      "open-source"
+    ],
+    "id": "tools/ekphos",
+    "path": "references/tools/ekphos.md"
+  },
+  {
+    "type": "App",
     "slug": "eziwiki",
     "title": "eziwiki",
     "aliases": [],
@@ -2126,6 +2545,28 @@
     "path": "references/tools/ferrite.md"
   },
   {
+    "type": "Service",
+    "slug": "flowershow",
+    "title": "Flowershow",
+    "aliases": [],
+    "url": "https://flowershow.app/",
+    "organizations": [],
+    "people": [],
+    "integrations": [],
+    "state": "active",
+    "source": "https://md-handbook.com/blog/markdown-link-no-46/",
+    "added": "2026-11-29",
+    "updated": "",
+    "tags": [
+      "tool",
+      "static-site",
+      "web",
+      "freemium"
+    ],
+    "id": "tools/flowershow",
+    "path": "references/tools/flowershow.md"
+  },
+  {
     "type": "App",
     "slug": "flutter-markdown-editor",
     "title": "Flutter Markdown Editor",
@@ -2146,6 +2587,28 @@
     ],
     "id": "tools/flutter-markdown-editor",
     "path": "references/tools/flutter-markdown-editor.md"
+  },
+  {
+    "type": "App",
+    "slug": "foldnotes",
+    "title": "FoldNotes",
+    "aliases": [],
+    "url": "https://foldnotes.io/",
+    "organizations": [],
+    "people": [],
+    "integrations": [],
+    "state": "active",
+    "source": "https://md-handbook.com/blog/markdown-link-no-42/",
+    "added": "2026-11-29",
+    "updated": "",
+    "tags": [
+      "tool",
+      "notes",
+      "macos",
+      "ios"
+    ],
+    "id": "tools/foldnotes",
+    "path": "references/tools/foldnotes.md"
   },
   {
     "type": "Technology",
@@ -2189,6 +2652,31 @@
     ],
     "id": "tools/fsnotes",
     "path": "references/tools/fsnotes.md"
+  },
+  {
+    "type": "App",
+    "slug": "futo-notes",
+    "title": "FUTO Notes",
+    "aliases": [],
+    "url": "https://notes.futo.tech/",
+    "organizations": [],
+    "people": [],
+    "integrations": [],
+    "state": "active",
+    "source": "https://md-handbook.com/blog/markdown-link-no-56/",
+    "added": "2026-11-29",
+    "updated": "",
+    "tags": [
+      "tool",
+      "notes",
+      "windows",
+      "macos",
+      "linux",
+      "ios",
+      "android"
+    ],
+    "id": "tools/futo-notes",
+    "path": "references/tools/futo-notes.md"
   },
   {
     "type": "App",
@@ -2241,7 +2729,9 @@
     "aliases": [],
     "url": "https://github.com/sindresorhus/github-markdown-css",
     "organizations": [],
-    "people": [],
+    "people": [
+      "sindre-sorhus"
+    ],
     "integrations": [],
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-3/",
@@ -2366,6 +2856,27 @@
   },
   {
     "type": "App",
+    "slug": "header",
+    "title": "Header",
+    "aliases": [],
+    "url": "https://headernotes.com/",
+    "organizations": [],
+    "people": [],
+    "integrations": [],
+    "state": "active",
+    "source": "https://md-handbook.com/blog/markdown-link-no-56/",
+    "added": "2026-11-29",
+    "updated": "",
+    "tags": [
+      "tool",
+      "notes",
+      "macos"
+    ],
+    "id": "tools/header",
+    "path": "references/tools/header.md"
+  },
+  {
+    "type": "App",
     "slug": "hedgedoc",
     "title": "HedgeDoc",
     "aliases": [],
@@ -2407,13 +2918,58 @@
     "path": "references/tools/helixnotes.md"
   },
   {
+    "type": "Service",
+    "slug": "hermesmarkdown",
+    "title": "HermesMarkdown",
+    "aliases": [],
+    "url": "https://hermesmarkdown.com/",
+    "organizations": [],
+    "people": [],
+    "integrations": [],
+    "state": "active",
+    "source": "https://md-handbook.com/blog/markdown-link-no-42/",
+    "added": "2026-11-29",
+    "updated": "",
+    "tags": [
+      "tool",
+      "editor",
+      "web"
+    ],
+    "id": "tools/hermesmarkdown",
+    "path": "references/tools/hermesmarkdown.md"
+  },
+  {
+    "type": "App",
+    "slug": "hexo",
+    "title": "Hexo",
+    "aliases": [],
+    "url": "https://hexo.io/",
+    "organizations": [],
+    "people": [],
+    "integrations": [],
+    "state": "active",
+    "source": "https://md-handbook.com/blog/markdown-link-no-71/",
+    "added": "2026-11-29",
+    "updated": "",
+    "tags": [
+      "tool",
+      "static-site",
+      "cli",
+      "open-source"
+    ],
+    "id": "tools/hexo",
+    "path": "references/tools/hexo.md"
+  },
+  {
     "type": "App",
     "slug": "hike",
     "title": "Hike",
     "aliases": [],
     "url": "https://hike.davep.dev/",
     "organizations": [],
-    "people": [],
+    "people": [
+      "dave-pearson"
+    ],
     "integrations": [],
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-6/",
@@ -2426,6 +2982,26 @@
     ],
     "id": "tools/hike",
     "path": "references/tools/hike.md"
+  },
+  {
+    "type": "App",
+    "slug": "hotdog-cms",
+    "title": "HotDog CMS",
+    "aliases": [],
+    "url": "https://hotdogcms.org/",
+    "organizations": [],
+    "people": [],
+    "integrations": [],
+    "state": "active",
+    "source": "https://md-handbook.com/blog/markdown-link-no-63/",
+    "added": "2026-11-29",
+    "updated": "",
+    "tags": [
+      "tool",
+      "static-site"
+    ],
+    "id": "tools/hotdog-cms",
+    "path": "references/tools/hotdog-cms.md"
   },
   {
     "type": "Technology",
@@ -2472,6 +3048,26 @@
     ],
     "id": "tools/hydephp",
     "path": "references/tools/hydephp.md"
+  },
+  {
+    "type": "Technology",
+    "slug": "hypermarkdown",
+    "title": "HyperMarkdown",
+    "aliases": [],
+    "url": "https://hypermarkdown.org/",
+    "organizations": [],
+    "people": [],
+    "integrations": [],
+    "state": "active",
+    "source": "https://md-handbook.com/blog/markdown-link-no-42/",
+    "added": "2026-11-29",
+    "updated": "",
+    "tags": [
+      "tool",
+      "ai"
+    ],
+    "id": "tools/hypermarkdown",
+    "path": "references/tools/hypermarkdown.md"
   },
   {
     "type": "App",
@@ -2664,6 +3260,30 @@
   },
   {
     "type": "App",
+    "slug": "kolada",
+    "title": "Kolada",
+    "aliases": [],
+    "url": "https://kolada.app/",
+    "organizations": [],
+    "people": [],
+    "integrations": [],
+    "state": "active",
+    "source": "https://md-handbook.com/blog/markdown-link-no-62/",
+    "added": "2026-11-29",
+    "updated": "",
+    "tags": [
+      "tool",
+      "notes",
+      "windows",
+      "macos",
+      "linux",
+      "ios"
+    ],
+    "id": "tools/kolada",
+    "path": "references/tools/kolada.md"
+  },
+  {
+    "type": "App",
     "slug": "kova",
     "title": "Kova",
     "aliases": [],
@@ -2725,11 +3345,57 @@
     "tags": [
       "tool",
       "library",
-      "web",
-      "open-source"
+      "web"
     ],
     "id": "tools/lobster-js",
     "path": "references/tools/lobster-js.md"
+  },
+  {
+    "type": "App",
+    "slug": "localeditor",
+    "title": "LocalEditor",
+    "aliases": [],
+    "url": "https://localeditor.app/",
+    "organizations": [],
+    "people": [],
+    "integrations": [],
+    "state": "active",
+    "source": "https://md-handbook.com/blog/markdown-link-no-47/",
+    "added": "2026-11-29",
+    "updated": "",
+    "tags": [
+      "tool",
+      "notes",
+      "macos"
+    ],
+    "id": "tools/localeditor",
+    "path": "references/tools/localeditor.md"
+  },
+  {
+    "type": "App",
+    "slug": "logseq",
+    "title": "Logseq",
+    "aliases": [],
+    "url": "https://logseq.com/",
+    "organizations": [],
+    "people": [],
+    "integrations": [],
+    "state": "active",
+    "source": "https://md-handbook.com/blog/markdown-link-no-49/",
+    "added": "2026-11-29",
+    "updated": "",
+    "tags": [
+      "tool",
+      "notes",
+      "windows",
+      "macos",
+      "linux",
+      "ios",
+      "android",
+      "open-source"
+    ],
+    "id": "tools/logseq",
+    "path": "references/tools/logseq.md"
   },
   {
     "type": "App",
@@ -2754,6 +3420,49 @@
   },
   {
     "type": "App",
+    "slug": "lumina",
+    "title": "Lumina",
+    "aliases": [],
+    "url": "https://www.luminaeditor.com/",
+    "organizations": [],
+    "people": [],
+    "integrations": [],
+    "state": "active",
+    "source": "https://md-handbook.com/blog/markdown-link-no-45/",
+    "added": "2026-11-29",
+    "updated": "",
+    "tags": [
+      "tool",
+      "editor",
+      "windows",
+      "macos"
+    ],
+    "id": "tools/lumina",
+    "path": "references/tools/lumina.md"
+  },
+  {
+    "type": "App",
+    "slug": "lydie",
+    "title": "Lydie",
+    "aliases": [],
+    "url": "https://lydie.co/",
+    "organizations": [],
+    "people": [],
+    "integrations": [],
+    "state": "active",
+    "source": "https://md-handbook.com/blog/markdown-link-no-68/",
+    "added": "2026-11-29",
+    "updated": "",
+    "tags": [
+      "tool",
+      "editor",
+      "web"
+    ],
+    "id": "tools/lydie",
+    "path": "references/tools/lydie.md"
+  },
+  {
+    "type": "App",
     "slug": "macdown",
     "title": "MacDown",
     "aliases": [],
@@ -2774,6 +3483,27 @@
     ],
     "id": "tools/macdown",
     "path": "references/tools/macdown.md"
+  },
+  {
+    "type": "App",
+    "slug": "macmd-viewer",
+    "title": "MacMD Viewer",
+    "aliases": [],
+    "url": "https://macmdviewer.com/",
+    "organizations": [],
+    "people": [],
+    "integrations": [],
+    "state": "active",
+    "source": "https://md-handbook.com/blog/markdown-link-no-55/",
+    "added": "2026-11-29",
+    "updated": "",
+    "tags": [
+      "tool",
+      "macos",
+      "paid"
+    ],
+    "id": "tools/macmd-viewer",
+    "path": "references/tools/macmd-viewer.md"
   },
   {
     "type": "App",
@@ -2818,6 +3548,28 @@
   },
   {
     "type": "App",
+    "slug": "many-notes",
+    "title": "Many Notes",
+    "aliases": [],
+    "url": "https://github.com/brufdev/many-notes",
+    "organizations": [],
+    "people": [],
+    "integrations": [],
+    "state": "active",
+    "source": "https://md-handbook.com/blog/markdown-link-no-42/",
+    "added": "2026-11-29",
+    "updated": "",
+    "tags": [
+      "tool",
+      "notes",
+      "web",
+      "open-source"
+    ],
+    "id": "tools/many-notes",
+    "path": "references/tools/many-notes.md"
+  },
+  {
+    "type": "App",
     "slug": "marco",
     "title": "Marco",
     "aliases": [],
@@ -2836,6 +3588,27 @@
     ],
     "id": "tools/marco",
     "path": "references/tools/marco.md"
+  },
+  {
+    "type": "App",
+    "slug": "margin",
+    "title": "Margin",
+    "aliases": [],
+    "url": "https://gomargin.app/",
+    "organizations": [],
+    "people": [],
+    "integrations": [],
+    "state": "active",
+    "source": "https://md-handbook.com/blog/markdown-link-no-44/",
+    "added": "2026-11-29",
+    "updated": "",
+    "tags": [
+      "tool",
+      "notes",
+      "macos"
+    ],
+    "id": "tools/margin",
+    "path": "references/tools/margin.md"
   },
   {
     "type": "App",
@@ -2979,6 +3752,27 @@
   },
   {
     "type": "App",
+    "slug": "markdown-mode",
+    "title": "markdown-mode",
+    "aliases": [],
+    "url": "https://github.com/jrblevin/markdown-mode",
+    "organizations": [],
+    "people": [],
+    "integrations": [],
+    "state": "active",
+    "source": "https://md-handbook.com/blog/markdown-link-no-55/",
+    "added": "2026-11-29",
+    "updated": "",
+    "tags": [
+      "tool",
+      "editor",
+      "open-source"
+    ],
+    "id": "tools/markdown-mode",
+    "path": "references/tools/markdown-mode.md"
+  },
+  {
+    "type": "App",
     "slug": "markdown-monster",
     "title": "Markdown Monster",
     "aliases": [],
@@ -3086,6 +3880,29 @@
     ],
     "id": "tools/markdownmate",
     "path": "references/tools/markdownmate.md"
+  },
+  {
+    "type": "App",
+    "slug": "marked",
+    "title": "Marked",
+    "aliases": [],
+    "url": "https://markedapp.com/",
+    "organizations": [],
+    "people": [
+      "brett-terpstra"
+    ],
+    "integrations": [],
+    "state": "active",
+    "source": "https://md-handbook.com/blog/markdown-link-no-68/",
+    "added": "2026-11-29",
+    "updated": "",
+    "tags": [
+      "tool",
+      "macos",
+      "paid"
+    ],
+    "id": "tools/marked",
+    "path": "references/tools/marked.md"
   },
   {
     "type": "App",
@@ -3269,6 +4086,29 @@
   },
   {
     "type": "App",
+    "slug": "markschrift",
+    "title": "MarkSchrift",
+    "aliases": [],
+    "url": "https://markschrift.com/",
+    "organizations": [],
+    "people": [],
+    "integrations": [],
+    "state": "active",
+    "source": "https://md-handbook.com/blog/markdown-link-no-52/",
+    "added": "2026-11-29",
+    "updated": "",
+    "tags": [
+      "tool",
+      "editor",
+      "notes",
+      "macos",
+      "ios"
+    ],
+    "id": "tools/markschrift",
+    "path": "references/tools/markschrift.md"
+  },
+  {
+    "type": "App",
     "slug": "markset",
     "title": "Markset",
     "aliases": [],
@@ -3310,6 +4150,26 @@
     ],
     "id": "tools/marktext",
     "path": "references/tools/marktext.md"
+  },
+  {
+    "type": "App",
+    "slug": "markup-editor",
+    "title": "MarkupEditor",
+    "aliases": [],
+    "url": "https://www.markupeditor.app/",
+    "organizations": [],
+    "people": [],
+    "integrations": [],
+    "state": "active",
+    "source": "https://md-handbook.com/blog/markdown-link-no-71/",
+    "added": "2026-11-29",
+    "updated": "",
+    "tags": [
+      "tool",
+      "editor"
+    ],
+    "id": "tools/markup-editor",
+    "path": "references/tools/markup-editor.md"
   },
   {
     "type": "App",
@@ -3387,6 +4247,30 @@
     ],
     "id": "tools/marp",
     "path": "references/tools/marp.md"
+  },
+  {
+    "type": "App",
+    "slug": "masscode",
+    "title": "massCode",
+    "aliases": [],
+    "url": "https://masscode.io/",
+    "organizations": [],
+    "people": [],
+    "integrations": [],
+    "state": "active",
+    "source": "https://md-handbook.com/blog/markdown-link-no-63/",
+    "added": "2026-11-29",
+    "updated": "",
+    "tags": [
+      "tool",
+      "windows",
+      "macos",
+      "linux",
+      "free",
+      "open-source"
+    ],
+    "id": "tools/masscode",
+    "path": "references/tools/masscode.md"
   },
   {
     "type": "App",
@@ -3547,6 +4431,27 @@
   },
   {
     "type": "App",
+    "slug": "minoo",
+    "title": "Minoo",
+    "aliases": [],
+    "url": "https://github.com/ScepticDope/Minoo",
+    "organizations": [],
+    "people": [],
+    "integrations": [],
+    "state": "active",
+    "source": "https://md-handbook.com/blog/markdown-link-no-46/",
+    "added": "2026-11-29",
+    "updated": "",
+    "tags": [
+      "tool",
+      "notes",
+      "open-source"
+    ],
+    "id": "tools/minoo",
+    "path": "references/tools/minoo.md"
+  },
+  {
+    "type": "App",
     "slug": "mixplorer",
     "title": "MiXplorer",
     "aliases": [],
@@ -3604,11 +4509,32 @@
     "tags": [
       "tool",
       "editor",
-      "web",
-      "open-source"
+      "web"
     ],
     "id": "tools/mkeditor",
     "path": "references/tools/mkeditor.md"
+  },
+  {
+    "type": "App",
+    "slug": "mote",
+    "title": "Mote",
+    "aliases": [],
+    "url": "https://www.getmote.md/",
+    "organizations": [],
+    "people": [],
+    "integrations": [],
+    "state": "active",
+    "source": "https://md-handbook.com/blog/markdown-link-no-66/",
+    "added": "2026-11-29",
+    "updated": "",
+    "tags": [
+      "tool",
+      "notes",
+      "macos",
+      "paid"
+    ],
+    "id": "tools/mote",
+    "path": "references/tools/mote.md"
   },
   {
     "type": "App",
@@ -3674,8 +4600,7 @@
       "tool",
       "editor",
       "macos",
-      "ios",
-      "paid"
+      "ios"
     ],
     "id": "tools/multimarkdown-composer",
     "path": "references/tools/multimarkdown-composer.md"
@@ -3796,6 +4721,27 @@
   },
   {
     "type": "App",
+    "slug": "nodes",
+    "title": "Nodes",
+    "aliases": [],
+    "url": "https://nodes-web.com/",
+    "organizations": [],
+    "people": [],
+    "integrations": [],
+    "state": "active",
+    "source": "https://md-handbook.com/blog/markdown-link-no-51/",
+    "added": "2026-11-29",
+    "updated": "",
+    "tags": [
+      "tool",
+      "notes",
+      "macos"
+    ],
+    "id": "tools/nodes",
+    "path": "references/tools/nodes.md"
+  },
+  {
+    "type": "App",
     "slug": "nota",
     "title": "Nota",
     "aliases": [],
@@ -3834,6 +4780,28 @@
     ],
     "id": "tools/notanic",
     "path": "references/tools/notanic.md"
+  },
+  {
+    "type": "App",
+    "slug": "notational-velocity",
+    "title": "Notational Velocity",
+    "aliases": [],
+    "url": "https://www.notational.net/",
+    "organizations": [],
+    "people": [],
+    "integrations": [],
+    "state": "active",
+    "source": "https://md-handbook.com/blog/markdown-link-no-48/",
+    "added": "2026-11-29",
+    "updated": "",
+    "tags": [
+      "tool",
+      "notes",
+      "macos",
+      "open-source"
+    ],
+    "id": "tools/notational-velocity",
+    "path": "references/tools/notational-velocity.md"
   },
   {
     "type": "Service",
@@ -3949,6 +4917,29 @@
   },
   {
     "type": "App",
+    "slug": "notepad-plus-plus",
+    "title": "Notepad++",
+    "aliases": [],
+    "url": "https://notepad-plus-plus.org/",
+    "organizations": [],
+    "people": [],
+    "integrations": [],
+    "state": "active",
+    "source": "https://md-handbook.com/blog/markdown-link-no-49/",
+    "added": "2026-11-29",
+    "updated": "",
+    "tags": [
+      "tool",
+      "editor",
+      "windows",
+      "free",
+      "open-source"
+    ],
+    "id": "tools/notepad-plus-plus",
+    "path": "references/tools/notepad-plus-plus.md"
+  },
+  {
+    "type": "App",
     "slug": "notepadmd",
     "title": "NotepadMD",
     "aliases": [],
@@ -3968,6 +4959,27 @@
     ],
     "id": "tools/notepadmd",
     "path": "references/tools/notepadmd.md"
+  },
+  {
+    "type": "App",
+    "slug": "notes-widget-for-markdown",
+    "title": "Notes Widget for Markdown",
+    "aliases": [],
+    "url": "https://github.com/marfolog/notes-widget-for-markdown",
+    "organizations": [],
+    "people": [],
+    "integrations": [],
+    "state": "active",
+    "source": "https://md-handbook.com/blog/markdown-link-no-57/",
+    "added": "2026-11-29",
+    "updated": "",
+    "tags": [
+      "tool",
+      "android",
+      "open-source"
+    ],
+    "id": "tools/notes-widget-for-markdown",
+    "path": "references/tools/notes-widget-for-markdown.md"
   },
   {
     "type": "App",
@@ -4020,12 +5032,61 @@
   },
   {
     "type": "App",
+    "slug": "nppmarkdownpanel",
+    "title": "NppMarkdownPanel",
+    "aliases": [],
+    "url": "https://github.com/mohzy83/NppMarkdownPanel",
+    "organizations": [],
+    "people": [],
+    "integrations": [],
+    "state": "active",
+    "source": "https://md-handbook.com/blog/markdown-link-no-49/",
+    "added": "2026-11-29",
+    "updated": "",
+    "tags": [
+      "tool",
+      "windows",
+      "open-source"
+    ],
+    "id": "tools/nppmarkdownpanel",
+    "path": "references/tools/nppmarkdownpanel.md"
+  },
+  {
+    "type": "App",
+    "slug": "nvalt",
+    "title": "nvALT",
+    "aliases": [],
+    "url": "https://brettterpstra.com/projects/nvalt/",
+    "organizations": [],
+    "people": [
+      "brett-terpstra"
+    ],
+    "integrations": [],
+    "state": "active",
+    "source": "https://md-handbook.com/blog/markdown-link-no-1/",
+    "added": "2026-11-29",
+    "updated": "",
+    "tags": [
+      "tool",
+      "notes",
+      "macos",
+      "free",
+      "open-source"
+    ],
+    "id": "tools/nvalt",
+    "path": "references/tools/nvalt.md"
+  },
+  {
+    "type": "App",
     "slug": "nvultra",
     "title": "nvUltra",
     "aliases": [],
     "url": "https://nvultra.com/",
     "organizations": [],
-    "people": [],
+    "people": [
+      "brett-terpstra",
+      "fletcher-penney"
+    ],
     "integrations": [],
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-41/",
@@ -4109,6 +5170,48 @@
     ],
     "id": "tools/octarine",
     "path": "references/tools/octarine.md"
+  },
+  {
+    "type": "App",
+    "slug": "openknowledge",
+    "title": "OpenKnowledge",
+    "aliases": [],
+    "url": "https://openknowledge.ai/",
+    "organizations": [],
+    "people": [],
+    "integrations": [],
+    "state": "active",
+    "source": "https://md-handbook.com/blog/markdown-link-no-56/",
+    "added": "2026-11-29",
+    "updated": "",
+    "tags": [
+      "tool",
+      "editor",
+      "ai"
+    ],
+    "id": "tools/openknowledge",
+    "path": "references/tools/openknowledge.md"
+  },
+  {
+    "type": "App",
+    "slug": "openmarkdown",
+    "title": "OpenMarkdown",
+    "aliases": [],
+    "url": "https://openmarkdown.dev/",
+    "organizations": [],
+    "people": [],
+    "integrations": [],
+    "state": "active",
+    "source": "https://md-handbook.com/blog/markdown-link-no-42/",
+    "added": "2026-11-29",
+    "updated": "",
+    "tags": [
+      "tool",
+      "editor",
+      "ai"
+    ],
+    "id": "tools/openmarkdown",
+    "path": "references/tools/openmarkdown.md"
   },
   {
     "type": "App",
@@ -4202,6 +5305,28 @@
   },
   {
     "type": "App",
+    "slug": "paper",
+    "title": "Paper",
+    "aliases": [],
+    "url": "https://paper.pro/",
+    "organizations": [],
+    "people": [],
+    "integrations": [],
+    "state": "active",
+    "source": "https://md-handbook.com/blog/markdown-link-no-51/",
+    "added": "2026-11-29",
+    "updated": "",
+    "tags": [
+      "tool",
+      "editor",
+      "macos",
+      "ios"
+    ],
+    "id": "tools/paper",
+    "path": "references/tools/paper.md"
+  },
+  {
+    "type": "App",
     "slug": "paperling",
     "title": "Paperling",
     "aliases": [],
@@ -4244,6 +5369,26 @@
   },
   {
     "type": "App",
+    "slug": "pellet",
+    "title": "Pellet",
+    "aliases": [],
+    "url": "https://getpellet.app/",
+    "organizations": [],
+    "people": [],
+    "integrations": [],
+    "state": "active",
+    "source": "https://md-handbook.com/blog/markdown-link-no-45/",
+    "added": "2026-11-29",
+    "updated": "",
+    "tags": [
+      "tool",
+      "notes"
+    ],
+    "id": "tools/pellet",
+    "path": "references/tools/pellet.md"
+  },
+  {
+    "type": "App",
     "slug": "pixel-and-paper",
     "title": "Pixel and Paper",
     "aliases": [],
@@ -4279,8 +5424,7 @@
     "tags": [
       "tool",
       "editor",
-      "web",
-      "free"
+      "web"
     ],
     "id": "tools/poe",
     "path": "references/tools/poe.md"
@@ -4339,7 +5483,9 @@
     "aliases": [],
     "url": "https://kevquirk.com/blog/introducing-pure-blog/",
     "organizations": [],
-    "people": [],
+    "people": [
+      "kev-quirk"
+    ],
     "integrations": [],
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-2/",
@@ -4500,6 +5646,27 @@
     "path": "references/tools/remark.md"
   },
   {
+    "type": "Service",
+    "slug": "rendermd",
+    "title": "RenderMD",
+    "aliases": [],
+    "url": "https://www.rendermd.link/",
+    "organizations": [],
+    "people": [],
+    "integrations": [],
+    "state": "active",
+    "source": "https://md-handbook.com/blog/markdown-link-no-67/",
+    "added": "2026-11-29",
+    "updated": "",
+    "tags": [
+      "tool",
+      "editor",
+      "web"
+    ],
+    "id": "tools/rendermd",
+    "path": "references/tools/rendermd.md"
+  },
+  {
     "type": "App",
     "slug": "retext",
     "title": "ReText",
@@ -4544,6 +5711,31 @@
     ],
     "id": "tools/reveal-js",
     "path": "references/tools/reveal-js.md"
+  },
+  {
+    "type": "App",
+    "slug": "sarala",
+    "title": "Sarala",
+    "aliases": [],
+    "url": "https://sarala.solancer.com/",
+    "organizations": [],
+    "people": [],
+    "integrations": [],
+    "state": "active",
+    "source": "https://md-handbook.com/blog/markdown-link-no-62/",
+    "added": "2026-11-29",
+    "updated": "",
+    "tags": [
+      "tool",
+      "editor",
+      "windows",
+      "macos",
+      "linux",
+      "free",
+      "open-source"
+    ],
+    "id": "tools/sarala",
+    "path": "references/tools/sarala.md"
   },
   {
     "type": "App",
@@ -4609,6 +5801,28 @@
     ],
     "id": "tools/seychl",
     "path": "references/tools/seychl.md"
+  },
+  {
+    "type": "App",
+    "slug": "shoin",
+    "title": "Shoin",
+    "aliases": [],
+    "url": "https://github.com/nol00p/Shoin",
+    "organizations": [],
+    "people": [],
+    "integrations": [],
+    "state": "active",
+    "source": "https://md-handbook.com/blog/markdown-link-no-45/",
+    "added": "2026-11-29",
+    "updated": "",
+    "tags": [
+      "tool",
+      "editor",
+      "cli",
+      "open-source"
+    ],
+    "id": "tools/shoin",
+    "path": "references/tools/shoin.md"
   },
   {
     "type": "App",
@@ -4701,6 +5915,28 @@
   },
   {
     "type": "App",
+    "slug": "skein",
+    "title": "Skein",
+    "aliases": [],
+    "url": "https://www.skeinnotes.app/",
+    "organizations": [],
+    "people": [],
+    "integrations": [],
+    "state": "active",
+    "source": "https://md-handbook.com/blog/markdown-link-no-65/",
+    "added": "2026-11-29",
+    "updated": "",
+    "tags": [
+      "tool",
+      "notes",
+      "macos",
+      "free"
+    ],
+    "id": "tools/skein",
+    "path": "references/tools/skein.md"
+  },
+  {
+    "type": "App",
     "slug": "slidev",
     "title": "Slidev",
     "aliases": [],
@@ -4720,6 +5956,76 @@
     ],
     "id": "tools/slidev",
     "path": "references/tools/slidev.md"
+  },
+  {
+    "type": "App",
+    "slug": "smolpad",
+    "title": "Smolpad",
+    "aliases": [],
+    "url": "https://www.smolpad.com/",
+    "organizations": [],
+    "people": [],
+    "integrations": [],
+    "state": "active",
+    "source": "https://md-handbook.com/blog/markdown-link-no-43/",
+    "added": "2026-11-29",
+    "updated": "",
+    "tags": [
+      "tool",
+      "notes",
+      "macos",
+      "ios"
+    ],
+    "id": "tools/smolpad",
+    "path": "references/tools/smolpad.md"
+  },
+  {
+    "type": "App",
+    "slug": "solomd",
+    "title": "SoloMD",
+    "aliases": [],
+    "url": "https://solomd.app/",
+    "organizations": [],
+    "people": [],
+    "integrations": [],
+    "state": "active",
+    "source": "https://md-handbook.com/blog/markdown-link-no-46/",
+    "added": "2026-11-29",
+    "updated": "",
+    "tags": [
+      "tool",
+      "editor",
+      "windows",
+      "macos",
+      "linux",
+      "ios",
+      "android",
+      "free"
+    ],
+    "id": "tools/solomd",
+    "path": "references/tools/solomd.md"
+  },
+  {
+    "type": "App",
+    "slug": "soot",
+    "title": "Soot",
+    "aliases": [],
+    "url": "https://sootsync.com/",
+    "organizations": [],
+    "people": [],
+    "integrations": [],
+    "state": "active",
+    "source": "https://md-handbook.com/blog/markdown-link-no-57/",
+    "added": "2026-11-29",
+    "updated": "",
+    "tags": [
+      "tool",
+      "notes",
+      "macos",
+      "ios"
+    ],
+    "id": "tools/soot",
+    "path": "references/tools/soot.md"
   },
   {
     "type": "App",
@@ -4870,8 +6176,7 @@
     "tags": [
       "tool",
       "converter",
-      "web",
-      "free"
+      "web"
     ],
     "id": "tools/tables-generator",
     "path": "references/tools/tables-generator.md"
@@ -4923,6 +6228,28 @@
   },
   {
     "type": "App",
+    "slug": "telescopo",
+    "title": "Telescopo",
+    "aliases": [],
+    "url": "https://www.telescopo.app/",
+    "organizations": [],
+    "people": [],
+    "integrations": [],
+    "state": "active",
+    "source": "https://md-handbook.com/blog/markdown-link-no-47/",
+    "added": "2026-11-29",
+    "updated": "",
+    "tags": [
+      "tool",
+      "editor",
+      "macos",
+      "ios"
+    ],
+    "id": "tools/telescopo",
+    "path": "references/tools/telescopo.md"
+  },
+  {
+    "type": "App",
     "slug": "textexpander",
     "title": "TextExpander",
     "aliases": [],
@@ -4943,6 +6270,26 @@
     ],
     "id": "tools/textexpander",
     "path": "references/tools/textexpander.md"
+  },
+  {
+    "type": "App",
+    "slug": "tine",
+    "title": "Tine",
+    "aliases": [],
+    "url": "https://tine.page/",
+    "organizations": [],
+    "people": [],
+    "integrations": [],
+    "state": "active",
+    "source": "https://md-handbook.com/blog/markdown-link-no-49/",
+    "added": "2026-11-29",
+    "updated": "",
+    "tags": [
+      "tool",
+      "notes"
+    ],
+    "id": "tools/tine",
+    "path": "references/tools/tine.md"
   },
   {
     "type": "Technology",
@@ -4989,6 +6336,29 @@
   },
   {
     "type": "App",
+    "slug": "tolaria",
+    "title": "Tolaria",
+    "aliases": [],
+    "url": "https://tolaria.md/",
+    "organizations": [],
+    "people": [],
+    "integrations": [],
+    "state": "active",
+    "source": "https://md-handbook.com/blog/markdown-link-no-47/",
+    "added": "2026-11-29",
+    "updated": "",
+    "tags": [
+      "tool",
+      "notes",
+      "ai",
+      "free",
+      "open-source"
+    ],
+    "id": "tools/tolaria",
+    "path": "references/tools/tolaria.md"
+  },
+  {
+    "type": "App",
     "slug": "trilium-notes",
     "title": "Trilium Notes",
     "aliases": [],
@@ -5030,6 +6400,27 @@
     ],
     "id": "tools/typemill",
     "path": "references/tools/typemill.md"
+  },
+  {
+    "type": "Service",
+    "slug": "typen",
+    "title": "typen.ink",
+    "aliases": [],
+    "url": "https://typen.ink/",
+    "organizations": [],
+    "people": [],
+    "integrations": [],
+    "state": "active",
+    "source": "https://md-handbook.com/blog/markdown-link-no-69/",
+    "added": "2026-11-29",
+    "updated": "",
+    "tags": [
+      "tool",
+      "converter",
+      "web"
+    ],
+    "id": "tools/typen",
+    "path": "references/tools/typen.md"
   },
   {
     "type": "App",
@@ -5170,6 +6561,28 @@
   },
   {
     "type": "App",
+    "slug": "wander",
+    "title": "Wander",
+    "aliases": [],
+    "url": "https://wander.md/",
+    "organizations": [],
+    "people": [],
+    "integrations": [],
+    "state": "active",
+    "source": "https://md-handbook.com/blog/markdown-link-no-44/",
+    "added": "2026-11-29",
+    "updated": "",
+    "tags": [
+      "tool",
+      "editor",
+      "macos",
+      "ios"
+    ],
+    "id": "tools/wander",
+    "path": "references/tools/wander.md"
+  },
+  {
+    "type": "App",
     "slug": "word-to-markdown",
     "title": "Word to Markdown",
     "aliases": [],
@@ -5239,6 +6652,30 @@
   },
   {
     "type": "App",
+    "slug": "writeroom",
+    "title": "WriteRoom",
+    "aliases": [],
+    "url": "https://www.hogbaysoftware.com/writeroom/",
+    "organizations": [],
+    "people": [
+      "jesse-grosjean"
+    ],
+    "integrations": [],
+    "state": "active",
+    "source": "https://md-handbook.com/blog/markdown-link-no-72/",
+    "added": "2026-11-29",
+    "updated": "",
+    "tags": [
+      "tool",
+      "editor",
+      "macos",
+      "paid"
+    ],
+    "id": "tools/writeroom",
+    "path": "references/tools/writeroom.md"
+  },
+  {
+    "type": "App",
     "slug": "yank-note",
     "title": "Yank Note",
     "aliases": [],
@@ -5260,6 +6697,48 @@
     ],
     "id": "tools/yank-note",
     "path": "references/tools/yank-note.md"
+  },
+  {
+    "type": "App",
+    "slug": "yay",
+    "title": "Yay",
+    "aliases": [],
+    "url": "https://yay.myanmars.app/",
+    "organizations": [],
+    "people": [],
+    "integrations": [],
+    "state": "active",
+    "source": "https://md-handbook.com/blog/markdown-link-no-53/",
+    "added": "2026-11-29",
+    "updated": "",
+    "tags": [
+      "tool",
+      "editor",
+      "macos",
+      "free"
+    ],
+    "id": "tools/yay",
+    "path": "references/tools/yay.md"
+  },
+  {
+    "type": "App",
+    "slug": "yiana-writer",
+    "title": "Yiana Writer",
+    "aliases": [],
+    "url": "https://yiana.dev/",
+    "organizations": [],
+    "people": [],
+    "integrations": [],
+    "state": "active",
+    "source": "https://md-handbook.com/blog/markdown-link-no-63/",
+    "added": "2026-11-29",
+    "updated": "",
+    "tags": [
+      "tool",
+      "editor"
+    ],
+    "id": "tools/yiana-writer",
+    "path": "references/tools/yiana-writer.md"
   },
   {
     "type": "App",
@@ -5347,6 +6826,30 @@
     ],
     "id": "tools/zettelstore",
     "path": "references/tools/zettelstore.md"
+  },
+  {
+    "type": "App",
+    "slug": "zettlr",
+    "title": "Zettlr",
+    "aliases": [],
+    "url": "https://zettlr.com/",
+    "organizations": [],
+    "people": [],
+    "integrations": [],
+    "state": "active",
+    "source": "https://md-handbook.com/blog/markdown-link-no-42/",
+    "added": "2026-11-29",
+    "updated": "",
+    "tags": [
+      "tool",
+      "editor",
+      "windows",
+      "macos",
+      "linux",
+      "open-source"
+    ],
+    "id": "tools/zettlr",
+    "path": "references/tools/zettlr.md"
   },
   {
     "type": "App",
