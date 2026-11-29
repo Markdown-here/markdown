@@ -7,6 +7,7 @@ aliases:
 slug: abhishek-prakash
 url: https://itsfoss.com/author/abhishek/
 x_id: abhishek_foss
+linkedin_id: abhishekprakashchaturvedi
 state: active
 source: resources/best-markdown-editors-linux-itsfoss
 added: 2026-11-29
