@@ -18,6 +18,12 @@ email:
 linkedin_id: 
 x_id: 
 instagram_id: 
+bsky_id: 
+youtube_id: 
+facebook_id: 
+reddit_id: 
+discord: 
+vcard: 
 github_id: 
 city: 
 province: 

@@ -12,5 +12,11 @@
   {{- $short = index $segs 1 -}}
 {{- else if and (in (slice "x.com" "twitter.com" "instagram.com" "youtube.com" "facebook.com") $host) (eq (len $segs) 1) -}}
   {{- $short = index $segs 0 -}}
+{{- else if and (eq $host "bsky.app") (eq (len $segs) 2) (eq (index $segs 0) "profile") -}}
+  {{- $short = index $segs 1 -}}
+{{- else if and (eq $host "reddit.com") (eq (len $segs) 2) -}}
+  {{- $short = delimit $segs "/" -}}
+{{- else if strings.HasSuffix (lower $u.Path) ".vcf" -}}
+  {{- $short = "vCard" -}}
 {{- end -}}
 {{- return $short -}}

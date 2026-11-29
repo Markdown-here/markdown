@@ -40,7 +40,8 @@ Everything is also exported to [`references.json`](references.json) for AI agent
 | `added` | yes | `YYYY-MM-DD` |
 | `updated` | no | `YYYY-MM-DD` of the last meaningful change |
 | `tags` | no | List, without `#`. Obsidian shows them as `#tags` |
-| `github_id`, `linkedin_id`, `x_id`, `instagram_id` | no | People and organizations. Just the handle, like `github_id: mattcone`. The site shows each as a green icon under **Profiles** |
+| `github_id`, `linkedin_id`, `x_id`, `instagram_id`, `bsky_id`, `youtube_id`, `facebook_id`, `reddit_id` | no | People and organizations. Just the handle: `github_id: mattcone`, `bsky_id: ben.balter.com`, `youtube_id: someone` (no `@`), `reddit_id: r/Markdown` or `u/someone`. The site shows each as an icon and name in the box under the title |
+| `discord`, `vcard` | no | Full URLs: a Discord invite (`https://discord.gg/...`) and a `.vcf` file. Shown the same way |
 
 Each template also keeps its HAL_md-specific fields (`organizations`, `people`, `integrations`, `skills`, and so on) and body sections (`## Summary`, `## Bio`, `## References`, `## Positions`, and so on).
 

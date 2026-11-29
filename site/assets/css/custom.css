@@ -304,3 +304,8 @@ a[class~="hx:bg-primary-600"]:is(:hover, :focus-visible) { background-color: var
 
 /* References list: plain links, no site icons */
 .content h2[data-hextra-search-id="references"] + ol .mdh-social { display: none; }
+
+/* Quotes and bios: a little room above and below the text inside the box */
+:root .content blockquote { padding-top: 0.85rem; padding-bottom: 0.85rem; }
+:root .content blockquote > :first-child { margin-top: 0; }
+:root .content blockquote > :last-child { margin-bottom: 0; }

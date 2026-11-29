@@ -177,9 +177,17 @@
       {{- with $fm.linkedin_id }}{{ $shown = $shown | append (printf "linkedin.com/in/%s" .) (printf "linkedin.com/company/%s" .) }}{{ end -}}
       {{- with $fm.x_id }}{{ $shown = $shown | append (printf "x.com/%s" .) (printf "twitter.com/%s" .) }}{{ end -}}
       {{- with $fm.instagram_id }}{{ $shown = $shown | append (printf "instagram.com/%s" .) }}{{ end -}}
+      {{- with $fm.bsky_id }}{{ $shown = $shown | append (printf "bsky.app/profile/%s" .) }}{{ end -}}
+      {{- with $fm.youtube_id }}{{ $shown = $shown | append (printf "youtube.com/@%s" (strings.TrimPrefix "@" .)) }}{{ end -}}
+      {{- with $fm.facebook_id }}{{ $shown = $shown | append (printf "facebook.com/%s" .) }}{{ end -}}
+      {{- with $fm.reddit_id }}{{ $shown = $shown | append (printf "reddit.com/%s" .) }}{{ end -}}
+      {{- with $fm.discord }}{{ $shown = $shown | append . }}{{ end -}}
+      {{- with $fm.vcard }}{{ $shown = $shown | append . }}{{ end -}}
       {{- range $shown -}}
         {{- $bare := strings.TrimSuffix "/" (replaceRE `^https?://(www\.)?` "" .) -}}
-        {{- $content = replaceRE (printf `(?mi)^\d+\. <https?://(?:www\.)?%s/?>[ \t]*\n?` (replaceRE `([.?+*()\[\]{}|^$\\])` `\$1` $bare)) "" $content -}}
+        {{- $re := replaceRE `([.?+*()\[\]{}|^$\\])` `\$1` $bare -}}
+        {{- /* as <url> or as [text](url) */ -}}
+        {{- $content = replaceRE (printf `(?mi)^\d+\. (?:<https?://(?:www\.)?%s/?>|\[[^\]]*\]\(https?://(?:www\.)?%s/?\))[ \t]*\n?` $re $re) "" $content -}}
       {{- end -}}
       {{- /* Citations like [1] or [2] point at numbered References items. Drop the
            ones whose item isn't listed any more (it moved to the top, or the list
