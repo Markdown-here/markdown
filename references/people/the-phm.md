@@ -29,11 +29,11 @@ tags:
 
 ## Products
 
-- [hal_md](../tools/hal-md.md)
-- [message_md](../tools/message-md.md)
-- [signal_jsonl_md](../tools/signal-jsonl-md.md)
-- [linkedin_md](../tools/linkedin-md.md)
-- [sms_backup_md](../tools/sms-backup-md.md)
+- [hal_md](../tools/hal-md.md) - templates and helpers for keeping track of people in Markdown
+- [message_md](../tools/message-md.md) - shared library that turns messages into Markdown
+- [signal_jsonl_md](../tools/signal-jsonl-md.md) - Signal chat export to Markdown
+- [linkedin_md](../tools/linkedin-md.md) - LinkedIn export to Markdown
+- [sms_backup_md](../tools/sms-backup-md.md) - Android SMS backups to Markdown
 
 ## Positions
 

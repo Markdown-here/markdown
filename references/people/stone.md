@@ -32,7 +32,7 @@ tags:
 
 ## Products
 
-- [NoteApps.ca](../tools/noteapps.md): mobile note-taking app reviews
+- [NoteApps.ca](../tools/noteapps.md) - weekly reviews of mobile note-taking apps
 - [WordCanvas.ca](https://wordcanvas.ca)
 
 ## Positions
