@@ -8,7 +8,7 @@ url: https://apexmarkdown.org/
 organizations:
   - 
 people:
-  - 
+  - brett-terpstra
 integrations:
   - 
 state: active
@@ -28,7 +28,7 @@ tags:
 
 ## Summary
 
-One Markdown processor with modes for CommonMark, GitHub Flavored Markdown, [MultiMarkdown](multimarkdown.md), [kramdown](kramdown.md), and more. Install it with Homebrew or build it from source.
+One Markdown processor with modes for CommonMark, GitHub Flavored Markdown, [MultiMarkdown](multimarkdown.md), [kramdown](kramdown.md), mmark, and more. Made by [Brett Terpstra](../people/brett-terpstra.md). Install it with Homebrew or build it from source. MIT licensed.
 
 ## Quotes
 
@@ -37,6 +37,11 @@ One Markdown processor with modes for CommonMark, GitHub Flavored Markdown, [Mul
 ## References
 
 1. <https://apexmarkdown.org/>
+2. <https://github.com/ApexMarkdown/apex>
+
+## People
+
+- [Brett Terpstra](../people/brett-terpstra.md) - creator
 
 ## Notes
 

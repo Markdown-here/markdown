@@ -8,13 +8,13 @@ url: https://defuddle.md/
 organizations:
   - 
 people:
-  - 
+  - steph-ango
 integrations:
   - 
 state: active
 source: https://md-handbook.com/blog/markdown-link-no-8/
 added: 2026-11-29
-updated: 
+updated: 2026-11-29
 tags:
   - tool
   - converter
@@ -25,7 +25,7 @@ tags:
 
 ## Summary
 
-Pulls the main content out of a web page and returns it as clean Markdown.
+Pulls the main content out of a web page and returns it as clean Markdown. Made by [Steph Ango](../people/steph-ango.md). Open source, MIT licensed.
 
 ## Quotes
 
@@ -34,6 +34,11 @@ Pulls the main content out of a web page and returns it as clean Markdown.
 ## References
 
 1. <https://defuddle.md/>
+2. <https://github.com/kepano/defuddle>
+
+## People
+
+- [Steph Ango](../people/steph-ango.md) - creator
 
 ## Notes
 

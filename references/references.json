@@ -1152,6 +1152,25 @@
   },
   {
     "type": "Person",
+    "first_name": "Steph",
+    "last_name": "Ango",
+    "aliases": [],
+    "slug": "steph-ango",
+    "url": "https://stephango.com/",
+    "github_id": "kepano",
+    "x_id": "kepano",
+    "state": "active",
+    "source": "https://stephango.com/",
+    "added": "2026-11-29",
+    "updated": "",
+    "organizations": [],
+    "tags": [],
+    "id": "people/steph-ango",
+    "title": "Steph Ango",
+    "path": "references/people/steph-ango.md"
+  },
+  {
+    "type": "Person",
     "first_name": "Stone",
     "last_name": "",
     "aliases": [],
@@ -2484,7 +2503,9 @@
     ],
     "url": "https://apexmarkdown.org/",
     "organizations": [],
-    "people": [],
+    "people": [
+      "brett-terpstra"
+    ],
     "integrations": [],
     "state": "active",
     "source": "tools/nvalt",
@@ -3289,12 +3310,14 @@
     "aliases": [],
     "url": "https://defuddle.md/",
     "organizations": [],
-    "people": [],
+    "people": [
+      "steph-ango"
+    ],
     "integrations": [],
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-8/",
     "added": "2026-11-29",
-    "updated": "",
+    "updated": "2026-11-29",
     "tags": [
       "tool",
       "converter",
@@ -7354,7 +7377,8 @@
     "organizations": [],
     "people": [
       "shida-li",
-      "erica-xu"
+      "erica-xu",
+      "steph-ango"
     ],
     "integrations": [],
     "tags": [
