@@ -143,6 +143,27 @@
   },
   {
     "type": "Organization",
+    "slug": "noteapps",
+    "title": "NoteApps.ca",
+    "aliases": [],
+    "url": "https://noteapps.ca/",
+    "x_id": "NoteApps",
+    "instagram_id": "note.apps",
+    "state": "active",
+    "source": "personal use",
+    "added": "2026-11-29",
+    "updated": "",
+    "people": [
+      "stone"
+    ],
+    "tags": [
+      "notes"
+    ],
+    "id": "organizations/noteapps",
+    "path": "references/organizations/noteapps.md"
+  },
+  {
+    "type": "Organization",
     "slug": "red-sweater",
     "title": "Red Sweater",
     "aliases": [],
@@ -891,7 +912,9 @@
     "source": "personal use",
     "added": "2026-11-29",
     "updated": "",
-    "organizations": [],
+    "organizations": [
+      "noteapps"
+    ],
     "tags": [],
     "id": "people/stone",
     "title": "Stone",
