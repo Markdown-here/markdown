@@ -36,6 +36,22 @@
   },
   {
     "type": "Organization",
+    "slug": "gitlab",
+    "title": "GitLab",
+    "aliases": [],
+    "url": "https://about.gitlab.com/",
+    "x_id": "gitlab",
+    "state": "active",
+    "source": "resources/professional-markdown",
+    "added": "2026-11-29",
+    "updated": "",
+    "people": [],
+    "tags": [],
+    "id": "organizations/gitlab",
+    "path": "references/organizations/gitlab.md"
+  },
+  {
+    "type": "Organization",
     "slug": "microsoft",
     "title": "Microsoft",
     "aliases": [],
@@ -1277,6 +1293,27 @@
     ],
     "id": "tools/babelmark",
     "path": "references/tools/babelmark.md"
+  },
+  {
+    "type": "App",
+    "slug": "babelmark-2",
+    "title": "Babelmark 2",
+    "aliases": [],
+    "url": "https://johnmacfarlane.net/babelmark2/",
+    "organizations": [],
+    "people": [],
+    "integrations": [],
+    "state": "stale",
+    "source": "resources/professional-markdown",
+    "added": "2026-11-29",
+    "updated": "",
+    "tags": [
+      "tool",
+      "web",
+      "free"
+    ],
+    "id": "tools/babelmark-2",
+    "path": "references/tools/babelmark-2.md"
   },
   {
     "type": "App",
