@@ -35,6 +35,10 @@ Mac app for live Markdown preview, proofreading, and export to PDF, Word, EPUB, 
 
 1. <https://markedapp.com/>
 
+## People
+
+- [Brett Terpstra](../people/brett-terpstra.md) - creator
+
 ## Notes
 
 -

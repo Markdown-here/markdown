@@ -34,7 +34,7 @@ Independent reviews of mobile note-taking apps, a new one each week. Made by [St
 
 ## People
 
-- [Stone](../people/stone.md)
+- [Stone](../people/stone.md) - creator
 
 ## Notes
 

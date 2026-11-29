@@ -25,6 +25,10 @@ Emacs's plain-text format for notes, outlines, and planning. A cousin of Markdow
 
 1. <https://orgmode.org/>
 
+## People
+
+- [Carsten Dominik](../people/carsten-dominik.md) - creator
+
 ## Notes
 
 - Created by [Carsten Dominik](../people/carsten-dominik.md) in 2003. Built into [GNU Emacs](../tools/gnu-emacs.md).

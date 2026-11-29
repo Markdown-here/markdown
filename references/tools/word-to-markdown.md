@@ -36,6 +36,10 @@ Converts Word documents to Markdown, online or as a library.
 
 1. <https://word2md.com/>
 
+## People
+
+- [Ben Balter](../people/ben-balter.md) - creator
+
 ## Notes
 
 - Source: <https://github.com/benbalter/word-to-markdown>

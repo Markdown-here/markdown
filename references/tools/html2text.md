@@ -36,6 +36,10 @@ Python script that turns HTML into clean plain text that's also valid Markdown.
 
 1. <https://github.com/aaronsw/html2text>
 
+## People
+
+- [Aaron Swartz](../people/aaron-swartz.md) - creator
+
 ## Notes
 
 - Gruber pointed to it as the way back from HTML to Markdown; see [Marcia, Marcia, Markdown](../resources/marcia-marcia-markdown.md).

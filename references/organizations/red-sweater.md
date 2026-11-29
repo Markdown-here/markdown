@@ -31,7 +31,7 @@ Small Mac software company, founded by [Daniel Jalkut](../people/daniel-jalkut.m
 
 ## People
 
-- [Daniel Jalkut](../people/daniel-jalkut.md)
+- [Daniel Jalkut](../people/daniel-jalkut.md) - founder
 
 ## Notes
 

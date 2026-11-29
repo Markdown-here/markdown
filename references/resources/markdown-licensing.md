@@ -42,3 +42,7 @@ Why Markdown moved from the GPL to a BSD-style license in version 1.0.1, plus [G
 ## References
 
 1. <https://daringfireball.net/2004/12/markdown_licensing>
+
+## People
+
+- [John Gruber](../people/john-gruber.md) - author

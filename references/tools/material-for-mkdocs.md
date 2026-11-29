@@ -35,6 +35,10 @@ Theme and toolkit for [MkDocs](mkdocs.md) that turns a folder of Markdown files 
 
 1. <https://squidfunk.github.io/mkdocs-material/>
 
+## People
+
+- [Martin Donath](../people/martin-donath.md) - creator
+
 ## Notes
 
 - The site announces end of life on 2027-05-05 and points to Zensical as the successor.

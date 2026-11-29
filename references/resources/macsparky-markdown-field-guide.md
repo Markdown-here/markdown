@@ -45,3 +45,8 @@ An interactive e-book about Markdown for Mac and iOS users, with screencasts and
 ## References
 
 1. <https://www.macsparky.com/markdown/>
+
+## People
+
+- [David Sparks](../people/david-sparks.md) - author
+- [Eddie Smith](../people/eddie-smith.md) - author

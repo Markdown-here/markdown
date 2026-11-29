@@ -36,6 +36,10 @@ Static site generator from the team behind Material for MkDocs.
 
 1. <https://github.com/zensical/zensical>
 
+## People
+
+- [Martin Donath](../people/martin-donath.md) - creator of Material for MkDocs
+
 ## Notes
 
 - The successor to [Material for MkDocs](material-for-mkdocs.md), from the same team led by [Martin Donath](../people/martin-donath.md).

@@ -37,6 +37,10 @@ Toolkit for building rich-text editors on the web that produce clean, structured
 
 1. <https://prosemirror.net/>
 
+## People
+
+- [Marijn Haverbeke](../people/marijn-haverbeke.md) - creator
+
 ## Notes
 
 -

@@ -50,3 +50,7 @@ A thorough, friendly walkthrough of the original Markdown syntax, from an author
 ## References
 
 1.
+
+## People
+
+- [William Dyer](../people/william-dyer.md) - author

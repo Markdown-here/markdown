@@ -40,3 +40,7 @@ A beginner's tour of the basic syntax with a cheat sheet at the end.
 ## References
 
 1. <https://itsfoss.com/markdown-guide/>
+
+## People
+
+- [William Dyer](../people/william-dyer.md) - author

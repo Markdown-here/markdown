@@ -40,3 +40,7 @@ An essay on why Markdown is forgiving: [Gruber](../people/john-gruber.md) explai
 ## References
 
 1. <https://daringfireball.net/2004/03/dive_into_markdown>
+
+## People
+
+- [John Gruber](../people/john-gruber.md) - author

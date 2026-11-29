@@ -35,6 +35,10 @@ Emacs major mode for editing Markdown.
 
 1. <https://github.com/jrblevin/markdown-mode>
 
+## People
+
+- [Jason Blevins](../people/jason-blevins.md) - creator
+
 ## Notes
 
 - By [Jason Blevins](../people/jason-blevins.md), who also wrote the [Guide to Markdown Mode for Emacs](../resources/markdown-mode-book.md). Runs in [GNU Emacs](gnu-emacs.md).

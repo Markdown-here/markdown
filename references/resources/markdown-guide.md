@@ -27,6 +27,10 @@ Friendly, comprehensive guide covering basic and extended syntax, with a cheat s
 
 1. <https://www.markdownguide.org/>
 
+## People
+
+- [Matt Cone](../people/matt-cone.md) - creator
+
 ## Notes
 
 - Also a book: [The Markdown Guide](the-markdown-guide-book.md).

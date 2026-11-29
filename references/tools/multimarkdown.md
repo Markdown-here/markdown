@@ -36,6 +36,10 @@ A superset of Markdown by [Fletcher Penney](../people/fletcher-penney.md) adding
 
 1. <https://fletcherpenney.net/multimarkdown/>
 
+## People
+
+- [Fletcher Penney](../people/fletcher-penney.md) - creator
+
 ## Notes
 
 -

@@ -46,3 +46,7 @@ A short introduction to Markdown that's mostly valuable as a list of links: onli
 ## References
 
 1.
+
+## People
+
+- [Hans-Martin Ramsl](../people/hans-martin-ramsl.md) - author

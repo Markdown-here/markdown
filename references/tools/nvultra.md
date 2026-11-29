@@ -37,6 +37,11 @@ Fast, searchable MultiMarkdown notes for Mac, by Brett Terpstra and Fletcher Pen
 
 1. <https://nvultra.com/>
 
+## People
+
+- [Brett Terpstra](../people/brett-terpstra.md) - co-creator
+- [Fletcher Penney](../people/fletcher-penney.md) - co-creator
+
 ## Notes
 
 -

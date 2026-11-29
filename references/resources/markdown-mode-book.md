@@ -27,6 +27,10 @@ tags:
 
 1. <https://leanpub.com/markdown-mode>
 
+## People
+
+- [Jason Blevins](../people/jason-blevins.md) - author
+
 ## Notes
 
 -

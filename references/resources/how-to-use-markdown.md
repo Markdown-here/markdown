@@ -39,3 +39,7 @@ A beginner's guide focused on the handful of rules you need for places like Redd
 ## References
 
 1. <https://www.wired.com/story/how-to-use-markdown/>
+
+## People
+
+- [Justin Pot](../people/justin-pot.md) - author

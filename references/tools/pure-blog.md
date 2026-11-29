@@ -35,6 +35,10 @@ Kev Quirk's small blogging system: posts are Markdown files, served as a simple,
 
 1. <https://kevquirk.com/blog/introducing-pure-blog/>
 
+## People
+
+- [Kev Quirk](../people/kev-quirk.md) - creator
+
 ## Notes
 
 -

@@ -48,3 +48,7 @@ The book version of the [Markdown Guide](markdown-guide.md) website: what Markdo
 ## References
 
 1.
+
+## People
+
+- [Matt Cone](../people/matt-cone.md) - author

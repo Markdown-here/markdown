@@ -26,6 +26,10 @@ tags:
 
 1. <https://daringfireball.net/projects/markdown/>
 
+## People
+
+- [John Gruber](../people/john-gruber.md) - creator of Markdown
+
 ## Notes
 
 - Thanks [Aaron Swartz](../people/aaron-swartz.md) and recommends [Michel Fortin](../people/michel-fortin.md)'s [PHP Markdown](../tools/php-markdown.md).

@@ -28,6 +28,10 @@ An independent site about Markdown: how to write it, which apps and site generat
 1. <https://md-handbook.com/>
 2. <https://md-handbook.com/blog/>
 
+## People
+
+- [Jeff Porter](../people/jeff-porter.md) - author
+
 ## Notes
 
 - Written by [Jeff Porter](../people/jeff-porter.md). The site is built with Zola and its source is on [GitHub](https://github.com/Wordius/zola-mdhb).

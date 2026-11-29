@@ -32,6 +32,10 @@ An [It's FOSS](../organizations/its-foss.md) roundup of Markdown editors that ru
 
 1. <https://itsfoss.com/best-markdown-editors-linux/>
 
+## People
+
+- [Abhishek Prakash](../people/abhishek-prakash.md) - author
+
 ## Notes
 
 - Scrivenvar's GitHub repository (DaveJarvis/scrivenvar) no longer exists, so it has no entry here.

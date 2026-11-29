@@ -36,6 +36,11 @@ A 2007 web service by Aaron Swartz and Simon Carstensen that made a website as e
 
 1. <https://jottit.com/>
 
+## People
+
+- [Aaron Swartz](../people/aaron-swartz.md) - co-creator
+- [Simon Carstensen](../people/simon-carstensen.md) - co-creator
+
 ## Notes
 
 - 2026-11-22: `jottit.com` times out. Marked `broken`.

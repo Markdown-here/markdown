@@ -33,7 +33,7 @@ Website about open source software and desktop Linux, written with beginners in 
 
 ## People
 
-- [Abhishek Prakash](../people/abhishek-prakash.md)
+- [Abhishek Prakash](../people/abhishek-prakash.md) - creator
 
 ## Notes
 

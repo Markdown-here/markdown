@@ -37,6 +37,10 @@ Keyboard-first notes app for the Mac: type to search, and a title with no match 
 
 1. <https://brettterpstra.com/projects/nvalt/>
 
+## People
+
+- [Brett Terpstra](../people/brett-terpstra.md) - maintainer
+
 ## Notes
 
 - The preview uses [Apex](apex.md).

@@ -37,7 +37,7 @@ The universal document converter: Markdown to Word, PDF, HTML, slides, and back.
 
 ## People
 
-- 
+- [John MacFarlane](../people/john-macfarlane.md) - creator
 
 ## Integrations
 

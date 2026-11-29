@@ -36,6 +36,10 @@ Mac and iOS text editor built around MultiMarkdown by its creator, with syntax h
 
 1. <https://multimarkdown.com/>
 
+## People
+
+- [Fletcher Penney](../people/fletcher-penney.md) - creator
+
 ## Notes
 
 -

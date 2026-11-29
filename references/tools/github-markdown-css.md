@@ -35,6 +35,10 @@ One stylesheet that makes rendered Markdown look like it does on GitHub.
 
 1. <https://github.com/sindresorhus/github-markdown-css>
 
+## People
+
+- [Sindre Sorhus](../people/sindre-sorhus.md) - creator
+
 ## Notes
 
 -

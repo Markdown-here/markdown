@@ -34,7 +34,7 @@ Community effort that produced a standard, unambiguous [Markdown spec](../resour
 
 ## People
 
-- 
+- [John MacFarlane](../people/john-macfarlane.md) - spec editor
 
 ## Notes
 

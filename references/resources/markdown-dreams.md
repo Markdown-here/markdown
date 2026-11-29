@@ -45,3 +45,7 @@ A practical survey of Markdown tooling from a working documentation writer, with
 ## References
 
 1. <https://www.goodreads.com/book/show/62330915-markdown-dreams>
+
+## People
+
+- [Peter Conrad](../people/peter-conrad.md) - author

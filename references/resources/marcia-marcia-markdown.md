@@ -40,3 +40,7 @@ A release note for Markdown 1.0b4, and the first pointer to going the other way:
 ## References
 
 1. <https://daringfireball.net/2004/03/marcia_marcia_markdown>
+
+## People
+
+- [John Gruber](../people/john-gruber.md) - author

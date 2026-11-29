@@ -23,6 +23,7 @@ Everything is also exported to [`references.json`](references.json) for AI agent
 - The **ID** is `<section>/<slug>`, e.g. `tools/pandoc`. That's the deep link in the repo, and it'll be the site URL (`/tools/pandoc`).
 - **Slugs are permanent.** Never rename or reuse one. To retire an entry, set `state: retired` and keep the file.
 - Cross-references use slugs: `people: [john-macfarlane]`, `organizations: [commonmark]`. The build fails if a slug doesn't exist.
+- Every entry with `people:` also has a `## People` section, after `## References`, with one line per person and their role, like `- [Kev Quirk](../people/kev-quirk.md) - creator`. Use a role the sources support (author, creator, maintainer, editor) or leave it off. The site shows people there, not in the box under the title.
 
 ## Common fields
 

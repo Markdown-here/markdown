@@ -40,3 +40,7 @@ tags:
 ## References
 
 1. 
+
+## People
+
+- [Name](../people/slug.md) - author

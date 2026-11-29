@@ -23,6 +23,10 @@ tags:
 
 1. 
 
+## People
+
+- [Name](../people/slug.md) - author
+
 ## Notes
 
 -

@@ -35,6 +35,10 @@ Small, safe Markdown parser for JavaScript that follows CommonMark exactly. Exte
 
 1. <https://github.com/micromark/micromark>
 
+## People
+
+- [Titus Wormer](../people/titus-wormer.md) - creator
+
 ## Notes
 
 -

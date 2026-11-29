@@ -35,6 +35,10 @@ Brett Terpstra's collection of HTML cheat sheets, Markdown included, shown in a 
 
 1. <https://brettterpstra.com/projects/cheaters/>
 
+## People
+
+- [Brett Terpstra](../people/brett-terpstra.md) - creator
+
 ## Notes
 
 -

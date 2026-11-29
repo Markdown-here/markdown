@@ -36,6 +36,10 @@ Full-screen, distraction-free writing app for the Mac.
 
 1. <https://www.hogbaysoftware.com/writeroom/>
 
+## People
+
+- [Jesse Grosjean](../people/jesse-grosjean.md) - creator
+
 ## Notes
 
 -

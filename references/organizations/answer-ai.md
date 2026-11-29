@@ -32,7 +32,7 @@ AI research and development lab that builds practical products. Published the [l
 
 ## People
 
-- [Jeremy Howard](../people/jeremy-howard.md)
+- [Jeremy Howard](../people/jeremy-howard.md) - co-founder
 
 ## Notes
 

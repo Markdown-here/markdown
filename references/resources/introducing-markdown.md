@@ -40,3 +40,7 @@ tags:
 ## References
 
 1. <https://daringfireball.net/2004/03/introducing_markdown>
+
+## People
+
+- [John Gruber](../people/john-gruber.md) - author

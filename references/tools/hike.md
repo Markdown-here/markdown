@@ -35,6 +35,10 @@ Terminal Markdown browser by Dave Pearson. Open local files or URLs and read the
 
 1. <https://hike.davep.dev/>
 
+## People
+
+- [Dave Pearson](../people/dave-pearson.md) - creator
+
 ## Notes
 
 -

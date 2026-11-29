@@ -37,6 +37,10 @@ tags:
 
 1. <https://michelf.ca/projects/php-markdown/>
 
+## People
+
+- [Michel Fortin](../people/michel-fortin.md) - creator
+
 ## Notes
 
 - [Markdown 1.0](../resources/markdown-1-0.md) names it among the first ports, and [Daring Fireball](../resources/daring-fireball-markdown.md) recommends it for PHP.

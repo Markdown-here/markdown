@@ -39,3 +39,7 @@ Why Markdown allows three bullet characters, and which ones people actually use.
 ## References
 
 1. <https://daringfireball.net/2017/07/unordered_lists_in_markdown>
+
+## People
+
+- [John Gruber](../people/john-gruber.md) - author

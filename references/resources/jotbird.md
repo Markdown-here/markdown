@@ -27,6 +27,10 @@ Paste Markdown, click Publish, and get a shareable web page. No account needed. 
 
 1. <https://www.jotbird.com/>
 
+## People
+
+- [Matt Cone](../people/matt-cone.md) - creator
+
 ## Notes
 
 - Made by [Matt Cone](../people/matt-cone.md), who also made the [Markdown Guide](markdown-guide.md).

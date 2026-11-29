@@ -35,7 +35,7 @@ Style and consistency checker for Markdown files; also available as a [VS Code](
 
 ## People
 
-- 
+- [David Anson](../people/david-anson.md) - creator
 
 ## Integrations
 

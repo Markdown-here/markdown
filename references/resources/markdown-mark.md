@@ -25,6 +25,10 @@ The "M↓" logo for showing that a text box or file supports Markdown. Designed 
 
 1. <https://github.com/dcurtis/markdown-mark>
 
+## People
+
+- [Dustin Curtis](../people/dustin-curtis.md) - designer
+
 ## Notes
 
 - Credited in [NppMarkdownPanel](../tools/nppmarkdownpanel.md).

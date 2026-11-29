@@ -37,6 +37,10 @@ Browser-based code editor component with Markdown support; the editor inside man
 
 1. <https://codemirror.net/>
 
+## People
+
+- [Marijn Haverbeke](../people/marijn-haverbeke.md) - creator
+
 ## Notes
 
 - By [Marijn Haverbeke](../people/marijn-haverbeke.md), who also made [ProseMirror](prosemirror.md).

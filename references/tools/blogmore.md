@@ -36,6 +36,10 @@ Dave Pearson's static blog generator for Markdown posts.
 
 1. <https://blogmore.davep.dev/>
 
+## People
+
+- [Dave Pearson](../people/dave-pearson.md) - creator
+
 ## Notes
 
 -

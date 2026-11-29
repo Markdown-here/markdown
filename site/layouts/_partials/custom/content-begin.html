@@ -31,9 +31,9 @@
   {{- $links := slice -}}
   {{- range $urls }}{{ $links = $links | append (printf `<a href="%s" target="_blank" rel="noopener">%s%s</a>` . (partial "social-icon.html" (dict "url" . "any" true)) (partial "short-url.html" .)) }}{{ end -}}
 
-  {{- /* Facts */ -}}
+  {{- /* Facts. People are listed in the page's own ## People section, with their roles */ -}}
   {{- $rows := slice -}}
-  {{- range $field := slice "people" "organizations" -}}
+  {{- range $field := slice "organizations" -}}
     {{- $named := slice -}}
     {{- range index $.Params $field -}}
       {{- with . -}}

@@ -42,3 +42,7 @@ Markdown leaves beta: what changed since the first release, and the first ports 
 ## References
 
 1. <https://daringfireball.net/2004/08/markdown_10>
+
+## People
+
+- [John Gruber](../people/john-gruber.md) - author

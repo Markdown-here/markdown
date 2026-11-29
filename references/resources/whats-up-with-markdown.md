@@ -40,3 +40,7 @@ Markdown from a [Microsoft](../organizations/microsoft.md) 365 point of view: wh
 ## References
 
 1. <https://bob1german.com/2021/05/04/whats-up-with-markdown/>
+
+## People
+
+- [Bob German](../people/bob-german.md) - author

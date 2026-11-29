@@ -40,6 +40,10 @@ Small, fast Markdown editor with the source and a live preview side by side, scr
 1. <https://mark-us-down.brightlight.rocks/>
 2. <https://github.com/col000r/Mark-us-Down>
 
+## People
+
+- [Markus Hofer](../people/markus-hofer.md) - creator
+
 ## Notes
 
 -

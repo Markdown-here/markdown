@@ -46,3 +46,7 @@ A short book for developers covering flavors, parsers, syntax, and tools. Thin o
 ## References
 
 1. <https://www.amazon.ca/dp/1661669638>
+
+## People
+
+- [Chikhna Diouf](../people/chikhna-diouf.md) - author

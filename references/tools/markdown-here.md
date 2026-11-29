@@ -38,6 +38,10 @@ Extension for writing email in Markdown. Type Markdown in the compose window, th
 1. <https://github.com/adam-p/markdown-here>
 2. <https://markdown-here.com/>
 
+## People
+
+- [Adam Pritchard](../people/adam-pritchard.md) - creator
+
 ## Notes
 
 - Its wiki has a Markdown cheat sheet that It's FOSS links to from [11 Best Markdown Editors for Linux](../resources/best-markdown-editors-linux-itsfoss.md).
