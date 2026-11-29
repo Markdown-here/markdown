@@ -29,4 +29,4 @@ tags:
 ## Notes
 
 - 2022-10-16: first heard about GFM.
-- Also used by GitLab and [iA Writer](../tools/ia-writer.md), per [Professional Markdown](professional-markdown.md).
+- Also used by [GitLab](../organizations/gitlab.md) and [iA Writer](../tools/ia-writer.md), per [Professional Markdown](professional-markdown.md).

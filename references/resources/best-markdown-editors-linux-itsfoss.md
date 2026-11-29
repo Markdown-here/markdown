@@ -20,7 +20,7 @@ tags:
 
 ## Summary
 
-An It's FOSS roundup of Markdown editors that run on Linux, last updated in February 2023. For each one it lists the interface, GitHub Flavored Markdown support, export formats, math, and how to install it. A few of the picks have since gone quiet.
+An [It's FOSS](../organizations/its-foss.md) roundup of Markdown editors that run on Linux, last updated in February 2023. For each one it lists the interface, [GitHub Flavored Markdown](gfm-spec.md) support, export formats, math, and how to install it. A few of the picks have since gone quiet.
 
 ## Key takeaways
 
