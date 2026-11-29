@@ -40,6 +40,10 @@ tags:
 
 1. <https://github.com/microsoft/markitdown>
 
+## Organizations
+
+- [Microsoft](../organizations/microsoft.md) - maker
+
 ## Notes
 
 -

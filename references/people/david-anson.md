@@ -40,6 +40,10 @@ tags:
 
 -
 
+## Organizations
+
+- [Microsoft](../organizations/microsoft.md)
+
 ## Notes
 
 -

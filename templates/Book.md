@@ -44,3 +44,7 @@ tags:
 ## People
 
 - [Name](../people/slug.md) - author
+
+## Organizations
+
+- [Name](../organizations/slug.md) - publisher

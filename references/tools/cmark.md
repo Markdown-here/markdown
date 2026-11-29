@@ -40,6 +40,10 @@ The CommonMark reference implementation: a C library and command-line program th
 
 - [John MacFarlane](../people/john-macfarlane.md) - creator
 
+## Organizations
+
+- [CommonMark](../organizations/commonmark.md) - maintainer
+
 ## Notes
 
 -

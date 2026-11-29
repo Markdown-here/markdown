@@ -37,6 +37,10 @@ Free, open source, distraction-free Markdown editor with live preview.
 
 1. <https://ghostwriter.kde.org/>
 
+## Organizations
+
+- [KDE](../organizations/kde.md) - maintainer
+
 ## Notes
 
 - Recommended in four of the books I read.

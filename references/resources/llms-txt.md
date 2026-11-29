@@ -31,6 +31,10 @@ A proposal for sites to publish a Markdown file that helps LLMs understand them.
 
 - [Jeremy Howard](../people/jeremy-howard.md) - creator
 
+## Organizations
+
+- [Answer.AI](../organizations/answer-ai.md) - publisher
+
 ## Notes
 
 - Proposed by [Jeremy Howard](../people/jeremy-howard.md) of [Answer.AI](../organizations/answer-ai.md) in September 2024.

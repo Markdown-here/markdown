@@ -39,6 +39,10 @@ tags:
 
 - 
 
+## Organizations
+
+- [It's FOSS](../organizations/its-foss.md) - creator
+
 ## Notes
 
 -

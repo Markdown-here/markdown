@@ -43,3 +43,7 @@ A beginner's guide focused on the handful of rules you need for places like Redd
 ## People
 
 - [Justin Pot](../people/justin-pot.md) - author
+
+## Organizations
+
+- [Wired](../organizations/wired.md) - publisher

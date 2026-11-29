@@ -40,6 +40,10 @@ tags:
 
 -
 
+## Organizations
+
+- [Bright Light](../organizations/bright-light.md)
+
 ## Notes
 
 -

@@ -31,19 +31,9 @@
   {{- $links := slice -}}
   {{- range $urls }}{{ $links = $links | append (printf `<a href="%s" target="_blank" rel="noopener">%s%s</a>` . (partial "social-icon.html" (dict "url" . "any" true)) (partial "short-url.html" .)) }}{{ end -}}
 
-  {{- /* Facts. People are listed in the page's own ## People section, with their roles */ -}}
+  {{- /* Facts. People and organizations are in the page's own ## People and
+       ## Organizations sections, with their roles */ -}}
   {{- $rows := slice -}}
-  {{- range $field := slice "organizations" -}}
-    {{- $named := slice -}}
-    {{- range index $.Params $field -}}
-      {{- with . -}}
-        {{- with site.GetPage (printf "/%s/%s" $field .) -}}
-          {{- $named = $named | append (printf `<a href="%s">%s</a>` .RelPermalink .Title) -}}
-        {{- end -}}
-      {{- end -}}
-    {{- end -}}
-    {{- with $named }}{{ $rows = $rows | append (printf `<dt>%s</dt><dd>%s</dd>` (humanize $field) (delimit . ", ")) }}{{ end -}}
-  {{- end -}}
   {{- /* People and organizations: the resources and tools that name them, unless the
        page lists them itself under ## Products */ -}}
   {{- if and $isWho .Params.slug (not (findRE `(?m)^## Products\s*\n+\s*- \S` .RawContent)) -}}

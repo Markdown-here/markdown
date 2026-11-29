@@ -38,6 +38,10 @@ tags:
 
 -
 
+## Organizations
+
+- [Red Sweater](../organizations/red-sweater.md) - founder
+
 ## Notes
 
 -

@@ -36,6 +36,10 @@ An [It's FOSS](../organizations/its-foss.md) roundup of Markdown editors that ru
 
 - [Abhishek Prakash](../people/abhishek-prakash.md) - author
 
+## Organizations
+
+- [It's FOSS](../organizations/its-foss.md) - publisher
+
 ## Notes
 
 - Scrivenvar's GitHub repository (DaveJarvis/scrivenvar) no longer exists, so it has no entry here.

@@ -27,6 +27,10 @@ A short [GitHub](../organizations/github.md) Blog tutorial by Kedasha Kerr on us
 
 1. <https://github.blog/developer-skills/github/github-for-beginners-getting-started-with-markdown/>
 
+## Organizations
+
+- [GitHub](../organizations/github.md) - publisher
+
 ## Notes
 
 -

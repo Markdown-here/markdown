@@ -39,3 +39,7 @@ A short explainer from the Vivaldi browser team at [Vivaldi Technologies](../org
 ## References
 
 1. <https://vivaldi.com/blog/markdown-in-vivaldi-notes/>
+
+## Organizations
+
+- [Vivaldi Technologies](../organizations/vivaldi-technologies.md) - publisher

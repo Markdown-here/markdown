@@ -43,3 +43,7 @@ The Markdown rules [Microsoft](../organizations/microsoft.md)'s PowerShell docum
 ## References
 
 1. <https://learn.microsoft.com/en-us/powershell/scripting/community/contributing/general-markdown>
+
+## Organizations
+
+- [Microsoft](../organizations/microsoft.md) - publisher

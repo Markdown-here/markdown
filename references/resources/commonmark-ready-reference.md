@@ -49,3 +49,7 @@ A compact reference on [CommonMark](../organizations/commonmark.md): why the ori
 ## People
 
 - [V. Subhash](../people/v-subhash.md) - author
+
+## Organizations
+
+- [CommonMark](../organizations/commonmark.md) - publisher

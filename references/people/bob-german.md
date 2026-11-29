@@ -38,6 +38,10 @@ tags:
 
 - 
 
+## Organizations
+
+- [Microsoft](../organizations/microsoft.md) - developer advocate
+
 ## Notes
 
 -

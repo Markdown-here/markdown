@@ -39,6 +39,10 @@ Code editor with built-in Markdown preview (`Ctrl+Shift+V`) and a huge extension
 
 - 
 
+## Organizations
+
+- [Microsoft](../organizations/microsoft.md) - maker
+
 ## Integrations
 
 - 

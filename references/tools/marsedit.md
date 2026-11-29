@@ -36,6 +36,10 @@ Mac app for writing, previewing, and publishing blog posts to WordPress, Tumblr,
 
 1. <https://redsweater.com/marsedit/>
 
+## Organizations
+
+- [Red Sweater](../organizations/red-sweater.md) - maker
+
 ## Notes
 
 - [Markdown Licensing](../resources/markdown-licensing.md) mentions it as one of the first weblog editors allowed to include Markdown, back when Brent Simmons made it. [Red Sweater](../organizations/red-sweater.md) sells it now.

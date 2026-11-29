@@ -37,6 +37,10 @@ tags:
 
 1. <https://learn.microsoft.com/windows/powertoys/file-explorer>
 
+## Organizations
+
+- [Microsoft](../organizations/microsoft.md) - maker
+
 ## Notes
 
 - Lets anyone on Windows preview `.md` files without an editor.

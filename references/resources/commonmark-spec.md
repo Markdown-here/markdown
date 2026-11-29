@@ -31,6 +31,10 @@ The rigorous, unambiguous specification of Markdown that most modern parsers aim
 
 - [John MacFarlane](../people/john-macfarlane.md) - editor
 
+## Organizations
+
+- [CommonMark](../organizations/commonmark.md) - publisher
+
 ## Notes
 
 - [Tutorial](https://commonmark.org/help/tutorial/), [dingus to try it](https://spec.commonmark.org/dingus/), and [forum](https://talk.commonmark.org/).

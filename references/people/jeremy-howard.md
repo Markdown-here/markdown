@@ -39,6 +39,10 @@ tags:
 
 -
 
+## Organizations
+
+- [Answer.AI](../organizations/answer-ai.md) - co-founder
+
 ## Notes
 
 -

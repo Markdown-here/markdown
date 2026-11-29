@@ -26,6 +26,10 @@ tags:
 
 1. <https://github.github.com/gfm/>
 
+## Organizations
+
+- [GitHub](../organizations/github.md) - publisher
+
 ## Notes
 
 - 2022-10-16: first heard about GFM.

@@ -38,6 +38,10 @@ tags:
 
 - 
 
+## Organizations
+
+- [Wired](../organizations/wired.md)
+
 ## Notes
 
 -

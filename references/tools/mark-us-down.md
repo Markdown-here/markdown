@@ -44,6 +44,10 @@ Small, fast Markdown editor with the source and a live preview side by side, scr
 
 - [Markus Hofer](../people/markus-hofer.md) - creator
 
+## Organizations
+
+- [Bright Light](../organizations/bright-light.md) - maker
+
 ## Notes
 
 -

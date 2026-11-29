@@ -36,6 +36,10 @@ tags:
 
 1. <https://markdoc.io/>
 
+## Organizations
+
+- [Stripe](../organizations/stripe.md) - maker
+
 ## Notes
 
 -

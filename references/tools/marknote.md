@@ -36,6 +36,10 @@ KDE's Markdown notes app with WYSIWYG editing.
 
 1. <https://apps.kde.org/marknote/>
 
+## Organizations
+
+- [KDE](../organizations/kde.md) - maintainer
+
 ## Notes
 
 - A [KDE](../organizations/kde.md) app.

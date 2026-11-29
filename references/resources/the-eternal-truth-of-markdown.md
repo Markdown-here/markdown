@@ -43,3 +43,7 @@ A witty essay arguing that Markdown won because it built on how people already w
 ## People
 
 - [Scott Gilbertson](../people/scott-gilbertson.md) - author
+
+## Organizations
+
+- [Wired](../organizations/wired.md) - publisher

@@ -26,6 +26,10 @@ A video on converting Markdown to HTML in a Power Automate flow.
 
 1. <https://www.youtube.com/watch?v=_ZnFOkbAcCo>
 
+## Organizations
+
+- [Microsoft](../organizations/microsoft.md) - publisher
+
 ## Notes
 
 - Relevant to publishing Markdown into [Microsoft](../organizations/microsoft.md) 365.
