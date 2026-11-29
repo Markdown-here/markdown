@@ -181,6 +181,18 @@
         {{- $bare := strings.TrimSuffix "/" (replaceRE `^https?://(www\.)?` "" .) -}}
         {{- $content = replaceRE (printf `(?mi)^\d+\. <https?://(?:www\.)?%s/?>[ \t]*\n?` (replaceRE `([.?+*()\[\]{}|^$\\])` `\$1` $bare)) "" $content -}}
       {{- end -}}
+      {{- /* Citations like [1] or [2] point at numbered References items. Drop the
+           ones whose item isn't listed any more (it moved to the top, or the list
+           is empty), so no citation points at nothing. */ -}}
+      {{- $listed := slice -}}
+      {{- with findRESubmatch `(?s)\n## References\n(.*?)(?:\n## |\z)` $content 1 -}}
+        {{- range findRESubmatch `(?m)^(\d+)\. +\S` (index (index . 0) 1) -1 }}{{ $listed = $listed | append (index . 1) }}{{ end -}}
+      {{- end -}}
+      {{- range findRESubmatch `\[(\d+)\]` $content -1 -}}
+        {{- if not (in $listed (index . 1)) -}}
+          {{- $content = replaceRE (printf ` ?\[%s\]([^(:]|$)` (index . 1)) "${1}" $content -}}
+        {{- end -}}
+      {{- end -}}
       {{- $parts := split $content "\n## " -}}
       {{- $kept := slice (index $parts 0) -}}
       {{- range after 1 $parts -}}
