@@ -186,8 +186,8 @@
       {{- range $shown -}}
         {{- $bare := strings.TrimSuffix "/" (replaceRE `^https?://(www\.)?` "" .) -}}
         {{- $re := replaceRE `([.?+*()\[\]{}|^$\\])` `\$1` $bare -}}
-        {{- /* as <url> or as [text](url) */ -}}
-        {{- $content = replaceRE (printf `(?mi)^\d+\. (?:<https?://(?:www\.)?%s/?>|\[[^\]]*\]\(https?://(?:www\.)?%s/?\))[ \t]*\n?` $re $re) "" $content -}}
+        {{- /* as <url> or as [text](url), and the rest of that item's line with it */ -}}
+        {{- $content = replaceRE (printf `(?mi)^\d+\. (?:<https?://(?:www\.)?%s/?>|\[[^\]]*\]\(https?://(?:www\.)?%s/?\))[^\n]*\n?` $re $re) "" $content -}}
       {{- end -}}
       {{- /* Citations like [1] or [2] point at numbered References items. Drop the
            ones whose item isn't listed any more (it moved to the top, or the list
