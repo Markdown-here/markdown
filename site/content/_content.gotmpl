@@ -164,7 +164,7 @@
     {{- end -}}
 
     {{- /* Reference entries: drop sections that only hold an empty "-", "1.", or ">", and
-         sections listed in `hideSections` (your own notes) */ -}}
+         sections listed in `hideSections` (none by default) */ -}}
     {{- $description := "" -}}
     {{- if and $isRef (ne $docType "List") -}}
       {{- $description = partial "summary.html" $content -}}
