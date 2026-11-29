@@ -6,7 +6,7 @@ aliases:
   - 
 url: https://pages.github.com/
 organizations:
-  - 
+  - github
 people:
   - 
 integrations:
@@ -14,7 +14,7 @@ integrations:
 state: active
 source: resources/the-markdown-guide-book
 added: 2026-11-29
-updated: 
+updated: 2026-11-29
 tags:
   - tool
   - static-site
@@ -26,7 +26,7 @@ tags:
 
 ## Summary
 
-Free website hosting from a GitHub repository. Push Markdown or HTML and the site updates. It builds Jekyll sites itself.
+Free website hosting from a GitHub repository. Push Markdown or HTML and the site updates. It builds [Jekyll](jekyll.md) sites itself.
 
 ## Quotes
 
@@ -35,6 +35,10 @@ Free website hosting from a GitHub repository. Push Markdown or HTML and the sit
 ## References
 
 1. <https://pages.github.com/>
+
+## Organizations
+
+- [GitHub](../organizations/github.md) - maker
 
 ## Notes
 

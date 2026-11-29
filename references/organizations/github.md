@@ -29,6 +29,7 @@ Maintains [GitHub Flavored Markdown](../resources/gfm-spec.md), likely the most 
 
 - [GFM Spec](../resources/gfm-spec.md)
 - [GitHub for Beginners: Getting Started with Markdown](../resources/github-for-beginners-markdown.md)
+- [GitHub Pages](../tools/github-pages.md) - free website hosting from a repository
 
 ## People
 

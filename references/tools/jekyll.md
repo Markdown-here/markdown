@@ -26,7 +26,7 @@ tags:
 
 ## Summary
 
-Turns Markdown and Liquid templates into a static website or blog. GitHub Pages builds Jekyll sites for free.
+Turns Markdown and Liquid templates into a static website or blog. [GitHub Pages](github-pages.md) builds Jekyll sites for free.
 
 ## Quotes
 

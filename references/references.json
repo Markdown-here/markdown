@@ -4147,13 +4147,15 @@
     "title": "GitHub Pages",
     "aliases": [],
     "url": "https://pages.github.com/",
-    "organizations": [],
+    "organizations": [
+      "github"
+    ],
     "people": [],
     "integrations": [],
     "state": "active",
     "source": "resources/the-markdown-guide-book",
     "added": "2026-11-29",
-    "updated": "",
+    "updated": "2026-11-29",
     "tags": [
       "tool",
       "static-site",
