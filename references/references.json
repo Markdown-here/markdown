@@ -970,6 +970,24 @@
     "path": "references/people/william-dyer.md"
   },
   {
+    "type": "Person",
+    "first_name": "Zef",
+    "last_name": "Hemel",
+    "aliases": [],
+    "slug": "zef-hemel",
+    "url": "https://github.com/zefhemel",
+    "github_id": "zefhemel",
+    "state": "active",
+    "source": "tools/silverbullet",
+    "added": "2026-11-29",
+    "updated": "",
+    "organizations": [],
+    "tags": [],
+    "id": "people/zef-hemel",
+    "title": "Zef Hemel",
+    "path": "references/people/zef-hemel.md"
+  },
+  {
     "type": "Technology",
     "slug": "asciidoc",
     "title": "AsciiDoc",
@@ -7595,12 +7613,14 @@
     "aliases": [],
     "url": "https://silverbullet.md/",
     "organizations": [],
-    "people": [],
+    "people": [
+      "zef-hemel"
+    ],
     "integrations": [],
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-13/",
     "added": "2026-11-29",
-    "updated": "",
+    "updated": "2026-11-29",
     "tags": [
       "tool",
       "notes",
