@@ -14,4 +14,8 @@ Use `print()` to show text.
 
 Use `print()` to show text.
 
-One backtick on each side of the code.
+<div class="tip">
+
+**Tip:** one backtick on each side of the code.
+
+</div>

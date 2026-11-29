@@ -136,7 +136,7 @@
         {{- if eq $page.list $folder -}}
           {{- $p := partial "site-path.html" $key -}}
           {{- $desc := $page.summary | default "" | replaceRE `\[([^\]]+)\]\([^)]*\)` "$1" -}}
-          {{- $pinned = $pinned | append (partial "card.html" (dict "href" (relURL (printf "%s/" $p.path)) "title" $page.title "desc" $desc "url" "" "tags" slice "logo" "")) -}}
+          {{- $pinned = $pinned | append (partial "card.html" (dict "href" (relURL (printf "%s/" $p.path)) "title" $page.title "desc" $desc "tags" slice "logo" "")) -}}
         {{- end -}}
       {{- end -}}
       {{- with $pinned }}{{ $out = $out | append "" (printf `<div class="mdh-cards">%s</div>` (delimit . "")) }}{{ end -}}
@@ -149,7 +149,7 @@
             {{- $entry := partial "parse.html" (resources.Get (printf "src/%s" $e.path)).Content -}}
             {{- $summary := partial "summary.html" $entry.body | replaceRE `\[([^\]]+)\]\([^)]*\)` "$1" | replaceRE "[`*]" "" -}}
             {{- with findRESubmatch `^(.+?[.!?])(\s|$)` $summary 1 -}}{{- $summary = index (index . 0) 1 -}}{{- end -}}
-            {{- $card := partial "card.html" (dict "href" (relURL (printf "%s/" $e.id)) "title" $e.title "desc" $summary "url" ($e.url | default "") "tags" ($e.tags | default slice) "logo" (partial "logo-path.html" $e.id)) -}}
+            {{- $card := partial "card.html" (dict "href" (relURL (printf "%s/" $e.id)) "title" $e.title "desc" $summary "tags" ($e.tags | default slice) "logo" (partial "logo-path.html" $e.id)) -}}
             {{- $cards = $cards | append (dict "sort" (lower $e.title) "card" $card) -}}
           {{- end -}}
         {{- end -}}

@@ -14,5 +14,8 @@ type: Slide
 
 [Markdown Here](https://www.markdown.here/)
 
-- The text in `[]` is the label people click
-- The URL goes in `()`
+<div class="tip">
+
+**Tip:** the text in `[]` is the label people click. The URL goes in `()`.
+
+</div>

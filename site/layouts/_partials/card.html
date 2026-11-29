@@ -1,17 +1,15 @@
 {{- /* One card for the index pages (Tools, Resources, People, Organizations, tags,
-   Courses): name, a one-sentence description, the entry's site (icon and short
-   address, not a separate link: the whole card is one), tags, and a logo at
-   the bottom right if there is one. Returns HTML.
-   Takes dict: href, title, desc (plain text), url (or ""), tags (slice of
-   strings), logo (site path like /media/logos/tools/bear.png, or ""). */ -}}
+   Courses): name, a one-sentence description, then a bottom row with the tags
+   on the left and the logo, if there is one, on the right. No address: the
+   card itself is the link, to the entry's page. Returns HTML.
+   Takes dict: href, title, desc (plain text), tags (slice of strings), logo
+   (site path like /media/logos/tools/bear.png, or ""). */ -}}
 {{- $tags := slice -}}
 {{- range .tags -}}{{- if and . (ne . "tool") -}}{{- $tags = $tags | append (printf `<span class="mdh-tag">%s</span>` (htmlEscape .)) -}}{{- end -}}{{- end -}}
 {{- $img := "" -}}
 {{- with .logo -}}{{- $img = printf `<img class="mdh-card-logo" src="%s" alt="" loading="lazy">` (relURL (strings.TrimPrefix "/" .)) -}}{{- end -}}
 {{- $desc := "" -}}
 {{- with .desc -}}{{- $desc = printf `<span class="mdh-card-desc">%s</span>` (htmlEscape .) -}}{{- end -}}
-{{- $site := "" -}}
-{{- with .url -}}{{- $site = printf `<span class="mdh-card-url">%s%s</span>` (partial "social-icon.html" (dict "url" . "any" true)) (htmlEscape (partial "short-url.html" .)) -}}{{- end -}}
-{{- $tagHTML := "" -}}
-{{- with $tags -}}{{- $tagHTML = printf `<span class="mdh-card-tags">%s</span>` (delimit . "") -}}{{- end -}}
-{{- return printf `<a class="mdh-card" href="%s">%s<span class="mdh-card-body"><span class="mdh-card-name">%s</span>%s%s%s</span></a>` .href $img (htmlEscape .title) $desc $site $tagHTML -}}
+{{- $foot := "" -}}
+{{- if or $tags $img -}}{{- $foot = printf `<span class="mdh-card-foot"><span class="mdh-card-tags">%s</span>%s</span>` (delimit $tags "") $img -}}{{- end -}}
+{{- return printf `<a class="mdh-card" href="%s"><span class="mdh-card-name">%s</span>%s%s</a>` .href (htmlEscape .title) $desc $foot -}}

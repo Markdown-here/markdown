@@ -8,8 +8,8 @@
 </p>
 {{- end -}}
 
-{{- /* Reference entries: one box under the title with the tags, the links (the
-   entry's own site, then for people and organizations their profiles), and the
+{{- /* Reference entries: one box under the title with the links (the entry's own
+   site, then for people and organizations their profiles), the tags, and the
    facts (people, organizations, work). Each link is a green icon and a short
    name. The type is in the breadcrumb (see _partials/breadcrumb.html). */ -}}
 {{- $source := .Params.source | default "" -}}
@@ -58,11 +58,11 @@
 
   {{- if or $tags $links $rows }}
 <div class="mdh-head">
-  {{- with $tags }}
-  <p class="mdh-tags">{{ delimit . "" | safeHTML }}</p>
-  {{- end }}
   {{- with $links }}
   <p class="mdh-links">{{ delimit . "" | safeHTML }}</p>
+  {{- end }}
+  {{- with $tags }}
+  <p class="mdh-tags">{{ delimit . "" | safeHTML }}</p>
   {{- end }}
   {{- with $rows }}
   <dl class="mdh-facts">{{ delimit . "" | safeHTML }}</dl>

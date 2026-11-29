@@ -238,9 +238,8 @@ a[class~="hx:bg-primary-600"]:is(:hover, :focus-visible) { background-color: var
 }
 .content a.mdh-card {
   display: flex;
-  gap: 0.75rem;
-  align-items: flex-start;
-  padding: 0.9rem 1rem;
+  flex-direction: column;
+  padding: 1rem 1.1rem 0.9rem;
   border: 1px solid var(--mdh-line);
   border-radius: 0.75rem;
   background: #00283a;
@@ -248,17 +247,12 @@ a[class~="hx:bg-primary-600"]:is(:hover, :focus-visible) { background-color: var
   text-decoration: none;
 }
 .content a.mdh-card:hover { border-color: var(--mdh-green); }
-/* Logo bottom right, level with the tags, so cards with and without one line up on the left */
-.mdh-card-logo { order: 2; align-self: flex-end; flex: none; width: 2.75rem; height: 2.75rem; border-radius: 0.5rem; object-fit: contain; background: #fff; }
+.mdh-card-name { font-family: var(--mdh-display); font-size: 1.2rem; font-weight: 700; line-height: 1.2; color: #fff; margin-bottom: 0.55rem; }
+.mdh-card-desc { font-size: 0.9rem; line-height: 1.45; color: var(--mdh-muted); margin-bottom: 0.75rem; }
+/* Bottom row, the same spot on every card: tags left, logo right */
+.mdh-card-foot { margin-top: auto; display: flex; align-items: flex-end; justify-content: space-between; gap: 0.75rem; }
+.mdh-card-logo { flex: none; width: 2.75rem; height: 2.75rem; border-radius: 0.5rem; object-fit: contain; background: #fff; }
 .content .mdh-card img.mdh-card-logo { margin: 0; }
-.mdh-card-nologo { display: none; }
-.mdh-card-body { display: flex; flex-direction: column; gap: 0.3rem; min-width: 0; flex: 1; }
-.mdh-card-name { font-family: var(--mdh-display); font-size: 1.2rem; font-weight: 700; line-height: 1.2; color: #fff; }
-.mdh-card-desc { font-size: 0.9rem; line-height: 1.4; color: var(--mdh-muted); }
-.mdh-card-url { display: flex; align-items: center; gap: 0.35em; font-size: 0.85rem; color: var(--mdh-soft); overflow-wrap: anywhere; }
-.mdh-card-url .mdh-social { width: 1.1em; height: 1.1em; margin: 0; flex: none; }
-/* Tags index: smaller cards, three or four across */
-.mdh-cards-small { grid-template-columns: repeat(auto-fill, minmax(10.5rem, 1fr)); }
 .mdh-card-tags { display: flex; flex-wrap: wrap; gap: 0.25rem; }
 .mdh-card-tags .mdh-tag {
   display: inline-block;
@@ -270,3 +264,16 @@ a[class~="hx:bg-primary-600"]:is(:hover, :focus-visible) { background-color: var
   background: #08303f;
   border: 1px solid var(--mdh-line);
 }
+
+/* A tip after "You get:" in a lesson, set apart from the result.
+   Same as .tip in design/markdown101.css */
+.content .tip {
+  margin-top: 1.5rem;
+  padding: 0.6rem 0.9rem;
+  border-left: 3px solid var(--mdh-soft);
+  border-radius: 0 0.5rem 0.5rem 0;
+  background: #00283a;
+  color: var(--mdh-muted);
+  font-size: 0.95em;
+}
+.content .tip p { margin: 0; }
