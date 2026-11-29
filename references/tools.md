@@ -26,7 +26,7 @@ Editors, converters, libraries, and services. 301 entries. Schema: [README.md](R
 | [Autype](tools/autype.md) | Service | active | `#web` | <https://autype.com/> |
 | [Babelmark 2](tools/babelmark-2.md) | App | stale | `#web` | <https://johnmacfarlane.net/babelmark2/> |
 | [Babelmark 3](tools/babelmark.md) | App | active | `#web` `#free` | <https://babelmark.github.io/> |
-| [Bear](tools/bear.md) | App | active | `#notes` `#macos` `#ios` `#freemium` | <https://bear.app/> |
+| [Bear](tools/bear.md) | App | active | `#notes` `#macos` `#ios` `#web` `#freemium` | <https://bear.app/> |
 | [Binderus](tools/binderus.md) | App | active | `#notes` `#windows` `#macos` `#linux` `#open-source` | <https://www.binderus.com/> |
 | [Blogatto](tools/blogatto.md) | Technology | active | `#static-site` `#library` `#open-source` | <https://github.com/veeso/blogatto> |
 | [BlogMore](tools/blogmore.md) | App | active | `#static-site` `#cli` `#open-source` | <https://blogmore.davep.dev/> |
