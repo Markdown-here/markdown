@@ -255,6 +255,26 @@
   },
   {
     "type": "Person",
+    "first_name": "Jeff",
+    "last_name": "Porter",
+    "aliases": [
+      "Wordius"
+    ],
+    "slug": "jeff-porter",
+    "url": "https://wordius.com/",
+    "github_id": "Wordius",
+    "state": "active",
+    "source": "https://md-handbook.com/about/",
+    "added": "2026-11-29",
+    "updated": "",
+    "organizations": [],
+    "tags": [],
+    "id": "people/jeff-porter",
+    "title": "Jeff Porter",
+    "path": "references/people/jeff-porter.md"
+  },
+  {
+    "type": "Person",
     "first_name": "John",
     "last_name": "Gruber",
     "aliases": [],
@@ -897,6 +917,27 @@
     ],
     "id": "resources/marp-vs-revealjs-classmethod",
     "path": "references/resources/marp-vs-revealjs-classmethod.md"
+  },
+  {
+    "type": "Resource",
+    "slug": "md-handbook",
+    "title": "The Markdown Handbook",
+    "url": "https://md-handbook.com/",
+    "people": [
+      "jeff-porter"
+    ],
+    "organizations": [],
+    "state": "active",
+    "source": "personal use",
+    "added": "2026-11-29",
+    "updated": "",
+    "tags": [
+      "guide",
+      "cheatsheet",
+      "free"
+    ],
+    "id": "resources/md-handbook",
+    "path": "references/resources/md-handbook.md"
   },
   {
     "type": "Post",
