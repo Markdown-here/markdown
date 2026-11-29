@@ -15,7 +15,7 @@ source: personal use
 added: 2026-11-29
 updated: 
 organizations:
-  - noteapps
+  - 
 tags:
   - 
 ---
@@ -24,7 +24,7 @@ tags:
 
 ## Bio
 
-> Made [NoteApps.ca](../organizations/noteapps.md), which reviews mobile note-taking apps, a new one each week, and [WordCanvas.ca](https://wordcanvas.ca). Lives in the Toronto area. [1]
+> Made [NoteApps.ca](../tools/noteapps.md), which reviews mobile note-taking apps, a new one each week, and [WordCanvas.ca](https://wordcanvas.ca). Lives in the Toronto area. [1]
 
 ## References
 
@@ -32,7 +32,7 @@ tags:
 
 ## Products
 
-- [NoteApps.ca](../organizations/noteapps.md): mobile note-taking app reviews
+- [NoteApps.ca](../tools/noteapps.md): mobile note-taking app reviews
 - [WordCanvas.ca](https://wordcanvas.ca)
 
 ## Positions
@@ -42,10 +42,6 @@ tags:
 ## People
 
 - 
-
-## Organizations
-
-- [NoteApps.ca](../organizations/noteapps.md) - creator
 
 ## Notes
 
