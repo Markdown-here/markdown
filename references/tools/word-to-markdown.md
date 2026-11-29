@@ -35,6 +35,7 @@ Converts Word documents to Markdown, online or as a library.
 ## References
 
 1. <https://word2md.com/>
+2. <https://github.com/benbalter/word-to-markdown>
 
 ## People
 
@@ -42,4 +43,4 @@ Converts Word documents to Markdown, online or as a library.
 
 ## Notes
 
-- Source: <https://github.com/benbalter/word-to-markdown>
+-
