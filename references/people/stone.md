@@ -34,6 +34,7 @@ tags:
 
 - [NoteApps.ca](../tools/noteapps.md) - weekly reviews of mobile note-taking apps
 - [WordCanvas.ca](https://wordcanvas.ca)
+- [Medium: @noteapps](https://medium.com/@noteapps) - blog with Markdown content
 
 ## Positions
 
