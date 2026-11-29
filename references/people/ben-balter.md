@@ -6,6 +6,8 @@ aliases:
   - 
 slug: ben-balter
 url: https://ben.balter.com/
+vcard: https://ben.balter.com/vcard.vcf
+bsky_id: ben.balter.com
 linkedin_id: benbalter
 github_id: benbalter
 state: active

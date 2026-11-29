@@ -5,6 +5,8 @@ title: Yiana Writer
 aliases:
   - 
 url: https://yiana.dev/
+discord: https://discord.com/invite/B96QARKwMw
+youtube_id: YianaWriter
 x_id: YianaWriter
 organizations:
   - 

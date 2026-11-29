@@ -5,6 +5,10 @@ title: Zed Industries
 aliases:
   -
 url: https://zed.dev/
+discord: https://discord.com/invite/zedindustries
+reddit_id: r/ZedEditor
+youtube_id: zeddotdev
+bsky_id: zed.dev
 x_id: zeddotdev
 instagram_id: zed.industries
 state: active

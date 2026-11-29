@@ -5,6 +5,7 @@ title: NoteApps.ca
 aliases:
   - 
 url: https://noteapps.ca/
+facebook_id: "profile.php?id=100073522898518"
 x_id: NoteApps
 instagram_id: note.apps
 organizations:
