@@ -15,8 +15,6 @@ people:
   - shida-li
   - erica-xu
   - steph-ango
-integrations:
-  - 
 tags:
   - tool
   - notes
@@ -37,20 +35,14 @@ Local-first notes app built on a folder of plain `.md` files, with links, graph 
 
 ## References
 
-1. <https://obsidian.md/>
+1. [Obsidian.md](https://obsidian.md/)
 2. [Obsidian for Android review (2025) on NoteApps.ca](https://www.noteapps.ca/obsidian-for-android-review-2025/)
-3. [Obsidian v1.0.5 review (2021) on NoteApps.ca](https://www.noteapps.ca/obsidian-v1-0-5-scores-7-10/)
-4. <https://stephango.com/about>
 
 ## People
 
 - [Shida Li](../people/shida-li.md) - co-founder
 - [Erica Xu](../people/erica-xu.md) - co-founder
 - [Steph Ango](../people/steph-ango.md) - CEO
-
-## Integrations
-
-- 
 
 ## Notes
 

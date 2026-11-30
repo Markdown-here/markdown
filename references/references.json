@@ -1728,9 +1728,7 @@
     "title": "How Markdown Took Over the World",
     "url": "https://www.anildash.com/2026/01/09/how-markdown-took-over-the-world/",
     "people": [
-      "anil-dash",
-      "john-gruber",
-      "aaron-swartz"
+      "anil-dash"
     ],
     "organizations": [],
     "state": "active",
@@ -7571,7 +7569,6 @@
       "erica-xu",
       "steph-ango"
     ],
-    "integrations": [],
     "tags": [
       "tool",
       "notes",

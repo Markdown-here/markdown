@@ -5,8 +5,6 @@ title: How Markdown Took Over the World
 url: https://www.anildash.com/2026/01/09/how-markdown-took-over-the-world/
 people:
   - anil-dash
-  - john-gruber
-  - aaron-swartz
 organizations:
   - 
 state: active
@@ -31,8 +29,6 @@ tags:
 ## People
 
 - [Anil Dash](../people/anil-dash.md) - author
-- [John Gruber](../people/john-gruber.md) - creator of Markdown
-- [Aaron Swartz](../people/aaron-swartz.md) - Markdown beta tester
 
 ## Notes
 

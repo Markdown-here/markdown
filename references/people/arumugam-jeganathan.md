@@ -21,7 +21,7 @@ tags:
 
 ## Bio
 
-> Developer of [Quillpad](../tools/quillpad.md). [1]
+> Developer of [Quillpad](../tools/quillpad.md).
 
 ## References
 

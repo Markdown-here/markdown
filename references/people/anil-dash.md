@@ -21,7 +21,7 @@ tags:
 
 ## Bio
 
-> Tech entrepreneur and writer who has blogged since 1999 about technology and its effect on culture. Wrote [How Markdown Took Over the World](../resources/how-markdown-took-over-the-world.md). [1]
+> Tech entrepreneur and writer who has blogged since 1999 about technology and its effect on culture. Wrote [How Markdown Took Over the World](../resources/how-markdown-took-over-the-world.md). 
 
 ## References
 
