@@ -15,6 +15,9 @@ facebook_id:
 reddit_id: 
 discord: 
 vcard: 
+mastodon: 
+signal: 
+telegram: 
 city: 
 province: 
 country: 

@@ -18,5 +18,14 @@
   {{- $short = delimit $segs "/" -}}
 {{- else if strings.HasSuffix (lower $u.Path) ".vcf" -}}
   {{- $short = "vCard" -}}
+{{- else if eq $u.Scheme "mailto" -}}
+  {{- $short = $u.Opaque | default $u.Path -}}
+{{- else if and (eq $host "t.me") $segs -}}
+  {{- $short = index $segs 0 -}}
+{{- else if eq $host "signal.me" -}}
+  {{- $short = "Signal" -}}
+{{- else if and (eq (len $segs) 1) (hasPrefix (index $segs 0) "@") -}}
+  {{- /* Mastodon and similar: @user@host */ -}}
+  {{- $short = printf "%s@%s" (index $segs 0) $host -}}
 {{- end -}}
 {{- return $short -}}

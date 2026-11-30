@@ -34,8 +34,12 @@
   {{- with .Params.reddit_id }}{{ $urls = $urls | append (printf "https://www.reddit.com/%s" .) }}{{ end -}}
   {{- with .Params.discord }}{{ $urls = $urls | append . }}{{ end -}}
   {{- with .Params.vcard }}{{ $urls = $urls | append . }}{{ end -}}
+  {{- with .Params.mastodon }}{{ $urls = $urls | append . }}{{ end -}}
+  {{- with .Params.signal }}{{ $urls = $urls | append . }}{{ end -}}
+  {{- with .Params.telegram }}{{ $urls = $urls | append . }}{{ end -}}
+  {{- with .Params.email }}{{ $urls = $urls | append (printf "mailto:%s" .) }}{{ end -}}
   {{- $links := slice -}}
-  {{- range $urls }}{{ $links = $links | append (printf `<a href="%s" target="_blank" rel="noopener">%s%s</a>` . (partial "social-icon.html" (dict "url" . "any" true)) (partial "short-url.html" .)) }}{{ end -}}
+  {{- range $urls }}{{ $links = $links | append (printf `<a href="%s" target="_blank" rel="noopener">%s%s</a>` . (partial "social-icon.html" (dict "url" . "any" true "kind" (cond (eq . ($.Params.mastodon | default "")) "mastodon" ""))) (partial "short-url.html" .)) }}{{ end -}}
 
   {{- /* Facts. People and organizations are in the page's own ## People and
        ## Organizations sections, with their roles */ -}}

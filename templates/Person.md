@@ -24,6 +24,9 @@ facebook_id:
 reddit_id: 
 discord: 
 vcard: 
+mastodon: 
+signal: 
+telegram: 
 github_id: 
 city: 
 province: 

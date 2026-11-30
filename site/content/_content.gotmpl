@@ -183,6 +183,9 @@
       {{- with $fm.reddit_id }}{{ $shown = $shown | append (printf "reddit.com/%s" .) }}{{ end -}}
       {{- with $fm.discord }}{{ $shown = $shown | append . }}{{ end -}}
       {{- with $fm.vcard }}{{ $shown = $shown | append . }}{{ end -}}
+      {{- with $fm.mastodon }}{{ $shown = $shown | append . }}{{ end -}}
+      {{- with $fm.signal }}{{ $shown = $shown | append . }}{{ end -}}
+      {{- with $fm.telegram }}{{ $shown = $shown | append . }}{{ end -}}
       {{- range $shown -}}
         {{- $bare := strings.TrimSuffix "/" (replaceRE `^https?://(www\.)?` "" .) -}}
         {{- $re := replaceRE `([.?+*()\[\]{}|^$\\])` `\$1` $bare -}}
