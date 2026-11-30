@@ -8,13 +8,13 @@ url: https://github.com/xoofx/markdig
 organizations:
   - 
 people:
-  - 
+  - alexandre-mutel
 integrations:
   - 
 state: active
 source: "c:\notes"
 added: 2026-11-22
-updated: 
+updated: 2026-11-29
 tags:
   - tool
   - library
@@ -36,6 +36,10 @@ Fast, extensible, CommonMark-compliant Markdown processor for .NET.
 ## References
 
 1. <https://github.com/xoofx/markdig>
+
+## People
+
+- [Alexandre Mutel](../people/alexandre-mutel.md) - creator
 
 ## Notes
 

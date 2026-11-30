@@ -8,13 +8,13 @@ url: https://babelmark.github.io/
 organizations:
   - 
 people:
-  - 
+  - alexandre-mutel
 integrations:
   - 
 state: active
 source: "c:\notes"
 added: 2026-11-22
-updated: 
+updated: 2026-11-29
 tags:
   - tool
   - web
@@ -25,7 +25,7 @@ tags:
 
 ## Summary
 
-Runs the same Markdown through dozens of parsers so you can compare their output.
+Runs the same Markdown through dozens of parsers so you can compare their output. Made by [Alexandre Mutel](../people/alexandre-mutel.md), who also wrote [Markdig](markdig.md).
 
 ## Quotes
 
@@ -34,6 +34,11 @@ Runs the same Markdown through dozens of parsers so you can compare their output
 ## References
 
 1. <https://babelmark.github.io/>
+2. <https://github.com/babelmark/babelmark.github.io>
+
+## People
+
+- [Alexandre Mutel](../people/alexandre-mutel.md) - creator
 
 ## Notes
 

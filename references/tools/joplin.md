@@ -41,6 +41,7 @@ Open source note-taking and to-do app using Markdown, with sync to OneDrive, Dro
 
 1. <https://joplinapp.org/>
 2. [Joplin review on NoteApps.ca](https://www.noteapps.ca/joplin/)
+3. [The story behind Joplin, the open source note-taking app](https://opensource.com/article/22/9/joplin-interview) - interview with [Laurent Cozic](../people/laurent-cozic.md) on Opensource.com, 2022
 
 ## People
 

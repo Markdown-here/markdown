@@ -5,8 +5,9 @@ title: Byword
 aliases:
   - 
 url: https://www.bywordapp.com/
+x_id: bywordapp
 organizations:
-  - 
+  - metaclassy
 people:
   - 
 integrations:
@@ -14,7 +15,7 @@ integrations:
 state: active
 source: https://md-handbook.com/blog/markdown-link-no-21/
 added: 2026-11-29
-updated: 
+updated: 2026-11-29
 tags:
   - tool
   - editor
@@ -26,7 +27,7 @@ tags:
 
 ## Summary
 
-Simple, efficient Markdown text editor for Mac, iPhone, and iPad.
+Simple, efficient Markdown text editor for Mac, iPhone, and iPad, made by [Metaclassy](../organizations/metaclassy.md) in Coimbra, Portugal.
 
 ## Quotes
 
@@ -35,6 +36,11 @@ Simple, efficient Markdown text editor for Mac, iPhone, and iPad.
 ## References
 
 1. <https://www.bywordapp.com/>
+2. <https://x.com/bywordapp>
+
+## Organizations
+
+- [Metaclassy](../organizations/metaclassy.md) - maker
 
 ## Notes
 

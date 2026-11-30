@@ -8,13 +8,13 @@ url: https://github.com/kumarUjjawal/aster
 organizations:
   - 
 people:
-  - 
+  - kumar-ujjawal
 integrations:
   - 
 state: active
 source: https://md-handbook.com/blog/markdown-link-no-23/
 added: 2026-11-29
-updated: 
+updated: 2026-11-29
 tags:
   - tool
   - editor
@@ -25,7 +25,7 @@ tags:
 
 ## Summary
 
-Markdown editor written in Rust with the GPUI toolkit.
+Markdown editor written in Rust with the GPUI toolkit, by [Kumar Ujjawal](../people/kumar-ujjawal.md).
 
 ## Quotes
 
@@ -34,6 +34,10 @@ Markdown editor written in Rust with the GPUI toolkit.
 ## References
 
 1. <https://github.com/kumarUjjawal/aster>
+
+## People
+
+- [Kumar Ujjawal](../people/kumar-ujjawal.md) - creator
 
 ## Notes
 

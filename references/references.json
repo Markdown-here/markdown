@@ -1,6 +1,30 @@
 [
   {
     "type": "Organization",
+    "slug": "alloy",
+    "title": "Alloy",
+    "aliases": [
+      "alloy.dev"
+    ],
+    "url": "https://alloy.dev/",
+    "github_id": "alloy-org",
+    "city": "Seattle area",
+    "province": "Washington",
+    "country": "USA",
+    "state": "active",
+    "source": "tools/amplenote",
+    "added": "2026-11-29",
+    "updated": "",
+    "people": [
+      "bill-harding",
+      "jordan-phillips"
+    ],
+    "tags": [],
+    "id": "organizations/alloy",
+    "path": "references/organizations/alloy.md"
+  },
+  {
+    "type": "Organization",
     "slug": "answer-ai",
     "title": "Answer.AI",
     "aliases": [],
@@ -18,6 +42,23 @@
     ],
     "id": "organizations/answer-ai",
     "path": "references/organizations/answer-ai.md"
+  },
+  {
+    "type": "Organization",
+    "slug": "appmakes",
+    "title": "appmakes",
+    "aliases": [],
+    "url": "https://appmakes.io/",
+    "state": "active",
+    "source": "tools/typora",
+    "added": "2026-11-29",
+    "updated": "",
+    "people": [
+      "abner-lee"
+    ],
+    "tags": [],
+    "id": "organizations/appmakes",
+    "path": "references/organizations/appmakes.md"
   },
   {
     "type": "Organization",
@@ -52,6 +93,30 @@
     "tags": [],
     "id": "organizations/bright-light",
     "path": "references/organizations/bright-light.md"
+  },
+  {
+    "type": "Organization",
+    "slug": "caret-io",
+    "title": "Caret.io",
+    "aliases": [
+      "Caret.io Ltd"
+    ],
+    "url": "https://caret.io/",
+    "x_id": "careteditor",
+    "city": "Sofia",
+    "country": "Bulgaria",
+    "state": "active",
+    "source": "https://caret.io/about",
+    "added": "2026-11-29",
+    "updated": "",
+    "people": [
+      "antonio-stoilkov",
+      "emanuil-rusev",
+      "kat-bram"
+    ],
+    "tags": [],
+    "id": "organizations/caret-io",
+    "path": "references/organizations/caret-io.md"
   },
   {
     "type": "Organization",
@@ -178,6 +243,23 @@
   },
   {
     "type": "Organization",
+    "slug": "metaclassy",
+    "title": "Metaclassy",
+    "aliases": [],
+    "url": "https://www.bywordapp.com/",
+    "city": "Coimbra",
+    "country": "Portugal",
+    "state": "active",
+    "source": "tools/byword",
+    "added": "2026-11-29",
+    "updated": "",
+    "people": [],
+    "tags": [],
+    "id": "organizations/metaclassy",
+    "path": "references/organizations/metaclassy.md"
+  },
+  {
+    "type": "Organization",
     "slug": "microsoft",
     "title": "Microsoft",
     "aliases": [],
@@ -224,6 +306,26 @@
     ],
     "id": "organizations/red-sweater",
     "path": "references/organizations/red-sweater.md"
+  },
+  {
+    "type": "Organization",
+    "slug": "shiny-frog",
+    "title": "Shiny Frog",
+    "aliases": [
+      "Shiny Frog Ltd"
+    ],
+    "url": "https://shinyfrog.net/",
+    "linkedin_id": "shiny-frog",
+    "city": "Parma",
+    "country": "Italy",
+    "state": "active",
+    "source": "tools/bear",
+    "added": "2026-11-29",
+    "updated": "",
+    "people": [],
+    "tags": [],
+    "id": "organizations/shiny-frog",
+    "path": "references/organizations/shiny-frog.md"
   },
   {
     "type": "Organization",
@@ -389,6 +491,29 @@
   },
   {
     "type": "Person",
+    "first_name": "Abner",
+    "last_name": "Lee",
+    "aliases": [],
+    "slug": "abner-lee",
+    "url": "https://github.com/abnerlee",
+    "github_id": "abnerlee",
+    "x_id": "LeeAbner",
+    "city": "Shanghai",
+    "country": "China",
+    "state": "active",
+    "source": "https://www.fastcompany.com/90702638/typora-distraction-free-writing",
+    "added": "2026-11-29",
+    "updated": "",
+    "organizations": [
+      "appmakes"
+    ],
+    "tags": [],
+    "id": "people/abner-lee",
+    "title": "Abner Lee",
+    "path": "references/people/abner-lee.md"
+  },
+  {
+    "type": "Person",
     "first_name": "Adam",
     "last_name": "Pritchard",
     "aliases": [],
@@ -405,6 +530,27 @@
     "id": "people/adam-pritchard",
     "title": "Adam Pritchard",
     "path": "references/people/adam-pritchard.md"
+  },
+  {
+    "type": "Person",
+    "first_name": "Alexandre",
+    "last_name": "Mutel",
+    "aliases": [
+      "xoofx"
+    ],
+    "slug": "alexandre-mutel",
+    "url": "https://xoofx.github.io/",
+    "github_id": "xoofx",
+    "mastodon": "https://mastodon.social/@xoofx",
+    "state": "active",
+    "source": "tools/babelmark",
+    "added": "2026-11-29",
+    "updated": "",
+    "organizations": [],
+    "tags": [],
+    "id": "people/alexandre-mutel",
+    "title": "Alexandre Mutel",
+    "path": "references/people/alexandre-mutel.md"
   },
   {
     "type": "Person",
@@ -483,6 +629,26 @@
   },
   {
     "type": "Person",
+    "first_name": "Antonio",
+    "last_name": "Stoilkov",
+    "aliases": [],
+    "slug": "antonio-stoilkov",
+    "url": "https://github.com/astoilkov",
+    "github_id": "astoilkov",
+    "state": "active",
+    "source": "https://caret.io/about",
+    "added": "2026-11-29",
+    "updated": "",
+    "organizations": [
+      "caret-io"
+    ],
+    "tags": [],
+    "id": "people/antonio-stoilkov",
+    "title": "Antonio Stoilkov",
+    "path": "references/people/antonio-stoilkov.md"
+  },
+  {
+    "type": "Person",
     "first_name": "Arumugam",
     "last_name": "Jeganathan",
     "aliases": [],
@@ -557,6 +723,25 @@
   },
   {
     "type": "Person",
+    "first_name": "Bill",
+    "last_name": "Harding",
+    "aliases": [],
+    "slug": "bill-harding",
+    "url": "",
+    "state": "active",
+    "source": "https://alloy.dev/",
+    "added": "2026-11-29",
+    "updated": "",
+    "organizations": [
+      "alloy"
+    ],
+    "tags": [],
+    "id": "people/bill-harding",
+    "title": "Bill Harding",
+    "path": "references/people/bill-harding.md"
+  },
+  {
+    "type": "Person",
     "first_name": "Bob",
     "last_name": "German",
     "aliases": [],
@@ -600,10 +785,13 @@
     "slug": "brett-terpstra",
     "url": "https://brettterpstra.com/",
     "github_id": "ttscoff",
+    "linkedin_id": "brettterpstra",
+    "mastodon": "https://hachyderm.io/@ttscoff",
+    "pixelfed": "https://pixelfed.social/ttscoff",
     "state": "active",
     "source": "https://md-handbook.com/",
     "added": "2026-11-29",
-    "updated": "",
+    "updated": "2026-11-29",
     "organizations": [],
     "tags": [],
     "id": "people/brett-terpstra",
@@ -646,6 +834,31 @@
   },
   {
     "type": "Person",
+    "first_name": "Christian",
+    "last_name": "Visintin",
+    "aliases": [
+      "veeso"
+    ],
+    "slug": "christian-visintin",
+    "url": "https://veeso.dev/",
+    "github_id": "veeso",
+    "x_id": "veeso_dev",
+    "linkedin_id": "christian-visintin",
+    "mastodon": "https://hachyderm.io/@veeso_dev",
+    "city": "Udine",
+    "country": "Italy",
+    "state": "active",
+    "source": "tools/blogatto",
+    "added": "2026-11-29",
+    "updated": "",
+    "organizations": [],
+    "tags": [],
+    "id": "people/christian-visintin",
+    "title": "Christian Visintin",
+    "path": "references/people/christian-visintin.md"
+  },
+  {
+    "type": "Person",
     "first_name": "Daniel",
     "last_name": "Jalkut",
     "aliases": [],
@@ -671,10 +884,12 @@
     "slug": "dave-pearson",
     "url": "https://davep.at/",
     "github_id": "davep",
+    "mastodon": "https://fosstodon.org/@davep",
+    "youtube_id": "davep-codes",
     "state": "active",
     "source": "https://md-handbook.com/",
     "added": "2026-11-29",
-    "updated": "",
+    "updated": "2026-11-29",
     "organizations": [],
     "tags": [],
     "id": "people/dave-pearson",
@@ -720,6 +935,27 @@
   },
   {
     "type": "Person",
+    "first_name": "Dougal",
+    "last_name": "Matthews",
+    "aliases": [],
+    "slug": "dougal-matthews",
+    "url": "http://dougalmatthews.com",
+    "github_id": "d0ugal",
+    "mastodon": "https://hachyderm.io/@d0ugal",
+    "city": "Glasgow",
+    "country": "UK",
+    "state": "active",
+    "source": "https://www.mkdocs.org/about/release-notes/#maintenance-team",
+    "added": "2026-11-29",
+    "updated": "",
+    "organizations": [],
+    "tags": [],
+    "id": "people/dougal-matthews",
+    "title": "Dougal Matthews",
+    "path": "references/people/dougal-matthews.md"
+  },
+  {
+    "type": "Person",
     "first_name": "Dustin",
     "last_name": "Curtis",
     "aliases": [],
@@ -756,6 +992,26 @@
   },
   {
     "type": "Person",
+    "first_name": "Emanuil",
+    "last_name": "Rusev",
+    "aliases": [],
+    "slug": "emanuil-rusev",
+    "url": "http://erusev.com",
+    "github_id": "erusev",
+    "state": "active",
+    "source": "https://caret.io/about",
+    "added": "2026-11-29",
+    "updated": "",
+    "organizations": [
+      "caret-io"
+    ],
+    "tags": [],
+    "id": "people/emanuil-rusev",
+    "title": "Emanuil Rusev",
+    "path": "references/people/emanuil-rusev.md"
+  },
+  {
+    "type": "Person",
     "first_name": "Erica",
     "last_name": "Xu",
     "aliases": [],
@@ -789,6 +1045,27 @@
     "id": "people/fletcher-penney",
     "title": "Fletcher Penney",
     "path": "references/people/fletcher-penney.md"
+  },
+  {
+    "type": "Person",
+    "first_name": "Gokul",
+    "last_name": "",
+    "aliases": [
+      "bahdotsh"
+    ],
+    "slug": "gokul",
+    "url": "https://gokuls.in/",
+    "github_id": "bahdotsh",
+    "x_id": "bahdotsh",
+    "state": "active",
+    "source": "tools/blogr",
+    "added": "2026-11-29",
+    "updated": "",
+    "organizations": [],
+    "tags": [],
+    "id": "people/gokul",
+    "title": "Gokul",
+    "path": "references/people/gokul.md"
   },
   {
     "type": "Person",
@@ -958,6 +1235,25 @@
   },
   {
     "type": "Person",
+    "first_name": "Jordan",
+    "last_name": "Phillips",
+    "aliases": [],
+    "slug": "jordan-phillips",
+    "url": "",
+    "state": "active",
+    "source": "https://alloy.dev/",
+    "added": "2026-11-29",
+    "updated": "",
+    "organizations": [
+      "alloy"
+    ],
+    "tags": [],
+    "id": "people/jordan-phillips",
+    "title": "Jordan Phillips",
+    "path": "references/people/jordan-phillips.md"
+  },
+  {
+    "type": "Person",
     "first_name": "Justin",
     "last_name": "Pot",
     "aliases": [],
@@ -972,6 +1268,25 @@
     "id": "people/justin-pot",
     "title": "Justin Pot",
     "path": "references/people/justin-pot.md"
+  },
+  {
+    "type": "Person",
+    "first_name": "Kat",
+    "last_name": "Bram",
+    "aliases": [],
+    "slug": "kat-bram",
+    "url": "",
+    "state": "active",
+    "source": "https://caret.io/about",
+    "added": "2026-11-29",
+    "updated": "",
+    "organizations": [
+      "caret-io"
+    ],
+    "tags": [],
+    "id": "people/kat-bram",
+    "title": "Kat Bram",
+    "path": "references/people/kat-bram.md"
   },
   {
     "type": "Person",
@@ -995,21 +1310,86 @@
   },
   {
     "type": "Person",
+    "first_name": "Kumar",
+    "last_name": "Ujjawal",
+    "aliases": [],
+    "slug": "kumar-ujjawal",
+    "url": "https://github.com/kumarUjjawal",
+    "github_id": "kumarUjjawal",
+    "linkedin_id": "kumar-ujjawal-286978b1",
+    "country": "India",
+    "state": "active",
+    "source": "tools/aster",
+    "added": "2026-11-29",
+    "updated": "",
+    "organizations": [],
+    "tags": [],
+    "id": "people/kumar-ujjawal",
+    "title": "Kumar Ujjawal",
+    "path": "references/people/kumar-ujjawal.md"
+  },
+  {
+    "type": "Person",
     "first_name": "Laurent",
     "last_name": "Cozic",
     "aliases": [],
     "slug": "laurent-cozic",
     "url": "https://github.com/laurent22",
     "github_id": "laurent22",
+    "linkedin_id": "laurentcozic",
     "state": "active",
     "source": "https://www.noteapps.ca/",
     "added": "2026-11-29",
-    "updated": "",
+    "updated": "2026-11-29",
     "organizations": [],
     "tags": [],
     "id": "people/laurent-cozic",
     "title": "Laurent Cozic",
     "path": "references/people/laurent-cozic.md"
+  },
+  {
+    "type": "Person",
+    "first_name": "Manuel",
+    "last_name": "Genovés",
+    "aliases": [
+      "somas"
+    ],
+    "slug": "manuel-genoves",
+    "url": "https://gitlab.gnome.org/somas",
+    "gitlab": "https://gitlab.gnome.org/somas",
+    "state": "active",
+    "source": "tools/apostrophe",
+    "added": "2026-11-29",
+    "updated": "",
+    "organizations": [],
+    "tags": [],
+    "id": "people/manuel-genoves",
+    "title": "Manuel Genovés",
+    "path": "references/people/manuel-genoves.md"
+  },
+  {
+    "type": "Person",
+    "first_name": "Marc",
+    "last_name": "Torrelles",
+    "aliases": [],
+    "slug": "marc-torrelles",
+    "url": "https://marctorrelles.com/",
+    "email": "hi@marctorrelles.com",
+    "linkedin_id": "marctorrelles",
+    "x_id": "marctorrelles",
+    "github_id": "marctorrelles",
+    "city": "Barcelona",
+    "province": "Catalunya",
+    "country": "Spain",
+    "state": "active",
+    "source": "tools/caliu",
+    "added": "2026-11-29",
+    "updated": "",
+    "organizations": [],
+    "tags": [],
+    "id": "people/marc-torrelles",
+    "title": "Marc Torrelles",
+    "path": "references/people/marc-torrelles.md"
   },
   {
     "type": "Person",
@@ -1165,6 +1545,27 @@
   },
   {
     "type": "Person",
+    "first_name": "Meshal",
+    "last_name": "Almutairi",
+    "aliases": [],
+    "slug": "meshal-almutairi",
+    "url": "https://meshal.me/",
+    "github_id": "mshll",
+    "x_id": "themshl",
+    "linkedin_id": "almutairi-meshal",
+    "country": "Kuwait",
+    "state": "active",
+    "source": "tools/cirrus",
+    "added": "2026-11-29",
+    "updated": "",
+    "organizations": [],
+    "tags": [],
+    "id": "people/meshal-almutairi",
+    "title": "Meshal Almutairi",
+    "path": "references/people/meshal-almutairi.md"
+  },
+  {
+    "type": "Person",
     "first_name": "Michel",
     "last_name": "Fortin",
     "aliases": [],
@@ -1204,6 +1605,26 @@
   },
   {
     "type": "Person",
+    "first_name": "Oleh",
+    "last_name": "Prypin",
+    "aliases": [],
+    "slug": "oleh-prypin",
+    "url": "http://pryp.in/",
+    "github_id": "oprypin",
+    "city": "Munich",
+    "country": "Germany",
+    "state": "active",
+    "source": "https://www.mkdocs.org/about/release-notes/#maintenance-team",
+    "added": "2026-11-29",
+    "updated": "",
+    "organizations": [],
+    "tags": [],
+    "id": "people/oleh-prypin",
+    "title": "Oleh Prypin",
+    "path": "references/people/oleh-prypin.md"
+  },
+  {
+    "type": "Person",
     "first_name": "Patrizio",
     "last_name": "Bekerle",
     "aliases": [],
@@ -1226,16 +1647,38 @@
     "last_name": "Conrad",
     "aliases": [],
     "slug": "peter-conrad",
-    "url": "",
+    "url": "https://peterconrad.com/",
+    "linkedin_id": "peterconrad",
+    "x_id": "Peter_S_Conrad",
+    "github_id": "pconrad-fb",
     "state": "active",
     "source": "c:\notes",
     "added": "2026-11-22",
-    "updated": "2026-11-24",
+    "updated": "2026-11-29",
     "organizations": [],
     "tags": [],
     "id": "people/peter-conrad",
     "title": "Peter Conrad",
     "path": "references/people/peter-conrad.md"
+  },
+  {
+    "type": "Person",
+    "first_name": "Saita",
+    "last_name": "Shinya",
+    "aliases": [],
+    "slug": "saita-shinya",
+    "url": "https://shinya.dev/",
+    "github_id": "shinya",
+    "x_id": "saita_shinya",
+    "state": "active",
+    "source": "tools/bokuchi",
+    "added": "2026-11-29",
+    "updated": "",
+    "organizations": [],
+    "tags": [],
+    "id": "people/saita-shinya",
+    "title": "Saita Shinya",
+    "path": "references/people/saita-shinya.md"
   },
   {
     "type": "Person",
@@ -1442,6 +1885,42 @@
   },
   {
     "type": "Person",
+    "first_name": "Tom",
+    "last_name": "Christie",
+    "aliases": [],
+    "slug": "tom-christie",
+    "url": "https://github.com/tomchristie",
+    "github_id": "tomchristie",
+    "state": "active",
+    "source": "https://www.mkdocs.org/about/release-notes/#maintenance-team",
+    "added": "2026-11-29",
+    "updated": "",
+    "organizations": [],
+    "tags": [],
+    "id": "people/tom-christie",
+    "title": "Tom Christie",
+    "path": "references/people/tom-christie.md"
+  },
+  {
+    "type": "Person",
+    "first_name": "Ultrabug",
+    "last_name": "",
+    "aliases": [],
+    "slug": "ultrabug",
+    "url": "https://www.ultrabug.fr",
+    "github_id": "ultrabug",
+    "state": "active",
+    "source": "https://www.mkdocs.org/about/release-notes/#maintenance-team",
+    "added": "2026-11-29",
+    "updated": "",
+    "organizations": [],
+    "tags": [],
+    "id": "people/ultrabug",
+    "title": "Ultrabug",
+    "path": "references/people/ultrabug.md"
+  },
+  {
+    "type": "Person",
     "first_name": "V.",
     "last_name": "Subhash",
     "aliases": [],
@@ -1474,6 +1953,24 @@
     "id": "people/vishesh-handa",
     "title": "Vishesh Handa",
     "path": "references/people/vishesh-handa.md"
+  },
+  {
+    "type": "Person",
+    "first_name": "Waylan",
+    "last_name": "Limberg",
+    "aliases": [],
+    "slug": "waylan-limberg",
+    "url": "https://github.com/waylan",
+    "github_id": "waylan",
+    "state": "active",
+    "source": "https://www.mkdocs.org/about/release-notes/#maintenance-team",
+    "added": "2026-11-29",
+    "updated": "",
+    "organizations": [],
+    "tags": [],
+    "id": "people/waylan-limberg",
+    "title": "Waylan Limberg",
+    "path": "references/people/waylan-limberg.md"
   },
   {
     "type": "Person",
@@ -2549,13 +3046,16 @@
     "title": "Abyss",
     "aliases": [],
     "url": "https://abyss.md/",
+    "x_id": "abyss_md",
+    "instagram_id": "abyss.md",
+    "email": "hello@abyss.md",
     "organizations": [],
     "people": [],
     "integrations": [],
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-64/",
     "added": "2026-11-29",
-    "updated": "",
+    "updated": "2026-11-29",
     "tags": [
       "tool",
       "editor",
@@ -2571,13 +3071,16 @@
     "title": "acreom",
     "aliases": [],
     "url": "https://acreom.com/",
+    "github_id": "Acreom/app",
+    "x_id": "acreom",
+    "discord": "https://discord.gg/RS9ThmHhQp",
     "organizations": [],
     "people": [],
     "integrations": [],
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-19/",
     "added": "2026-11-29",
-    "updated": "",
+    "updated": "2026-11-29",
     "tags": [
       "tool",
       "notes"
@@ -2591,13 +3094,20 @@
     "title": "Amplenote",
     "aliases": [],
     "url": "https://www.amplenote.com/",
-    "organizations": [],
-    "people": [],
+    "reddit_id": "r/Amplenote",
+    "discord": "https://discord.com/invite/nAj4wp4sJm",
+    "organizations": [
+      "alloy"
+    ],
+    "people": [
+      "bill-harding",
+      "jordan-phillips"
+    ],
     "integrations": [],
     "state": "active",
     "source": "https://www.noteapps.ca/",
     "added": "2026-11-29",
-    "updated": "",
+    "updated": "2026-11-29",
     "tags": [
       "tool",
       "notes",
@@ -2612,13 +3122,15 @@
     "title": "AnnexEdit",
     "aliases": [],
     "url": "https://annexedit.com/",
+    "mastodon": "https://mastodon.social/@AnnexEdit",
+    "email": "mail@annexedit.com",
     "organizations": [],
     "people": [],
     "integrations": [],
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-61/",
     "added": "2026-11-29",
-    "updated": "",
+    "updated": "2026-11-29",
     "tags": [
       "tool",
       "editor",
@@ -2654,13 +3166,14 @@
     "title": "Antalogy",
     "aliases": [],
     "url": "https://antalogy.com/",
+    "email": "info@antalogy.com",
     "organizations": [],
     "people": [],
     "integrations": [],
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-53/",
     "added": "2026-11-29",
-    "updated": "",
+    "updated": "2026-11-29",
     "tags": [
       "tool",
       "editor",
@@ -2676,13 +3189,18 @@
     "title": "AnySlate",
     "aliases": [],
     "url": "https://AnySlate.io/",
+    "github_id": "anyslate",
+    "x_id": "anyslateapp",
+    "linkedin_id": "anyslate",
+    "email": "hello@anyslate.app",
+    "country": "United Arab Emirates",
     "organizations": [],
     "people": [],
     "integrations": [],
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-9/",
     "added": "2026-11-29",
-    "updated": "",
+    "updated": "2026-11-29",
     "tags": [
       "tool",
       "notes",
@@ -2727,12 +3245,14 @@
     "aliases": [],
     "url": "https://apps.gnome.org/Apostrophe/",
     "organizations": [],
-    "people": [],
+    "people": [
+      "manuel-genoves"
+    ],
     "integrations": [],
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-30/",
     "added": "2026-11-29",
-    "updated": "",
+    "updated": "2026-11-29",
     "tags": [
       "tool",
       "editor",
@@ -2749,12 +3269,14 @@
     "aliases": [],
     "url": "https://github.com/kumarUjjawal/aster",
     "organizations": [],
-    "people": [],
+    "people": [
+      "kumar-ujjawal"
+    ],
     "integrations": [],
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-23/",
     "added": "2026-11-29",
-    "updated": "",
+    "updated": "2026-11-29",
     "tags": [
       "tool",
       "editor",
@@ -2815,12 +3337,14 @@
     "aliases": [],
     "url": "https://babelmark.github.io/",
     "organizations": [],
-    "people": [],
+    "people": [
+      "alexandre-mutel"
+    ],
     "integrations": [],
     "state": "active",
     "source": "c:\notes",
     "added": "2026-11-22",
-    "updated": "",
+    "updated": "2026-11-29",
     "tags": [
       "tool",
       "web",
@@ -2880,13 +3404,19 @@
     "title": "Bear",
     "aliases": [],
     "url": "https://bear.app/",
-    "organizations": [],
+    "x_id": "bearnotesapp",
+    "reddit_id": "r/bearapp",
+    "facebook_id": "BearNotes",
+    "instagram_id": "bearnotesapp",
+    "organizations": [
+      "shiny-frog"
+    ],
     "people": [],
     "integrations": [],
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-37/",
     "added": "2026-11-29",
-    "updated": "",
+    "updated": "2026-11-29",
     "tags": [
       "tool",
       "notes",
@@ -2904,13 +3434,15 @@
     "title": "Binderus",
     "aliases": [],
     "url": "https://www.binderus.com/",
+    "github_id": "binderus/binderus",
+    "discord": "https://discord.com/invite/hqx7DSq8J6",
     "organizations": [],
     "people": [],
     "integrations": [],
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-24/",
     "added": "2026-11-29",
-    "updated": "",
+    "updated": "2026-11-29",
     "tags": [
       "tool",
       "notes",
@@ -2929,12 +3461,14 @@
     "aliases": [],
     "url": "https://github.com/veeso/blogatto",
     "organizations": [],
-    "people": [],
+    "people": [
+      "christian-visintin"
+    ],
     "integrations": [],
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-7/",
     "added": "2026-11-29",
-    "updated": "",
+    "updated": "2026-11-29",
     "tags": [
       "tool",
       "static-site",
@@ -2958,7 +3492,7 @@
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-14/",
     "added": "2026-11-29",
-    "updated": "",
+    "updated": "2026-11-29",
     "tags": [
       "tool",
       "static-site",
@@ -2975,12 +3509,14 @@
     "aliases": [],
     "url": "https://github.com/bahdotsh/blogr",
     "organizations": [],
-    "people": [],
+    "people": [
+      "gokul"
+    ],
     "integrations": [],
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-23/",
     "added": "2026-11-29",
-    "updated": "",
+    "updated": "2026-11-29",
     "tags": [
       "tool",
       "static-site",
@@ -2997,19 +3533,22 @@
     "aliases": [],
     "url": "https://bokuchi.com/",
     "organizations": [],
-    "people": [],
+    "people": [
+      "saita-shinya"
+    ],
     "integrations": [],
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-38/",
     "added": "2026-11-29",
-    "updated": "",
+    "updated": "2026-11-29",
     "tags": [
       "tool",
       "editor",
       "windows",
       "macos",
       "linux",
-      "free"
+      "free",
+      "open-source"
     ],
     "id": "tools/bokuchi",
     "path": "references/tools/bokuchi.md"
@@ -3044,13 +3583,16 @@
     "title": "Byword",
     "aliases": [],
     "url": "https://www.bywordapp.com/",
-    "organizations": [],
+    "x_id": "bywordapp",
+    "organizations": [
+      "metaclassy"
+    ],
     "people": [],
     "integrations": [],
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-21/",
     "added": "2026-11-29",
-    "updated": "",
+    "updated": "2026-11-29",
     "tags": [
       "tool",
       "editor",
@@ -3067,12 +3609,14 @@
     "aliases": [],
     "url": "https://caliuapp.com/",
     "organizations": [],
-    "people": [],
+    "people": [
+      "marc-torrelles"
+    ],
     "integrations": [],
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-60/",
     "added": "2026-11-29",
-    "updated": "",
+    "updated": "2026-11-29",
     "tags": [
       "tool",
       "notes",
@@ -3090,13 +3634,20 @@
     "title": "Caret",
     "aliases": [],
     "url": "https://caret.io/",
-    "organizations": [],
-    "people": [],
+    "x_id": "careteditor",
+    "organizations": [
+      "caret-io"
+    ],
+    "people": [
+      "antonio-stoilkov",
+      "emanuil-rusev",
+      "kat-bram"
+    ],
     "integrations": [],
     "state": "active",
     "source": "resources/using-markdown",
     "added": "2026-11-29",
-    "updated": "",
+    "updated": "2026-11-29",
     "tags": [
       "tool",
       "editor",
@@ -3137,13 +3688,17 @@
     "title": "Cirrus",
     "aliases": [],
     "url": "https://trycirrus.app/",
+    "email": "contact@trycirrus.app",
+    "country": "Kuwait",
     "organizations": [],
-    "people": [],
+    "people": [
+      "meshal-almutairi"
+    ],
     "integrations": [],
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-55/",
     "added": "2026-11-29",
-    "updated": "",
+    "updated": "2026-11-29",
     "tags": [
       "tool",
       "notes",
@@ -5499,12 +6054,14 @@
     "aliases": [],
     "url": "https://github.com/xoofx/markdig",
     "organizations": [],
-    "people": [],
+    "people": [
+      "alexandre-mutel"
+    ],
     "integrations": [],
     "state": "active",
     "source": "c:\notes",
     "added": "2026-11-22",
-    "updated": "",
+    "updated": "2026-11-29",
     "tags": [
       "tool",
       "library",
@@ -6512,12 +7069,14 @@
     "aliases": [],
     "url": "https://github.com/bahdotsh/mdterm",
     "organizations": [],
-    "people": [],
+    "people": [
+      "gokul"
+    ],
     "integrations": [],
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-26/",
     "added": "2026-11-29",
-    "updated": "",
+    "updated": "2026-11-29",
     "tags": [
       "tool",
       "cli",
@@ -6777,12 +7336,18 @@
     "aliases": [],
     "url": "https://www.mkdocs.org/",
     "organizations": [],
-    "people": [],
+    "people": [
+      "tom-christie",
+      "dougal-matthews",
+      "waylan-limberg",
+      "oleh-prypin",
+      "ultrabug"
+    ],
     "integrations": [],
     "state": "active",
     "source": "resources/the-markdown-guide-book",
     "added": "2026-11-29",
-    "updated": "",
+    "updated": "2026-11-29",
     "tags": [
       "tool",
       "static-site",
@@ -7844,6 +8409,31 @@
     ],
     "id": "tools/paperling",
     "path": "references/tools/paperling.md"
+  },
+  {
+    "type": "Technology",
+    "slug": "parsedown",
+    "title": "Parsedown",
+    "aliases": [],
+    "url": "https://parsedown.org/",
+    "organizations": [
+      "caret-io"
+    ],
+    "people": [
+      "emanuil-rusev"
+    ],
+    "integrations": [],
+    "state": "active",
+    "source": "https://caret.io/about",
+    "added": "2026-11-29",
+    "updated": "",
+    "tags": [
+      "tool",
+      "library",
+      "converter"
+    ],
+    "id": "tools/parsedown",
+    "path": "references/tools/parsedown.md"
   },
   {
     "type": "App",
@@ -9400,13 +9990,19 @@
     "title": "Typora",
     "aliases": [],
     "url": "https://typora.io/",
-    "organizations": [],
-    "people": [],
+    "x_id": "typora",
+    "email": "hi@typora.io",
+    "organizations": [
+      "appmakes"
+    ],
+    "people": [
+      "abner-lee"
+    ],
     "integrations": [],
     "state": "active",
     "source": "c:\notes",
     "added": "2026-11-22",
-    "updated": "",
+    "updated": "2026-11-29",
     "tags": [
       "tool",
       "editor",

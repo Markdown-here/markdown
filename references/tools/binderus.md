@@ -5,6 +5,8 @@ title: Binderus
 aliases:
   - 
 url: https://www.binderus.com/
+github_id: binderus/binderus
+discord: https://discord.com/invite/hqx7DSq8J6
 organizations:
   - 
 people:
@@ -14,7 +16,7 @@ integrations:
 state: active
 source: https://md-handbook.com/blog/markdown-link-no-24/
 added: 2026-11-29
-updated: 
+updated: 2026-11-29
 tags:
   - tool
   - notes
@@ -28,7 +30,7 @@ tags:
 
 ## Summary
 
-Local-first Markdown notes with WYSIWYG editing on plain .md files and optional encryption.
+Local-first Markdown notes with WYSIWYG editing on plain .md files and optional encryption. Keeps notes as files or in an encrypted local database, and syncs through Dropbox, OneDrive, Google Drive, or its own cloud. [2]
 
 ## Quotes
 
@@ -37,6 +39,8 @@ Local-first Markdown notes with WYSIWYG editing on plain .md files and optional 
 ## References
 
 1. <https://www.binderus.com/>
+2. <https://github.com/binderus/binderus>
+3. [Discord](https://discord.com/invite/hqx7DSq8J6)
 
 ## Notes
 

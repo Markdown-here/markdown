@@ -8,13 +8,17 @@ url: https://www.mkdocs.org/
 organizations:
   - 
 people:
-  - 
+  - tom-christie
+  - dougal-matthews
+  - waylan-limberg
+  - oleh-prypin
+  - ultrabug
 integrations:
   - 
 state: active
 source: resources/the-markdown-guide-book
 added: 2026-11-29
-updated: 
+updated: 2026-11-29
 tags:
   - tool
   - static-site
@@ -35,6 +39,17 @@ Static site generator for project documentation. Write pages in Markdown, list t
 ## References
 
 1. <https://www.mkdocs.org/>
+2. <https://www.mkdocs.org/about/release-notes/#maintenance-team>
+
+## People
+
+The maintenance team, current and past members: [2]
+
+- [Tom Christie](../people/tom-christie.md) - maintainer
+- [Dougal Matthews](../people/dougal-matthews.md) - maintainer
+- [Waylan Limberg](../people/waylan-limberg.md) - maintainer
+- [Oleh Prypin](../people/oleh-prypin.md) - maintainer
+- [Ultrabug](../people/ultrabug.md) - maintainer
 
 ## Notes
 

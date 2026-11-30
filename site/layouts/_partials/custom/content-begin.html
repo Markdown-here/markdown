@@ -25,7 +25,7 @@
   {{- $urls := slice -}}
   {{- with .Params.url }}{{ $urls = $urls | append . }}{{ end -}}
   {{- with .Params.github_id }}{{ $urls = $urls | append (printf "https://github.com/%s" .) }}{{ end -}}
-  {{- with .Params.linkedin_id }}{{ $urls = $urls | append (printf "https://www.linkedin.com/%s/%s" (cond (eq $.Params.docType "Organization") "company" "in") .) }}{{ end -}}
+  {{- with .Params.linkedin_id }}{{ $urls = $urls | append (printf "https://www.linkedin.com/%s/%s" (cond (eq $.Params.docType "Person") "in" "company") .) }}{{ end -}}
   {{- with .Params.x_id }}{{ $urls = $urls | append (printf "https://x.com/%s" .) }}{{ end -}}
   {{- with .Params.instagram_id }}{{ $urls = $urls | append (printf "https://www.instagram.com/%s/" .) }}{{ end -}}
   {{- with .Params.bsky_id }}{{ $urls = $urls | append (printf "https://bsky.app/profile/%s" .) }}{{ end -}}
@@ -35,11 +35,18 @@
   {{- with .Params.discord }}{{ $urls = $urls | append . }}{{ end -}}
   {{- with .Params.vcard }}{{ $urls = $urls | append . }}{{ end -}}
   {{- with .Params.mastodon }}{{ $urls = $urls | append . }}{{ end -}}
+  {{- with .Params.gitlab }}{{ $urls = $urls | append . }}{{ end -}}
+  {{- with .Params.pixelfed }}{{ $urls = $urls | append . }}{{ end -}}
   {{- with .Params.signal }}{{ $urls = $urls | append . }}{{ end -}}
   {{- with .Params.telegram }}{{ $urls = $urls | append . }}{{ end -}}
   {{- with .Params.email }}{{ $urls = $urls | append (printf "mailto:%s" .) }}{{ end -}}
+  {{- /* Drop repeats, such as a url that is also the GitHub profile */ -}}
+  {{- $seen := slice -}}
+  {{- $uniq := slice -}}
+  {{- range $urls }}{{ $k := strings.TrimSuffix "/" (lower .) }}{{ if not (in $seen $k) }}{{ $seen = $seen | append $k }}{{ $uniq = $uniq | append . }}{{ end }}{{ end -}}
+  {{- $urls = $uniq -}}
   {{- $links := slice -}}
-  {{- range $urls }}{{ $links = $links | append (printf `<a href="%s" target="_blank" rel="noopener">%s%s</a>` . (partial "social-icon.html" (dict "url" . "any" true "kind" (cond (eq . ($.Params.mastodon | default "")) "mastodon" ""))) (partial "short-url.html" .)) }}{{ end -}}
+  {{- range $urls }}{{ $links = $links | append (printf `<a href="%s" target="_blank" rel="noopener">%s%s</a>` . (partial "social-icon.html" (dict "url" . "any" true "kind" (cond (eq . ($.Params.mastodon | default "")) "mastodon" (cond (eq . ($.Params.pixelfed | default "")) "pixelfed" "")))) (partial "short-url.html" .)) }}{{ end -}}
 
   {{- /* Facts. People and organizations are in the page's own ## People and
        ## Organizations sections, with their roles */ -}}

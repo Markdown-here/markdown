@@ -5,16 +5,19 @@ title: Caret
 aliases:
   - 
 url: https://caret.io/
+x_id: careteditor
 organizations:
-  - 
+  - caret-io
 people:
-  - 
+  - antonio-stoilkov
+  - emanuil-rusev
+  - kat-bram
 integrations:
   - 
 state: active
 source: resources/using-markdown
 added: 2026-11-29
-updated: 
+updated: 2026-11-29
 tags:
   - tool
   - editor
@@ -37,6 +40,18 @@ Markdown editor for Windows, Mac, and Linux with live inline styling, auto-compl
 ## References
 
 1. <https://caret.io/>
+2. <https://caret.io/about>
+3. <https://x.com/careteditor>
+
+## People
+
+- [Antonio Stoilkov](../people/antonio-stoilkov.md) - creator
+- [Emanuil Rusev](../people/emanuil-rusev.md) - creator
+- [Kat Bram](../people/kat-bram.md) - creator
+
+## Organizations
+
+- [Caret.io](../organizations/caret-io.md) - maker
 
 ## Notes
 

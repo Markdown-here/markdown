@@ -7,10 +7,11 @@ aliases:
 slug: laurent-cozic
 url: https://github.com/laurent22
 github_id: laurent22
+linkedin_id: laurentcozic
 state: active
 source: https://www.noteapps.ca/
 added: 2026-11-29
-updated:
+updated: 2026-11-29
 organizations:
   - 
 tags:
@@ -27,6 +28,8 @@ tags:
 
 1. <https://github.com/laurent22>
 2. <https://joplinapp.org/>
+3. <https://www.linkedin.com/in/laurentcozic>
+4. [The story behind Joplin, the open source note-taking app](https://opensource.com/article/22/9/joplin-interview) - interview by Matthew Telfer on Opensource.com, 2022
 
 ## Products
 

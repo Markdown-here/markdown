@@ -5,11 +5,14 @@ last_name: Conrad
 aliases:
   - 
 slug: peter-conrad
-url: 
+url: https://peterconrad.com/
+linkedin_id: peterconrad
+x_id: Peter_S_Conrad
+github_id: pconrad-fb
 state: active
 source: "c:\notes"
 added: 2026-11-22
-updated: 2026-11-24
+updated: 2026-11-29
 organizations:
   - 
 tags:
@@ -20,11 +23,16 @@ tags:
 
 ## Bio
 
-> Documentation writer; author of *[Markdown Dreams](../resources/markdown-dreams.md)*.
+> "Doing lots of Markdown experiments. Peter is a content strategist, author, and artist in the San Francisco Bay Area." (quoted from his [GitHub profile](https://github.com/pconrad-fb)) [2]
+
+Documentation writer and author of *[Markdown Dreams](../resources/markdown-dreams.md)*. [1]
 
 ## References
 
-1. 
+1. <https://peterconrad.com/writing/books>
+2. <https://github.com/pconrad-fb>
+3. <https://www.linkedin.com/in/peterconrad>
+4. <https://x.com/Peter_S_Conrad>
 
 ## Products
 
@@ -40,4 +48,4 @@ tags:
 
 ## Notes
 
--
+- His books page also lists *Git Doesn't Have to Be Hard*, a graphic novel called *This Was 2020*, and *Identity-Native Infrastructure Access Management* (co-written with Ev Kontsevoy and Sakshyam Shah).

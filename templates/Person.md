@@ -25,6 +25,8 @@ reddit_id:
 discord: 
 vcard: 
 mastodon: 
+pixelfed: 
+gitlab: 
 signal: 
 telegram: 
 github_id: 

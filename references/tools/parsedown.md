@@ -1,0 +1,50 @@
+---
+type: Technology
+slug: parsedown
+title: Parsedown
+aliases:
+  - 
+url: https://parsedown.org/
+organizations:
+  - caret-io
+people:
+  - emanuil-rusev
+integrations:
+  - 
+state: active
+source: https://caret.io/about
+added: 2026-11-29
+updated:
+tags:
+  - tool
+  - library
+  - converter
+---
+
+# Parsedown
+
+## Summary
+
+Markdown parser for PHP that fits in one file. It supports GitHub Flavored Markdown and can be extended. [1]
+
+## Quotes
+
+>
+
+## References
+
+1. <https://parsedown.org/>
+2. <https://github.com/erusev/parsedown>
+3. <https://caret.io/about>
+
+## People
+
+- [Emanuil Rusev](../people/emanuil-rusev.md) - maintainer
+
+## Organizations
+
+- [Caret.io](../organizations/caret-io.md) - its founders made it before Caret [3]
+
+## Notes
+
+- The repository is under Emanuil Rusev's GitHub account.
