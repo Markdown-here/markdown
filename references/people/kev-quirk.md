@@ -7,10 +7,12 @@ aliases:
 slug: kev-quirk
 url: https://kevquirk.com/
 github_id: kevquirk
+mastodon: https://fosstodon.org/@kev
+signal: https://signal.me/#eu/U5fSzR5xPFlshrQHBrheyXACsno8UtuCjnP85lhPmSDj_PAEMldJwIw55DzOZIHY
 state: active
 source: https://md-handbook.com/
 added: 2026-11-29
-updated: 
+updated: 2026-11-29
 organizations:
   - 
 tags:
@@ -27,6 +29,7 @@ tags:
 
 1. <https://kevquirk.com/about/>
 2. <https://github.com/kevquirk>
+3. <https://kevquirk.com/contact>
 
 ## Products
 

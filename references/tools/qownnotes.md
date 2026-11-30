@@ -5,16 +5,20 @@ title: QOwnNotes
 aliases:
   - 
 url: https://www.qownnotes.org/
+x_id: QOwnNotes
+facebook_id: QOwnNotes
+mastodon: https://social.qownnotes.org/@qownnotes
+telegram: https://t.me/QOwnNotes
 organizations:
   - 
 people:
-  - 
+  - patrizio-bekerle
 integrations:
   - 
 state: active
 source: https://md-handbook.com/blog/markdown-link-no-24/
 added: 2026-11-29
-updated: 
+updated: 2026-11-29
 tags:
   - tool
   - notes
@@ -28,7 +32,7 @@ tags:
 
 ## Summary
 
-Open source Markdown notes for desktop, keeping plain files and working with Nextcloud Notes.
+In its own words: "Free open source plain-text file markdown note-taking with Nextcloud / ownCloud integration." [1] Made by [Patrizio Bekerle](../people/patrizio-bekerle.md).
 
 ## Quotes
 
@@ -37,7 +41,13 @@ Open source Markdown notes for desktop, keeping plain files and working with Nex
 ## References
 
 1. <https://www.qownnotes.org/>
+2. <https://github.com/pbek/QOwnNotes>
+
+## People
+
+- [Patrizio Bekerle](../people/patrizio-bekerle.md) - creator
 
 ## Notes
 
--
+- Syncs with [Nextcloud](../organizations/nextcloud.md) and ownCloud.
+
