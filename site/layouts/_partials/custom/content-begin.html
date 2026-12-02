@@ -24,10 +24,10 @@
   {{- /* Links: the entry's own url, then github_id, linkedin_id, x_id, instagram_id */ -}}
   {{- $urls := slice -}}
   {{- with .Params.url }}{{ $urls = $urls | append . }}{{ end -}}
-  {{- with .Params.github_id }}{{ $urls = $urls | append (printf "https://github.com/%s" .) }}{{ end -}}
-  {{- with .Params.linkedin_id }}{{ $urls = $urls | append (printf "https://www.linkedin.com/%s/%s" (cond (eq $.Params.docType "Person") "in" "company") .) }}{{ end -}}
-  {{- with .Params.x_id }}{{ $urls = $urls | append (printf "https://x.com/%s" .) }}{{ end -}}
-  {{- with .Params.instagram_id }}{{ $urls = $urls | append (printf "https://www.instagram.com/%s/" .) }}{{ end -}}
+  {{- with .Params.github_id }}{{ $urls = $urls | append (printf "https://github.com/%s" (string .)) }}{{ end -}}
+  {{- with .Params.linkedin_id }}{{ $urls = $urls | append (printf "https://www.linkedin.com/%s/%s" (cond (eq $.Params.docType "Person") "in" "company") (string .)) }}{{ end -}}
+  {{- with .Params.x_id }}{{ $urls = $urls | append (printf "https://x.com/%s" (string .)) }}{{ end -}}
+  {{- with .Params.instagram_id }}{{ $urls = $urls | append (printf "https://www.instagram.com/%s/" (string .)) }}{{ end -}}
   {{- with .Params.bsky_id }}{{ $urls = $urls | append (printf "https://bsky.app/profile/%s" .) }}{{ end -}}
   {{- with .Params.youtube_id }}{{ $urls = $urls | append (printf "https://www.youtube.com/@%s" (strings.TrimPrefix "@" .)) }}{{ end -}}
   {{- with .Params.facebook_id }}{{ $urls = $urls | append (printf "https://www.facebook.com/%s" .) }}{{ end -}}
