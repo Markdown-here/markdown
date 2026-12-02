@@ -195,8 +195,16 @@
 .hextra-feature-card:is(:hover, :focus-visible) h3 { color: #00684a; }
 .dark .hextra-feature-card h3 { color: #f1f5f2; }
 .dark .hextra-feature-card p { color: #c4ccc7; }
-.dark .hextra-feature-card:is(:hover, :focus-visible) { border-color: #00ed64; }
-.dark .hextra-feature-card:is(:hover, :focus-visible) h3 { color: #00ed64; }
+/* Dark: a raised panel with a clear border, so the cards read as buttons.
+   Same panel color as the index cards (.mdh-card). Phones have no hover, so
+   a tap (:active) also turns the border green. */
+.dark .hextra-feature-card {
+  background-color: #00283a;
+  border: 1px solid #367386;
+  transition: border-color 0.15s ease, background-color 0.15s ease;
+}
+.dark .hextra-feature-card:is(:hover, :focus-visible, :active) { border-color: #00ed64; background-color: #003347; }
+.dark .hextra-feature-card:is(:hover, :focus-visible, :active) h3 { color: #00ed64; }
 
 /* Buttons (Start Markdown 101): bright green with dark text, 11:1 */
 a[class~="hx:bg-primary-600"] { background-color: var(--mdh-green) !important; color: var(--mdh-bg) !important; }
