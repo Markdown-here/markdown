@@ -40,6 +40,7 @@ People who created, shaped, or teach Markdown. 85 entries. Schema: [README.md](R
 | [Eddie Smith](people/eddie-smith.md) | Person | active |  |  |
 | [Emanuil Rusev](people/emanuil-rusev.md) | Person | active |  | <http://erusev.com> |
 | [Erica Xu](people/erica-xu.md) | Person | active |  | <https://ericaxu.com/> |
+| [Fabrizio Rinaldi](people/fabrizio-rinaldi.md) | Person | active |  | <https://fabrizio.so/> |
 | [Fletcher Penney](people/fletcher-penney.md) | Person | active |  | <https://fletcherpenney.net/> |
 | [Gokul](people/gokul.md) | Person | active |  | <https://gokuls.in/> |
 | [Gregor Santner](people/gregor-santner.md) | Person | active |  | <https://gsantner.net/> |

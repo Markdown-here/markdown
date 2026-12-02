@@ -1087,6 +1087,28 @@
   },
   {
     "type": "Person",
+    "first_name": "Fabrizio",
+    "last_name": "Rinaldi",
+    "aliases": [
+      "linuz90"
+    ],
+    "slug": "fabrizio-rinaldi",
+    "url": "https://fabrizio.so/",
+    "x_id": "linuz90",
+    "city": "Lisbon",
+    "country": "Portugal",
+    "state": "active",
+    "source": "https://cogito.md/",
+    "added": "2026-12-02",
+    "updated": "",
+    "organizations": [],
+    "tags": [],
+    "id": "people/fabrizio-rinaldi",
+    "title": "Fabrizio Rinaldi",
+    "path": "references/people/fabrizio-rinaldi.md"
+  },
+  {
+    "type": "Person",
     "first_name": "Fletcher",
     "last_name": "Penney",
     "aliases": [],
@@ -3931,13 +3953,16 @@
     "title": "Cogito",
     "aliases": [],
     "url": "https://cogito.md/",
+    "email": "hello@cogito.md",
     "organizations": [],
-    "people": [],
+    "people": [
+      "fabrizio-rinaldi"
+    ],
     "integrations": [],
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-39/",
     "added": "2026-11-29",
-    "updated": "",
+    "updated": "2026-12-02",
     "tags": [
       "tool",
       "editor",
