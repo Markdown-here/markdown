@@ -1321,6 +1321,27 @@
   },
   {
     "type": "Person",
+    "first_name": "Josh",
+    "last_name": "Pigford",
+    "aliases": [
+      "Shpigford"
+    ],
+    "slug": "josh-pigford",
+    "url": "https://joshpigford.com/",
+    "github_id": "Shpigford",
+    "x_id": "Shpigford",
+    "state": "active",
+    "source": "https://github.com/Shpigford/clearly",
+    "added": "2026-12-02",
+    "updated": "",
+    "organizations": [],
+    "tags": [],
+    "id": "people/josh-pigford",
+    "title": "Josh Pigford",
+    "path": "references/people/josh-pigford.md"
+  },
+  {
+    "type": "Person",
     "first_name": "Justin",
     "last_name": "Pot",
     "aliases": [],
@@ -3833,12 +3854,14 @@
     "aliases": [],
     "url": "https://clearly.md/",
     "organizations": [],
-    "people": [],
+    "people": [
+      "josh-pigford"
+    ],
     "integrations": [],
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-28/",
     "added": "2026-11-29",
-    "updated": "",
+    "updated": "2026-12-02",
     "tags": [
       "tool",
       "editor",
