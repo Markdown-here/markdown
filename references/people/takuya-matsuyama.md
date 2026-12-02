@@ -7,10 +7,14 @@ aliases:
 slug: takuya-matsuyama
 url: https://www.craftz.dog/
 github_id: craftzdog
+x_id: craftzdog
+instagram_id: craftzdog
+city: Osaka
+country: Japan
 state: active
 source: https://www.noteapps.ca/
 added: 2026-11-29
-updated:
+updated: 2026-12-02
 organizations:
   - 
 tags:
@@ -21,16 +25,20 @@ tags:
 
 ## Bio
 
-> Developer in Osaka who makes [Inkdrop](../tools/inkdrop.md) and runs the YouTube channel Dev as Life. [1]
+> Indie developer in Osaka who designs, builds, and markets his own apps. His main product is [Inkdrop](../tools/inkdrop.md), a Markdown notes app for developers, and it pays his living. He also runs the YouTube channel Dev as Life, part of how he shares his work and markets his products. [1]
 
 ## References
 
 1. <https://www.craftz.dog/>
 2. <https://github.com/craftzdog>
+3. <https://x.com/craftzdog>
+4. <https://instagram.com/craftzdog>
+5. <https://www.youtube.com/devaslife>
 
 ## Products
 
-- [Inkdrop](../tools/inkdrop.md) - Markdown notes app
+- [Inkdrop](../tools/inkdrop.md) - App
+- [Dev as Life](https://www.youtube.com/devaslife) - Video
 
 ## Positions
 
@@ -42,4 +50,4 @@ tags:
 
 ## Notes
 
--
+- Posts in English as [@inkdrop_app](https://x.com/inkdrop_app) on X, which is also the Inkdrop account. [@craftzdog](https://x.com/craftzdog) is his Japanese account.

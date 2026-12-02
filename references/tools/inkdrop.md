@@ -5,6 +5,7 @@ title: Inkdrop
 aliases:
   - 
 url: https://www.inkdrop.app/
+x_id: inkdrop_app
 organizations:
   - 
 people:
@@ -14,7 +15,7 @@ integrations:
 state: active
 source: https://md-handbook.com/blog/markdown-link-no-10/
 added: 2026-11-29
-updated: 2026-11-29
+updated: 2026-12-02
 tags:
   - tool
   - notes
@@ -40,6 +41,7 @@ Markdown notes app for developers, with encrypted sync across platforms.
 
 1. <https://www.inkdrop.app/>
 2. [Inkdrop review on NoteApps.ca](https://www.noteapps.ca/inkdrop/)
+3. <https://x.com/inkdrop_app>
 
 ## People
 
