@@ -8,7 +8,9 @@ url: https://github.com/
 state: active
 source: personal use
 added: 2026-11-22
-updated: 2026-11-24
+updated: 2026-11-30
+organizations:
+  - microsoft
 people:
   - 
 tags:
@@ -19,11 +21,12 @@ tags:
 
 ## Summary
 
-Maintains [GitHub Flavored Markdown](../resources/gfm-spec.md), likely the most widely used Markdown dialect.
+Maintains [GitHub Flavored Markdown](../resources/gfm-spec.md), likely the most widely used Markdown dialect. Owned by [Microsoft](microsoft.md), which announced it was buying GitHub in June 2018. [2]
 
 ## References
 
 1. <https://github.com/>
+2. [Microsoft to acquire GitHub for $7.5 billion](https://news.microsoft.com/source/2018/06/04/microsoft-to-acquire-github-for-7-5-billion/) - Microsoft, 2018
 
 ## Products
 
@@ -34,6 +37,10 @@ Maintains [GitHub Flavored Markdown](../resources/gfm-spec.md), likely the most 
 ## People
 
 - 
+
+## Organizations
+
+- [Microsoft](microsoft.md) - owner [2]
 
 ## Notes
 

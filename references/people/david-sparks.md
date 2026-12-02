@@ -6,10 +6,13 @@ aliases:
   - 
 slug: david-sparks
 url: https://www.macsparky.com/
+image: https://www.macsparky.com/wp-content/uploads/2026/05/Sparky-Headshot-2026-05-scaled.jpg
+email: desk@macsparky.com
+youtube_id: gomacsparky
 state: active
 source: "c:\notes"
 added: 2026-11-22
-updated: 2026-11-24
+updated: 2026-11-30
 organizations:
   - 
 tags:
@@ -25,6 +28,8 @@ tags:
 ## References
 
 1. <https://www.macsparky.com/>
+2. <https://www.macsparky.com/about/>
+3. <https://www.youtube.com/@gomacsparky>
 
 ## Products
 

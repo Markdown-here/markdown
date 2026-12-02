@@ -12,7 +12,7 @@ github_id: pconrad-fb
 state: active
 source: "c:\notes"
 added: 2026-11-22
-updated: 2026-11-29
+updated: 2026-11-30
 organizations:
   - 
 tags:
@@ -33,6 +33,7 @@ Documentation writer and author of *[Markdown Dreams](../resources/markdown-drea
 2. <https://github.com/pconrad-fb>
 3. <https://www.linkedin.com/in/peterconrad>
 4. <https://x.com/Peter_S_Conrad>
+5. <https://www.peterconrad.com/about/>
 
 ## Products
 

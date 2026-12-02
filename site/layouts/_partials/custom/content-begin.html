@@ -63,8 +63,11 @@
     {{- end -}}
   {{- end -}}
 
-  {{- if or $tags $links $rows }}
+  {{- if or $tags $links $rows .Params.image }}
 <div class="mdh-head">
+  {{- with .Params.image }}
+  <img class="mdh-photo" src="{{ . }}" alt="{{ $.Title }}" width="96" height="96" loading="lazy" referrerpolicy="no-referrer">
+  {{- end }}
   {{- with $links }}
   <p class="mdh-links">{{ delimit . "" | safeHTML }}</p>
   {{- end }}

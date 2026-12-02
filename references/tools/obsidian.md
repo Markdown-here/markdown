@@ -41,7 +41,7 @@ Local-first notes app built on a folder of plain `.md` files, with links, graph 
 ## People
 
 - [Shida Li](../people/shida-li.md) - co-founder
-- [Erica Xu](../people/erica-xu.md) - co-founder
+- [Erica Xu](../people/erica-xu.md) - co-founder, COO
 - [Steph Ango](../people/steph-ango.md) - CEO
 
 ## Notes

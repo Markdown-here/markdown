@@ -5,11 +5,12 @@ last_name: Gilbertson
 aliases:
   - 
 slug: scott-gilbertson
-url: 
+url: https://www.wired.com/author/scott-gilbertson/
+linkedin_id: luxagraf
 state: active
 source: "c:\notes"
 added: 2026-11-22
-updated: 2026-11-24
+updated: 2026-11-30
 organizations:
   - wired
 tags:
@@ -24,7 +25,8 @@ tags:
 
 ## References
 
-1. 
+1. [Scott Gilbertson on Wired](https://www.wired.com/author/scott-gilbertson/)
+2. <https://www.linkedin.com/in/luxagraf>
 
 ## Products
 

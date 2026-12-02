@@ -1,30 +1,36 @@
 ---
 type: Person
-first_name: Chikhna
+first_name: Cheikhna
 last_name: Diouf
 aliases:
-  - 
+  - Chikhna Diouf
 slug: chikhna-diouf
-url: 
+url: https://www.cheikhnadiouf.com/
+email: contact@cheikhnadiouf.com
+github_id: cheikhnadiouf
+linkedin_id: cheikhna-diouf-754006404
 state: active
 source: "c:\notes"
 added: 2026-11-22
-updated: 2026-11-24
+updated: 2026-11-30
 organizations:
   - 
 tags:
   - 
 ---
 
-# Chikhna Diouf
+# Cheikhna Diouf
 
 ## Bio
 
-> Author of *[Professional Markdown](../resources/professional-markdown.md)*.
+> Tech lead and IT consultant who works on data modeling, software, and UI design, and writes technical books, including *[Professional Markdown](../resources/professional-markdown.md)*. Founder of Human-intelligence.app. [1]
 
 ## References
 
-1. 
+1. <https://www.cheikhnadiouf.com/>
+2. <https://github.com/cheikhnadiouf>
+3. <https://www.linkedin.com/in/cheikhna-diouf-754006404/>
+4. [Amazon author page](https://amazon.com/author/cheikhnadiouf)
 
 ## Products
 
@@ -40,4 +46,4 @@ tags:
 
 ## Notes
 
--
+- His site spells his name Cheikhna. The slug keeps the earlier spelling, since slugs never change.

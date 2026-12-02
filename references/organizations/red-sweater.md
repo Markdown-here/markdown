@@ -5,10 +5,14 @@ title: Red Sweater
 aliases:
   -
 url: https://redsweater.com/
+email: inquiries@redsweater.com
+city: Arlington
+province: Massachusetts
+country: USA
 state: active
 source: tools/marsedit
 added: 2026-11-29
-updated:
+updated: 2026-11-30
 people:
   - daniel-jalkut
 tags:
@@ -19,11 +23,12 @@ tags:
 
 ## Summary
 
-Small Mac software company, founded by [Daniel Jalkut](../people/daniel-jalkut.md), that sells [MarsEdit](../tools/marsedit.md) and other apps. [1]
+Small Mac software company that sells [MarsEdit](../tools/marsedit.md) and other apps. [Daniel Jalkut](../people/daniel-jalkut.md) founded it after working as a software engineer at Apple. Its site says "since 1999". [1]
 
 ## References
 
 1. <https://redsweater.com/about/>
+2. <https://redsweater.com/about/DanielJalkut.html>
 
 ## Products
 
@@ -35,4 +40,4 @@ Small Mac software company, founded by [Daniel Jalkut](../people/daniel-jalkut.m
 
 ## Notes
 
--
+- Daniel Jalkut's résumé on the same site lists Red Sweater from 2002, after he left Apple. The about page says 1999. [2]

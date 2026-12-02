@@ -8,10 +8,12 @@ slug: jesse-grosjean
 url: https://www.hogbaysoftware.com/
 github_id: jessegrosjean
 x_id: jessegrosjean
+mastodon: https://mastodon.social/@jessegrosjean
+email: jesse@hogbaysoftware.com
 state: active
 source: https://md-handbook.com/
 added: 2026-11-29
-updated: 
+updated: 2026-11-30
 organizations:
   - 
 tags:
@@ -28,6 +30,8 @@ tags:
 
 1. <https://www.hogbaysoftware.com/>
 2. <https://github.com/jessegrosjean>
+3. <https://mastodon.social/@jessegrosjean>
+4. <https://x.com/jessegrosjean>
 
 ## Products
 

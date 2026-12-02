@@ -5,11 +5,15 @@ last_name: Jalkut
 aliases:
   -
 slug: daniel-jalkut
-url: https://redsweater.com/
+url: https://bitsplitting.org/
+x_id: danielpunkass
+city: Arlington
+province: Massachusetts
+country: USA
 state: active
 source: tools/marsedit
 added: 2026-11-29
-updated:
+updated: 2026-11-30
 organizations:
   - red-sweater
 tags:
@@ -20,11 +24,14 @@ tags:
 
 ## Bio
 
-> Founded [Red Sweater](../organizations/red-sweater.md) after working as a software engineer at Apple. Red Sweater sells [MarsEdit](../tools/marsedit.md). [1]
+> Mac developer who founded [Red Sweater](../organizations/red-sweater.md) and leads development of its apps, including [MarsEdit](../tools/marsedit.md). Before that he was a system software engineer at Apple from 1996 to 2002, working on Mac OS 7.6 through Mac OS X 10.2. He blogs at Bitsplitting. [1] [2]
 
 ## References
 
 1. <https://redsweater.com/about/>
+2. <https://redsweater.com/about/DanielJalkut.html>
+3. <https://bitsplitting.org/>
+4. <https://x.com/danielpunkass>
 
 ## Products
 
@@ -32,7 +39,8 @@ tags:
 
 ## Positions
 
--
+- Founder and lead developer, [Red Sweater](../organizations/red-sweater.md)
+- Senior system software engineer, Apple, 1996 to 2002
 
 ## People
 

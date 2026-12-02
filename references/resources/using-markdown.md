@@ -3,7 +3,7 @@ type: Book
 slug: using-markdown
 title: Using Markdown
 subtitle: 
-url: 
+url: https://www.goodreads.com/book/show/39741949-using-markdown
 people:
   - william-dyer
 organizations:
@@ -16,7 +16,7 @@ rating:
 state: active
 source: "c:\notes"
 added: 2026-11-22
-updated: 
+updated: 2026-11-30
 tags:
   - book
 ---
@@ -33,7 +33,7 @@ A thorough, friendly walkthrough of the original Markdown syntax, from an author
 
 ## References
 
-1.
+1. [Using Markdown: A Short Instruction Guide on Goodreads](https://www.goodreads.com/book/show/39741949-using-markdown)
 
 ## People
 

@@ -42,6 +42,7 @@ Everything is also exported to [`references.json`](references.json) for AI agent
 | `tags` | no | List, without `#`. Obsidian shows them as `#tags` |
 | `github_id`, `linkedin_id`, `x_id`, `instagram_id`, `bsky_id`, `youtube_id`, `facebook_id`, `reddit_id` | no | People and organizations. Just the handle: `github_id: mattcone`, `bsky_id: ben.balter.com`, `youtube_id: someone` (no `@`), `reddit_id: r/Markdown` or `u/someone`. The site shows each as an icon and name in the box under the title |
 | `gitlab`, `discord`, `vcard`, `mastodon`, `pixelfed`, `signal`, `telegram` | no | Full URLs: a GitLab profile on any GitLab host (`https://gitlab.gnome.org/somas`), a Discord invite (`https://discord.gg/...`), a `.vcf` file, a Mastodon profile (`https://fosstodon.org/@kev`), a Pixelfed profile (`https://pixelfed.social/ttscoff`), a `signal.me` link, a `t.me` link. Shown the same way |
+| `image` | no | People only. URL of a photo the person publishes on their own site, like `https://bob1german.com/wp-content/uploads/2015/02/bob-german-3.jpg`. Shown round at the top of the box. Link it, don't copy it into the repo |
 | `email` | no | A plain address, like `office@marespopa.com`. Shown as a mail link in the box, so only use an address the person or organization publishes |
 
 Each template also keeps its HAL_md-specific fields (`organizations`, `people`, `integrations`, `skills`, and so on) and body sections (`## Summary`, `## Bio`, `## References`, `## Positions`, and so on).

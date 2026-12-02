@@ -3,6 +3,8 @@ type: Technology
 slug: textile
 title: Textile
 url: https://textile-lang.com/
+github_id: textile
+x_id: textileit
 people:
   - 
 organizations:
@@ -10,7 +12,7 @@ organizations:
 state: active
 source: resources/introducing-markdown
 added: 2026-11-29
-updated:
+updated: 2026-11-30
 tags:
   - format
 ---
@@ -24,6 +26,8 @@ Markup language for blogs and content management systems, around since 2002. The
 ## References
 
 1. <https://textile-lang.com/>
+2. <https://github.com/textile>
+3. <https://x.com/textileit>
 
 ## Notes
 

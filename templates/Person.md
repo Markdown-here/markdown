@@ -15,6 +15,7 @@ organizations:
   - 
 url: 
 email: 
+image: 
 linkedin_id: 
 x_id: 
 instagram_id: 

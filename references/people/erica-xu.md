@@ -3,13 +3,14 @@ type: Person
 first_name: Erica
 last_name: Xu
 aliases:
-  -
+  - silver
 slug: erica-xu
-url: https://obsidian.md/about
+url: https://ericaxu.com/
+image: https://obsidian.md/images/team/silver.jpg
 state: active
 source: https://www.noteapps.ca/
 added: 2026-11-29
-updated:
+updated: 2026-11-30
 organizations:
   - 
 tags:
@@ -20,11 +21,14 @@ tags:
 
 ## Bio
 
-> Co-founder and COO of [Obsidian](../tools/obsidian.md), which she started in 2020. [1]
+> "Erica started Obsidian in 2020 to build the perfect note-taking app™ for her notes." (from [Obsidian's About page](https://obsidian.md/about)) [1]
+
+Co-founder and COO of [Obsidian](../tools/obsidian.md). Goes by @silver. [1]
 
 ## References
 
 1. <https://obsidian.md/about>
+2. <https://ericaxu.com/>
 
 ## Products
 
@@ -32,12 +36,12 @@ tags:
 
 ## Positions
 
--
+- Co-founder and COO, [Obsidian](../tools/obsidian.md)
 
 ## People
 
--
+- [Shida Li](shida-li.md) - partner and Obsidian co-founder
 
 ## Notes
 
--
+- Partner of [Shida Li](shida-li.md).

@@ -37,7 +37,7 @@ A short book for developers covering flavors, parsers, syntax, and tools. Thin o
 
 ## People
 
-- [Chikhna Diouf](../people/chikhna-diouf.md) - author
+- [Cheikhna Diouf](../people/chikhna-diouf.md) - author
 
 ## Notes
 

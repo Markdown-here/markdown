@@ -9,7 +9,7 @@ url: https://obsidian.md/about
 state: active
 source: https://www.noteapps.ca/
 added: 2026-11-29
-updated:
+updated: 2026-11-30
 organizations:
   - 
 tags:
@@ -36,8 +36,8 @@ tags:
 
 ## People
 
--
+- [Erica Xu](erica-xu.md) - partner and Obsidian co-founder
 
 ## Notes
 
--
+- Partner of [Erica Xu](erica-xu.md).

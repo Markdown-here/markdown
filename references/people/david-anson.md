@@ -7,10 +7,12 @@ aliases:
 slug: david-anson
 url: https://dlaa.me/
 github_id: DavidAnson
+mastodon: https://mastodon.social/@DavidAnson
+bsky_id: davidanson.bsky.social
 state: active
 source: tools/markdownlint
 added: 2026-11-29
-updated:
+updated: 2026-11-30
 organizations:
   - microsoft
 tags:
@@ -27,6 +29,8 @@ tags:
 
 1. <https://dlaa.me/>
 2. <https://github.com/DavidAnson>
+3. <https://mastodon.social/@DavidAnson>
+4. <https://bsky.app/profile/davidanson.bsky.social>
 
 ## Products
 

@@ -8,13 +8,13 @@ url: https://redsweater.com/marsedit/
 organizations:
   - red-sweater
 people:
-  - 
+  - daniel-jalkut
 integrations:
   - 
 state: active
 source: resources/markdown-licensing
 added: 2026-11-29
-updated:
+updated: 2026-11-30
 tags:
   - tool
   - editor
@@ -35,6 +35,10 @@ Mac app for writing, previewing, and publishing blog posts to WordPress, Tumblr,
 ## References
 
 1. <https://redsweater.com/marsedit/>
+
+## People
+
+- [Daniel Jalkut](../people/daniel-jalkut.md) - developer
 
 ## Organizations
 

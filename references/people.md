@@ -29,9 +29,9 @@ People who created, shaped, or teach Markdown. 84 entries. Schema: [README.md](R
 | [Braden Farmer](people/braden-farmer.md) | Person | active |  | <https://github.com/farmerbb> |
 | [Brett Terpstra](people/brett-terpstra.md) | Person | active |  | <https://brettterpstra.com/> |
 | [Carsten Dominik](people/carsten-dominik.md) | Person | active |  | <https://staff.fnwi.uva.nl/c.dominik/> |
-| [Chikhna Diouf](people/chikhna-diouf.md) | Person | active |  |  |
+| [Cheikhna Diouf](people/chikhna-diouf.md) | Person | active |  | <https://www.cheikhnadiouf.com/> |
 | [Christian Visintin](people/christian-visintin.md) | Person | active |  | <https://veeso.dev/> |
-| [Daniel Jalkut](people/daniel-jalkut.md) | Person | active |  | <https://redsweater.com/> |
+| [Daniel Jalkut](people/daniel-jalkut.md) | Person | active |  | <https://bitsplitting.org/> |
 | [Dave Pearson](people/dave-pearson.md) | Person | active |  | <https://davep.at/> |
 | [David Anson](people/david-anson.md) | Person | active |  | <https://dlaa.me/> |
 | [David Sparks](people/david-sparks.md) | Person | active |  | <https://www.macsparky.com/> |
@@ -39,7 +39,7 @@ People who created, shaped, or teach Markdown. 84 entries. Schema: [README.md](R
 | [Dustin Curtis](people/dustin-curtis.md) | Person | active |  | <https://dcurt.is/> |
 | [Eddie Smith](people/eddie-smith.md) | Person | active |  |  |
 | [Emanuil Rusev](people/emanuil-rusev.md) | Person | active |  | <http://erusev.com> |
-| [Erica Xu](people/erica-xu.md) | Person | active |  | <https://obsidian.md/about> |
+| [Erica Xu](people/erica-xu.md) | Person | active |  | <https://ericaxu.com/> |
 | [Fletcher Penney](people/fletcher-penney.md) | Person | active |  | <https://fletcherpenney.net/> |
 | [Gokul](people/gokul.md) | Person | active |  | <https://gokuls.in/> |
 | [Gregor Santner](people/gregor-santner.md) | Person | active |  | <https://gsantner.net/> |
@@ -74,7 +74,7 @@ People who created, shaped, or teach Markdown. 84 entries. Schema: [README.md](R
 | [Patrizio Bekerle](people/patrizio-bekerle.md) | Person | active |  | <https://github.com/pbek> |
 | [Peter Conrad](people/peter-conrad.md) | Person | active |  | <https://peterconrad.com/> |
 | [Saita Shinya](people/saita-shinya.md) | Person | active |  | <https://shinya.dev/> |
-| [Scott Gilbertson](people/scott-gilbertson.md) | Person | active |  |  |
+| [Scott Gilbertson](people/scott-gilbertson.md) | Person | active |  | <https://www.wired.com/author/scott-gilbertson/> |
 | [Shida Li](people/shida-li.md) | Person | active |  | <https://obsidian.md/about> |
 | [Shouheng Wang](people/shouheng-wang.md) | Person | active |  | <https://github.com/Shouheng88> |
 | [Simon Carstensen](people/simon-carstensen.md) | Person | active |  | <https://simonbc.com/> |

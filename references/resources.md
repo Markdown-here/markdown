@@ -50,7 +50,7 @@ Books, specs, guides, articles, and videos about Markdown. 46 entries. Schema: [
 | [The Markdown Guide](resources/the-markdown-guide-book.md) | Book | active | `#book` |  |
 | [The Markdown Handbook](resources/md-handbook.md) | Resource | active | `#guide` `#cheatsheet` `#free` | <https://md-handbook.com/> |
 | [Unordered Lists in Markdown](resources/unordered-lists-in-markdown.md) | Post | active | `#article` | <https://daringfireball.net/2017/07/unordered_lists_in_markdown> |
-| [Using Markdown](resources/using-markdown.md) | Book | active | `#book` |  |
+| [Using Markdown](resources/using-markdown.md) | Book | active | `#book` | <https://www.goodreads.com/book/show/39741949-using-markdown> |
 | [What I Missed: Markdown in OneDrive and SharePoint](resources/markdown-in-onedrive-and-sharepoint.md) | Post | active | `#article` `#microsoft` | <https://www.noteapps.ca/what-i-missed-markdown-in-onedrive-and-sharepoint/> |
 | [What Is Markdown and Why Should You Care](resources/what-is-markdown-vivaldi.md) | Article | active | `#article` `#beginner` | <https://vivaldi.com/blog/markdown-in-vivaldi-notes/> |
 | [What's Up With Markdown](resources/whats-up-with-markdown.md) | Article | active | `#article` `#microsoft` | <https://bob1german.com/2021/05/04/whats-up-with-markdown/> |

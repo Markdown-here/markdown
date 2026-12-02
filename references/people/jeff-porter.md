@@ -7,10 +7,13 @@ aliases:
 slug: jeff-porter
 url: https://wordius.com/
 github_id: Wordius
+mastodon: https://mastodon.social/@wordius
+bsky_id: wordius.bsky.social
+email: info@wordius.com
 state: active
 source: https://md-handbook.com/about/
 added: 2026-11-29
-updated: 
+updated: 2026-11-30
 organizations:
   - 
 tags:
@@ -28,6 +31,10 @@ tags:
 1. <https://md-handbook.com/about/>
 2. <https://wordius.com/>
 3. <https://github.com/Wordius>
+4. <https://mastodon.social/@wordius>
+5. <https://bsky.app/profile/wordius.bsky.social>
+6. [Codeberg](https://codeberg.org/Wordius)
+7. [Contact](https://www.wordius.com/contact/)
 
 ## Products
 
@@ -43,4 +50,4 @@ tags:
 
 ## Notes
 
--
+- On Signal he's markdown.64
