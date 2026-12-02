@@ -80,7 +80,7 @@ To add one, save it in its section's folder as `<slug>.svg`, `<slug>.png`, or `<
 | nota | <https://nota.md/assets/icon-safari.png> |
 | notanic | <https://notanic.com/logoOnWhite.svg> |
 | notchpad | <https://notchpad.cashewcrate.com/favicon.svg> |
-| notebooks | <https://www.notebooksapp.com/wp-content/uploads/2026/02/cropped-Header-Logo-2026-light@2x-1-180x180.png> |
+| notebooks | <https://www.notebooksapp.com/apple-touch-icon.png> |
 | notelane | <https://notelane.app/assets/images/apple-touch-icon.png?v=0f4753f7> |
 | notepad-plus-plus | <https://notepad-plus-plus.org/apple-touch-icon.png> |
 | notepadmd | <https://notepadmd.com/images/NotepadMDIconSmall.p939xj2ajt.png> |

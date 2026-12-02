@@ -91,5 +91,5 @@ People who created, shaped, or teach Markdown. 84 entries. Schema: [README.md](R
 | [Vishesh Handa](people/vishesh-handa.md) | Person | active |  | <https://vhanda.in/> |
 | [Waylan Limberg](people/waylan-limberg.md) | Person | active |  | <https://github.com/waylan> |
 | [William Dyer](people/william-dyer.md) | Person | active |  | <http://www.dyrobooks.com/> |
-| [Xavier Tobin](people/xavier-tobin.md) | Person | active |  | <https://www.reveried.com/> |
+| [Xavier Tobin](people/xavier-tobin.md) | Person | active |  | <https://reveried.com/> |
 | [Zef Hemel](people/zef-hemel.md) | Person | active |  | <https://github.com/zefhemel> |

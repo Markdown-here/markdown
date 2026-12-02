@@ -5,7 +5,7 @@ last_name: Tobin
 aliases:
   -
 slug: xavier-tobin
-url: https://www.reveried.com/
+url: https://reveried.com/
 github_id: xaviertobin
 linkedin_id: xavier-tobin
 state: active

@@ -8,6 +8,10 @@ on:
     - cron: "17 6 * * 1" # weekly, Monday
   workflow_dispatch:
 
+# site/content is skipped: its links are root-relative site paths like
+# /tools/vs-code/ that only exist once Hugo builds the site.
+# The extra retries ride out GitHub's short 503s.
+
 jobs:
   check:
     runs-on: ubuntu-latest
@@ -18,8 +22,10 @@ jobs:
         with:
           args: >-
             --no-progress
-            --max-retries 2
+            --max-retries 4
+            --retry-wait-time 10
             --accept 200,204,206,429
             --exclude-path references/references.json
+            --exclude-path site/content
             './**/*.md'
           fail: true
