@@ -1938,11 +1938,12 @@
     "last_name": "Subhash",
     "aliases": [],
     "slug": "v-subhash",
-    "url": "",
+    "url": "http://www.vsubhash.in/",
+    "email": "SubhashBrowser-Site@Yahoo.co.in",
     "state": "active",
     "source": "c:\notes",
     "added": "2026-11-22",
-    "updated": "2026-11-24",
+    "updated": "2026-12-02",
     "organizations": [],
     "tags": [],
     "id": "people/v-subhash",
@@ -2107,22 +2108,22 @@
     "slug": "commonmark-ready-reference",
     "title": "CommonMark Ready Reference",
     "subtitle": "",
-    "url": "",
+    "url": "http://www.vsubhash.in/commonmark.html",
     "people": [
       "v-subhash"
     ],
     "organizations": [
       "commonmark"
     ],
-    "year": "",
+    "year": 2020,
     "isbn": "",
-    "format": "ebook",
+    "format": "paperback, ebook",
     "read": "",
     "rating": "",
     "state": "active",
     "source": "c:\notes",
     "added": "2026-11-22",
-    "updated": "2026-11-24",
+    "updated": "2026-12-02",
     "tags": [
       "book"
     ],

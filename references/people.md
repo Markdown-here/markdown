@@ -87,7 +87,7 @@ People who created, shaped, or teach Markdown. 84 entries. Schema: [README.md](R
 | [Titus Wormer](people/titus-wormer.md) | Person | active |  | <https://wooorm.com/> |
 | [Tom Christie](people/tom-christie.md) | Person | active |  | <https://github.com/tomchristie> |
 | [Ultrabug](people/ultrabug.md) | Person | active |  | <https://www.ultrabug.fr> |
-| [V. Subhash](people/v-subhash.md) | Person | active |  |  |
+| [V. Subhash](people/v-subhash.md) | Person | active |  | <http://www.vsubhash.in/> |
 | [Vishesh Handa](people/vishesh-handa.md) | Person | active |  | <https://vhanda.in/> |
 | [Waylan Limberg](people/waylan-limberg.md) | Person | active |  | <https://github.com/waylan> |
 | [William Dyer](people/william-dyer.md) | Person | active |  | <http://www.dyrobooks.com/> |

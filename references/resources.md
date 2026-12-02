@@ -14,7 +14,7 @@ Books, specs, guides, articles, and videos about Markdown. 46 entries. Schema: [
 | [AsciiDoc](resources/asciidoc.md) | Technology | active | `#format` | <https://asciidoc.org/> |
 | [Awesome Markdown Editors](resources/awesome-markdown-editors.md) | Resource | active | `#guide` `#free` | <https://github.com/mundimark/awesome-markdown-editors> |
 | [CommonMark Markdown Tutorial](resources/commonmark-tutorial.md) | Resource | active | `#tutorial` `#beginner` `#free` | <https://commonmark.org/help/tutorial/> |
-| [CommonMark Ready Reference](resources/commonmark-ready-reference.md) | Book | active | `#book` |  |
+| [CommonMark Ready Reference](resources/commonmark-ready-reference.md) | Book | active | `#book` | <http://www.vsubhash.in/commonmark.html> |
 | [CommonMark Spec](resources/commonmark-spec.md) | Resource | active | `#spec` `#free` `#open-source` | <https://spec.commonmark.org/> |
 | [Convert Markdown to HTML with Power Automate](resources/power-automate-markdown-to-html.md) | Video | draft | `#video` `#microsoft` | <https://www.youtube.com/watch?v=_ZnFOkbAcCo> |
 | [Dive Into Markdown](resources/dive-into-markdown.md) | Post | active | `#article` `#history` | <https://daringfireball.net/2004/03/dive_into_markdown> |
