@@ -3725,6 +3725,7 @@
     "title": "Caliu",
     "aliases": [],
     "url": "https://caliuapp.com/",
+    "email": "hola@caliuapp.com",
     "organizations": [],
     "people": [
       "marc-torrelles"
@@ -3733,7 +3734,7 @@
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-60/",
     "added": "2026-11-29",
-    "updated": "2026-11-29",
+    "updated": "2026-12-02",
     "tags": [
       "tool",
       "notes",

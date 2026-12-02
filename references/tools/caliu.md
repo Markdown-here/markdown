@@ -5,6 +5,7 @@ title: Caliu
 aliases:
   - 
 url: https://caliuapp.com/
+email: hola@caliuapp.com
 organizations:
   - 
 people:
@@ -14,7 +15,7 @@ integrations:
 state: active
 source: https://md-handbook.com/blog/markdown-link-no-60/
 added: 2026-11-29
-updated: 2026-11-29
+updated: 2026-12-02
 tags:
   - tool
   - notes
@@ -28,7 +29,7 @@ tags:
 
 ## Summary
 
-Local-first Markdown notes on Mac, iPhone, iPad, Android, and the web. No account needed. Made by [Marc Torrelles](../people/marc-torrelles.md) in Barcelona.
+Local-first Markdown notes on Mac, iPhone, iPad, Android, and the web. Works offline with no account. Sign up only if you want sync, which is free. Made by [Marc Torrelles](../people/marc-torrelles.md) in Barcelona.
 
 ## Quotes
 
@@ -37,6 +38,9 @@ Local-first Markdown notes on Mac, iPhone, iPad, Android, and the web. No accoun
 ## References
 
 1. <https://caliuapp.com/>
+2. [Google Play](https://play.google.com/store/apps/details?id=com.marctorrelles.caliu)
+3. [App Store](https://apps.apple.com/app/caliu-a-notes-app/id6761850487)
+4. [Web app](https://web.caliuapp.com/app)
 
 ## People
 
