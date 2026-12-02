@@ -10,7 +10,7 @@ github_id: waylan
 state: active
 source: https://www.mkdocs.org/about/release-notes/#maintenance-team
 added: 2026-11-29
-updated: 
+updated: 2026-12-02
 organizations:
   - 
 tags:
@@ -27,6 +27,7 @@ tags:
 
 1. <https://www.mkdocs.org/about/release-notes/#maintenance-team>
 2. <https://github.com/waylan>
+3. <https://github.com/Python-Markdown/markdown/blob/master/pyproject.toml>
 
 ## Products
 
@@ -34,7 +35,7 @@ tags:
 
 ## Positions
 
-- 
+- Maintainer, [Python-Markdown](../tools/python-markdown.md) [3]
 
 ## People
 
