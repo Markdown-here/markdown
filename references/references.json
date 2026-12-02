@@ -189,6 +189,24 @@
   },
   {
     "type": "Organization",
+    "slug": "hyperact",
+    "title": "Hyperact",
+    "aliases": [],
+    "url": "https://usecomposer.md/",
+    "city": "Golden",
+    "province": "Colorado",
+    "country": "USA",
+    "state": "active",
+    "source": "tools/composer-md",
+    "added": "2026-12-02",
+    "updated": "",
+    "people": [],
+    "tags": [],
+    "id": "organizations/hyperact",
+    "path": "references/organizations/hyperact.md"
+  },
+  {
+    "type": "Organization",
     "slug": "information-architects",
     "title": "Information Architects",
     "aliases": [
@@ -4020,13 +4038,15 @@
     "title": "Composer",
     "aliases": [],
     "url": "https://usecomposer.md/",
-    "organizations": [],
+    "organizations": [
+      "hyperact"
+    ],
     "people": [],
     "integrations": [],
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-59/",
     "added": "2026-11-29",
-    "updated": "",
+    "updated": "2026-12-02",
     "tags": [
       "tool",
       "editor",
