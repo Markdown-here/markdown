@@ -1879,10 +1879,13 @@
     "slug": "titus-wormer",
     "url": "https://wooorm.com/",
     "github_id": "wooorm",
+    "bsky_id": "wooorm.com",
+    "mastodon": "https://mastodon.social/@wooorm",
+    "email": "tituswormer@gmail.com",
     "state": "active",
     "source": "tools/micromark",
     "added": "2026-11-29",
-    "updated": "",
+    "updated": "2026-12-02",
     "organizations": [],
     "tags": [],
     "id": "people/titus-wormer",
@@ -6261,6 +6264,32 @@
     ],
     "id": "tools/markdown-outliner",
     "path": "references/tools/markdown-outliner.md"
+  },
+  {
+    "type": "Technology",
+    "slug": "markdown-rs",
+    "title": "markdown-rs",
+    "aliases": [
+      "markdown (crate)"
+    ],
+    "url": "https://github.com/wooorm/markdown-rs",
+    "organizations": [],
+    "people": [
+      "titus-wormer"
+    ],
+    "integrations": [],
+    "state": "active",
+    "source": "people/titus-wormer",
+    "added": "2026-12-02",
+    "updated": "",
+    "tags": [
+      "tool",
+      "library",
+      "rust",
+      "open-source"
+    ],
+    "id": "tools/markdown-rs",
+    "path": "references/tools/markdown-rs.md"
   },
   {
     "type": "Technology",

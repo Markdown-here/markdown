@@ -7,10 +7,13 @@ aliases:
 slug: titus-wormer
 url: https://wooorm.com/
 github_id: wooorm
+bsky_id: wooorm.com
+mastodon: https://mastodon.social/@wooorm
+email: tituswormer@gmail.com
 state: active
 source: tools/micromark
 added: 2026-11-29
-updated:
+updated: 2026-12-02
 organizations:
   - 
 tags:
@@ -30,6 +33,7 @@ tags:
 
 ## Products
 
+- [markdown-rs](../tools/markdown-rs.md) - Technology
 - [micromark](../tools/micromark.md) - Technology
 
 ## Positions
