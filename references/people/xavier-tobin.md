@@ -7,10 +7,11 @@ aliases:
 slug: xavier-tobin
 url: https://www.reveried.com/
 github_id: xaviertobin
+linkedin_id: xavier-tobin
 state: active
 source: https://www.noteapps.ca/
 added: 2026-11-29
-updated:
+updated: 2026-12-02
 organizations:
   - 
 tags:
@@ -21,16 +22,18 @@ tags:
 
 ## Bio
 
-> Developer in Melbourne who makes [Bundled Notes](../tools/bundled-notes.md). [1] [2]
+> Developer in Melbourne who makes [Bundled Notes](../tools/bundled-notes.md) on the side, a notes app for Android, the web, and iOS with Markdown formatting and a Material You design. Xavier released a first app, Redirect File Organiser, at age 16. [1] [2] [3]
 
 ## References
 
 1. <https://github.com/xaviertobin>
 2. <https://bundlednotes.com/>
+3. <https://www.linkedin.com/in/xavier-tobin>
 
 ## Products
 
-- [Bundled Notes](../tools/bundled-notes.md) - notes in colour-coded bundles
+- [Bundled Notes](../tools/bundled-notes.md) - App
+- Redirect File Organiser - App
 
 ## Positions
 
