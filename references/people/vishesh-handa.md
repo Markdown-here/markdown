@@ -5,12 +5,16 @@ last_name: Handa
 aliases:
   -
 slug: vishesh-handa
-url: http://vhanda.in/
+url: https://vhanda.in/
+image: https://vhanda.in/images/profile.jpg
 github_id: vhanda
+x_id: visheshhanda
+linkedin_id: visheshhanda
+email: me@vhanda.in
 state: active
 source: https://www.noteapps.ca/
 added: 2026-11-29
-updated:
+updated: 2026-12-02
 organizations:
   - 
 tags:
@@ -27,10 +31,11 @@ tags:
 
 1. <https://github.com/vhanda>
 2. <https://github.com/GitJournal/GitJournal>
+3. <https://vhanda.in/about/>
 
 ## Products
 
-- [GitJournal](../tools/gitjournal.md) - Markdown notes in Git
+- [GitJournal](../tools/gitjournal.md) - App
 
 ## Positions
 
