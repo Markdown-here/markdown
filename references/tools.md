@@ -92,7 +92,7 @@ Editors, converters, libraries, and services. 329 entries. Schema: [README.md](R
 | [github-markdown-css](tools/github-markdown-css.md) | Technology | active | `#library` `#open-source` | <https://github.com/sindresorhus/github-markdown-css> |
 | [GitJournal](tools/gitjournal.md) | App | active | `#notes` `#android` `#ios` `#open-source` | <https://gitjournal.io/> |
 | [GitWriter](tools/gitwriter.md) | App | active | `#editor` `#ios` `#android` | <https://gitwriter.io/> |
-| [Glyph](tools/glyph.md) | App | active | `#notes` `#macos` `#ios` | <https://glyphformac.com/> |
+| [Glyph](tools/glyph.md) | App | active | `#notes` `#editor` `#macos` `#paid` `#open-source` `#ai` | <https://glyphformac.com/> |
 | [GNU Emacs](tools/gnu-emacs.md) | App | active | `#editor` `#windows` `#macos` `#linux` `#android` `#free` `#open-source` | <https://www.gnu.org/software/emacs/> |
 | [HackMyResume](tools/hackmyresume.md) | App | stale | `#converter` `#cli` `#windows` `#macos` `#linux` `#free` `#open-source` | <https://github.com/hacksalot/HackMyResume> |
 | [hal_md](tools/hal-md.md) | Technology | active | `#library` `#notes` `#open-source` | <https://github.com/thephm/hal_md> |

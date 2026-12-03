@@ -1667,6 +1667,28 @@
   },
   {
     "type": "Person",
+    "first_name": "Karat",
+    "last_name": "Sidhu",
+    "aliases": [
+      "SidhuK"
+    ],
+    "slug": "karat-sidhu",
+    "url": "https://karat.rbind.io/",
+    "github_id": "SidhuK",
+    "x_id": "karat_sidhu",
+    "linkedin_id": "karatsidhu",
+    "state": "active",
+    "source": "tools/glyph",
+    "added": "2026-12-03",
+    "updated": "",
+    "organizations": [],
+    "tags": [],
+    "id": "people/karat-sidhu",
+    "title": "Karat Sidhu",
+    "path": "references/people/karat-sidhu.md"
+  },
+  {
+    "type": "Person",
     "first_name": "Kat",
     "last_name": "Bram",
     "aliases": [],
@@ -5515,20 +5537,29 @@
     "type": "App",
     "slug": "glyph",
     "title": "Glyph",
-    "aliases": [],
+    "aliases": [
+      "Glyph for Mac"
+    ],
     "url": "https://glyphformac.com/",
+    "github_id": "SidhuK/Glyph",
+    "discord": "https://discord.gg/cNqrBfFx7D",
     "organizations": [],
-    "people": [],
+    "people": [
+      "karat-sidhu"
+    ],
     "integrations": [],
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-20/",
     "added": "2026-11-29",
-    "updated": "",
+    "updated": "2026-12-03",
     "tags": [
       "tool",
       "notes",
+      "editor",
       "macos",
-      "ios"
+      "paid",
+      "open-source",
+      "ai"
     ],
     "id": "tools/glyph",
     "path": "references/tools/glyph.md"
