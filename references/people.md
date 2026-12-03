@@ -48,6 +48,7 @@ People who created, shaped, or teach Markdown. 99 entries. Schema: [README.md](R
 | [Fletcher Penney](people/fletcher-penney.md) | Person | active |  | <https://fletcherpenney.net/> |
 | [Gokul](people/gokul.md) | Person | active |  | <https://gokuls.in/> |
 | [Gregor Santner](people/gregor-santner.md) | Person | active |  | <https://gsantner.net/> |
+| [hacksalot](people/hacksalot.md) | Person | active |  | <https://github.com/hacksalot> |
 | [Hans-Martin Ramsl](people/hans-martin-ramsl.md) | Person | active |  |  |
 | [Ian Chen](people/ian-chen.md) | Person | active |  | <https://www.linkedin.com/in/ianchen83/> |
 | [Jason Blevins](people/jason-blevins.md) | Person | active |  | <https://jblevins.org/> |
