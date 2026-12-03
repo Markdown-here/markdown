@@ -56,6 +56,7 @@ People who created, shaped, or teach Markdown. 97 entries. Schema: [README.md](R
 | [John Gruber](people/john-gruber.md) | Person | active |  | <https://daringfireball.net/> |
 | [John MacFarlane](people/john-macfarlane.md) | Person | active |  | <https://johnmacfarlane.net/> |
 | [Jordan Phillips](people/jordan-phillips.md) | Person | active |  |  |
+| [Jorge Pedroso](people/jorge-pedroso.md) | Person | active |  | <https://metaclassy.com/> |
 | [Josh Pigford](people/josh-pigford.md) | Person | active |  | <https://joshpigford.com/> |
 | [Justin Pot](people/justin-pot.md) | Person | active |  | <https://justinpot.com/> |
 | [Kat Bram](people/kat-bram.md) | Person | active |  |  |

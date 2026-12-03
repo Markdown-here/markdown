@@ -28,7 +28,7 @@ Spec bodies, companies, and projects that shape Markdown. 30 entries. Schema: [R
 | [Information Architects](organizations/information-architects.md) | Organization | active |  | <https://ia.net/> |
 | [It's FOSS](organizations/its-foss.md) | Organization | active | `#linux` | <https://itsfoss.com/> |
 | [KDE](organizations/kde.md) | Organization | active | `#open-source` `#linux` | <https://kde.org/> |
-| [Metaclassy](organizations/metaclassy.md) | Organization | active |  | <https://www.bywordapp.com/> |
+| [Metaclassy](organizations/metaclassy.md) | Organization | active |  | <https://metaclassy.com/> |
 | [Microsoft](organizations/microsoft.md) | Organization | active |  | <https://www.microsoft.com/> |
 | [Nextcloud](organizations/nextcloud.md) | Organization | active |  | <https://nextcloud.com/> |
 | [Red Sweater](organizations/red-sweater.md) | Organization | active | `#macos` | <https://redsweater.com/> |

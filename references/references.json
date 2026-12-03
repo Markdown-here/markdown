@@ -356,15 +356,22 @@
     "type": "Organization",
     "slug": "metaclassy",
     "title": "Metaclassy",
-    "aliases": [],
-    "url": "https://www.bywordapp.com/",
+    "aliases": [
+      "Metaclassy, Lda."
+    ],
+    "url": "https://metaclassy.com/",
+    "email": "contact@metaclassy.com",
+    "github_id": "metaclassy",
+    "x_id": "metaclassy",
     "city": "Coimbra",
     "country": "Portugal",
     "state": "active",
     "source": "tools/byword",
     "added": "2026-11-29",
-    "updated": "",
-    "people": [],
+    "updated": "2026-12-03",
+    "people": [
+      "jorge-pedroso"
+    ],
     "tags": [],
     "id": "organizations/metaclassy",
     "path": "references/organizations/metaclassy.md"
@@ -1547,6 +1554,28 @@
     "id": "people/jordan-phillips",
     "title": "Jordan Phillips",
     "path": "references/people/jordan-phillips.md"
+  },
+  {
+    "type": "Person",
+    "first_name": "Jorge",
+    "last_name": "Pedroso",
+    "aliases": [],
+    "slug": "jorge-pedroso",
+    "url": "https://metaclassy.com/",
+    "image": "https://david-sparks.squarespace.com/static/5008676d84aeae82b8acdd8c/500867d2e4b06f363737209e/500867d5e4b06f3637373853/1316145250467/1000w",
+    "x_id": "jpedroso",
+    "country": "Portugal",
+    "state": "active",
+    "source": "tools/byword",
+    "added": "2026-12-03",
+    "updated": "",
+    "organizations": [
+      "metaclassy"
+    ],
+    "tags": [],
+    "id": "people/jorge-pedroso",
+    "title": "Jorge Pedroso",
+    "path": "references/people/jorge-pedroso.md"
   },
   {
     "type": "Person",
@@ -4112,16 +4141,20 @@
     "title": "Byword",
     "aliases": [],
     "url": "https://www.bywordapp.com/",
+    "email": "byword@metaclassy.com",
+    "github_id": "metaclassy",
     "x_id": "bywordapp",
     "organizations": [
       "metaclassy"
     ],
-    "people": [],
+    "people": [
+      "jorge-pedroso"
+    ],
     "integrations": [],
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-21/",
     "added": "2026-11-29",
-    "updated": "2026-11-29",
+    "updated": "2026-12-03",
     "tags": [
       "tool",
       "editor",
