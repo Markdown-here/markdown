@@ -11,6 +11,10 @@ organizations:
   - 
 people:
   - erik-michelson
+  - patrick-luehne
+  - sri-venkateswaran
+  - marco-luyckx
+  - mayuri-phad
 integrations:
   - 
 state: active
@@ -55,6 +59,10 @@ From the HedgeDoc project's own description. [1]
 ## People
 
 - [Erik Michelson](../people/erik-michelson.md) - core developer
+- [Patrick Lühne](../people/patrick-luehne.md) - contributor
+- [Sri Venkateswaran](../people/sri-venkateswaran.md) - contributor
+- [Marco Luyckx](../people/marco-luyckx.md) - contributor
+- [Mayuri Phad](../people/mayuri-phad.md) - contributor
 
 ## Notes
 

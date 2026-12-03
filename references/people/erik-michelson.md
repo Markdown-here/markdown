@@ -47,6 +47,13 @@ His own words. Not on his site or GitHub profile, so the source is not confirmed
 
 - Core developer, [HedgeDoc](../tools/hedgedoc.md)
 
+## People
+
+- [Patrick Lühne](patrick-luehne.md) - HedgeDoc contributor
+- [Sri Venkateswaran](sri-venkateswaran.md) - HedgeDoc contributor
+- [Marco Luyckx](marco-luyckx.md) - HedgeDoc contributor
+- [Mayuri Phad](mayuri-phad.md) - HedgeDoc contributor
+
 ## Notes
 
 -
