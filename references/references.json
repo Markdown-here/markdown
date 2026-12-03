@@ -5725,6 +5725,7 @@
     "title": "Hike",
     "aliases": [],
     "url": "https://hike.davep.dev/",
+    "github_id": "davep/hike",
     "organizations": [],
     "people": [
       "dave-pearson"
@@ -5733,10 +5734,14 @@
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-6/",
     "added": "2026-11-29",
-    "updated": "",
+    "updated": "2026-12-03",
     "tags": [
       "tool",
       "cli",
+      "windows",
+      "macos",
+      "linux",
+      "free",
       "open-source"
     ],
     "id": "tools/hike",

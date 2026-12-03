@@ -102,7 +102,7 @@ Editors, converters, libraries, and services. 328 entries. Schema: [README.md](R
 | [HelixNotes](tools/helixnotes.md) | App | active | `#notes` | <https://helixnotes.com/> |
 | [HermesMarkdown](tools/hermesmarkdown.md) | Service | active | `#editor` `#web` | <https://hermesmarkdown.com/> |
 | [Hexo](tools/hexo.md) | App | active | `#static-site` `#cli` `#open-source` | <https://hexo.io/> |
-| [Hike](tools/hike.md) | App | active | `#cli` `#open-source` | <https://hike.davep.dev/> |
+| [Hike](tools/hike.md) | App | active | `#cli` `#windows` `#macos` `#linux` `#free` `#open-source` | <https://hike.davep.dev/> |
 | [HotDog CMS](tools/hotdog-cms.md) | App | active | `#static-site` | <https://hotdogcms.org/> |
 | [html2text](tools/html2text.md) | Technology | stale | `#converter` `#python` `#open-source` | <https://github.com/aaronsw/html2text> |
 | [Hugo](tools/hugo.md) | App | active | `#static-site` `#cli` `#open-source` | <https://gohugo.io/> |
