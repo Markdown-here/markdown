@@ -1225,11 +1225,16 @@
     "last_name": "Smith",
     "aliases": [],
     "slug": "eddie-smith",
-    "url": "",
+    "url": "http://www.practicallyefficient.com/",
+    "x_id": "eddie_smith",
+    "email": "j.eddie.smith.iv+pe@gmail.com",
+    "city": "Greenville",
+    "province": "South Carolina",
+    "country": "USA",
     "state": "active",
     "source": "c:\notes",
     "added": "2026-11-22",
-    "updated": "2026-11-24",
+    "updated": "2026-12-03",
     "organizations": [],
     "tags": [],
     "id": "people/eddie-smith",
@@ -2579,6 +2584,29 @@
     "id": "people/zef-hemel",
     "title": "Zef Hemel",
     "path": "references/people/zef-hemel.md"
+  },
+  {
+    "type": "Article",
+    "slug": "a-book-called-markdown",
+    "title": "A book called Markdown",
+    "url": "http://www.practicallyefficient.com/2013/03/21/markdown.html",
+    "people": [
+      "eddie-smith"
+    ],
+    "organizations": [],
+    "year": 2013,
+    "state": "active",
+    "source": "c:\notes",
+    "added": "2026-12-03",
+    "updated": "",
+    "tags": [
+      "article",
+      "book",
+      "macos",
+      "ios"
+    ],
+    "id": "resources/a-book-called-markdown",
+    "path": "references/resources/a-book-called-markdown.md"
   },
   {
     "type": "Technology",

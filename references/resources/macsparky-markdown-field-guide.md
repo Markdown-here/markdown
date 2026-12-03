@@ -37,6 +37,7 @@ An interactive e-book about Markdown for Mac and iOS users, with screencasts and
 ## References
 
 1. <https://www.macsparky.com/markdown/>
+2. [A book called Markdown](a-book-called-markdown.md), Eddie Smith, 2013 - Article
 
 ## People
 
