@@ -27,10 +27,12 @@ tags:
 
 1. <https://caret.io/about>
 2. <https://github.com/astoilkov>
+3. <https://nota.md/>
 
 ## Products
 
 - [Caret](../tools/caret.md) - App
+- [Nota](../tools/nota.md) - App
 
 ## Positions
 

@@ -41,7 +41,7 @@ People who created, shaped, or teach Markdown. 101 entries. Schema: [README.md](
 | [Dougal Matthews](people/dougal-matthews.md) | Person | active |  | <http://dougalmatthews.com> |
 | [Dustin Curtis](people/dustin-curtis.md) | Person | active |  | <https://dcurt.is/> |
 | [Eddie Smith](people/eddie-smith.md) | Person | active |  | <http://www.practicallyefficient.com/> |
-| [Emanuil Rusev](people/emanuil-rusev.md) | Person | active |  | <http://erusev.com> |
+| [Emanuil Rusev](people/emanuil-rusev.md) | Person | active |  | <https://erusev.com/> |
 | [Erica Xu](people/erica-xu.md) | Person | active |  | <https://ericaxu.com/> |
 | [Erik Michelson](people/erik-michelson.md) | Person | active |  | <https://erik.michelson.eu/> |
 | [Fabrizio Rinaldi](people/fabrizio-rinaldi.md) | Person | active |  | <https://fabrizio.so/> |

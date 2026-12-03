@@ -5,12 +5,14 @@ last_name: Rusev
 aliases:
   - 
 slug: emanuil-rusev
-url: http://erusev.com
+url: https://erusev.com/
 github_id: erusev
+x_id: erusev
+email: hello@erusev.com
 state: active
 source: https://caret.io/about
 added: 2026-11-29
-updated: 
+updated: 2026-12-03
 organizations:
   - caret-io
 tags:
@@ -21,26 +23,34 @@ tags:
 
 ## Bio
 
-> Co-founder of [Caret.io](../organizations/caret-io.md), which makes the [Caret](../tools/caret.md) Markdown editor. [Parsedown](../tools/parsedown.md), the PHP Markdown parser the team made before Caret, lives in his GitHub account. [1] [3]
+> Mac developer who works on Llama for Mac at Hugging Face and makes productivity apps on the side, including the [Nota](../tools/nota.md) Markdown notes app. He wrote the [Parsedown](../tools/parsedown.md) PHP Markdown parser and co-founded [Caret.io](../organizations/caret-io.md), which makes the [Caret](../tools/caret.md) Markdown editor. [1] [2] [4]
+
+> "I work on Llama for Mac at Hugging Face and develop productivity apps in my spare time." (quoted from [erusev.com](https://erusev.com/)) [2]
 
 ## References
 
 1. <https://caret.io/about>
-2. <http://erusev.com>
+2. <https://erusev.com/>
 3. <https://github.com/erusev/parsedown>
+4. <https://nota.md/>
+5. <https://x.com/erusev>
 
 ## Products
 
 - [Caret](../tools/caret.md) - App
+- [Nota](../tools/nota.md) - App
 - [Parsedown](../tools/parsedown.md) - Technology
+- [Typist](https://erusev.com/typist) - App
+- [iBar](https://erusev.com/ibar) - App
+- [IntelliBar](https://intellibar.app/) - App
 
 ## Positions
 
-- 
+- Works on [Llama for Mac](https://github.com/ggml-org/Llama-macOS) at Hugging Face [2]
 
 ## People
 
-- 
+- [Antonio Stoilkov](antonio-stoilkov.md) - co-founder of Caret.io, co-maker of Nota
 
 ## Organizations
 
@@ -48,4 +58,4 @@ tags:
 
 ## Notes
 
--
+- Email from Bob. It is not shown on erusev.com **(verify)**.

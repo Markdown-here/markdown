@@ -1291,12 +1291,14 @@
     "last_name": "Rusev",
     "aliases": [],
     "slug": "emanuil-rusev",
-    "url": "http://erusev.com",
+    "url": "https://erusev.com/",
     "github_id": "erusev",
+    "x_id": "erusev",
+    "email": "hello@erusev.com",
     "state": "active",
     "source": "https://caret.io/about",
     "added": "2026-11-29",
-    "updated": "",
+    "updated": "2026-12-03",
     "organizations": [
       "caret-io"
     ],
@@ -8532,17 +8534,23 @@
     "title": "Nota",
     "aliases": [],
     "url": "https://nota.md/",
+    "x_id": "nota_md",
     "organizations": [],
-    "people": [],
+    "people": [
+      "emanuil-rusev",
+      "antonio-stoilkov"
+    ],
     "integrations": [],
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-11/",
     "added": "2026-11-29",
-    "updated": "",
+    "updated": "2026-12-03",
     "tags": [
       "tool",
       "notes",
-      "editor"
+      "editor",
+      "macos",
+      "free"
     ],
     "id": "tools/nota",
     "path": "references/tools/nota.md"

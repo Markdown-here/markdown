@@ -39,7 +39,7 @@ Markdown parser for PHP that fits in one file. It supports GitHub Flavored Markd
 
 ## People
 
-- [Emanuil Rusev](../people/emanuil-rusev.md) - maintainer
+- [Emanuil Rusev](../people/emanuil-rusev.md) - author [2]
 
 ## Organizations
 
