@@ -18,6 +18,7 @@ Spec bodies, companies, and projects that shape Markdown. 29 entries. Schema: [R
 | [Bright Light](organizations/bright-light.md) | Organization | active |  | <https://brightlight.rocks/> |
 | [Caret.io](organizations/caret-io.md) | Organization | active |  | <https://caret.io/> |
 | [CommonMark](organizations/commonmark.md) | Organization | active | `#spec` `#open-source` | <https://commonmark.org/> |
+| [E-Group Labs](organizations/egroup-labs.md) | Organization | active |  | <https://github.com/egroup-labs> |
 | [Easy4U](organizations/easy4u.md) | Organization | active |  | <https://play.google.com/store/apps/details?id=co.easy4u.writer> |
 | [GitHub](organizations/github.md) | Organization | active |  | <https://github.com/> |
 | [GitLab](organizations/gitlab.md) | Organization | active |  | <https://about.gitlab.com/> |

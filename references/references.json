@@ -172,6 +172,23 @@
   },
   {
     "type": "Organization",
+    "slug": "egroup-labs",
+    "title": "E-Group Labs",
+    "aliases": [],
+    "url": "https://github.com/egroup-labs",
+    "github_id": "egroup-labs",
+    "country": "Hungary",
+    "state": "active",
+    "source": "tools/kept",
+    "added": "2026-12-03",
+    "updated": "",
+    "people": [],
+    "tags": [],
+    "id": "organizations/egroup-labs",
+    "path": "references/organizations/egroup-labs.md"
+  },
+  {
+    "type": "Organization",
     "slug": "github",
     "title": "GitHub",
     "aliases": [],
@@ -5953,16 +5970,24 @@
     "title": "Kept",
     "aliases": [],
     "url": "https://kept.work/",
-    "organizations": [],
+    "github_id": "egroup-labs/kept",
+    "organizations": [
+      "egroup-labs"
+    ],
     "people": [],
     "integrations": [],
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-37/",
     "added": "2026-11-29",
-    "updated": "",
+    "updated": "2026-12-03",
     "tags": [
       "tool",
-      "ai"
+      "ai",
+      "windows",
+      "macos",
+      "linux",
+      "free",
+      "open-source"
     ],
     "id": "tools/kept",
     "path": "references/tools/kept.md"

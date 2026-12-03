@@ -116,7 +116,7 @@ Editors, converters, libraries, and services. 328 entries. Schema: [README.md](R
 | [Joplin](tools/joplin.md) | App | active | `#notes` `#editor` `#windows` `#macos` `#linux` `#ios` `#android` `#open-source` | <https://joplinapp.org/> |
 | [JotterPad](tools/jotterpad.md) | App | active | `#editor` `#web` `#android` `#freemium` | <https://jotterpad.app/> |
 | [Jottit](tools/jottit.md) | Service | broken | `#web` `#history` | <https://jottit.com/> |
-| [Kept](tools/kept.md) | App | active | `#ai` | <https://kept.work/> |
+| [Kept](tools/kept.md) | App | active | `#ai` `#windows` `#macos` `#linux` `#free` `#open-source` | <https://kept.work/> |
 | [Keyboard Maestro](tools/keyboard-maestro.md) | App | active | `#macos` `#paid` | <https://www.keyboardmaestro.com/> |
 | [Kolada](tools/kolada.md) | App | active | `#notes` `#windows` `#macos` `#linux` `#ios` | <https://kolada.app/> |
 | [Kova](tools/kova.md) | App | active | `#slides` `#windows` `#macos` `#linux` `#free` `#open-source` | <https://kova.md/> |
