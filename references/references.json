@@ -8672,6 +8672,11 @@
     "title": "Notesnook",
     "aliases": [],
     "url": "https://notesnook.com/",
+    "email": "support@streetwriters.co",
+    "github_id": "streetwriters/notesnook",
+    "x_id": "notesnook",
+    "mastodon": "https://fosstodon.org/@notesnook",
+    "discord": "https://discord.com/invite/zQBK97EE22",
     "organizations": [
       "streetwriters"
     ],
@@ -8683,7 +8688,7 @@
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-33/",
     "added": "2026-11-29",
-    "updated": "2026-11-29",
+    "updated": "2026-12-03",
     "tags": [
       "tool",
       "notes",
