@@ -98,7 +98,7 @@ Editors, converters, libraries, and services. 327 entries. Schema: [README.md](R
 | [hal_md](tools/hal-md.md) | Technology | active | `#library` `#notes` `#open-source` | <https://github.com/thephm/hal_md> |
 | [Haptic](tools/haptic.md) | App | active | `#notes` `#open-source` | <https://github.com/chroxify/haptic> |
 | [Header](tools/header.md) | App | active | `#notes` `#macos` | <https://headernotes.com/> |
-| [HedgeDoc](tools/hedgedoc.md) | App | active | `#editor` `#web` `#open-source` | <https://hedgedoc.org/> |
+| [HedgeDoc](tools/hedgedoc.md) | App | active | `#editor` `#slides` `#web` `#open-source` | <https://hedgedoc.org/> |
 | [HelixNotes](tools/helixnotes.md) | App | active | `#notes` | <https://helixnotes.com/> |
 | [HermesMarkdown](tools/hermesmarkdown.md) | Service | active | `#editor` `#web` | <https://hermesmarkdown.com/> |
 | [Hexo](tools/hexo.md) | App | active | `#static-site` `#cli` `#open-source` | <https://hexo.io/> |

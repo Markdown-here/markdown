@@ -5269,18 +5269,23 @@
     "type": "App",
     "slug": "hedgedoc",
     "title": "HedgeDoc",
-    "aliases": [],
+    "aliases": [
+      "CodiMD"
+    ],
     "url": "https://hedgedoc.org/",
+    "github_id": "hedgedoc/hedgedoc",
+    "mastodon": "https://fosstodon.org/@hedgedoc",
     "organizations": [],
     "people": [],
     "integrations": [],
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-30/",
     "added": "2026-11-29",
-    "updated": "",
+    "updated": "2026-12-03",
     "tags": [
       "tool",
       "editor",
+      "slides",
       "web",
       "open-source"
     ],
