@@ -10,7 +10,7 @@ mastodon: https://fosstodon.org/@hedgedoc
 organizations:
   - 
 people:
-  - 
+  - erik-michelson
 integrations:
   - 
 state: active
@@ -51,6 +51,10 @@ From the HedgeDoc project's own description. [1]
 4. [Getting started](https://docs.hedgedoc.org/setup/getting-started/)
 5. [Demo](https://demo.hedgedoc.org/)
 6. [Community forum](https://community.hedgedoc.org/)
+
+## People
+
+- [Erik Michelson](../people/erik-michelson.md) - core developer
 
 ## Notes
 

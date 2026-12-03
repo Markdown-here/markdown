@@ -1146,6 +1146,29 @@
   },
   {
     "type": "Person",
+    "first_name": "Erik",
+    "last_name": "Michelson",
+    "aliases": [],
+    "slug": "erik-michelson",
+    "url": "https://erik.michelson.eu/",
+    "github_id": "ErikMichelson",
+    "linkedin_id": "ErikMichelson",
+    "matrix": "https://matrix.to/#/@erik:michelson.eu",
+    "email": "kontakt@erik.michelson.eu",
+    "city": "Bremen",
+    "country": "Germany",
+    "state": "active",
+    "source": "tools/hedgedoc",
+    "added": "2026-12-03",
+    "updated": "",
+    "organizations": [],
+    "tags": [],
+    "id": "people/erik-michelson",
+    "title": "Erik Michelson",
+    "path": "references/people/erik-michelson.md"
+  },
+  {
+    "type": "Person",
     "first_name": "Fabrizio",
     "last_name": "Rinaldi",
     "aliases": [
@@ -5276,7 +5299,9 @@
     "github_id": "hedgedoc/hedgedoc",
     "mastodon": "https://fosstodon.org/@hedgedoc",
     "organizations": [],
-    "people": [],
+    "people": [
+      "erik-michelson"
+    ],
     "integrations": [],
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-30/",
