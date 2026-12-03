@@ -13,7 +13,7 @@ country: USA
 state: active
 source: tools/marsedit
 added: 2026-11-29
-updated: 2026-11-30
+updated: 2026-12-03
 organizations:
   - red-sweater
 tags:
@@ -32,10 +32,13 @@ tags:
 2. <https://redsweater.com/about/DanielJalkut.html>
 3. <https://bitsplitting.org/>
 4. <https://x.com/danielpunkass>
+5. [Interview With Daniel Jalkut from Red Sweater Software](https://www.macstories.net/stories/red-sweater-daniel-interview/), Federico Viticci, MacStories - Interview
+6. [Episode 5: Brent Simmons](https://bitsplitting.org/podcast/episode-5-brent-simmons/), Bitsplitting, 2013 - Podcast
 
 ## Products
 
 - [MarsEdit](../tools/marsedit.md) - App
+- [Episode 5: Brent Simmons](https://bitsplitting.org/podcast/episode-5-brent-simmons/) - Podcast
 
 ## Positions
 
@@ -44,7 +47,7 @@ tags:
 
 ## People
 
--
+- [Brent Simmons](brent-simmons.md) - original developer of MarsEdit, guest on his podcast
 
 ## Organizations
 
@@ -52,4 +55,4 @@ tags:
 
 ## Notes
 
--
+- Bought [MarsEdit](../tools/marsedit.md) from NewsGator in 2007. He talks about where it came from in his MacStories interview. [5]
