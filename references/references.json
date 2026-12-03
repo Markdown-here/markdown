@@ -431,6 +431,34 @@
   },
   {
     "type": "Organization",
+    "slug": "stairways-software",
+    "title": "Stairways Software",
+    "aliases": [
+      "Stairways",
+      "Stairways Software Pty Ltd"
+    ],
+    "url": "https://www.stairways.com/",
+    "email": "support@stairways.com",
+    "mastodon": "https://mastodon.social/@KeyboardMaestro",
+    "city": "Perth",
+    "province": "Western Australia",
+    "country": "Australia",
+    "year": 1995,
+    "state": "active",
+    "source": "tools/keyboard-maestro",
+    "added": "2026-12-03",
+    "updated": "",
+    "people": [
+      "peter-n-lewis"
+    ],
+    "tags": [
+      "macos"
+    ],
+    "id": "organizations/stairways-software",
+    "path": "references/organizations/stairways-software.md"
+  },
+  {
+    "type": "Organization",
     "slug": "streetwriters",
     "title": "Streetwriters",
     "aliases": [],
@@ -2000,6 +2028,30 @@
     "id": "people/peter-conrad",
     "title": "Peter Conrad",
     "path": "references/people/peter-conrad.md"
+  },
+  {
+    "type": "Person",
+    "first_name": "Peter N.",
+    "last_name": "Lewis",
+    "aliases": [
+      "Peter N Lewis",
+      "Peter Lewis"
+    ],
+    "slug": "peter-n-lewis",
+    "url": "https://www.stairways.com/main/history",
+    "mastodon": "https://mastodon.social/@PeterNLewis",
+    "country": "Australia",
+    "state": "active",
+    "source": "tools/keyboard-maestro",
+    "added": "2026-12-03",
+    "updated": "",
+    "organizations": [
+      "stairways-software"
+    ],
+    "tags": [],
+    "id": "people/peter-n-lewis",
+    "title": "Peter N. Lewis",
+    "path": "references/people/peter-n-lewis.md"
   },
   {
     "type": "Person",
@@ -5921,13 +5973,19 @@
     "title": "Keyboard Maestro",
     "aliases": [],
     "url": "https://www.keyboardmaestro.com/",
-    "organizations": [],
-    "people": [],
+    "email": "support@stairways.com",
+    "mastodon": "https://mastodon.social/@KeyboardMaestro",
+    "organizations": [
+      "stairways-software"
+    ],
+    "people": [
+      "peter-n-lewis"
+    ],
     "integrations": [],
     "state": "active",
     "source": "resources/learning-markdown",
     "added": "2026-11-29",
-    "updated": "",
+    "updated": "2026-12-03",
     "tags": [
       "tool",
       "macos",
