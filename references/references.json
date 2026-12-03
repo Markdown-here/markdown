@@ -1783,7 +1783,7 @@
     "state": "active",
     "source": "personal use",
     "added": "2026-11-29",
-    "updated": "",
+    "updated": "2026-12-03",
     "organizations": [],
     "tags": [],
     "id": "people/mares-popa",
@@ -5678,8 +5678,13 @@
     "type": "Service",
     "slug": "hermesmarkdown",
     "title": "HermesMarkdown",
-    "aliases": [],
+    "aliases": [
+      "Hermes Markdown",
+      "HermesMD"
+    ],
     "url": "https://hermesmarkdown.com/",
+    "github_id": "marespopa/hermesmarkdown",
+    "year": 2023,
     "organizations": [],
     "people": [
       "mares-popa"
@@ -5688,11 +5693,14 @@
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-42/",
     "added": "2026-11-29",
-    "updated": "2026-11-29",
+    "updated": "2026-12-03",
     "tags": [
       "tool",
       "editor",
-      "web"
+      "notes",
+      "web",
+      "free",
+      "ai"
     ],
     "id": "tools/hermesmarkdown",
     "path": "references/tools/hermesmarkdown.md"

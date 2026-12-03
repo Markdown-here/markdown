@@ -100,7 +100,7 @@ Editors, converters, libraries, and services. 329 entries. Schema: [README.md](R
 | [Header](tools/header.md) | App | active | `#notes` `#macos` | <https://headernotes.com/> |
 | [HedgeDoc](tools/hedgedoc.md) | App | active | `#editor` `#slides` `#web` `#open-source` | <https://hedgedoc.org/> |
 | [HelixNotes](tools/helixnotes.md) | App | active | `#notes` | <https://helixnotes.com/> |
-| [HermesMarkdown](tools/hermesmarkdown.md) | Service | active | `#editor` `#web` | <https://hermesmarkdown.com/> |
+| [HermesMarkdown](tools/hermesmarkdown.md) | Service | active | `#editor` `#notes` `#web` `#free` `#ai` | <https://hermesmarkdown.com/> |
 | [Heroku](tools/heroku.md) | Service | active | `#web` `#paid` | <https://www.heroku.com/> |
 | [Hexo](tools/hexo.md) | App | active | `#static-site` `#cli` `#windows` `#macos` `#linux` `#free` `#open-source` | <https://hexo.io/> |
 | [Hike](tools/hike.md) | App | active | `#cli` `#windows` `#macos` `#linux` `#free` `#open-source` | <https://hike.davep.dev/> |

@@ -14,7 +14,7 @@ country: Romania
 state: active
 source: personal use
 added: 2026-11-29
-updated:
+updated: 2026-12-03
 organizations:
   - 
 tags:
@@ -25,12 +25,13 @@ tags:
 
 ## Bio
 
-> Developer in Cluj-Napoca, Romania, who made [HermesMarkdown](../tools/hermesmarkdown.md). [1] [2]
+Senior software engineer in Cluj-Napoca, Romania, focused on UI and UX for websites and web apps. Maker of [HermesMarkdown](../tools/hermesmarkdown.md), a Markdown editor that runs in the browser, first launched on Product Hunt in 2023. [1] [2] [3]
 
 ## References
 
 1. <https://www.marespopa.com/>
 2. <https://github.com/marespopa>
+3. <https://www.producthunt.com/products/hermesmd/launches>
 
 ## Products
 
