@@ -206,6 +206,55 @@
   },
   {
     "type": "Organization",
+    "slug": "gnowledge-lab",
+    "title": "Gnowledge Lab",
+    "aliases": [
+      "gnowledge lab"
+    ],
+    "url": "https://www.gnowledge.org/",
+    "city": "Mumbai",
+    "country": "India",
+    "state": "active",
+    "source": "tools/nodebook",
+    "added": "2026-12-03",
+    "updated": "",
+    "people": [
+      "nagarjuna-g"
+    ],
+    "tags": [],
+    "id": "organizations/gnowledge-lab",
+    "path": "references/organizations/gnowledge-lab.md"
+  },
+  {
+    "type": "Organization",
+    "slug": "hbcse",
+    "title": "Homi Bhabha Centre for Science Education",
+    "aliases": [
+      "HBCSE",
+      "HBCSE, TIFR"
+    ],
+    "url": "https://www.hbcse.tifr.res.in/",
+    "x_id": "HBCSE_TIFR",
+    "telegram": "https://t.me/HBCSE_TIFR",
+    "youtube_id": "HBCSETIFRMumbai",
+    "instagram_id": "hbcse.tifr",
+    "linkedin_id": "hbcse-tifr",
+    "facebook_id": "hbcse.tifr",
+    "city": "Mumbai",
+    "country": "India",
+    "state": "active",
+    "source": "tools/nodebook",
+    "added": "2026-12-03",
+    "updated": "",
+    "people": [
+      "nagarjuna-g"
+    ],
+    "tags": [],
+    "id": "organizations/hbcse",
+    "path": "references/organizations/hbcse.md"
+  },
+  {
+    "type": "Organization",
     "slug": "hyperact",
     "title": "Hyperact",
     "aliases": [],
@@ -1824,6 +1873,35 @@
     "id": "people/michel-fortin",
     "title": "Michel Fortin",
     "path": "references/people/michel-fortin.md"
+  },
+  {
+    "type": "Person",
+    "first_name": "Nagarjuna",
+    "last_name": "G.",
+    "aliases": [
+      "gnowgi"
+    ],
+    "slug": "nagarjuna-g",
+    "url": "https://www.gnowledge.org/team/nagarjuna-g.html",
+    "image": "https://avatars.githubusercontent.com/u/1177117?v=4",
+    "email": "nagarjun@gnowledge.org",
+    "github_id": "gnowgi",
+    "linkedin_id": "nagarjunag",
+    "x_id": "gnowgi",
+    "bsky_id": "gnowgi.bsky.social",
+    "country": "India",
+    "state": "active",
+    "source": "tools/nodebook",
+    "added": "2026-12-03",
+    "updated": "",
+    "organizations": [
+      "gnowledge-lab",
+      "hbcse"
+    ],
+    "tags": [],
+    "id": "people/nagarjuna-g",
+    "title": "Nagarjuna G.",
+    "path": "references/people/nagarjuna-g.md"
   },
   {
     "type": "Person",
@@ -8061,6 +8139,36 @@
     ],
     "id": "tools/node-pandoc",
     "path": "references/tools/node-pandoc.md"
+  },
+  {
+    "type": "App",
+    "slug": "nodebook",
+    "title": "nodeBook",
+    "aliases": [
+      "Nodebook",
+      "hedgedoc-nb"
+    ],
+    "url": "https://nodebook.co.in/",
+    "github_id": "gnowgi/hedgedoc-nb",
+    "organizations": [
+      "gnowledge-lab"
+    ],
+    "people": [
+      "nagarjuna-g"
+    ],
+    "integrations": [],
+    "state": "active",
+    "source": "https://nodebook.co.in/n/tutorial",
+    "added": "2026-12-03",
+    "updated": "",
+    "tags": [
+      "tool",
+      "notes",
+      "web",
+      "open-source"
+    ],
+    "id": "tools/nodebook",
+    "path": "references/tools/nodebook.md"
   },
   {
     "type": "App",
