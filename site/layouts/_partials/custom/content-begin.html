@@ -39,6 +39,8 @@
   {{- with .Params.pixelfed }}{{ $urls = $urls | append . }}{{ end -}}
   {{- with .Params.signal }}{{ $urls = $urls | append . }}{{ end -}}
   {{- with .Params.telegram }}{{ $urls = $urls | append . }}{{ end -}}
+  {{- with .Params.matrix }}{{ $urls = $urls | append . }}{{ end -}}
+  {{- with .Params.fluxer }}{{ $urls = $urls | append . }}{{ end -}}
   {{- with .Params.email }}{{ $urls = $urls | append (printf "mailto:%s" .) }}{{ end -}}
   {{- /* Drop repeats, such as a url that is also the GitHub profile */ -}}
   {{- $seen := slice -}}
@@ -46,7 +48,7 @@
   {{- range $urls }}{{ $k := strings.TrimSuffix "/" (lower .) }}{{ if not (in $seen $k) }}{{ $seen = $seen | append $k }}{{ $uniq = $uniq | append . }}{{ end }}{{ end -}}
   {{- $urls = $uniq -}}
   {{- $links := slice -}}
-  {{- range $urls }}{{ $links = $links | append (printf `<a href="%s" target="_blank" rel="noopener">%s%s</a>` . (partial "social-icon.html" (dict "url" . "any" true "kind" (cond (eq . ($.Params.mastodon | default "")) "mastodon" (cond (eq . ($.Params.pixelfed | default "")) "pixelfed" "")))) (partial "short-url.html" .)) }}{{ end -}}
+  {{- range $urls }}{{ $links = $links | append (printf `<a href="%s" target="_blank" rel="noopener">%s%s</a>` . (partial "social-icon.html" (dict "url" . "any" true "kind" (cond (eq . ($.Params.mastodon | default "")) "mastodon" (cond (eq . ($.Params.pixelfed | default "")) "pixelfed" (cond (eq . ($.Params.fluxer | default "")) "fluxer" ""))))) (partial "short-url.html" .)) }}{{ end -}}
 
   {{- /* Facts. People and organizations are in the page's own ## People and
        ## Organizations sections, with their roles */ -}}

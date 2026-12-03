@@ -62,6 +62,23 @@
   },
   {
     "type": "Organization",
+    "slug": "arkhost",
+    "title": "ArkHost",
+    "aliases": [],
+    "url": "https://arkhost.com/",
+    "state": "active",
+    "source": "tools/helixnotes",
+    "added": "2026-12-03",
+    "updated": "",
+    "people": [
+      "yuri-karamian"
+    ],
+    "tags": [],
+    "id": "organizations/arkhost",
+    "path": "references/organizations/arkhost.md"
+  },
+  {
+    "type": "Organization",
     "slug": "bare-bones-software",
     "title": "Bare Bones Software",
     "aliases": [],
@@ -794,6 +811,30 @@
     "id": "people/bill-harding",
     "title": "Bill Harding",
     "path": "references/people/bill-harding.md"
+  },
+  {
+    "type": "Person",
+    "first_name": "Blake",
+    "last_name": "Boone",
+    "aliases": [
+      "RockyRoad226"
+    ],
+    "slug": "blake-boone",
+    "url": "https://blakeboone.me/",
+    "x_id": "RockyRoad226",
+    "gitlab": "https://gitlab.com/RockyRoad226",
+    "email": "hello@blakeboone.me",
+    "province": "Iowa",
+    "country": "USA",
+    "state": "active",
+    "source": "https://helixnotes.com/contributors",
+    "added": "2026-12-03",
+    "updated": "",
+    "organizations": [],
+    "tags": [],
+    "id": "people/blake-boone",
+    "title": "Blake Boone",
+    "path": "references/people/blake-boone.md"
   },
   {
     "type": "Person",
@@ -1834,6 +1875,27 @@
   },
   {
     "type": "Person",
+    "first_name": "Shawn",
+    "last_name": "Olson",
+    "aliases": [
+      "locodarwin"
+    ],
+    "slug": "shawn-olson",
+    "url": "",
+    "linkedin_id": "shawn-olson-cissp-lead-cca-74b14b8",
+    "gitlab": "https://gitlab.com/locodarwin",
+    "state": "active",
+    "source": "https://helixnotes.com/contributors",
+    "added": "2026-12-03",
+    "updated": "",
+    "organizations": [],
+    "tags": [],
+    "id": "people/shawn-olson",
+    "title": "Shawn Olson",
+    "path": "references/people/shawn-olson.md"
+  },
+  {
+    "type": "Person",
     "first_name": "Shida",
     "last_name": "Li",
     "aliases": [],
@@ -2160,6 +2222,31 @@
     "id": "people/xavier-tobin",
     "title": "Xavier Tobin",
     "path": "references/people/xavier-tobin.md"
+  },
+  {
+    "type": "Person",
+    "first_name": "Yuri",
+    "last_name": "Karamian",
+    "aliases": [
+      "LastTyper88"
+    ],
+    "slug": "yuri-karamian",
+    "url": "https://karamian.am/",
+    "linkedin_id": "yuri-karamian",
+    "x_id": "LastTyper88",
+    "city": "Yerevan",
+    "country": "Armenia",
+    "state": "active",
+    "source": "https://helixnotes.com/contributors",
+    "added": "2026-12-03",
+    "updated": "",
+    "organizations": [
+      "arkhost"
+    ],
+    "tags": [],
+    "id": "people/yuri-karamian",
+    "title": "Yuri Karamian",
+    "path": "references/people/yuri-karamian.md"
   },
   {
     "type": "Person",
@@ -5206,13 +5293,23 @@
     "title": "HelixNotes",
     "aliases": [],
     "url": "https://helixnotes.com/",
-    "organizations": [],
-    "people": [],
+    "gitlab": "https://gitlab.com/ArkHost/HelixNotes",
+    "mastodon": "https://mastodon.social/@HelixNotes",
+    "matrix": "https://matrix.to/#/#helixnotes:matrix.arkhost.com",
+    "fluxer": "https://community.arkhost.com/invite/NN9XgLET",
+    "organizations": [
+      "arkhost"
+    ],
+    "people": [
+      "yuri-karamian",
+      "shawn-olson",
+      "blake-boone"
+    ],
     "integrations": [],
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-4/",
     "added": "2026-11-29",
-    "updated": "",
+    "updated": "2026-12-03",
     "tags": [
       "tool",
       "notes"

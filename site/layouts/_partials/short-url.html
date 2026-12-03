@@ -24,6 +24,12 @@
   {{- $short = index $segs 0 -}}
 {{- else if eq $host "signal.me" -}}
   {{- $short = "Signal" -}}
+{{- else if and (eq $host "matrix.to") $u.Fragment -}}
+  {{- /* A Matrix room or user: #room:server or @user:server */ -}}
+  {{- $short = strings.TrimPrefix "/" $u.Fragment -}}
+{{- else if and $segs (eq (index $segs 0) "invite") -}}
+  {{- /* An invite link to a chat community: just the host */ -}}
+  {{- $short = $host -}}
 {{- else if and (eq (len $segs) 1) (hasPrefix (index $segs 0) "@") -}}
   {{- /* Mastodon and similar: @user@host */ -}}
   {{- $short = printf "%s@%s" (index $segs 0) $host -}}
