@@ -96,7 +96,7 @@ Editors, converters, libraries, and services. 329 entries. Schema: [README.md](R
 | [GNU Emacs](tools/gnu-emacs.md) | App | active | `#editor` `#windows` `#macos` `#linux` `#android` `#free` `#open-source` | <https://www.gnu.org/software/emacs/> |
 | [HackMyResume](tools/hackmyresume.md) | App | stale | `#converter` `#cli` `#open-source` | <https://github.com/hacksalot/HackMyResume> |
 | [hal_md](tools/hal-md.md) | Technology | active | `#library` `#notes` `#open-source` | <https://github.com/thephm/hal_md> |
-| [Haptic](tools/haptic.md) | App | active | `#notes` `#open-source` | <https://github.com/chroxify/haptic> |
+| [Haptic](tools/haptic.md) | App | active | `#notes` `#editor` `#macos` `#web` `#open-source` | <https://www.haptic.md/> |
 | [Header](tools/header.md) | App | active | `#notes` `#macos` | <https://headernotes.com/> |
 | [HedgeDoc](tools/hedgedoc.md) | App | active | `#editor` `#slides` `#web` `#open-source` | <https://hedgedoc.org/> |
 | [HelixNotes](tools/helixnotes.md) | App | active | `#notes` | <https://helixnotes.com/> |
