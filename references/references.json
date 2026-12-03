@@ -393,6 +393,24 @@
   },
   {
     "type": "Organization",
+    "slug": "morrowfield-labs",
+    "title": "Morrowfield Labs",
+    "aliases": [
+      "Morrowfield Labs, Inc."
+    ],
+    "url": "https://morrowfieldlabs.com/",
+    "email": "support@morrowfieldlabs.com",
+    "state": "active",
+    "source": "tools/header",
+    "added": "2026-12-03",
+    "updated": "",
+    "people": [],
+    "tags": [],
+    "id": "organizations/morrowfield-labs",
+    "path": "references/organizations/morrowfield-labs.md"
+  },
+  {
+    "type": "Organization",
     "slug": "nextcloud",
     "title": "Nextcloud",
     "aliases": [],
@@ -5681,19 +5699,27 @@
     "type": "App",
     "slug": "header",
     "title": "Header",
-    "aliases": [],
+    "aliases": [
+      "HeaderNotes",
+      "Header Notes"
+    ],
     "url": "https://headernotes.com/",
-    "organizations": [],
+    "email": "support@morrowfieldlabs.com",
+    "organizations": [
+      "morrowfield-labs"
+    ],
     "people": [],
     "integrations": [],
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-56/",
     "added": "2026-11-29",
-    "updated": "",
+    "updated": "2026-12-03",
     "tags": [
       "tool",
+      "editor",
       "notes",
-      "macos"
+      "macos",
+      "free"
     ],
     "id": "tools/header",
     "path": "references/tools/header.md"

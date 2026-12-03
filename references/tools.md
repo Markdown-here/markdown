@@ -97,7 +97,7 @@ Editors, converters, libraries, and services. 329 entries. Schema: [README.md](R
 | [HackMyResume](tools/hackmyresume.md) | App | stale | `#converter` `#cli` `#windows` `#macos` `#linux` `#free` `#open-source` | <https://github.com/hacksalot/HackMyResume> |
 | [hal_md](tools/hal-md.md) | Technology | active | `#library` `#notes` `#open-source` | <https://github.com/thephm/hal_md> |
 | [Haptic](tools/haptic.md) | App | active | `#notes` `#editor` `#macos` `#web` `#open-source` | <https://www.haptic.md/> |
-| [Header](tools/header.md) | App | active | `#notes` `#macos` | <https://headernotes.com/> |
+| [Header](tools/header.md) | App | active | `#editor` `#notes` `#macos` `#free` | <https://headernotes.com/> |
 | [HedgeDoc](tools/hedgedoc.md) | App | active | `#editor` `#slides` `#web` `#open-source` | <https://hedgedoc.org/> |
 | [HelixNotes](tools/helixnotes.md) | App | active | `#notes` | <https://helixnotes.com/> |
 | [HermesMarkdown](tools/hermesmarkdown.md) | Service | active | `#editor` `#notes` `#web` `#free` `#ai` | <https://hermesmarkdown.com/> |
