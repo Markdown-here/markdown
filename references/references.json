@@ -5698,22 +5698,54 @@
     "path": "references/tools/hermesmarkdown.md"
   },
   {
+    "type": "Service",
+    "slug": "heroku",
+    "title": "Heroku",
+    "aliases": [],
+    "url": "https://www.heroku.com/",
+    "organizations": [],
+    "people": [],
+    "integrations": [],
+    "state": "active",
+    "source": "tools/hexo",
+    "added": "2026-12-03",
+    "updated": "",
+    "tags": [
+      "tool",
+      "web",
+      "paid"
+    ],
+    "id": "tools/heroku",
+    "path": "references/tools/heroku.md"
+  },
+  {
     "type": "App",
     "slug": "hexo",
     "title": "Hexo",
     "aliases": [],
     "url": "https://hexo.io/",
+    "github_id": "hexojs/hexo",
+    "x_id": "hexojs",
+    "discord": "https://discord.gg/teM2Anj",
+    "telegram": "https://t.me/hexojs",
     "organizations": [],
     "people": [],
-    "integrations": [],
+    "integrations": [
+      "github-pages",
+      "heroku"
+    ],
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-71/",
     "added": "2026-11-29",
-    "updated": "",
+    "updated": "2026-12-03",
     "tags": [
       "tool",
       "static-site",
       "cli",
+      "windows",
+      "macos",
+      "linux",
+      "free",
       "open-source"
     ],
     "id": "tools/hexo",
