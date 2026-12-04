@@ -3998,18 +3998,29 @@
   {
     "type": "App",
     "slug": "anql",
-    "title": "Anql",
-    "aliases": [],
+    "title": "ANQL",
+    "aliases": [
+      "Anql"
+    ],
     "url": "https://github.com/anqlproject/anql",
+    "github_id": "anqlproject/anql",
+    "x_id": "anqlproject",
+    "discord": "https://discord.gg/z5Jgg9m83",
     "organizations": [],
     "people": [],
     "integrations": [],
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-54/",
     "added": "2026-11-29",
-    "updated": "",
+    "updated": "2026-12-04",
     "tags": [
       "tool",
+      "editor",
+      "notes",
+      "macos",
+      "windows",
+      "linux",
+      "free",
       "open-source"
     ],
     "id": "tools/anql",
