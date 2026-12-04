@@ -12,7 +12,7 @@ country: India
 state: active
 source: tools/aster
 added: 2026-11-29
-updated: 
+updated: 2026-12-04
 organizations:
   - 
 tags:
@@ -27,11 +27,14 @@ tags:
 
 Rust developer in India who made [Aster](../tools/aster.md), a Markdown editor built with GPUI. [1] [2]
 
+He's a committer on Apache DataFusion, the Rust SQL query engine, and has also contributed to Turso Database, Meilisearch, Rust, Cot, and Nushell. [1] [4]
+
 ## References
 
 1. <https://github.com/kumarUjjawal>
 2. <https://github.com/kumarUjjawal/aster>
 3. <https://www.linkedin.com/in/kumar-ujjawal-286978b1/>
+4. [Apache DataFusion governance](https://datafusion.apache.org/contributor-guide/governance.html)
 
 ## Products
 
@@ -39,7 +42,8 @@ Rust developer in India who made [Aster](../tools/aster.md), a Markdown editor b
 
 ## Positions
 
-- 
+- Software Engineer, [Supermetal](https://supermetal.io) [1]
+- Committer, [Apache DataFusion](https://datafusion.apache.org) [4]
 
 ## People
 
@@ -47,4 +51,4 @@ Rust developer in India who made [Aster](../tools/aster.md), a Markdown editor b
 
 ## Notes
 
--
+- Email left out: he doesn't publish one on his GitHub profile.

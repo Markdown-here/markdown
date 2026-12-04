@@ -1828,7 +1828,7 @@
     "state": "active",
     "source": "tools/aster",
     "added": "2026-11-29",
-    "updated": "",
+    "updated": "2026-12-04",
     "organizations": [],
     "tags": [],
     "id": "people/kumar-ujjawal",
@@ -4170,6 +4170,7 @@
     "title": "Aster",
     "aliases": [],
     "url": "https://github.com/kumarUjjawal/aster",
+    "github_id": "kumarUjjawal/aster",
     "organizations": [],
     "people": [
       "kumar-ujjawal"
@@ -4178,10 +4179,12 @@
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-23/",
     "added": "2026-11-29",
-    "updated": "2026-11-29",
+    "updated": "2026-12-04",
     "tags": [
       "tool",
       "editor",
+      "macos",
+      "free",
       "open-source"
     ],
     "id": "tools/aster",

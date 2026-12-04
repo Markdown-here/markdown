@@ -22,7 +22,7 @@ Editors, converters, libraries, and services. 329 entries. Schema: [README.md](R
 | [AnySlate](tools/anyslate.md) | Service | active | `#notes` `#editor` `#ai` `#web` `#macos` `#windows` `#linux` `#freemium` | <https://AnySlate.io/> |
 | [Apex](tools/apex.md) | App | active | `#converter` `#cli` `#macos` `#linux` `#free` `#open-source` | <https://apexmarkdown.org/> |
 | [Apostrophe](tools/apostrophe.md) | App | active | `#editor` `#linux` `#open-source` | <https://apps.gnome.org/Apostrophe/> |
-| [Aster](tools/aster.md) | App | active | `#editor` `#open-source` | <https://github.com/kumarUjjawal/aster> |
+| [Aster](tools/aster.md) | App | active | `#editor` `#macos` `#free` `#open-source` | <https://github.com/kumarUjjawal/aster> |
 | [Atom](tools/atom.md) | App | stale | `#eol` `#editor` `#windows` `#macos` `#linux` `#open-source` | <https://github.com/atom/atom> |
 | [Autype](tools/autype.md) | Service | active | `#web` | <https://autype.com/> |
 | [Babelmark 2](tools/babelmark-2.md) | App | stale | `#eol` `#web` | <https://johnmacfarlane.net/babelmark2/> |
