@@ -14,7 +14,7 @@ integrations:
 state: active
 source: https://md-handbook.com/blog/markdown-link-no-38/
 added: 2026-11-29
-updated: 2026-11-29
+updated: 2026-12-04
 tags:
   - tool
   - editor
@@ -29,7 +29,7 @@ tags:
 
 ## Summary
 
-Free, open source, offline Markdown editor with tabs, math, Mermaid diagrams, and Marp slides. Made by [Saita Shinya](../people/saita-shinya.md) with Tauri, under the MIT license.
+Free, open source Markdown editor for Windows, macOS, and Linux. It opens plain `.md` files directly with no vault, works offline with no account, and shows a live preview with KaTeX math, Mermaid and PlantUML diagrams, and Marp slides. It also lets you define `{{variables}}` once and reuse them across documents. Made by [Saita Shinya](../people/saita-shinya.md) with Tauri, under the MIT license.
 
 ## Quotes
 
@@ -46,4 +46,6 @@ Free, open source, offline Markdown editor with tabs, math, Mermaid diagrams, an
 
 ## Notes
 
--
+- The GitHub organization lists no public members. Most commits come from Saita Shinya's account (`shinya`), and the license names "Bokuchi Contributors".
+- Installers: `.exe` for Windows, a universal `.dmg` for macOS, and `.AppImage`, `.deb`, or `.rpm` for Linux. It updates itself.
+- Interface in 14 languages. Version 1.2.1 as of 2026-12-04.
