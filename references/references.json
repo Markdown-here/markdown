@@ -1147,12 +1147,13 @@
     "x_id": "veeso_dev",
     "linkedin_id": "christian-visintin",
     "mastodon": "https://hachyderm.io/@veeso_dev",
+    "email": "info@veeso.dev",
     "city": "Udine",
     "country": "Italy",
     "state": "active",
     "source": "tools/blogatto",
     "added": "2026-11-29",
-    "updated": "",
+    "updated": "2026-12-04",
     "organizations": [],
     "tags": [],
     "id": "people/christian-visintin",
@@ -4364,7 +4365,8 @@
     "slug": "blogatto",
     "title": "Blogatto",
     "aliases": [],
-    "url": "https://github.com/veeso/blogatto",
+    "url": "https://blogat.to/",
+    "github_id": "veeso/blogatto",
     "organizations": [],
     "people": [
       "christian-visintin"
@@ -4373,11 +4375,12 @@
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-7/",
     "added": "2026-11-29",
-    "updated": "2026-11-29",
+    "updated": "2026-12-04",
     "tags": [
       "tool",
       "static-site",
       "library",
+      "free",
       "open-source"
     ],
     "id": "tools/blogatto",

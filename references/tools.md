@@ -30,7 +30,7 @@ Editors, converters, libraries, and services. 329 entries. Schema: [README.md](R
 | [BBEdit](tools/bbedit.md) | App | active | `#editor` `#macos` `#freemium` | <https://www.barebones.com/products/bbedit/> |
 | [Bear](tools/bear.md) | App | active | `#notes` `#macos` `#ios` `#web` `#freemium` | <https://bear.app/> |
 | [Binderus](tools/binderus.md) | App | active | `#notes` `#windows` `#macos` `#linux` `#open-source` | <https://www.binderus.com/> |
-| [Blogatto](tools/blogatto.md) | Technology | active | `#static-site` `#library` `#open-source` | <https://github.com/veeso/blogatto> |
+| [Blogatto](tools/blogatto.md) | Technology | active | `#static-site` `#library` `#free` `#open-source` | <https://blogat.to/> |
 | [BlogMore](tools/blogmore.md) | App | active | `#static-site` `#cli` `#open-source` | <https://blogmore.davep.dev/> |
 | [Blogr](tools/blogr.md) | App | active | `#static-site` `#cli` `#open-source` | <https://github.com/bahdotsh/blogr> |
 | [Bokuchi](tools/bokuchi.md) | App | active | `#editor` `#windows` `#macos` `#linux` `#free` `#open-source` | <https://bokuchi.com/> |
