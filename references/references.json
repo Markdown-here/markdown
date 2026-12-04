@@ -715,6 +715,30 @@
   {
     "type": "Person",
     "first_name": "Adam",
+    "last_name": "Pavlisin",
+    "aliases": [
+      "hackal_"
+    ],
+    "slug": "adam-pavlisin",
+    "url": "https://modeinspect.com/",
+    "image": "https://pbs.twimg.com/profile_images/1669824762669932546/oGuF_Ir3_400x400.jpg",
+    "linkedin_id": "adampavlisin",
+    "x_id": "hackal_",
+    "state": "active",
+    "source": "tools/acreom",
+    "added": "2026-12-04",
+    "updated": "",
+    "organizations": [],
+    "tags": [
+      "alumni"
+    ],
+    "id": "people/adam-pavlisin",
+    "title": "Adam Pavlisin",
+    "path": "references/people/adam-pavlisin.md"
+  },
+  {
+    "type": "Person",
+    "first_name": "Adam",
     "last_name": "Pritchard",
     "aliases": [],
     "slug": "adam-pritchard",
@@ -1222,6 +1246,27 @@
     "id": "people/david-sparks",
     "title": "David Sparks",
     "path": "references/people/david-sparks.md"
+  },
+  {
+    "type": "Person",
+    "first_name": "Denis",
+    "last_name": "Laca",
+    "aliases": [],
+    "slug": "denis-laca",
+    "url": "",
+    "image": "",
+    "linkedin_id": "denis-laca-442a4815b",
+    "city": "Prague",
+    "country": "Czechia",
+    "state": "active",
+    "source": "tools/acreom",
+    "added": "2026-12-04",
+    "updated": "",
+    "organizations": [],
+    "tags": [],
+    "id": "people/denis-laca",
+    "title": "Denis Laca",
+    "path": "references/people/denis-laca.md"
   },
   {
     "type": "Person",
@@ -2180,6 +2225,32 @@
   {
     "type": "Person",
     "first_name": "Peter",
+    "last_name": "Bokor",
+    "aliases": [
+      "devslovecoffee"
+    ],
+    "slug": "peter-bokor",
+    "url": "https://www.devslovecoffee.com/",
+    "image": "https://avatars.githubusercontent.com/u/22456373?v=4",
+    "email": "hi@devslovecoffee.com",
+    "github_id": "devslovecoffee",
+    "linkedin_id": "peter-bokor-92a969213",
+    "x_id": "devslovecoffee",
+    "city": "Prague",
+    "country": "Czechia",
+    "state": "active",
+    "source": "tools/acreom",
+    "added": "2026-12-04",
+    "updated": "",
+    "organizations": [],
+    "tags": [],
+    "id": "people/peter-bokor",
+    "title": "Peter Bokor",
+    "path": "references/people/peter-bokor.md"
+  },
+  {
+    "type": "Person",
+    "first_name": "Peter",
     "last_name": "Conrad",
     "aliases": [],
     "slug": "peter-conrad",
@@ -2356,6 +2427,32 @@
     "id": "people/sindre-sorhus",
     "title": "Sindre Sorhus",
     "path": "references/people/sindre-sorhus.md"
+  },
+  {
+    "type": "Person",
+    "first_name": "Slavo",
+    "last_name": "Glinsky",
+    "aliases": [
+      "Slavomir Glinsky",
+      "slavomier"
+    ],
+    "slug": "slavo-glinsky",
+    "url": "https://www.slavoglinsky.com/",
+    "image": "https://pbs.twimg.com/profile_images/1589923737423564801/8xc9MIUj_400x400.jpg",
+    "email": "hello@slavoglinsky.com",
+    "linkedin_id": "slavomier",
+    "x_id": "slavomier",
+    "state": "active",
+    "source": "tools/acreom",
+    "added": "2026-12-04",
+    "updated": "",
+    "organizations": [],
+    "tags": [
+      "alumni"
+    ],
+    "id": "people/slavo-glinsky",
+    "title": "Slavo Glinsky",
+    "path": "references/people/slavo-glinsky.md"
   },
   {
     "type": "Person",
@@ -3747,12 +3844,17 @@
     "x_id": "acreom",
     "discord": "https://discord.gg/RS9ThmHhQp",
     "organizations": [],
-    "people": [],
+    "people": [
+      "adam-pavlisin",
+      "slavo-glinsky",
+      "denis-laca",
+      "peter-bokor"
+    ],
     "integrations": [],
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-19/",
     "added": "2026-11-29",
-    "updated": "2026-11-29",
+    "updated": "2026-12-04",
     "tags": [
       "tool",
       "notes"
