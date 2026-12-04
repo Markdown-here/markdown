@@ -189,6 +189,25 @@
   },
   {
     "type": "Organization",
+    "slug": "floof-logic",
+    "title": "Floof Logic",
+    "aliases": [
+      "Floof Logic LLC"
+    ],
+    "url": "https://flooflogic.com/",
+    "github_id": "FloofLogic",
+    "x_id": "FloofLogic",
+    "state": "active",
+    "source": "tools/mardo",
+    "added": "2026-12-04",
+    "updated": "",
+    "people": [],
+    "tags": [],
+    "id": "organizations/floof-logic",
+    "path": "references/organizations/floof-logic.md"
+  },
+  {
+    "type": "Organization",
     "slug": "github",
     "title": "GitHub",
     "aliases": [],
@@ -304,7 +323,7 @@
     "state": "active",
     "source": "https://www.noteapps.ca/",
     "added": "2026-11-29",
-    "updated": "2026-11-30",
+    "updated": "2026-12-04",
     "people": [],
     "tags": [],
     "id": "organizations/information-architects",
@@ -1094,6 +1113,32 @@
   },
   {
     "type": "Person",
+    "first_name": "Bruno",
+    "last_name": "Monteiro",
+    "aliases": [
+      "workingbruno"
+    ],
+    "slug": "bruno-monteiro",
+    "title": "UX designer",
+    "url": "https://workingbruno.com/",
+    "email": "workingbruno@proton.me",
+    "github_id": "BrunoMiguelMonteiro",
+    "linkedin_id": "bruno",
+    "x_id": "BrunoMonteiro",
+    "mastodon": "https://masto.pt/@BrunoMonteiro",
+    "city": "Lisbon",
+    "country": "Portugal",
+    "state": "active",
+    "source": "tools/khi",
+    "added": "2026-12-04",
+    "updated": "",
+    "organizations": [],
+    "tags": [],
+    "id": "people/bruno-monteiro",
+    "path": "references/people/bruno-monteiro.md"
+  },
+  {
+    "type": "Person",
     "first_name": "Carsten",
     "last_name": "Dominik",
     "aliases": [],
@@ -1536,6 +1581,26 @@
     "id": "people/hans-martin-ramsl",
     "title": "Hans-Martin Ramsl",
     "path": "references/people/hans-martin-ramsl.md"
+  },
+  {
+    "type": "Person",
+    "first_name": "Henry",
+    "last_name": "van den Broek",
+    "aliases": [
+      "hbroek"
+    ],
+    "slug": "henry-van-den-broek",
+    "title": "Software engineer",
+    "url": "https://www.henryvandenbroek.com/",
+    "github_id": "hbroek",
+    "state": "active",
+    "source": "tools/wako",
+    "added": "2026-12-04",
+    "updated": "",
+    "organizations": [],
+    "tags": [],
+    "id": "people/henry-van-den-broek",
+    "path": "references/people/henry-van-den-broek.md"
   },
   {
     "type": "Person",
@@ -2269,6 +2334,27 @@
     "id": "people/patrizio-bekerle",
     "title": "Patrizio Bekerle",
     "path": "references/people/patrizio-bekerle.md"
+  },
+  {
+    "type": "Person",
+    "first_name": "Pedro",
+    "last_name": "Thomaz",
+    "aliases": [],
+    "slug": "pedro-thomaz",
+    "title": "Founder & CTO, amplified creations",
+    "url": "https://pedrothomaz.pt/",
+    "email": "ola@pedrothomaz.pt",
+    "linkedin_id": "pedrothomaz",
+    "city": "Leiria",
+    "country": "Portugal",
+    "state": "active",
+    "source": "tools/coffee",
+    "added": "2026-12-04",
+    "updated": "",
+    "organizations": [],
+    "tags": [],
+    "id": "people/pedro-thomaz",
+    "path": "references/people/pedro-thomaz.md"
   },
   {
     "type": "Person",
@@ -4746,6 +4832,36 @@
   },
   {
     "type": "App",
+    "slug": "coffee",
+    "title": "Coffee",
+    "aliases": [
+      "Coffee for Mac"
+    ],
+    "url": "https://coffeetext.app/",
+    "organizations": [],
+    "people": [
+      "pedro-thomaz"
+    ],
+    "integrations": [],
+    "state": "active",
+    "source": "https://md-handbook.com/blog/markdown-link-no-74/",
+    "added": "2026-12-04",
+    "updated": "",
+    "tags": [
+      "tool",
+      "editor",
+      "notes",
+      "macos",
+      "ios",
+      "web",
+      "paid",
+      "ai"
+    ],
+    "id": "tools/coffee",
+    "path": "references/tools/coffee.md"
+  },
+  {
+    "type": "App",
     "slug": "cogito",
     "title": "Cogito",
     "aliases": [],
@@ -6534,6 +6650,34 @@
   },
   {
     "type": "App",
+    "slug": "khi",
+    "title": "Khi",
+    "aliases": [
+      "Kobo Highlights Exporter"
+    ],
+    "url": "https://khi.workingbruno.com/",
+    "github_id": "BrunoMiguelMonteiro/khi",
+    "organizations": [],
+    "people": [
+      "bruno-monteiro"
+    ],
+    "integrations": [],
+    "state": "active",
+    "source": "https://md-handbook.com/blog/markdown-link-no-74/",
+    "added": "2026-12-04",
+    "updated": "",
+    "tags": [
+      "tool",
+      "converter",
+      "macos",
+      "free",
+      "open-source"
+    ],
+    "id": "tools/khi",
+    "path": "references/tools/khi.md"
+  },
+  {
+    "type": "App",
     "slug": "kolada",
     "title": "Kolada",
     "aliases": [],
@@ -6955,6 +7099,35 @@
     ],
     "id": "tools/marco",
     "path": "references/tools/marco.md"
+  },
+  {
+    "type": "App",
+    "slug": "mardo",
+    "title": "Mardo",
+    "aliases": [
+      "Mardo Pro"
+    ],
+    "url": "https://mardo.app/",
+    "github_id": "FloofLogic/mardo",
+    "organizations": [
+      "floof-logic"
+    ],
+    "people": [],
+    "integrations": [],
+    "state": "active",
+    "source": "https://md-handbook.com/blog/markdown-link-no-74/",
+    "added": "2026-12-04",
+    "updated": "",
+    "tags": [
+      "tool",
+      "renderer",
+      "editor",
+      "macos",
+      "freemium",
+      "ai"
+    ],
+    "id": "tools/mardo",
+    "path": "references/tools/mardo.md"
   },
   {
     "type": "App",
@@ -10181,6 +10354,36 @@
   },
   {
     "type": "App",
+    "slug": "rocin",
+    "title": "Rocin",
+    "aliases": [
+      "Scribe"
+    ],
+    "url": "https://ganymede-lab.github.io/rocin/",
+    "github_id": "Ganymede-Lab/rocin",
+    "mastodon": "https://mastodon.social/@Ganymede_lab",
+    "organizations": [],
+    "people": [],
+    "integrations": [],
+    "state": "active",
+    "source": "https://md-handbook.com/blog/markdown-link-no-74/",
+    "added": "2026-12-04",
+    "updated": "",
+    "tags": [
+      "tool",
+      "editor",
+      "notes",
+      "cli",
+      "macos",
+      "linux",
+      "free",
+      "open-source"
+    ],
+    "id": "tools/rocin",
+    "path": "references/tools/rocin.md"
+  },
+  {
+    "type": "App",
     "slug": "ruslin",
     "title": "Ruslin",
     "aliases": [],
@@ -11282,6 +11485,34 @@
     ],
     "id": "tools/vuepress",
     "path": "references/tools/vuepress.md"
+  },
+  {
+    "type": "App",
+    "slug": "wako",
+    "title": "wako",
+    "aliases": [],
+    "url": "https://wako.henryvandenbroek.com/",
+    "github_id": "hbroek/wako",
+    "organizations": [],
+    "people": [
+      "henry-van-den-broek"
+    ],
+    "integrations": [],
+    "state": "active",
+    "source": "https://md-handbook.com/blog/markdown-link-no-74/",
+    "added": "2026-12-04",
+    "updated": "",
+    "tags": [
+      "tool",
+      "notes",
+      "web",
+      "linux",
+      "free",
+      "open-source",
+      "ai"
+    ],
+    "id": "tools/wako",
+    "path": "references/tools/wako.md"
   },
   {
     "type": "App",

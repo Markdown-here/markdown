@@ -13,7 +13,7 @@ country: Switzerland
 state: active
 source: https://www.noteapps.ca/
 added: 2026-11-29
-updated: 2026-11-30
+updated: 2026-12-04
 people:
   - 
 tags:
@@ -33,6 +33,7 @@ Design company that makes [iA Writer](../tools/ia-writer.md). Founded in Tokyo i
 3. <https://www.linkedin.com/company/information-architects-gmbh>
 4. <https://www.youtube.com/@iAInc101>
 5. [TikTok](https://www.tiktok.com/@iadotnet)
+6. [iA Fonts](https://github.com/iaolo/iA-Fonts)
 
 ## Products
 
@@ -44,4 +45,4 @@ Design company that makes [iA Writer](../tools/ia-writer.md). Founded in Tokyo i
 
 ## Notes
 
--
+- iA publishes the iA Writer Mono, Duo, and Quattro fonts for free on GitHub. They are modified versions of IBM Plex. You may install them for personal use in other editors, but iA asks other text editors not to bundle them. [6]
