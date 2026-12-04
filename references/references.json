@@ -4118,6 +4118,7 @@
       "Apex Markdown"
     ],
     "url": "https://apexmarkdown.org/",
+    "github_id": "ApexMarkdown/apex",
     "organizations": [],
     "people": [
       "brett-terpstra"
@@ -4126,13 +4127,14 @@
     "state": "active",
     "source": "tools/nvalt",
     "added": "2026-11-29",
-    "updated": "",
+    "updated": "2026-12-04",
     "tags": [
       "tool",
       "converter",
       "cli",
       "macos",
       "linux",
+      "free",
       "open-source"
     ],
     "id": "tools/apex",

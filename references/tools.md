@@ -20,7 +20,7 @@ Editors, converters, libraries, and services. 329 entries. Schema: [README.md](R
 | [ANQL](tools/anql.md) | App | active | `#editor` `#notes` `#macos` `#windows` `#linux` `#free` `#open-source` | <https://github.com/anqlproject/anql> |
 | [Antalogy](tools/antalogy.md) | App | active | `#editor` `#windows` `#macos` `#linux` `#free` `#ai` | <https://antalogy.com/> |
 | [AnySlate](tools/anyslate.md) | Service | active | `#notes` `#editor` `#ai` `#web` `#macos` `#windows` `#linux` `#freemium` | <https://AnySlate.io/> |
-| [Apex](tools/apex.md) | App | active | `#converter` `#cli` `#macos` `#linux` `#open-source` | <https://apexmarkdown.org/> |
+| [Apex](tools/apex.md) | App | active | `#converter` `#cli` `#macos` `#linux` `#free` `#open-source` | <https://apexmarkdown.org/> |
 | [Apostrophe](tools/apostrophe.md) | App | active | `#editor` `#linux` `#open-source` | <https://apps.gnome.org/Apostrophe/> |
 | [Aster](tools/aster.md) | App | active | `#editor` `#open-source` | <https://github.com/kumarUjjawal/aster> |
 | [Atom](tools/atom.md) | App | stale | `#eol` `#editor` `#windows` `#macos` `#linux` `#open-source` | <https://github.com/atom/atom> |
