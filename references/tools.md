@@ -18,7 +18,7 @@ Editors, converters, libraries, and services. 329 entries. Schema: [README.md](R
 | [An Otter Wiki](tools/otterwiki.md) | App | active | `#web` `#open-source` | <https://otterwiki.com/> |
 | [AnnexEdit](tools/annexedit.md) | App | active | `#editor` `#macos` `#paid` | <https://annexedit.com/> |
 | [ANQL](tools/anql.md) | App | active | `#editor` `#notes` `#macos` `#windows` `#linux` `#free` `#open-source` | <https://github.com/anqlproject/anql> |
-| [Antalogy](tools/antalogy.md) | App | active | `#editor` `#windows` `#free` | <https://antalogy.com/> |
+| [Antalogy](tools/antalogy.md) | App | active | `#editor` `#windows` `#macos` `#linux` `#free` `#ai` | <https://antalogy.com/> |
 | [AnySlate](tools/anyslate.md) | Service | active | `#notes` `#web` `#freemium` | <https://AnySlate.io/> |
 | [Apex](tools/apex.md) | App | active | `#converter` `#cli` `#macos` `#linux` `#open-source` | <https://apexmarkdown.org/> |
 | [Apostrophe](tools/apostrophe.md) | App | active | `#editor` `#linux` `#open-source` | <https://apps.gnome.org/Apostrophe/> |
