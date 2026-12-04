@@ -2034,6 +2034,30 @@
   },
   {
     "type": "Person",
+    "first_name": "Matthäus",
+    "last_name": "Szturc",
+    "aliases": [
+      "MSzturc"
+    ],
+    "slug": "matthaeus-szturc",
+    "url": "https://mszturc.lernende-organisation.org/en/",
+    "image": "https://mszturc.lernende-organisation.org/assets/images/matt.jpg",
+    "github_id": "MSzturc",
+    "email": "matthaeus@lernende-organisation.org",
+    "city": "Cologne",
+    "country": "Germany",
+    "state": "active",
+    "source": "tools/obsidian-advanced-slides",
+    "added": "2026-12-04",
+    "updated": "",
+    "organizations": [],
+    "tags": [],
+    "id": "people/matthaeus-szturc",
+    "title": "Matthäus Szturc",
+    "path": "references/people/matthaeus-szturc.md"
+  },
+  {
+    "type": "Person",
     "first_name": "Max",
     "last_name": "Brunsfeld",
     "aliases": [],
@@ -9197,13 +9221,16 @@
     "title": "Advanced Slides",
     "aliases": [],
     "url": "https://github.com/MSzturc/obsidian-advanced-slides",
+    "github_id": "MSzturc/obsidian-advanced-slides",
     "organizations": [],
-    "people": [],
+    "people": [
+      "matthaeus-szturc"
+    ],
     "integrations": [],
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-6/",
     "added": "2026-11-29",
-    "updated": "",
+    "updated": "2026-12-04",
     "tags": [
       "tool",
       "slides",
