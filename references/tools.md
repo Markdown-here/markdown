@@ -176,7 +176,7 @@ Editors, converters, libraries, and services. 329 entries. Schema: [README.md](R
 | [Markpad](tools/markpad.md) | App | active | `#editor` `#windows` `#macos` `#linux` | <https://markpad.sftwr.dev/> |
 | [MarkSchrift](tools/markschrift.md) | App | active | `#editor` `#notes` `#macos` `#ios` | <https://markschrift.com/> |
 | [Markset](tools/markset.md) | App | active | `#macos` | <https://www.markset.app/> |
-| [MarkText](tools/marktext.md) | App | active | `#editor` `#windows` `#macos` `#linux` `#open-source` | <https://github.com/marktext/marktext> |
+| [MarkText](tools/marktext.md) | App | active | `#editor` `#windows` `#macos` `#linux` `#free` `#open-source` | <https://marktext.me/> |
 | [MarkupEditor](tools/markup-editor.md) | App | active | `#editor` | <https://www.markupeditor.app/> |
 | [MarkView](tools/markview.md) | App | active | `#renderer` `#windows` `#macos` `#linux` `#free` | <https://markview.io/> |
 | [Markwhen](tools/markwhen.md) | App | draft | `#diagram` `#web` | <https://markwhen.com/> |

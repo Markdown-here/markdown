@@ -2365,6 +2365,30 @@
   },
   {
     "type": "Person",
+    "first_name": "Ran",
+    "last_name": "Luo",
+    "aliases": [
+      "Jocs"
+    ],
+    "slug": "ran-luo",
+    "url": "https://www.jocs.me/",
+    "github_id": "Jocs",
+    "x_id": "ransixi",
+    "email": "ransixi@gmail.com",
+    "city": "Shanghai",
+    "country": "China",
+    "state": "active",
+    "source": "tools/marktext",
+    "added": "2026-12-04",
+    "updated": "2026-12-04",
+    "organizations": [],
+    "tags": [],
+    "id": "people/ran-luo",
+    "title": "Ran Luo",
+    "path": "references/people/ran-luo.md"
+  },
+  {
+    "type": "Person",
     "first_name": "Saita",
     "last_name": "Shinya",
     "aliases": [],
@@ -7791,21 +7815,27 @@
     "type": "App",
     "slug": "marktext",
     "title": "MarkText",
-    "aliases": [],
-    "url": "https://github.com/marktext/marktext",
+    "aliases": [
+      "Mark Text"
+    ],
+    "url": "https://marktext.me/",
+    "github_id": "marktext/marktext",
     "organizations": [],
-    "people": [],
+    "people": [
+      "ran-luo"
+    ],
     "integrations": [],
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-23/",
     "added": "2026-11-29",
-    "updated": "",
+    "updated": "2026-12-04",
     "tags": [
       "tool",
       "editor",
       "windows",
       "macos",
       "linux",
+      "free",
       "open-source"
     ],
     "id": "tools/marktext",
