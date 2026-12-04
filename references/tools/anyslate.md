@@ -6,24 +6,32 @@ aliases:
   - 
 url: https://AnySlate.io/
 github_id: anyslate
-x_id: anyslateapp
+x_id: AnySlateApp
 linkedin_id: anyslate
-email: hello@anyslate.app
+instagram_id: anyslate.io
+email: webmaster@anyslate.io
+city: Dubai
 country: United Arab Emirates
+year: 2024
 organizations:
   - 
 people:
-  - 
+  - sanjith-msk
 integrations:
   - 
 state: active
 source: https://md-handbook.com/blog/markdown-link-no-9/
 added: 2026-11-29
-updated: 2026-11-29
+updated: 2026-12-04
 tags:
   - tool
   - notes
+  - editor
+  - ai
   - web
+  - macos
+  - windows
+  - linux
   - freemium
 ---
 
@@ -31,7 +39,11 @@ tags:
 
 ## Summary
 
-Saves conversations with AI assistants as Markdown documents you own, so you can pick up a session later. Built in the UAE. [1]
+Saves your sessions with ChatGPT, Claude, and Cursor as Markdown documents you own. It pulls out the decisions, tasks, and files from each session, so the next one can start with a short brief in any tool. It also works as a Markdown workspace, with a Chrome and Edge extension and MCP tools for coding agents. [1]
+
+Desktop apps for macOS, Windows, and Linux, or a cloud version in the browser. Free plan, with paid Pro and Unlimited plans. Closed source: the terms grant a license to use the software, and the site calls it a managed cloud service. [1] [5] [7]
+
+Founded in 2024 and based in the United Arab Emirates, in Dubai **(verify)**. [6]
 
 ## Quotes
 
@@ -43,10 +55,19 @@ Saves conversations with AI assistants as Markdown documents you own, so you can
 
 1. <https://AnySlate.io/>
 2. <https://github.com/anyslate>
-3. <https://x.com/anyslateapp>
+3. <https://x.com/AnySlateApp>
 4. <https://www.linkedin.com/company/anyslate/>
-5. [Contact](https://anyslate.io/contact)
+5. [Pricing](https://anyslate.io/pricing)
+6. [About](https://anyslate.io/about)
+7. [Terms](https://anyslate.io/terms)
+8. [Contact](https://anyslate.io/contact)
+9. [Release repo commits](https://github.com/AnySlate/release/commits)
+
+## People
+
+- [sanjith msk](../people/sanjith-msk.md) - developer
 
 ## Notes
 
--
+- The site shows several addresses: webmaster@anyslate.io in the terms (for reporting content), hello@anyslate.app on the contact page, hello@anyslate.io on the about page, and support@anyslate.io for support and privacy requests. [7] [8] [6] [5]
+- The site names no founders or team. The maker is credited here from commits to AnySlate's public release repo. [9]
