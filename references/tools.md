@@ -11,7 +11,7 @@ Editors, converters, libraries, and services. 329 entries. Schema: [README.md](R
 | Name | Type | State | Tags | Link |
 |:---|:---|:---|:---|:---|
 | [Abricotine](tools/abricotine.md) | App | stale | `#eol` `#editor` `#open-source` | <https://github.com/brrd/abricotine> |
-| [Abyss](tools/abyss.md) | App | active | `#editor` `#macos` `#ios` | <https://abyss.md/> |
+| [Abyss](tools/abyss.md) | App | active | `#editor` `#macos` `#ios` `#free` | <https://abyss.md/> |
 | [acreom](tools/acreom.md) | App | active | `#notes` | <https://acreom.com/> |
 | [Advanced Slides](tools/obsidian-advanced-slides.md) | App | active | `#slides` `#open-source` | <https://github.com/MSzturc/obsidian-advanced-slides> |
 | [Amplenote](tools/amplenote.md) | App | active | `#notes` `#freemium` | <https://www.amplenote.com/> |

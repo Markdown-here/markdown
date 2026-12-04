@@ -2270,6 +2270,29 @@
   },
   {
     "type": "Person",
+    "first_name": "Peter",
+    "last_name": "Mukhortov",
+    "aliases": [],
+    "slug": "peter-mukhortov",
+    "url": "https://www.mukhortov.com/",
+    "github_id": "mukhortov",
+    "linkedin_id": "mukhortov",
+    "image": "https://avatars.githubusercontent.com/u/770278?v=4",
+    "city": "Helsinki",
+    "province": "Uusimaa",
+    "country": "Finland",
+    "state": "active",
+    "source": "https://www.mukhortov.com/",
+    "added": "2026-12-04",
+    "updated": "2026-12-04",
+    "organizations": [],
+    "tags": [],
+    "id": "people/peter-mukhortov",
+    "title": "Peter Mukhortov",
+    "path": "references/people/peter-mukhortov.md"
+  },
+  {
+    "type": "Person",
     "first_name": "Peter N.",
     "last_name": "Lewis",
     "aliases": [
@@ -3813,23 +3836,31 @@
     "type": "App",
     "slug": "abyss",
     "title": "Abyss",
-    "aliases": [],
+    "aliases": [
+      "Abyss.md",
+      "Abyss Writer"
+    ],
     "url": "https://abyss.md/",
     "x_id": "abyss_md",
     "instagram_id": "abyss.md",
+    "youtube_id": "abyssmd",
     "email": "hello@abyss.md",
+    "country": "Finland",
     "organizations": [],
-    "people": [],
+    "people": [
+      "peter-mukhortov"
+    ],
     "integrations": [],
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-64/",
     "added": "2026-11-29",
-    "updated": "2026-11-29",
+    "updated": "2026-12-04",
     "tags": [
       "tool",
       "editor",
       "macos",
-      "ios"
+      "ios",
+      "free"
     ],
     "id": "tools/abyss",
     "path": "references/tools/abyss.md"
