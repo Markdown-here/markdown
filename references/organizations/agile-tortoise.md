@@ -1,0 +1,38 @@
+---
+type: Organization
+slug: agile-tortoise
+title: Agile Tortoise
+aliases:
+  - 
+url: https://getdrafts.com/
+people:
+  - 
+state: active
+source: https://brettterpstra.com/2026/12/01/bretts-favorites-2026/
+added: 2026-12-04
+updated: 
+tags:
+  - 
+---
+
+# Agile Tortoise
+
+## Summary
+
+Makes [Drafts](../tools/drafts.md). Agile Tortoise, Inc. holds the Drafts trademark.
+
+## References
+
+1. <https://getdrafts.com/>
+
+## Products
+
+- [Drafts](../tools/drafts.md) - App
+
+## People
+
+- 
+
+## Notes
+
+-

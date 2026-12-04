@@ -58,4 +58,4 @@ Install it with Homebrew, download a release for macOS or Linux, or build it fro
 
 ## Notes
 
-- [nvALT](nvalt.md)'s preview uses it.
+- [nvALT](nvalt.md)'s preview uses it, and so does [Marked QL](marked-ql.md).

@@ -1,6 +1,21 @@
 [
   {
     "type": "Organization",
+    "slug": "agile-tortoise",
+    "title": "Agile Tortoise",
+    "aliases": [],
+    "url": "https://getdrafts.com/",
+    "people": [],
+    "state": "active",
+    "source": "https://brettterpstra.com/2026/12/01/bretts-favorites-2026/",
+    "added": "2026-12-04",
+    "updated": "",
+    "tags": [],
+    "id": "organizations/agile-tortoise",
+    "path": "references/organizations/agile-tortoise.md"
+  },
+  {
+    "type": "Organization",
     "slug": "alloy",
     "title": "Alloy",
     "aliases": [
@@ -157,6 +172,21 @@
   },
   {
     "type": "Organization",
+    "slug": "devontechnologies",
+    "title": "DEVONtechnologies",
+    "aliases": [],
+    "url": "https://www.devontechnologies.com/",
+    "people": [],
+    "state": "active",
+    "source": "https://brettterpstra.com/2026/12/01/bretts-favorites-2026/",
+    "added": "2026-12-04",
+    "updated": "",
+    "tags": [],
+    "id": "organizations/devontechnologies",
+    "path": "references/organizations/devontechnologies.md"
+  },
+  {
+    "type": "Organization",
     "slug": "easy4u",
     "title": "Easy4U",
     "aliases": [],
@@ -205,6 +235,23 @@
     "tags": [],
     "id": "organizations/floof-logic",
     "path": "references/organizations/floof-logic.md"
+  },
+  {
+    "type": "Organization",
+    "slug": "freron-software",
+    "title": "Freron Software",
+    "aliases": [],
+    "url": "https://freron.com/",
+    "city": "Copenhagen",
+    "country": "Denmark",
+    "people": [],
+    "state": "active",
+    "source": "https://brettterpstra.com/2026/12/01/bretts-favorites-2026/",
+    "added": "2026-12-04",
+    "updated": "",
+    "tags": [],
+    "id": "organizations/freron-software",
+    "path": "references/organizations/freron-software.md"
   },
   {
     "type": "Organization",
@@ -498,6 +545,21 @@
   },
   {
     "type": "Organization",
+    "slug": "shaking-the-habitual",
+    "title": "Shaking the Habitual",
+    "aliases": [],
+    "url": "https://shakingthehabitual.com/",
+    "people": [],
+    "state": "active",
+    "source": "https://brettterpstra.com/2026/12/01/bretts-favorites-2026/",
+    "added": "2026-12-04",
+    "updated": "",
+    "tags": [],
+    "id": "organizations/shaking-the-habitual",
+    "path": "references/organizations/shaking-the-habitual.md"
+  },
+  {
+    "type": "Organization",
     "slug": "shiny-frog",
     "title": "Shiny Frog",
     "aliases": [
@@ -582,6 +644,23 @@
     "tags": [],
     "id": "organizations/stripe",
     "path": "references/organizations/stripe.md"
+  },
+  {
+    "type": "Organization",
+    "slug": "teze",
+    "title": "TeZe",
+    "aliases": [],
+    "url": "https://www.versowriter.app/",
+    "city": "Brighton",
+    "country": "United Kingdom",
+    "people": [],
+    "state": "active",
+    "source": "https://brettterpstra.com/2026/12/01/bretts-favorites-2026/",
+    "added": "2026-12-04",
+    "updated": "",
+    "tags": [],
+    "id": "organizations/teze",
+    "path": "references/organizations/teze.md"
   },
   {
     "type": "Organization",
@@ -671,6 +750,21 @@
     "tags": [],
     "id": "organizations/zed-industries",
     "path": "references/organizations/zed-industries.md"
+  },
+  {
+    "type": "Organization",
+    "slug": "zengobi",
+    "title": "Zengobi",
+    "aliases": [],
+    "url": "https://www.zengobi.com/",
+    "people": [],
+    "state": "active",
+    "source": "https://brettterpstra.com/2026/12/01/bretts-favorites-2026/",
+    "added": "2026-12-04",
+    "updated": "",
+    "tags": [],
+    "id": "organizations/zengobi",
+    "path": "references/organizations/zengobi.md"
   },
   {
     "type": "Person",
@@ -1104,7 +1198,7 @@
     "state": "active",
     "source": "https://md-handbook.com/",
     "added": "2026-11-29",
-    "updated": "2026-11-29",
+    "updated": "2026-12-04",
     "organizations": [],
     "tags": [],
     "id": "people/brett-terpstra",
@@ -1504,6 +1598,23 @@
     "id": "people/fletcher-penney",
     "title": "Fletcher Penney",
     "path": "references/people/fletcher-penney.md"
+  },
+  {
+    "type": "Person",
+    "first_name": "Giovanni",
+    "last_name": "Di Gregorio",
+    "aliases": [],
+    "slug": "giovanni-di-gregorio",
+    "url": "",
+    "state": "active",
+    "source": "https://brettterpstra.com/2026/12/01/bretts-favorites-2026/",
+    "added": "2026-12-04",
+    "updated": "",
+    "organizations": [],
+    "tags": [],
+    "id": "people/giovanni-di-gregorio",
+    "title": "Giovanni Di Gregorio",
+    "path": "references/people/giovanni-di-gregorio.md"
   },
   {
     "type": "Person",
@@ -2888,6 +2999,23 @@
     "id": "people/waylan-limberg",
     "title": "Waylan Limberg",
     "path": "references/people/waylan-limberg.md"
+  },
+  {
+    "type": "Person",
+    "first_name": "Will",
+    "last_name": "McGugan",
+    "aliases": [],
+    "slug": "will-mcgugan",
+    "url": "",
+    "state": "active",
+    "source": "https://dinkus.textualize.io/",
+    "added": "2026-12-04",
+    "updated": "",
+    "organizations": [],
+    "tags": [],
+    "id": "people/will-mcgugan",
+    "title": "Will McGugan",
+    "path": "references/people/will-mcgugan.md"
   },
   {
     "type": "Person",
@@ -4498,6 +4626,30 @@
   },
   {
     "type": "App",
+    "slug": "blogbook",
+    "title": "BlogBook",
+    "aliases": [],
+    "url": "https://blogbook.my/",
+    "organizations": [],
+    "people": [
+      "brett-terpstra"
+    ],
+    "integrations": [],
+    "state": "active",
+    "source": "https://brettterpstra.com/2026/12/01/bretts-favorites-2026/",
+    "added": "2026-12-04",
+    "updated": "",
+    "tags": [
+      "tool",
+      "converter",
+      "macos",
+      "paid"
+    ],
+    "id": "tools/blogbook",
+    "path": "references/tools/blogbook.md"
+  },
+  {
+    "type": "App",
     "slug": "blogmore",
     "title": "BlogMore",
     "aliases": [],
@@ -5016,6 +5168,30 @@
   },
   {
     "type": "App",
+    "slug": "curio",
+    "title": "Curio",
+    "aliases": [],
+    "url": "https://www.zengobi.com/curio/",
+    "organizations": [
+      "zengobi"
+    ],
+    "people": [],
+    "integrations": [],
+    "state": "active",
+    "source": "https://brettterpstra.com/2026/12/01/bretts-favorites-2026/",
+    "added": "2026-12-04",
+    "updated": "",
+    "tags": [
+      "tool",
+      "notes",
+      "macos",
+      "freemium"
+    ],
+    "id": "tools/curio",
+    "path": "references/tools/curio.md"
+  },
+  {
+    "type": "App",
     "slug": "cyberwriter",
     "title": "Cyberwriter",
     "aliases": [],
@@ -5168,6 +5344,31 @@
   },
   {
     "type": "App",
+    "slug": "devonthink",
+    "title": "DEVONthink",
+    "aliases": [],
+    "url": "https://www.devontechnologies.com/apps/devonthink",
+    "organizations": [
+      "devontechnologies"
+    ],
+    "people": [],
+    "integrations": [],
+    "state": "active",
+    "source": "https://brettterpstra.com/2026/12/01/bretts-favorites-2026/",
+    "added": "2026-12-04",
+    "updated": "",
+    "tags": [
+      "tool",
+      "notes",
+      "macos",
+      "ios",
+      "paid"
+    ],
+    "id": "tools/devonthink",
+    "path": "references/tools/devonthink.md"
+  },
+  {
+    "type": "App",
     "slug": "diary-bill-farmer",
     "title": "Diary (Bill Farmer)",
     "aliases": [],
@@ -5219,12 +5420,14 @@
     "aliases": [],
     "url": "https://dinkus.textualize.io/",
     "organizations": [],
-    "people": [],
+    "people": [
+      "will-mcgugan"
+    ],
     "integrations": [],
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-44/",
     "added": "2026-11-29",
-    "updated": "",
+    "updated": "2026-12-04",
     "tags": [
       "tool",
       "editor",
@@ -5366,6 +5569,32 @@
     ],
     "id": "tools/drafting",
     "path": "references/tools/drafting.md"
+  },
+  {
+    "type": "App",
+    "slug": "drafts",
+    "title": "Drafts",
+    "aliases": [],
+    "url": "https://getdrafts.com/",
+    "mastodon": "https://indieapps.space/@drafts",
+    "organizations": [
+      "agile-tortoise"
+    ],
+    "people": [],
+    "integrations": [],
+    "state": "active",
+    "source": "https://brettterpstra.com/2026/12/01/bretts-favorites-2026/",
+    "added": "2026-12-04",
+    "updated": "",
+    "tags": [
+      "tool",
+      "notes",
+      "macos",
+      "ios",
+      "freemium"
+    ],
+    "id": "tools/drafts",
+    "path": "references/tools/drafts.md"
   },
   {
     "type": "App",
@@ -5631,6 +5860,31 @@
     ],
     "id": "tools/ferrite",
     "path": "references/tools/ferrite.md"
+  },
+  {
+    "type": "App",
+    "slug": "finis",
+    "title": "Finis",
+    "aliases": [],
+    "url": "https://getfinis.com/",
+    "organizations": [],
+    "people": [
+      "giovanni-di-gregorio"
+    ],
+    "integrations": [],
+    "state": "active",
+    "source": "https://brettterpstra.com/2026/12/01/bretts-favorites-2026/",
+    "added": "2026-12-04",
+    "updated": "",
+    "tags": [
+      "tool",
+      "editor",
+      "macos",
+      "ios",
+      "paid"
+    ],
+    "id": "tools/finis",
+    "path": "references/tools/finis.md"
   },
   {
     "type": "Service",
@@ -6102,6 +6356,32 @@
     ],
     "id": "tools/header",
     "path": "references/tools/header.md"
+  },
+  {
+    "type": "Service",
+    "slug": "heck-yes-markdown",
+    "title": "Heck Yes Markdown",
+    "aliases": [
+      "Markdown Rules"
+    ],
+    "url": "https://heckyesmarkdown.com/",
+    "organizations": [],
+    "people": [
+      "brett-terpstra"
+    ],
+    "integrations": [],
+    "state": "active",
+    "source": "https://brettterpstra.com/2026/12/01/bretts-favorites-2026/",
+    "added": "2026-12-04",
+    "updated": "",
+    "tags": [
+      "tool",
+      "converter",
+      "web",
+      "free"
+    ],
+    "id": "tools/heck-yes-markdown",
+    "path": "references/tools/heck-yes-markdown.md"
   },
   {
     "type": "App",
@@ -7039,6 +7319,29 @@
   },
   {
     "type": "App",
+    "slug": "mailmate",
+    "title": "MailMate",
+    "aliases": [],
+    "url": "https://freron.com/",
+    "organizations": [
+      "freron-software"
+    ],
+    "people": [],
+    "integrations": [],
+    "state": "active",
+    "source": "https://brettterpstra.com/2026/12/01/bretts-favorites-2026/",
+    "added": "2026-12-04",
+    "updated": "",
+    "tags": [
+      "tool",
+      "macos",
+      "paid"
+    ],
+    "id": "tools/mailmate",
+    "path": "references/tools/mailmate.md"
+  },
+  {
+    "type": "App",
     "slug": "makko",
     "title": "Makko",
     "aliases": [],
@@ -7373,6 +7676,31 @@
     "path": "references/tools/markdown-it.md"
   },
   {
+    "type": "Service",
+    "slug": "markdown-lipsum",
+    "title": "Markdown Lipsum",
+    "aliases": [
+      "md-lipsum"
+    ],
+    "url": "https://brettterpstra.com/md-lipsum/",
+    "organizations": [],
+    "people": [
+      "brett-terpstra"
+    ],
+    "integrations": [],
+    "state": "active",
+    "source": "https://brettterpstra.com/2026/12/01/bretts-favorites-2026/",
+    "added": "2026-12-04",
+    "updated": "",
+    "tags": [
+      "tool",
+      "web",
+      "free"
+    ],
+    "id": "tools/markdown-lipsum",
+    "path": "references/tools/markdown-lipsum.md"
+  },
+  {
     "type": "App",
     "slug": "markdown-live-preview",
     "title": "Markdown Live Preview",
@@ -7667,7 +7995,10 @@
     "type": "App",
     "slug": "marked",
     "title": "Marked",
-    "aliases": [],
+    "aliases": [
+      "Marked 3",
+      "Marked 2"
+    ],
     "url": "https://markedapp.com/",
     "organizations": [],
     "people": [
@@ -7677,7 +8008,7 @@
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-68/",
     "added": "2026-11-29",
-    "updated": "",
+    "updated": "2026-12-04",
     "tags": [
       "tool",
       "macos",
@@ -7709,6 +8040,53 @@
     ],
     "id": "tools/marked-js",
     "path": "references/tools/marked-js.md"
+  },
+  {
+    "type": "App",
+    "slug": "marked-ql",
+    "title": "Marked QL",
+    "aliases": [],
+    "url": "https://markedapp.com/ql/",
+    "organizations": [],
+    "people": [
+      "brett-terpstra"
+    ],
+    "integrations": [],
+    "state": "active",
+    "source": "https://brettterpstra.com/2026/12/01/bretts-favorites-2026/",
+    "added": "2026-12-04",
+    "updated": "",
+    "tags": [
+      "tool",
+      "renderer",
+      "macos",
+      "paid"
+    ],
+    "id": "tools/marked-ql",
+    "path": "references/tools/marked-ql.md"
+  },
+  {
+    "type": "Service",
+    "slug": "marked-share",
+    "title": "Marked Share",
+    "aliases": [],
+    "url": "https://share.markedapp.com/",
+    "organizations": [],
+    "people": [
+      "brett-terpstra"
+    ],
+    "integrations": [],
+    "state": "active",
+    "source": "https://brettterpstra.com/2026/12/01/bretts-favorites-2026/",
+    "added": "2026-12-04",
+    "updated": "",
+    "tags": [
+      "tool",
+      "web",
+      "freemium"
+    ],
+    "id": "tools/marked-share",
+    "path": "references/tools/marked-share.md"
   },
   {
     "type": "App",
@@ -10479,6 +10857,32 @@
   },
   {
     "type": "App",
+    "slug": "searchlink",
+    "title": "SearchLink",
+    "aliases": [],
+    "url": "https://brettterpstra.com/projects/searchlink/",
+    "github_id": "ttscoff/searchlink",
+    "organizations": [],
+    "people": [
+      "brett-terpstra"
+    ],
+    "integrations": [],
+    "state": "active",
+    "source": "https://brettterpstra.com/2026/12/01/bretts-favorites-2026/",
+    "added": "2026-12-04",
+    "updated": "",
+    "tags": [
+      "tool",
+      "macos",
+      "cli",
+      "free",
+      "open-source"
+    ],
+    "id": "tools/searchlink",
+    "path": "references/tools/searchlink.md"
+  },
+  {
+    "type": "App",
     "slug": "seychl",
     "title": "Seychl",
     "aliases": [],
@@ -11235,6 +11639,31 @@
   },
   {
     "type": "App",
+    "slug": "traverse",
+    "title": "Traverse",
+    "aliases": [],
+    "url": "https://apps.shakingthehabitual.com/traverse/",
+    "organizations": [
+      "shaking-the-habitual"
+    ],
+    "people": [],
+    "integrations": [],
+    "state": "active",
+    "source": "https://brettterpstra.com/2026/12/01/bretts-favorites-2026/",
+    "added": "2026-12-04",
+    "updated": "",
+    "tags": [
+      "tool",
+      "editor",
+      "macos",
+      "ios",
+      "freemium"
+    ],
+    "id": "tools/traverse",
+    "path": "references/tools/traverse.md"
+  },
+  {
+    "type": "App",
     "slug": "trilium-notes",
     "title": "Trilium Notes",
     "aliases": [],
@@ -11416,6 +11845,33 @@
     ],
     "id": "tools/upnote",
     "path": "references/tools/upnote.md"
+  },
+  {
+    "type": "App",
+    "slug": "verso-writer",
+    "title": "Verso Writer",
+    "aliases": [
+      "Verso"
+    ],
+    "url": "https://www.versowriter.app/",
+    "organizations": [
+      "teze"
+    ],
+    "people": [],
+    "integrations": [],
+    "state": "active",
+    "source": "https://brettterpstra.com/2026/12/01/bretts-favorites-2026/",
+    "added": "2026-12-04",
+    "updated": "",
+    "tags": [
+      "tool",
+      "editor",
+      "macos",
+      "ios",
+      "paid"
+    ],
+    "id": "tools/verso-writer",
+    "path": "references/tools/verso-writer.md"
   },
   {
     "type": "App",
@@ -11665,7 +12121,7 @@
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-72/",
     "added": "2026-11-29",
-    "updated": "",
+    "updated": "2026-12-04",
     "tags": [
       "tool",
       "editor",
