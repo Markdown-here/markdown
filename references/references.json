@@ -354,6 +354,29 @@
   },
   {
     "type": "Organization",
+    "slug": "ma-kom-agentur",
+    "title": "ma-kom agentur",
+    "aliases": [
+      "ma-kom",
+      "ma-kom agentur UG (haftungsbeschränkt)"
+    ],
+    "url": "https://www.ma-kom.de/",
+    "city": "Vellberg",
+    "province": "Baden-Württemberg",
+    "country": "Germany",
+    "state": "active",
+    "source": "tools/annexedit",
+    "added": "2026-12-04",
+    "updated": "",
+    "people": [],
+    "tags": [
+      "macos"
+    ],
+    "id": "organizations/ma-kom-agentur",
+    "path": "references/organizations/ma-kom-agentur.md"
+  },
+  {
+    "type": "Organization",
     "slug": "metaclassy",
     "title": "Metaclassy",
     "aliases": [
@@ -3953,13 +3976,16 @@
     "url": "https://annexedit.com/",
     "mastodon": "https://mastodon.social/@AnnexEdit",
     "email": "mail@annexedit.com",
-    "organizations": [],
+    "country": "Germany",
+    "organizations": [
+      "ma-kom-agentur"
+    ],
     "people": [],
     "integrations": [],
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-61/",
     "added": "2026-11-29",
-    "updated": "2026-11-29",
+    "updated": "2026-12-04",
     "tags": [
       "tool",
       "editor",
