@@ -25,6 +25,7 @@ tags:
 ## References
 
 1. [Daring Fireball: Markdown](https://daringfireball.net/projects/markdown/)
+2. [The epic story of Markdown](../resources/epic-story-of-markdown-vergecast.md) - Video
 
 ## Products
 
