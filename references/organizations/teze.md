@@ -12,7 +12,7 @@ people:
 state: active
 source: https://brettterpstra.com/2026/12/01/bretts-favorites-2026/
 added: 2026-12-04
-updated: 
+updated: 2026-12-05
 tags:
   - 
 ---
@@ -21,7 +21,7 @@ tags:
 
 ## Summary
 
-Company in Brighton, UK, that makes [Verso Writer](../tools/verso-writer.md). TeZe Ltd is the name on the site.
+Company in Brighton, UK, that makes [Verso Writer](../tools/verso-writer.md).
 
 ## References
 
