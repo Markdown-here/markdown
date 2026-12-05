@@ -11,7 +11,7 @@ country: USA
 state: active
 source: tools/composer-md
 added: 2026-12-02
-updated:
+updated: 2026-12-05
 people:
   - 
 tags:
@@ -22,7 +22,7 @@ tags:
 
 ## Summary
 
-Company in Golden, Colorado that makes [Composer](../tools/composer-md.md), a multiplayer Markdown editor for people and AI agents. **(verify)** Hyperact has no site of its own that we found, so the link goes to Composer, and Composer's site doesn't name the company yet.
+Company in Golden, Colorado that makes [Composer](../tools/composer-md.md), a multiplayer Markdown editor for people and AI agents.
 
 ## References
 
