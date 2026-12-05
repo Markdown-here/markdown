@@ -96,13 +96,21 @@
     "type": "Organization",
     "slug": "bare-bones-software",
     "title": "Bare Bones Software",
-    "aliases": [],
+    "aliases": [
+      "Bare Bones Software, Inc."
+    ],
     "url": "https://www.barebones.com/",
+    "email": "support@barebones.com",
+    "city": "North Chelmsford",
+    "province": "Massachusetts",
+    "country": "USA",
     "state": "active",
     "source": "tools/bbedit",
     "added": "2026-11-29",
-    "updated": "",
-    "people": [],
+    "updated": "2026-12-05",
+    "people": [
+      "rich-siegel"
+    ],
     "tags": [
       "macos"
     ],
@@ -2586,6 +2594,28 @@
   },
   {
     "type": "Person",
+    "first_name": "Rich",
+    "last_name": "Siegel",
+    "aliases": [],
+    "slug": "rich-siegel",
+    "url": "",
+    "x_id": "siegel",
+    "bsky_id": "siegel.bsky.social",
+    "mastodon": "https://mastodon.social/@siegel",
+    "state": "active",
+    "source": "organizations/bare-bones-software",
+    "added": "2026-12-05",
+    "updated": "",
+    "organizations": [
+      "bare-bones-software"
+    ],
+    "tags": [],
+    "id": "people/rich-siegel",
+    "title": "Rich Siegel",
+    "path": "references/people/rich-siegel.md"
+  },
+  {
+    "type": "Person",
     "first_name": "Saita",
     "last_name": "Shinya",
     "aliases": [],
@@ -4527,12 +4557,14 @@
     "organizations": [
       "bare-bones-software"
     ],
-    "people": [],
+    "people": [
+      "rich-siegel"
+    ],
     "integrations": [],
     "state": "active",
     "source": "resources/introducing-markdown",
     "added": "2026-11-29",
-    "updated": "",
+    "updated": "2026-12-05",
     "tags": [
       "tool",
       "editor",
