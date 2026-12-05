@@ -4,7 +4,7 @@ type: Slide
 
 ## Start with `type`
 
-Google's [Open Knowledge Format](https://cloud.google.com/blog/products/data-analytics/how-the-open-knowledge-format-can-improve-data-sharing) (OKF) asks for just one field: `type`.
+Google's [Open Knowledge Format](https://markdown.here/resources/open-knowledge-format/) (OKF) asks for just one field: `type`.
 
 ```markdown
 ---

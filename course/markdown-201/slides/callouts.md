@@ -16,8 +16,9 @@ A quote that starts with `[!TYPE]` becomes a coloured box.
 **You get** (on [GitHub](https://markdown.here/organizations/github/)):
 
 <style scoped>
-.callout-demo { border-left: 4px solid #d29922; padding: 0.1em 0 0.1em 0.8em; }
-.callout-demo strong { color: #d29922; }
+.callout-demo { border-left: 4px solid #d29922; padding: 0.1em 0 0.1em 0.8em; margin: 0.8em 0 0.6em; }
+.callout-demo p { margin: 0.3em 0; }
+.callout-demo strong { color: #d29922 !important; }
 </style>
 
 <div class="callout-demo">

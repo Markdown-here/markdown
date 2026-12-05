@@ -41,13 +41,20 @@
     {{- $parsed := partial "parse.html" (resources.Get (printf "src/%s" $file)).Content -}}
     {{- if not (findRE `<!--\s*_class:\s*(lead|break)\b` $parsed.body 1) -}}
       {{- $n = add $n 1 -}}
-      {{- /* Drop speaker notes, but not comments shown inside code blocks:
-             set the code blocks aside, strip comments, then put them back. */ -}}
+      {{- /* Drop speaker notes, but not comments shown as examples in code
+             blocks or inline code: set the code aside, strip comments, then
+             put the code back. Fences first, then ``double`` and `single`
+             backtick spans. */ -}}
       {{- $content := $parsed.body -}}
-      {{- $fences := findRE "(?ms)^ {0,3}\x60{4}[^\n]*\n.*?^ {0,3}\x60{4}[ \t]*$|^ {0,3}\x60{3}[^\x60\n]*\n.*?^ {0,3}\x60{3}[ \t]*$|^ {0,3}~~~[^\n]*\n.*?^ {0,3}~~~[ \t]*$" $content -}}
-      {{- range $i, $f := $fences -}}{{- $content = replace $content $f (printf "\x00fence%d\x00" $i) 1 -}}{{- end -}}
+      {{- $kept := slice -}}
+      {{- range slice "(?ms)^ {0,3}\x60{4}[^\n]*\n.*?^ {0,3}\x60{4}[ \t]*$|^ {0,3}\x60{3}[^\x60\n]*\n.*?^ {0,3}\x60{3}[ \t]*$|^ {0,3}~~~[^\n]*\n.*?^ {0,3}~~~[ \t]*$" "\x60\x60[^\n]*?\x60\x60" "\x60[^\x60\n]+\x60" -}}
+        {{- range findRE . $content -}}
+          {{- $content = replace $content . (printf "\x00code%d\x00" (len $kept)) 1 -}}
+          {{- $kept = $kept | append . -}}
+        {{- end -}}
+      {{- end -}}
       {{- $content = replaceRE `(?s)<!--.*?-->` "" $content -}}
-      {{- range $i, $f := $fences -}}{{- $content = replace $content (printf "\x00fence%d\x00" $i) $f 1 -}}{{- end -}}
+      {{- range $i, $c := $kept -}}{{- $content = replace $content (printf "\x00code%d\x00" $i) $c 1 -}}{{- end -}}
       {{- $content = $content | strings.TrimLeft "\n" -}}
       {{- $title := $id | humanize -}}
       {{- with findRESubmatch `\A#{1,2} +(.+?) *(?:\n|\z)` $content 1 -}}

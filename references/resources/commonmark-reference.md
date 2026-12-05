@@ -1,0 +1,36 @@
+---
+type: Resource
+slug: commonmark-reference
+title: CommonMark Markdown Reference
+url: https://commonmark.org/help/
+people:
+  - 
+organizations:
+  - commonmark
+state: active
+source: "Markdown 101 course"
+added: 2026-12-05
+updated:
+tags:
+  - cheatsheet
+  - beginner
+  - free
+---
+
+# CommonMark Markdown Reference
+
+## Summary
+
+One-page table from [CommonMark](../organizations/commonmark.md): what you type on the left, what you get on the right. Covers emphasis, headings, links, images, quotes, lists, rules and code. It links to the [CommonMark Markdown Tutorial](commonmark-tutorial.md) for practice.
+
+## References
+
+1. <https://commonmark.org/help/>
+
+## Organizations
+
+- [CommonMark](../organizations/commonmark.md) - publisher
+
+## Notes
+
+-

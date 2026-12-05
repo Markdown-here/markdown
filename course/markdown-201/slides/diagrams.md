@@ -2,7 +2,7 @@
 type: Slide
 ---
 
-## Diagrams as code: flowcharts
+## Flowcharts
 
 ![bg right:35% 80%](../../../media/flowchart-publish.svg)
 
@@ -17,7 +17,6 @@ flowchart TB
 ````
 
 - [GitHub](https://markdown.here/organizations/github/) draws this as a diagram
-- Change a word, the diagram updates
 - `TB` is Top-to-Bottom, `LR` is Left-to-Right
 
 <!--

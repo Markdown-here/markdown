@@ -1,0 +1,13 @@
+{{- /* Shown below the content of every course page: lessons, cheat sheets,
+   exercises, and the course intros. The text names the repo; the link opens
+   this page's own source file on GitHub. Slides keep their logo-only footer. */ -}}
+{{- $file := "" -}}
+{{- $source := .Params.source | default "" -}}
+{{- if hasPrefix $source "course/" -}}
+  {{- $file = $source -}}
+{{- else if and (eq .Section "courses") .File -}}
+  {{- $file = printf "site/content/%s" .File.Path -}}
+{{- end -}}
+{{- with $file -}}
+<p class="mdh-made">Made in Markdown. To contribute, see <a href="{{ site.Params.repo }}/blob/{{ site.Params.branch }}/{{ . }}">{{ strings.TrimPrefix "https://" site.Params.repo }}</a></p>
+{{- end -}}

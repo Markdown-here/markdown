@@ -16,5 +16,13 @@
 {{- end -}}
 {{- /* Marp background images, like ![bg right:30%](...), have settings, not alt text */ -}}
 {{- $alt := cond (findRE `^bg( |$)` .PlainText 1) "" .PlainText -}}
-<img src="{{ $src | safeURL }}" alt="{{ $alt }}"{{ with .Title }} title="{{ . }}"{{ end }} loading="lazy" />
+{{- /* ![bg right:40%](...) puts the picture beside the slide's text. On the
+   site it floats right at the same width, so code stays on the left. */ -}}
+{{- $class := "" -}}
+{{- $style := "" -}}
+{{- with findRESubmatch `^bg\b.*\bright(?::(\d+)%)?` .PlainText 1 -}}
+  {{- $class = "mdh-bg-right" -}}
+  {{- with index (index . 0) 1 }}{{ $style = printf "--mdh-bg-width: %s%%" . }}{{ end -}}
+{{- end -}}
+<img src="{{ $src | safeURL }}" alt="{{ $alt }}"{{ with $class }} class="{{ . }}"{{ end }}{{ with $style }} style="{{ . | safeCSS }}"{{ end }}{{ with .Title }} title="{{ . }}"{{ end }} loading="lazy" />
 {{- /* no trailing newline */ -}}

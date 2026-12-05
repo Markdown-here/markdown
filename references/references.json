@@ -3594,6 +3594,27 @@
   },
   {
     "type": "Resource",
+    "slug": "commonmark-reference",
+    "title": "CommonMark Markdown Reference",
+    "url": "https://commonmark.org/help/",
+    "people": [],
+    "organizations": [
+      "commonmark"
+    ],
+    "state": "active",
+    "source": "Markdown 101 course",
+    "added": "2026-12-05",
+    "updated": "",
+    "tags": [
+      "cheatsheet",
+      "beginner",
+      "free"
+    ],
+    "id": "resources/commonmark-reference",
+    "path": "references/resources/commonmark-reference.md"
+  },
+  {
+    "type": "Resource",
     "slug": "commonmark-spec",
     "title": "CommonMark Spec",
     "url": "https://spec.commonmark.org/",
@@ -3760,6 +3781,26 @@
     ],
     "id": "resources/gfm-spec",
     "path": "references/resources/gfm-spec.md"
+  },
+  {
+    "type": "Resource",
+    "slug": "github-basic-writing-syntax",
+    "title": "GitHub Basic Writing and Formatting Syntax",
+    "url": "https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax",
+    "people": [],
+    "organizations": [
+      "github"
+    ],
+    "state": "active",
+    "source": "Markdown 201 course",
+    "added": "2026-12-05",
+    "updated": "",
+    "tags": [
+      "guide",
+      "free"
+    ],
+    "id": "resources/github-basic-writing-syntax",
+    "path": "references/resources/github-basic-writing-syntax.md"
   },
   {
     "type": "Article",
@@ -4336,6 +4377,25 @@
     ],
     "id": "resources/md-handbook",
     "path": "references/resources/md-handbook.md"
+  },
+  {
+    "type": "Resource",
+    "slug": "open-knowledge-format",
+    "title": "Open Knowledge Format (OKF)",
+    "url": "https://github.com/open-knowledge-format/open-knowledge-format",
+    "state": "watch",
+    "source": "https://cloud.google.com/blog/products/data-analytics/how-the-open-knowledge-format-can-improve-data-sharing",
+    "added": "2026-12-05",
+    "updated": "",
+    "people": [],
+    "organizations": [],
+    "tags": [
+      "spec",
+      "ai",
+      "free"
+    ],
+    "id": "resources/open-knowledge-format",
+    "path": "references/resources/open-knowledge-format.md"
   },
   {
     "type": "Post",

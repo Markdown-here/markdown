@@ -25,11 +25,11 @@ slides:
   - footnotes
   # Comments
   - comments
-  - comments-stripped
   - comments-by-app
   # Wikilinks
   - wikilinks
   # Diagrams
+  - diagrams-intro
   - diagrams
   - diagrams-sequence
   - diagrams-gantt
