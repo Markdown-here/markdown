@@ -1,0 +1,20 @@
+---
+config:
+  gantt:
+    fontSize: 22
+    sectionFontSize: 22
+    barHeight: 48
+    barGap: 12
+    topPadding: 30
+    leftPadding: 20
+    gridLineStartPadding: 30
+    useWidth: 700
+---
+gantt
+    dateFormat YYYY-MM-DD
+    axisFormat %b %d
+    tickInterval 1week
+    Design   :d, 2026-03-02, 5d
+    Develop  :v, after d, 10d
+    Test     :t, after v, 4d
+    Go live  :milestone, after t, 0d

@@ -6,7 +6,7 @@ type: Slide
 
 # Level up
 
-Task lists, tables, diagrams
+Task lists, flavors, and what's next
 
 <!--
 Level up (0:16-0:21).

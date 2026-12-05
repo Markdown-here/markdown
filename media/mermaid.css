@@ -16,3 +16,7 @@
 .edgeLabel, .edgeLabel p, .labelBkg { background-color: #001e2b !important; }
 .edgeLabel rect { fill: #001e2b !important; opacity: 1 !important; }
 
+
+/* Sequence diagrams and Gantt charts: text big enough to read on a slide */
+text.actor, .messageText { font-size: 22px !important; }
+.tick text { font-size: 18px !important; fill: #8fa9a1 !important; }

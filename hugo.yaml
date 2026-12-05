@@ -73,6 +73,7 @@ params:
   courses:
     - { deck: course/markdown-101/deck.yml, path: courses/markdown-101 }
     - { deck: course/markdown-101/editions/microsoft-deck.yml, path: courses/markdown-101-microsoft }
+    - { deck: course/markdown-201/deck.yml, path: courses/markdown-201 }
 
   # Other files that become pages, and where. First match wins. A file mapped
   # to <folder>/README.md becomes that folder's main page. Anything not listed

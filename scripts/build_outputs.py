@@ -1,8 +1,8 @@
 """Build the slides and cheat sheets with Marp.
 
-    python scripts/build_outputs.py slides     # both decks: HTML, PDF, PowerPoint
+    python scripts/build_outputs.py slides     # every deck: HTML, PDF, PowerPoint
     python scripts/build_outputs.py handouts   # both cheat sheets: PDF
-    python scripts/build_outputs.py purple     # both decks in the old purple theme: PDF, PowerPoint
+    python scripts/build_outputs.py purple     # every deck in the old purple theme: PDF, PowerPoint
 
 Output goes to dist/ unless the OUT_DIR environment variable names another
 folder. The purple decks land in <out>/purple/. The package.json scripts call
@@ -16,8 +16,12 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 OUT = Path(os.environ.get("OUT_DIR") or ROOT / "dist")
-DECKS = ["course/markdown-101/deck.yml", "course/markdown-101/editions/microsoft-deck.yml"]
-DECK_NAMES = ["markdown-101", "markdown-101-microsoft"]
+DECKS = [
+    "course/markdown-101/deck.yml",
+    "course/markdown-101/editions/microsoft-deck.yml",
+    "course/markdown-201/deck.yml",
+]
+DECK_NAMES = ["markdown-101", "markdown-101-microsoft", "markdown-201"]
 HANDOUTS = {
     "course/markdown-101/cheatsheet.md": "markdown-cheatsheet.pdf",
     "course/markdown-101/editions/microsoft-cheatsheet.md": "markdown-cheatsheet-microsoft.pdf",

@@ -1,10 +1,10 @@
 {
   "name": "markdown",
   "private": true,
-  "description": "Build the Markdown 101 slides and handouts with Marp, using the theme in design/",
+  "description": "Build the Markdown 101 and 201 slides and handouts with Marp, using the theme in design/",
   "scripts": {
     "media": "python scripts/render_media.py",
-    "decks": "python scripts/build_deck.py course/markdown-101/deck.yml course/markdown-101/editions/microsoft-deck.yml",
+    "decks": "python scripts/build_deck.py course/markdown-101/deck.yml course/markdown-101/editions/microsoft-deck.yml course/markdown-201/deck.yml",
     "slides": "python scripts/build_outputs.py slides",
     "slides:purple": "python scripts/build_outputs.py purple",
     "handouts": "python scripts/build_outputs.py handouts",

@@ -6,7 +6,9 @@ type: Slide
 
 **AI chatbots** answer with headings, bold, and bullet lists.
 
-Every **GitHub** README is a Markdown file.
+Every **[GitHub](https://markdown.here/organizations/github/)** README is a Markdown file.
+
+**Reddit** comments are written in Markdown.
 
 If you've ever typed like `*this*`, you used Markdown.
 

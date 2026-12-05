@@ -17,19 +17,19 @@ type: Exercise
 
 ## Action items
 
+- [ ] Tom: **fix the contact form** (Friday)
+- [ ] Maria: move the blog posts (March 20)
+- [ ] Lin: take team photos (March 25)
+- [x] Dev: book the launch party venue
+
+Or, as a table ([Markdown 201](https://markdown.here/courses/markdown-201/tables/)):
+
 | Owner | Task | Due |
 |---|---|---|
 | Tom | **Fix the contact form** | Friday |
 | Maria | Move the blog posts | March 20 |
 | Lin | Take team photos | March 25 |
 | Dev | Book the launch party venue | Done |
-
-Or, as a task list:
-
-- [ ] Tom: **fix the contact form** (Friday)
-- [ ] Maria: move the blog posts (March 20)
-- [ ] Lin: take team photos (March 25)
-- [x] Dev: book the launch party venue
 
 ## Links
 

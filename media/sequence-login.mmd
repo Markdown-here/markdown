@@ -1,0 +1,12 @@
+---
+config:
+  sequence:
+    actorMargin: 60
+    width: 160
+    height: 64
+---
+sequenceDiagram
+    Browser->>Server: Log in
+    Server->>Database: Check password
+    Database-->>Server: OK
+    Server-->>Browser: Welcome

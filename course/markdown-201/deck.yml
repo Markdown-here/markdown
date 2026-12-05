@@ -1,0 +1,37 @@
+type: Deck
+# Markdown 201, tool-neutral. Build: python scripts/build_deck.py course/markdown-201/deck.yml
+output: markdown-201
+frontmatter:
+  marp: true
+  footer: "Markdown 201 [markdown.here](https://markdown.here/courses/markdown-201/)"
+  theme: markdown101-terminal
+  paginate: true
+  size: "16:9"
+  title: Markdown 201
+  description: Frontmatter, callouts, tables, footnotes, comments, wikilinks, and diagrams, after Markdown 101
+slide_dirs: [slides]
+slides:
+  - title
+  - before-you-start
+  # Frontmatter
+  - frontmatter
+  - frontmatter-type
+  # Callouts
+  - callouts
+  # Tables
+  - tables
+  - tables-alignment
+  # Footnotes
+  - footnotes
+  # Comments
+  - comments
+  - comments-stripped
+  - comments-by-app
+  # Wikilinks
+  - wikilinks
+  # Diagrams
+  - diagrams
+  - diagrams-sequence
+  - diagrams-gantt
+  # Wrap
+  - keep-going

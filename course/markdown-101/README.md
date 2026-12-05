@@ -6,6 +6,8 @@ type: Course
 
 **Goal:** Everyone leaves able to write a clean README, meeting notes, or chat message in Markdown, and knows where to learn more.
 
+**Next:** [Markdown 201](../markdown-201/README.md) covers frontmatter, callouts, tables, footnotes, comments, wikilinks, and diagrams.
+
 **Format:** Live, hands-on. Attendees type along in any editor with a preview, such as [VS Code](../../references/tools/vs-code.md) (`Ctrl+Shift+V`) or [Obsidian](../../references/tools/obsidian.md), or in a chat or GitHub comment box.
 
 ## Editions
@@ -21,12 +23,12 @@ The core course below is tool-neutral. An edition keeps the same structure and t
 
 | Time | Segment | Key points |
 |:---|:---|:---|
-| 0:00–0:03 | **Hook** | Same text shown raw vs rendered. "You already use Markdown": chat apps, GitHub READMEs, AI chatbot answers |
+| 0:00–0:03 | **Hook** | Same text shown raw vs rendered. "You already use Markdown": chat apps, GitHub READMEs, Reddit comments, AI chatbot answers |
 | 0:03–0:06 | **What and why** | 2004, Gruber + Swartz. Plain text, readable raw, portable, future-proof, diffable, AI-native |
 | 0:06–0:16 | **The core 80%** (live) | Headings, paragraphs, **bold**/*italic*, lists (bulleted, numbered, nested), links, images, `inline code`, fenced code blocks, blockquotes, horizontal rules |
-| 0:16–0:21 | **Level up** | Task lists `- [ ]`, tables, Mermaid diagram teaser. Flavors: CommonMark vs GFM vs chat-app formatting |
+| 0:16–0:21 | **Level up** | Task lists `- [ ]`, a sneak peek at Markdown 201 (frontmatter, callouts, tables, footnotes, comments, diagrams). Flavors: CommonMark vs GFM vs chat-app formatting |
 | 0:21–0:26 | **Exercise** | Rewrite a messy plain-text meeting note into well-structured Markdown (starter file provided) |
-| 0:26–0:27 | **Wrap** | Cheat sheet handout, top tools and resources, where to go next |
+| 0:26–0:27 | **Wrap** | Cheat sheet handout, top tools and resources, and what's next: [Markdown 201](../markdown-201/README.md) |
 | 0:27–0:29 | **Q&A** | Questions come before the close, so the audience doesn't get the last word |
 | 0:29–0:30 | **Close** | Reveal: the deck is one Markdown file. End on one call to action, and stop |
 

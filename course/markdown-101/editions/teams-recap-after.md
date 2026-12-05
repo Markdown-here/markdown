@@ -17,19 +17,19 @@ type: Exercise
 
 ## Action items
 
+- [ ] Sam: **fix the login bug** (Monday)
+- [ ] Priya: move the user guide to GitHub (Friday)
+- [ ] Alex: redraw the architecture diagram in Mermaid (Friday)
+- [x] Jordan: book the demo room
+
+Or, as a table ([Markdown 201](https://markdown.here/courses/markdown-201/tables/)):
+
 | Owner | Task | Due |
 |---|---|---|
 | Sam | **Fix the login bug** | Monday |
 | Priya | Move the user guide to GitHub | Friday |
 | Alex | Redraw the architecture diagram in Mermaid | Friday |
 | Jordan | Book the demo room | Done |
-
-Or, as a task list:
-
-- [ ] Sam: **fix the login bug** (Monday)
-- [ ] Priya: move the user guide to GitHub (Friday)
-- [ ] Alex: redraw the architecture diagram in Mermaid (Friday)
-- [x] Jordan: book the demo room
 
 ## Links
 

@@ -52,11 +52,11 @@ frontmatter:
   description: Markdown 101 for Acme
 slide_dirs: [acme-slides]          # searched first
 insert:
-  - after: tables
+  - after: task-lists
     slides: [acme-wiki]            # acme-slides/acme-wiki.md
   - before: closing
     slides: [acme-style-guide]
-remove: [diagrams]
+remove: [coming-in-201]
 ```
 
 | To | Do this |

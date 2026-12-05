@@ -6,6 +6,7 @@ type: Slide
 
 - **Plain text** with a few symbols that mean formatting
 - Created in **2004** by John Gruber, with Aaron Swartz
+- Files end in **`.md`**, like `README.md` (sometimes `.markdown`)
 - Readable by humans **and** machines
 - Converts cleanly to HTML, Word, PDF, or slides
 - Markdown is a **writing format**, HTML is a publishing format

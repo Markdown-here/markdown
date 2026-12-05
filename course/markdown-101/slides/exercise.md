@@ -8,7 +8,7 @@ Open `exercise-before.md` from the course folder.
 
 1. Add a heading and a date
 2. Turn the decisions into a list
-3. Put the action items in a table or task list
+3. Put the action items in a task list
 4. Bold anything urgent
 
 **Bonus:** ask an AI chatbot to do it, then check what it got wrong.

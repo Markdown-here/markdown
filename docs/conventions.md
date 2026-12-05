@@ -34,7 +34,7 @@ Every reference is its own Markdown file with YAML frontmatter. Its `slug` is th
 
 | Folder | What's in it |
 |---|---|
-| [course/](../course/) | The Markdown 101 course, its editions, slides, and handouts |
+| [course/](../course/) | The Markdown 101 and 201 courses, their editions, slides, and handouts |
 | [references/](../references/) | One file per reference entry, plus the generated lists |
 | [templates/](../templates/) | Entry templates, based on [HAL_md](https://github.com/thephm/hal_md) |
 | [microsoft-atlassian/](../microsoft-atlassian/) | Markdown in a Microsoft 365, GitHub, and Confluence workplace. The core course stays tool-neutral |

@@ -12,6 +12,7 @@ Learn Markdown, try it, and find everything else worth knowing about it.
 |---|---|
 | [Markdown 101](course/markdown-101/README.md) | A 30-minute, hands-on course. Works with any editor |
 | [Markdown 101: Microsoft edition](course/markdown-101/editions/microsoft.md) | The same course using VS Code, Notepad, OneDrive, Teams, and Copilot |
+| [Markdown 201](course/markdown-201/README.md) | Frontmatter, callouts, tables, footnotes, comments, wikilinks, and diagrams. The next step after 101 |
 | [Cheat sheet](course/markdown-101/cheatsheet.md) | One page with the syntax you'll use every day |
 | [Cheat sheet: Microsoft edition](course/markdown-101/editions/microsoft-cheatsheet.md) | The same, plus Teams and VS Code tips |
 | [Exercise: before](course/markdown-101/exercise-before.md) and [after](course/markdown-101/exercise-after.md) | Turn a messy meeting note into clean Markdown |

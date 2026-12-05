@@ -107,6 +107,9 @@ li::marker { color: var(--brand); font-weight: 700; }
 /* Code */
 code {
   font-family: var(--mono);
+  /* Show what people type: no ligatures, so --> stays three characters */
+  font-variant-ligatures: none;
+  font-feature-settings: "liga" 0, "calt" 0;
   font-size: 0.86em;
   background: var(--accent-soft);
   color: #7a4b00;
