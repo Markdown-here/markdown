@@ -9,18 +9,18 @@ type: Slide
 **You type:**
 
 ```markdown
-| Left   | Centre | Right |
-|:-------|:------:|------:|
-| Coffee |   2    |  4.50 |
+| Left aligned | Centre | Right aligned |
+|:-------------|:------:|--------------:|
+| Coffee       |   2    |     Canadiano |
 ```
 
 **You get:**
 
 <div class="you-get">
 
-| Left | Centre | Right |
+| Left aligned | Centre | Right aligned |
 |:---|:---:|---:|
-| Coffee | 2 | 4.50 |
+| Coffee | 2 | Canadiano |
 
 </div>
 

@@ -334,3 +334,5 @@ a[class~="hx:bg-primary-600"]:is(:hover, :focus-visible) { background-color: var
 .content .you-get { background: #08303f; border: 1px solid #12404f; border-radius: 0.75rem; padding: 0.75rem 1.25rem; margin: 1rem 0 1.5rem; }
 .content .you-get > :first-child { margin-top: 0; }
 .content .you-get > :last-child { margin-bottom: 0; }
+/* Tables inside a You get pane: brighter lines on its lighter background */
+.content .you-get table, .content .you-get th, .content .you-get td { border-color: #4d7f8c !important; }

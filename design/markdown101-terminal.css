@@ -107,3 +107,6 @@ section.lead::after, section.break::after { color: var(--ink); background: rgba(
 
 footer { color: var(--muted); }
 section.lead footer, section.break footer { color: var(--muted); }
+
+/* Tables inside a You get pane: brighter lines, so they show on its lighter background */
+.you-get table, .you-get th, .you-get td { border-color: #4d7f8c; }
