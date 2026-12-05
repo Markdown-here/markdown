@@ -1457,6 +1457,27 @@
   },
   {
     "type": "Person",
+    "first_name": "Conor",
+    "last_name": "White-Sullivan",
+    "aliases": [
+      "Conaw"
+    ],
+    "slug": "conor-white-sullivan",
+    "x_id": "Conaw",
+    "province": "New Hampshire",
+    "country": "USA",
+    "state": "active",
+    "source": "tools/roam-research",
+    "added": "2026-12-05",
+    "updated": "",
+    "organizations": [],
+    "tags": [],
+    "id": "people/conor-white-sullivan",
+    "title": "Conor White-Sullivan",
+    "path": "references/people/conor-white-sullivan.md"
+  },
+  {
+    "type": "Person",
     "first_name": "Daniel",
     "last_name": "Jalkut",
     "aliases": [],
@@ -2064,6 +2085,29 @@
   },
   {
     "type": "Person",
+    "first_name": "Joshua",
+    "last_name": "Brown",
+    "aliases": [
+      "panterarocks49"
+    ],
+    "slug": "joshua-brown",
+    "github_id": "panterarocks49",
+    "linkedin_id": "joshua-brown-44412210a",
+    "city": "Fremont",
+    "province": "California",
+    "country": "USA",
+    "state": "active",
+    "source": "tools/roam-research",
+    "added": "2026-12-05",
+    "updated": "",
+    "organizations": [],
+    "tags": [],
+    "id": "people/joshua-brown",
+    "title": "Joshua Brown",
+    "path": "references/people/joshua-brown.md"
+  },
+  {
+    "type": "Person",
     "first_name": "Justin",
     "last_name": "Pot",
     "aliases": [],
@@ -2580,6 +2624,30 @@
     "id": "people/nathan-sobo",
     "title": "Nathan Sobo",
     "path": "references/people/nathan-sobo.md"
+  },
+  {
+    "type": "Person",
+    "first_name": "Nikita",
+    "last_name": "Prokopov",
+    "aliases": [
+      "tonsky"
+    ],
+    "slug": "nikita-prokopov",
+    "url": "https://tonsky.me/",
+    "github_id": "tonsky",
+    "linkedin_id": "prokopov",
+    "mastodon": "https://mastodon.online/@nikitonsky",
+    "city": "Berlin",
+    "country": "Germany",
+    "state": "active",
+    "source": "tools/roam-research",
+    "added": "2026-12-05",
+    "updated": "",
+    "organizations": [],
+    "tags": [],
+    "id": "people/nikita-prokopov",
+    "title": "Nikita Prokopov",
+    "path": "references/people/nikita-prokopov.md"
   },
   {
     "type": "Person",
@@ -4267,6 +4335,26 @@
     ],
     "id": "resources/r-markdown",
     "path": "references/resources/r-markdown.md"
+  },
+  {
+    "type": "Resource",
+    "slug": "roam-markdown-cheatsheet",
+    "title": "Roam Markdown Cheatsheet",
+    "url": "https://github.com/2b3pro/roam-research-mcp/blob/main/Roam_Markdown_Cheatsheet.md",
+    "people": [],
+    "organizations": [],
+    "state": "active",
+    "source": "personal use",
+    "added": "2026-12-05",
+    "updated": "",
+    "tags": [
+      "cheatsheet",
+      "ai",
+      "free",
+      "open-source"
+    ],
+    "id": "resources/roam-markdown-cheatsheet",
+    "path": "references/resources/roam-markdown-cheatsheet.md"
   },
   {
     "type": "Article",
@@ -11196,6 +11284,42 @@
     ],
     "id": "tools/rich-markdown-diff",
     "path": "references/tools/rich-markdown-diff.md"
+  },
+  {
+    "type": "App",
+    "slug": "roam-research",
+    "title": "Roam Research",
+    "aliases": [
+      "Roam"
+    ],
+    "url": "https://roamresearch.com/",
+    "x_id": "RoamResearch",
+    "slack": "https://join.slack.com/t/roamresearch/shared_invite/zt-3lnqn70o2-290u9Rdfk11Xs72UFVRtDw",
+    "email": "support@roamresearch.com",
+    "organizations": [],
+    "people": [
+      "conor-white-sullivan",
+      "joshua-brown",
+      "nikita-prokopov"
+    ],
+    "integrations": [],
+    "state": "active",
+    "source": "personal use",
+    "added": "2026-12-05",
+    "updated": "",
+    "tags": [
+      "tool",
+      "notes",
+      "web",
+      "macos",
+      "windows",
+      "linux",
+      "ios",
+      "android",
+      "paid"
+    ],
+    "id": "tools/roam-research",
+    "path": "references/tools/roam-research.md"
   },
   {
     "type": "App",

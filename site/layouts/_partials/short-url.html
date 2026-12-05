@@ -1,5 +1,5 @@
 {{- /* A URL shown short: the profile name for GitHub, LinkedIn, X, Instagram, YouTube,
-   Facebook, Threads, Twitch, Medium and Patreon, the iD for ORCID (owner/repo for a GitHub repo), otherwise the address without
+   Facebook, Threads, Twitch, Medium and Patreon, the workspace for a Slack invite, the iD for ORCID (owner/repo for a GitHub repo), otherwise the address without
    https:// and www. Used by render-link.html and content-begin.html. */ -}}
 {{- $u := urls.Parse . -}}
 {{- $host := strings.TrimPrefix "www." (lower $u.Host) -}}
@@ -17,6 +17,9 @@
 {{- else if and (eq $host "patreon.com") $segs -}}
   {{- /* patreon.com/name or patreon.com/cw/name */ -}}
   {{- $short = index $segs (sub (len $segs) 1) -}}
+{{- else if and (eq $host "join.slack.com") (ge (len $segs) 2) (eq (index $segs 0) "t") -}}
+  {{- /* A Slack invite: join.slack.com/t/workspace/shared_invite/... */ -}}
+  {{- $short = index $segs 1 -}}
 {{- else if and (eq $host "bsky.app") (eq (len $segs) 2) (eq (index $segs 0) "profile") -}}
   {{- $short = index $segs 1 -}}
 {{- else if and (eq $host "reddit.com") (eq (len $segs) 2) -}}

@@ -14,6 +14,7 @@ youtube_id:
 facebook_id: 
 reddit_id: 
 discord: 
+slack: 
 vcard: 
 mastodon: 
 threads: 
