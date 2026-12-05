@@ -11,7 +11,7 @@ country: Italy
 state: active
 source: tools/bear
 added: 2026-11-29
-updated:
+updated: 2026-12-05
 people:
   - 
 tags:
@@ -40,4 +40,4 @@ Small app company that makes [Bear](../tools/bear.md) and the Lettera app. Its t
 
 ## Notes
 
-- Founded in Parma, Italy, by three developer-designers who were friends. **(verify)** Its own site doesn't say this.
+- Founded in Parma, Italy, by three developer-designers who were friends.
