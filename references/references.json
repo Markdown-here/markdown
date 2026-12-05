@@ -567,11 +567,16 @@
     "title": "Shaking the Habitual",
     "aliases": [],
     "url": "https://shakingthehabitual.com/",
-    "people": [],
+    "email": "stuart@shakingthehabitual.com",
+    "city": "Glasgow",
+    "country": "United Kingdom",
+    "people": [
+      "stuart-marshall"
+    ],
     "state": "active",
     "source": "https://brettterpstra.com/2026/12/01/bretts-favorites-2026/",
     "added": "2026-12-04",
-    "updated": "",
+    "updated": "2026-12-05",
     "tags": [],
     "id": "organizations/shaking-the-habitual",
     "path": "references/organizations/shaking-the-habitual.md"
@@ -2865,6 +2870,31 @@
     "id": "people/stone",
     "title": "Stone",
     "path": "references/people/stone.md"
+  },
+  {
+    "type": "Person",
+    "first_name": "Stuart",
+    "last_name": "Marshall",
+    "aliases": [
+      "habitualshaker"
+    ],
+    "slug": "stuart-marshall",
+    "url": "https://shakingthehabitual.com/about.html",
+    "email": "stuart@shakingthehabitual.com",
+    "gitlab": "https://gitlab.com/habitualshaker",
+    "city": "Glasgow",
+    "country": "United Kingdom",
+    "state": "active",
+    "source": "organizations/shaking-the-habitual",
+    "added": "2026-12-05",
+    "updated": "",
+    "organizations": [
+      "shaking-the-habitual"
+    ],
+    "tags": [],
+    "id": "people/stuart-marshall",
+    "title": "Stuart Marshall",
+    "path": "references/people/stuart-marshall.md"
   },
   {
     "type": "Person",
@@ -11689,12 +11719,14 @@
     "organizations": [
       "shaking-the-habitual"
     ],
-    "people": [],
+    "people": [
+      "stuart-marshall"
+    ],
     "integrations": [],
     "state": "active",
     "source": "https://brettterpstra.com/2026/12/01/bretts-favorites-2026/",
     "added": "2026-12-04",
-    "updated": "",
+    "updated": "2026-12-05",
     "tags": [
       "tool",
       "editor",
