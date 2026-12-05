@@ -756,6 +756,32 @@
   },
   {
     "type": "Organization",
+    "slug": "web-dev-simplified",
+    "title": "Web Dev Simplified",
+    "aliases": [
+      "WDS"
+    ],
+    "url": "https://webdevsimplified.com/",
+    "github_id": "WebDevSimplified",
+    "x_id": "DevSimplified",
+    "youtube_id": "WebDevSimplified",
+    "discord": "https://discord.com/invite/7StTjnR",
+    "patreon": "https://www.patreon.com/cw/webdevsimplified",
+    "province": "Nebraska",
+    "country": "United States",
+    "people": [
+      "kyle-cook"
+    ],
+    "state": "active",
+    "source": "https://www.youtube.com/watch?v=_PPWWRV6gbA",
+    "added": "2026-12-05",
+    "updated": "",
+    "tags": [],
+    "id": "organizations/web-dev-simplified",
+    "path": "references/organizations/web-dev-simplified.md"
+  },
+  {
+    "type": "Organization",
     "slug": "wired",
     "title": "Wired",
     "aliases": [],
@@ -2120,6 +2146,27 @@
     "id": "people/kumar-ujjawal",
     "title": "Kumar Ujjawal",
     "path": "references/people/kumar-ujjawal.md"
+  },
+  {
+    "type": "Person",
+    "first_name": "Kyle",
+    "last_name": "Cook",
+    "aliases": [],
+    "slug": "kyle-cook",
+    "url": "https://webdevsimplified.com/",
+    "email": "kyle@webdevsimplified.com",
+    "youtube_id": "KyleCookWDS",
+    "state": "active",
+    "source": "https://www.youtube.com/@WebDevSimplified/about",
+    "added": "2026-12-05",
+    "updated": "",
+    "organizations": [
+      "web-dev-simplified"
+    ],
+    "tags": [],
+    "id": "people/kyle-cook",
+    "title": "Kyle Cook",
+    "path": "references/people/kyle-cook.md"
   },
   {
     "type": "Person",
@@ -3781,6 +3828,27 @@
     "path": "references/resources/markdown-best-practices-microsoft.md"
   },
   {
+    "type": "Resource",
+    "slug": "markdown-cheat-sheet-wds",
+    "title": "Markdown Cheat Sheet",
+    "url": "https://webdevsimplified.com/markdown-cheat-sheet.html",
+    "people": [
+      "kyle-cook"
+    ],
+    "organizations": [
+      "web-dev-simplified"
+    ],
+    "state": "active",
+    "source": "https://webdevsimplified.com/markdown-cheat-sheet.html",
+    "added": "2026-12-05",
+    "updated": "",
+    "tags": [
+      "cheatsheet"
+    ],
+    "id": "resources/markdown-cheat-sheet-wds",
+    "path": "references/resources/markdown-cheat-sheet-wds.md"
+  },
+  {
     "type": "Video",
     "slug": "markdown-crash-course-jenks",
     "title": "Comprehensive Markdown Crash Course",
@@ -3800,6 +3868,54 @@
     ],
     "id": "resources/markdown-crash-course-jenks",
     "path": "references/resources/markdown-crash-course-jenks.md"
+  },
+  {
+    "type": "Article",
+    "slug": "markdown-crash-course-wds",
+    "title": "Markdown Crash Course",
+    "url": "https://blog.webdevsimplified.com/2023-06/markdown-crash-course/",
+    "people": [
+      "kyle-cook"
+    ],
+    "organizations": [
+      "web-dev-simplified"
+    ],
+    "date": "2023-06-19",
+    "state": "active",
+    "source": "https://www.youtube.com/watch?v=_PPWWRV6gbA",
+    "added": "2026-12-05",
+    "updated": "",
+    "tags": [
+      "article",
+      "tutorial",
+      "free"
+    ],
+    "id": "resources/markdown-crash-course-wds",
+    "path": "references/resources/markdown-crash-course-wds.md"
+  },
+  {
+    "type": "Video",
+    "slug": "markdown-crash-course-wds-video",
+    "title": "The Only Markdown Crash Course You Will Ever Need",
+    "url": "https://www.youtube.com/watch?v=_PPWWRV6gbA",
+    "people": [
+      "kyle-cook"
+    ],
+    "organizations": [
+      "web-dev-simplified"
+    ],
+    "date": "2023-07-04",
+    "state": "active",
+    "source": "https://youtu.be/_PPWWRV6gbA",
+    "added": "2026-12-05",
+    "updated": "",
+    "tags": [
+      "video",
+      "tutorial",
+      "free"
+    ],
+    "id": "resources/markdown-crash-course-wds-video",
+    "path": "references/resources/markdown-crash-course-wds-video.md"
   },
   {
     "type": "Book",
@@ -6967,6 +7083,32 @@
     ],
     "id": "tools/inkwell",
     "path": "references/tools/inkwell.md"
+  },
+  {
+    "type": "App",
+    "slug": "interactive-markdown-editor-wds",
+    "title": "Interactive Markdown Editor",
+    "aliases": [],
+    "url": "https://blog.webdevsimplified.com/2023-06/markdown-crash-course/#interactive-markdown-editor",
+    "organizations": [
+      "web-dev-simplified"
+    ],
+    "people": [
+      "kyle-cook"
+    ],
+    "integrations": [],
+    "state": "active",
+    "source": "https://blog.webdevsimplified.com/2023-06/markdown-crash-course/#interactive-markdown-editor",
+    "added": "2026-12-05",
+    "updated": "",
+    "tags": [
+      "tool",
+      "editor",
+      "web",
+      "free"
+    ],
+    "id": "tools/interactive-markdown-editor-wds",
+    "path": "references/tools/interactive-markdown-editor-wds.md"
   },
   {
     "type": "App",

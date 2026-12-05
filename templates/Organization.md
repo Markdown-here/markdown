@@ -19,6 +19,7 @@ mastodon:
 threads: 
 twitch: 
 medium: 
+patreon: 
 pixelfed: 
 gitlab: 
 signal: 

@@ -195,6 +195,7 @@
       {{- with $fm.twitch }}{{ $shown = $shown | append . }}{{ end -}}
       {{- with $fm.medium }}{{ $shown = $shown | append . }}{{ end -}}
       {{- with $fm.orcid }}{{ $shown = $shown | append . }}{{ end -}}
+      {{- with $fm.patreon }}{{ $shown = $shown | append . }}{{ end -}}
       {{- with $fm.signal }}{{ $shown = $shown | append . }}{{ end -}}
       {{- with $fm.telegram }}{{ $shown = $shown | append . }}{{ end -}}
       {{- range $shown -}}

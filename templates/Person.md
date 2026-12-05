@@ -30,6 +30,7 @@ threads:
 twitch: 
 medium: 
 orcid: 
+patreon: 
 pixelfed: 
 gitlab: 
 signal: 
