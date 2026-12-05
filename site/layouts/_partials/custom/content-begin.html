@@ -25,7 +25,8 @@
   {{- $urls := slice -}}
   {{- with .Params.url }}{{ $urls = $urls | append . }}{{ end -}}
   {{- with .Params.github_id }}{{ $urls = $urls | append (printf "https://github.com/%s" (string .)) }}{{ end -}}
-  {{- with .Params.linkedin_id }}{{ $urls = $urls | append (printf "https://www.linkedin.com/%s/%s" (cond (eq $.Params.docType "Person") "in" "company") (string .)) }}{{ end -}}
+  {{- /* linkedin_id is a handle (in/ for people, company/ otherwise) or a path such as showcase/vs-code */ -}}
+  {{- with .Params.linkedin_id }}{{ $li := string . }}{{ if not (strings.Contains $li "/") }}{{ $li = printf "%s/%s" (cond (eq $.Params.docType "Person") "in" "company") $li }}{{ end }}{{ $urls = $urls | append (printf "https://www.linkedin.com/%s" $li) }}{{ end -}}
   {{- with .Params.x_id }}{{ $urls = $urls | append (printf "https://x.com/%s" (string .)) }}{{ end -}}
   {{- with .Params.instagram_id }}{{ $urls = $urls | append (printf "https://www.instagram.com/%s/" (string .)) }}{{ end -}}
   {{- with .Params.bsky_id }}{{ $urls = $urls | append (printf "https://bsky.app/profile/%s" .) }}{{ end -}}
@@ -46,6 +47,7 @@
   {{- with .Params.signal }}{{ $urls = $urls | append . }}{{ end -}}
   {{- with .Params.telegram }}{{ $urls = $urls | append . }}{{ end -}}
   {{- with .Params.matrix }}{{ $urls = $urls | append . }}{{ end -}}
+  {{- with .Params.tiktok }}{{ $urls = $urls | append . }}{{ end -}}
   {{- with .Params.fluxer }}{{ $urls = $urls | append . }}{{ end -}}
   {{- with .Params.email }}{{ $urls = $urls | append (printf "mailto:%s" .) }}{{ end -}}
   {{- /* Drop repeats, such as a url that is also the GitHub profile */ -}}
