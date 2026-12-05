@@ -17,7 +17,11 @@ Ship it on Friday.
 
 **You get:**
 
+<div class="you-get">
+
 Ship it on Friday.
+
+</div>
 
 <!--
 Markdown has no comments of its own, so we borrow HTML's. Ask: who has seen one of these in a README? A comment can also run over several lines. This deck's speaker notes are HTML comments too. Anyone who views the page source can read a comment, so never put passwords or private notes in one.

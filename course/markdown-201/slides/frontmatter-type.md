@@ -12,8 +12,9 @@ type: Meeting
 ---
 ```
 
-- `type` says what the file is: a meeting, a person, a how-to
-- Everything else is up to you
+- `type` says what the file is: a Meeting, a Person, a How-to
+- The types are yours: pick the ones that fit you or your organization
+- Everything else is up to you, but we suggest using [templates](https://markdown.here/tools/hal-md/)
 - Put it **first**, so people and AI tools see it straight away
 
 <!--

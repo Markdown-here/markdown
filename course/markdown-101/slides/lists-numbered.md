@@ -14,6 +14,10 @@ type: Slide
 
 **You get:**
 
+<div class="you-get">
+
 1. Open the file
 2. Make the change
 3. Save
+
+</div>

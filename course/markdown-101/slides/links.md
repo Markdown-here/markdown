@@ -12,7 +12,11 @@ type: Slide
 
 **You get:**
 
+<div class="you-get">
+
 [Markdown Here](https://www.markdown.here/)
+
+</div>
 
 <div class="tip">
 

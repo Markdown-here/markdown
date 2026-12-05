@@ -5,8 +5,8 @@ type: Slide
 ## Bold and italic
 
 <style scoped>
-p { margin: 0.25em 0; }
-pre { margin: 0.3em 0 0.6em; }
+section p { margin: 0.25em 0; }
+section pre { margin: 0.3em 0 0.6em; }
 </style>
 
 **You type:**
@@ -21,8 +21,12 @@ pre { margin: 0.3em 0 0.6em; }
 
 **You get:**
 
+<div class="you-get">
+
 **bold**
 
 *italic* or _italic_
 
 ***both***
+
+</div>

@@ -38,6 +38,7 @@ type: Slide
 - One slide per file. No `---` slide breaks outside code blocks.
 - Marp comments like `<!-- _class: lead -->` and speaker notes `<!-- ... -->` go in the slide file.
 - Link images relative to the slide file, for example `../../../media/diagram.svg`. The build fixes the paths.
+- Show an example as **You type:** (a `markdown` code block), then **You get:** with the result inside `<div class="you-get">` and `</div>`, each on its own line with blank lines around them. The theme and the website draw it as a pane under the code.
 - **Slide IDs are permanent.** Other decks point at them. Don't rename one; add a new slide instead.
 
 ## Make your own edition

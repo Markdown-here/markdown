@@ -12,7 +12,11 @@ Use `print()` to show text.
 
 **You get:**
 
+<div class="you-get">
+
 Use `print()` to show text.
+
+</div>
 
 <div class="tip">
 

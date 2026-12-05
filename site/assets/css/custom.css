@@ -320,12 +320,17 @@ a[class~="hx:bg-primary-600"]:is(:hover, :focus-visible) { background-color: var
 :root .content blockquote > :first-child { margin-top: 0; }
 :root .content blockquote > :last-child { margin-bottom: 0; }
 
-/* "Made in Markdown" line under course pages (_partials/custom/content-end.html) */
-.mdh-made { margin-top: 2.5rem; padding-top: 0.75rem; border-top: 1px solid rgba(143, 169, 161, 0.25); font-size: 0.875rem; color: #8fa9a1; }
+/* Slide pictures marked ![bg right:NN%] (_markup/render-image.html): the
+   page column is too narrow to put a diagram beside the code at a readable
+   size, so on the site it goes right under the code, as wide as the column. */
+.content:has(> p > img.mdh-bg-right) { display: flex; flex-direction: column; }
+.content:has(> p > img.mdh-bg-right) > .hextra-code-block { order: 1; }
+.content:has(> p > img.mdh-bg-right) > p:has(> img.mdh-bg-right) { order: 2; margin-top: 1.5rem; }
+.content:has(> p > img.mdh-bg-right) > .hextra-code-block ~ * { order: 3; }
+.content img.mdh-bg-right { display: block; width: 640px; max-width: 100%; height: auto; max-height: 20rem; object-fit: contain; border-radius: 0.75rem; }
 
-/* Slide pictures marked ![bg right:NN%] (_markup/render-image.html): beside
-   the code and bullets on wide screens, like on the slide; full width on phones */
-@media (min-width: 768px) {
-  .content img.mdh-bg-right { float: right; width: var(--mdh-bg-width, 40%); max-width: 45%; margin: 0 0 1rem 1.5rem; }
-  .content:has(img.mdh-bg-right) :is(.hextra-code-block, pre, ul, ol, table) { display: flow-root; }
-}
+/* "You get" panes from the slides (<div class="you-get">): the rendered
+   result, the same width as the code block above it, on a lighter background */
+.content .you-get { background: #08303f; border: 1px solid #12404f; border-radius: 0.75rem; padding: 0.75rem 1.25rem; margin: 1rem 0 1.5rem; }
+.content .you-get > :first-child { margin-top: 0; }
+.content .you-get > :last-child { margin-bottom: 0; }

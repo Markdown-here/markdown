@@ -2,14 +2,19 @@
 type: Slide
 ---
 
-## Comments in other apps
+## Comments in apps
+
+<style scoped>
+section td:first-child, section td code { white-space: nowrap; }
+section table { font-size: 0.85em; }
+</style>
 
 | App | You type | Good to know |
 |---|---|---|
 | Most apps | `<!-- note -->` | Works almost everywhere |
-| Any app, hidden from the HTML too | `[//]: # (note)` | Blank line above, no parentheses inside |
+| Any app | `[//]: # (note)` | Hidden from the HTML too. Blank line above, no parentheses inside |
 | [Obsidian](https://markdown.here/tools/obsidian/) | `%% note %%` | Other apps show the `%%` |
-| [MDX](https://markdown.here/tools/mdx/), Markdown with React | `{/* note */}` | HTML comments don't work |
+| [MDX](https://markdown.here/tools/mdx/) | `{/* note */}` | HTML comments don't work |
 
 The first two are part of CommonMark and GitHub Markdown. The last two only work in their own apps.
 

@@ -19,4 +19,9 @@
 
 /* Sequence diagrams and Gantt charts: text big enough to read on a slide */
 text.actor, .messageText { font-size: 22px !important; }
+.messageText { transform: translateY(-5px); }
 .tick text { font-size: 18px !important; fill: #8fa9a1 !important; }
+
+/* Gantt charts: no grey band behind the bars, quiet grid lines */
+.section0, .section1, .section2, .section3 { fill: none !important; }
+.grid .tick line { stroke: #24485a !important; }

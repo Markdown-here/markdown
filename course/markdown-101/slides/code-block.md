@@ -17,7 +17,11 @@ for name in ["Ana", "Ben"]:
 
 **You get:**
 
+<div class="you-get">
+
 ```python
 for name in ["Ana", "Ben"]:
     print(f"Hello, {name}!")
 ```
+
+</div>
