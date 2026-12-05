@@ -280,7 +280,7 @@
     "state": "active",
     "source": "personal use",
     "added": "2026-11-22",
-    "updated": "2026-11-30",
+    "updated": "2026-12-05",
     "organizations": [
       "microsoft"
     ],
@@ -515,6 +515,21 @@
     "tags": [],
     "id": "organizations/morrowfield-labs",
     "path": "references/organizations/morrowfield-labs.md"
+  },
+  {
+    "type": "Organization",
+    "slug": "netlify",
+    "title": "Netlify",
+    "aliases": [],
+    "url": "https://www.netlify.com/",
+    "state": "active",
+    "source": "tools/gatsby",
+    "added": "2026-12-05",
+    "updated": "",
+    "people": [],
+    "tags": [],
+    "id": "organizations/netlify",
+    "path": "references/organizations/netlify.md"
   },
   {
     "type": "Organization",
@@ -2170,6 +2185,26 @@
   },
   {
     "type": "Person",
+    "first_name": "Kyle",
+    "last_name": "Mathews",
+    "aliases": [
+      "KyleAMathews"
+    ],
+    "slug": "kyle-mathews",
+    "url": "https://www.bricolage.io/",
+    "github_id": "KyleAMathews",
+    "state": "active",
+    "source": "tools/gatsby",
+    "added": "2026-12-05",
+    "updated": "",
+    "organizations": [],
+    "tags": [],
+    "id": "people/kyle-mathews",
+    "title": "Kyle Mathews",
+    "path": "references/people/kyle-mathews.md"
+  },
+  {
+    "type": "Person",
     "first_name": "Laurent",
     "last_name": "Cozic",
     "aliases": [],
@@ -3127,6 +3162,29 @@
     "id": "people/tom-christie",
     "title": "Tom Christie",
     "path": "references/people/tom-christie.md"
+  },
+  {
+    "type": "Person",
+    "first_name": "Tom",
+    "last_name": "Preston-Werner",
+    "aliases": [
+      "mojombo"
+    ],
+    "slug": "tom-preston-werner",
+    "url": "https://tom.preston-werner.com/",
+    "github_id": "mojombo",
+    "x_id": "mojombo",
+    "state": "active",
+    "source": "tools/jekyll",
+    "added": "2026-12-05",
+    "updated": "",
+    "organizations": [
+      "github"
+    ],
+    "tags": [],
+    "id": "people/tom-preston-werner",
+    "title": "Tom Preston-Werner",
+    "path": "references/people/tom-preston-werner.md"
   },
   {
     "type": "Person",
@@ -6337,6 +6395,37 @@
   },
   {
     "type": "App",
+    "slug": "gatsby",
+    "title": "Gatsby",
+    "aliases": [
+      "GatsbyJS"
+    ],
+    "url": "https://www.gatsbyjs.com/",
+    "organizations": [
+      "netlify"
+    ],
+    "people": [
+      "kyle-mathews"
+    ],
+    "integrations": [
+      "remark-unified",
+      "mdx"
+    ],
+    "state": "active",
+    "source": "https://www.gatsbyjs.com/",
+    "added": "2026-12-05",
+    "updated": "",
+    "tags": [
+      "tool",
+      "static-site",
+      "cli",
+      "open-source"
+    ],
+    "id": "tools/gatsby",
+    "path": "references/tools/gatsby.md"
+  },
+  {
+    "type": "App",
     "slug": "ghostmd",
     "title": "GhostMD",
     "aliases": [],
@@ -7118,13 +7207,17 @@
     "url": "https://jekyllrb.com/",
     "organizations": [],
     "people": [
+      "tom-preston-werner",
       "ben-balter"
     ],
-    "integrations": [],
+    "integrations": [
+      "kramdown",
+      "github-pages"
+    ],
     "state": "active",
     "source": "resources/the-markdown-guide-book",
     "added": "2026-11-29",
-    "updated": "2026-11-29",
+    "updated": "2026-12-05",
     "tags": [
       "tool",
       "static-site",
@@ -7358,7 +7451,7 @@
     "state": "active",
     "source": "c:\notes",
     "added": "2026-11-29",
-    "updated": "",
+    "updated": "2026-12-05",
     "tags": [
       "tool",
       "library",
@@ -10981,7 +11074,7 @@
     "state": "active",
     "source": "tools/mdx",
     "added": "2026-12-05",
-    "updated": "",
+    "updated": "2026-12-05",
     "tags": [
       "tool",
       "library",

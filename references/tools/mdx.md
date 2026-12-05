@@ -25,7 +25,7 @@ tags:
 
 ## Summary
 
-Markdown with JSX: import components, such as charts or alerts, and use them inside Markdown content. An `.mdx` file mixes normal Markdown with `import` and `export` lines, JSX tags like `<Chart year={year} />`, and JavaScript expressions in curly braces, like `{1 + 1}`. The compiler turns the whole file into JavaScript, and it works with React, Preact, and Vue. Good for docs and blogs that need live examples or interactive charts. [Docusaurus](docusaurus.md) is built on it.
+Markdown with JSX: import components, such as charts or alerts, and use them inside Markdown content. An `.mdx` file mixes normal Markdown with `import` and `export` lines, JSX tags like `<Chart year={year} />`, and JavaScript expressions in curly braces, like `{1 + 1}`. The compiler turns the whole file into JavaScript, and it works with React, Preact, and Vue. Good for docs and blogs that need live examples or interactive charts. [Docusaurus](docusaurus.md) is built on it, and [Gatsby](gatsby.md) supports it through its official `gatsby-plugin-mdx` plugin.
 
 Under the hood MDX is [remark](remark-unified.md) plus the `remark-mdx` plugin, which teaches the parser JSX, imports, exports, and expressions. So you can pass any remark plugin in through the `remarkPlugins` option, such as one for GFM tables or math. Part of the [unified](unified.md) family. MIT licensed.
 

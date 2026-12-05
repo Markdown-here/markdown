@@ -8,7 +8,7 @@ url: https://github.com/
 state: active
 source: personal use
 added: 2026-11-22
-updated: 2026-11-30
+updated: 2026-12-05
 organizations:
   - microsoft
 people:
@@ -36,7 +36,7 @@ Maintains [GitHub Flavored Markdown](../resources/gfm-spec.md), likely the most 
 
 ## People
 
-- 
+- [Tom Preston-Werner](../people/tom-preston-werner.md) - co-founder
 
 ## Organizations
 
