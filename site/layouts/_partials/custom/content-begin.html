@@ -35,6 +35,7 @@
   {{- with .Params.discord }}{{ $urls = $urls | append . }}{{ end -}}
   {{- with .Params.vcard }}{{ $urls = $urls | append . }}{{ end -}}
   {{- with .Params.mastodon }}{{ $urls = $urls | append . }}{{ end -}}
+  {{- with .Params.threads }}{{ $urls = $urls | append . }}{{ end -}}
   {{- with .Params.gitlab }}{{ $urls = $urls | append . }}{{ end -}}
   {{- with .Params.pixelfed }}{{ $urls = $urls | append . }}{{ end -}}
   {{- with .Params.signal }}{{ $urls = $urls | append . }}{{ end -}}

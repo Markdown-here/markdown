@@ -778,13 +778,28 @@
     "type": "Organization",
     "slug": "zengobi",
     "title": "Zengobi",
-    "aliases": [],
+    "aliases": [
+      "Zengobi, Inc.",
+      "Zengobi Software"
+    ],
     "url": "https://www.zengobi.com/",
-    "people": [],
+    "x_id": "zengobi",
+    "bsky_id": "zengobi.com",
+    "mastodon": "https://mastodon.social/@zengobi",
+    "threads": "https://www.threads.net/@zengobi",
+    "facebook_id": "zengobi",
+    "youtube_id": "zengobi",
+    "email": "support@zengobi.com",
+    "city": "Raleigh",
+    "province": "North Carolina",
+    "country": "USA",
     "state": "active",
     "source": "https://brettterpstra.com/2026/12/01/bretts-favorites-2026/",
     "added": "2026-12-04",
-    "updated": "",
+    "updated": "2026-12-05",
+    "people": [
+      "george-browning"
+    ],
     "tags": [],
     "id": "organizations/zengobi",
     "path": "references/organizations/zengobi.md"
@@ -1621,6 +1636,25 @@
     "id": "people/fletcher-penney",
     "title": "Fletcher Penney",
     "path": "references/people/fletcher-penney.md"
+  },
+  {
+    "type": "Person",
+    "first_name": "George",
+    "last_name": "Browning",
+    "aliases": [],
+    "slug": "george-browning",
+    "url": "",
+    "state": "active",
+    "source": "organizations/zengobi",
+    "added": "2026-12-05",
+    "updated": "",
+    "organizations": [
+      "zengobi"
+    ],
+    "tags": [],
+    "id": "people/george-browning",
+    "title": "George Browning",
+    "path": "references/people/george-browning.md"
   },
   {
     "type": "Person",
@@ -5248,12 +5282,14 @@
     "organizations": [
       "zengobi"
     ],
-    "people": [],
+    "people": [
+      "george-browning"
+    ],
     "integrations": [],
     "state": "active",
     "source": "https://brettterpstra.com/2026/12/01/bretts-favorites-2026/",
     "added": "2026-12-04",
-    "updated": "",
+    "updated": "2026-12-05",
     "tags": [
       "tool",
       "notes",

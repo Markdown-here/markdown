@@ -56,7 +56,7 @@ tags:
 
 ## People
 
-- 
+- [George Browning](george-browning.md) - guest on Systematic #34, 2013
 
 ## Notes
 

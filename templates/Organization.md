@@ -16,6 +16,7 @@ reddit_id:
 discord: 
 vcard: 
 mastodon: 
+threads: 
 pixelfed: 
 gitlab: 
 signal: 
