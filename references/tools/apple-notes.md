@@ -38,9 +38,6 @@ The notes app built into Mac, iPhone, and iPad, made by [Apple](../organizations
 
 ## Quotes
 
-> Apple Notes should be WYSIWYG
-> [John Gruber](../people/john-gruber.md)
-
 > it would be a huge mistake for Apple to make Apple Notes a "Markdown editor"
 > [John Gruber](../people/john-gruber.md), in [his post on the Notes Markdown export rumour](../resources/apple-notes-markdown-export-gruber.md) [4]
 
