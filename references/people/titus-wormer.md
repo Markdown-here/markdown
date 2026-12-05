@@ -13,7 +13,7 @@ email: tituswormer@gmail.com
 state: active
 source: tools/micromark
 added: 2026-11-29
-updated: 2026-12-02
+updated: 2026-12-05
 organizations:
   - 
 tags:
@@ -35,6 +35,8 @@ tags:
 
 - [markdown-rs](../tools/markdown-rs.md) - Technology
 - [micromark](../tools/micromark.md) - Technology
+- [remark (unified)](../tools/remark-unified.md) - Technology
+- [unified](../tools/unified.md) - Technology
 
 ## Positions
 

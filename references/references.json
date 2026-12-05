@@ -709,6 +709,26 @@
   },
   {
     "type": "Organization",
+    "slug": "unified-collective",
+    "title": "unified collective",
+    "aliases": [
+      "unifiedjs"
+    ],
+    "url": "https://unifiedjs.com/",
+    "github_id": "unifiedjs",
+    "state": "active",
+    "source": "tools/remark-unified",
+    "added": "2026-12-05",
+    "updated": "",
+    "people": [],
+    "tags": [
+      "open-source"
+    ],
+    "id": "organizations/unified-collective",
+    "path": "references/organizations/unified-collective.md"
+  },
+  {
+    "type": "Organization",
     "slug": "vivaldi-technologies",
     "title": "Vivaldi Technologies",
     "aliases": [
@@ -3004,7 +3024,7 @@
     "state": "active",
     "source": "tools/micromark",
     "added": "2026-11-29",
-    "updated": "2026-12-02",
+    "updated": "2026-12-05",
     "organizations": [],
     "tags": [],
     "id": "people/titus-wormer",
@@ -8842,13 +8862,17 @@
     "title": "MDX",
     "aliases": [],
     "url": "https://mdxjs.com/",
-    "organizations": [],
-    "people": [],
+    "organizations": [
+      "unified-collective"
+    ],
+    "people": [
+      "titus-wormer"
+    ],
     "integrations": [],
     "state": "active",
     "source": "tools/docusaurus",
     "added": "2026-11-29",
-    "updated": "",
+    "updated": "2026-12-05",
     "tags": [
       "tool",
       "library",
@@ -10714,7 +10738,7 @@
     "state": "stale",
     "source": "references/inbox.md",
     "added": "2026-11-22",
-    "updated": "",
+    "updated": "2026-12-05",
     "tags": [
       "tool",
       "slides",
@@ -10725,6 +10749,35 @@
     ],
     "id": "tools/remark",
     "path": "references/tools/remark.md"
+  },
+  {
+    "type": "Technology",
+    "slug": "remark-unified",
+    "title": "remark (unified)",
+    "aliases": [
+      "remark-parse",
+      "remark-cli"
+    ],
+    "url": "https://github.com/remarkjs/remark",
+    "organizations": [
+      "unified-collective"
+    ],
+    "people": [
+      "titus-wormer"
+    ],
+    "integrations": [],
+    "state": "active",
+    "source": "tools/mdx",
+    "added": "2026-12-05",
+    "updated": "",
+    "tags": [
+      "tool",
+      "library",
+      "cli",
+      "open-source"
+    ],
+    "id": "tools/remark-unified",
+    "path": "references/tools/remark-unified.md"
   },
   {
     "type": "App",
@@ -11935,6 +11988,33 @@
     ],
     "id": "tools/ulysses",
     "path": "references/tools/ulysses.md"
+  },
+  {
+    "type": "Technology",
+    "slug": "unified",
+    "title": "unified",
+    "aliases": [
+      "unifiedjs"
+    ],
+    "url": "https://unifiedjs.com/",
+    "organizations": [
+      "unified-collective"
+    ],
+    "people": [
+      "titus-wormer"
+    ],
+    "integrations": [],
+    "state": "active",
+    "source": "tools/mdx",
+    "added": "2026-12-05",
+    "updated": "",
+    "tags": [
+      "tool",
+      "library",
+      "open-source"
+    ],
+    "id": "tools/unified",
+    "path": "references/tools/unified.md"
   },
   {
     "type": "App",

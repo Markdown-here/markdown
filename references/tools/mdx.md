@@ -6,15 +6,15 @@ aliases:
   - 
 url: https://mdxjs.com/
 organizations:
-  - 
+  - unified-collective
 people:
-  - 
+  - titus-wormer
 integrations:
   - 
 state: active
 source: tools/docusaurus
 added: 2026-11-29
-updated:
+updated: 2026-12-05
 tags:
   - tool
   - library
@@ -25,7 +25,9 @@ tags:
 
 ## Summary
 
-Markdown with JSX: import components, such as charts or alerts, and use them inside Markdown content. [Docusaurus](docusaurus.md) is built on it.
+Markdown with JSX: import components, such as charts or alerts, and use them inside Markdown content. An `.mdx` file mixes normal Markdown with `import` and `export` lines, JSX tags like `<Chart year={year} />`, and JavaScript expressions in curly braces, like `{1 + 1}`. The compiler turns the whole file into JavaScript, and it works with React, Preact, and Vue. Good for docs and blogs that need live examples or interactive charts. [Docusaurus](docusaurus.md) is built on it.
+
+Under the hood MDX is [remark](remark-unified.md) plus the `remark-mdx` plugin, which teaches the parser JSX, imports, exports, and expressions. So you can pass any remark plugin in through the `remarkPlugins` option, such as one for GFM tables or math. Part of the [unified](unified.md) family. MIT licensed.
 
 ## Quotes
 
@@ -34,6 +36,16 @@ Markdown with JSX: import components, such as charts or alerts, and use them ins
 ## References
 
 1. <https://mdxjs.com/>
+2. <https://github.com/mdx-js/mdx>
+3. <https://mdxjs.com/community/about/>
+
+## People
+
+- [Titus Wormer](../people/titus-wormer.md) - author of remark-mdx
+
+## Organizations
+
+- [unified collective](../organizations/unified-collective.md) - governs the project
 
 ## Notes
 

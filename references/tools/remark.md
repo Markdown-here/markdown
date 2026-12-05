@@ -14,7 +14,7 @@ integrations:
 state: stale
 source: references/inbox.md
 added: 2026-11-22
-updated: 
+updated: 2026-12-05
 tags:
   - tool
   - slides
@@ -28,7 +28,7 @@ tags:
 
 ## Summary
 
-A small in-browser slideshow tool: Markdown goes in a `<textarea>` in one HTML file, and remark turns it into slides. Simple and long-lived, but little active development. Not to be confused with the unrelated `remark` Markdown processor in the unified ecosystem.
+A small in-browser slideshow tool: Markdown goes in a `<textarea>` in one HTML file, and remark turns it into slides. Simple and long-lived, but little active development. Not to be confused with the unrelated [remark Markdown processor](remark-unified.md) in the [unified](unified.md) ecosystem.
 
 ## References
 
