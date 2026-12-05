@@ -7,10 +7,13 @@ aliases:
 url: https://flooflogic.com/
 github_id: FloofLogic
 x_id: FloofLogic
+city: Austin
+province: Texas
+country: USA
 state: active
 source: tools/mardo
 added: 2026-12-04
-updated:
+updated: 2026-12-05
 people:
   - 
 tags:
@@ -35,4 +38,4 @@ Independent software lab that makes [Mardo](../tools/mardo.md), a native Markdow
 
 ## Notes
 
-- Its site doesn't say where it's based or who runs it.
+- Based in Austin, Texas, per Bob. Its GitHub account gives only "United States of America", and its site doesn't say where it's based or who runs it. **(verify)** [2]
