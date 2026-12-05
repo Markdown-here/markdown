@@ -17,6 +17,8 @@ discord:
 vcard: 
 mastodon: 
 threads: 
+twitch: 
+medium: 
 pixelfed: 
 gitlab: 
 signal: 

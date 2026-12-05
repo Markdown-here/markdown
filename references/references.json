@@ -1291,6 +1291,38 @@
   },
   {
     "type": "Person",
+    "first_name": "Bryan",
+    "last_name": "Jenks",
+    "aliases": [
+      "tallguyjenks"
+    ],
+    "slug": "bryan-jenks",
+    "url": "https://www.bryanjenks.dev/",
+    "email": "bryanjenks@protonmail.com",
+    "github_id": "tallguyjenks",
+    "linkedin_id": "bryanjenks",
+    "x_id": "tallguyjenks",
+    "instagram_id": "tallguyjenks",
+    "youtube_id": "BryanJenks",
+    "discord": "https://discord.gg/MxCVshN",
+    "twitch": "https://m.twitch.tv/tallguyjenks/home",
+    "medium": "https://medium.com/@tallguyjenks",
+    "orcid": "https://orcid.org/0000-0002-9604-3069",
+    "city": "Sacramento",
+    "province": "California",
+    "country": "USA",
+    "state": "active",
+    "source": "personal use",
+    "added": "2026-12-05",
+    "updated": "",
+    "organizations": [],
+    "tags": [],
+    "id": "people/bryan-jenks",
+    "title": "Bryan Jenks",
+    "path": "references/people/bryan-jenks.md"
+  },
+  {
+    "type": "Person",
     "first_name": "Carsten",
     "last_name": "Dominik",
     "aliases": [],
@@ -3376,6 +3408,23 @@
   },
   {
     "type": "Resource",
+    "slug": "custom-css-mermaid-flow-charts-jenks",
+    "title": "My Custom CSS & Mermaid Flow Charts",
+    "url": "https://bryanjenkstech.ck.page/d4ec0713d5",
+    "people": [
+      "bryan-jenks"
+    ],
+    "organizations": [],
+    "state": "active",
+    "source": "people/bryan-jenks",
+    "added": "2026-12-05",
+    "updated": "",
+    "tags": [],
+    "id": "resources/custom-css-mermaid-flow-charts-jenks",
+    "path": "references/resources/custom-css-mermaid-flow-charts-jenks.md"
+  },
+  {
+    "type": "Resource",
     "slug": "daring-fireball-markdown",
     "title": "Markdown (Daring Fireball)",
     "url": "https://daringfireball.net/projects/markdown/",
@@ -3730,6 +3779,27 @@
     ],
     "id": "resources/markdown-best-practices-microsoft",
     "path": "references/resources/markdown-best-practices-microsoft.md"
+  },
+  {
+    "type": "Video",
+    "slug": "markdown-crash-course-jenks",
+    "title": "Comprehensive Markdown Crash Course",
+    "url": "https://www.youtube.com/watch?v=FEa2diI2qgA",
+    "people": [
+      "bryan-jenks"
+    ],
+    "organizations": [],
+    "state": "active",
+    "source": "people/bryan-jenks",
+    "added": "2026-12-05",
+    "updated": "",
+    "tags": [
+      "video",
+      "tutorial",
+      "free"
+    ],
+    "id": "resources/markdown-crash-course-jenks",
+    "path": "references/resources/markdown-crash-course-jenks.md"
   },
   {
     "type": "Book",

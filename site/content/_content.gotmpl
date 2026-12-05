@@ -185,6 +185,9 @@
       {{- with $fm.vcard }}{{ $shown = $shown | append . }}{{ end -}}
       {{- with $fm.mastodon }}{{ $shown = $shown | append . }}{{ end -}}
       {{- with $fm.threads }}{{ $shown = $shown | append . }}{{ end -}}
+      {{- with $fm.twitch }}{{ $shown = $shown | append . }}{{ end -}}
+      {{- with $fm.medium }}{{ $shown = $shown | append . }}{{ end -}}
+      {{- with $fm.orcid }}{{ $shown = $shown | append . }}{{ end -}}
       {{- with $fm.signal }}{{ $shown = $shown | append . }}{{ end -}}
       {{- with $fm.telegram }}{{ $shown = $shown | append . }}{{ end -}}
       {{- range $shown -}}
