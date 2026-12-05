@@ -1057,7 +1057,7 @@
     "state": "active",
     "source": "tools/gitwriter",
     "added": "2026-11-29",
-    "updated": "",
+    "updated": "2026-12-05",
     "organizations": [],
     "tags": [],
     "id": "people/anil-dash",
@@ -1995,7 +1995,7 @@
     "state": "active",
     "source": "personal use",
     "added": "2026-11-22",
-    "updated": "2026-11-24",
+    "updated": "2026-12-05",
     "organizations": [],
     "tags": [],
     "id": "people/john-gruber",
@@ -3636,6 +3636,29 @@
     ],
     "id": "resources/dive-into-markdown",
     "path": "references/resources/dive-into-markdown.md"
+  },
+  {
+    "type": "Video",
+    "slug": "epic-story-of-markdown-vergecast",
+    "title": "The epic story of Markdown",
+    "url": "https://www.youtube.com/watch?v=arjKK7fRtSA",
+    "people": [
+      "john-gruber",
+      "anil-dash"
+    ],
+    "organizations": [],
+    "date": "2026-06-15",
+    "state": "active",
+    "source": "https://youtu.be/arjKK7fRtSA",
+    "added": "2026-12-05",
+    "updated": "",
+    "tags": [
+      "video",
+      "history",
+      "free"
+    ],
+    "id": "resources/epic-story-of-markdown-vergecast",
+    "path": "references/resources/epic-story-of-markdown-vergecast.md"
   },
   {
     "type": "Article",

@@ -33,3 +33,4 @@ tags:
 ## Notes
 
 - Published 2026-01-09. Linked from the [GitWriter](../tools/gitwriter.md) site.
+- Gruber and Dash tell the same story on video: [The epic story of Markdown](epic-story-of-markdown-vergecast.md).

@@ -10,7 +10,7 @@ linkedin_id: anildash
 state: active
 source: tools/gitwriter
 added: 2026-11-29
-updated:
+updated: 2026-12-05
 organizations:
   - 
 tags:
@@ -31,6 +31,7 @@ tags:
 ## Products
 
 - [How Markdown Took Over the World](../resources/how-markdown-took-over-the-world.md) - Article
+- [The epic story of Markdown](../resources/epic-story-of-markdown-vergecast.md) - Video
 
 ## Positions
 

@@ -9,7 +9,7 @@ url: https://daringfireball.net/
 state: active
 source: personal use
 added: 2026-11-22
-updated: 2026-11-24
+updated: 2026-12-05
 organizations:
   - 
 tags:
@@ -30,6 +30,7 @@ tags:
 
 - [Markdown](../resources/daring-fireball-markdown.md) - Resource
 - Posts: [Introducing Markdown](../resources/introducing-markdown.md), [Dive Into Markdown](../resources/dive-into-markdown.md), [Marcia, Marcia, Markdown](../resources/marcia-marcia-markdown.md), [Markdown 1.0](../resources/markdown-1-0.md), [Markdown Licensing](../resources/markdown-licensing.md), [Unordered Lists in Markdown](../resources/unordered-lists-in-markdown.md)
+- [The epic story of Markdown](../resources/epic-story-of-markdown-vergecast.md) - Video
 
 ## Positions
 
