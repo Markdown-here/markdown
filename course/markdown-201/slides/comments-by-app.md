@@ -9,14 +9,14 @@ section td:first-child, section td code { white-space: nowrap; }
 section table { font-size: 0.85em; }
 </style>
 
+The first two are part of CommonMark and GitHub Markdown. The last two only work in their own apps.
+
 | App | You type | Good to know |
 |---|---|---|
 | Most apps | `<!-- note -->` | Works almost everywhere |
 | Any app | `[//]: # (note)` | Hidden from the HTML too. Blank line above, no parentheses inside |
 | [Obsidian](https://markdown.here/tools/obsidian/) | `%% note %%` | Other apps show the `%%` |
 | [MDX](https://markdown.here/tools/mdx/) | `{/* note */}` | HTML comments don't work |
-
-The first two are part of CommonMark and GitHub Markdown. The last two only work in their own apps.
 
 **Shortcut:** in [VS Code](https://markdown.here/tools/vs-code/), select a line and press `Ctrl+/` (`Cmd+/` on a Mac) to wrap it in `<!-- -->`. Press it again to undo.
 

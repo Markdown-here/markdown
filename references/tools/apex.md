@@ -38,10 +38,6 @@ Install it with Homebrew, download a release for macOS or Linux, or build it fro
 
 ## Quotes
 
-> Universal Markdown Processor compatible with CommonMark, GFM, MultiMarkdown, Kramdown, mmark, and more
->
-> From the [Apex GitHub repository](https://github.com/ApexMarkdown/apex) description [2]
-
 > There are so many variations of Markdown, extending its features in all kinds of ways. But picking one flavor means giving up the features of another flavor. So I'm building Apex with the goal of making all of the most popular features of various processors available in one tool.
 >
 > From the [Apex GitHub repository](https://github.com/ApexMarkdown/apex) README [2]
@@ -58,4 +54,4 @@ Install it with Homebrew, download a release for macOS or Linux, or build it fro
 
 ## Notes
 
-- [nvALT](nvalt.md)'s preview uses it, and so does [Marked QL](marked-ql.md).
+- [nvALT](nvalt.md)'s preview uses it.

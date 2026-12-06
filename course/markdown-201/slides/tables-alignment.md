@@ -2,9 +2,9 @@
 type: Slide
 ---
 
-## Line up the table columns
+## Table alignment
 
-- Use a full colon `:` to adjust column alignment
+Use a full colon `:` to adjust the column alignment.
 
 **You type:**
 

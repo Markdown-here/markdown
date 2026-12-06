@@ -4,8 +4,7 @@ type: Slide
 
 ## Comments
 
-- Hidden on the page, but still in the file and often in the HTML. **Keep secrets out.**
-- Part of [CommonMark](https://markdown.here/organizations/commonmark/) and [GitHub Flavored Markdown](https://markdown.here/resources/gfm-spec/), which both allow HTML
+There are multiple ways to create comments. With this approach, they are hidden on the page, but are still in the file and often in generated HTML. **Keep secrets out.**. Part of CommonMark and GitHub Flavored Markdown as both allow HTML.
 
 **You type:**
 
