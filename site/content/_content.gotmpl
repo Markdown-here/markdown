@@ -163,7 +163,7 @@
             {{- $entry := partial "parse.html" (resources.Get (printf "src/%s" $e.path)).Content -}}
             {{- $summary := partial "summary.html" $entry.body | replaceRE `\[([^\]]+)\]\([^)]*\)` "$1" | replaceRE "[`*]" "" -}}
             {{- with findRESubmatch `^(.+?[.!?])(\s|$)` $summary 1 -}}{{- $summary = index (index . 0) 1 -}}{{- end -}}
-            {{- $card := partial "card.html" (dict "href" (relURL (printf "%s/" $e.id)) "title" $e.title "desc" $summary "tags" ($e.tags | default slice) "logo" (partial "logo-path.html" $e.id)) -}}
+            {{- $card := partial "card.html" (dict "href" (relURL (printf "%s/" $e.id)) "title" $e.title "desc" $summary "tags" ($e.tags | default slice) "logo" (partial "logo-path.html" $e.id) "photo" (cond (hasPrefix $e.id "people/") ($e.image | default "") "")) -}}
             {{- $cards = $cards | append (dict "sort" (lower $e.title) "card" $card) -}}
           {{- end -}}
         {{- end -}}
