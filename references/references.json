@@ -1961,6 +1961,30 @@
   },
   {
     "type": "Person",
+    "first_name": "Iko",
+    "last_name": "",
+    "aliases": [
+      "François",
+      "Iko-jdr"
+    ],
+    "slug": "iko",
+    "url": "https://www.ateliereffe.com/",
+    "email": "contact@ateliereffe.com",
+    "github_id": "Iko-jdr",
+    "bsky_id": "thelostbaystudio.com",
+    "mastodon": "https://mastodon.design/@iko",
+    "state": "active",
+    "source": "tools/pixel-and-paper",
+    "added": "2026-12-06",
+    "updated": "",
+    "organizations": [],
+    "tags": [],
+    "id": "people/iko",
+    "title": "Iko",
+    "path": "references/people/iko.md"
+  },
+  {
+    "type": "Person",
     "first_name": "Jason",
     "last_name": "Blevins",
     "aliases": [],
@@ -11057,18 +11081,25 @@
     "type": "App",
     "slug": "pixel-and-paper",
     "title": "Pixel and Paper",
-    "aliases": [],
-    "url": "https://github.com/the-coded-type/pixel-and-paper",
+    "aliases": [
+      "P&P"
+    ],
+    "url": "https://pixelppr.com/",
+    "github_id": "the-coded-type/pixel-and-paper",
     "organizations": [],
-    "people": [],
+    "people": [
+      "iko"
+    ],
     "integrations": [],
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-9/",
     "added": "2026-11-29",
-    "updated": "",
+    "updated": "2026-12-06",
     "tags": [
       "tool",
       "converter",
+      "web",
+      "free",
       "open-source"
     ],
     "id": "tools/pixel-and-paper",
