@@ -52,6 +52,4 @@ Keyboard-first notes app for the Mac. One box does both jobs: type to filter eve
 
 ## Notes
 
-- Matt Henderson's post is his notes on an interview with Zachary Schneirov. Its link to the full interview is now dead. [4]
-- Patrick Rhone's post covers the 2.0β4 beta: horizontal layout, links between notes, better tags, and nv:// links. [5]
-- The Engadget article is about [nvALT](nvalt.md), the fork that added a Markdown preview. [7]
+-

@@ -45,5 +45,4 @@ Mac developer who created [Notational Velocity](../tools/notational-velocity.md)
 
 ## Notes
 
-- Matt Henderson's post is his notes on an interview with Zachary. Its link to the full interview is now dead. [3]
-- Photo is the GitHub avatar for scrod. [2]
+-
