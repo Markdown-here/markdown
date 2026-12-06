@@ -8,7 +8,7 @@ type: Slide
 section > pre { padding-top: 10px; padding-bottom: 10px; line-height: 1.35; }
 </style>
 
-A block of `name: value` pairs at the very top of the file, between two `---` lines which applications read to sort, search, and build pages.
+A block of `name: value` pairs between two `---` at the very top of a file that applications use to sort, search, and build pages.
 
 **You type:**
 
