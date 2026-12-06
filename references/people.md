@@ -108,7 +108,7 @@ People who created, shaped, or teach Markdown. 145 entries. Schema: [README.md](
 | [Oleh Prypin](people/oleh-prypin.md) | Person | active |  | <http://pryp.in/> |
 | [Oskar Krämer](people/oskar-kraemer.md) | Person | active |  | <https://oskarkraemer.me/> |
 | [Patrick Lühne](people/patrick-luehne.md) | Person | active |  | <https://www.luehne.de/> |
-| [Patrizio Bekerle](people/patrizio-bekerle.md) | Person | active |  | <https://github.com/pbek> |
+| [Patrizio Bekerle](people/patrizio-bekerle.md) | Person | active |  | <https://bekerle.com/> |
 | [Paul Chiu](people/paul-chiu.md) | Person | active |  | <https://paulchiu.net/> |
 | [Peter Bokor](people/peter-bokor.md) | Person | active |  | <https://www.devslovecoffee.com/> |
 | [Peter Conrad](people/peter-conrad.md) | Person | active |  | <https://peterconrad.com/> |
