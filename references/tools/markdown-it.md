@@ -8,13 +8,13 @@ url: https://github.com/markdown-it/markdown-it
 organizations:
   - 
 people:
-  - 
+  - vitaly-puzrin
 integrations:
   - 
 state: active
 source: "c:\notes"
 added: 2026-11-22
-updated: 2026-11-24
+updated: 2026-12-06
 tags:
   - tool
   - library
@@ -31,10 +31,16 @@ JavaScript Markdown parser with full [CommonMark](../resources/commonmark-spec.m
 ## Quotes
 
 > Markdown parser, done right.
+>
+> From [1]
 
 ## References
 
 1. <https://github.com/markdown-it/markdown-it>
+
+## People
+
+- [Vitaly Puzrin](../people/vitaly-puzrin.md) - creator
 
 ## Notes
 
