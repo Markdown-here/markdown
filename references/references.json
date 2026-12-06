@@ -619,6 +619,28 @@
   },
   {
     "type": "Organization",
+    "slug": "rocketmade-productions",
+    "title": "RocketMade Productions",
+    "aliases": [
+      "RocketMade Productions AB"
+    ],
+    "url": "https://markdownheaven.com/",
+    "linkedin_id": "rocketmade-productions",
+    "city": "Ulricehamn",
+    "country": "Sweden",
+    "state": "active",
+    "source": "resources/markdown-heaven",
+    "added": "2026-12-06",
+    "updated": "",
+    "people": [
+      "mattias-linder"
+    ],
+    "tags": [],
+    "id": "organizations/rocketmade-productions",
+    "path": "references/organizations/rocketmade-productions.md"
+  },
+  {
+    "type": "Organization",
     "slug": "shaking-the-habitual",
     "title": "Shaking the Habitual",
     "aliases": [],
@@ -2867,6 +2889,32 @@
   },
   {
     "type": "Person",
+    "first_name": "Mattias",
+    "last_name": "Linder",
+    "aliases": [
+      "MLinder"
+    ],
+    "slug": "mattias-linder",
+    "url": "",
+    "image": "https://avatars.githubusercontent.com/u/123074190?v=4",
+    "github_id": "MattiasLinder",
+    "linkedin_id": "mattias-linder-b6621126",
+    "city": "Ulricehamn",
+    "country": "Sweden",
+    "state": "active",
+    "source": "resources/markdown-heaven",
+    "added": "2026-12-06",
+    "updated": "",
+    "organizations": [
+      "rocketmade-productions"
+    ],
+    "tags": [],
+    "id": "people/mattias-linder",
+    "title": "Mattias Linder",
+    "path": "references/people/mattias-linder.md"
+  },
+  {
+    "type": "Person",
     "first_name": "Max",
     "last_name": "Brunsfeld",
     "aliases": [],
@@ -4896,6 +4944,35 @@
     ],
     "id": "resources/markdown-guide",
     "path": "references/resources/markdown-guide.md"
+  },
+  {
+    "type": "Resource",
+    "slug": "markdown-heaven",
+    "title": "Markdown Heaven",
+    "aliases": [
+      "markdownheaven"
+    ],
+    "url": "https://markdownheaven.com/",
+    "email": "markdownheaven@markdownheaven.com",
+    "x_id": "markdownheaven",
+    "youtube_id": "MarkdownHeaven",
+    "state": "active",
+    "source": "personal use",
+    "added": "2026-12-06",
+    "updated": "",
+    "people": [
+      "mattias-linder"
+    ],
+    "organizations": [
+      "rocketmade-productions"
+    ],
+    "tags": [
+      "guide",
+      "ai",
+      "free"
+    ],
+    "id": "resources/markdown-heaven",
+    "path": "references/resources/markdown-heaven.md"
   },
   {
     "type": "Post",
