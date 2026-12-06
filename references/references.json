@@ -4051,6 +4051,28 @@
   },
   {
     "type": "Person",
+    "first_name": "Zachary",
+    "last_name": "Schneirov",
+    "aliases": [
+      "scrod"
+    ],
+    "slug": "zachary-schneirov",
+    "url": "https://notational.net/",
+    "image": "https://avatars.githubusercontent.com/u/123837?v=4",
+    "github_id": "scrod",
+    "email": "scrod@notational.net",
+    "state": "active",
+    "source": "tools/notational-velocity",
+    "added": "2026-12-06",
+    "updated": "",
+    "organizations": [],
+    "tags": [],
+    "id": "people/zachary-schneirov",
+    "title": "Zachary Schneirov",
+    "path": "references/people/zachary-schneirov.md"
+  },
+  {
+    "type": "Person",
     "first_name": "Zef",
     "last_name": "Hemel",
     "aliases": [],
@@ -10839,19 +10861,27 @@
     "type": "App",
     "slug": "notational-velocity",
     "title": "Notational Velocity",
-    "aliases": [],
-    "url": "https://www.notational.net/",
+    "aliases": [
+      "NV"
+    ],
+    "url": "https://notational.net/",
+    "github_id": "scrod/nv",
     "organizations": [],
-    "people": [],
-    "integrations": [],
+    "people": [
+      "zachary-schneirov"
+    ],
+    "integrations": [
+      "simplenote"
+    ],
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-48/",
     "added": "2026-11-29",
-    "updated": "",
+    "updated": "2026-12-06",
     "tags": [
       "tool",
       "notes",
       "macos",
+      "free",
       "open-source"
     ],
     "id": "tools/notational-velocity",
