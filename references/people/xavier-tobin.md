@@ -6,12 +6,13 @@ aliases:
   -
 slug: xavier-tobin
 url: https://reveried.com/
+image: https://avatars.githubusercontent.com/u/17561822?v=4
 github_id: xaviertobin
 linkedin_id: xavier-tobin
 state: active
 source: https://www.noteapps.ca/
 added: 2026-11-29
-updated: 2026-12-02
+updated: 2026-12-06
 organizations:
   - 
 tags:
@@ -45,4 +46,4 @@ tags:
 
 ## Notes
 
--
+- Photo is the GitHub avatar for xaviertobin. [1]

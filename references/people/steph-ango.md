@@ -6,12 +6,13 @@ aliases:
   -
 slug: steph-ango
 url: https://stephango.com/
+image: https://avatars.githubusercontent.com/u/10565871?v=4
 github_id: kepano
 x_id: kepano
 state: active
 source: https://stephango.com/
 added: 2026-11-29
-updated:
+updated: 2026-12-06
 organizations:
   - 
 tags:
@@ -44,4 +45,4 @@ tags:
 
 ## Notes
 
--
+- Photo is the GitHub avatar for kepano. [2]

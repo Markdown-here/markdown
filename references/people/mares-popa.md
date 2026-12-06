@@ -6,6 +6,7 @@ aliases:
   -
 slug: mares-popa
 url: https://www.marespopa.com/
+image: https://avatars.githubusercontent.com/u/9416513?v=4
 linkedin_id: mares-popa
 github_id: marespopa
 email: office@marespopa.com
@@ -14,7 +15,7 @@ country: Romania
 state: active
 source: personal use
 added: 2026-11-29
-updated: 2026-12-03
+updated: 2026-12-06
 organizations:
   - 
 tags:
@@ -47,4 +48,4 @@ Senior software engineer in Cluj-Napoca, Romania, focused on UI and UX for websi
 
 ## Notes
 
--
+- Photo is the GitHub avatar for marespopa. [2]

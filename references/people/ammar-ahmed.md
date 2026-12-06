@@ -6,11 +6,12 @@ aliases:
   -
 slug: ammar-ahmed
 url: https://github.com/ammarahm-ed
+image: https://avatars.githubusercontent.com/u/40239442?v=4
 github_id: ammarahm-ed
 state: active
 source: https://www.noteapps.ca/
 added: 2026-11-29
-updated:
+updated: 2026-12-06
 organizations:
   - 
 tags:
@@ -41,4 +42,4 @@ tags:
 
 ## Notes
 
--
+- Photo is his GitHub avatar. [1]

@@ -6,13 +6,14 @@ aliases:
   - 
 slug: kev-quirk
 url: https://kevquirk.com/
+image: https://avatars.githubusercontent.com/u/16818377?v=4
 github_id: kevquirk
 mastodon: https://fosstodon.org/@kev
 signal: https://signal.me/#eu/U5fSzR5xPFlshrQHBrheyXACsno8UtuCjnP85lhPmSDj_PAEMldJwIw55DzOZIHY
 state: active
 source: https://md-handbook.com/
 added: 2026-11-29
-updated: 2026-11-29
+updated: 2026-12-06
 organizations:
   - 
 tags:
@@ -45,4 +46,4 @@ tags:
 
 ## Notes
 
--
+- Photo is the GitHub avatar for kevquirk. [2]

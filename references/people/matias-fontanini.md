@@ -6,6 +6,7 @@ aliases:
   - mfontanini
 slug: matias-fontanini
 url: https://github.com/mfontanini
+image: https://avatars.githubusercontent.com/u/969090?v=4
 github_id: mfontanini
 linkedin_id: matiasfontanini
 city: Walnut Creek
@@ -14,7 +15,7 @@ country: USA
 state: active
 source: tools/presenterm
 added: 2026-12-06
-updated:
+updated: 2026-12-06
 organizations:
   - 
 tags:
@@ -50,4 +51,4 @@ His own words, from his [LinkedIn profile](https://www.linkedin.com/in/matiasfon
 
 ## Notes
 
--
+- Photo is the GitHub avatar for mfontanini. [1]

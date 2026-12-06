@@ -6,11 +6,12 @@ aliases:
   -
 slug: martin-stoeckli
 url: https://www.martinstoeckli.ch/
+image: https://avatars.githubusercontent.com/u/7747113?v=4
 github_id: martinstoeckli
 state: active
 source: https://www.noteapps.ca/
 added: 2026-11-29
-updated:
+updated: 2026-12-06
 organizations:
   - 
 tags:
@@ -41,4 +42,4 @@ tags:
 
 ## Notes
 
--
+- Photo is the GitHub avatar for martinstoeckli. [1]

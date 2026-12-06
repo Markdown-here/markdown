@@ -6,6 +6,7 @@ aliases:
   - Jocs
 slug: ran-luo
 url: https://www.jocs.me/
+image: https://avatars.githubusercontent.com/u/9712830?v=4
 github_id: Jocs
 x_id: ransixi
 email: ransixi@gmail.com
@@ -14,7 +15,7 @@ country: China
 state: active
 source: tools/marktext
 added: 2026-12-04
-updated: 2026-12-04
+updated: 2026-12-06
 organizations:
   - 
 tags:
@@ -48,3 +49,4 @@ Software developer in Shanghai who goes by Jocs online. He created [MarkText](..
 ## Notes
 
 - Email is the one he lists on his GitHub profile README.
+- Photo is the GitHub avatar for Jocs. [1]

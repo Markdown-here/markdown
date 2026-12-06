@@ -6,6 +6,7 @@ aliases:
   - 
 slug: brent-simmons
 url: https://inessential.com/
+image: https://avatars.githubusercontent.com/u/1297121?v=4
 github_id: brentsimmons
 mastodon: https://indieweb.social/@brentsimmons
 bsky_id: inessential.com
@@ -14,7 +15,7 @@ country: USA
 state: active
 source: tools/marsedit
 added: 2026-12-03
-updated: 
+updated: 2026-12-06
 organizations:
   - 
 tags:
@@ -65,3 +66,4 @@ IndieMakerList, Brent Simmons profile.
 ## Notes
 
 - No X link. His blog says he deleted his X account and that the brentsimmons account there isn't his. [1]
+- Photo is the GitHub avatar for brentsimmons. [7]

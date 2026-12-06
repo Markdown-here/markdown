@@ -6,11 +6,12 @@ aliases:
   -
 slug: braden-farmer
 url: https://github.com/farmerbb
+image: https://avatars.githubusercontent.com/u/6822476?v=4
 github_id: farmerbb
 state: active
 source: https://www.noteapps.ca/
 added: 2026-11-29
-updated:
+updated: 2026-12-06
 organizations:
   - 
 tags:
@@ -41,4 +42,4 @@ tags:
 
 ## Notes
 
--
+- Photo is the GitHub avatar for farmerbb. [1]

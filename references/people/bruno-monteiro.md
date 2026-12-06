@@ -7,6 +7,7 @@ aliases:
 slug: bruno-monteiro
 title: UX designer
 url: https://workingbruno.com/
+image: https://avatars.githubusercontent.com/u/4186030?v=4
 email: workingbruno@proton.me
 github_id: BrunoMiguelMonteiro
 linkedin_id: bruno
@@ -17,7 +18,7 @@ country: Portugal
 state: active
 source: tools/khi
 added: 2026-12-04
-updated:
+updated: 2026-12-06
 organizations:
   - 
 tags:
@@ -50,3 +51,4 @@ UX designer with about twenty years of work on digital products, now working on 
 ## Notes
 
 - Khi's site is on workingbruno.com and its repo is under BrunoMiguelMonteiro, whose profile links workingbruno.com and gives Lisbon as the location. The email, Mastodon, X, and LinkedIn links are the ones workingbruno.com publishes. [1] [2]
+- Photo is the GitHub avatar for BrunoMiguelMonteiro. [2]

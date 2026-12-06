@@ -6,6 +6,7 @@ aliases:
   - 
 slug: craig-lambie
 url: https://craiglambie.com/
+image: https://avatars.githubusercontent.com/u/877921?v=4
 github_id: cclambie
 linkedin_id: craiglambie42
 youtube_id: craiglambie
@@ -14,7 +15,7 @@ mastodon: https://fosstodon.org/@craiglambie42
 state: active
 source: tools/paste-as-markdown
 added: 2026-12-06
-updated: 
+updated: 2026-12-06
 organizations:
   - 
 tags:
@@ -43,4 +44,4 @@ tags:
 
 ## Notes
 
--
+- Photo is the GitHub avatar for cclambie. [3]

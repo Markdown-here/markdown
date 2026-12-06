@@ -6,6 +6,7 @@ aliases:
   - 
 slug: paul-chiu
 url: https://paulchiu.net/
+image: https://avatars.githubusercontent.com/u/3478672?v=4
 github_id: paulchiu
 linkedin_id: paulchiu1
 city: Runcorn
@@ -14,7 +15,7 @@ country: Australia
 state: active
 source: tools/poe
 added: 2026-12-06
-updated: 
+updated: 2026-12-06
 organizations:
   - 
 tags:
@@ -47,4 +48,4 @@ tags:
 
 ## Notes
 
--
+- Photo is the GitHub avatar for paulchiu. [2]

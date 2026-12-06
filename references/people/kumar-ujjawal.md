@@ -6,13 +6,14 @@ aliases:
   - 
 slug: kumar-ujjawal
 url: https://github.com/kumarUjjawal
+image: https://avatars.githubusercontent.com/u/10569915?v=4
 github_id: kumarUjjawal
 linkedin_id: kumar-ujjawal-286978b1
 country: India
 state: active
 source: tools/aster
 added: 2026-11-29
-updated: 2026-12-04
+updated: 2026-12-06
 organizations:
   - 
 tags:
@@ -52,3 +53,4 @@ He's a committer on Apache DataFusion, the Rust SQL query engine, and has also c
 ## Notes
 
 - Email left out: he doesn't publish one on his GitHub profile.
+- Photo is the GitHub avatar for kumarUjjawal. [1]

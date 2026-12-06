@@ -6,6 +6,7 @@ aliases:
   - 
 slug: abner-lee
 url: https://github.com/abnerlee
+image: https://avatars.githubusercontent.com/u/1621242?v=4
 github_id: abnerlee
 x_id: LeeAbner
 city: Shanghai
@@ -13,7 +14,7 @@ country: China
 state: active
 source: https://www.fastcompany.com/90702638/typora-distraction-free-writing
 added: 2026-11-29
-updated: 
+updated: 2026-12-06
 organizations:
   - appmakes
 tags:
@@ -51,3 +52,4 @@ tags:
 ## Notes
 
 - The 2021 article calls him only "Abner" and says he preferred not to publish his name then. His GitHub profile now shows AbnerLee.
+- Photo is the GitHub avatar for abnerlee. [2]

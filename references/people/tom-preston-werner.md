@@ -6,12 +6,13 @@ aliases:
   - mojombo
 slug: tom-preston-werner
 url: https://tom.preston-werner.com/
+image: https://avatars.githubusercontent.com/u/1?v=4
 github_id: mojombo
 x_id: mojombo
 state: active
 source: tools/jekyll
 added: 2026-12-05
-updated: 
+updated: 2026-12-06
 organizations:
   - github
 tags:
@@ -45,4 +46,4 @@ Created [Jekyll](../tools/jekyll.md) in 2008 to run his own blog, and co-founded
 
 ## Notes
 
--
+- Photo is the GitHub avatar for mojombo. [2]

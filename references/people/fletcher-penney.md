@@ -6,12 +6,13 @@ aliases:
   - 
 slug: fletcher-penney
 url: https://fletcherpenney.net/
+image: https://avatars.githubusercontent.com/u/97321?v=4
 github_id: fletcher
 x_id: multimarkdown
 state: active
 source: "c:\notes"
 added: 2026-11-22
-updated: 2026-11-29
+updated: 2026-12-06
 organizations:
   - 
 tags:
@@ -46,4 +47,4 @@ tags:
 
 ## Notes
 
--
+- Photo is the GitHub avatar for fletcher. [2]

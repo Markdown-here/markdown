@@ -6,13 +6,14 @@ aliases:
   -
 slug: thomas-brouard
 url: https://brrd.fr/
+image: https://avatars.githubusercontent.com/u/7335302?v=4
 email: contact@brrd.fr
 github_id: brrd
 country: France
 state: active
 source: personal use
 added: 2026-11-29
-updated: 2026-12-01
+updated: 2026-12-06
 organizations:
   - 
 tags:
@@ -29,6 +30,7 @@ tags:
 
 1. <https://brrd.fr/>
 2. <https://github.com/brrd/abricotine>
+3. <https://github.com/brrd>
 
 ## Products
 
@@ -44,4 +46,4 @@ tags:
 
 ## Notes
 
--
+- Photo is the GitHub avatar for brrd. [3]

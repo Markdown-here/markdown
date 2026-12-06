@@ -6,13 +6,14 @@ aliases:
   - 
 slug: peter-conrad
 url: https://peterconrad.com/
+image: https://avatars.githubusercontent.com/u/165230?v=4
 linkedin_id: peterconrad
 x_id: Peter_S_Conrad
 github_id: pconrad-fb
 state: active
 source: "c:\notes"
 added: 2026-11-22
-updated: 2026-11-30
+updated: 2026-12-06
 organizations:
   - 
 tags:
@@ -50,3 +51,4 @@ Documentation writer and author of *[Markdown Dreams](../resources/markdown-drea
 ## Notes
 
 - His books page also lists *Git Doesn't Have to Be Hard*, a graphic novel called *This Was 2020*, and *Identity-Native Infrastructure Access Management* (co-written with Ev Kontsevoy and Sakshyam Shah).
+- Photo is the GitHub avatar for pconrad-fb. [2]

@@ -6,12 +6,13 @@ aliases:
   - 
 slug: saita-shinya
 url: https://shinya.dev/
+image: https://avatars.githubusercontent.com/u/8691817?v=4
 github_id: shinya
 x_id: saita_shinya
 state: active
 source: tools/bokuchi
 added: 2026-11-29
-updated: 
+updated: 2026-12-06
 organizations:
   - 
 tags:
@@ -46,3 +47,4 @@ tags:
 ## Notes
 
 - His site writes his name as Saita Shinya, so this page does too.
+- Photo is the GitHub avatar for shinya. [4]

@@ -6,13 +6,14 @@ aliases:
   - 
 slug: emanuil-rusev
 url: https://erusev.com/
+image: https://avatars.githubusercontent.com/u/184170?v=4
 github_id: erusev
 x_id: erusev
 email: hello@erusev.com
 state: active
 source: https://caret.io/about
 added: 2026-11-29
-updated: 2026-12-03
+updated: 2026-12-06
 organizations:
   - caret-io
 tags:
@@ -34,6 +35,7 @@ tags:
 3. <https://github.com/erusev/parsedown>
 4. <https://nota.md/>
 5. <https://x.com/erusev>
+6. <https://github.com/erusev>
 
 ## Products
 
@@ -59,3 +61,4 @@ tags:
 ## Notes
 
 - Email from Bob. It is not shown on erusev.com **(verify)**.
+- Photo is the GitHub avatar for erusev. [6]

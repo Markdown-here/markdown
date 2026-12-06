@@ -6,6 +6,7 @@ aliases:
   - 
 slug: dougal-matthews
 url: http://dougalmatthews.com
+image: https://avatars.githubusercontent.com/u/48211?v=4
 github_id: d0ugal
 mastodon: https://hachyderm.io/@d0ugal
 city: Glasgow
@@ -13,7 +14,7 @@ country: UK
 state: active
 source: https://www.mkdocs.org/about/release-notes/#maintenance-team
 added: 2026-11-29
-updated: 
+updated: 2026-12-06
 organizations:
   - 
 tags:
@@ -47,4 +48,4 @@ tags:
 
 ## Notes
 
--
+- Photo is the GitHub avatar for d0ugal. [2]

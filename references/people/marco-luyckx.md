@@ -6,6 +6,7 @@ aliases:
   - maluyckx
 slug: marco-luyckx
 url: https://marco.luyckx.dev/
+image: https://avatars.githubusercontent.com/u/57415729?v=4
 github_id: maluyckx
 linkedin_id: marco-luyckx
 email: contact@luyckx.dev
@@ -14,7 +15,7 @@ country: Belgium
 state: active
 source: tools/hedgedoc
 added: 2026-12-03
-updated:
+updated: 2026-12-06
 organizations:
   - 
 tags:
@@ -48,4 +49,4 @@ His own words. Not on his site, so the source is not confirmed **(verify)**.
 
 ## Notes
 
--
+- Photo is the GitHub avatar for maluyckx. [3]

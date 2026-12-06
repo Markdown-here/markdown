@@ -6,12 +6,13 @@ aliases:
   - Shpigford
 slug: josh-pigford
 url: https://joshpigford.com/
+image: https://avatars.githubusercontent.com/u/35243?v=4
 github_id: Shpigford
 x_id: Shpigford
 state: active
 source: https://github.com/Shpigford/clearly
 added: 2026-12-02
-updated:
+updated: 2026-12-06
 organizations:
   - 
 tags:
@@ -44,4 +45,4 @@ tags:
 
 ## Notes
 
--
+- Photo is the GitHub avatar for Shpigford. [2]

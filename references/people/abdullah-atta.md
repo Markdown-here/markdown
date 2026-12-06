@@ -6,12 +6,13 @@ aliases:
   -
 slug: abdullah-atta
 url: https://github.com/thecodrr
+image: https://avatars.githubusercontent.com/u/7473959?v=4
 github_id: thecodrr
 x_id: thecodrr
 state: active
 source: https://www.noteapps.ca/
 added: 2026-11-29
-updated:
+updated: 2026-12-06
 organizations:
   - 
 tags:
@@ -42,4 +43,4 @@ tags:
 
 ## Notes
 
--
+- Photo is his GitHub avatar. [1]

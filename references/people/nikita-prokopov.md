@@ -6,6 +6,7 @@ aliases:
   - tonsky
 slug: nikita-prokopov
 url: https://tonsky.me/
+image: https://avatars.githubusercontent.com/u/285292?v=4
 github_id: tonsky
 linkedin_id: prokopov
 mastodon: https://mastodon.online/@nikitonsky
@@ -14,7 +15,7 @@ country: Germany
 state: active
 source: tools/roam-research
 added: 2026-12-05
-updated: 
+updated: 2026-12-06
 organizations:
   - 
 tags:
@@ -64,3 +65,4 @@ On his work at Roam Research, on LinkedIn [2]
 ## Notes
 
 - Location, website, Mastodon and LinkedIn come from his GitHub profile. [1]
+- Photo is the GitHub avatar for tonsky. [1]

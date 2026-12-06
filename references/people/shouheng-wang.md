@@ -6,11 +6,12 @@ aliases:
   -
 slug: shouheng-wang
 url: https://github.com/Shouheng88
+image: https://avatars.githubusercontent.com/u/15926470?v=4
 github_id: Shouheng88
 state: active
 source: https://www.noteapps.ca/
 added: 2026-11-29
-updated:
+updated: 2026-12-06
 organizations:
   - 
 tags:
@@ -27,6 +28,7 @@ tags:
 
 1. <https://play.google.com/store/apps/details?id=me.shouheng.leafnote>
 2. <https://github.com/Shouheng88/MarkNote>
+3. <https://github.com/Shouheng88>
 
 ## Products
 
@@ -43,4 +45,4 @@ tags:
 
 ## Notes
 
--
+- Photo is the GitHub avatar for Shouheng88. [3]

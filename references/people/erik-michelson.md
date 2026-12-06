@@ -6,6 +6,7 @@ aliases:
   - 
 slug: erik-michelson
 url: https://erik.michelson.eu/
+image: https://avatars.githubusercontent.com/u/52606896?v=4
 github_id: ErikMichelson
 linkedin_id: ErikMichelson
 matrix: https://matrix.to/#/@erik:michelson.eu
@@ -15,7 +16,7 @@ country: Germany
 state: active
 source: tools/hedgedoc
 added: 2026-12-03
-updated:
+updated: 2026-12-06
 organizations:
   - 
 tags:
@@ -56,4 +57,4 @@ His own words. Not on his site or GitHub profile, so the source is not confirmed
 
 ## Notes
 
--
+- Photo is the GitHub avatar for ErikMichelson. [2]

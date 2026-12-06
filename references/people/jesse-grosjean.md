@@ -6,6 +6,7 @@ aliases:
   - 
 slug: jesse-grosjean
 url: https://www.hogbaysoftware.com/
+image: https://avatars.githubusercontent.com/u/21868?v=4
 github_id: jessegrosjean
 x_id: jessegrosjean
 mastodon: https://mastodon.social/@jessegrosjean
@@ -13,7 +14,7 @@ email: jesse@hogbaysoftware.com
 state: active
 source: https://md-handbook.com/
 added: 2026-11-29
-updated: 2026-11-30
+updated: 2026-12-06
 organizations:
   - 
 tags:
@@ -47,4 +48,4 @@ tags:
 
 ## Notes
 
--
+- Photo is the GitHub avatar for jessegrosjean. [2]

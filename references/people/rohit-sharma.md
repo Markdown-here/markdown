@@ -6,6 +6,7 @@ aliases:
   - damionx7
 slug: rohit-sharma
 url: https://thedoc.eu.org/
+image: https://avatars.githubusercontent.com/u/6530843?v=4
 github_id: damionx7
 email: info@thedoc.eu.org
 city: 
@@ -14,7 +15,7 @@ country: India
 state: active
 source: tools/zettel-notes
 added: 2026-12-06
-updated: 
+updated: 2026-12-06
 organizations:
   - 
 tags:
@@ -49,3 +50,4 @@ His site, Albega, lists his other apps, including Bibtex Manager, Book Tracker, 
 ## Notes
 
 - Goes by damionx7 on GitHub and dax7 on Google Play.
+- Photo is the GitHub avatar for damionx7. [2]

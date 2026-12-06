@@ -6,6 +6,7 @@ aliases:
   - panterarocks49
 slug: joshua-brown
 github_id: panterarocks49
+image: https://avatars.githubusercontent.com/u/23647837?v=4
 linkedin_id: joshua-brown-44412210a
 city: Fremont
 province: California
@@ -13,7 +14,7 @@ country: USA
 state: active
 source: tools/roam-research
 added: 2026-12-05
-updated: 
+updated: 2026-12-06
 organizations:
   - 
 tags:
@@ -47,4 +48,4 @@ Co-founder and CTO of [Roam Research](../tools/roam-research.md), which he start
 
 ## Notes
 
--
+- Photo is the GitHub avatar for panterarocks49. [1]

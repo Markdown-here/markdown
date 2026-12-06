@@ -6,11 +6,12 @@ aliases:
   - 
 slug: sri-venkateswaran
 url: https://github.com/srivenkateswaran6002
+image: https://avatars.githubusercontent.com/u/61236812?v=4
 github_id: srivenkateswaran6002
 state: active
 source: tools/hedgedoc
 added: 2026-12-03
-updated:
+updated: 2026-12-06
 organizations:
   - 
 tags:
@@ -38,4 +39,4 @@ Contributor to [HedgeDoc](../tools/hedgedoc.md), named in the 1.12.3 release. [1
 
 ## Notes
 
--
+- Photo is the GitHub avatar for srivenkateswaran6002. [2]

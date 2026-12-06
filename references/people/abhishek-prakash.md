@@ -6,12 +6,13 @@ aliases:
   - 
 slug: abhishek-prakash
 url: https://itsfoss.com/author/abhishek/
+image: https://www.gravatar.com/avatar/84de387e32f72af3e12bf434a82ea8e8?s=250&r=x&d=mp
 x_id: abhishek_foss
 linkedin_id: abhishekprakashchaturvedi
 state: active
 source: resources/best-markdown-editors-linux-itsfoss
 added: 2026-11-29
-updated: 
+updated: 2026-12-06
 organizations:
   - its-foss
 tags:
@@ -46,4 +47,4 @@ tags:
 
 ## Notes
 
--
+- Photo is his Gravatar.

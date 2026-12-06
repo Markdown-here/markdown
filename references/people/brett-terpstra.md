@@ -6,6 +6,7 @@ aliases:
   - 
 slug: brett-terpstra
 url: https://brettterpstra.com/
+image: https://avatars.githubusercontent.com/u/47833?v=4
 github_id: ttscoff
 linkedin_id: brettterpstra
 mastodon: https://hachyderm.io/@ttscoff
@@ -13,7 +14,7 @@ pixelfed: https://pixelfed.social/ttscoff
 state: active
 source: https://md-handbook.com/
 added: 2026-11-29
-updated: 2026-12-04
+updated: 2026-12-06
 organizations:
   - 
 tags:
@@ -61,3 +62,4 @@ tags:
 ## Notes
 
 - His yearly favorites list for 2026 covers his own apps and the writing tools he uses, like [Traverse](../tools/traverse.md), [Finis](../tools/finis.md), [Coffee](../tools/coffee.md), [Drafts](../tools/drafts.md), [DEVONthink](../tools/devonthink.md), and [MultiMarkdown Composer](../tools/multimarkdown-composer.md). [7]
+- Photo is the GitHub avatar for ttscoff. [2]

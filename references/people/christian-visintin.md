@@ -6,6 +6,7 @@ aliases:
   - veeso
 slug: christian-visintin
 url: https://veeso.dev/
+image: https://avatars.githubusercontent.com/u/27995909?v=4
 github_id: veeso
 x_id: veeso_dev
 linkedin_id: christian-visintin
@@ -16,7 +17,7 @@ country: Italy
 state: active
 source: tools/blogatto
 added: 2026-11-29
-updated: 2026-12-04
+updated: 2026-12-06
 organizations:
   - 
 tags:
@@ -59,3 +60,4 @@ His own words, probably from his [LinkedIn profile](https://www.linkedin.com/in/
 ## Notes
 
 - Email is the contact address on veeso.dev. The christian.visintin@veeso.dev address is not shown on his site, so it is left out.
+- Photo is the GitHub avatar for veeso. [2]

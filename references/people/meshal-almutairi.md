@@ -6,6 +6,7 @@ aliases:
   - 
 slug: meshal-almutairi
 url: https://meshal.me/
+image: https://avatars.githubusercontent.com/u/17913113?v=4
 github_id: mshll
 x_id: themshl
 linkedin_id: almutairi-meshal
@@ -13,7 +14,7 @@ country: Kuwait
 state: active
 source: tools/cirrus
 added: 2026-11-29
-updated: 
+updated: 2026-12-06
 organizations:
   - 
 tags:
@@ -48,4 +49,4 @@ tags:
 
 ## Notes
 
--
+- Photo is the GitHub avatar for mshll. [3]

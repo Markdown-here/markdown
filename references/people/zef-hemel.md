@@ -6,11 +6,12 @@ aliases:
   - 
 slug: zef-hemel
 url: https://github.com/zefhemel
+image: https://avatars.githubusercontent.com/u/59073?v=4
 github_id: zefhemel
 state: active
 source: tools/silverbullet
 added: 2026-11-29
-updated: 
+updated: 2026-12-06
 organizations:
   - 
 tags:
@@ -42,4 +43,4 @@ tags:
 
 ## Notes
 
--
+- Photo is the GitHub avatar for zefhemel. [1]

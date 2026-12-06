@@ -6,6 +6,7 @@ aliases:
   -
 slug: takuya-matsuyama
 url: https://www.craftz.dog/
+image: https://avatars.githubusercontent.com/u/1332805?v=4
 github_id: craftzdog
 x_id: craftzdog
 instagram_id: craftzdog
@@ -14,7 +15,7 @@ country: Japan
 state: active
 source: https://www.noteapps.ca/
 added: 2026-11-29
-updated: 2026-12-02
+updated: 2026-12-06
 organizations:
   - 
 tags:
@@ -51,3 +52,4 @@ tags:
 ## Notes
 
 - Posts in English as [@inkdrop_app](https://x.com/inkdrop_app) on X, which is also the Inkdrop account. [@craftzdog](https://x.com/craftzdog) is his Japanese account.
+- Photo is the GitHub avatar for craftzdog. [2]

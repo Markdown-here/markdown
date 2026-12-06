@@ -6,6 +6,7 @@ aliases:
   - 
 slug: ben-balter
 url: https://ben.balter.com/
+image: https://avatars.githubusercontent.com/u/282759?v=4
 vcard: https://ben.balter.com/vcard.vcf
 bsky_id: ben.balter.com
 linkedin_id: benbalter
@@ -13,7 +14,7 @@ github_id: benbalter
 state: active
 source: "c:\notes"
 added: 2026-11-22
-updated: 2026-11-29
+updated: 2026-12-06
 organizations:
   - 
 tags:
@@ -50,4 +51,4 @@ tags:
 
 ## Notes
 
--
+- Photo is the GitHub avatar for benbalter. [2]

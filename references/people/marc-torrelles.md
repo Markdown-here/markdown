@@ -6,6 +6,7 @@ aliases:
   - 
 slug: marc-torrelles
 url: https://marctorrelles.com/
+image: https://avatars.githubusercontent.com/u/4553178?v=4
 email: hi@marctorrelles.com
 linkedin_id: marctorrelles
 x_id: marctorrelles
@@ -16,7 +17,7 @@ country: Spain
 state: active
 source: tools/caliu
 added: 2026-11-29
-updated: 
+updated: 2026-12-06
 organizations:
   - 
 tags:
@@ -51,4 +52,4 @@ tags:
 
 ## Notes
 
--
+- Photo is the GitHub avatar for marctorrelles. [5]

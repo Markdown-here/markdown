@@ -7,11 +7,12 @@ aliases:
   - sanjithmsk
 slug: sanjith-msk
 url: https://github.com/sanjithmsk
+image: https://avatars.githubusercontent.com/u/46193060?v=4
 github_id: sanjithmsk
 state: active
 source: tools/anyslate
 added: 2026-12-04
-updated: 
+updated: 2026-12-06
 organizations:
   - 
 tags:
@@ -46,3 +47,4 @@ Developer on [AnySlate](../tools/anyslate.md), a Markdown workspace that saves A
 
 - Two GitHub accounts, sanjithmsk and sanjuMaren, both show the display name "sanjith msk", and both committed to AnySlate's release repo. They're listed here as one person **(verify)**. [1] [2] [3]
 - No full name on either profile or on anyslate.io, so the display name is used as published.
+- Photo is the GitHub avatar for sanjithmsk. [1]

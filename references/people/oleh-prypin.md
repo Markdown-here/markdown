@@ -6,13 +6,14 @@ aliases:
   - 
 slug: oleh-prypin
 url: http://pryp.in/
+image: https://avatars.githubusercontent.com/u/371383?v=4
 github_id: oprypin
 city: Munich
 country: Germany
 state: active
 source: https://www.mkdocs.org/about/release-notes/#maintenance-team
 added: 2026-11-29
-updated: 
+updated: 2026-12-06
 organizations:
   - 
 tags:
@@ -45,4 +46,4 @@ tags:
 
 ## Notes
 
--
+- Photo is the GitHub avatar for oprypin. [2]

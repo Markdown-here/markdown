@@ -6,13 +6,14 @@ aliases:
   -
 slug: antonio-scandurra
 url: https://zed.dev/team
+image: https://avatars.githubusercontent.com/u/482957?v=4
 linkedin_id: antonio-scandurra-41975b26a
 x_id: as__cii
 github_id: as-cii
 state: active
 source: personal use
 added: 2026-11-29
-updated:
+updated: 2026-12-06
 organizations:
   - zed-industries
 tags:
@@ -29,6 +30,7 @@ tags:
 
 1. <https://zed.dev/team>
 2. <https://sequoiacap.com/founder/antonio-scandurra>
+3. <https://github.com/as-cii>
 
 ## Products
 
@@ -45,4 +47,4 @@ tags:
 
 ## Notes
 
--
+- Photo is his GitHub avatar. [3]

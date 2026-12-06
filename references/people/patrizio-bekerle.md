@@ -6,11 +6,12 @@ aliases:
   -
 slug: patrizio-bekerle
 url: https://github.com/pbek
+image: https://avatars.githubusercontent.com/u/1798101?v=4
 github_id: pbek
 state: active
 source: personal use
 added: 2026-11-29
-updated:
+updated: 2026-12-06
 organizations:
   - 
 tags:
@@ -42,4 +43,4 @@ tags:
 
 ## Notes
 
--
+- Photo is the GitHub avatar for pbek. [1]

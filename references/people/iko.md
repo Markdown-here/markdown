@@ -7,6 +7,7 @@ aliases:
   - Iko-jdr
 slug: iko
 url: https://www.ateliereffe.com/
+image: https://avatars.githubusercontent.com/u/66026022?v=4
 email: contact@ateliereffe.com
 github_id: Iko-jdr
 bsky_id: thelostbaystudio.com
@@ -14,7 +15,7 @@ mastodon: https://mastodon.design/@iko
 state: active
 source: tools/pixel-and-paper
 added: 2026-12-06
-updated: 
+updated: 2026-12-06
 organizations:
   - 
 tags:
@@ -63,3 +64,4 @@ Web developer and designer who runs Atelier Effe, a small studio that builds web
 
 - The Atelier Effe site says "I'm François, a.k.a. Iko". The README, Mastodon, and Bluesky use only Iko, so the entry does too. [1] [3] [4] [5]
 - Pixel and Paper lives under the `the-coded-type` GitHub account, named after the blog. Iko-jdr is its only contributor. [5] [6]
+- Photo is the GitHub avatar for Iko-jdr. [6]

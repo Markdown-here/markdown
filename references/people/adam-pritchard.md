@@ -6,12 +6,13 @@ aliases:
   -
 slug: adam-pritchard
 url: https://adam-p.ca/
+image: https://avatars.githubusercontent.com/u/425687?v=4
 github_id: adam-p
 linkedin_id: adampritchard
 state: active
 source: tools/markdown-here
 added: 2026-11-29
-updated:
+updated: 2026-12-06
 organizations:
   - 
 tags:
@@ -42,4 +43,4 @@ tags:
 
 ## Notes
 
--
+- Photo is the GitHub avatar for adam-p. [1]

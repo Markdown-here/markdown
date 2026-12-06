@@ -6,11 +6,12 @@ aliases:
   - 
 slug: ultrabug
 url: https://www.ultrabug.fr
+image: https://avatars.githubusercontent.com/u/474389?v=4
 github_id: ultrabug
 state: active
 source: https://www.mkdocs.org/about/release-notes/#maintenance-team
 added: 2026-11-29
-updated: 
+updated: 2026-12-06
 organizations:
   - 
 tags:
@@ -43,4 +44,4 @@ tags:
 
 ## Notes
 
--
+- Photo is the GitHub avatar for ultrabug. [2]

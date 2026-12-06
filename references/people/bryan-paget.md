@@ -6,6 +6,7 @@ aliases:
   - bryanpaget
 slug: bryan-paget
 url: https://bryanpaget.com/
+image: https://avatars.githubusercontent.com/u/8212170?v=4
 email: vazt357ja@mozmail.com
 github_id: bryanpaget
 linkedin_id: bryanpaget
@@ -18,7 +19,7 @@ country: Canada
 state: active
 source: tools/markdown-to-pdf
 added: 2026-12-06
-updated:
+updated: 2026-12-06
 organizations:
   - 
 tags:
@@ -47,4 +48,4 @@ His own words.
 
 ## Notes
 
--
+- Photo is the GitHub avatar for bryanpaget. [2]

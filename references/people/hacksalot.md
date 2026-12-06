@@ -6,11 +6,12 @@ aliases:
   - 
 slug: hacksalot
 url: https://github.com/hacksalot
+image: https://avatars.githubusercontent.com/u/8078272?v=4
 github_id: hacksalot
 state: active
 source: tools/hackmyresume
 added: 2026-12-03
-updated: 
+updated: 2026-12-06
 organizations:
   - 
 tags:
@@ -43,3 +44,4 @@ Developer who made [HackMyResume](../tools/hackmyresume.md), a command-line rés
 ## Notes
 
 - Goes by hacksalot online. No real name on the GitHub profile or in the HackMyResume repo, so none is given here.
+- Photo is the GitHub avatar for hacksalot. [1]

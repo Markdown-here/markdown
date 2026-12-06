@@ -6,6 +6,7 @@ aliases:
   - tallguyjenks
 slug: bryan-jenks
 url: https://www.bryanjenks.dev/
+image: https://avatars.githubusercontent.com/u/29872822?v=4
 email: bryanjenks@protonmail.com
 github_id: tallguyjenks
 linkedin_id: bryanjenks
@@ -22,7 +23,7 @@ country: USA
 state: active
 source: personal use
 added: 2026-12-05
-updated: 
+updated: 2026-12-06
 organizations:
   - 
 tags:
@@ -41,6 +42,7 @@ tags:
 2. [Comprehensive Markdown Crash Course](https://www.youtube.com/watch?v=FEa2diI2qgA), Bryan Jenks, 2021 - Video
 3. [Bryan Jenks Resources](https://forum.obsidian.md/t/bryan-jenks-resources/11451), Obsidian Forum - his index of his Obsidian videos
 4. <https://www.youtube.com/@BryanJenks>
+5. <https://github.com/tallguyjenks>
 
 ## Products
 
@@ -57,4 +59,4 @@ tags:
 
 ## Notes
 
-- 
+- Photo is the GitHub avatar for tallguyjenks. [5]

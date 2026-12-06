@@ -6,11 +6,12 @@ aliases:
   - 
 slug: waylan-limberg
 url: https://github.com/waylan
+image: https://avatars.githubusercontent.com/u/78846?v=4
 github_id: waylan
 state: active
 source: https://www.mkdocs.org/about/release-notes/#maintenance-team
 added: 2026-11-29
-updated: 2026-12-02
+updated: 2026-12-06
 organizations:
   - 
 tags:
@@ -43,4 +44,4 @@ tags:
 
 ## Notes
 
--
+- Photo is the GitHub avatar for waylan. [2]

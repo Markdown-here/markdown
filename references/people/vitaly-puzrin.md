@@ -6,6 +6,7 @@ aliases:
   - puzrin
 slug: vitaly-puzrin
 url: https://hackaday.io/projects/hacker/440909
+image: https://avatars.githubusercontent.com/u/319465?v=4
 github_id: puzrin
 linkedin_id: vitaly-puzrin-045618396
 email: vitaly.puzrin@gmail.com
@@ -15,7 +16,7 @@ country: Israel
 state: active
 source: tools/markdown-it
 added: 2026-12-06
-updated:
+updated: 2026-12-06
 organizations:
   - 
 tags:
@@ -59,4 +60,4 @@ His own words, from his [LinkedIn profile](https://www.linkedin.com/in/vitaly-pu
 
 ## Notes
 
--
+- Photo is the GitHub avatar for puzrin. [1]

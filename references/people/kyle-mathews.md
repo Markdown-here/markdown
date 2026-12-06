@@ -6,11 +6,12 @@ aliases:
   - KyleAMathews
 slug: kyle-mathews
 url: https://www.bricolage.io/
+image: https://avatars.githubusercontent.com/u/71047?v=4
 github_id: KyleAMathews
 state: active
 source: tools/gatsby
 added: 2026-12-05
-updated: 
+updated: 2026-12-06
 organizations:
   - 
 tags:
@@ -42,4 +43,4 @@ Created the open source [Gatsby](../tools/gatsby.md) framework and co-founded Ga
 
 ## Notes
 
--
+- Photo is the GitHub avatar for KyleAMathews. [2]

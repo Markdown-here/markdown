@@ -6,10 +6,11 @@ aliases:
   - 
 slug: aaron-swartz
 url: https://en.wikipedia.org/wiki/Aaron_Swartz
+image: https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Aaron_Swartz_in_2011.jpg/500px-Aaron_Swartz_in_2011.jpg
 state: active
 source: personal use
 added: 2026-11-22
-updated: 2026-11-24
+updated: 2026-12-06
 organizations:
   - 
 tags:
@@ -25,6 +26,7 @@ tags:
 ## References
 
 1. [Wikipedia](https://en.wikipedia.org/wiki/Aaron_Swartz)
+2. [Aaron Swartz in 2011](https://commons.wikimedia.org/wiki/File:Aaron_Swartz_in_2011.jpg), Wikimedia Commons
 
 ## Products
 
@@ -42,4 +44,4 @@ tags:
 
 ## Notes
 
--
+- Photo by Jason Scott, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/), via Wikimedia Commons. [2]

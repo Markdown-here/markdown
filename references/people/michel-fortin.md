@@ -6,11 +6,12 @@ aliases:
   -
 slug: michel-fortin
 url: https://michelf.ca/
+image: https://avatars.githubusercontent.com/u/298045?v=4
 github_id: michelf
 state: active
 source: resources/daring-fireball-markdown
 added: 2026-11-29
-updated:
+updated: 2026-12-06
 organizations:
   - 
 tags:
@@ -42,4 +43,4 @@ tags:
 
 ## Notes
 
--
+- Photo is the GitHub avatar for michelf. [2]

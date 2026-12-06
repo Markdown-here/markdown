@@ -6,13 +6,14 @@ aliases:
   - MaKammi
 slug: marco-kammradt
 url: https://github.com/MaKammi
+image: https://avatars.githubusercontent.com/u/3381922?v=4
 github_id: MaKammi
 country: Germany
 city: Fredersdorf-Vogelsdorf
 state: active
 source: tools/plainva
 added: 2026-12-06
-updated:
+updated: 2026-12-06
 organizations:
   - 
 tags:
@@ -40,4 +41,4 @@ He also made MeetingPal, a local desktop app for recording meetings and producin
 
 ## Notes
 
--
+- Photo is the GitHub avatar for MaKammi. [2]

@@ -6,13 +6,14 @@ aliases:
   - 
 slug: dave-pearson
 url: https://davep.at/
+image: https://avatars.githubusercontent.com/u/28237?v=4
 github_id: davep
 mastodon: https://fosstodon.org/@davep
 youtube_id: davep-codes
 state: active
 source: https://md-handbook.com/
 added: 2026-11-29
-updated: 2026-11-29
+updated: 2026-12-06
 organizations:
   - 
 tags:
@@ -51,4 +52,4 @@ tags:
 
 ## Notes
 
--
+- Photo is the GitHub avatar for davep. [2]

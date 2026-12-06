@@ -6,12 +6,13 @@ aliases:
   - 
 slug: matt-cone
 url: https://www.mattcone.com/
+image: https://avatars.githubusercontent.com/u/40424?v=4
 linkedin_id: matthewcone
 github_id: mattcone
 state: active
 source: "c:\notes"
 added: 2026-11-22
-updated: 2026-11-28
+updated: 2026-12-06
 organizations:
   - 
 tags:
@@ -46,4 +47,4 @@ tags:
 
 ## Notes
 
--
+- Photo is the GitHub avatar for mattcone. [2]

@@ -6,11 +6,12 @@ aliases:
   -
 slug: the-phm
 url: https://github.com/thephm
+image: https://avatars.githubusercontent.com/u/8527588?v=4
 github_id: thephm
 state: active
 source: personal use
 added: 2026-11-29
-updated:
+updated: 2026-12-06
 organizations:
   - 
 tags:
@@ -45,4 +46,4 @@ tags:
 
 ## Notes
 
--
+- Photo is the GitHub avatar for thephm. [1]

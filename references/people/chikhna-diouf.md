@@ -6,13 +6,14 @@ aliases:
   - Chikhna Diouf
 slug: chikhna-diouf
 url: https://www.cheikhnadiouf.com/
+image: https://avatars.githubusercontent.com/u/6173466?v=4
 email: contact@cheikhnadiouf.com
 github_id: cheikhnadiouf
 linkedin_id: cheikhna-diouf-754006404
 state: active
 source: "c:\notes"
 added: 2026-11-22
-updated: 2026-11-30
+updated: 2026-12-06
 organizations:
   - 
 tags:
@@ -47,3 +48,4 @@ tags:
 ## Notes
 
 - His site spells his name Cheikhna. The slug keeps the earlier spelling, since slugs never change.
+- Photo is the GitHub avatar for cheikhnadiouf. [2]

@@ -6,12 +6,13 @@ aliases:
   - xoofx
 slug: alexandre-mutel
 url: https://xoofx.github.io/
+image: https://avatars.githubusercontent.com/u/715038?v=4
 github_id: xoofx
 mastodon: https://mastodon.social/@xoofx
 state: active
 source: tools/babelmark
 added: 2026-11-29
-updated: 
+updated: 2026-12-06
 organizations:
   - 
 tags:
@@ -30,6 +31,7 @@ tags:
 2. <https://mastodon.social/@xoofx>
 3. <https://babelmark.github.io/>
 4. <https://github.com/xoofx/markdig>
+5. <https://github.com/xoofx>
 
 ## Products
 
@@ -46,4 +48,4 @@ tags:
 
 ## Notes
 
--
+- Photo is his GitHub avatar. [5]

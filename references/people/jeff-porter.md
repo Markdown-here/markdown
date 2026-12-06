@@ -6,6 +6,7 @@ aliases:
   - Wordius
 slug: jeff-porter
 url: https://wordius.com/
+image: https://avatars.githubusercontent.com/u/1343791?v=4
 github_id: Wordius
 mastodon: https://mastodon.social/@wordius
 bsky_id: wordius.bsky.social
@@ -13,7 +14,7 @@ email: info@wordius.com
 state: active
 source: https://md-handbook.com/about/
 added: 2026-11-29
-updated: 2026-11-30
+updated: 2026-12-06
 organizations:
   - 
 tags:
@@ -51,3 +52,4 @@ tags:
 ## Notes
 
 - On Signal he's markdown.64
+- Photo is the GitHub avatar for Wordius. [3]

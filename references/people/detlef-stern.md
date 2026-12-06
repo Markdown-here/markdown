@@ -7,6 +7,7 @@ aliases:
 slug: detlef-stern
 title: Professor, Hochschule Heilbronn
 url: https://t73f.de/
+image: https://avatars.githubusercontent.com/u/830929?v=4
 github_id: t73fde
 mastodon: https://yoyod.de/@t73fde
 email: s@t73f.de
@@ -60,3 +61,4 @@ He also wrote Sx, a small Lisp written in Go that Zettelstore uses for its templ
 ## Notes
 
 - Zettelstore contact email: ds@zettelstore.de [1]
+- Photo is the GitHub avatar for t73fde. [3]

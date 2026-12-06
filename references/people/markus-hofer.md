@@ -6,6 +6,7 @@ aliases:
   -
 slug: markus-hofer
 url: https://markus.hofer.rocks/
+image: https://avatars.githubusercontent.com/u/110910?v=4
 linkedin_id: markushofer
 github_id: col000r
 mastodon: https://mastodon.gamedev.place/@col000r
@@ -13,7 +14,7 @@ telegram: https://t.me/projectmarkus
 state: active
 source: tools/mark-us-down
 added: 2026-11-29
-updated: 2026-12-05
+updated: 2026-12-06
 organizations:
   - bright-light
 tags:
@@ -62,4 +63,4 @@ Markus Hofer, on [LinkedIn](https://www.linkedin.com/in/markushofer/). [7]
 
 ## Notes
 
--
+- Photo is the GitHub avatar for col000r. [1]
