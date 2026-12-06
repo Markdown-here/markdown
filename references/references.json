@@ -827,6 +827,27 @@
   },
   {
     "type": "Organization",
+    "slug": "zantific",
+    "title": "Zantific",
+    "aliases": [
+      "Zantific Pte. Ltd."
+    ],
+    "url": "https://zantific.com/",
+    "email": "hi@zantific.com",
+    "github_id": "zantific",
+    "instagram_id": "zantific",
+    "country": "Singapore",
+    "state": "active",
+    "source": "tools/markdific",
+    "added": "2026-12-06",
+    "updated": "2026-12-06",
+    "people": [],
+    "tags": [],
+    "id": "organizations/zantific",
+    "path": "references/organizations/zantific.md"
+  },
+  {
+    "type": "Organization",
     "slug": "zed-industries",
     "title": "Zed Industries",
     "aliases": [],
@@ -8473,6 +8494,35 @@
     ],
     "id": "tools/markdeditor",
     "path": "references/tools/markdeditor.md"
+  },
+  {
+    "type": "App",
+    "slug": "markdific",
+    "title": "Markdific",
+    "aliases": [],
+    "url": "https://markdific.com/",
+    "email": "hi@markdific.com",
+    "youtube_id": "markdific",
+    "organizations": [
+      "zantific"
+    ],
+    "people": [],
+    "integrations": [],
+    "state": "active",
+    "source": "https://markdific.com/",
+    "added": "2026-12-06",
+    "updated": "2026-12-06",
+    "tags": [
+      "tool",
+      "editor",
+      "macos",
+      "windows",
+      "linux",
+      "web",
+      "freemium"
+    ],
+    "id": "tools/markdific",
+    "path": "references/tools/markdific.md"
   },
   {
     "type": "Technology",
