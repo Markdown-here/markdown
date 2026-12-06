@@ -6,7 +6,7 @@ aliases:
   - 
 slug: saita-shinya
 url: https://shinya.dev/
-image: https://avatars.githubusercontent.com/u/8691817?v=4
+image: https://shinya.dev/img/profile.jpg
 github_id: shinya
 x_id: saita_shinya
 state: active

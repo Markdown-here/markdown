@@ -6,6 +6,7 @@ aliases:
   - habitualshaker
 slug: stuart-marshall
 url: https://shakingthehabitual.com/about.html
+image: https://shakingthehabitual.com/sth-resources/stuart-marshall-portrait.png
 email: stuart@shakingthehabitual.com
 gitlab: https://gitlab.com/habitualshaker
 city: Glasgow
@@ -13,7 +14,7 @@ country: United Kingdom
 state: active
 source: organizations/shaking-the-habitual
 added: 2026-12-05
-updated:
+updated: 2026-12-06
 organizations:
   - shaking-the-habitual
 tags:

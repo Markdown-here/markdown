@@ -6,6 +6,7 @@ aliases:
   -
 slug: rich-siegel
 url:
+image: https://cdn.bsky.app/img/avatar/plain/did:plc:ynpzfzkymgp2f4ajsnhxzw6x/bafkreih77lgtf7ze62adshdc6jrbzsinnityu6eulw5vrjflb3fkotk2b4
 x_id: siegel
 bsky_id: siegel.bsky.social
 mastodon: https://mastodon.social/@siegel

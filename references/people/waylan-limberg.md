@@ -5,7 +5,7 @@ last_name: Limberg
 aliases:
   - 
 slug: waylan-limberg
-url: https://github.com/waylan
+url: https://waylan.limberg.name/
 image: https://avatars.githubusercontent.com/u/78846?v=4
 github_id: waylan
 state: active
@@ -29,6 +29,7 @@ tags:
 1. <https://www.mkdocs.org/about/release-notes/#maintenance-team>
 2. <https://github.com/waylan>
 3. <https://github.com/Python-Markdown/markdown/blob/master/pyproject.toml>
+4. <https://waylan.limberg.name/>
 
 ## Products
 

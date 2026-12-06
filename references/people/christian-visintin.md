@@ -33,8 +33,8 @@ Freelance software engineer in Udine, Italy. He started in 2017 as an embedded d
 > I'm a Software Engineer with over 8 years of experience in software development, with a strong focus on Agile methodologies, Test-Driven Development, and clean, maintainable code.
 >
 > Rust is my favorite programming language - I'm an active member of the Rust community, with numerous contributions to open source projects and several technical articles featured in the Rust Weekly newsletter.
-
-His own words, probably from his [LinkedIn profile](https://www.linkedin.com/in/christian-visintin/). Not on his site, blog, or GitHub profile, so the source is not confirmed **(verify)**.
+>
+> From [6]
 
 ## References
 

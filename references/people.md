@@ -125,7 +125,7 @@ People who created, shaped, or teach Markdown. 145 entries. Schema: [README.md](
 | [Scott Gilbertson](people/scott-gilbertson.md) | Person | active |  | <https://www.wired.com/author/scott-gilbertson/> |
 | [Shawn Olson](people/shawn-olson.md) | Person | active |  |  |
 | [Shida Li](people/shida-li.md) | Person | active |  | <https://obsidian.md/about> |
-| [Shouheng Wang](people/shouheng-wang.md) | Person | active |  | <https://github.com/Shouheng88> |
+| [Shouheng Wang](people/shouheng-wang.md) | Person | active |  | <https://ailecode.com/> |
 | [Simon Carstensen](people/simon-carstensen.md) | Person | active |  | <https://simonbc.com/> |
 | [Sindre Sorhus](people/sindre-sorhus.md) | Person | active |  | <https://sindresorhus.com/> |
 | [Slavo Glinsky](people/slavo-glinsky.md) | Person | active | `#alumni` | <https://www.slavoglinsky.com/> |
@@ -146,11 +146,11 @@ People who created, shaped, or teach Markdown. 145 entries. Schema: [README.md](
 | [V. Subhash](people/v-subhash.md) | Person | active |  | <http://www.vsubhash.in/> |
 | [Vishesh Handa](people/vishesh-handa.md) | Person | active |  | <https://vhanda.in/> |
 | [Vitaly Puzrin](people/vitaly-puzrin.md) | Person | active |  | <https://hackaday.io/projects/hacker/440909> |
-| [Waylan Limberg](people/waylan-limberg.md) | Person | active |  | <https://github.com/waylan> |
-| [Will McGugan](people/will-mcgugan.md) | Person | active |  |  |
+| [Waylan Limberg](people/waylan-limberg.md) | Person | active |  | <https://waylan.limberg.name/> |
+| [Will McGugan](people/will-mcgugan.md) | Person | active |  | <https://willmcgugan.github.io/> |
 | [William Dyer](people/william-dyer.md) | Person | active |  | <http://www.dyrobooks.com/> |
 | [Xavier Tobin](people/xavier-tobin.md) | Person | active |  | <https://reveried.com/> |
-| [Yugene Lee](people/yugene-lee.md) | Person | active |  | <https://www.linkedin.com/in/yugenelee/> |
+| [Yugene Lee](people/yugene-lee.md) | Person | active |  | <https://yugenelee.com/> |
 | [Yuri Karamian](people/yuri-karamian.md) | Person | active |  | <https://karamian.am/> |
 | [Zachary Schneirov](people/zachary-schneirov.md) | Person | active |  | <https://notational.net/> |
 | [Zef Hemel](people/zef-hemel.md) | Person | active |  | <https://github.com/zefhemel> |

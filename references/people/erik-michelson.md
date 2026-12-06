@@ -30,8 +30,8 @@ tags:
 Web and software developer, and one of the core developers of [HedgeDoc](../tools/hedgedoc.md). He published the HedgeDoc 1.12.3 release. [1] [3]
 
 > Being an open-source enthusiast, I am one of the core developers of the open-source software HedgeDoc, which makes collaborative note-taking easy. Meanwhile, I am a Linux SysAdmin not only for my private systems but also for the servers of the student's representative at the University of Bremen. Besides doing sports, helping at sports events and playing the piano, I create web-based projects and apps in my free time.
-
-His own words. Not on his site or GitHub profile, so the source is not confirmed **(verify)**.
+>
+> From [5]
 
 ## References
 
@@ -39,6 +39,7 @@ His own words. Not on his site or GitHub profile, so the source is not confirmed
 2. <https://github.com/ErikMichelson>
 3. [HedgeDoc releases](https://github.com/hedgedoc/hedgedoc/releases)
 4. [ORCID](https://orcid.org/0000-0002-0493-9977)
+5. <https://www.linkedin.com/in/ErikMichelson>
 
 ## Products
 

@@ -29,14 +29,15 @@ tags:
 Cybersecurity and DevSecOps engineer in Brussels, with a master's in cybersecurity from ULB. [2] Contributor to [HedgeDoc](../tools/hedgedoc.md), named in the 1.12.3 release. [1]
 
 > Cybersecurity specialist with a focus on DevSecOps and Cloud security; Deep passion for exploring and understanding technology; Constantly researching and learning about the latest security trends and tools; Love participating in CTF competitions and developing new skills.
-
-His own words. Not on his site, so the source is not confirmed **(verify)**.
+>
+> From [4]
 
 ## References
 
 1. [HedgeDoc 1.12.3](https://github.com/hedgedoc/hedgedoc/releases/tag/1.12.3)
 2. <https://marco.luyckx.dev/>
 3. <https://github.com/maluyckx>
+4. <https://www.linkedin.com/in/marco-luyckx>
 
 ## Positions
 

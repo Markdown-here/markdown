@@ -6,7 +6,7 @@ aliases:
   -
 slug: takuya-matsuyama
 url: https://www.craftz.dog/
-image: https://avatars.githubusercontent.com/u/1332805?v=4
+image: https://www.craftz.dog/_next/image?url=%2Fimages%2Ftakuya.jpg&w=256&q=75
 github_id: craftzdog
 x_id: craftzdog
 instagram_id: craftzdog

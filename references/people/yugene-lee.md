@@ -5,13 +5,14 @@ last_name: Lee
 aliases:
   -
 slug: yugene-lee
-url: https://www.linkedin.com/in/yugenelee/
+url: https://yugenelee.com/
 linkedin_id: yugenelee
+email: hi@yugenelee.com
 country: Singapore
 state: active
 source: organizations/zantific
 added: 2026-12-06
-updated:
+updated: 2026-12-06
 organizations:
   - zantific
 tags:
@@ -35,6 +36,7 @@ Founder of [Zantific](../organizations/zantific.md) in Singapore, the company th
 1. <https://www.linkedin.com/in/yugenelee/>
 2. <https://zantific.com/>
 3. <https://jin-design.com/>
+4. <https://yugenelee.com/>
 
 ## Products
 

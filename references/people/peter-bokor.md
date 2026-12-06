@@ -43,7 +43,7 @@ Software engineer in Prague who blogs as devslovecoffee. [1] [2] He built [keych
 
 ## Positions
 
-- Engineer, [acreom](../tools/acreom.md) **(verify)**
+- Engineer, [acreom](../tools/acreom.md)
 - Founding engineer, [Modeinspect](https://modeinspect.com/) [1]
 
 ## People

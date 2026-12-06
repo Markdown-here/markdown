@@ -6,7 +6,7 @@ aliases:
   -
 slug: michel-fortin
 url: https://michelf.ca/
-image: https://avatars.githubusercontent.com/u/298045?v=4
+image: /media/people/michel-fortin.jpg
 github_id: michelf
 state: active
 source: resources/daring-fireball-markdown

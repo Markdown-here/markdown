@@ -11,7 +11,7 @@ github_id: pluehne
 state: active
 source: tools/hedgedoc
 added: 2026-12-03
-updated:
+updated: 2026-12-06
 organizations:
   - 
 tags:
@@ -22,7 +22,7 @@ tags:
 
 ## Bio
 
-Contributor to [HedgeDoc](../tools/hedgedoc.md), named in the 1.12.3 release. [1] His site, last updated around 2013, describes him as a master's and PhD student in human-computer interaction at Hasso Plattner Institute in Potsdam. [2] The GitHub profile doesn't link to that site, so the match is by name **(verify)**.
+Contributor to [HedgeDoc](../tools/hedgedoc.md), named in the 1.12.3 release. [1] His site, last updated around 2013, describes him as a master's and PhD student in human-computer interaction at Hasso Plattner Institute in Potsdam. [2]
 
 ## References
 

@@ -7,12 +7,13 @@ aliases:
   - Peter Lewis
 slug: peter-n-lewis
 url: https://www.stairways.com/main/history
+image: https://files.mastodon.social/accounts/avatars/000/411/451/original/2069019deefa0518.jpg
 mastodon: https://mastodon.social/@PeterNLewis
 country: Australia
 state: active
 source: tools/keyboard-maestro
 added: 2026-12-03
-updated:
+updated: 2026-12-06
 organizations:
   - stairways-software
 tags:

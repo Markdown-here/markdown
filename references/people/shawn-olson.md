@@ -6,12 +6,16 @@ aliases:
   - locodarwin
 slug: shawn-olson
 url:
+image: https://gitlab.com/uploads/-/system/user/avatar/10830441/avatar.png?v=1795534981&width=800
 linkedin_id: shawn-olson-cissp-lead-cca-74b14b8
 gitlab: https://gitlab.com/locodarwin
+city: Las Vegas
+province: Nevada
+country: USA
 state: active
 source: https://helixnotes.com/contributors
 added: 2026-12-03
-updated:
+updated: 2026-12-06
 organizations:
   - 
 tags:
@@ -30,6 +34,7 @@ On [HelixNotes](../tools/helixnotes.md), where his role is code and community:
 
 1. [HelixNotes contributors](https://helixnotes.com/contributors)
 2. <https://gitlab.com/locodarwin>
+3. <https://www.linkedin.com/in/shawn-olson-cissp-lead-cca-74b14b8>
 
 ## Products
 
@@ -37,6 +42,7 @@ On [HelixNotes](../tools/helixnotes.md), where his role is code and community:
 
 ## Positions
 
+- Owner & Principal Consultant, Foundation InfoSec Services, LLC, 2018-07 to present [3]
 - Code and community, [HelixNotes](../tools/helixnotes.md) [1]
 
 ## People

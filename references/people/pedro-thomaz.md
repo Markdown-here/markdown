@@ -7,6 +7,7 @@ aliases:
 slug: pedro-thomaz
 title: Founder & CTO, amplified creations
 url: https://pedrothomaz.pt/
+image: https://pedrothomaz.pt/assets/img/pedro-thomaz-portrait-night-1120.webp
 email: ola@pedrothomaz.pt
 linkedin_id: pedrothomaz
 city: Leiria

@@ -8,10 +8,13 @@ slug: max-brunsfeld
 url: https://zed.dev/team
 linkedin_id: max-brunsfeld-12528840
 x_id: maxbrunsfeld
+city: Portland
+province: Oregon
+country: USA
 state: active
 source: personal use
 added: 2026-11-29
-updated:
+updated: 2026-12-06
 organizations:
   - zed-industries
 tags:

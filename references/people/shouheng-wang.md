@@ -5,9 +5,11 @@ last_name: Wang
 aliases:
   -
 slug: shouheng-wang
-url: https://github.com/Shouheng88
+url: https://ailecode.com/
 image: https://avatars.githubusercontent.com/u/15926470?v=4
 github_id: Shouheng88
+x_id: _wyuhuan
+email: shouheng2022@gmail.com
 state: active
 source: https://www.noteapps.ca/
 added: 2026-11-29
@@ -22,6 +24,8 @@ tags:
 
 ## Bio
 
+Software engineer and indie hacker.
+
 > Android developer who makes [Leaf Note](../tools/leaf-note.md) and [MarkNote](../tools/marknote-android.md). [1] [2]
 
 ## References
@@ -29,6 +33,9 @@ tags:
 1. <https://play.google.com/store/apps/details?id=me.shouheng.leafnote>
 2. <https://github.com/Shouheng88/MarkNote>
 3. <https://github.com/Shouheng88>
+4. <https://ailecode.com/>
+5. <https://x.com/_wyuhuan>
+6. <https://meiyan.tech/about>
 
 ## Products
 

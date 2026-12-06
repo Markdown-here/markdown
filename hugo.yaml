@@ -42,7 +42,7 @@ module:
     - { source: course, target: assets/src/course }
     - { source: references, target: assets/src/references }
     - { source: microsoft-atlassian, target: assets/src/microsoft-atlassian }
-    - { source: media, target: static/media, files: ["*.svg", "*.png", "*.jpg", "logos/*/*.svg", "logos/*/*.png", "logos/*/*.jpg"] }
+    - { source: media, target: static/media, files: ["*.svg", "*.png", "*.jpg", "logos/*/*.svg", "logos/*/*.png", "logos/*/*.jpg", "people/*.jpg"] }
 
 menu:
   main:
