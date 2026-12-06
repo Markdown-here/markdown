@@ -6,11 +6,13 @@ aliases:
   -
 slug: jason-blevins
 url: https://jblevins.org/
+email: blevins.141@osu.edu
 github_id: jrblevin
+orcid: https://orcid.org/0009-0001-3325-6059
 state: active
 source: tools/markdown-mode
 added: 2026-11-29
-updated:
+updated: 2026-12-06
 organizations:
   - 
 tags:
@@ -21,12 +23,13 @@ tags:
 
 ## Bio
 
-> Economics professor at The Ohio State University who made [markdown-mode](../tools/markdown-mode.md) for Emacs and wrote the [Guide to Markdown Mode for Emacs](../resources/markdown-mode-book.md). [1] [2]
+> Professor of economics and Director of Graduate Studies at The Ohio State University. He made [markdown-mode](../tools/markdown-mode.md) for Emacs and wrote the [Guide to Markdown Mode for Emacs](../resources/markdown-mode-book.md). [1] [2] [3]
 
 ## References
 
 1. <https://jblevins.org/>
 2. <https://github.com/jrblevin>
+3. [ORCID](https://orcid.org/0009-0001-3325-6059)
 
 ## Products
 
@@ -35,7 +38,7 @@ tags:
 
 ## Positions
 
--
+- Professor of Economics, The Ohio State University (2010 to present) [3]
 
 ## People
 
