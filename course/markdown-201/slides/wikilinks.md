@@ -4,7 +4,7 @@ type: Slide
 
 ## Wikilinks
 
-Link one note to another by typing a filename in double brackets. No path or URL isneeded.
+Link one note to another by typing a filename in double brackets.
 
 **You type**:
 

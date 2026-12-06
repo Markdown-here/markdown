@@ -4,7 +4,7 @@ type: Slide
 
 ## Gantt charts
 
-![bg right:45% 92%](../../../media/gantt-launch.svg)
+![bg right:50% 96%](../../../media/gantt-launch.svg)
 
 ````markdown
 ```mermaid

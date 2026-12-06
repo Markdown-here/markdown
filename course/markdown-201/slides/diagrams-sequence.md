@@ -4,7 +4,7 @@ type: Slide
 
 ## Sequence diagrams
 
-![bg right:42% 90%](../../../media/sequence-login.svg)
+![bg right:52% 96%](../../../media/sequence-login.svg)
 
 Who talks to whom, in order.
 

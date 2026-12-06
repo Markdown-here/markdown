@@ -4,13 +4,13 @@ type: Slide
 
 ## Diagrams as code
 
-Write the diagram as text in your Markdown file. The app draws the picture.
+Write the diagram as text in your Markdown file and the app draws the picture.
 
 - **Easy to change**: edit a word, the diagram updates
 - **Easy to review**: diffs show what changed, like any other text
 - **[Mermaid](https://markdown.here/tools/mermaid/)** is the most common syntax: a code block that starts with `` ```mermaid ``
 
-**Draws it built in**: [GitHub](https://markdown.here/organizations/github/), [Obsidian](https://markdown.here/tools/obsidian/), [VS Code](https://markdown.here/tools/vs-code/) 1.121 and later
+**Built in**: [GitHub](https://markdown.here/organizations/github/), [Obsidian](https://markdown.here/tools/obsidian/), [VS Code](https://markdown.here/tools/vs-code/) 1.121 and later
 
 **Coming up**: flowcharts, sequence diagrams, Gantt charts
 

@@ -4,7 +4,7 @@ type: Slide
 
 ## Comments
 
-There are multiple ways to create comments. With this approach, they are hidden on the page, but are still in the file and often in generated HTML. **Keep secrets out.**. Part of CommonMark and GitHub Flavored Markdown as both allow HTML.
+There are multiple ways to create comments. With this approach, they are hidden on the page, but are still in the file and often in generated HTML. **Keep secrets out.**
 
 **You type:**
 

@@ -9,7 +9,7 @@ section td:first-child, section td code { white-space: nowrap; }
 section table { font-size: 0.85em; }
 </style>
 
-The first two are part of CommonMark and GitHub Markdown. The last two only work in their own apps.
+The first two are part of CommonMark and GitHub Markdown.
 
 | App | You type | Good to know |
 |---|---|---|
