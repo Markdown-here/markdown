@@ -4117,6 +4117,24 @@
     "path": "references/resources/epic-story-of-markdown-vergecast.md"
   },
   {
+    "type": "Resource",
+    "slug": "fossil-markdown-overview",
+    "title": "Markdown Overview",
+    "url": "https://fossil-scm.org/home/doc/trunk/src/markdown.md",
+    "people": [],
+    "organizations": [],
+    "state": "active",
+    "source": "Bob",
+    "added": "2026-12-06",
+    "updated": "",
+    "tags": [
+      "guide",
+      "free"
+    ],
+    "id": "resources/fossil-markdown-overview",
+    "path": "references/resources/fossil-markdown-overview.md"
+  },
+  {
     "type": "Article",
     "slug": "getting-started-with-markdown",
     "title": "Getting Started With Markdown",

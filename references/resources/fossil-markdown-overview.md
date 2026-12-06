@@ -1,0 +1,33 @@
+---
+type: Resource
+slug: fossil-markdown-overview
+title: Markdown Overview
+url: https://fossil-scm.org/home/doc/trunk/src/markdown.md
+people:
+  - 
+organizations:
+  - 
+state: active
+source: Bob
+added: 2026-12-06
+updated: 
+tags:
+  - guide
+  - free
+---
+
+# Markdown Overview
+
+## Summary
+
+The Markdown that Fossil, the version control system, understands. It walks through paragraphs, headings, links, emphasis, lists, quotes, code blocks, tables, footnotes, and the HTML that's allowed. [1]
+
+The last part covers what only Fossil does: links to wiki pages, check-ins and tickets, interwiki links, and Pikchr diagrams drawn from fenced code blocks. [1]
+
+## References
+
+1. <https://fossil-scm.org/home/doc/trunk/src/markdown.md>
+
+## Notes
+
+-
