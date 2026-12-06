@@ -264,7 +264,7 @@ Editors, converters, libraries, and services. 353 entries. Schema: [README.md](R
 | [Paper](tools/paper.md) | App | active | `#editor` `#macos` `#ios` `#freemium` | <https://paper.pro/> |
 | [Paperling](tools/paperling.md) | App | active | `#editor` `#windows` `#macos` `#linux` `#android` `#free` `#open-source` | <https://razee4315.github.io/Paperling/> |
 | [Parsedown](tools/parsedown.md) | Technology | active | `#library` `#converter` | <https://parsedown.org/> |
-| [Paste as Markdown](tools/paste-as-markdown.md) | App | active | `#converter` `#open-source` | <https://craiglambie.com/2026/08/04/building-paste-as-markdown-for-libreoffice/> |
+| [Paste as Markdown](tools/paste-as-markdown.md) | App | active | `#converter` `#linux` `#free` `#open-source` | <https://github.com/cclambie/libre-office-paste-markdown> |
 | [Pellet](tools/pellet.md) | App | active | `#notes` `#editor` `#macos` `#windows` `#linux` `#ios` `#android` `#paid` | <https://getpellet.app/> |
 | [PHP Markdown](tools/php-markdown.md) | Technology | active | `#library` `#converter` `#open-source` | <https://michelf.ca/projects/php-markdown/> |
 | [Pixel and Paper](tools/pixel-and-paper.md) | App | active | `#converter` `#open-source` | <https://github.com/the-coded-type/pixel-and-paper> |

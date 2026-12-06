@@ -1512,6 +1512,28 @@
   },
   {
     "type": "Person",
+    "first_name": "Craig",
+    "last_name": "Lambie",
+    "aliases": [],
+    "slug": "craig-lambie",
+    "url": "https://craiglambie.com/",
+    "github_id": "cclambie",
+    "linkedin_id": "craiglambie42",
+    "youtube_id": "craiglambie",
+    "bsky_id": "craiglambie.com",
+    "mastodon": "https://fosstodon.org/@craiglambie42",
+    "state": "active",
+    "source": "tools/paste-as-markdown",
+    "added": "2026-12-06",
+    "updated": "",
+    "organizations": [],
+    "tags": [],
+    "id": "people/craig-lambie",
+    "title": "Craig Lambie",
+    "path": "references/people/craig-lambie.md"
+  },
+  {
+    "type": "Person",
     "first_name": "Daniel",
     "last_name": "Jalkut",
     "aliases": [],
@@ -10926,18 +10948,24 @@
     "type": "App",
     "slug": "paste-as-markdown",
     "title": "Paste as Markdown",
-    "aliases": [],
-    "url": "https://craiglambie.com/2026/08/04/building-paste-as-markdown-for-libreoffice/",
+    "aliases": [
+      "libre-office-paste-markdown"
+    ],
+    "url": "https://github.com/cclambie/libre-office-paste-markdown",
     "organizations": [],
-    "people": [],
+    "people": [
+      "craig-lambie"
+    ],
     "integrations": [],
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-41/",
     "added": "2026-11-29",
-    "updated": "",
+    "updated": "2026-12-06",
     "tags": [
       "tool",
       "converter",
+      "linux",
+      "free",
       "open-source"
     ],
     "id": "tools/paste-as-markdown",
