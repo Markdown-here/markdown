@@ -28,11 +28,9 @@ tags:
 
 ## Summary
 
-JavaScript toolkit for building rich-text editors in the browser. Instead of storing loose HTML, the editor keeps the document in a schema you define, so the content stays structured and predictable. It also supports collaborative editing. [1] [3]
+JavaScript toolkit for building rich-text editors in the browser. Documents follow a schema you define, and it supports collaborative editing. [1] [3]
 
-For Markdown, the separate `prosemirror-markdown` module gives you a schema that matches [CommonMark](https://commonmark.org/), plus a parser and serializer that convert between ProseMirror documents and Markdown text. That's how editors like [Milkdown](milkdown.md) can show formatted text while saving plain Markdown. [3]
-
-Made by [Marijn Haverbeke](../people/marijn-haverbeke.md), who also made [CodeMirror](codemirror.md). The code is MIT-licensed and lives on his own Forgejo server, not GitHub. Commercial users are asked to help fund maintenance. [1] [2] [3]
+The `prosemirror-markdown` module converts between ProseMirror documents and [CommonMark](https://commonmark.org/) Markdown. [3]
 
 ## Quotes
 
