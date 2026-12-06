@@ -236,7 +236,7 @@ Editors, converters, libraries, and services. 354 entries. Schema: [README.md](R
 | [Nodes](tools/nodes.md) | App | active | `#notes` `#macos` | <https://nodes-web.com/> |
 | [Nota](tools/nota.md) | App | active | `#notes` `#editor` `#macos` `#free` | <https://nota.md/> |
 | [Notable](tools/notable.md) | App | active | `#notes` `#editor` `#windows` `#linux` `#free` | <https://notable.app/> |
-| [Notanic](tools/notanic.md) | App | active | `#notes` | <https://notanic.com/> |
+| [Notanic](tools/notanic.md) | App | active | `#notes` `#windows` `#macos` `#linux` `#web` `#freemium` | <https://notanic.com/> |
 | [Notational Velocity](tools/notational-velocity.md) | App | active | `#notes` `#macos` `#open-source` | <https://www.notational.net/> |
 | [Notchpad](tools/notchpad.md) | Service | active | `#editor` `#web` `#free` | <https://notchpad.cashewcrate.com/> |
 | [NoteApps.ca](tools/noteapps.md) | Service | active | `#notes` `#web` `#free` | <https://noteapps.ca/> |

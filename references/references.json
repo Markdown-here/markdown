@@ -3094,6 +3094,32 @@
   },
   {
     "type": "Person",
+    "first_name": "Oskar",
+    "last_name": "Krämer",
+    "aliases": [
+      "oskarkraemer"
+    ],
+    "slug": "oskar-kraemer",
+    "url": "https://oskarkraemer.me/",
+    "image": "https://avatars.githubusercontent.com/u/42745862?v=4",
+    "github_id": "oskarkraemer",
+    "medium": "https://medium.com/@oskarkraemer",
+    "email": "krae0sk_765@outlook.de",
+    "city": "",
+    "province": "",
+    "country": "Germany",
+    "state": "active",
+    "source": "tools/notanic",
+    "added": "2026-12-06",
+    "updated": "2026-12-06",
+    "organizations": [],
+    "tags": [],
+    "id": "people/oskar-kraemer",
+    "title": "Oskar Krämer",
+    "path": "references/people/oskar-kraemer.md"
+  },
+  {
+    "type": "Person",
     "first_name": "Patrick",
     "last_name": "Lühne",
     "aliases": [],
@@ -10785,16 +10811,26 @@
     "title": "Notanic",
     "aliases": [],
     "url": "https://notanic.com/",
+    "discord": "https://discord.gg/6Fhzss3EKT",
+    "email": "krae0sk_765@outlook.de",
+    "country": "Germany",
     "organizations": [],
-    "people": [],
+    "people": [
+      "oskar-kraemer"
+    ],
     "integrations": [],
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-22/",
     "added": "2026-11-29",
-    "updated": "",
+    "updated": "2026-12-06",
     "tags": [
       "tool",
-      "notes"
+      "notes",
+      "windows",
+      "macos",
+      "linux",
+      "web",
+      "freemium"
     ],
     "id": "tools/notanic",
     "path": "references/tools/notanic.md"
