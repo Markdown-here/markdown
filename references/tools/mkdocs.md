@@ -18,7 +18,7 @@ integrations:
 state: active
 source: resources/the-markdown-guide-book
 added: 2026-11-29
-updated: 2026-11-29
+updated: 2026-12-06
 tags:
   - tool
   - static-site
@@ -54,3 +54,5 @@ The maintenance team, current and past members: [2]
 ## Notes
 
 - [Material for MkDocs](material-for-mkdocs.md) is a popular theme for it.
+- [Zensical](zensical.md) reads existing MkDocs projects.
+- mkdocstrings, by [Timothée Mazzucotelli](../people/timothee-mazzucotelli.md), builds API docs for it.
