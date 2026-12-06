@@ -6,6 +6,7 @@ aliases:
   -
 slug: max-brunsfeld
 url: https://zed.dev/team
+image: https://pbs.twimg.com/profile_images/1444927189/251213_556231630500_30901848_31623089_2614946_n_400x400.jpg
 linkedin_id: max-brunsfeld-12528840
 x_id: maxbrunsfeld
 city: Portland

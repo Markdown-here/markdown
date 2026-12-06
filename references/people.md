@@ -153,4 +153,4 @@ People who created, shaped, or teach Markdown. 145 entries. Schema: [README.md](
 | [Yugene Lee](people/yugene-lee.md) | Person | active |  | <https://yugenelee.com/> |
 | [Yuri Karamian](people/yuri-karamian.md) | Person | active |  | <https://karamian.am/> |
 | [Zachary Schneirov](people/zachary-schneirov.md) | Person | active |  | <https://notational.net/> |
-| [Zef Hemel](people/zef-hemel.md) | Person | active |  | <https://github.com/zefhemel> |
+| [Zef Hemel](people/zef-hemel.md) | Person | active |  | <https://zef.me/> |

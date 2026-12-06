@@ -6,6 +6,7 @@ aliases:
   - LastTyper88
 slug: yuri-karamian
 url: https://karamian.am/
+image: https://pbs.twimg.com/profile_images/2125649726691225600/2T7x3O_D_400x400.jpg
 linkedin_id: yuri-karamian
 x_id: LastTyper88
 city: Yerevan
@@ -13,7 +14,7 @@ country: Armenia
 state: active
 source: https://helixnotes.com/contributors
 added: 2026-12-03
-updated:
+updated: 2026-12-06
 organizations:
   - arkhost
 tags:

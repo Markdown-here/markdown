@@ -6,6 +6,7 @@ aliases:
   - 
 slug: simon-carstensen
 url: https://simonbc.com/
+image: https://pbs.twimg.com/profile_images/1348944443844472832/RP9WOxbq_400x400.jpg
 linkedin_id: simoncarstensen
 x_id: simoncarstensen
 email: me@simonbc.com
@@ -14,7 +15,7 @@ country: Denmark
 state: active
 source: "c:\notes"
 added: 2026-11-22
-updated: 2026-12-02
+updated: 2026-12-06
 organizations:
   - 
 tags:
