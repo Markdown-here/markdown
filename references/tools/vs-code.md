@@ -16,7 +16,7 @@ youtube_id: code
 state: active
 source: personal use
 added: 2026-11-22
-updated: 2026-12-05
+updated: 2026-12-06
 organizations:
   - microsoft
 people:
@@ -43,6 +43,7 @@ Code editor with built-in Markdown preview (`Ctrl+Shift+V`) and a huge extension
 
 1. <https://code.visualstudio.com/>
 2. [VS Code Insiders Podcast](https://www.vscodepodcast.com/), James Montemagno and the Visual Studio Code team - Podcast
+3. [New Markdown Editor in VS Code!](https://www.youtube.com/watch?v=7uyRMACA_pM), Visual Studio Code channel - Video
 
 ## People
 
