@@ -2536,6 +2536,30 @@
   },
   {
     "type": "Person",
+    "first_name": "Matias",
+    "last_name": "Fontanini",
+    "aliases": [
+      "mfontanini"
+    ],
+    "slug": "matias-fontanini",
+    "url": "https://github.com/mfontanini",
+    "github_id": "mfontanini",
+    "linkedin_id": "matiasfontanini",
+    "city": "Walnut Creek",
+    "province": "California",
+    "country": "USA",
+    "state": "active",
+    "source": "tools/presenterm",
+    "added": "2026-12-06",
+    "updated": "",
+    "organizations": [],
+    "tags": [],
+    "id": "people/matias-fontanini",
+    "title": "Matias Fontanini",
+    "path": "references/people/matias-fontanini.md"
+  },
+  {
+    "type": "Person",
     "first_name": "Matt",
     "last_name": "Cone",
     "aliases": [],
@@ -11217,16 +11241,22 @@
     "aliases": [],
     "url": "https://github.com/mfontanini/presenterm",
     "organizations": [],
-    "people": [],
+    "people": [
+      "matias-fontanini"
+    ],
     "integrations": [],
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-33/",
     "added": "2026-11-29",
-    "updated": "",
+    "updated": "2026-12-06",
     "tags": [
       "tool",
       "slides",
       "cli",
+      "windows",
+      "macos",
+      "linux",
+      "free",
       "open-source"
     ],
     "id": "tools/presenterm",

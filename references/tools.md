@@ -271,7 +271,7 @@ Editors, converters, libraries, and services. 353 entries. Schema: [README.md](R
 | [Plainva](tools/plainva.md) | App | active | `#notes` `#windows` `#macos` `#linux` `#android` `#ios` `#open-source` | <https://plainva.com/> |
 | [Poe](tools/poe.md) | Service | active | `#editor` `#web` `#free` `#open-source` | <https://poemd.dev/> |
 | [PowerToys File Explorer add-ons](tools/powertoys-file-explorer.md) | App | active | `#windows` `#renderer` `#free` `#microsoft` | <https://learn.microsoft.com/windows/powertoys/file-explorer> |
-| [presenterm](tools/presenterm.md) | App | active | `#slides` `#cli` `#open-source` | <https://github.com/mfontanini/presenterm> |
+| [presenterm](tools/presenterm.md) | App | active | `#slides` `#cli` `#windows` `#macos` `#linux` `#free` `#open-source` | <https://github.com/mfontanini/presenterm> |
 | [ProseMirror](tools/prosemirror.md) | Technology | active | `#library` `#editor` `#web` `#open-source` | <https://prosemirror.net/> |
 | [Pure Blog](tools/pure-blog.md) | App | active | `#static-site` `#open-source` | <https://kevquirk.com/blog/introducing-pure-blog/> |
 | [Pure Writer](tools/pure-writer.md) | App | active | `#editor` `#android` `#ios` | <https://writer.drakeet.com/> |
