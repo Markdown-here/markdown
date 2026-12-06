@@ -3166,6 +3166,30 @@
   },
   {
     "type": "Person",
+    "first_name": "Rohit",
+    "last_name": "Sharma",
+    "aliases": [
+      "damionx7"
+    ],
+    "slug": "rohit-sharma",
+    "url": "https://thedoc.eu.org/",
+    "github_id": "damionx7",
+    "email": "info@thedoc.eu.org",
+    "city": "",
+    "province": "",
+    "country": "India",
+    "state": "active",
+    "source": "tools/zettel-notes",
+    "added": "2026-12-06",
+    "updated": "",
+    "organizations": [],
+    "tags": [],
+    "id": "people/rohit-sharma",
+    "title": "Rohit Sharma",
+    "path": "references/people/rohit-sharma.md"
+  },
+  {
+    "type": "Person",
     "first_name": "Rufus",
     "last_name": "Pollock",
     "aliases": [
@@ -13611,18 +13635,25 @@
     "title": "Zettel Notes",
     "aliases": [],
     "url": "https://www.zettelnotes.com/",
+    "youtube_id": "zettelnotes",
+    "telegram": "https://t.me/zettelnotes",
+    "email": "info@thedoc.eu.org",
+    "country": "India",
     "organizations": [],
-    "people": [],
+    "people": [
+      "rohit-sharma"
+    ],
     "integrations": [],
     "state": "active",
     "source": "https://www.noteapps.ca/",
     "added": "2026-11-29",
-    "updated": "",
+    "updated": "2026-12-06",
     "tags": [
       "tool",
       "notes",
       "editor",
-      "android"
+      "android",
+      "free"
     ],
     "id": "tools/zettel-notes",
     "path": "references/tools/zettel-notes.md"

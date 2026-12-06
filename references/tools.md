@@ -360,7 +360,7 @@ Editors, converters, libraries, and services. 354 entries. Schema: [README.md](R
 | [Zed](tools/zed.md) | App | active | `#editor` `#windows` `#macos` `#linux` `#open-source` | <https://zed.dev/> |
 | [ZenNotes](tools/zennotes.md) | App | active | `#notes` | <https://zennotes.org/> |
 | [Zensical](tools/zensical.md) | App | active | `#static-site` `#cli` `#open-source` | <https://github.com/zensical/zensical> |
-| [Zettel Notes](tools/zettel-notes.md) | App | active | `#notes` `#editor` `#android` | <https://www.zettelnotes.com/> |
+| [Zettel Notes](tools/zettel-notes.md) | App | active | `#notes` `#editor` `#android` `#free` | <https://www.zettelnotes.com/> |
 | [Zettelstore](tools/zettelstore.md) | App | active | `#notes` `#windows` `#macos` `#linux` `#android` `#open-source` | <https://zettelstore.de/> |
 | [Zettlr](tools/zettlr.md) | App | active | `#editor` `#windows` `#macos` `#linux` `#open-source` | <https://zettlr.com/> |
 | [Zim](tools/zim.md) | App | active | `#notes` `#windows` `#linux` `#open-source` | <https://zim-wiki.org/> |
