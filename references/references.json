@@ -1718,6 +1718,31 @@
   },
   {
     "type": "Person",
+    "first_name": "Detlef",
+    "last_name": "Stern",
+    "aliases": [
+      "t73fde"
+    ],
+    "slug": "detlef-stern",
+    "title": "Professor, Hochschule Heilbronn",
+    "url": "https://t73f.de/",
+    "github_id": "t73fde",
+    "mastodon": "https://yoyod.de/@t73fde",
+    "email": "s@t73f.de",
+    "city": "Heilbronn",
+    "province": "",
+    "country": "Germany",
+    "state": "active",
+    "source": "tools/zettelstore",
+    "added": "2026-12-06",
+    "updated": "2026-12-06",
+    "organizations": [],
+    "tags": [],
+    "id": "people/detlef-stern",
+    "path": "references/people/detlef-stern.md"
+  },
+  {
+    "type": "Person",
     "first_name": "Dougal",
     "last_name": "Matthews",
     "aliases": [],
@@ -13590,16 +13615,23 @@
     "title": "Zettelstore",
     "aliases": [],
     "url": "https://zettelstore.de/",
+    "github_id": "t73fde/zettelstore",
     "organizations": [],
-    "people": [],
+    "people": [
+      "detlef-stern"
+    ],
     "integrations": [],
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-41/",
     "added": "2026-11-29",
-    "updated": "",
+    "updated": "2026-12-06",
     "tags": [
       "tool",
       "notes",
+      "windows",
+      "macos",
+      "linux",
+      "android",
       "open-source"
     ],
     "id": "tools/zettelstore",
