@@ -2592,6 +2592,29 @@
   },
   {
     "type": "Person",
+    "first_name": "Mihhail",
+    "last_name": "Lapushkin",
+    "aliases": [],
+    "slug": "mihhail-lapushkin",
+    "url": "https://mihhail.dev/",
+    "image": "https://cdn.awesomeindie.com/users/510/profile-531b30334ce3.webp",
+    "github_id": "mihhail-lapushkin",
+    "linkedin_id": "mihhail",
+    "x_id": "_mihhail",
+    "city": "Tallinn",
+    "country": "Estonia",
+    "state": "active",
+    "source": "tools/paper",
+    "added": "2026-12-06",
+    "updated": "2026-12-06",
+    "organizations": [],
+    "tags": [],
+    "id": "people/mihhail-lapushkin",
+    "title": "Mihhail Lapushkin",
+    "path": "references/people/mihhail-lapushkin.md"
+  },
+  {
+    "type": "Person",
     "first_name": "Nagarjuna",
     "last_name": "G.",
     "aliases": [
@@ -10772,20 +10795,28 @@
     "type": "App",
     "slug": "paper",
     "title": "Paper",
-    "aliases": [],
+    "aliases": [
+      "Paper: Writing App + Notes"
+    ],
     "url": "https://paper.pro/",
+    "email": "hey@paper.pro",
+    "x_id": "papereditorapp",
+    "country": "Estonia",
     "organizations": [],
-    "people": [],
+    "people": [
+      "mihhail-lapushkin"
+    ],
     "integrations": [],
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-51/",
     "added": "2026-11-29",
-    "updated": "",
+    "updated": "2026-12-06",
     "tags": [
       "tool",
       "editor",
       "macos",
-      "ios"
+      "ios",
+      "freemium"
     ],
     "id": "tools/paper",
     "path": "references/tools/paper.md"
