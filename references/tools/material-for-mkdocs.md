@@ -14,7 +14,7 @@ integrations:
 state: active
 source: resources/yaml
 added: 2026-11-29
-updated:
+updated: 2026-12-06
 tags:
   - tool
   - static-site
@@ -25,7 +25,7 @@ tags:
 
 ## Summary
 
-Theme and toolkit for [MkDocs](mkdocs.md) that turns a folder of Markdown files into a searchable documentation site. Made by [Martin Donath](../people/martin-donath.md)'s team, who now build its successor, [Zensical](zensical.md).
+Theme and toolkit for [MkDocs](mkdocs.md) that turns a folder of Markdown files into a searchable documentation site. Its team now builds the successor, [Zensical](zensical.md).
 
 ## Quotes
 
@@ -34,6 +34,7 @@ Theme and toolkit for [MkDocs](mkdocs.md) that turns a folder of Markdown files 
 ## References
 
 1. <https://squidfunk.github.io/mkdocs-material/>
+2. [Material for MkDocs](https://indiemakerlist.com/products/material-for-mkdocs/), IndieMakerList
 
 ## People
 

@@ -930,6 +930,34 @@
     "path": "references/organizations/zengobi.md"
   },
   {
+    "type": "Organization",
+    "slug": "zensical-llc",
+    "title": "Zensical LLC",
+    "aliases": [
+      "Zensical"
+    ],
+    "url": "https://zensical.org/",
+    "email": "hello@zensical.org",
+    "github_id": "zensical",
+    "x_id": "zensical",
+    "bsky_id": "zensical.org",
+    "mastodon": "https://fosstodon.org/@zensical",
+    "state": "active",
+    "source": "tools/zensical",
+    "added": "2026-12-06",
+    "updated": "",
+    "people": [
+      "martin-donath",
+      "timothee-mazzucotelli",
+      "katharina-linnenkugel"
+    ],
+    "tags": [
+      "open-source"
+    ],
+    "id": "organizations/zensical-llc",
+    "path": "references/organizations/zensical-llc.md"
+  },
+  {
     "type": "Person",
     "first_name": "Aaron",
     "last_name": "Swartz",
@@ -2378,6 +2406,30 @@
   },
   {
     "type": "Person",
+    "first_name": "Katharina",
+    "last_name": "Linnenkugel",
+    "aliases": [
+      "Kathi"
+    ],
+    "slug": "katharina-linnenkugel",
+    "url": "https://zensical.org/about/team/",
+    "image": "https://zensical.org/assets/team/kathi.jpg",
+    "city": "Cologne",
+    "country": "Germany",
+    "state": "active",
+    "source": "tools/zensical",
+    "added": "2026-12-06",
+    "updated": "",
+    "organizations": [
+      "zensical-llc"
+    ],
+    "tags": [],
+    "id": "people/katharina-linnenkugel",
+    "title": "Katharina Linnenkugel",
+    "path": "references/people/katharina-linnenkugel.md"
+  },
+  {
+    "type": "Person",
     "first_name": "Kev",
     "last_name": "Quirk",
     "aliases": [],
@@ -2634,15 +2686,23 @@
     "type": "Person",
     "first_name": "Martin",
     "last_name": "Donath",
-    "aliases": [],
+    "aliases": [
+      "squidfunk"
+    ],
     "slug": "martin-donath",
     "url": "https://github.com/squidfunk",
+    "image": "https://zensical.org/assets/team/martin.jpg",
     "github_id": "squidfunk",
+    "x_id": "squidfunk",
+    "bsky_id": "squidfunk.com",
+    "mastodon": "https://fosstodon.org/@squidfunk",
     "state": "active",
     "source": "resources/yaml",
     "added": "2026-11-29",
-    "updated": "",
-    "organizations": [],
+    "updated": "2026-12-06",
+    "organizations": [
+      "zensical-llc"
+    ],
     "tags": [],
     "id": "people/martin-donath",
     "title": "Martin Donath",
@@ -3590,6 +3650,34 @@
     "id": "people/thomas-brouard",
     "title": "Thomas Brouard",
     "path": "references/people/thomas-brouard.md"
+  },
+  {
+    "type": "Person",
+    "first_name": "Timothée",
+    "last_name": "Mazzucotelli",
+    "aliases": [
+      "pawamoy"
+    ],
+    "slug": "timothee-mazzucotelli",
+    "url": "https://pawamoy.github.io/",
+    "image": "https://zensical.org/assets/team/tim.jpg",
+    "email": "dev@pawamoy.fr",
+    "github_id": "pawamoy",
+    "x_id": "pawamoy",
+    "linkedin_id": "timothée-mazzucotelli-0321607b",
+    "mastodon": "https://fosstodon.org/@pawamoy",
+    "country": "France",
+    "state": "active",
+    "source": "tools/zensical",
+    "added": "2026-12-06",
+    "updated": "",
+    "organizations": [
+      "zensical-llc"
+    ],
+    "tags": [],
+    "id": "people/timothee-mazzucotelli",
+    "title": "Timothée Mazzucotelli",
+    "path": "references/people/timothee-mazzucotelli.md"
   },
   {
     "type": "Person",
@@ -9790,7 +9878,7 @@
     "state": "active",
     "source": "resources/yaml",
     "added": "2026-11-29",
-    "updated": "",
+    "updated": "2026-12-06",
     "tags": [
       "tool",
       "static-site",
@@ -10203,7 +10291,7 @@
     "state": "active",
     "source": "resources/the-markdown-guide-book",
     "added": "2026-11-29",
-    "updated": "2026-11-29",
+    "updated": "2026-12-06",
     "tags": [
       "tool",
       "static-site",
@@ -13638,16 +13726,25 @@
     "slug": "zensical",
     "title": "Zensical",
     "aliases": [],
-    "url": "https://github.com/zensical/zensical",
-    "organizations": [],
+    "url": "https://zensical.org/",
+    "github_id": "zensical",
+    "x_id": "zensical",
+    "bsky_id": "zensical.org",
+    "mastodon": "https://fosstodon.org/@zensical",
+    "discord": "https://discord.com/invite/hqXRNq9CjT",
+    "organizations": [
+      "zensical-llc"
+    ],
     "people": [
-      "martin-donath"
+      "martin-donath",
+      "timothee-mazzucotelli",
+      "katharina-linnenkugel"
     ],
     "integrations": [],
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-25/",
     "added": "2026-11-29",
-    "updated": "",
+    "updated": "2026-12-06",
     "tags": [
       "tool",
       "static-site",

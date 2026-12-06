@@ -359,7 +359,7 @@ Editors, converters, libraries, and services. 354 entries. Schema: [README.md](R
 | [Yiana Writer](tools/yiana-writer.md) | App | active | `#editor` `#macos` | <https://yiana.dev/> |
 | [Zed](tools/zed.md) | App | active | `#editor` `#windows` `#macos` `#linux` `#open-source` | <https://zed.dev/> |
 | [ZenNotes](tools/zennotes.md) | App | active | `#notes` | <https://zennotes.org/> |
-| [Zensical](tools/zensical.md) | App | active | `#static-site` `#cli` `#open-source` | <https://github.com/zensical/zensical> |
+| [Zensical](tools/zensical.md) | App | active | `#static-site` `#cli` `#open-source` | <https://zensical.org/> |
 | [Zettel Notes](tools/zettel-notes.md) | App | active | `#notes` `#editor` `#android` `#free` | <https://www.zettelnotes.com/> |
 | [Zettelstore](tools/zettelstore.md) | App | active | `#notes` `#windows` `#macos` `#linux` `#android` `#open-source` | <https://zettelstore.de/> |
 | [Zettlr](tools/zettlr.md) | App | active | `#editor` `#windows` `#macos` `#linux` `#open-source` | <https://zettlr.com/> |
