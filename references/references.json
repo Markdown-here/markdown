@@ -1081,6 +1081,25 @@
   },
   {
     "type": "Person",
+    "first_name": "Antone",
+    "last_name": "Heyward",
+    "aliases": [],
+    "slug": "antone-heyward",
+    "url": "https://productivematters.com/",
+    "linkedin_id": "antoneheyward",
+    "youtube_id": "antoneheyward",
+    "state": "active",
+    "source": "tools/pellet",
+    "added": "2026-12-06",
+    "updated": "",
+    "organizations": [],
+    "tags": [],
+    "id": "people/antone-heyward",
+    "title": "Antone Heyward",
+    "path": "references/people/antone-heyward.md"
+  },
+  {
+    "type": "Person",
     "first_name": "Antonio",
     "last_name": "Scandurra",
     "aliases": [],
@@ -10863,16 +10882,29 @@
     "title": "Pellet",
     "aliases": [],
     "url": "https://getpellet.app/",
+    "github_id": "getpelletapp",
+    "x_id": "PelletApp",
+    "youtube_id": "pelletapp",
+    "discord": "https://discord.gg/WRpVj7zRCX",
     "organizations": [],
-    "people": [],
+    "people": [
+      "antone-heyward"
+    ],
     "integrations": [],
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-45/",
     "added": "2026-11-29",
-    "updated": "",
+    "updated": "2026-12-06",
     "tags": [
       "tool",
-      "notes"
+      "notes",
+      "editor",
+      "macos",
+      "windows",
+      "linux",
+      "ios",
+      "android",
+      "paid"
     ],
     "id": "tools/pellet",
     "path": "references/tools/pellet.md"

@@ -265,7 +265,7 @@ Editors, converters, libraries, and services. 353 entries. Schema: [README.md](R
 | [Paperling](tools/paperling.md) | App | active | `#editor` `#open-source` | <https://github.com/Razee4315/MarkLite> |
 | [Parsedown](tools/parsedown.md) | Technology | active | `#library` `#converter` | <https://parsedown.org/> |
 | [Paste as Markdown](tools/paste-as-markdown.md) | App | active | `#converter` `#open-source` | <https://craiglambie.com/2026/08/04/building-paste-as-markdown-for-libreoffice/> |
-| [Pellet](tools/pellet.md) | App | active | `#notes` | <https://getpellet.app/> |
+| [Pellet](tools/pellet.md) | App | active | `#notes` `#editor` `#macos` `#windows` `#linux` `#ios` `#android` `#paid` | <https://getpellet.app/> |
 | [PHP Markdown](tools/php-markdown.md) | Technology | active | `#library` `#converter` `#open-source` | <https://michelf.ca/projects/php-markdown/> |
 | [Pixel and Paper](tools/pixel-and-paper.md) | App | active | `#converter` `#open-source` | <https://github.com/the-coded-type/pixel-and-paper> |
 | [Plainva](tools/plainva.md) | App | active | `#notes` `#windows` `#macos` `#linux` `#open-source` | <https://plainva.com/> |
