@@ -2087,6 +2087,32 @@
   },
   {
     "type": "Person",
+    "first_name": "Jaap",
+    "last_name": "Karssenberg",
+    "aliases": [
+      "jaap-karssenberg"
+    ],
+    "slug": "jaap-karssenberg",
+    "url": "https://github.com/jaap-karssenberg",
+    "image": "https://avatars.githubusercontent.com/jaap-karssenberg",
+    "github_id": "jaap-karssenberg",
+    "linkedin_id": "jaap-karssenberg-b7657121",
+    "email": "jaap.karssenberg@gmail.com",
+    "city": "",
+    "province": "",
+    "country": "Netherlands",
+    "state": "active",
+    "source": "tools/zim",
+    "added": "2026-12-06",
+    "updated": "",
+    "organizations": [],
+    "tags": [],
+    "id": "people/jaap-karssenberg",
+    "title": "Jaap Karssenberg",
+    "path": "references/people/jaap-karssenberg.md"
+  },
+  {
+    "type": "Person",
     "first_name": "Jason",
     "last_name": "Blevins",
     "aliases": [],
@@ -13714,20 +13740,27 @@
     "type": "App",
     "slug": "zim",
     "title": "Zim",
-    "aliases": [],
+    "aliases": [
+      "Zim Desktop Wiki"
+    ],
     "url": "https://zim-wiki.org/",
+    "github_id": "jaap-karssenberg/zim-desktop-wiki",
     "organizations": [],
-    "people": [],
+    "people": [
+      "jaap-karssenberg"
+    ],
     "integrations": [],
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-29/",
     "added": "2026-11-29",
-    "updated": "",
+    "updated": "2026-12-06",
     "tags": [
       "tool",
       "notes",
       "windows",
+      "macos",
       "linux",
+      "free",
       "open-source"
     ],
     "id": "tools/zim",

@@ -363,4 +363,4 @@ Editors, converters, libraries, and services. 354 entries. Schema: [README.md](R
 | [Zettel Notes](tools/zettel-notes.md) | App | active | `#notes` `#editor` `#android` `#free` | <https://www.zettelnotes.com/> |
 | [Zettelstore](tools/zettelstore.md) | App | active | `#notes` `#windows` `#macos` `#linux` `#android` `#open-source` | <https://zettelstore.de/> |
 | [Zettlr](tools/zettlr.md) | App | active | `#editor` `#windows` `#macos` `#linux` `#open-source` | <https://zettlr.com/> |
-| [Zim](tools/zim.md) | App | active | `#notes` `#windows` `#linux` `#open-source` | <https://zim-wiki.org/> |
+| [Zim](tools/zim.md) | App | active | `#notes` `#windows` `#macos` `#linux` `#free` `#open-source` | <https://zim-wiki.org/> |
