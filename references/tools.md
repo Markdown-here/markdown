@@ -172,7 +172,7 @@ Editors, converters, libraries, and services. 354 entries. Schema: [README.md](R
 | [markdown-mode](tools/markdown-mode.md) | App | active | `#editor` `#open-source` | <https://github.com/jrblevin/markdown-mode> |
 | [markdown-rs](tools/markdown-rs.md) | Technology | active | `#library` `#rust` `#open-source` | <https://github.com/wooorm/markdown-rs> |
 | [markdown-to-pdf (GitHub Action)](tools/markdown-to-pdf.md) | Technology | active | `#converter` `#open-source` | <https://bryanpaget.com/markdown-to-pdf/> |
-| [MarkdownDB](tools/markdowndb.md) | Technology | active | `#library` `#cli` `#open-source` | <https://markdowndb.com/> |
+| [MarkdownDB](tools/markdowndb.md) | Technology | active | `#library` `#cli` `#open-source` `#free` `#javascript` | <https://markdowndb.com/> |
 | [markdownlint](tools/markdownlint.md) | App | active | `#linter` `#cli` `#library` `#open-source` | <https://github.com/DavidAnson/markdownlint> |
 | [markdownlint (Ruby)](tools/mdl.md) | App | active | `#linter` `#cli` `#open-source` | <https://github.com/markdownlint/markdownlint> |
 | [MarkdownMate](tools/markdownmate.md) | App | active | `#editor` `#notes` `#macos` `#linux` `#free` | <https://markdownmate.homielab.com/> |

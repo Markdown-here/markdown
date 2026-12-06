@@ -6,7 +6,7 @@ aliases:
   - 
 url: https://flowershow.app/
 organizations:
-  - 
+  - datopian
 people:
   - 
 integrations:
@@ -14,7 +14,7 @@ integrations:
 state: active
 source: https://md-handbook.com/blog/markdown-link-no-46/
 added: 2026-11-29
-updated: 
+updated: 2026-12-06
 tags:
   - tool
   - static-site
@@ -35,6 +35,11 @@ Publishes a Markdown file, folder, or Obsidian vault as a website.
 ## References
 
 1. <https://flowershow.app/>
+2. [About Datopian](https://www.datopian.com/about)
+
+## Organizations
+
+- [Datopian](../organizations/datopian.md) - maker [2]
 
 ## Notes
 

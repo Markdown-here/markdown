@@ -5,8 +5,10 @@ title: MarkdownDB
 aliases:
   - 
 url: https://markdowndb.com/
+github_id: datopian/markdowndb
+discord: https://discord.gg/JChzM5VdFn
 organizations:
-  - 
+  - datopian
 people:
   - 
 integrations:
@@ -14,19 +16,21 @@ integrations:
 state: active
 source: tools/flowershow
 added: 2026-11-29
-updated:
+updated: 2026-12-06
 tags:
   - tool
   - library
   - cli
   - open-source
+  - free
+  - javascript
 ---
 
 # MarkdownDB
 
 ## Summary
 
-JavaScript library that indexes a folder of Markdown files, frontmatter included, into SQLite or JSON so you can query them with SQL. Install it from npm as `mddb`.
+JavaScript library and command-line tool that turns a folder of Markdown files into data you can query. It reads each file's frontmatter, tags, links, and tasks, and stores them in SQLite, MySQL, PostgreSQL, or JSON files. Made for building sites from Markdown content. [1] [2]
 
 ## Quotes
 
@@ -35,7 +39,13 @@ JavaScript library that indexes a folder of Markdown files, frontmatter included
 ## References
 
 1. <https://markdowndb.com/>
+2. <https://github.com/datopian/markdowndb>
+3. [Discord](https://discord.gg/JChzM5VdFn)
+
+## Organizations
+
+- [Datopian](../organizations/datopian.md) - maker
 
 ## Notes
 
-- Its docs site is built with [Flowershow](flowershow.md).
+- Its docs site is built with [Flowershow](flowershow.md), and its first version came out as `@flowershow/markdowndb`. [1]
