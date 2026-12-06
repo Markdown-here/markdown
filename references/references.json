@@ -2611,6 +2611,29 @@
   },
   {
     "type": "Person",
+    "first_name": "Mihhail",
+    "last_name": "Lapushkin",
+    "aliases": [],
+    "slug": "mihhail-lapushkin",
+    "url": "https://mihhail.dev/",
+    "image": "https://cdn.awesomeindie.com/users/510/profile-531b30334ce3.webp",
+    "github_id": "mihhail-lapushkin",
+    "linkedin_id": "mihhail",
+    "x_id": "_mihhail",
+    "city": "Tallinn",
+    "country": "Estonia",
+    "state": "active",
+    "source": "tools/paper",
+    "added": "2026-12-06",
+    "updated": "2026-12-06",
+    "organizations": [],
+    "tags": [],
+    "id": "people/mihhail-lapushkin",
+    "title": "Mihhail Lapushkin",
+    "path": "references/people/mihhail-lapushkin.md"
+  },
+  {
+    "type": "Person",
     "first_name": "Nagarjuna",
     "last_name": "G.",
     "aliases": [
@@ -2939,6 +2962,32 @@
     "id": "people/sanjith-msk",
     "title": "sanjith msk",
     "path": "references/people/sanjith-msk.md"
+  },
+  {
+    "type": "Person",
+    "first_name": "Saqlain",
+    "last_name": "Razee",
+    "aliases": [
+      "Saqlain Abbas"
+    ],
+    "slug": "saqlain-razee",
+    "url": "https://saqlainabbas.me/",
+    "email": "saqlainrazee@gmail.com",
+    "image": "https://github.com/Razee4315.png",
+    "github_id": "Razee4315",
+    "linkedin_id": "saqlainrazee",
+    "gitlab": "https://gitlab.com/saqlainrazee",
+    "city": "Islamabad",
+    "country": "Pakistan",
+    "state": "active",
+    "source": "tools/paperling",
+    "added": "2026-12-06",
+    "updated": "2026-12-06",
+    "organizations": [],
+    "tags": [],
+    "id": "people/saqlain-razee",
+    "title": "Saqlain Razee",
+    "path": "references/people/saqlain-razee.md"
   },
   {
     "type": "Person",
@@ -10791,20 +10840,28 @@
     "type": "App",
     "slug": "paper",
     "title": "Paper",
-    "aliases": [],
+    "aliases": [
+      "Paper: Writing App + Notes"
+    ],
     "url": "https://paper.pro/",
+    "email": "hey@paper.pro",
+    "x_id": "papereditorapp",
+    "country": "Estonia",
     "organizations": [],
-    "people": [],
+    "people": [
+      "mihhail-lapushkin"
+    ],
     "integrations": [],
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-51/",
     "added": "2026-11-29",
-    "updated": "",
+    "updated": "2026-12-06",
     "tags": [
       "tool",
       "editor",
       "macos",
-      "ios"
+      "ios",
+      "freemium"
     ],
     "id": "tools/paper",
     "path": "references/tools/paper.md"
@@ -10813,18 +10870,28 @@
     "type": "App",
     "slug": "paperling",
     "title": "Paperling",
-    "aliases": [],
-    "url": "https://github.com/Razee4315/MarkLite",
+    "aliases": [
+      "MarkLite"
+    ],
+    "url": "https://razee4315.github.io/Paperling/",
+    "email": "saqlainrazee@gmail.com",
     "organizations": [],
-    "people": [],
+    "people": [
+      "saqlain-razee"
+    ],
     "integrations": [],
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-12/",
     "added": "2026-11-29",
-    "updated": "",
+    "updated": "2026-12-06",
     "tags": [
       "tool",
       "editor",
+      "windows",
+      "macos",
+      "linux",
+      "android",
+      "free",
       "open-source"
     ],
     "id": "tools/paperling",

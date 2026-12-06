@@ -261,8 +261,8 @@ Editors, converters, libraries, and services. 353 entries. Schema: [README.md](R
 | [Otterly](tools/otterly.md) | App | active | `#notes` `#open-source` | <https://github.com/ajkdrag/otterly> |
 | [outl](tools/outl.md) | App | active | `#notes` `#open-source` | <https://outl.app/> |
 | [Pandoc](tools/pandoc.md) | App | active | `#converter` `#cli` `#windows` `#macos` `#linux` `#open-source` | <https://pandoc.org/> |
-| [Paper](tools/paper.md) | App | active | `#editor` `#macos` `#ios` | <https://paper.pro/> |
-| [Paperling](tools/paperling.md) | App | active | `#editor` `#open-source` | <https://github.com/Razee4315/MarkLite> |
+| [Paper](tools/paper.md) | App | active | `#editor` `#macos` `#ios` `#freemium` | <https://paper.pro/> |
+| [Paperling](tools/paperling.md) | App | active | `#editor` `#windows` `#macos` `#linux` `#android` `#free` `#open-source` | <https://razee4315.github.io/Paperling/> |
 | [Parsedown](tools/parsedown.md) | Technology | active | `#library` `#converter` | <https://parsedown.org/> |
 | [Paste as Markdown](tools/paste-as-markdown.md) | App | active | `#converter` `#open-source` | <https://craiglambie.com/2026/08/04/building-paste-as-markdown-for-libreoffice/> |
 | [Pellet](tools/pellet.md) | App | active | `#notes` `#editor` `#macos` `#windows` `#linux` `#ios` `#android` `#paid` | <https://getpellet.app/> |
