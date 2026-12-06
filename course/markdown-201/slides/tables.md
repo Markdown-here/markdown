@@ -29,7 +29,7 @@ section > ul li { margin: 0.1em 0; }
 
 </div>
 
-- 3 dashes are enough: `|---|`, and pipes `|` at start and end sometimes optional.
+- Three dashes are enough: `|---|`, and pipes `|` at start and end sometimes optional.
 - The header and row of dashes must have the same number of cells
 - A blank line ends the table, so don't put one in the middle
 

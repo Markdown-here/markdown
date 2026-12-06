@@ -40,8 +40,7 @@ type: Meeting
 </div>
 
 - `type` says what the file is: a Meeting, a Person, a How-to
-- The types are yours: pick the ones that fit you or your organization
-- Everything else is up to you, but we suggest using [templates](https://markdown.here/tools/hal-md/)
+- Define standard `type`s for you or your organization and use [templates](https://markdown.here/tools/hal-md/), if available
 - Put it **first**, so people and AI tools see it straight away
 
 <!--
