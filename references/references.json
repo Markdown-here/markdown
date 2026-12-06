@@ -1421,6 +1421,34 @@
   },
   {
     "type": "Person",
+    "first_name": "Bryan",
+    "last_name": "Paget",
+    "aliases": [
+      "bryanpaget"
+    ],
+    "slug": "bryan-paget",
+    "url": "https://bryanpaget.com/",
+    "email": "vazt357ja@mozmail.com",
+    "github_id": "bryanpaget",
+    "linkedin_id": "bryanpaget",
+    "instagram_id": "bryanpaget",
+    "youtube_id": "bryanpaget",
+    "pixelfed": "https://pixelfed.social/@bryanpaget",
+    "city": "Ottawa",
+    "province": "Ontario",
+    "country": "Canada",
+    "state": "active",
+    "source": "tools/markdown-to-pdf",
+    "added": "2026-12-06",
+    "updated": "",
+    "organizations": [],
+    "tags": [],
+    "id": "people/bryan-paget",
+    "title": "Bryan Paget",
+    "path": "references/people/bryan-paget.md"
+  },
+  {
+    "type": "Person",
     "first_name": "Carsten",
     "last_name": "Dominik",
     "aliases": [],
@@ -8813,12 +8841,14 @@
     "aliases": [],
     "url": "https://bryanpaget.com/markdown-to-pdf/",
     "organizations": [],
-    "people": [],
+    "people": [
+      "bryan-paget"
+    ],
     "integrations": [],
     "state": "active",
     "source": "c:\notes",
     "added": "2026-11-29",
-    "updated": "",
+    "updated": "2026-12-06",
     "tags": [
       "tool",
       "converter",

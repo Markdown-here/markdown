@@ -8,13 +8,13 @@ url: https://bryanpaget.com/markdown-to-pdf/
 organizations:
   - 
 people:
-  - 
+  - bryan-paget
 integrations:
   - 
 state: active
 source: "c:\notes"
 added: 2026-11-29
-updated:
+updated: 2026-12-06
 tags:
   - tool
   - converter
@@ -25,7 +25,9 @@ tags:
 
 ## Summary
 
-GitHub Action that turns a Markdown or Word file into a PDF. Markdown goes through Word first, so templates and fonts carry over.
+GitHub Action that turns a Markdown or Word file into a PDF as a step in your workflow. Markdown is converted to a Word file with Pandoc first, then LibreOffice renders the PDF, so the Word template's layout and fonts carry over.
+
+It resizes tables to fit the page and embeds the images your Markdown links to. Options let you start each H1 on a new page, switch the font to Arial, and give code blocks a light background.
 
 ## Quotes
 
@@ -34,6 +36,11 @@ GitHub Action that turns a Markdown or Word file into a PDF. Markdown goes throu
 ## References
 
 1. <https://bryanpaget.com/markdown-to-pdf/>
+2. [markdown-to-pdf GitHub repository](https://github.com/bryanpaget/markdown-to-pdf)
+
+## People
+
+- [Bryan Paget](../people/bryan-paget.md) - creator
 
 ## Notes
 
