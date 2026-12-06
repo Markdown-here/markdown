@@ -3590,6 +3590,31 @@
   },
   {
     "type": "Person",
+    "first_name": "Vitaly",
+    "last_name": "Puzrin",
+    "aliases": [
+      "puzrin"
+    ],
+    "slug": "vitaly-puzrin",
+    "url": "https://hackaday.io/projects/hacker/440909",
+    "github_id": "puzrin",
+    "linkedin_id": "vitaly-puzrin-045618396",
+    "email": "vitaly.puzrin@gmail.com",
+    "city": "Nof HaGalil",
+    "province": "",
+    "country": "Israel",
+    "state": "active",
+    "source": "tools/markdown-it",
+    "added": "2026-12-06",
+    "updated": "",
+    "organizations": [],
+    "tags": [],
+    "id": "people/vitaly-puzrin",
+    "title": "Vitaly Puzrin",
+    "path": "references/people/vitaly-puzrin.md"
+  },
+  {
+    "type": "Person",
     "first_name": "Waylan",
     "last_name": "Limberg",
     "aliases": [],
@@ -8686,12 +8711,14 @@
     "aliases": [],
     "url": "https://github.com/markdown-it/markdown-it",
     "organizations": [],
-    "people": [],
+    "people": [
+      "vitaly-puzrin"
+    ],
     "integrations": [],
     "state": "active",
     "source": "c:\notes",
     "added": "2026-11-22",
-    "updated": "2026-11-24",
+    "updated": "2026-12-06",
     "tags": [
       "tool",
       "library",

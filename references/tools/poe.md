@@ -42,6 +42,6 @@ Markdown editor that runs in the browser, with a live preview that scrolls along
 
 ## Notes
 
-- Built on the Monaco editor (the editor inside VS Code), with markdown-it for rendering. [1]
+- Built on the Monaco editor (the editor inside VS Code), with [markdown-it](markdown-it.md) for rendering. [1]
 - Long documents make long URLs. The default limit is 32,000 characters. [1]
 - In Vim mode, `p` pastes only what you yanked inside the editor. Use Ctrl+V (Cmd+V on a Mac) to paste from other apps. [1]
