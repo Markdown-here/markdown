@@ -59,5 +59,4 @@ His own words, probably from his [LinkedIn profile](https://www.linkedin.com/in/
 
 ## Notes
 
-- Email is the contact address on veeso.dev. The christian.visintin@veeso.dev address is not shown on his site, so it is left out.
-- Photo is the GitHub avatar for veeso. [2]
+-

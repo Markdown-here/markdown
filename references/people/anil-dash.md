@@ -45,4 +45,4 @@ tags:
 
 ## Notes
 
-- Photo is the headshot on his site. [3]
+-

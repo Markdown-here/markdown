@@ -52,4 +52,3 @@ tags:
 ## Notes
 
 - Posts in English as [@inkdrop_app](https://x.com/inkdrop_app) on X, which is also the Inkdrop account. [@craftzdog](https://x.com/craftzdog) is his Japanese account.
-- Photo is the GitHub avatar for craftzdog. [2]

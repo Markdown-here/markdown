@@ -48,4 +48,4 @@ His own words.
 
 ## Notes
 
-- Photo is the GitHub avatar for bryanpaget. [2]
+-

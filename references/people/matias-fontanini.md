@@ -51,4 +51,4 @@ His own words, from his [LinkedIn profile](https://www.linkedin.com/in/matiasfon
 
 ## Notes
 
-- Photo is the GitHub avatar for mfontanini. [1]
+-

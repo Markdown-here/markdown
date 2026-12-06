@@ -12,7 +12,7 @@ country: Portugal
 state: active
 source: tools/byword
 added: 2026-12-03
-updated:
+updated: 2026-12-06
 organizations:
   - metaclassy
 tags:
@@ -49,4 +49,4 @@ Developer from Portugal who founded [Metaclassy](../organizations/metaclassy.md)
 
 ## Notes
 
-- Photo is the first image in the MacSparky interview [2].
+-

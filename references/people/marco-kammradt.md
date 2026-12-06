@@ -41,4 +41,4 @@ He also made MeetingPal, a local desktop app for recording meetings and producin
 
 ## Notes
 
-- Photo is the GitHub avatar for MaKammi. [2]
+-

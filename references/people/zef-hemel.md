@@ -43,4 +43,4 @@ tags:
 
 ## Notes
 
-- Photo is the GitHub avatar for zefhemel. [1]
+-

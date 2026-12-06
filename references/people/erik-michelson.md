@@ -57,4 +57,4 @@ His own words. Not on his site or GitHub profile, so the source is not confirmed
 
 ## Notes
 
-- Photo is the GitHub avatar for ErikMichelson. [2]
+-

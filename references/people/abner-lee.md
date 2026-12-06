@@ -51,5 +51,4 @@ tags:
 
 ## Notes
 
-- The 2021 article calls him only "Abner" and says he preferred not to publish his name then. His GitHub profile now shows AbnerLee.
-- Photo is the GitHub avatar for abnerlee. [2]
+-

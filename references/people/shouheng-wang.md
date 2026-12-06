@@ -45,4 +45,4 @@ tags:
 
 ## Notes
 
-- Photo is the GitHub avatar for Shouheng88. [3]
+-

@@ -49,4 +49,4 @@ tags:
 
 ## Notes
 
-- Photo is the GitHub avatar for mshll. [3]
+-

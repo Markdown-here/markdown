@@ -48,4 +48,4 @@ Senior software engineer in Cluj-Napoca, Romania, focused on UI and UX for websi
 
 ## Notes
 
-- Photo is the GitHub avatar for marespopa. [2]
+-

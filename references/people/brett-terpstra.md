@@ -62,4 +62,3 @@ tags:
 ## Notes
 
 - His yearly favorites list for 2026 covers his own apps and the writing tools he uses, like [Traverse](../tools/traverse.md), [Finis](../tools/finis.md), [Coffee](../tools/coffee.md), [Drafts](../tools/drafts.md), [DEVONthink](../tools/devonthink.md), and [MultiMarkdown Composer](../tools/multimarkdown-composer.md). [7]
-- Photo is his Mastodon avatar on Hachyderm. [5]

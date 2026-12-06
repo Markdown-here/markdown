@@ -47,4 +47,4 @@ tags:
 
 ## Notes
 
-- Photo is the GitHub avatar for jrblevin. [2]
+-

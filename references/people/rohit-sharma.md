@@ -50,4 +50,3 @@ His site, Albega, lists his other apps, including Bibtex Manager, Book Tracker, 
 ## Notes
 
 - Goes by damionx7 on GitHub and dax7 on Google Play.
-- Photo is the GitHub avatar for damionx7. [2]

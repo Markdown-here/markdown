@@ -54,5 +54,4 @@ Karat Sidhu, on karat.rbind.io. [1]
 
 ## Notes
 
-- The Glyph site says "Built by Karat Sidhu" and links the GitHub (SidhuK) and X (karat_sidhu). The GitHub profile and karat.rbind.io link the same X account. [1] [2] [3]
-- Photo is the GitHub avatar for SidhuK. [3]
+-

@@ -52,4 +52,3 @@ tags:
 ## Notes
 
 - On Signal he's markdown.64
-- Photo is the GitHub avatar for Wordius. [3]

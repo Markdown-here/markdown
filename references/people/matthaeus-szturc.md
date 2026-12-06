@@ -14,7 +14,7 @@ country: Germany
 state: active
 source: tools/obsidian-advanced-slides
 added: 2026-12-04
-updated:
+updated: 2026-12-06
 organizations:
   - 
 tags:
@@ -56,4 +56,4 @@ Matthäus Szturc, on his site. [1]
 
 ## Notes
 
-- His site and email are on the lernende-organisation.org domain. We couldn't open that site to check what Lernende Organisation is or his role there **(verify)**.
+-

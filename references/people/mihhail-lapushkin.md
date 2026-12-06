@@ -48,4 +48,4 @@ His 2024 articles on paper.pro about how Paper is built reached the Hacker News 
 
 ## Notes
 
-- Email left out: mihhail.dev doesn't list one. Paper's support address is on [Paper](../tools/paper.md).
+-

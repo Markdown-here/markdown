@@ -49,4 +49,3 @@ tags:
 ## Notes
 
 - Work address: Anton Pannekoek Institute for Astronomy, University of Amsterdam, Science Park 904, NL-1098XH Amsterdam. [1]
-- Photo is from his University of Amsterdam staff page. [1]

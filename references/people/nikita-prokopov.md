@@ -64,5 +64,4 @@ On his work at Roam Research, on LinkedIn [2]
 
 ## Notes
 
-- Location, website, Mastodon and LinkedIn come from his GitHub profile. [1]
-- Photo is the GitHub avatar for tonsky. [1]
+-

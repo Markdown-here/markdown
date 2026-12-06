@@ -48,4 +48,4 @@ tags:
 
 ## Notes
 
-- Photo is his GitHub avatar. [5]
+-

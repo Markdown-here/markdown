@@ -48,5 +48,4 @@ Software developer in Shanghai who goes by Jocs online. He created [MarkText](..
 
 ## Notes
 
-- Email is the one he lists on his GitHub profile README.
-- Photo is the GitHub avatar for Jocs. [1]
+-

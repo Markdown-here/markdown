@@ -44,4 +44,4 @@ tags:
 
 ## Notes
 
-- Photo is the GitHub avatar for sindresorhus. [2]
+-

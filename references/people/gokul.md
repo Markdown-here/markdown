@@ -49,4 +49,3 @@ tags:
 ## Notes
 
 - Goes by bahdotsh online.
-- Photo is the GitHub avatar for bahdotsh. [2]

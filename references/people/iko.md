@@ -62,6 +62,4 @@ Web developer and designer who runs Atelier Effe, a small studio that builds web
 
 ## Notes
 
-- The Atelier Effe site says "I'm François, a.k.a. Iko". The README, Mastodon, and Bluesky use only Iko, so the entry does too. [1] [3] [4] [5]
-- Pixel and Paper lives under the `the-coded-type` GitHub account, named after the blog. Iko-jdr is its only contributor. [5] [6]
-- Photo is the GitHub avatar for Iko-jdr. [6]
+- First name François, goes by Iko. [1]

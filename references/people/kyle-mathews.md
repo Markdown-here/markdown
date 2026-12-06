@@ -43,4 +43,4 @@ Created the open source [Gatsby](../tools/gatsby.md) framework and co-founded Ga
 
 ## Notes
 
-- Photo is the GitHub avatar for KyleAMathews. [2]
+-

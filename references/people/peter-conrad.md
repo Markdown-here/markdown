@@ -51,4 +51,3 @@ Documentation writer and author of *[Markdown Dreams](../resources/markdown-drea
 ## Notes
 
 - His books page also lists *Git Doesn't Have to Be Hard*, a graphic novel called *This Was 2020*, and *Identity-Native Infrastructure Access Management* (co-written with Ev Kontsevoy and Sakshyam Shah).
-- Photo is the GitHub avatar for pconrad-fb. [2]

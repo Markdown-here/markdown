@@ -51,6 +51,4 @@ tags:
 
 ## Notes
 
-- Goes by Saqlain Abbas on his site and in the Paperling README. Bob knows him as Saqlain Razee, which matches his GitHub, LinkedIn, and email handles. [1] [2]
-- Email published on his site, his GitHub profile, and the Paperling README. [1] [2] [4]
-- Photo is his GitHub avatar. [2]
+- Also goes by Saqlain Abbas. [1] [2]

@@ -45,6 +45,4 @@ Developer on [AnySlate](../tools/anyslate.md), a Markdown workspace that saves A
 
 ## Notes
 
-- Two GitHub accounts, sanjithmsk and sanjuMaren, both show the display name "sanjith msk", and both committed to AnySlate's release repo. They're listed here as one person **(verify)**. [1] [2] [3]
-- No full name on either profile or on anyslate.io, so the display name is used as published.
-- Photo is the GitHub avatar for sanjithmsk. [1]
+-

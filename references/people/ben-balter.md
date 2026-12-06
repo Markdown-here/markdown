@@ -51,4 +51,4 @@ tags:
 
 ## Notes
 
-- Photo is the GitHub avatar for benbalter. [2]
+-

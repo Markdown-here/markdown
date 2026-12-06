@@ -60,5 +60,4 @@ tags:
 
 ## Notes
 
-- Email from Bob. It is not shown on erusev.com **(verify)**.
-- Photo is the GitHub avatar for erusev. [6]
+-

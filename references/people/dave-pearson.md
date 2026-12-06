@@ -52,4 +52,4 @@ tags:
 
 ## Notes
 
-- Photo is the GitHub avatar for davep. [2]
+-

@@ -38,5 +38,4 @@ Software engineer who makes [wako](../tools/wako.md), a self-hosted Markdown wik
 
 ## Notes
 
-- The wako site says it is "Made by Henry van den Broek" and links the GitHub account hbroek, whose profile links henryvandenbroek.com. [1] [2]
-- Photo is the GitHub avatar for hbroek. [2]
+-

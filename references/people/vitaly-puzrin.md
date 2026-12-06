@@ -60,4 +60,4 @@ His own words, from his [LinkedIn profile](https://www.linkedin.com/in/vitaly-pu
 
 ## Notes
 
-- Photo is the GitHub avatar for puzrin. [1]
+-

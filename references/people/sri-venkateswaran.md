@@ -39,4 +39,4 @@ Contributor to [HedgeDoc](../tools/hedgedoc.md), named in the 1.12.3 release. [1
 
 ## Notes
 
-- Photo is the GitHub avatar for srivenkateswaran6002. [2]
+-

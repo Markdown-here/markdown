@@ -53,4 +53,4 @@ tags:
 
 ## Notes
 
-- Photo is the GitHub avatar for astoilkov. [2]
+-

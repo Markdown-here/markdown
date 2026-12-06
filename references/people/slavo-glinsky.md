@@ -14,7 +14,7 @@ x_id: slavomier
 state: active
 source: tools/acreom
 added: 2026-12-04
-updated:
+updated: 2026-12-06
 organizations:
   - 
 tags:
@@ -59,5 +59,4 @@ Product designer who has been building websites since 2005. [1] He co-founded [a
 
 ## Notes
 
-- Photo is his X profile picture [2]. His LinkedIn photo can't be linked directly.
-- ain.ua lists him as a co-founder when acreom started in 2021 [3], but his LinkedIn dates start in June 2022.
+-

@@ -12,7 +12,7 @@ x_id: hackal_
 state: active
 source: tools/acreom
 added: 2026-12-04
-updated:
+updated: 2026-12-06
 organizations:
   - 
 tags:
@@ -51,5 +51,4 @@ Co-founder of [acreom](../tools/acreom.md), where he worked from 2021 to October
 
 ## Notes
 
-- Photo is his X profile picture [2]. His LinkedIn photo can't be linked directly.
-- The CTO title at Modeinspect comes only from an aggregator (everydev.ai). startup.eu lists him as co-founder. **(verify)**
+-

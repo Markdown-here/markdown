@@ -43,5 +43,4 @@ Developer who made [HackMyResume](../tools/hackmyresume.md), a command-line rés
 
 ## Notes
 
-- Goes by hacksalot online. No real name on the GitHub profile or in the HackMyResume repo, so none is given here.
-- Photo is the GitHub avatar for hacksalot. [1]
+- Goes by hacksalot online.

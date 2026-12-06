@@ -65,5 +65,4 @@ IndieMakerList, Brent Simmons profile.
 
 ## Notes
 
-- No X link. His blog says he deleted his X account and that the brentsimmons account there isn't his. [1]
-- Photo is the GitHub avatar for brentsimmons. [7]
+-

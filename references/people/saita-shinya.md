@@ -46,5 +46,4 @@ tags:
 
 ## Notes
 
-- His site writes his name as Saita Shinya, so this page does too.
-- Photo is the GitHub avatar for shinya. [4]
+-

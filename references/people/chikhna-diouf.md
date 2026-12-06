@@ -47,5 +47,4 @@ tags:
 
 ## Notes
 
-- His site spells his name Cheikhna. The slug keeps the earlier spelling, since slugs never change.
-- Photo is the GitHub avatar for cheikhnadiouf. [2]
+-

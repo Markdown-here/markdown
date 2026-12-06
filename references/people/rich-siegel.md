@@ -12,7 +12,7 @@ mastodon: https://mastodon.social/@siegel
 state: active
 source: organizations/bare-bones-software
 added: 2026-12-05
-updated:
+updated: 2026-12-06
 organizations:
   - bare-bones-software
 tags:
@@ -53,5 +53,4 @@ tags:
 
 ## Notes
 
-- His social links come from his own Linktree, which also points to his KitchenAid mixer site, [Mixerology](https://www.mixerology.com/). [3]
-- The Rhode Island home office in the quote is IndieMakerList's claim. His own pages don't say where he lives **(verify)**. [2]
+- Also runs [Mixerology](https://www.mixerology.com/), a site about KitchenAid mixers. [3]

@@ -48,4 +48,4 @@ Co-founder and CTO of [Roam Research](../tools/roam-research.md), which he start
 
 ## Notes
 
-- Photo is the GitHub avatar for panterarocks49. [1]
+-

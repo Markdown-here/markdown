@@ -52,5 +52,4 @@ He's a committer on Apache DataFusion, the Rust SQL query engine, and has also c
 
 ## Notes
 
-- Email left out: he doesn't publish one on his GitHub profile.
-- Photo is the GitHub avatar for kumarUjjawal. [1]
+-

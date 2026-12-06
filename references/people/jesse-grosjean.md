@@ -48,4 +48,4 @@ tags:
 
 ## Notes
 
-- Photo is the GitHub avatar for jessegrosjean. [2]
+-

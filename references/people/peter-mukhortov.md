@@ -15,7 +15,7 @@ country: Finland
 state: active
 source: https://www.mukhortov.com/
 added: 2026-12-04
-updated: 2026-12-04
+updated: 2026-12-06
 organizations:
   - 
 tags:
@@ -53,6 +53,4 @@ tags:
 
 ## Notes
 
-- Email peter@mukhortov.com from Bob. It is not shown on mukhortov.com or his GitHub profile **(verify)**.
-- LinkedIn blocks automated reads, so the LinkedIn quote is as Bob supplied it **(verify)**.
-- Photo is his GitHub avatar. [2]
+-

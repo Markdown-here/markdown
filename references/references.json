@@ -1058,7 +1058,7 @@
     "state": "active",
     "source": "tools/acreom",
     "added": "2026-12-04",
-    "updated": "",
+    "updated": "2026-12-06",
     "organizations": [],
     "tags": [
       "alumni"
@@ -1315,7 +1315,7 @@
     "state": "active",
     "source": "https://alloy.dev/",
     "added": "2026-11-29",
-    "updated": "",
+    "updated": "2026-12-06",
     "organizations": [
       "alloy"
     ],
@@ -1763,7 +1763,7 @@
     "state": "active",
     "source": "tools/acreom",
     "added": "2026-12-04",
-    "updated": "",
+    "updated": "2026-12-06",
     "organizations": [],
     "tags": [],
     "id": "people/denis-laca",
@@ -1853,7 +1853,7 @@
     "state": "active",
     "source": "c:\notes",
     "added": "2026-11-22",
-    "updated": "2026-12-03",
+    "updated": "2026-12-06",
     "organizations": [],
     "tags": [],
     "id": "people/eddie-smith",
@@ -2118,7 +2118,7 @@
     "state": "active",
     "source": "personal use",
     "added": "2026-11-29",
-    "updated": "",
+    "updated": "2026-12-06",
     "organizations": [],
     "tags": [],
     "id": "people/ian-chen",
@@ -2309,7 +2309,7 @@
     "state": "active",
     "source": "https://alloy.dev/",
     "added": "2026-11-29",
-    "updated": "",
+    "updated": "2026-12-06",
     "organizations": [
       "alloy"
     ],
@@ -2331,7 +2331,7 @@
     "state": "active",
     "source": "tools/byword",
     "added": "2026-12-03",
-    "updated": "",
+    "updated": "2026-12-06",
     "organizations": [
       "metaclassy"
     ],
@@ -2858,7 +2858,7 @@
     "state": "active",
     "source": "tools/obsidian-advanced-slides",
     "added": "2026-12-04",
-    "updated": "",
+    "updated": "2026-12-06",
     "organizations": [],
     "tags": [],
     "id": "people/matthaeus-szturc",
@@ -3194,7 +3194,7 @@
     "state": "active",
     "source": "tools/coffee",
     "added": "2026-12-04",
-    "updated": "",
+    "updated": "2026-12-06",
     "organizations": [],
     "tags": [],
     "id": "people/pedro-thomaz",
@@ -3219,7 +3219,7 @@
     "state": "active",
     "source": "tools/acreom",
     "added": "2026-12-04",
-    "updated": "",
+    "updated": "2026-12-06",
     "organizations": [],
     "tags": [],
     "id": "people/peter-bokor",
@@ -3263,7 +3263,7 @@
     "state": "active",
     "source": "https://www.mukhortov.com/",
     "added": "2026-12-04",
-    "updated": "2026-12-04",
+    "updated": "2026-12-06",
     "organizations": [],
     "tags": [],
     "id": "people/peter-mukhortov",
@@ -3332,7 +3332,7 @@
     "state": "active",
     "source": "organizations/bare-bones-software",
     "added": "2026-12-05",
-    "updated": "",
+    "updated": "2026-12-06",
     "organizations": [
       "bare-bones-software"
     ],
@@ -3593,7 +3593,7 @@
     "state": "active",
     "source": "tools/acreom",
     "added": "2026-12-04",
-    "updated": "",
+    "updated": "2026-12-06",
     "organizations": [],
     "tags": [
       "alumni"
@@ -3957,7 +3957,7 @@
     "state": "active",
     "source": "https://dinkus.textualize.io/",
     "added": "2026-12-04",
-    "updated": "",
+    "updated": "2026-12-06",
     "organizations": [],
     "tags": [],
     "id": "people/will-mcgugan",

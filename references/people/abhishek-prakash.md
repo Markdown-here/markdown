@@ -47,4 +47,4 @@ tags:
 
 ## Notes
 
-- Photo is his Gravatar.
+-

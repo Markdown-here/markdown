@@ -58,4 +58,4 @@ His other projects include ChordHive, an app for browsing and annotating chord s
 
 ## Notes
 
-- Photo is the GitHub avatar for oskarkraemer. [3]
+-

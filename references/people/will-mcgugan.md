@@ -9,7 +9,7 @@ url:
 state: active
 source: https://dinkus.textualize.io/
 added: 2026-12-04
-updated: 
+updated: 2026-12-06
 organizations:
   - 
 tags:
@@ -40,4 +40,4 @@ tags:
 
 ## Notes
 
-- Personal site and social links not added yet **(verify)**.
+-

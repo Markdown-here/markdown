@@ -9,7 +9,7 @@ url:
 state: active
 source: https://alloy.dev/
 added: 2026-11-29
-updated: 
+updated: 2026-12-06
 organizations:
   - alloy
 tags:
@@ -44,4 +44,4 @@ tags:
 
 ## Notes
 
-- alloy.dev doesn't link any personal profiles for him.
+-

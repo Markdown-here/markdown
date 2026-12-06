@@ -61,4 +61,3 @@ He also wrote Sx, a small Lisp written in Go that Zettelstore uses for its templ
 ## Notes
 
 - Zettelstore contact email: ds@zettelstore.de [1]
-- Photo is the GitHub avatar for t73fde. [3]

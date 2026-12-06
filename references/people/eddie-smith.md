@@ -14,7 +14,7 @@ country: USA
 state: active
 source: "c:\notes"
 added: 2026-11-22
-updated: 2026-12-03
+updated: 2026-12-06
 organizations:
   - 
 tags:
@@ -56,4 +56,4 @@ Eddie Smith, About page on Practically Efficient.
 
 ## Notes
 
-- His About page says to contact him on X (@eddie_smith) or by email.
+-

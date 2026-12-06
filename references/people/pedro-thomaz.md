@@ -14,7 +14,7 @@ country: Portugal
 state: active
 source: tools/coffee
 added: 2026-12-04
-updated:
+updated: 2026-12-06
 organizations:
   - 
 tags:
@@ -45,4 +45,4 @@ Developer in Leiria, Portugal, who has built AR, VR, and AI products since 2014.
 
 ## Notes
 
-- The email is the one Coffee's About page and pedrothomaz.pt publish for questions. [1] [2]
+-

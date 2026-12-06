@@ -46,4 +46,4 @@ Created [Jekyll](../tools/jekyll.md) in 2008 to run his own blog, and co-founded
 
 ## Notes
 
-- Photo is the GitHub avatar for mojombo. [2]
+-

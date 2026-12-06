@@ -63,4 +63,4 @@ Markus Hofer, on [LinkedIn](https://www.linkedin.com/in/markushofer/). [7]
 
 ## Notes
 
-- Photo is the GitHub avatar for col000r. [1]
+-

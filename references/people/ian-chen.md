@@ -11,7 +11,7 @@ country: Singapore
 state: active
 source: personal use
 added: 2026-11-29
-updated:
+updated: 2026-12-06
 organizations:
   - 
 tags:
@@ -42,5 +42,4 @@ tags:
 
 ## Notes
 
-- Name taken from the LinkedIn address **(verify)**.
-
+-

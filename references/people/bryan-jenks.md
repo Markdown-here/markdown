@@ -59,4 +59,4 @@ tags:
 
 ## Notes
 
-- Photo is the GitHub avatar for tallguyjenks. [5]
+-

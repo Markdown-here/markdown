@@ -53,4 +53,4 @@ On [HelixNotes](../tools/helixnotes.md), where his role is community and outreac
 
 ## Notes
 
-- Photo is the GitLab avatar for RockyRoad226. [4]
+-

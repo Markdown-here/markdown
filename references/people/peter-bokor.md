@@ -16,7 +16,7 @@ country: Czechia
 state: active
 source: tools/acreom
 added: 2026-12-04
-updated:
+updated: 2026-12-06
 organizations:
   - 
 tags:
@@ -54,4 +54,4 @@ Software engineer in Prague who blogs as devslovecoffee. [1] [2] He built [keych
 
 ## Notes
 
-- Email is the one he publishes on his blog [1].
+-

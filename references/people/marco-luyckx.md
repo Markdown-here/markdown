@@ -49,4 +49,4 @@ His own words. Not on his site, so the source is not confirmed **(verify)**.
 
 ## Notes
 
-- Photo is the GitHub avatar for maluyckx. [3]
+-

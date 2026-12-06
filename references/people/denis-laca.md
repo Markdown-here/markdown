@@ -13,7 +13,7 @@ country: Czechia
 state: active
 source: tools/acreom
 added: 2026-12-04
-updated:
+updated: 2026-12-06
 organizations:
   - 
 tags:
@@ -54,4 +54,4 @@ On his education, from his LinkedIn profile:
 
 ## Notes
 
-- No photo yet. His LinkedIn photo can't be linked directly, and no other public photo was found.
+-

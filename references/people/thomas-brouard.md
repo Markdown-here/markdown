@@ -46,4 +46,4 @@ tags:
 
 ## Notes
 
-- Photo is the GitHub avatar for brrd. [3]
+-
