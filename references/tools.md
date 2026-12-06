@@ -272,7 +272,7 @@ Editors, converters, libraries, and services. 353 entries. Schema: [README.md](R
 | [Poe](tools/poe.md) | Service | active | `#editor` `#web` `#free` `#open-source` | <https://poemd.dev/> |
 | [PowerToys File Explorer add-ons](tools/powertoys-file-explorer.md) | App | active | `#windows` `#renderer` `#free` `#microsoft` | <https://learn.microsoft.com/windows/powertoys/file-explorer> |
 | [presenterm](tools/presenterm.md) | App | active | `#slides` `#cli` `#open-source` | <https://github.com/mfontanini/presenterm> |
-| [ProseMirror](tools/prosemirror.md) | Technology | active | `#library` `#editor` `#web` `#open-source` | <https://prosemirror.net/> |
+| [ProseMirror](tools/prosemirror.md) | Technology | active | `#library` `#editor` `#web` `#open-source` `#free` | <https://prosemirror.net/> |
 | [Pure Blog](tools/pure-blog.md) | App | active | `#static-site` `#open-source` | <https://kevquirk.com/blog/introducing-pure-blog/> |
 | [Pure Writer](tools/pure-writer.md) | App | active | `#editor` `#android` `#ios` | <https://writer.drakeet.com/> |
 | [Python-Markdown](tools/python-markdown.md) | Technology | active | `#library` `#converter` `#cli` `#open-source` | <https://python-markdown.github.io/> |

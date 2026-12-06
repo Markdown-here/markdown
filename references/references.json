@@ -2465,10 +2465,12 @@
     "aliases": [],
     "slug": "marijn-haverbeke",
     "url": "https://marijnhaverbeke.nl/",
+    "mastodon": "https://mastodon.social/@marijn",
+    "email": "marijn@haverbeke.berlin",
     "state": "active",
     "source": "tools/prosemirror",
     "added": "2026-11-29",
-    "updated": "",
+    "updated": "2026-12-06",
     "organizations": [],
     "tags": [],
     "id": "people/marijn-haverbeke",
@@ -11246,13 +11248,14 @@
     "state": "active",
     "source": "tools/milkdown",
     "added": "2026-11-29",
-    "updated": "",
+    "updated": "2026-12-06",
     "tags": [
       "tool",
       "library",
       "editor",
       "web",
-      "open-source"
+      "open-source",
+      "free"
     ],
     "id": "tools/prosemirror",
     "path": "references/tools/prosemirror.md"

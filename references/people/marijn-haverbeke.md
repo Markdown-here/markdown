@@ -6,10 +6,12 @@ aliases:
   -
 slug: marijn-haverbeke
 url: https://marijnhaverbeke.nl/
+mastodon: https://mastodon.social/@marijn
+email: marijn@haverbeke.berlin
 state: active
 source: tools/prosemirror
 added: 2026-11-29
-updated:
+updated: 2026-12-06
 organizations:
   - 
 tags:
@@ -20,11 +22,15 @@ tags:
 
 ## Bio
 
-> Programmer and tech writer who made [CodeMirror](../tools/codemirror.md) and [ProseMirror](../tools/prosemirror.md), and wrote *Eloquent JavaScript*. [1]
+> Programmer, tech writer [1]
+
+Made the [CodeMirror](../tools/codemirror.md) code editor and the [ProseMirror](../tools/prosemirror.md) rich-text editor toolkit, plus the Acorn JavaScript parser and the Lezer parsing system. He also wrote *Eloquent JavaScript*, a JavaScript textbook that's free to read online. His projects are hosted on his own Forgejo server. [1] [2]
 
 ## References
 
 1. <https://marijnhaverbeke.nl/>
+2. [Code](https://code.haverbeke.berlin/)
+3. [Blog](https://marijnhaverbeke.nl/blog/)
 
 ## Products
 
