@@ -6,6 +6,7 @@ aliases:
   - RockyRoad226
 slug: blake-boone
 url: https://blakeboone.me/
+image: https://gitlab.com/uploads/-/system/user/avatar/10905956/avatar.png?v=1796545805
 x_id: RockyRoad226
 gitlab: https://gitlab.com/RockyRoad226
 email: hello@blakeboone.me
@@ -14,7 +15,7 @@ country: USA
 state: active
 source: https://helixnotes.com/contributors
 added: 2026-12-03
-updated:
+updated: 2026-12-06
 organizations:
   - 
 tags:
@@ -36,6 +37,7 @@ On [HelixNotes](../tools/helixnotes.md), where his role is community and outreac
 1. [HelixNotes contributors](https://helixnotes.com/contributors)
 2. <https://blakeboone.me/>
 3. [Gitea](https://git.blakeboone.me/blake)
+4. <https://gitlab.com/RockyRoad226>
 
 ## Products
 
@@ -51,4 +53,4 @@ On [HelixNotes](../tools/helixnotes.md), where his role is community and outreac
 
 ## Notes
 
--
+- Photo is the GitLab avatar for RockyRoad226. [4]

@@ -6,13 +6,14 @@ aliases:
   -
 slug: carsten-dominik
 url: https://staff.fnwi.uva.nl/c.dominik/
+image: https://staff.fnwi.uva.nl/c.dominik/img/Dominik5.jpg
 email: dominik@uva.nl
 city: Amsterdam
 country: Netherlands
 state: active
 source: resources/org-mode
 added: 2026-11-29
-updated: 2026-11-30
+updated: 2026-12-06
 organizations:
   - 
 tags:
@@ -48,3 +49,4 @@ tags:
 ## Notes
 
 - Work address: Anton Pannekoek Institute for Astronomy, University of Amsterdam, Science Park 904, NL-1098XH Amsterdam. [1]
+- Photo is from his University of Amsterdam staff page. [1]
