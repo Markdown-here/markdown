@@ -2369,6 +2369,28 @@
   {
     "type": "Person",
     "first_name": "Marco",
+    "last_name": "Kammradt",
+    "aliases": [
+      "MaKammi"
+    ],
+    "slug": "marco-kammradt",
+    "url": "https://github.com/MaKammi",
+    "github_id": "MaKammi",
+    "country": "Germany",
+    "city": "Fredersdorf-Vogelsdorf",
+    "state": "active",
+    "source": "tools/plainva",
+    "added": "2026-12-06",
+    "updated": "",
+    "organizations": [],
+    "tags": [],
+    "id": "people/marco-kammradt",
+    "title": "Marco Kammradt",
+    "path": "references/people/marco-kammradt.md"
+  },
+  {
+    "type": "Person",
+    "first_name": "Marco",
     "last_name": "Luyckx",
     "aliases": [
       "maluyckx"
@@ -11058,19 +11080,26 @@
     "title": "Plainva",
     "aliases": [],
     "url": "https://plainva.com/",
+    "github_id": "plainva",
+    "email": "info@plainva.com",
+    "country": "Germany",
     "organizations": [],
-    "people": [],
+    "people": [
+      "marco-kammradt"
+    ],
     "integrations": [],
     "state": "active",
     "source": "c:\notes",
     "added": "2026-11-29",
-    "updated": "",
+    "updated": "2026-12-06",
     "tags": [
       "tool",
       "notes",
       "windows",
       "macos",
       "linux",
+      "android",
+      "ios",
       "open-source"
     ],
     "id": "tools/plainva",
