@@ -14,7 +14,7 @@ integrations:
 state: active
 source: "c:\notes"
 added: 2026-11-22
-updated: 
+updated: 2026-12-06
 tags:
   - tool
   - editor
@@ -38,4 +38,4 @@ Online Markdown editor with live preview.
 
 ## Notes
 
--
+- [Poe](poe.md) names Dillinger as one of its inspirations.

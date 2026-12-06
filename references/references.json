@@ -2833,6 +2833,28 @@
   },
   {
     "type": "Person",
+    "first_name": "Paul",
+    "last_name": "Chiu",
+    "aliases": [],
+    "slug": "paul-chiu",
+    "url": "https://paulchiu.net/",
+    "github_id": "paulchiu",
+    "linkedin_id": "paulchiu1",
+    "city": "Runcorn",
+    "province": "Queensland",
+    "country": "Australia",
+    "state": "active",
+    "source": "tools/poe",
+    "added": "2026-12-06",
+    "updated": "",
+    "organizations": [],
+    "tags": [],
+    "id": "people/paul-chiu",
+    "title": "Paul Chiu",
+    "path": "references/people/paul-chiu.md"
+  },
+  {
+    "type": "Person",
     "first_name": "Pedro",
     "last_name": "Thomaz",
     "aliases": [],
@@ -6189,7 +6211,7 @@
     "state": "active",
     "source": "c:\notes",
     "added": "2026-11-22",
-    "updated": "",
+    "updated": "2026-12-06",
     "tags": [
       "tool",
       "editor",
@@ -11140,19 +11162,25 @@
     "type": "Service",
     "slug": "poe",
     "title": "Poe",
-    "aliases": [],
+    "aliases": [
+      "poe-editor"
+    ],
     "url": "https://poemd.dev/",
     "organizations": [],
-    "people": [],
+    "people": [
+      "paul-chiu"
+    ],
     "integrations": [],
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-22/",
     "added": "2026-11-29",
-    "updated": "",
+    "updated": "2026-12-06",
     "tags": [
       "tool",
       "editor",
-      "web"
+      "web",
+      "free",
+      "open-source"
     ],
     "id": "tools/poe",
     "path": "references/tools/poe.md"

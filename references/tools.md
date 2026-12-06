@@ -269,7 +269,7 @@ Editors, converters, libraries, and services. 353 entries. Schema: [README.md](R
 | [PHP Markdown](tools/php-markdown.md) | Technology | active | `#library` `#converter` `#open-source` | <https://michelf.ca/projects/php-markdown/> |
 | [Pixel and Paper](tools/pixel-and-paper.md) | App | active | `#converter` `#web` `#free` `#open-source` | <https://pixelppr.com/> |
 | [Plainva](tools/plainva.md) | App | active | `#notes` `#windows` `#macos` `#linux` `#android` `#ios` `#open-source` | <https://plainva.com/> |
-| [Poe](tools/poe.md) | Service | active | `#editor` `#web` | <https://poemd.dev/> |
+| [Poe](tools/poe.md) | Service | active | `#editor` `#web` `#free` `#open-source` | <https://poemd.dev/> |
 | [PowerToys File Explorer add-ons](tools/powertoys-file-explorer.md) | App | active | `#windows` `#renderer` `#free` `#microsoft` | <https://learn.microsoft.com/windows/powertoys/file-explorer> |
 | [presenterm](tools/presenterm.md) | App | active | `#slides` `#cli` `#open-source` | <https://github.com/mfontanini/presenterm> |
 | [ProseMirror](tools/prosemirror.md) | Technology | active | `#library` `#editor` `#web` `#open-source` | <https://prosemirror.net/> |
