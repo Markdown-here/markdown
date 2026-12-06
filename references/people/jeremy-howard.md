@@ -6,11 +6,12 @@ aliases:
   -
 slug: jeremy-howard
 url: https://jeremy.fast.ai/
+image: https://jeremy.fast.ai/images/jeremy.jpg
 mastodon: https://sigmoid.social/@jh
 state: active
 source: resources/llms-txt
 added: 2026-11-29
-updated: 2026-11-30
+updated: 2026-12-06
 organizations:
   - answer-ai
 tags:

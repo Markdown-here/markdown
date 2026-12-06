@@ -6,12 +6,13 @@ aliases:
   - 
 slug: justin-pot
 url: https://justinpot.com/
+image: https://cdn.bsky.app/img/avatar/plain/did:plc:ppt4dvvtdbpoaac6pofdsnit/bafkreihmckgi3wiovtqo33jqvcwgtauhnrr4ot24nku7l4w25ksebpzehi
 bsky_id: justinpot.com
 linkedin_id: justin-pot-9a532b219
 state: active
 source: "c:\notes"
 added: 2026-11-22
-updated: 2026-11-30
+updated: 2026-12-06
 organizations:
   - 
 tags:

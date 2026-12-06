@@ -6,13 +6,14 @@ aliases:
   - linuz90
 slug: fabrizio-rinaldi
 url: https://fabrizio.so/
+image: https://www.fabrizio.so/_next/static/immutable/media/avatar.1u1-zo13wv3v0.jpeg
 x_id: linuz90
 city: Lisbon
 country: Portugal
 state: active
 source: https://cogito.md/
 added: 2026-12-02
-updated:
+updated: 2026-12-06
 organizations:
   - 
 tags:

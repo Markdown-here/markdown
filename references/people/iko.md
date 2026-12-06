@@ -7,7 +7,7 @@ aliases:
   - Iko-jdr
 slug: iko
 url: https://www.ateliereffe.com/
-image: https://avatars.githubusercontent.com/u/66026022?v=4
+image: https://cdn.masto.host/mastodondesign/accounts/avatars/114/632/999/497/715/578/original/60cf0239d57b4797.jpg
 email: contact@ateliereffe.com
 github_id: Iko-jdr
 bsky_id: thelostbaystudio.com

@@ -6,10 +6,11 @@ aliases:
   - 
 slug: kat-bram
 url: 
+image: https://caret.io/team-square/k-fb.jpg
 state: active
 source: https://caret.io/about
 added: 2026-11-29
-updated: 
+updated: 2026-12-06
 organizations:
   - caret-io
 tags:

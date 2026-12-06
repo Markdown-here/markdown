@@ -6,6 +6,7 @@ aliases:
   -
 slug: daniel-jalkut
 url: https://bitsplitting.org/
+image: https://pbs.twimg.com/profile_images/1549038301876715525/gLWcJTpU_400x400.jpg
 x_id: danielpunkass
 city: Arlington
 province: Massachusetts
@@ -13,7 +14,7 @@ country: USA
 state: active
 source: tools/marsedit
 added: 2026-11-29
-updated: 2026-12-03
+updated: 2026-12-06
 organizations:
   - red-sweater
 tags:
