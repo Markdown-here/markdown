@@ -841,7 +841,9 @@
     "source": "tools/markdific",
     "added": "2026-12-06",
     "updated": "2026-12-06",
-    "people": [],
+    "people": [
+      "yugene-lee"
+    ],
     "tags": [],
     "id": "organizations/zantific",
     "path": "references/organizations/zantific.md"
@@ -3604,6 +3606,27 @@
     "id": "people/xavier-tobin",
     "title": "Xavier Tobin",
     "path": "references/people/xavier-tobin.md"
+  },
+  {
+    "type": "Person",
+    "first_name": "Yugene",
+    "last_name": "Lee",
+    "aliases": [],
+    "slug": "yugene-lee",
+    "url": "https://www.linkedin.com/in/yugenelee/",
+    "linkedin_id": "yugenelee",
+    "country": "Singapore",
+    "state": "active",
+    "source": "organizations/zantific",
+    "added": "2026-12-06",
+    "updated": "",
+    "organizations": [
+      "zantific"
+    ],
+    "tags": [],
+    "id": "people/yugene-lee",
+    "title": "Yugene Lee",
+    "path": "references/people/yugene-lee.md"
   },
   {
     "type": "Person",
@@ -8506,7 +8529,9 @@
     "organizations": [
       "zantific"
     ],
-    "people": [],
+    "people": [
+      "yugene-lee"
+    ],
     "integrations": [],
     "state": "active",
     "source": "https://markdific.com/",

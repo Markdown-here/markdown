@@ -14,7 +14,7 @@ source: tools/markdific
 added: 2026-12-06
 updated: 2026-12-06
 people:
-  - 
+  - yugene-lee
 tags:
   - 
 ---
@@ -23,7 +23,7 @@ tags:
 
 ## Summary
 
-Software company in Singapore that makes [Markdific](../tools/markdific.md). It also runs AI workshops, corporate training, and consulting, and its other work includes an iPhone app for Grand Archive TCG players, a site inspection app, and a few browser tools such as a teleprompter. [1] [2]
+Software company in Singapore, founded by [Yugene Lee](../people/yugene-lee.md), that makes [Markdific](../tools/markdific.md). It also runs AI workshops, corporate training, and consulting, and its other work includes an iPhone app for Grand Archive TCG players, a site inspection app, and a few browser tools such as a teleprompter. [1] [2]
 
 ## Quotes
 
@@ -37,10 +37,14 @@ Software company in Singapore that makes [Markdific](../tools/markdific.md). It 
 2. [About Markdific](https://markdific.com/about/)
 3. <https://github.com/zantific>
 
+## People
+
+- [Yugene Lee](../people/yugene-lee.md) - founder
+
 ## Products
 
 - [Markdific](../tools/markdific.md) - App
 
 ## Notes
 
-- Its sites don't name the people behind it.
+-

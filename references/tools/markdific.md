@@ -10,7 +10,7 @@ youtube_id: markdific
 organizations:
   - zantific
 people:
-  - 
+  - yugene-lee
 integrations:
   - 
 state: active
@@ -47,6 +47,10 @@ Reading is free. Editing, export, themes, and presentation mode come with a one-
 2. [Features](https://markdific.com/features/)
 3. [Pricing](https://markdific.com/pricing/)
 4. [About](https://markdific.com/about/)
+
+## People
+
+- [Yugene Lee](../people/yugene-lee.md) - founder of Zantific
 
 ## Organizations
 
