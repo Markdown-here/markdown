@@ -86,7 +86,7 @@ Editors, converters, libraries, and services. 354 entries. Schema: [README.md](R
 | [eziwiki](tools/eziwiki.md) | App | active | `#static-site` `#open-source` | <https://github.com/i3months/eziwiki> |
 | [Ferrite](tools/ferrite.md) | App | active | `#editor` `#open-source` | <https://github.com/OlaProeis/Ferrite> |
 | [Finis](tools/finis.md) | App | active | `#editor` `#macos` `#ios` `#paid` | <https://getfinis.com/> |
-| [Flowershow](tools/flowershow.md) | Service | active | `#static-site` `#web` `#freemium` | <https://flowershow.app/> |
+| [Flowershow](tools/flowershow.md) | Service | active | `#static-site` `#web` `#freemium` `#open-source` | <https://flowershow.app/> |
 | [Flutter Markdown Editor](tools/flutter-markdown-editor.md) | App | active | `#editor` `#android` `#open-source` | <https://github.com/adeeteya/FlutterMarkdownEditor> |
 | [FoldNotes](tools/foldnotes.md) | App | active | `#notes` `#macos` `#ios` | <https://foldnotes.io/> |
 | [Fountain](tools/fountain.md) | Technology | active | `#open-source` | <https://fountain.io/> |

@@ -216,8 +216,10 @@
     "state": "active",
     "source": "tools/markdowndb",
     "added": "2026-12-06",
-    "updated": "",
-    "people": [],
+    "updated": "2026-12-06",
+    "people": [
+      "rufus-pollock"
+    ],
     "tags": [
       "open-source"
     ],
@@ -2879,6 +2881,27 @@
   },
   {
     "type": "Person",
+    "first_name": "Ola",
+    "last_name": "Rubaj",
+    "aliases": [
+      "olayway"
+    ],
+    "slug": "ola-rubaj",
+    "url": "https://flowershow.app/people/olayway",
+    "image": "https://avatars.githubusercontent.com/olayway",
+    "github_id": "olayway",
+    "state": "active",
+    "source": "tools/flowershow",
+    "added": "2026-12-06",
+    "updated": "",
+    "organizations": [],
+    "tags": [],
+    "id": "people/ola-rubaj",
+    "title": "Ola Rubaj",
+    "path": "references/people/ola-rubaj.md"
+  },
+  {
+    "type": "Person",
     "first_name": "Oleh",
     "last_name": "Prypin",
     "aliases": [],
@@ -3115,6 +3138,29 @@
     "id": "people/rich-siegel",
     "title": "Rich Siegel",
     "path": "references/people/rich-siegel.md"
+  },
+  {
+    "type": "Person",
+    "first_name": "Rufus",
+    "last_name": "Pollock",
+    "aliases": [
+      "rufuspollock"
+    ],
+    "slug": "rufus-pollock",
+    "url": "https://flowershow.app/people/rufuspollock",
+    "image": "https://avatars.githubusercontent.com/rufuspollock",
+    "github_id": "rufuspollock",
+    "state": "active",
+    "source": "tools/flowershow",
+    "added": "2026-12-06",
+    "updated": "",
+    "organizations": [
+      "datopian"
+    ],
+    "tags": [],
+    "id": "people/rufus-pollock",
+    "title": "Rufus Pollock",
+    "path": "references/people/rufus-pollock.md"
   },
   {
     "type": "Person",
@@ -6824,10 +6870,17 @@
     "title": "Flowershow",
     "aliases": [],
     "url": "https://flowershow.app/",
+    "github_id": "flowershow/flowershow",
+    "x_id": "flowershowapp",
+    "reddit_id": "r/flowershow",
+    "discord": "https://discord.gg/JChzM5VdFn",
     "organizations": [
       "datopian"
     ],
-    "people": [],
+    "people": [
+      "rufus-pollock",
+      "ola-rubaj"
+    ],
     "integrations": [],
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-46/",
@@ -6837,7 +6890,8 @@
       "tool",
       "static-site",
       "web",
-      "freemium"
+      "freemium",
+      "open-source"
     ],
     "id": "tools/flowershow",
     "path": "references/tools/flowershow.md"

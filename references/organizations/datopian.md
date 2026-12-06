@@ -13,9 +13,9 @@ year: 2014
 state: active
 source: tools/markdowndb
 added: 2026-12-06
-updated:
+updated: 2026-12-06
 people:
-  - 
+  - rufus-pollock
 tags:
   - open-source
 ---
@@ -24,7 +24,7 @@ tags:
 
 ## Summary
 
-Open data company that builds and supports data portals, much of it on CKAN, the open-source data platform. Rufus Pollock, who started CKAN at the Open Knowledge Foundation, founded it in 2014 under the name Viderum. Its team is spread across several countries. It makes [MarkdownDB](../tools/markdowndb.md) and [Flowershow](../tools/flowershow.md). [1] [2] [3]
+Open data company that builds and supports data portals, much of it on CKAN, the open-source data platform. [Rufus Pollock](../people/rufus-pollock.md), who started CKAN at the Open Knowledge Foundation, founded it in 2014 under the name Viderum. Its team is spread across several countries. It makes [MarkdownDB](../tools/markdowndb.md) and [Flowershow](../tools/flowershow.md). [1] [2] [3]
 
 ## Quotes
 
@@ -40,6 +40,10 @@ Open data company that builds and supports data portals, much of it on CKAN, the
 
 - [MarkdownDB](../tools/markdowndb.md) - Technology
 - [Flowershow](../tools/flowershow.md) - Service
+
+## People
+
+- [Rufus Pollock](../people/rufus-pollock.md) - founder and president
 
 ## Notes
 
