@@ -30,22 +30,20 @@ tags:
 
 ## Summary
 
-Turns a Markdown file into a slideshow you present in the terminal. Made by [Matias Fontanini](../people/matias-fontanini.md) and written in Rust.
+Turns a Markdown file into a slideshow you present in the terminal.
 
 It has built-in and custom themes, code highlighting, column layouts, and images, including animated GIFs in terminals that can show them. It renders Mermaid, D2, LaTeX, and Typst blocks, and can run code snippets on a slide. You also get pauses, transitions, speaker notes, hot reload, and export to PDF or HTML.
-
-Install it with Cargo, Homebrew, Nix, the Arch Linux repo, Scoop, or WinGet. Free and open source under the BSD 2-Clause license.
 
 ## Quotes
 
 > A markdown terminal slideshow tool.
 >
-> From the [presenterm GitHub repository](https://github.com/mfontanini/presenterm) description [1]
+> From [2]
 
 ## References
 
-1. <https://github.com/mfontanini/presenterm>
-2. [presenterm documentation](https://mfontanini.github.io/presenterm/)
+1. [presenterm documentation](https://mfontanini.github.io/presenterm/)
+2. [presenterm GitHub repository](https://github.com/mfontanini/presenterm)
 
 ## People
 
