@@ -15,7 +15,7 @@ country: China
 state: active
 source: tools/marktext
 added: 2026-12-04
-updated: 2026-12-06
+updated: 2026-12-07
 organizations:
   - 
 tags:
@@ -26,7 +26,7 @@ tags:
 
 ## Bio
 
-Software developer in Shanghai who goes by Jocs online. He created [MarkText](../tools/marktext.md), the open source Markdown editor, and is a main contributor to Univer, an open source office SDK from DreamNum. He also made VidPilot, Inkio, and mind-box, and works mostly on rich text and Markdown editors. [1]
+Software developer in Shanghai who goes by Jocs online. He created [MarkText](../tools/marktext.md), the open source Markdown editor, and is a main contributor to Univer, an open source office SDK from DreamNum. He also made VidPilot and [Inkio](../tools/inkio.md) (formerly MindBox), and works mostly on rich text and Markdown editors. [1]
 
 ## References
 
@@ -37,6 +37,7 @@ Software developer in Shanghai who goes by Jocs online. He created [MarkText](..
 ## Products
 
 - [MarkText](../tools/marktext.md) - App
+- [Inkio](../tools/inkio.md) - App
 
 ## Positions
 

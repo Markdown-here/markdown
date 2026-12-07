@@ -9,13 +9,13 @@ github_id: wmahfoudh/oryx
 organizations:
   - 
 people:
-  - 
+  - walid-mahfoudh
 integrations:
   - 
 state: active
 source: https://md-handbook.com/markdown-editors/
 added: 2026-12-07
-updated: 
+updated: 2026-12-07
 tags:
   - tool
   - editor
@@ -36,6 +36,10 @@ Native, keyboard-first editor and viewer for Markdown and code, built for speed 
 
 1. <https://github.com/wmahfoudh/oryx>
 2. [Releases](https://github.com/wmahfoudh/oryx/releases)
+
+## People
+
+- [Walid Mahfoudh](../people/walid-mahfoudh.md) - creator
 
 ## Notes
 

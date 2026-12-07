@@ -7,7 +7,7 @@ aliases:
 url: https://breveto.com/
 x_id: BrevetoWriting
 organizations:
-  - 
+  - ideapunch
 people:
   - 
 integrations:
@@ -15,7 +15,7 @@ integrations:
 state: active
 source: https://md-handbook.com/markdown-editors/
 added: 2026-12-07
-updated: 
+updated: 2026-12-07
 tags:
   - tool
   - editor
@@ -42,7 +42,7 @@ For Mac, iPhone, and iPad, synced through iCloud. Free to try, then a subscripti
 
 ## Organizations
 
-- IdeaPunch - maker
+- [IdeaPunch](../organizations/ideapunch.md) - maker
 
 ## Notes
 

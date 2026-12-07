@@ -9,7 +9,7 @@ x_id: NotePlanApp
 reddit_id: r/noteplanapp
 discord: https://discord.gg/D4268MT
 organizations:
-  - 
+  - noteplan
 people:
   - 
 integrations:
@@ -17,7 +17,7 @@ integrations:
 state: active
 source: https://md-handbook.com/markdown-editors/
 added: 2026-12-07
-updated: 
+updated: 2026-12-07
 tags:
   - tool
   - notes
@@ -41,7 +41,7 @@ For Mac, iPhone, iPad, and the web. Subscription after a free trial. [1]
 
 ## Organizations
 
-- NotePlan LLC - maker
+- [NotePlan](../organizations/noteplan.md) - maker
 
 ## Notes
 

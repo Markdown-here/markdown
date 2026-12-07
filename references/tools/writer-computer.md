@@ -9,13 +9,13 @@ github_id: joelbqz/writer-computer
 organizations:
   - 
 people:
-  - 
+  - joelbqz
 integrations:
   - 
 state: active
 source: https://md-handbook.com/markdown-editors/
 added: 2026-12-07
-updated: 
+updated: 2026-12-07
 tags:
   - tool
   - editor
@@ -34,6 +34,10 @@ Small, fast Mac editor for a folder of Markdown files, with Mermaid, LaTeX math,
 
 1. <https://writer.computer/>
 2. [GitHub](https://github.com/joelbqz/writer-computer)
+
+## People
+
+- [Joel](../people/joelbqz.md) - creator
 
 ## Notes
 

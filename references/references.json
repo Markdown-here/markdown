@@ -228,6 +228,27 @@
   },
   {
     "type": "Organization",
+    "slug": "desairem",
+    "title": "Desairem",
+    "aliases": [],
+    "url": "https://desairem.com/wordpress/",
+    "email": "info@desairem.com",
+    "mastodon": "https://mastodon.social/@nicolaskick",
+    "city": "Zurich",
+    "country": "Switzerland",
+    "people": [
+      "nicolas-kick"
+    ],
+    "state": "active",
+    "source": "tools/ufocus",
+    "added": "2026-12-07",
+    "updated": "",
+    "tags": [],
+    "id": "organizations/desairem",
+    "path": "references/organizations/desairem.md"
+  },
+  {
+    "type": "Organization",
     "slug": "devontechnologies",
     "title": "DEVONtechnologies",
     "aliases": [],
@@ -415,6 +436,23 @@
   },
   {
     "type": "Organization",
+    "slug": "ideapunch",
+    "title": "IdeaPunch",
+    "aliases": [],
+    "url": "https://ideapunch.com/",
+    "email": "contact@ideapunch.com",
+    "x_id": "IdeaPunchLLC",
+    "state": "active",
+    "source": "tools/breveto",
+    "added": "2026-12-07",
+    "updated": "",
+    "people": [],
+    "tags": [],
+    "id": "organizations/ideapunch",
+    "path": "references/organizations/ideapunch.md"
+  },
+  {
+    "type": "Organization",
     "slug": "information-architects",
     "title": "Information Architects",
     "aliases": [
@@ -590,6 +628,43 @@
     "tags": [],
     "id": "organizations/nextcloud",
     "path": "references/organizations/nextcloud.md"
+  },
+  {
+    "type": "Organization",
+    "slug": "noteplan",
+    "title": "NotePlan",
+    "aliases": [],
+    "url": "https://noteplan.co/",
+    "x_id": "NotePlanApp",
+    "reddit_id": "r/noteplanapp",
+    "discord": "https://discord.gg/D4268MT",
+    "state": "active",
+    "source": "tools/noteplan",
+    "added": "2026-12-07",
+    "updated": "",
+    "people": [],
+    "tags": [],
+    "id": "organizations/noteplan",
+    "path": "references/organizations/noteplan.md"
+  },
+  {
+    "type": "Organization",
+    "slug": "notion",
+    "title": "Notion",
+    "aliases": [
+      "Notion Labs"
+    ],
+    "url": "https://www.notion.com/",
+    "x_id": "NotionHQ",
+    "city": "San Francisco",
+    "state": "active",
+    "source": "tools/notion",
+    "added": "2026-12-07",
+    "updated": "",
+    "people": [],
+    "tags": [],
+    "id": "organizations/notion",
+    "path": "references/organizations/notion.md"
   },
   {
     "type": "Organization",
@@ -921,6 +996,21 @@
     "tags": [],
     "id": "organizations/wired",
     "path": "references/organizations/wired.md"
+  },
+  {
+    "type": "Organization",
+    "slug": "xavi-group",
+    "title": "Xavi Group",
+    "aliases": [],
+    "url": "https://xavigroup.io/",
+    "state": "active",
+    "source": "tools/blackbear",
+    "added": "2026-12-07",
+    "updated": "",
+    "people": [],
+    "tags": [],
+    "id": "organizations/xavi-group",
+    "path": "references/organizations/xavi-group.md"
   },
   {
     "type": "Organization",
@@ -2369,6 +2459,28 @@
   },
   {
     "type": "Person",
+    "first_name": "Joel",
+    "last_name": "",
+    "aliases": [
+      "joelbqz"
+    ],
+    "slug": "joelbqz",
+    "url": "https://github.com/joelbqz",
+    "image": "https://avatars.githubusercontent.com/u/19965325?v=4",
+    "github_id": "joelbqz",
+    "x_id": "joelbqz",
+    "state": "active",
+    "source": "tools/writer-computer",
+    "added": "2026-12-07",
+    "updated": "",
+    "organizations": [],
+    "tags": [],
+    "id": "people/joelbqz",
+    "title": "Joel",
+    "path": "references/people/joelbqz.md"
+  },
+  {
+    "type": "Person",
     "first_name": "John",
     "last_name": "Gruber",
     "aliases": [],
@@ -3164,6 +3276,31 @@
   },
   {
     "type": "Person",
+    "first_name": "Nicolas",
+    "last_name": "Kick",
+    "aliases": [
+      "Nick"
+    ],
+    "slug": "nicolas-kick",
+    "url": "https://desairem.com/wordpress/about/",
+    "email": "info@desairem.com",
+    "mastodon": "https://mastodon.social/@nicolaskick",
+    "city": "Zurich",
+    "country": "Switzerland",
+    "state": "active",
+    "source": "tools/ufocus",
+    "added": "2026-12-07",
+    "updated": "",
+    "organizations": [
+      "desairem"
+    ],
+    "tags": [],
+    "id": "people/nicolas-kick",
+    "title": "Nicolas Kick",
+    "path": "references/people/nicolas-kick.md"
+  },
+  {
+    "type": "Person",
     "first_name": "Nikita",
     "last_name": "Prokopov",
     "aliases": [
@@ -3462,7 +3599,7 @@
     "state": "active",
     "source": "tools/marktext",
     "added": "2026-12-04",
-    "updated": "2026-12-06",
+    "updated": "2026-12-07",
     "organizations": [],
     "tags": [],
     "id": "people/ran-luo",
@@ -4117,6 +4254,27 @@
     "id": "people/vitaly-puzrin",
     "title": "Vitaly Puzrin",
     "path": "references/people/vitaly-puzrin.md"
+  },
+  {
+    "type": "Person",
+    "first_name": "Walid",
+    "last_name": "Mahfoudh",
+    "aliases": [
+      "wmahfoudh"
+    ],
+    "slug": "walid-mahfoudh",
+    "url": "https://github.com/wmahfoudh",
+    "image": "https://avatars.githubusercontent.com/u/19792122?v=4",
+    "github_id": "wmahfoudh",
+    "state": "active",
+    "source": "tools/oryx",
+    "added": "2026-12-07",
+    "updated": "",
+    "organizations": [],
+    "tags": [],
+    "id": "people/walid-mahfoudh",
+    "title": "Walid Mahfoudh",
+    "path": "references/people/walid-mahfoudh.md"
   },
   {
     "type": "Person",
@@ -6212,13 +6370,15 @@
     "title": "blackbear",
     "aliases": [],
     "url": "https://blackbear.app/",
-    "organizations": [],
+    "organizations": [
+      "xavi-group"
+    ],
     "people": [],
     "integrations": [],
     "state": "active",
     "source": "https://md-handbook.com/markdown-editors/",
     "added": "2026-12-07",
-    "updated": "",
+    "updated": "2026-12-07",
     "tags": [
       "tool",
       "notes",
@@ -6363,13 +6523,15 @@
     "aliases": [],
     "url": "https://breveto.com/",
     "x_id": "BrevetoWriting",
-    "organizations": [],
+    "organizations": [
+      "ideapunch"
+    ],
     "people": [],
     "integrations": [],
     "state": "active",
     "source": "https://md-handbook.com/markdown-editors/",
     "added": "2026-12-07",
-    "updated": "",
+    "updated": "2026-12-07",
     "tags": [
       "tool",
       "editor",
@@ -8456,12 +8618,14 @@
     "url": "https://apps.apple.com/us/app/id6453291713",
     "github_id": "mind-box",
     "organizations": [],
-    "people": [],
+    "people": [
+      "ran-luo"
+    ],
     "integrations": [],
     "state": "active",
     "source": "https://md-handbook.com/markdown-editors/",
     "added": "2026-12-07",
-    "updated": "",
+    "updated": "2026-12-07",
     "tags": [
       "tool",
       "notes",
@@ -11583,13 +11747,15 @@
     "x_id": "NotePlanApp",
     "reddit_id": "r/noteplanapp",
     "discord": "https://discord.gg/D4268MT",
-    "organizations": [],
+    "organizations": [
+      "noteplan"
+    ],
     "people": [],
     "integrations": [],
     "state": "active",
     "source": "https://md-handbook.com/markdown-editors/",
     "added": "2026-12-07",
-    "updated": "",
+    "updated": "2026-12-07",
     "tags": [
       "tool",
       "notes",
@@ -11735,13 +11901,15 @@
     "title": "Notion",
     "aliases": [],
     "url": "https://www.notion.com/",
-    "organizations": [],
+    "organizations": [
+      "notion"
+    ],
     "people": [],
     "integrations": [],
     "state": "active",
     "source": "https://md-handbook.com/markdown-editors/",
     "added": "2026-12-07",
-    "updated": "",
+    "updated": "2026-12-07",
     "tags": [
       "tool",
       "notes",
@@ -11952,12 +12120,14 @@
     "url": "https://github.com/wmahfoudh/oryx",
     "github_id": "wmahfoudh/oryx",
     "organizations": [],
-    "people": [],
+    "people": [
+      "walid-mahfoudh"
+    ],
     "integrations": [],
     "state": "active",
     "source": "https://md-handbook.com/markdown-editors/",
     "added": "2026-12-07",
-    "updated": "",
+    "updated": "2026-12-07",
     "tags": [
       "tool",
       "editor",
@@ -13955,13 +14125,17 @@
     "aliases": [],
     "url": "https://desairem.com/wordpress/ufocus/",
     "discord": "https://discord.gg/GBQyERUGum",
-    "organizations": [],
-    "people": [],
+    "organizations": [
+      "desairem"
+    ],
+    "people": [
+      "nicolas-kick"
+    ],
     "integrations": [],
     "state": "active",
     "source": "https://md-handbook.com/markdown-editors/",
     "added": "2026-12-07",
-    "updated": "",
+    "updated": "2026-12-07",
     "tags": [
       "tool",
       "editor",
@@ -14323,12 +14497,14 @@
     "url": "https://writer.computer/",
     "github_id": "joelbqz/writer-computer",
     "organizations": [],
-    "people": [],
+    "people": [
+      "joelbqz"
+    ],
     "integrations": [],
     "state": "active",
     "source": "https://md-handbook.com/markdown-editors/",
     "added": "2026-12-07",
-    "updated": "",
+    "updated": "2026-12-07",
     "tags": [
       "tool",
       "editor",

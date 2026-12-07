@@ -6,7 +6,7 @@ aliases:
   - 
 url: https://blackbear.app/
 organizations:
-  - 
+  - xavi-group
 people:
   - 
 integrations:
@@ -14,7 +14,7 @@ integrations:
 state: active
 source: https://md-handbook.com/markdown-editors/
 added: 2026-12-07
-updated: 
+updated: 2026-12-07
 tags:
   - tool
   - notes
@@ -42,7 +42,7 @@ Runs in the browser, with desktop apps for macOS and Linux and a `bb` command-li
 
 ## Organizations
 
-- Xavi Group - maker
+- [Xavi Group](../organizations/xavi-group.md) - maker
 
 ## Notes
 

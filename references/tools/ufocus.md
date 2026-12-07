@@ -7,15 +7,15 @@ aliases:
 url: https://desairem.com/wordpress/ufocus/
 discord: https://discord.gg/GBQyERUGum
 organizations:
-  - 
+  - desairem
 people:
-  - 
+  - nicolas-kick
 integrations:
   - 
 state: active
 source: https://md-handbook.com/markdown-editors/
 added: 2026-12-07
-updated: 
+updated: 2026-12-07
 tags:
   - tool
   - editor
@@ -38,9 +38,13 @@ For Mac, iPad, iPhone, and Apple Vision. Free. [1] [2]
 2. [Pricing](https://desairem.com/wordpress/ufocus-pricing/)
 3. [uFocus on the App Store](https://apps.apple.com/ch/app/ufocus/id583995251)
 
+## People
+
+- [Nicolas Kick](../people/nicolas-kick.md) - creator
+
 ## Organizations
 
-- Desairem - maker
+- [Desairem](../organizations/desairem.md) - maker
 
 ## Notes
 

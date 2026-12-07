@@ -6,7 +6,7 @@ aliases:
   - 
 url: https://www.notion.com/
 organizations:
-  - 
+  - notion
 people:
   - 
 integrations:
@@ -14,7 +14,7 @@ integrations:
 state: active
 source: https://md-handbook.com/markdown-editors/
 added: 2026-12-07
-updated: 
+updated: 2026-12-07
 tags:
   - tool
   - notes
@@ -45,7 +45,7 @@ Apps for Mac, Windows, iOS, and Android, plus the web. Free plan, with paid plan
 
 ## Organizations
 
-- Notion Labs - maker
+- [Notion](../organizations/notion.md) - maker
 
 ## Notes
 
