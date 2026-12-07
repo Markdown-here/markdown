@@ -27,7 +27,13 @@ Creator of the notes app [Leif](../tools/leif.md). He works on music, film, prod
 
 ## Quotes
 
-> 
+> I made Leif because Obsidian didn’t work for me. I kept trying plugins and tuning the setup, when I wanted to get stuff done.
+>
+> I’d rather use a few apps that each excel at one thing than a one-stop shop: Drafts to catch a thought, OmniFocus for what to do, and a notes app connected to the two. I want a notes app that feels like it came with my Mac, iPhone, iPad and Apple Watch.
+>
+> I needed Leif in my life.
+>
+> From [1]
 
 ## References
 
