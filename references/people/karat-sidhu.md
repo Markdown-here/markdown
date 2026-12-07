@@ -6,14 +6,14 @@ aliases:
   - SidhuK
 slug: karat-sidhu
 url: https://karat.rbind.io/
-image: https://avatars.githubusercontent.com/u/22849795?v=4
+image: /media/people/karat-sidhu.jpg
 github_id: SidhuK
 x_id: karat_sidhu
 linkedin_id: karatsidhu
 state: active
 source: tools/glyph
 added: 2026-12-03
-updated: 2026-12-06
+updated: 2026-12-07
 organizations:
   - 
 tags:

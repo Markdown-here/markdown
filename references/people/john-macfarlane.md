@@ -6,10 +6,11 @@ aliases:
   - 
 slug: john-macfarlane
 url: https://johnmacfarlane.net/
+image: https://johnmacfarlane.net/images/MacFarlanePicasso.png
 state: active
 source: personal use
 added: 2026-11-22
-updated: 2026-11-24
+updated: 2026-12-07
 organizations:
   - commonmark
 tags:

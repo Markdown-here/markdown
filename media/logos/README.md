@@ -69,6 +69,7 @@ To add one, save it in its section's folder as `<slug>.svg`, `<slug>.png`, or `<
 | markdown-monster | <https://markdownmonster.west-wind.com/favicon-192x192.png> |
 | markdownmate | <https://markdownmate.homielab.com/assets/app-icon.png?v=2> |
 | markjason | <https://markjason.sh/favicon.svg> |
+| markor | Supplied by Bob (the app icon) |
 | markpad | <https://markpad.sftwr.dev/icon.png> |
 | markup-editor | <https://storage.ghost.io/c/2f/c4/2fc40fad-901f-42f0-af44-0b89a10cdbe0/content/images/size/w256h256/2026/10/favicon-padded-512.png> |
 | marp | <https://marp.app/apple-touch-icon-180x180.png> |

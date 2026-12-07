@@ -6,10 +6,11 @@ aliases:
   - 
 slug: john-gruber
 url: https://daringfireball.net/
+image: https://s3.amazonaws.com/daringfireball/iphone-xs-review/jg-portrait-b-xs_thumb.jpg
 state: active
 source: personal use
 added: 2026-11-22
-updated: 2026-12-06
+updated: 2026-12-07
 organizations:
   - 
 tags:

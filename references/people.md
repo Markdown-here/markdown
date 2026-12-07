@@ -56,7 +56,7 @@ People who created, shaped, or teach Markdown. 147 entries. Schema: [README.md](
 | [Fletcher Penney](people/fletcher-penney.md) | Person | active |  | <https://fletcherpenney.net/> |
 | [Founder & CTO, amplified creations](people/pedro-thomaz.md) | Person | active |  | <https://pedrothomaz.pt/> |
 | [George Browning](people/george-browning.md) | Person | active |  |  |
-| [Giovanni Di Gregorio](people/giovanni-di-gregorio.md) | Person | active |  |  |
+| [Giovanni Di Gregorio](people/giovanni-di-gregorio.md) | Person | active |  | <https://www.linkedin.com/in/giovannidigregorio> |
 | [Gokul](people/gokul.md) | Person | active |  | <https://gokuls.in/> |
 | [Gregor Santner](people/gregor-santner.md) | Person | active |  | <https://gsantner.net/> |
 | [hacksalot](people/hacksalot.md) | Person | active |  | <https://github.com/hacksalot> |

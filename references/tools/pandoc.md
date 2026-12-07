@@ -8,7 +8,7 @@ url: https://pandoc.org/
 state: active
 source: personal use
 added: 2026-11-22
-updated: 
+updated: 2026-12-07
 organizations:
   - 
 people:
@@ -34,6 +34,7 @@ The universal document converter: Markdown to Word, PDF, HTML, slides, and back.
 ## References
 
 1. <https://pandoc.org/>
+2. [Wikipedia](https://en.wikipedia.org/wiki/Pandoc)
 
 ## People
 
