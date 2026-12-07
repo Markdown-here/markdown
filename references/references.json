@@ -593,6 +593,31 @@
   },
   {
     "type": "Organization",
+    "slug": "peter-producing",
+    "title": "Peter Producing",
+    "aliases": [
+      "Peter Producing AB",
+      "Producing",
+      "Klevgränd Produktion"
+    ],
+    "url": "https://producing.se/",
+    "email": "peter@producing.se",
+    "city": "Stockholm",
+    "country": "Sweden",
+    "state": "active",
+    "source": "tools/leif",
+    "added": "2026-12-07",
+    "updated": "2026-12-07",
+    "people": [],
+    "tags": [
+      "macos",
+      "ios"
+    ],
+    "id": "organizations/peter-producing",
+    "path": "references/organizations/peter-producing.md"
+  },
+  {
+    "type": "Organization",
     "slug": "red-sweater",
     "title": "Red Sweater",
     "aliases": [
@@ -8715,6 +8740,36 @@
     ],
     "id": "tools/leanpub",
     "path": "references/tools/leanpub.md"
+  },
+  {
+    "type": "App",
+    "slug": "leif",
+    "title": "Leif",
+    "aliases": [
+      "Leif Markdown"
+    ],
+    "url": "https://leif.md/",
+    "email": "hello@leif.md",
+    "country": "Sweden",
+    "organizations": [
+      "peter-producing"
+    ],
+    "people": [],
+    "integrations": [],
+    "state": "active",
+    "source": "https://leif.md/",
+    "added": "2026-12-07",
+    "updated": "2026-12-07",
+    "tags": [
+      "tool",
+      "notes",
+      "editor",
+      "macos",
+      "ios",
+      "paid"
+    ],
+    "id": "tools/leif",
+    "path": "references/tools/leif.md"
   },
   {
     "type": "App",
