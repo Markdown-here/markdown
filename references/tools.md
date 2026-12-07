@@ -143,7 +143,7 @@ Editors, converters, libraries, and services. 355 entries. Schema: [README.md](R
 | [Lumen](tools/lumen.md) | App | active | `#notes` `#ai` | <https://lumentodo.com/> |
 | [Lumina](tools/lumina.md) | App | active | `#editor` `#windows` `#macos` | <https://www.luminaeditor.com/> |
 | [Lydie](tools/lydie.md) | App | active | `#editor` `#web` | <https://lydie.co/> |
-| [MacDown](tools/macdown.md) | App | active | `#editor` `#macos` `#free` `#open-source` | <https://macdown.uranusjr.com/> |
+| [MacDown](tools/macdown.md) | App | stale | `#editor` `#macos` `#free` `#open-source` | <https://macdown.uranusjr.com/> |
 | [MacDown 3000](tools/macdown-3000.md) | App | active | `#editor` `#macos` `#free` `#open-source` | <https://macdown.app/> |
 | [MacMD Viewer](tools/macmd-viewer.md) | App | active | `#macos` `#paid` | <https://macmdviewer.com/> |
 | [Madblog](tools/madblog.md) | App | active | `#static-site` `#open-source` | <https://git.fabiomanganiello.com/madblog> |

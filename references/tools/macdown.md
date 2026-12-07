@@ -11,7 +11,7 @@ people:
   - 
 integrations:
   - 
-state: active
+state: stale
 source: https://md-handbook.com/blog/markdown-link-no-11/
 added: 2026-11-29
 updated: 2026-12-07
@@ -27,7 +27,7 @@ tags:
 
 ## Summary
 
-Free Markdown editor for macOS with live preview and GitHub Flavored Markdown. Continued as [MacDown 3000](macdown-3000.md). [1] [2]
+Free Markdown editor for macOS with live preview and GitHub Flavored Markdown. Last actively maintained through 2021, and continued as [MacDown 3000](macdown-3000.md). [1] [2]
 
 ## Quotes
 
