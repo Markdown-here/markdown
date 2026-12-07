@@ -206,6 +206,14 @@
       {{- with $fm.slack }}{{ $shown = $shown | append . }}{{ end -}}
       {{- with $fm.signal }}{{ $shown = $shown | append . }}{{ end -}}
       {{- with $fm.telegram }}{{ $shown = $shown | append . }}{{ end -}}
+      {{- /* Remember each References item's URL by number, so a quote credit like
+           "From [2]" can still name its source after that item moves to the top. */ -}}
+      {{- $refURLs := dict -}}
+      {{- with findRESubmatch `(?s)\n## References\n(.*?)(?:\n## |\z)` $content 1 -}}
+        {{- range findRESubmatch `(?m)^(\d+)\. +(?:<(https?://[^>\s]+)>|\[[^\]]*\]\((https?://[^)\s]+)\))` (index (index . 0) 1) -1 -}}
+          {{- $refURLs = merge $refURLs (dict (index . 1) (or (index . 2) (index . 3))) -}}
+        {{- end -}}
+      {{- end -}}
       {{- range $shown -}}
         {{- $bare := strings.TrimSuffix "/" (replaceRE `^https?://(www\.)?` "" .) -}}
         {{- $re := replaceRE `([.?+*()\[\]{}|^$\\])` `\$1` $bare -}}
@@ -220,7 +228,11 @@
         {{- range findRESubmatch `(?m)^(\d+)\. +\S` (index (index . 0) 1) -1 }}{{ $listed = $listed | append (index . 1) }}{{ end -}}
       {{- end -}}
       {{- range findRESubmatch `\[(\d+)\]` $content -1 -}}
-        {{- if not (in $listed (index . 1)) -}}
+        {{- $n := index . 1 -}}
+        {{- if not (in $listed $n) -}}
+          {{- with index $refURLs $n -}}
+            {{- $content = replaceRE (printf `(?m)^(>[ \t]*From )\[%s\][ \t]*$` $n) (printf "${1}[%s](%s)" (partial "short-url.html" .) .) $content -}}
+          {{- end -}}
           {{- $content = replaceRE (printf ` ?\[%s\]([^(:]|$)` (index . 1)) "${1}" $content -}}
         {{- end -}}
       {{- end -}}

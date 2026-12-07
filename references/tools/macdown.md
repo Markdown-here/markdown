@@ -4,7 +4,7 @@ slug: macdown
 title: MacDown
 aliases:
   - 
-url: https://macdown.app/
+url: https://macdown.uranusjr.com/
 organizations:
   - 
 people:
@@ -14,7 +14,7 @@ integrations:
 state: active
 source: https://md-handbook.com/blog/markdown-link-no-11/
 added: 2026-11-29
-updated: 
+updated: 2026-12-07
 tags:
   - tool
   - editor
@@ -27,7 +27,7 @@ tags:
 
 ## Summary
 
-Free Markdown editor for macOS with live preview and GitHub Flavored Markdown.
+Free Markdown editor for macOS with live preview and GitHub Flavored Markdown. Continued as [MacDown 3000](macdown-3000.md). [1] [2]
 
 ## Quotes
 
@@ -35,7 +35,8 @@ Free Markdown editor for macOS with live preview and GitHub Flavored Markdown.
 
 ## References
 
-1. <https://macdown.app/>
+1. <https://macdown.uranusjr.com/>
+2. <https://macdown.app/>
 
 ## Notes
 
