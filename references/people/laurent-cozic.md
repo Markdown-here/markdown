@@ -6,13 +6,13 @@ aliases:
   -
 slug: laurent-cozic
 url: https://github.com/laurent22
-image: https://avatars.githubusercontent.com/u/1285584?v=4
+image: /media/people/laurent-cozic.jpg
 github_id: laurent22
 linkedin_id: laurentcozic
 state: active
 source: https://www.noteapps.ca/
 added: 2026-11-29
-updated: 2026-12-06
+updated: 2026-12-07
 organizations:
   - 
 tags:

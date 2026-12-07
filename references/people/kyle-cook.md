@@ -6,12 +6,13 @@ aliases:
   - 
 slug: kyle-cook
 url: https://webdevsimplified.com/
+image: /media/people/kyle-cook.jpg
 email: kyle@webdevsimplified.com
 youtube_id: KyleCookWDS
 state: active
 source: https://www.youtube.com/@WebDevSimplified/about
 added: 2026-12-05
-updated: 
+updated: 2026-12-07
 organizations:
   - web-dev-simplified
 tags:
