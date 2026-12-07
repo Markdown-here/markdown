@@ -127,6 +127,7 @@ Editors, converters, libraries, and services. 355 entries. Schema: [README.md](R
 | [Joplin](tools/joplin.md) | App | active | `#notes` `#editor` `#windows` `#macos` `#linux` `#ios` `#android` `#open-source` | <https://joplinapp.org/> |
 | [JotterPad](tools/jotterpad.md) | App | active | `#editor` `#web` `#android` `#freemium` | <https://jotterpad.app/> |
 | [Jottit](tools/jottit.md) | Service | broken | `#web` `#history` | <https://jottit.com/> |
+| [KeenWrite](tools/keenwrite.md) | App | active | `#editor` `#windows` `#macos` `#linux` `#free` `#open-source` | <https://keenwrite.com/> |
 | [Kept](tools/kept.md) | App | active | `#ai` `#windows` `#macos` `#linux` `#free` `#open-source` | <https://kept.work/> |
 | [Keyboard Maestro](tools/keyboard-maestro.md) | App | active | `#macos` `#paid` | <https://www.keyboardmaestro.com/> |
 | [Khi](tools/khi.md) | App | active | `#converter` `#macos` `#free` `#open-source` | <https://khi.workingbruno.com/> |
@@ -307,7 +308,7 @@ Editors, converters, libraries, and services. 355 entries. Schema: [README.md](R
 | [SilentNotes](tools/silentnotes.md) | App | active | `#notes` `#windows` `#android` `#free` `#open-source` | <https://www.martinstoeckli.ch/silentnotes/> |
 | [SilverBullet](tools/silverbullet.md) | App | active | `#notes` `#web` `#open-source` | <https://silverbullet.md/> |
 | [Simplenote](tools/simplenote.md) | App | active | `#notes` `#windows` `#macos` `#linux` `#ios` `#android` `#web` `#free` | <https://simplenote.com/> |
-| [SiYuan](tools/siyuan.md) | App | active | `#notes` `#open-source` | <https://github.com/siyuan-note/siyuan> |
+| [SiYuan](tools/siyuan.md) | App | active | `#notes` `#windows` `#macos` `#linux` `#ios` `#android` `#freemium` `#open-source` | <https://b3log.org/siyuan/en/> |
 | [Skein](tools/skein.md) | App | active | `#notes` `#macos` `#free` | <https://www.skeinnotes.app/> |
 | [Slidev](tools/slidev.md) | App | draft | `#slides` `#web` `#open-source` | <https://sli.dev/> |
 | [Smolpad](tools/smolpad.md) | App | active | `#notes` `#macos` `#ios` | <https://www.smolpad.com/> |

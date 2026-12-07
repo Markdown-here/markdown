@@ -52,6 +52,7 @@ To add one, save it in its section's folder as `<slug>.svg`, `<slug>.png`, or `<
 | hotdog-cms | <https://hotdogcms.org/favicon.svg> |
 | hypermarkdown | <https://hypermarkdown.org/wiki/assets/favicon.svg> |
 | ia-writer | <https://static.ia.net/favicon-192.png> |
+| keenwrite | <https://keenwrite.com/images/logo/title.svg> |
 | kept | <https://kept.work/static/logo.png> |
 | kolada | <https://kolada.app/logo.svg> |
 | kova | <https://kova.md/assets/apple-touch-icon.png> |

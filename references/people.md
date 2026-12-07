@@ -41,6 +41,7 @@ People who created, shaped, or teach Markdown. 146 entries. Schema: [README.md](
 | [Conor White-Sullivan](people/conor-white-sullivan.md) | Person | active |  |  |
 | [Craig Lambie](people/craig-lambie.md) | Person | active |  | <https://craiglambie.com/> |
 | [Daniel Jalkut](people/daniel-jalkut.md) | Person | active |  | <https://bitsplitting.org/> |
+| [Dave Jarvis](people/dave-jarvis.md) | Person | active |  | <https://dave.autonoma.ca/> |
 | [Dave Pearson](people/dave-pearson.md) | Person | active |  | <https://davep.at/> |
 | [David Anson](people/david-anson.md) | Person | active |  | <https://dlaa.me/> |
 | [David Sparks](people/david-sparks.md) | Person | active |  | <https://www.macsparky.com/> |
