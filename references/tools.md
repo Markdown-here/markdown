@@ -306,7 +306,7 @@ Editors, converters, libraries, and services. 354 entries. Schema: [README.md](R
 | [SilentNotes](tools/silentnotes.md) | App | active | `#notes` `#windows` `#android` `#free` `#open-source` | <https://www.martinstoeckli.ch/silentnotes/> |
 | [SilverBullet](tools/silverbullet.md) | App | active | `#notes` `#web` `#open-source` | <https://silverbullet.md/> |
 | [Simplenote](tools/simplenote.md) | App | active | `#notes` `#windows` `#macos` `#linux` `#ios` `#android` `#web` `#free` | <https://simplenote.com/> |
-| [SiYuan](tools/siyuan.md) | App | active | `#notes` `#open-source` | <https://github.com/siyuan-note/siyuan> |
+| [SiYuan](tools/siyuan.md) | App | active | `#notes` `#windows` `#macos` `#linux` `#ios` `#android` `#freemium` `#open-source` | <https://b3log.org/siyuan/en/> |
 | [Skein](tools/skein.md) | App | active | `#notes` `#macos` `#free` | <https://www.skeinnotes.app/> |
 | [Slidev](tools/slidev.md) | App | draft | `#slides` `#web` `#open-source` | <https://sli.dev/> |
 | [Smolpad](tools/smolpad.md) | App | active | `#notes` `#macos` `#ios` | <https://www.smolpad.com/> |
