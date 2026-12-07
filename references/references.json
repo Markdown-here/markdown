@@ -860,6 +860,30 @@
   },
   {
     "type": "Organization",
+    "slug": "white-magic-software",
+    "title": "White Magic Software",
+    "aliases": [
+      "White Magic Software, Ltd."
+    ],
+    "url": "https://whitemagicsoftware.com/",
+    "email": "Dave.Jarvis@gmail.com",
+    "linkedin_id": "white-magic-software",
+    "city": "Victoria",
+    "province": "British Columbia",
+    "country": "Canada",
+    "state": "active",
+    "source": "tools/keenwrite",
+    "added": "2026-12-07",
+    "updated": "2026-12-07",
+    "people": [
+      "dave-jarvis"
+    ],
+    "tags": [],
+    "id": "organizations/white-magic-software",
+    "path": "references/organizations/white-magic-software.md"
+  },
+  {
+    "type": "Organization",
     "slug": "wired",
     "title": "Wired",
     "aliases": [],
@@ -1707,6 +1731,32 @@
     "id": "people/daniel-jalkut",
     "title": "Daniel Jalkut",
     "path": "references/people/daniel-jalkut.md"
+  },
+  {
+    "type": "Person",
+    "first_name": "Dave",
+    "last_name": "Jarvis",
+    "aliases": [
+      "David Jarvis"
+    ],
+    "slug": "dave-jarvis",
+    "url": "https://dave.autonoma.ca/",
+    "image": "/media/people/dave-jarvis.jpg",
+    "email": "Dave.Jarvis@gmail.com",
+    "linkedin_id": "davejjarvis",
+    "province": "British Columbia",
+    "country": "Canada",
+    "state": "active",
+    "source": "tools/keenwrite",
+    "added": "2026-12-07",
+    "updated": "2026-12-07",
+    "organizations": [
+      "white-magic-software"
+    ],
+    "tags": [],
+    "id": "people/dave-jarvis",
+    "title": "Dave Jarvis",
+    "path": "references/people/dave-jarvis.md"
   },
   {
     "type": "Person",
@@ -8385,6 +8435,35 @@
     ],
     "id": "tools/jottit",
     "path": "references/tools/jottit.md"
+  },
+  {
+    "type": "App",
+    "slug": "keenwrite",
+    "title": "KeenWrite",
+    "aliases": [],
+    "url": "https://keenwrite.com/",
+    "organizations": [
+      "white-magic-software"
+    ],
+    "people": [
+      "dave-jarvis"
+    ],
+    "integrations": [],
+    "state": "active",
+    "source": "Bob",
+    "added": "2026-12-07",
+    "updated": "2026-12-07",
+    "tags": [
+      "tool",
+      "editor",
+      "windows",
+      "macos",
+      "linux",
+      "free",
+      "open-source"
+    ],
+    "id": "tools/keenwrite",
+    "path": "references/tools/keenwrite.md"
   },
   {
     "type": "App",
