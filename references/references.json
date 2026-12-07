@@ -5694,6 +5694,39 @@
   },
   {
     "type": "App",
+    "slug": "affine",
+    "title": "AFFiNE",
+    "aliases": [],
+    "url": "https://affine.pro/",
+    "github_id": "toeverything/AFFiNE",
+    "x_id": "AffineOfficial",
+    "youtube_id": "affinepro",
+    "reddit_id": "r/Affine",
+    "linkedin_id": "company/toeverything",
+    "organizations": [],
+    "people": [],
+    "integrations": [],
+    "state": "active",
+    "source": "https://md-handbook.com/markdown-editors/",
+    "added": "2026-12-07",
+    "updated": "",
+    "tags": [
+      "tool",
+      "notes",
+      "windows",
+      "macos",
+      "linux",
+      "ios",
+      "android",
+      "web",
+      "freemium",
+      "open-source"
+    ],
+    "id": "tools/affine",
+    "path": "references/tools/affine.md"
+  },
+  {
+    "type": "App",
     "slug": "amplenote",
     "title": "Amplenote",
     "aliases": [],
@@ -5840,6 +5873,35 @@
     ],
     "id": "tools/anyslate",
     "path": "references/tools/anyslate.md"
+  },
+  {
+    "type": "App",
+    "slug": "anytype",
+    "title": "Anytype",
+    "aliases": [],
+    "url": "https://anytype.io/",
+    "github_id": "anyproto",
+    "x_id": "AnytypeLabs",
+    "telegram": "https://t.me/anytype",
+    "organizations": [],
+    "people": [],
+    "integrations": [],
+    "state": "active",
+    "source": "https://md-handbook.com/markdown-editors/",
+    "added": "2026-12-07",
+    "updated": "",
+    "tags": [
+      "tool",
+      "notes",
+      "windows",
+      "macos",
+      "linux",
+      "ios",
+      "android",
+      "freemium"
+    ],
+    "id": "tools/anytype",
+    "path": "references/tools/anytype.md"
   },
   {
     "type": "App",
@@ -6120,6 +6182,31 @@
     "path": "references/tools/binderus.md"
   },
   {
+    "type": "App",
+    "slug": "blackbear",
+    "title": "blackbear",
+    "aliases": [],
+    "url": "https://blackbear.app/",
+    "organizations": [],
+    "people": [],
+    "integrations": [],
+    "state": "active",
+    "source": "https://md-handbook.com/markdown-editors/",
+    "added": "2026-12-07",
+    "updated": "",
+    "tags": [
+      "tool",
+      "notes",
+      "web",
+      "macos",
+      "linux",
+      "cli",
+      "freemium"
+    ],
+    "id": "tools/blackbear",
+    "path": "references/tools/blackbear.md"
+  },
+  {
     "type": "Technology",
     "slug": "blogatto",
     "title": "Blogatto",
@@ -6243,6 +6330,31 @@
     ],
     "id": "tools/bokuchi",
     "path": "references/tools/bokuchi.md"
+  },
+  {
+    "type": "App",
+    "slug": "breveto",
+    "title": "Breveto",
+    "aliases": [],
+    "url": "https://breveto.com/",
+    "x_id": "BrevetoWriting",
+    "organizations": [],
+    "people": [],
+    "integrations": [],
+    "state": "active",
+    "source": "https://md-handbook.com/markdown-editors/",
+    "added": "2026-12-07",
+    "updated": "",
+    "tags": [
+      "tool",
+      "editor",
+      "notes",
+      "macos",
+      "ios",
+      "paid"
+    ],
+    "id": "tools/breveto",
+    "path": "references/tools/breveto.md"
   },
   {
     "type": "App",
@@ -8308,6 +8420,31 @@
     ],
     "id": "tools/inkdrop",
     "path": "references/tools/inkdrop.md"
+  },
+  {
+    "type": "App",
+    "slug": "inkio",
+    "title": "Inkio",
+    "aliases": [
+      "MindBox"
+    ],
+    "url": "https://apps.apple.com/us/app/id6453291713",
+    "github_id": "mind-box",
+    "organizations": [],
+    "people": [],
+    "integrations": [],
+    "state": "active",
+    "source": "https://md-handbook.com/markdown-editors/",
+    "added": "2026-12-07",
+    "updated": "",
+    "tags": [
+      "tool",
+      "notes",
+      "macos",
+      "free"
+    ],
+    "id": "tools/inkio",
+    "path": "references/tools/inkio.md"
   },
   {
     "type": "App",
@@ -11360,6 +11497,33 @@
   },
   {
     "type": "App",
+    "slug": "noteplan",
+    "title": "NotePlan",
+    "aliases": [],
+    "url": "https://noteplan.co/",
+    "x_id": "NotePlanApp",
+    "reddit_id": "r/noteplanapp",
+    "discord": "https://discord.gg/D4268MT",
+    "organizations": [],
+    "people": [],
+    "integrations": [],
+    "state": "active",
+    "source": "https://md-handbook.com/markdown-editors/",
+    "added": "2026-12-07",
+    "updated": "",
+    "tags": [
+      "tool",
+      "notes",
+      "macos",
+      "ios",
+      "web",
+      "paid"
+    ],
+    "id": "tools/noteplan",
+    "path": "references/tools/noteplan.md"
+  },
+  {
+    "type": "App",
     "slug": "notes-bill-farmer",
     "title": "Notes (Bill Farmer)",
     "aliases": [],
@@ -11485,6 +11649,32 @@
     ],
     "id": "tools/notesnook",
     "path": "references/tools/notesnook.md"
+  },
+  {
+    "type": "App",
+    "slug": "notion",
+    "title": "Notion",
+    "aliases": [],
+    "url": "https://www.notion.com/",
+    "organizations": [],
+    "people": [],
+    "integrations": [],
+    "state": "active",
+    "source": "https://md-handbook.com/markdown-editors/",
+    "added": "2026-12-07",
+    "updated": "",
+    "tags": [
+      "tool",
+      "notes",
+      "windows",
+      "macos",
+      "ios",
+      "android",
+      "web",
+      "freemium"
+    ],
+    "id": "tools/notion",
+    "path": "references/tools/notion.md"
   },
   {
     "type": "App",
@@ -11674,6 +11864,32 @@
     ],
     "id": "tools/openmarkdown",
     "path": "references/tools/openmarkdown.md"
+  },
+  {
+    "type": "App",
+    "slug": "oryx",
+    "title": "Oryx",
+    "aliases": [],
+    "url": "https://github.com/wmahfoudh/oryx",
+    "github_id": "wmahfoudh/oryx",
+    "organizations": [],
+    "people": [],
+    "integrations": [],
+    "state": "active",
+    "source": "https://md-handbook.com/markdown-editors/",
+    "added": "2026-12-07",
+    "updated": "",
+    "tags": [
+      "tool",
+      "editor",
+      "windows",
+      "macos",
+      "linux",
+      "free",
+      "open-source"
+    ],
+    "id": "tools/oryx",
+    "path": "references/tools/oryx.md"
   },
   {
     "type": "App",
@@ -13655,6 +13871,30 @@
   },
   {
     "type": "App",
+    "slug": "ufocus",
+    "title": "uFocus",
+    "aliases": [],
+    "url": "https://desairem.com/wordpress/ufocus/",
+    "discord": "https://discord.gg/GBQyERUGum",
+    "organizations": [],
+    "people": [],
+    "integrations": [],
+    "state": "active",
+    "source": "https://md-handbook.com/markdown-editors/",
+    "added": "2026-12-07",
+    "updated": "",
+    "tags": [
+      "tool",
+      "editor",
+      "macos",
+      "ios",
+      "free"
+    ],
+    "id": "tools/ufocus",
+    "path": "references/tools/ufocus.md"
+  },
+  {
+    "type": "App",
     "slug": "ulysses",
     "title": "Ulysses",
     "aliases": [],
@@ -13805,6 +14045,32 @@
     ],
     "id": "tools/vs-code",
     "path": "references/tools/vs-code.md"
+  },
+  {
+    "type": "App",
+    "slug": "vscodium",
+    "title": "VSCodium",
+    "aliases": [],
+    "url": "https://vscodium.com/",
+    "github_id": "VSCodium/vscodium",
+    "organizations": [],
+    "people": [],
+    "integrations": [],
+    "state": "active",
+    "source": "https://md-handbook.com/markdown-editors/",
+    "added": "2026-12-07",
+    "updated": "",
+    "tags": [
+      "tool",
+      "editor",
+      "windows",
+      "macos",
+      "linux",
+      "free",
+      "open-source"
+    ],
+    "id": "tools/vscodium",
+    "path": "references/tools/vscodium.md"
   },
   {
     "type": "App",
@@ -13967,6 +14233,32 @@
     ],
     "id": "tools/writemonkey",
     "path": "references/tools/writemonkey.md"
+  },
+  {
+    "type": "App",
+    "slug": "writer-computer",
+    "title": "Writer Computer",
+    "aliases": [
+      "Writer"
+    ],
+    "url": "https://writer.computer/",
+    "github_id": "joelbqz/writer-computer",
+    "organizations": [],
+    "people": [],
+    "integrations": [],
+    "state": "active",
+    "source": "https://md-handbook.com/markdown-editors/",
+    "added": "2026-12-07",
+    "updated": "",
+    "tags": [
+      "tool",
+      "editor",
+      "macos",
+      "free",
+      "open-source"
+    ],
+    "id": "tools/writer-computer",
+    "path": "references/tools/writer-computer.md"
   },
   {
     "type": "App",
