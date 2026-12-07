@@ -593,6 +593,31 @@
   },
   {
     "type": "Organization",
+    "slug": "peter-producing",
+    "title": "Peter Producing",
+    "aliases": [
+      "Peter Producing AB",
+      "Producing",
+      "Klevgränd Produktion"
+    ],
+    "url": "https://producing.se/",
+    "email": "peter@producing.se",
+    "city": "Stockholm",
+    "country": "Sweden",
+    "state": "active",
+    "source": "tools/leif",
+    "added": "2026-12-07",
+    "updated": "2026-12-07",
+    "people": [],
+    "tags": [
+      "macos",
+      "ios"
+    ],
+    "id": "organizations/peter-producing",
+    "path": "references/organizations/peter-producing.md"
+  },
+  {
+    "type": "Organization",
     "slug": "red-sweater",
     "title": "Red Sweater",
     "aliases": [
@@ -8855,6 +8880,36 @@
   },
   {
     "type": "App",
+    "slug": "leif",
+    "title": "Leif",
+    "aliases": [
+      "Leif Markdown"
+    ],
+    "url": "https://leif.md/",
+    "email": "hello@leif.md",
+    "country": "Sweden",
+    "organizations": [
+      "peter-producing"
+    ],
+    "people": [],
+    "integrations": [],
+    "state": "active",
+    "source": "https://leif.md/",
+    "added": "2026-12-07",
+    "updated": "2026-12-07",
+    "tags": [
+      "tool",
+      "notes",
+      "editor",
+      "macos",
+      "ios",
+      "paid"
+    ],
+    "id": "tools/leif",
+    "path": "references/tools/leif.md"
+  },
+  {
+    "type": "App",
     "slug": "linkedin-md",
     "title": "linkedin_md",
     "aliases": [],
@@ -10439,6 +10494,30 @@
     ],
     "id": "tools/md-studio",
     "path": "references/tools/md-studio.md"
+  },
+  {
+    "type": "App",
+    "slug": "mdash",
+    "title": "MDash",
+    "aliases": [],
+    "url": "https://usemdash.com/",
+    "email": "support@usemdash.com",
+    "organizations": [],
+    "people": [],
+    "integrations": [],
+    "state": "active",
+    "source": "Bob",
+    "added": "2026-12-07",
+    "updated": "2026-12-07",
+    "tags": [
+      "tool",
+      "editor",
+      "converter",
+      "macos",
+      "paid"
+    ],
+    "id": "tools/mdash",
+    "path": "references/tools/mdash.md"
   },
   {
     "type": "Service",
