@@ -10359,6 +10359,30 @@
     "path": "references/tools/md-studio.md"
   },
   {
+    "type": "App",
+    "slug": "mdash",
+    "title": "MDash",
+    "aliases": [],
+    "url": "https://usemdash.com/",
+    "email": "support@usemdash.com",
+    "organizations": [],
+    "people": [],
+    "integrations": [],
+    "state": "active",
+    "source": "Bob",
+    "added": "2026-12-07",
+    "updated": "2026-12-07",
+    "tags": [
+      "tool",
+      "editor",
+      "converter",
+      "macos",
+      "paid"
+    ],
+    "id": "tools/mdash",
+    "path": "references/tools/mdash.md"
+  },
+  {
     "type": "Service",
     "slug": "mdconvert-diff",
     "title": "MDConvert Markdown Diff",
