@@ -683,7 +683,9 @@
     "source": "tools/leif",
     "added": "2026-12-07",
     "updated": "2026-12-07",
-    "people": [],
+    "people": [
+      "peter-syden"
+    ],
     "tags": [
       "macos",
       "ios"
@@ -3580,6 +3582,28 @@
     "id": "people/peter-n-lewis",
     "title": "Peter N. Lewis",
     "path": "references/people/peter-n-lewis.md"
+  },
+  {
+    "type": "Person",
+    "first_name": "Peter",
+    "last_name": "Sydén",
+    "aliases": [],
+    "slug": "peter-syden",
+    "url": "https://producing.se/team/",
+    "email": "peter@producing.se",
+    "city": "Stockholm",
+    "country": "Sweden",
+    "state": "active",
+    "source": "tools/leif",
+    "added": "2026-12-07",
+    "updated": "2026-12-07",
+    "organizations": [
+      "peter-producing"
+    ],
+    "tags": [],
+    "id": "people/peter-syden",
+    "title": "Peter Sydén",
+    "path": "references/people/peter-syden.md"
   },
   {
     "type": "Person",
@@ -9055,7 +9079,9 @@
     "organizations": [
       "peter-producing"
     ],
-    "people": [],
+    "people": [
+      "peter-syden"
+    ],
     "integrations": [],
     "state": "active",
     "source": "https://leif.md/",

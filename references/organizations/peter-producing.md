@@ -15,7 +15,7 @@ source: tools/leif
 added: 2026-12-07
 updated: 2026-12-07
 people:
-  - 
+  - peter-syden
 tags:
   - macos
   - ios
@@ -44,7 +44,7 @@ Small production house in Stockholm that makes music and film, and the notes app
 
 ## People
 
-- 
+- [Peter Sydén](../people/peter-syden.md) - team member
 
 ## Notes
 

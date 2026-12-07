@@ -10,7 +10,7 @@ country: Sweden
 organizations:
   - peter-producing
 people:
-  - 
+  - peter-syden
 integrations:
   - 
 state: active
@@ -43,6 +43,10 @@ Free while in public beta on TestFlight, for macOS, iOS, and iPadOS 26.2 or late
 ## References
 
 1. <https://leif.md/>
+
+## People
+
+- [Peter Sydén](../people/peter-syden.md) - creator
 
 ## Organizations
 
