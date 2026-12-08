@@ -17,6 +17,7 @@ Spec bodies, companies, and projects that shape Markdown. 57 entries. Schema: [R
 | [appmakes](organizations/appmakes.md) | Organization | active |  | <https://appmakes.io/> |
 | [ArkHost](organizations/arkhost.md) | Organization | active |  | <https://arkhost.com/> |
 | [Bare Bones Software](organizations/bare-bones-software.md) | Organization | active | `#macos` | <https://www.barebones.com/> |
+| [Bearcove](organizations/bearcove.md) | Organization | active | `#open-source` | <https://bearcove.eu/> |
 | [Bright Light](organizations/bright-light.md) | Organization | active |  | <https://brightlight.rocks/> |
 | [Caret.io](organizations/caret-io.md) | Organization | active |  | <https://caret.io/> |
 | [CommonMark](organizations/commonmark.md) | Organization | active | `#spec` `#open-source` | <https://commonmark.org/> |

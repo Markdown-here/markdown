@@ -134,6 +134,30 @@
   },
   {
     "type": "Organization",
+    "slug": "bearcove",
+    "title": "Bearcove",
+    "aliases": [
+      "bearcove SARL"
+    ],
+    "url": "https://bearcove.eu/",
+    "email": "hi@bearcove.eu",
+    "github_id": "bearcove",
+    "bsky_id": "bearcove.eu",
+    "state": "active",
+    "source": "tools/dodeca",
+    "added": "2026-12-08",
+    "updated": "",
+    "people": [
+      "amos-wenger"
+    ],
+    "tags": [
+      "open-source"
+    ],
+    "id": "organizations/bearcove",
+    "path": "references/organizations/bearcove.md"
+  },
+  {
+    "type": "Organization",
     "slug": "bright-light",
     "title": "Bright Light",
     "aliases": [
@@ -1390,6 +1414,37 @@
     "id": "people/ammar-ahmed",
     "title": "Ammar Ahmed",
     "path": "references/people/ammar-ahmed.md"
+  },
+  {
+    "type": "Person",
+    "first_name": "Amos",
+    "last_name": "Wenger",
+    "aliases": [
+      "fasterthanlime"
+    ],
+    "slug": "amos-wenger",
+    "url": "https://fasterthanli.me/",
+    "image": "https://cdn.fasterthanli.me/content/about/amos-poetic-nolight~4d44c24f04a6ac58.w800.webp",
+    "github_id": "fasterthanlime",
+    "linkedin_id": "fasterthanlime",
+    "youtube_id": "fasterthanlime",
+    "instagram_id": "fasterthanlime",
+    "discord": "https://discord.com/invite/nKauFFnGUm",
+    "mastodon": "https://hachyderm.io/@fasterthanlime",
+    "tiktok": "https://www.tiktok.com/@fasterthanlime",
+    "city": "Lyon",
+    "country": "France",
+    "state": "active",
+    "source": "tools/dodeca",
+    "added": "2026-12-08",
+    "updated": "",
+    "organizations": [
+      "bearcove"
+    ],
+    "tags": [],
+    "id": "people/amos-wenger",
+    "title": "Amos Wenger",
+    "path": "references/people/amos-wenger.md"
   },
   {
     "type": "Person",
@@ -7646,19 +7701,29 @@
   {
     "type": "App",
     "slug": "dodeca",
-    "title": "Dodeca",
+    "title": "dodeca",
     "aliases": [],
     "url": "https://dodeca.bearcove.eu/",
-    "organizations": [],
-    "people": [],
+    "github_id": "bearcove/dodeca",
+    "organizations": [
+      "bearcove"
+    ],
+    "people": [
+      "amos-wenger"
+    ],
     "integrations": [],
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-11/",
     "added": "2026-11-29",
-    "updated": "",
+    "updated": "2026-12-08",
     "tags": [
       "tool",
-      "static-site"
+      "static-site",
+      "cli",
+      "macos",
+      "linux",
+      "free",
+      "open-source"
     ],
     "id": "tools/dodeca",
     "path": "references/tools/dodeca.md"
