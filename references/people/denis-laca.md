@@ -6,14 +6,14 @@ aliases:
   - 
 slug: denis-laca
 url: 
-image: 
+image: /media/people/denis-laca.jpg
 linkedin_id: denis-laca-442a4815b
 city: Prague
 country: Czechia
 state: active
 source: tools/acreom
 added: 2026-12-04
-updated: 2026-12-06
+updated: 2026-12-08
 organizations:
   - 
 tags:
@@ -35,6 +35,7 @@ On his education, from his LinkedIn profile:
 1. [Acreom receives €620k to expand to the US](https://en.ain.ua/2022/12/12/acreom-receives-620k/) - Article, AIN, 2022
 2. [Modeinspect on startup.eu](https://www.startup.eu/startup/modeinspect)
 3. [LinkedIn](https://www.linkedin.com/in/denis-laca-442a4815b)
+4. [Crunchbase](https://www.crunchbase.com/person/denis-laca)
 
 ## Products
 
