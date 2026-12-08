@@ -4046,6 +4046,33 @@
   },
   {
     "type": "Person",
+    "first_name": "Stéphane",
+    "last_name": "Goetz",
+    "aliases": [
+      "onigoetz"
+    ],
+    "slug": "stephane-goetz",
+    "url": "https://onigoetz.ch/",
+    "email": "stephane.goetz@onigoetz.ch",
+    "image": "https://avatars.githubusercontent.com/u/309594?v=4",
+    "github_id": "onigoetz",
+    "linkedin_id": "stephanegoetz",
+    "bsky_id": "onigoetz.bsky.social",
+    "x_id": "onigoetz",
+    "city": "Lausanne",
+    "country": "Switzerland",
+    "state": "active",
+    "source": "Bob",
+    "added": "2026-12-08",
+    "updated": "",
+    "organizations": [],
+    "tags": [],
+    "id": "people/stephane-goetz",
+    "title": "Stéphane Goetz",
+    "path": "references/people/stephane-goetz.md"
+  },
+  {
+    "type": "Person",
     "first_name": "Stone",
     "last_name": "",
     "aliases": [],
@@ -7204,12 +7231,14 @@
     "aliases": [],
     "url": "https://daux.io/",
     "organizations": [],
-    "people": [],
+    "people": [
+      "stephane-goetz"
+    ],
     "integrations": [],
     "state": "active",
     "source": "resources/markdown-101-ramsl",
     "added": "2026-11-29",
-    "updated": "",
+    "updated": "2026-12-08",
     "tags": [
       "tool",
       "static-site",
