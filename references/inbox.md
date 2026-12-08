@@ -25,7 +25,6 @@ Things mentioned in my notes that aren't entries yet. Triage each into a proper 
 ## Publishing and docs
 
 - Websites from a Dropbox folder: blot.im. Its home page doesn't mention Markdown, so check before adding
-- Slides: [MarkSlides](https://www.markslides.ai/), listed on the Deckless site
 - llms.txt helpers from llmstxt.org: [docusaurus-plugin-llms](https://github.com/rachfop/docusaurus-plugin-llms), [vitepress-plugin-llms](https://github.com/okineadev/vitepress-plugin-llms), and the directory [llmstxthub.com](https://llmstxthub.com/)
 
 ## Deprecated

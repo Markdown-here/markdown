@@ -46,4 +46,4 @@ Try the editor on the home page without an account. Sign-up is free, by email or
 
 ## Notes
 
-- Its site lists [Marp](marp.md), MarkSlides, [Deckset](deckset.md), [Slidev](slidev.md), iA Presenter, and [Hyperdeck](hyperdeck.md) among the alternatives.
+- Its site lists [Marp](marp.md), [MarkSlides](markslides.md), [Deckset](deckset.md), [Slidev](slidev.md), iA Presenter, and [Hyperdeck](hyperdeck.md) among the alternatives.

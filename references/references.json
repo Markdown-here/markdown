@@ -418,6 +418,33 @@
   },
   {
     "type": "Organization",
+    "slug": "hottest-lab",
+    "title": "Hottest Lab",
+    "aliases": [
+      "HottestLab"
+    ],
+    "url": "https://www.hottestlab.com/",
+    "email": "support@hottestlab.com",
+    "github_id": "hottestlab",
+    "x_id": "hottest_lab",
+    "instagram_id": "hottest_lab",
+    "youtube_id": "hottestlab",
+    "facebook_id": "Hottest-Lab-105130104908960",
+    "city": "Seoul",
+    "country": "South Korea",
+    "people": [
+      "inje-lee"
+    ],
+    "state": "active",
+    "source": "tools/markslides",
+    "added": "2026-12-08",
+    "updated": "",
+    "tags": [],
+    "id": "organizations/hottest-lab",
+    "path": "references/organizations/hottest-lab.md"
+  },
+  {
+    "type": "Organization",
     "slug": "hyperact",
     "title": "Hyperact",
     "aliases": [],
@@ -2397,6 +2424,34 @@
   },
   {
     "type": "Person",
+    "first_name": "Inje",
+    "last_name": "Lee",
+    "aliases": [
+      "soaple"
+    ],
+    "slug": "inje-lee",
+    "url": "https://www.soaple.io/",
+    "image": "https://avatars.githubusercontent.com/u/34570624?v=4",
+    "email": "inje@soaple.io",
+    "linkedin_id": "injelee",
+    "github_id": "soaple",
+    "x_id": "inje_lee",
+    "city": "Seoul",
+    "country": "South Korea",
+    "state": "active",
+    "source": "tools/markslides",
+    "added": "2026-12-08",
+    "updated": "",
+    "organizations": [
+      "hottest-lab"
+    ],
+    "tags": [],
+    "id": "people/inje-lee",
+    "title": "Inje Lee",
+    "path": "references/people/inje-lee.md"
+  },
+  {
+    "type": "Person",
     "first_name": "Jaap",
     "last_name": "Karssenberg",
     "aliases": [
@@ -2827,6 +2882,29 @@
     "id": "people/kyle-mathews",
     "title": "Kyle Mathews",
     "path": "references/people/kyle-mathews.md"
+  },
+  {
+    "type": "Person",
+    "first_name": "Laeyoung",
+    "last_name": "Chang",
+    "aliases": [],
+    "slug": "laeyoung-chang",
+    "url": "https://laeyoung.com/",
+    "image": "https://avatars.githubusercontent.com/u/1391299?v=4",
+    "email": "gadise@gmail.com",
+    "linkedin_id": "laeyoung",
+    "github_id": "Laeyoung",
+    "city": "Seoul",
+    "country": "South Korea",
+    "state": "active",
+    "source": "tools/markslides",
+    "added": "2026-12-08",
+    "updated": "",
+    "organizations": [],
+    "tags": [],
+    "id": "people/laeyoung-chang",
+    "title": "Laeyoung Chang",
+    "path": "references/people/laeyoung-chang.md"
   },
   {
     "type": "Person",
@@ -10607,6 +10685,40 @@
     ],
     "id": "tools/markset",
     "path": "references/tools/markset.md"
+  },
+  {
+    "type": "Service",
+    "slug": "markslides",
+    "title": "MarkSlides",
+    "aliases": [
+      "Mark Slides"
+    ],
+    "url": "https://www.markslides.ai/",
+    "github_id": "markslides",
+    "x_id": "MarkSlides",
+    "reddit_id": "r/markslides",
+    "discord": "https://discord.gg/XucrF7vhrk",
+    "organizations": [
+      "hottest-lab"
+    ],
+    "people": [
+      "inje-lee",
+      "laeyoung-chang"
+    ],
+    "integrations": [],
+    "state": "active",
+    "source": "tools/deckless",
+    "added": "2026-12-08",
+    "updated": "",
+    "tags": [
+      "tool",
+      "slides",
+      "web",
+      "freemium",
+      "eol"
+    ],
+    "id": "tools/markslides",
+    "path": "references/tools/markslides.md"
   },
   {
     "type": "App",
