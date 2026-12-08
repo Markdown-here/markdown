@@ -6,6 +6,7 @@ aliases:
   - 
 url: https://play.google.com/store/apps/details?id=com.wbrawner.simplemarkdown
 github_id: wbrawner/SimpleMarkdown
+playstore_rating: 3.7
 organizations:
   - 
 people:
@@ -15,7 +16,7 @@ integrations:
 state: active
 source: https://play.google.com/store/apps/details?id=com.wbrawner.simplemarkdown
 added: 2026-12-08
-updated:
+updated: 2026-12-08
 tags:
   - tool
   - editor
