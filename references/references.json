@@ -1416,11 +1416,18 @@
     "last_name": "Chavanu",
     "aliases": [],
     "slug": "bakari-chavanu",
-    "url": "",
+    "url": "https://kinetic-notes.com/",
+    "image": "/media/people/bakari-chavanu.jpg",
+    "linkedin_id": "bakarichavanu",
+    "youtube_id": "bakarichavanu7019",
+    "email": "hello@kinetic-notes.com",
+    "city": "Elk Grove",
+    "province": "California",
+    "country": "USA",
     "state": "active",
     "source": "c:\notes",
     "added": "2026-11-22",
-    "updated": "2026-11-24",
+    "updated": "2026-12-08",
     "organizations": [],
     "tags": [],
     "id": "people/bakari-chavanu",
@@ -8928,6 +8935,31 @@
     ],
     "id": "tools/khi",
     "path": "references/tools/khi.md"
+  },
+  {
+    "type": "Service",
+    "slug": "kinetic-notes",
+    "title": "Kinetic Notes",
+    "aliases": [],
+    "url": "https://kinetic-notes.com/",
+    "email": "hello@kinetic-notes.com",
+    "organizations": [],
+    "people": [
+      "bakari-chavanu"
+    ],
+    "integrations": [],
+    "state": "active",
+    "source": "Bob",
+    "added": "2026-12-08",
+    "updated": "",
+    "tags": [
+      "tool",
+      "notes",
+      "web",
+      "free"
+    ],
+    "id": "tools/kinetic-notes",
+    "path": "references/tools/kinetic-notes.md"
   },
   {
     "type": "App",

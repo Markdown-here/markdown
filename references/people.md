@@ -23,7 +23,7 @@ People who created, shaped, or teach Markdown. 151 entries. Schema: [README.md](
 | [Antonio Scandurra](people/antonio-scandurra.md) | Person | active |  | <https://zed.dev/team> |
 | [Antonio Stoilkov](people/antonio-stoilkov.md) | Person | active |  | <https://astoilkov.com/> |
 | [Arumugam Jeganathan](people/arumugam-jeganathan.md) | Person | active |  | <https://arumugam.net/> |
-| [Bakari Chavanu](people/bakari-chavanu.md) | Person | active |  |  |
+| [Bakari Chavanu](people/bakari-chavanu.md) | Person | active |  | <https://kinetic-notes.com/> |
 | [Ben Balter](people/ben-balter.md) | Person | active |  | <https://ben.balter.com/> |
 | [Bill Farmer](people/bill-farmer.md) | Person | active |  | <https://billthefarmer.github.io/> |
 | [Bill Harding](people/bill-harding.md) | Person | active |  |  |
