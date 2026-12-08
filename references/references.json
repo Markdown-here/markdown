@@ -226,6 +226,27 @@
   },
   {
     "type": "Organization",
+    "slug": "cosmovex",
+    "title": "CosmoVex",
+    "aliases": [
+      "Cosmovex"
+    ],
+    "url": "https://cosmovexapps.com/",
+    "email": "contact@cosmovex.com",
+    "country": "India",
+    "people": [
+      "sahana-a-s"
+    ],
+    "state": "active",
+    "source": "tools/mdvedit",
+    "added": "2026-12-08",
+    "updated": "",
+    "tags": [],
+    "id": "organizations/cosmovex",
+    "path": "references/organizations/cosmovex.md"
+  },
+  {
+    "type": "Organization",
     "slug": "datopian",
     "title": "Datopian",
     "aliases": [
@@ -3958,6 +3979,29 @@
     "id": "people/rufus-pollock",
     "title": "Rufus Pollock",
     "path": "references/people/rufus-pollock.md"
+  },
+  {
+    "type": "Person",
+    "first_name": "Sahana",
+    "last_name": "A S",
+    "aliases": [],
+    "slug": "sahana-a-s",
+    "url": "https://cosmovexapps.com/",
+    "email": "trionapps@gmail.com",
+    "city": "Udupi",
+    "province": "Karnataka",
+    "country": "India",
+    "state": "active",
+    "source": "tools/mdvedit",
+    "added": "2026-12-08",
+    "updated": "",
+    "organizations": [
+      "cosmovex"
+    ],
+    "tags": [],
+    "id": "people/sahana-a-s",
+    "title": "Sahana A S",
+    "path": "references/people/sahana-a-s.md"
   },
   {
     "type": "Person",
@@ -11240,6 +11284,37 @@
     ],
     "id": "tools/mdterm",
     "path": "references/tools/mdterm.md"
+  },
+  {
+    "type": "App",
+    "slug": "mdvedit",
+    "title": "Markdown Editor & MD Viewer",
+    "aliases": [
+      "MDVEdit",
+      "Markdown Reader & Editor - MD"
+    ],
+    "url": "https://cosmovexapps.com/apps/mdvedit",
+    "organizations": [
+      "cosmovex"
+    ],
+    "people": [
+      "sahana-a-s"
+    ],
+    "integrations": [],
+    "state": "active",
+    "source": "Bob",
+    "added": "2026-12-08",
+    "updated": "",
+    "tags": [
+      "tool",
+      "editor",
+      "android",
+      "ios",
+      "ai",
+      "freemium"
+    ],
+    "id": "tools/mdvedit",
+    "path": "references/tools/mdvedit.md"
   },
   {
     "type": "Technology",
