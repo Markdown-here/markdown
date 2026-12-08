@@ -30,6 +30,7 @@ mastodon:
 threads: 
 twitch: 
 medium: 
+lastfm: 
 orcid: 
 patreon: 
 pixelfed: 

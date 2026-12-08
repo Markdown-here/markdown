@@ -61,7 +61,7 @@ Editors, converters, libraries, and services. 370 entries. Schema: [README.md](R
 | [Curio](tools/curio.md) | App | active | `#notes` `#macos` `#freemium` | <https://www.zengobi.com/curio/> |
 | [Cyberwriter](tools/cyberwriter.md) | App | active | `#notes` `#macos` `#ios` | <https://cyberwriter.app/> |
 | [Dackel](tools/dackel.md) | App | active | `#editor` `#notes` `#macos` `#free` | <https://dackelapp.com/> |
-| [DaraCMS](tools/daracms.md) | Service | active | `#static-site` `#web` | <https://daracms.com/> |
+| [DaraCMS](tools/daracms.md) | Service | active | `#static-site` `#web` `#paid` | <https://daracms.com/> |
 | [Daux.io](tools/daux-io.md) | App | active | `#static-site` `#cli` `#open-source` | <https://daux.io/> |
 | [Deckless](tools/deckless.md) | Service | active | `#slides` `#web` | <https://deckless.app/> |
 | [Deckset](tools/deckset.md) | App | active | `#slides` `#macos` `#ios` `#paid` | <https://www.deckset.com/> |

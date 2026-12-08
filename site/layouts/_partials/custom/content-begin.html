@@ -38,6 +38,7 @@
   {{- with .Params.mastodon }}{{ $urls = $urls | append . }}{{ end -}}
   {{- with .Params.threads }}{{ $urls = $urls | append . }}{{ end -}}
   {{- with .Params.twitch }}{{ $urls = $urls | append . }}{{ end -}}
+  {{- with .Params.lastfm }}{{ $urls = $urls | append . }}{{ end -}}
   {{- with .Params.medium }}{{ $urls = $urls | append . }}{{ end -}}
   {{- with .Params.orcid }}{{ $urls = $urls | append . }}{{ end -}}
   {{- with .Params.patreon }}{{ $urls = $urls | append . }}{{ end -}}

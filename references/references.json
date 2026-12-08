@@ -668,6 +668,26 @@
   },
   {
     "type": "Organization",
+    "slug": "nurtured-bits",
+    "title": "Nurtured Bits",
+    "aliases": [],
+    "url": "https://nurturedbits.com/",
+    "email": "support@nurturedbits.com",
+    "github_id": "",
+    "x_id": "",
+    "state": "active",
+    "source": "tools/daracms",
+    "added": "2026-12-08",
+    "updated": "",
+    "people": [
+      "tobias-berg"
+    ],
+    "tags": [],
+    "id": "organizations/nurtured-bits",
+    "path": "references/organizations/nurtured-bits.md"
+  },
+  {
+    "type": "Organization",
     "slug": "peter-producing",
     "title": "Peter Producing",
     "aliases": [
@@ -4187,6 +4207,33 @@
   },
   {
     "type": "Person",
+    "first_name": "Tobias",
+    "last_name": "Berg",
+    "aliases": [],
+    "slug": "tobias-berg",
+    "url": "https://tobiasberg.net/",
+    "image": "/media/people/tobias-berg.jpg",
+    "linkedin_id": "tobiasbt",
+    "x_id": "TobiasBerg",
+    "github_id": "TobiasBerg",
+    "mastodon": "https://expressional.social/@tobiasberg",
+    "lastfm": "https://www.last.fm/user/TobiasBerg",
+    "city": "Odense",
+    "country": "Denmark",
+    "state": "active",
+    "source": "tools/daracms",
+    "added": "2026-12-08",
+    "updated": "",
+    "organizations": [
+      "nurtured-bits"
+    ],
+    "tags": [],
+    "id": "people/tobias-berg",
+    "title": "Tobias Berg",
+    "path": "references/people/tobias-berg.md"
+  },
+  {
+    "type": "Person",
     "first_name": "Tom",
     "last_name": "Christie",
     "aliases": [],
@@ -7126,19 +7173,26 @@
     "type": "Service",
     "slug": "daracms",
     "title": "DaraCMS",
-    "aliases": [],
+    "aliases": [
+      "Dara CMS"
+    ],
     "url": "https://daracms.com/",
-    "organizations": [],
-    "people": [],
+    "organizations": [
+      "nurtured-bits"
+    ],
+    "people": [
+      "tobias-berg"
+    ],
     "integrations": [],
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-70/",
     "added": "2026-11-29",
-    "updated": "",
+    "updated": "2026-12-08",
     "tags": [
       "tool",
       "static-site",
-      "web"
+      "web",
+      "paid"
     ],
     "id": "tools/daracms",
     "path": "references/tools/daracms.md"
