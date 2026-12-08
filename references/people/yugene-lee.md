@@ -6,13 +6,14 @@ aliases:
   -
 slug: yugene-lee
 url: https://yugenelee.com/
+image: /media/people/yugene-lee.jpg
 linkedin_id: yugenelee
 email: hi@yugenelee.com
 country: Singapore
 state: active
 source: organizations/zantific
 added: 2026-12-06
-updated: 2026-12-06
+updated: 2026-12-08
 organizations:
   - zantific
 tags:
