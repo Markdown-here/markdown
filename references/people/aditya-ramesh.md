@@ -11,6 +11,7 @@ image: https://avatars.githubusercontent.com/adeeteya?v=4
 github_id: adeeteya
 linkedin_id: adeeteya
 instagram_id: adeeteya
+x_id: Adeeteya
 bsky_id: adeeteya.bsky.social
 reddit_id: user/adeeteya
 email: lightningbolt340@gmail.com
@@ -45,6 +46,8 @@ Software engineer who builds apps with Flutter, including [Flutter Markdown Edit
 5. <https://www.instagram.com/adeeteya>
 6. <https://bsky.app/profile/adeeteya.bsky.social>
 7. <https://www.reddit.com/user/adeeteya>
+8. <https://x.com/Adeeteya>
+9. <mailto:adeeteya@gmail.com>
 
 ## Products
 
