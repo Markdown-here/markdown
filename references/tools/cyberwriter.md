@@ -5,6 +5,9 @@ title: Cyberwriter
 aliases:
   - 
 url: https://cyberwriter.app/
+email: jt@uncsoft.org
+country: United States
+province: New York
 organizations:
   - 
 people:
@@ -14,7 +17,7 @@ integrations:
 state: active
 source: https://md-handbook.com/blog/markdown-link-no-26/
 added: 2026-11-29
-updated: 
+updated: 2026-12-08
 tags:
   - tool
   - notes
@@ -35,6 +38,14 @@ Native Markdown app for Mac, iPad, and iPhone with wikilinks, backlinks, and a g
 ## References
 
 1. <https://cyberwriter.app/>
+
+## People
+
+- John Taverna - maker, doing business as UncSoft
+
+## Organizations
+
+- UncSoft - maker
 
 ## Notes
 
