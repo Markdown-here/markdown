@@ -71,7 +71,7 @@ Editors, converters, libraries, and services. 371 entries. Schema: [README.md](R
 | [Dillinger](tools/dillinger.md) | App | active | `#editor` `#web` `#free` | <https://dillinger.io/> |
 | [Dinkus](tools/dinkus.md) | App | active | `#editor` `#macos` | <https://dinkus.textualize.io/> |
 | [Divan](tools/divan.md) | App | active | `#editor` `#macos` `#free` `#open-source` | <https://divan.lumaform.xyz/> |
-| [docmd](tools/docmd.md) | App | active | `#static-site` `#cli` `#open-source` | <https://github.com/docmd-io/docmd> |
+| [docmd](tools/docmd.md) | App | active | `#static-site` `#cli` `#ai` `#free` `#open-source` | <https://docmd.io/> |
 | [Docusaurus](tools/docusaurus.md) | App | active | `#static-site` `#cli` `#open-source` | <https://docusaurus.io/> |
 | [Dodeca](tools/dodeca.md) | App | active | `#static-site` | <https://dodeca.bearcove.eu/> |
 | [Downright](tools/downright.md) | App | active | `#editor` `#macos` `#free` `#open-source` | <https://downright.cc/> |
