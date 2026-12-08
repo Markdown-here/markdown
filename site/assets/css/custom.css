@@ -353,3 +353,17 @@ a[class~="hx:bg-primary-600"]:is(:hover, :focus-visible) { background-color: var
 .content .you-get > :last-child { margin-bottom: 0; }
 /* Tables inside a You get pane: brighter lines on its lighter background */
 .content .you-get table, .content .you-get th, .content .you-get td { border-color: #4d7f8c !important; }
+
+/* Featured entries (`featured: yes`): a small green star after the name, on
+   cards (card.html) and in the left-hand list (custom/head-end.html) */
+:root { --mdh-star: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 17.27 18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z'/%3E%3C/svg%3E"); }
+.mdh-featured {
+  display: inline-block;
+  width: 0.8em;
+  height: 0.8em;
+  margin-left: 0.35em;
+  vertical-align: -0.05em;
+  background: var(--mdh-green);
+  -webkit-mask: var(--mdh-star) center / contain no-repeat;
+  mask: var(--mdh-star) center / contain no-repeat;
+}

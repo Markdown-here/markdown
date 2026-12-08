@@ -12,6 +12,7 @@ people:
 integrations: 
   - 
 state: draft
+featured: no
 source: 
 added: 
 updated: 

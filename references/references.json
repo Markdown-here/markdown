@@ -11,6 +11,7 @@
     "added": "2026-12-04",
     "updated": "",
     "tags": [],
+    "featured": false,
     "id": "organizations/agile-tortoise",
     "path": "references/organizations/agile-tortoise.md"
   },
@@ -35,6 +36,7 @@
       "jordan-phillips"
     ],
     "tags": [],
+    "featured": false,
     "id": "organizations/alloy",
     "path": "references/organizations/alloy.md"
   },
@@ -55,6 +57,7 @@
     "tags": [
       "ai"
     ],
+    "featured": false,
     "id": "organizations/answer-ai",
     "path": "references/organizations/answer-ai.md"
   },
@@ -70,6 +73,7 @@
     "updated": "2026-12-05",
     "people": [],
     "tags": [],
+    "featured": false,
     "id": "organizations/apple",
     "path": "references/organizations/apple.md"
   },
@@ -87,6 +91,7 @@
       "abner-lee"
     ],
     "tags": [],
+    "featured": false,
     "id": "organizations/appmakes",
     "path": "references/organizations/appmakes.md"
   },
@@ -104,6 +109,7 @@
       "yuri-karamian"
     ],
     "tags": [],
+    "featured": false,
     "id": "organizations/arkhost",
     "path": "references/organizations/arkhost.md"
   },
@@ -129,6 +135,7 @@
     "tags": [
       "macos"
     ],
+    "featured": false,
     "id": "organizations/bare-bones-software",
     "path": "references/organizations/bare-bones-software.md"
   },
@@ -153,6 +160,7 @@
     "tags": [
       "open-source"
     ],
+    "featured": false,
     "id": "organizations/bearcove",
     "path": "references/organizations/bearcove.md"
   },
@@ -177,6 +185,7 @@
       "markus-hofer"
     ],
     "tags": [],
+    "featured": false,
     "id": "organizations/bright-light",
     "path": "references/organizations/bright-light.md"
   },
@@ -201,6 +210,7 @@
       "kat-bram"
     ],
     "tags": [],
+    "featured": false,
     "id": "organizations/caret-io",
     "path": "references/organizations/caret-io.md"
   },
@@ -221,6 +231,7 @@
       "spec",
       "open-source"
     ],
+    "featured": false,
     "id": "organizations/commonmark",
     "path": "references/organizations/commonmark.md"
   },
@@ -242,6 +253,7 @@
     "added": "2026-12-08",
     "updated": "",
     "tags": [],
+    "featured": false,
     "id": "organizations/cosmovex",
     "path": "references/organizations/cosmovex.md"
   },
@@ -268,6 +280,7 @@
     "tags": [
       "open-source"
     ],
+    "featured": false,
     "id": "organizations/datopian",
     "path": "references/organizations/datopian.md"
   },
@@ -289,6 +302,7 @@
     "added": "2026-12-07",
     "updated": "",
     "tags": [],
+    "featured": false,
     "id": "organizations/desairem",
     "path": "references/organizations/desairem.md"
   },
@@ -309,6 +323,7 @@
     "added": "2026-12-04",
     "updated": "2026-12-08",
     "tags": [],
+    "featured": false,
     "id": "organizations/devontechnologies",
     "path": "references/organizations/devontechnologies.md"
   },
@@ -324,6 +339,7 @@
     "updated": "",
     "people": [],
     "tags": [],
+    "featured": false,
     "id": "organizations/easy4u",
     "path": "references/organizations/easy4u.md"
   },
@@ -341,6 +357,7 @@
     "updated": "",
     "people": [],
     "tags": [],
+    "featured": false,
     "id": "organizations/egroup-labs",
     "path": "references/organizations/egroup-labs.md"
   },
@@ -363,6 +380,7 @@
     "updated": "2026-12-05",
     "people": [],
     "tags": [],
+    "featured": false,
     "id": "organizations/floof-logic",
     "path": "references/organizations/floof-logic.md"
   },
@@ -380,6 +398,7 @@
     "added": "2026-12-04",
     "updated": "",
     "tags": [],
+    "featured": false,
     "id": "organizations/freron-software",
     "path": "references/organizations/freron-software.md"
   },
@@ -398,6 +417,7 @@
     ],
     "people": [],
     "tags": [],
+    "featured": false,
     "id": "organizations/github",
     "path": "references/organizations/github.md"
   },
@@ -414,6 +434,7 @@
     "updated": "",
     "people": [],
     "tags": [],
+    "featured": false,
     "id": "organizations/gitlab",
     "path": "references/organizations/gitlab.md"
   },
@@ -435,6 +456,7 @@
       "nagarjuna-g"
     ],
     "tags": [],
+    "featured": false,
     "id": "organizations/gnowledge-lab",
     "path": "references/organizations/gnowledge-lab.md"
   },
@@ -463,6 +485,7 @@
       "nagarjuna-g"
     ],
     "tags": [],
+    "featured": false,
     "id": "organizations/hbcse",
     "path": "references/organizations/hbcse.md"
   },
@@ -490,6 +513,7 @@
     "added": "2026-12-08",
     "updated": "",
     "tags": [],
+    "featured": false,
     "id": "organizations/hottest-lab",
     "path": "references/organizations/hottest-lab.md"
   },
@@ -508,6 +532,7 @@
     "updated": "2026-12-05",
     "people": [],
     "tags": [],
+    "featured": false,
     "id": "organizations/hyperact",
     "path": "references/organizations/hyperact.md"
   },
@@ -525,6 +550,7 @@
     "updated": "",
     "people": [],
     "tags": [],
+    "featured": false,
     "id": "organizations/ideapunch",
     "path": "references/organizations/ideapunch.md"
   },
@@ -547,6 +573,7 @@
     "updated": "2026-12-04",
     "people": [],
     "tags": [],
+    "featured": false,
     "id": "organizations/information-architects",
     "path": "references/organizations/information-architects.md"
   },
@@ -571,6 +598,7 @@
     "tags": [
       "linux"
     ],
+    "featured": false,
     "id": "organizations/its-foss",
     "path": "references/organizations/its-foss.md"
   },
@@ -589,6 +617,7 @@
       "open-source",
       "linux"
     ],
+    "featured": false,
     "id": "organizations/kde",
     "path": "references/organizations/kde.md"
   },
@@ -612,6 +641,7 @@
     "tags": [
       "macos"
     ],
+    "featured": false,
     "id": "organizations/ma-kom-agentur",
     "path": "references/organizations/ma-kom-agentur.md"
   },
@@ -635,6 +665,7 @@
     "updated": "",
     "people": [],
     "tags": [],
+    "featured": false,
     "id": "organizations/meta-platforms",
     "path": "references/organizations/meta-platforms.md"
   },
@@ -659,6 +690,7 @@
       "jorge-pedroso"
     ],
     "tags": [],
+    "featured": false,
     "id": "organizations/metaclassy",
     "path": "references/organizations/metaclassy.md"
   },
@@ -674,6 +706,7 @@
     "updated": "2026-11-30",
     "people": [],
     "tags": [],
+    "featured": false,
     "id": "organizations/microsoft",
     "path": "references/organizations/microsoft.md"
   },
@@ -692,6 +725,7 @@
     "updated": "",
     "people": [],
     "tags": [],
+    "featured": false,
     "id": "organizations/morrowfield-labs",
     "path": "references/organizations/morrowfield-labs.md"
   },
@@ -707,6 +741,7 @@
     "updated": "",
     "people": [],
     "tags": [],
+    "featured": false,
     "id": "organizations/netlify",
     "path": "references/organizations/netlify.md"
   },
@@ -726,6 +761,7 @@
     "updated": "2026-11-30",
     "people": [],
     "tags": [],
+    "featured": false,
     "id": "organizations/nextcloud",
     "path": "references/organizations/nextcloud.md"
   },
@@ -744,6 +780,7 @@
     "updated": "",
     "people": [],
     "tags": [],
+    "featured": false,
     "id": "organizations/noteplan",
     "path": "references/organizations/noteplan.md"
   },
@@ -763,6 +800,7 @@
     "updated": "",
     "people": [],
     "tags": [],
+    "featured": false,
     "id": "organizations/notion",
     "path": "references/organizations/notion.md"
   },
@@ -783,6 +821,7 @@
       "tobias-berg"
     ],
     "tags": [],
+    "featured": false,
     "id": "organizations/nurtured-bits",
     "path": "references/organizations/nurtured-bits.md"
   },
@@ -810,6 +849,7 @@
       "macos",
       "ios"
     ],
+    "featured": false,
     "id": "organizations/peter-producing",
     "path": "references/organizations/peter-producing.md"
   },
@@ -836,6 +876,7 @@
     "tags": [
       "macos"
     ],
+    "featured": false,
     "id": "organizations/red-sweater",
     "path": "references/organizations/red-sweater.md"
   },
@@ -858,6 +899,7 @@
       "mattias-linder"
     ],
     "tags": [],
+    "featured": false,
     "id": "organizations/rocketmade-productions",
     "path": "references/organizations/rocketmade-productions.md"
   },
@@ -878,6 +920,7 @@
     "added": "2026-12-04",
     "updated": "2026-12-05",
     "tags": [],
+    "featured": false,
     "id": "organizations/shaking-the-habitual",
     "path": "references/organizations/shaking-the-habitual.md"
   },
@@ -898,6 +941,7 @@
     "updated": "2026-12-05",
     "people": [],
     "tags": [],
+    "featured": false,
     "id": "organizations/shiny-frog",
     "path": "references/organizations/shiny-frog.md"
   },
@@ -926,6 +970,7 @@
     "tags": [
       "macos"
     ],
+    "featured": false,
     "id": "organizations/stairways-software",
     "path": "references/organizations/stairways-software.md"
   },
@@ -950,6 +995,7 @@
       "ammar-ahmed"
     ],
     "tags": [],
+    "featured": false,
     "id": "organizations/streetwriters",
     "path": "references/organizations/streetwriters.md"
   },
@@ -965,6 +1011,7 @@
     "added": "2026-11-22",
     "updated": "2026-11-24",
     "tags": [],
+    "featured": false,
     "id": "organizations/stripe",
     "path": "references/organizations/stripe.md"
   },
@@ -982,6 +1029,7 @@
     "added": "2026-12-04",
     "updated": "2026-12-05",
     "tags": [],
+    "featured": false,
     "id": "organizations/teze",
     "path": "references/organizations/teze.md"
   },
@@ -1004,6 +1052,7 @@
     "updated": "2026-11-30",
     "people": [],
     "tags": [],
+    "featured": false,
     "id": "organizations/two-app-studio",
     "path": "references/organizations/two-app-studio.md"
   },
@@ -1024,6 +1073,7 @@
     "tags": [
       "open-source"
     ],
+    "featured": false,
     "id": "organizations/unified-collective",
     "path": "references/organizations/unified-collective.md"
   },
@@ -1051,6 +1101,7 @@
     "updated": "2026-11-30",
     "people": [],
     "tags": [],
+    "featured": false,
     "id": "organizations/vivaldi-technologies",
     "path": "references/organizations/vivaldi-technologies.md"
   },
@@ -1077,6 +1128,7 @@
     "added": "2026-12-05",
     "updated": "",
     "tags": [],
+    "featured": false,
     "id": "organizations/web-dev-simplified",
     "path": "references/organizations/web-dev-simplified.md"
   },
@@ -1101,6 +1153,7 @@
       "dave-jarvis"
     ],
     "tags": [],
+    "featured": false,
     "id": "organizations/white-magic-software",
     "path": "references/organizations/white-magic-software.md"
   },
@@ -1116,6 +1169,7 @@
     "added": "2026-11-22",
     "updated": "",
     "tags": [],
+    "featured": false,
     "id": "organizations/wired",
     "path": "references/organizations/wired.md"
   },
@@ -1131,6 +1185,7 @@
     "updated": "",
     "people": [],
     "tags": [],
+    "featured": false,
     "id": "organizations/xavi-group",
     "path": "references/organizations/xavi-group.md"
   },
@@ -1154,6 +1209,7 @@
       "yugene-lee"
     ],
     "tags": [],
+    "featured": false,
     "id": "organizations/zantific",
     "path": "references/organizations/zantific.md"
   },
@@ -1179,6 +1235,7 @@
       "max-brunsfeld"
     ],
     "tags": [],
+    "featured": false,
     "id": "organizations/zed-industries",
     "path": "references/organizations/zed-industries.md"
   },
@@ -1209,6 +1266,7 @@
       "george-browning"
     ],
     "tags": [],
+    "featured": false,
     "id": "organizations/zengobi",
     "path": "references/organizations/zengobi.md"
   },
@@ -1237,6 +1295,7 @@
     "tags": [
       "open-source"
     ],
+    "featured": false,
     "id": "organizations/zensical-llc",
     "path": "references/organizations/zensical-llc.md"
   },
@@ -1256,6 +1315,7 @@
     "tags": [
       "deceased"
     ],
+    "featured": false,
     "id": "people/aaron-swartz",
     "title": "Aaron Swartz",
     "path": "references/people/aaron-swartz.md"
@@ -1276,6 +1336,7 @@
     "updated": "2026-12-06",
     "organizations": [],
     "tags": [],
+    "featured": false,
     "id": "people/abdullah-atta",
     "title": "Abdullah Atta",
     "path": "references/people/abdullah-atta.md"
@@ -1298,6 +1359,7 @@
       "its-foss"
     ],
     "tags": [],
+    "featured": false,
     "id": "people/abhishek-prakash",
     "title": "Abhishek Prakash",
     "path": "references/people/abhishek-prakash.md"
@@ -1322,6 +1384,7 @@
       "appmakes"
     ],
     "tags": [],
+    "featured": false,
     "id": "people/abner-lee",
     "title": "Abner Lee",
     "path": "references/people/abner-lee.md"
@@ -1346,6 +1409,7 @@
     "tags": [
       "alumni"
     ],
+    "featured": false,
     "id": "people/adam-pavlisin",
     "title": "Adam Pavlisin",
     "path": "references/people/adam-pavlisin.md"
@@ -1366,6 +1430,7 @@
     "updated": "2026-12-06",
     "organizations": [],
     "tags": [],
+    "featured": false,
     "id": "people/adam-pritchard",
     "title": "Adam Pritchard",
     "path": "references/people/adam-pritchard.md"
@@ -1396,6 +1461,7 @@
     "updated": "",
     "organizations": [],
     "tags": [],
+    "featured": false,
     "id": "people/aditya-ramesh",
     "title": "Aditya Ramesh",
     "path": "references/people/aditya-ramesh.md"
@@ -1421,6 +1487,7 @@
     "updated": "",
     "organizations": [],
     "tags": [],
+    "featured": false,
     "id": "people/ahmet-bektes",
     "title": "Ahmet Bektes",
     "path": "references/people/ahmet-bektes.md"
@@ -1443,6 +1510,7 @@
     "updated": "2026-12-06",
     "organizations": [],
     "tags": [],
+    "featured": false,
     "id": "people/alexandre-mutel",
     "title": "Alexandre Mutel",
     "path": "references/people/alexandre-mutel.md"
@@ -1462,6 +1530,7 @@
     "updated": "2026-12-06",
     "organizations": [],
     "tags": [],
+    "featured": false,
     "id": "people/ammar-ahmed",
     "title": "Ammar Ahmed",
     "path": "references/people/ammar-ahmed.md"
@@ -1493,6 +1562,7 @@
       "bearcove"
     ],
     "tags": [],
+    "featured": false,
     "id": "people/amos-wenger",
     "title": "Amos Wenger",
     "path": "references/people/amos-wenger.md"
@@ -1510,6 +1580,7 @@
     "updated": "2026-11-29",
     "organizations": [],
     "tags": [],
+    "featured": false,
     "id": "people/angela-alcorn",
     "title": "Angela Alcorn",
     "path": "references/people/angela-alcorn.md"
@@ -1529,6 +1600,7 @@
     "updated": "2026-12-06",
     "organizations": [],
     "tags": [],
+    "featured": false,
     "id": "people/anil-dash",
     "title": "Anil Dash",
     "path": "references/people/anil-dash.md"
@@ -1548,6 +1620,7 @@
     "updated": "",
     "organizations": [],
     "tags": [],
+    "featured": false,
     "id": "people/antone-heyward",
     "title": "Antone Heyward",
     "path": "references/people/antone-heyward.md"
@@ -1571,6 +1644,7 @@
       "zed-industries"
     ],
     "tags": [],
+    "featured": false,
     "id": "people/antonio-scandurra",
     "title": "Antonio Scandurra",
     "path": "references/people/antonio-scandurra.md"
@@ -1593,6 +1667,7 @@
       "caret-io"
     ],
     "tags": [],
+    "featured": false,
     "id": "people/antonio-stoilkov",
     "title": "Antonio Stoilkov",
     "path": "references/people/antonio-stoilkov.md"
@@ -1612,6 +1687,7 @@
     "updated": "2026-12-06",
     "organizations": [],
     "tags": [],
+    "featured": false,
     "id": "people/arumugam-jeganathan",
     "title": "Arumugam Jeganathan",
     "path": "references/people/arumugam-jeganathan.md"
@@ -1636,6 +1712,7 @@
     "updated": "2026-12-08",
     "organizations": [],
     "tags": [],
+    "featured": false,
     "id": "people/bakari-chavanu",
     "title": "Bakari Chavanu",
     "path": "references/people/bakari-chavanu.md"
@@ -1658,6 +1735,7 @@
     "updated": "2026-12-06",
     "organizations": [],
     "tags": [],
+    "featured": false,
     "id": "people/ben-balter",
     "title": "Ben Balter",
     "path": "references/people/ben-balter.md"
@@ -1677,6 +1755,7 @@
     "updated": "2026-12-06",
     "organizations": [],
     "tags": [],
+    "featured": false,
     "id": "people/bill-farmer",
     "title": "Bill Farmer",
     "path": "references/people/bill-farmer.md"
@@ -1696,6 +1775,7 @@
       "alloy"
     ],
     "tags": [],
+    "featured": false,
     "id": "people/bill-harding",
     "title": "Bill Harding",
     "path": "references/people/bill-harding.md"
@@ -1721,6 +1801,7 @@
     "updated": "2026-12-06",
     "organizations": [],
     "tags": [],
+    "featured": false,
     "id": "people/blake-boone",
     "title": "Blake Boone",
     "path": "references/people/blake-boone.md"
@@ -1741,6 +1822,7 @@
       "microsoft"
     ],
     "tags": [],
+    "featured": false,
     "id": "people/bob-german",
     "title": "Bob German",
     "path": "references/people/bob-german.md"
@@ -1760,6 +1842,7 @@
     "updated": "2026-12-06",
     "organizations": [],
     "tags": [],
+    "featured": false,
     "id": "people/braden-farmer",
     "title": "Braden Farmer",
     "path": "references/people/braden-farmer.md"
@@ -1783,6 +1866,7 @@
     "updated": "2026-12-06",
     "organizations": [],
     "tags": [],
+    "featured": false,
     "id": "people/brent-simmons",
     "title": "Brent Simmons",
     "path": "references/people/brent-simmons.md"
@@ -1805,6 +1889,7 @@
     "updated": "2026-12-06",
     "organizations": [],
     "tags": [],
+    "featured": false,
     "id": "people/brett-terpstra",
     "title": "Brett Terpstra",
     "path": "references/people/brett-terpstra.md"
@@ -1833,6 +1918,7 @@
     "updated": "2026-12-06",
     "organizations": [],
     "tags": [],
+    "featured": false,
     "id": "people/bruno-monteiro",
     "path": "references/people/bruno-monteiro.md"
   },
@@ -1865,6 +1951,7 @@
     "updated": "2026-12-06",
     "organizations": [],
     "tags": [],
+    "featured": false,
     "id": "people/bryan-jenks",
     "title": "Bryan Jenks",
     "path": "references/people/bryan-jenks.md"
@@ -1894,6 +1981,7 @@
     "updated": "2026-12-06",
     "organizations": [],
     "tags": [],
+    "featured": false,
     "id": "people/bryan-paget",
     "title": "Bryan Paget",
     "path": "references/people/bryan-paget.md"
@@ -1915,6 +2003,7 @@
     "updated": "2026-12-06",
     "organizations": [],
     "tags": [],
+    "featured": false,
     "id": "people/carsten-dominik",
     "title": "Carsten Dominik",
     "path": "references/people/carsten-dominik.md"
@@ -1938,6 +2027,7 @@
     "updated": "2026-12-06",
     "organizations": [],
     "tags": [],
+    "featured": false,
     "id": "people/chikhna-diouf",
     "title": "Cheikhna Diouf",
     "path": "references/people/chikhna-diouf.md"
@@ -1965,6 +2055,7 @@
     "updated": "2026-12-06",
     "organizations": [],
     "tags": [],
+    "featured": false,
     "id": "people/christian-visintin",
     "title": "Christian Visintin",
     "path": "references/people/christian-visintin.md"
@@ -1990,6 +2081,7 @@
     "updated": "",
     "organizations": [],
     "tags": [],
+    "featured": false,
     "id": "people/christo-todorov",
     "title": "Christo Todorov",
     "path": "references/people/christo-todorov.md"
@@ -2011,6 +2103,7 @@
     "updated": "",
     "organizations": [],
     "tags": [],
+    "featured": false,
     "id": "people/conor-white-sullivan",
     "title": "Conor White-Sullivan",
     "path": "references/people/conor-white-sullivan.md"
@@ -2034,6 +2127,7 @@
     "updated": "2026-12-06",
     "organizations": [],
     "tags": [],
+    "featured": false,
     "id": "people/craig-lambie",
     "title": "Craig Lambie",
     "path": "references/people/craig-lambie.md"
@@ -2058,6 +2152,7 @@
       "red-sweater"
     ],
     "tags": [],
+    "featured": false,
     "id": "people/daniel-jalkut",
     "title": "Daniel Jalkut",
     "path": "references/people/daniel-jalkut.md"
@@ -2077,6 +2172,7 @@
     "updated": "",
     "organizations": [],
     "tags": [],
+    "featured": false,
     "id": "people/darren-kim",
     "title": "Darren Kim",
     "path": "references/people/darren-kim.md"
@@ -2103,6 +2199,7 @@
       "white-magic-software"
     ],
     "tags": [],
+    "featured": false,
     "id": "people/dave-jarvis",
     "title": "Dave Jarvis",
     "path": "references/people/dave-jarvis.md"
@@ -2124,6 +2221,7 @@
     "updated": "2026-12-06",
     "organizations": [],
     "tags": [],
+    "featured": false,
     "id": "people/dave-pearson",
     "title": "Dave Pearson",
     "path": "references/people/dave-pearson.md"
@@ -2147,6 +2245,7 @@
       "microsoft"
     ],
     "tags": [],
+    "featured": false,
     "id": "people/david-anson",
     "title": "David Anson",
     "path": "references/people/david-anson.md"
@@ -2167,6 +2266,7 @@
     "updated": "2026-11-30",
     "organizations": [],
     "tags": [],
+    "featured": false,
     "id": "people/david-sparks",
     "title": "David Sparks",
     "path": "references/people/david-sparks.md"
@@ -2188,6 +2288,7 @@
     "updated": "2026-12-08",
     "organizations": [],
     "tags": [],
+    "featured": false,
     "id": "people/denis-laca",
     "title": "Denis Laca",
     "path": "references/people/denis-laca.md"
@@ -2215,6 +2316,7 @@
     "updated": "2026-12-06",
     "organizations": [],
     "tags": [],
+    "featured": false,
     "id": "people/detlef-stern",
     "path": "references/people/detlef-stern.md"
   },
@@ -2236,6 +2338,7 @@
     "updated": "2026-12-06",
     "organizations": [],
     "tags": [],
+    "featured": false,
     "id": "people/dougal-matthews",
     "title": "Dougal Matthews",
     "path": "references/people/dougal-matthews.md"
@@ -2256,6 +2359,7 @@
     "updated": "2026-12-06",
     "organizations": [],
     "tags": [],
+    "featured": false,
     "id": "people/dustin-curtis",
     "title": "Dustin Curtis",
     "path": "references/people/dustin-curtis.md"
@@ -2278,6 +2382,7 @@
     "updated": "2026-12-06",
     "organizations": [],
     "tags": [],
+    "featured": false,
     "id": "people/eddie-smith",
     "title": "Eddie Smith",
     "path": "references/people/eddie-smith.md"
@@ -2301,6 +2406,7 @@
       "caret-io"
     ],
     "tags": [],
+    "featured": false,
     "id": "people/emanuil-rusev",
     "title": "Emanuil Rusev",
     "path": "references/people/emanuil-rusev.md"
@@ -2321,6 +2427,7 @@
     "updated": "2026-11-30",
     "organizations": [],
     "tags": [],
+    "featured": false,
     "id": "people/erica-xu",
     "title": "Erica Xu",
     "path": "references/people/erica-xu.md"
@@ -2345,6 +2452,7 @@
     "updated": "2026-12-06",
     "organizations": [],
     "tags": [],
+    "featured": false,
     "id": "people/erik-michelson",
     "title": "Erik Michelson",
     "path": "references/people/erik-michelson.md"
@@ -2368,6 +2476,7 @@
     "updated": "2026-12-06",
     "organizations": [],
     "tags": [],
+    "featured": false,
     "id": "people/fabrizio-rinaldi",
     "title": "Fabrizio Rinaldi",
     "path": "references/people/fabrizio-rinaldi.md"
@@ -2388,6 +2497,7 @@
     "updated": "2026-12-06",
     "organizations": [],
     "tags": [],
+    "featured": false,
     "id": "people/fletcher-penney",
     "title": "Fletcher Penney",
     "path": "references/people/fletcher-penney.md"
@@ -2407,6 +2517,7 @@
       "zengobi"
     ],
     "tags": [],
+    "featured": false,
     "id": "people/george-browning",
     "title": "George Browning",
     "path": "references/people/george-browning.md"
@@ -2431,6 +2542,7 @@
     "updated": "2026-12-08",
     "organizations": [],
     "tags": [],
+    "featured": false,
     "id": "people/giovanni-di-gregorio",
     "title": "Giovanni Di Gregorio",
     "path": "references/people/giovanni-di-gregorio.md"
@@ -2453,6 +2565,7 @@
     "updated": "2026-12-06",
     "organizations": [],
     "tags": [],
+    "featured": false,
     "id": "people/gokul",
     "title": "Gokul",
     "path": "references/people/gokul.md"
@@ -2476,6 +2589,7 @@
     "updated": "2026-12-07",
     "organizations": [],
     "tags": [],
+    "featured": false,
     "id": "people/gregor-santner",
     "title": "Gregor Santner",
     "path": "references/people/gregor-santner.md"
@@ -2495,6 +2609,7 @@
     "updated": "2026-12-06",
     "organizations": [],
     "tags": [],
+    "featured": false,
     "id": "people/hacksalot",
     "title": "hacksalot",
     "path": "references/people/hacksalot.md"
@@ -2512,6 +2627,7 @@
     "updated": "2026-11-24",
     "organizations": [],
     "tags": [],
+    "featured": false,
     "id": "people/hans-martin-ramsl",
     "title": "Hans-Martin Ramsl",
     "path": "references/people/hans-martin-ramsl.md"
@@ -2534,6 +2650,7 @@
     "updated": "2026-12-06",
     "organizations": [],
     "tags": [],
+    "featured": false,
     "id": "people/henry-van-den-broek",
     "path": "references/people/henry-van-den-broek.md"
   },
@@ -2552,6 +2669,7 @@
     "updated": "2026-12-06",
     "organizations": [],
     "tags": [],
+    "featured": false,
     "id": "people/ian-chen",
     "title": "Ian Chen",
     "path": "references/people/ian-chen.md"
@@ -2577,6 +2695,7 @@
     "updated": "2026-12-06",
     "organizations": [],
     "tags": [],
+    "featured": false,
     "id": "people/iko",
     "title": "Iko",
     "path": "references/people/iko.md"
@@ -2605,6 +2724,7 @@
       "hottest-lab"
     ],
     "tags": [],
+    "featured": false,
     "id": "people/inje-lee",
     "title": "Inje Lee",
     "path": "references/people/inje-lee.md"
@@ -2631,6 +2751,7 @@
     "updated": "",
     "organizations": [],
     "tags": [],
+    "featured": false,
     "id": "people/jaap-karssenberg",
     "title": "Jaap Karssenberg",
     "path": "references/people/jaap-karssenberg.md"
@@ -2652,6 +2773,7 @@
     "updated": "2026-12-06",
     "organizations": [],
     "tags": [],
+    "featured": false,
     "id": "people/jason-blevins",
     "title": "Jason Blevins",
     "path": "references/people/jason-blevins.md"
@@ -2676,6 +2798,7 @@
     "updated": "2026-12-06",
     "organizations": [],
     "tags": [],
+    "featured": false,
     "id": "people/jeff-porter",
     "title": "Jeff Porter",
     "path": "references/people/jeff-porter.md"
@@ -2697,6 +2820,7 @@
       "answer-ai"
     ],
     "tags": [],
+    "featured": false,
     "id": "people/jeremy-howard",
     "title": "Jeremy Howard",
     "path": "references/people/jeremy-howard.md"
@@ -2719,6 +2843,7 @@
     "updated": "2026-12-06",
     "organizations": [],
     "tags": [],
+    "featured": false,
     "id": "people/jesse-grosjean",
     "title": "Jesse Grosjean",
     "path": "references/people/jesse-grosjean.md"
@@ -2741,6 +2866,7 @@
     "updated": "",
     "organizations": [],
     "tags": [],
+    "featured": false,
     "id": "people/joelbqz",
     "title": "Joel",
     "path": "references/people/joelbqz.md"
@@ -2754,6 +2880,7 @@
     "url": "https://daringfireball.net/",
     "image": "https://s3.amazonaws.com/daringfireball/iphone-xs-review/jg-portrait-b-xs_thumb.jpg",
     "state": "active",
+    "featured": true,
     "source": "personal use",
     "added": "2026-11-22",
     "updated": "2026-12-07",
@@ -2779,6 +2906,7 @@
       "commonmark"
     ],
     "tags": [],
+    "featured": false,
     "id": "people/john-macfarlane",
     "title": "John MacFarlane",
     "path": "references/people/john-macfarlane.md"
@@ -2798,6 +2926,7 @@
       "alloy"
     ],
     "tags": [],
+    "featured": false,
     "id": "people/jordan-phillips",
     "title": "Jordan Phillips",
     "path": "references/people/jordan-phillips.md"
@@ -2820,6 +2949,7 @@
       "metaclassy"
     ],
     "tags": [],
+    "featured": false,
     "id": "people/jorge-pedroso",
     "title": "Jorge Pedroso",
     "path": "references/people/jorge-pedroso.md"
@@ -2842,6 +2972,7 @@
     "updated": "2026-12-06",
     "organizations": [],
     "tags": [],
+    "featured": false,
     "id": "people/josh-pigford",
     "title": "Josh Pigford",
     "path": "references/people/josh-pigford.md"
@@ -2866,6 +2997,7 @@
     "updated": "2026-12-06",
     "organizations": [],
     "tags": [],
+    "featured": false,
     "id": "people/joshua-brown",
     "title": "Joshua Brown",
     "path": "references/people/joshua-brown.md"
@@ -2886,6 +3018,7 @@
     "updated": "2026-12-06",
     "organizations": [],
     "tags": [],
+    "featured": false,
     "id": "people/justin-pot",
     "title": "Justin Pot",
     "path": "references/people/justin-pot.md"
@@ -2909,6 +3042,7 @@
     "updated": "2026-12-07",
     "organizations": [],
     "tags": [],
+    "featured": false,
     "id": "people/karat-sidhu",
     "title": "Karat Sidhu",
     "path": "references/people/karat-sidhu.md"
@@ -2929,6 +3063,7 @@
       "caret-io"
     ],
     "tags": [],
+    "featured": false,
     "id": "people/kat-bram",
     "title": "Kat Bram",
     "path": "references/people/kat-bram.md"
@@ -2953,6 +3088,7 @@
       "zensical-llc"
     ],
     "tags": [],
+    "featured": false,
     "id": "people/katharina-linnenkugel",
     "title": "Katharina Linnenkugel",
     "path": "references/people/katharina-linnenkugel.md"
@@ -2974,6 +3110,7 @@
     "updated": "2026-12-06",
     "organizations": [],
     "tags": [],
+    "featured": false,
     "id": "people/kev-quirk",
     "title": "Kev Quirk",
     "path": "references/people/kev-quirk.md"
@@ -2995,6 +3132,7 @@
     "updated": "2026-12-06",
     "organizations": [],
     "tags": [],
+    "featured": false,
     "id": "people/kumar-ujjawal",
     "title": "Kumar Ujjawal",
     "path": "references/people/kumar-ujjawal.md"
@@ -3017,6 +3155,7 @@
       "web-dev-simplified"
     ],
     "tags": [],
+    "featured": false,
     "id": "people/kyle-cook",
     "title": "Kyle Cook",
     "path": "references/people/kyle-cook.md"
@@ -3038,6 +3177,7 @@
     "updated": "2026-12-06",
     "organizations": [],
     "tags": [],
+    "featured": false,
     "id": "people/kyle-mathews",
     "title": "Kyle Mathews",
     "path": "references/people/kyle-mathews.md"
@@ -3061,6 +3201,7 @@
     "updated": "",
     "organizations": [],
     "tags": [],
+    "featured": false,
     "id": "people/laeyoung-chang",
     "title": "Laeyoung Chang",
     "path": "references/people/laeyoung-chang.md"
@@ -3081,6 +3222,7 @@
     "updated": "2026-12-07",
     "organizations": [],
     "tags": [],
+    "featured": false,
     "id": "people/laurent-cozic",
     "title": "Laurent Cozic",
     "path": "references/people/laurent-cozic.md"
@@ -3101,6 +3243,7 @@
     "updated": "2026-12-08",
     "organizations": [],
     "tags": [],
+    "featured": false,
     "id": "people/manuel-genoves",
     "title": "Manuel Genovés",
     "path": "references/people/manuel-genoves.md"
@@ -3126,6 +3269,7 @@
     "updated": "2026-12-06",
     "organizations": [],
     "tags": [],
+    "featured": false,
     "id": "people/marc-torrelles",
     "title": "Marc Torrelles",
     "path": "references/people/marc-torrelles.md"
@@ -3149,6 +3293,7 @@
     "updated": "2026-12-06",
     "organizations": [],
     "tags": [],
+    "featured": false,
     "id": "people/marco-kammradt",
     "title": "Marco Kammradt",
     "path": "references/people/marco-kammradt.md"
@@ -3174,6 +3319,7 @@
     "updated": "2026-12-06",
     "organizations": [],
     "tags": [],
+    "featured": false,
     "id": "people/marco-luyckx",
     "title": "Marco Luyckx",
     "path": "references/people/marco-luyckx.md"
@@ -3197,6 +3343,7 @@
     "updated": "2026-12-06",
     "organizations": [],
     "tags": [],
+    "featured": false,
     "id": "people/mares-popa",
     "title": "Mares Popa",
     "path": "references/people/mares-popa.md"
@@ -3216,6 +3363,7 @@
     "updated": "2026-12-06",
     "organizations": [],
     "tags": [],
+    "featured": false,
     "id": "people/marijn-haverbeke",
     "title": "Marijn Haverbeke",
     "path": "references/people/marijn-haverbeke.md"
@@ -3240,6 +3388,7 @@
       "bright-light"
     ],
     "tags": [],
+    "featured": false,
     "id": "people/markus-hofer",
     "title": "Markus Hofer",
     "path": "references/people/markus-hofer.md"
@@ -3266,6 +3415,7 @@
       "zensical-llc"
     ],
     "tags": [],
+    "featured": false,
     "id": "people/martin-donath",
     "title": "Martin Donath",
     "path": "references/people/martin-donath.md"
@@ -3285,6 +3435,7 @@
     "updated": "2026-12-06",
     "organizations": [],
     "tags": [],
+    "featured": false,
     "id": "people/martin-stoeckli",
     "title": "Martin Stoeckli",
     "path": "references/people/martin-stoeckli.md"
@@ -3310,6 +3461,7 @@
     "updated": "2026-12-06",
     "organizations": [],
     "tags": [],
+    "featured": false,
     "id": "people/matias-fontanini",
     "title": "Matias Fontanini",
     "path": "references/people/matias-fontanini.md"
@@ -3330,6 +3482,7 @@
     "updated": "2026-12-06",
     "organizations": [],
     "tags": [],
+    "featured": false,
     "id": "people/matt-cone",
     "title": "Matt Cone",
     "path": "references/people/matt-cone.md"
@@ -3347,6 +3500,7 @@
     "updated": "2026-11-24",
     "organizations": [],
     "tags": [],
+    "featured": false,
     "id": "people/matt-gemmell",
     "title": "Matt Gemmell",
     "path": "references/people/matt-gemmell.md"
@@ -3371,6 +3525,7 @@
     "updated": "2026-12-06",
     "organizations": [],
     "tags": [],
+    "featured": false,
     "id": "people/matthaeus-szturc",
     "title": "Matthäus Szturc",
     "path": "references/people/matthaeus-szturc.md"
@@ -3397,6 +3552,7 @@
       "rocketmade-productions"
     ],
     "tags": [],
+    "featured": false,
     "id": "people/mattias-linder",
     "title": "Mattias Linder",
     "path": "references/people/mattias-linder.md"
@@ -3422,6 +3578,7 @@
       "zed-industries"
     ],
     "tags": [],
+    "featured": false,
     "id": "people/max-brunsfeld",
     "title": "Max Brunsfeld",
     "path": "references/people/max-brunsfeld.md"
@@ -3445,6 +3602,7 @@
     "updated": "2026-12-06",
     "organizations": [],
     "tags": [],
+    "featured": false,
     "id": "people/mayuri-phad",
     "title": "Mayuri Phad",
     "path": "references/people/mayuri-phad.md"
@@ -3467,6 +3625,7 @@
     "updated": "2026-12-06",
     "organizations": [],
     "tags": [],
+    "featured": false,
     "id": "people/meshal-almutairi",
     "title": "Meshal Almutairi",
     "path": "references/people/meshal-almutairi.md"
@@ -3486,6 +3645,7 @@
     "updated": "2026-12-06",
     "organizations": [],
     "tags": [],
+    "featured": false,
     "id": "people/michel-fortin",
     "title": "Michel Fortin",
     "path": "references/people/michel-fortin.md"
@@ -3509,6 +3669,7 @@
     "updated": "2026-12-06",
     "organizations": [],
     "tags": [],
+    "featured": false,
     "id": "people/mihhail-lapushkin",
     "title": "Mihhail Lapushkin",
     "path": "references/people/mihhail-lapushkin.md"
@@ -3538,6 +3699,7 @@
       "hbcse"
     ],
     "tags": [],
+    "featured": false,
     "id": "people/nagarjuna-g",
     "title": "Nagarjuna G.",
     "path": "references/people/nagarjuna-g.md"
@@ -3559,6 +3721,7 @@
       "zed-industries"
     ],
     "tags": [],
+    "featured": false,
     "id": "people/nathan-sobo",
     "title": "Nathan Sobo",
     "path": "references/people/nathan-sobo.md"
@@ -3584,6 +3747,7 @@
       "desairem"
     ],
     "tags": [],
+    "featured": false,
     "id": "people/nicolas-kick",
     "title": "Nicolas Kick",
     "path": "references/people/nicolas-kick.md"
@@ -3609,6 +3773,7 @@
     "updated": "2026-12-06",
     "organizations": [],
     "tags": [],
+    "featured": false,
     "id": "people/nikita-prokopov",
     "title": "Nikita Prokopov",
     "path": "references/people/nikita-prokopov.md"
@@ -3632,6 +3797,7 @@
     "updated": "",
     "organizations": [],
     "tags": [],
+    "featured": false,
     "id": "people/ola-rubaj",
     "title": "Ola Rubaj",
     "path": "references/people/ola-rubaj.md"
@@ -3653,6 +3819,7 @@
     "updated": "2026-12-06",
     "organizations": [],
     "tags": [],
+    "featured": false,
     "id": "people/oleh-prypin",
     "title": "Oleh Prypin",
     "path": "references/people/oleh-prypin.md"
@@ -3679,6 +3846,7 @@
     "updated": "2026-12-06",
     "organizations": [],
     "tags": [],
+    "featured": false,
     "id": "people/oskar-kraemer",
     "title": "Oskar Krämer",
     "path": "references/people/oskar-kraemer.md"
@@ -3698,6 +3866,7 @@
     "updated": "2026-12-06",
     "organizations": [],
     "tags": [],
+    "featured": false,
     "id": "people/patrick-luehne",
     "title": "Patrick Lühne",
     "path": "references/people/patrick-luehne.md"
@@ -3726,6 +3895,7 @@
     "updated": "2026-12-06",
     "organizations": [],
     "tags": [],
+    "featured": false,
     "id": "people/patrizio-bekerle",
     "title": "Patrizio Bekerle",
     "path": "references/people/patrizio-bekerle.md"
@@ -3749,6 +3919,7 @@
     "updated": "2026-12-06",
     "organizations": [],
     "tags": [],
+    "featured": false,
     "id": "people/paul-chiu",
     "title": "Paul Chiu",
     "path": "references/people/paul-chiu.md"
@@ -3772,6 +3943,7 @@
     "updated": "2026-12-06",
     "organizations": [],
     "tags": [],
+    "featured": false,
     "id": "people/pedro-thomaz",
     "path": "references/people/pedro-thomaz.md"
   },
@@ -3797,6 +3969,7 @@
     "updated": "2026-12-06",
     "organizations": [],
     "tags": [],
+    "featured": false,
     "id": "people/peter-bokor",
     "title": "Peter Bokor",
     "path": "references/people/peter-bokor.md"
@@ -3818,6 +3991,7 @@
     "updated": "2026-12-06",
     "organizations": [],
     "tags": [],
+    "featured": false,
     "id": "people/peter-conrad",
     "title": "Peter Conrad",
     "path": "references/people/peter-conrad.md"
@@ -3841,6 +4015,7 @@
     "updated": "2026-12-06",
     "organizations": [],
     "tags": [],
+    "featured": false,
     "id": "people/peter-mukhortov",
     "title": "Peter Mukhortov",
     "path": "references/people/peter-mukhortov.md"
@@ -3866,6 +4041,7 @@
       "stairways-software"
     ],
     "tags": [],
+    "featured": false,
     "id": "people/peter-n-lewis",
     "title": "Peter N. Lewis",
     "path": "references/people/peter-n-lewis.md"
@@ -3888,6 +4064,7 @@
       "peter-producing"
     ],
     "tags": [],
+    "featured": false,
     "id": "people/peter-syden",
     "title": "Peter Sydén",
     "path": "references/people/peter-syden.md"
@@ -3913,6 +4090,7 @@
     "updated": "2026-12-07",
     "organizations": [],
     "tags": [],
+    "featured": false,
     "id": "people/ran-luo",
     "title": "Ran Luo",
     "path": "references/people/ran-luo.md"
@@ -3935,6 +4113,7 @@
     "updated": "",
     "organizations": [],
     "tags": [],
+    "featured": false,
     "id": "people/raul-bloch",
     "title": "Raul Bloch",
     "path": "references/people/raul-bloch.md"
@@ -3958,6 +4137,7 @@
       "bare-bones-software"
     ],
     "tags": [],
+    "featured": false,
     "id": "people/rich-siegel",
     "title": "Rich Siegel",
     "path": "references/people/rich-siegel.md"
@@ -3983,6 +4163,7 @@
     "updated": "2026-12-06",
     "organizations": [],
     "tags": [],
+    "featured": false,
     "id": "people/rohit-sharma",
     "title": "Rohit Sharma",
     "path": "references/people/rohit-sharma.md"
@@ -4006,6 +4187,7 @@
       "datopian"
     ],
     "tags": [],
+    "featured": false,
     "id": "people/rufus-pollock",
     "title": "Rufus Pollock",
     "path": "references/people/rufus-pollock.md"
@@ -4029,6 +4211,7 @@
       "cosmovex"
     ],
     "tags": [],
+    "featured": false,
     "id": "people/sahana-a-s",
     "title": "Sahana A S",
     "path": "references/people/sahana-a-s.md"
@@ -4049,6 +4232,7 @@
     "updated": "2026-12-06",
     "organizations": [],
     "tags": [],
+    "featured": false,
     "id": "people/saita-shinya",
     "title": "Saita Shinya",
     "path": "references/people/saita-shinya.md"
@@ -4071,6 +4255,7 @@
     "updated": "2026-12-06",
     "organizations": [],
     "tags": [],
+    "featured": false,
     "id": "people/sanjith-msk",
     "title": "sanjith msk",
     "path": "references/people/sanjith-msk.md"
@@ -4097,6 +4282,7 @@
     "updated": "2026-12-06",
     "organizations": [],
     "tags": [],
+    "featured": false,
     "id": "people/saqlain-razee",
     "title": "Saqlain Razee",
     "path": "references/people/saqlain-razee.md"
@@ -4121,6 +4307,7 @@
     "updated": "2026-12-07",
     "organizations": [],
     "tags": [],
+    "featured": false,
     "id": "people/schuyler-erle",
     "title": "Schuyler Erle",
     "path": "references/people/schuyler-erle.md"
@@ -4141,6 +4328,7 @@
       "wired"
     ],
     "tags": [],
+    "featured": false,
     "id": "people/scott-gilbertson",
     "title": "Scott Gilbertson",
     "path": "references/people/scott-gilbertson.md"
@@ -4166,6 +4354,7 @@
     "updated": "2026-12-06",
     "organizations": [],
     "tags": [],
+    "featured": false,
     "id": "people/shawn-olson",
     "title": "Shawn Olson",
     "path": "references/people/shawn-olson.md"
@@ -4186,6 +4375,7 @@
     "updated": "2026-12-06",
     "organizations": [],
     "tags": [],
+    "featured": false,
     "id": "people/shida-li",
     "title": "Shida Li",
     "path": "references/people/shida-li.md"
@@ -4207,6 +4397,7 @@
     "updated": "2026-12-06",
     "organizations": [],
     "tags": [],
+    "featured": false,
     "id": "people/shouheng-wang",
     "title": "Shouheng Wang",
     "path": "references/people/shouheng-wang.md"
@@ -4230,6 +4421,7 @@
     "updated": "2026-12-06",
     "organizations": [],
     "tags": [],
+    "featured": false,
     "id": "people/simon-carstensen",
     "title": "Simon Carstensen",
     "path": "references/people/simon-carstensen.md"
@@ -4250,6 +4442,7 @@
     "updated": "2026-12-06",
     "organizations": [],
     "tags": [],
+    "featured": false,
     "id": "people/sindre-sorhus",
     "title": "Sindre Sorhus",
     "path": "references/people/sindre-sorhus.md"
@@ -4276,6 +4469,7 @@
     "tags": [
       "alumni"
     ],
+    "featured": false,
     "id": "people/slavo-glinsky",
     "title": "Slavo Glinsky",
     "path": "references/people/slavo-glinsky.md"
@@ -4299,6 +4493,7 @@
     "updated": "2026-12-06",
     "organizations": [],
     "tags": [],
+    "featured": false,
     "id": "people/sri-venkateswaran",
     "title": "Sri Venkateswaran",
     "path": "references/people/sri-venkateswaran.md"
@@ -4319,6 +4514,7 @@
     "updated": "2026-12-06",
     "organizations": [],
     "tags": [],
+    "featured": false,
     "id": "people/steph-ango",
     "title": "Steph Ango",
     "path": "references/people/steph-ango.md"
@@ -4346,6 +4542,7 @@
     "updated": "",
     "organizations": [],
     "tags": [],
+    "featured": false,
     "id": "people/stephane-goetz",
     "title": "Stéphane Goetz",
     "path": "references/people/stephane-goetz.md"
@@ -4368,6 +4565,7 @@
     "updated": "2026-12-08",
     "organizations": [],
     "tags": [],
+    "featured": false,
     "id": "people/stone",
     "title": "Stone",
     "path": "references/people/stone.md"
@@ -4394,6 +4592,7 @@
       "shaking-the-habitual"
     ],
     "tags": [],
+    "featured": false,
     "id": "people/stuart-marshall",
     "title": "Stuart Marshall",
     "path": "references/people/stuart-marshall.md"
@@ -4417,6 +4616,7 @@
     "updated": "2026-12-06",
     "organizations": [],
     "tags": [],
+    "featured": false,
     "id": "people/takuya-matsuyama",
     "title": "Takuya Matsuyama",
     "path": "references/people/takuya-matsuyama.md"
@@ -4436,6 +4636,7 @@
     "updated": "2026-12-06",
     "organizations": [],
     "tags": [],
+    "featured": false,
     "id": "people/the-phm",
     "title": "The PHM",
     "path": "references/people/the-phm.md"
@@ -4457,6 +4658,7 @@
     "updated": "2026-12-06",
     "organizations": [],
     "tags": [],
+    "featured": false,
     "id": "people/thomas-brouard",
     "title": "Thomas Brouard",
     "path": "references/people/thomas-brouard.md"
@@ -4485,6 +4687,7 @@
       "zensical-llc"
     ],
     "tags": [],
+    "featured": false,
     "id": "people/timothee-mazzucotelli",
     "title": "Timothée Mazzucotelli",
     "path": "references/people/timothee-mazzucotelli.md"
@@ -4507,6 +4710,7 @@
     "updated": "2026-12-06",
     "organizations": [],
     "tags": [],
+    "featured": false,
     "id": "people/titus-wormer",
     "title": "Titus Wormer",
     "path": "references/people/titus-wormer.md"
@@ -4534,6 +4738,7 @@
       "nurtured-bits"
     ],
     "tags": [],
+    "featured": false,
     "id": "people/tobias-berg",
     "title": "Tobias Berg",
     "path": "references/people/tobias-berg.md"
@@ -4552,6 +4757,7 @@
     "updated": "",
     "organizations": [],
     "tags": [],
+    "featured": false,
     "id": "people/tom-christie",
     "title": "Tom Christie",
     "path": "references/people/tom-christie.md"
@@ -4576,6 +4782,7 @@
       "github"
     ],
     "tags": [],
+    "featured": false,
     "id": "people/tom-preston-werner",
     "title": "Tom Preston-Werner",
     "path": "references/people/tom-preston-werner.md"
@@ -4595,6 +4802,7 @@
     "updated": "2026-12-06",
     "organizations": [],
     "tags": [],
+    "featured": false,
     "id": "people/ultrabug",
     "title": "Ultrabug",
     "path": "references/people/ultrabug.md"
@@ -4613,6 +4821,7 @@
     "updated": "2026-12-02",
     "organizations": [],
     "tags": [],
+    "featured": false,
     "id": "people/v-subhash",
     "title": "V. Subhash",
     "path": "references/people/v-subhash.md"
@@ -4635,6 +4844,7 @@
     "updated": "2026-12-02",
     "organizations": [],
     "tags": [],
+    "featured": false,
     "id": "people/vishesh-handa",
     "title": "Vishesh Handa",
     "path": "references/people/vishesh-handa.md"
@@ -4661,6 +4871,7 @@
     "updated": "2026-12-06",
     "organizations": [],
     "tags": [],
+    "featured": false,
     "id": "people/vitaly-puzrin",
     "title": "Vitaly Puzrin",
     "path": "references/people/vitaly-puzrin.md"
@@ -4682,6 +4893,7 @@
     "updated": "",
     "organizations": [],
     "tags": [],
+    "featured": false,
     "id": "people/walid-mahfoudh",
     "title": "Walid Mahfoudh",
     "path": "references/people/walid-mahfoudh.md"
@@ -4701,6 +4913,7 @@
     "updated": "2026-12-06",
     "organizations": [],
     "tags": [],
+    "featured": false,
     "id": "people/waylan-limberg",
     "title": "Waylan Limberg",
     "path": "references/people/waylan-limberg.md"
@@ -4723,6 +4936,7 @@
     "updated": "2026-12-06",
     "organizations": [],
     "tags": [],
+    "featured": false,
     "id": "people/will-mcgugan",
     "title": "Will McGugan",
     "path": "references/people/will-mcgugan.md"
@@ -4743,6 +4957,7 @@
     "updated": "2026-12-06",
     "organizations": [],
     "tags": [],
+    "featured": false,
     "id": "people/william-dyer",
     "title": "William Dyer",
     "path": "references/people/william-dyer.md"
@@ -4763,6 +4978,7 @@
     "updated": "2026-12-06",
     "organizations": [],
     "tags": [],
+    "featured": false,
     "id": "people/xavier-tobin",
     "title": "Xavier Tobin",
     "path": "references/people/xavier-tobin.md"
@@ -4786,6 +5002,7 @@
       "zantific"
     ],
     "tags": [],
+    "featured": false,
     "id": "people/yugene-lee",
     "title": "Yugene Lee",
     "path": "references/people/yugene-lee.md"
@@ -4812,6 +5029,7 @@
       "arkhost"
     ],
     "tags": [],
+    "featured": false,
     "id": "people/yuri-karamian",
     "title": "Yuri Karamian",
     "path": "references/people/yuri-karamian.md"
@@ -4834,6 +5052,7 @@
     "updated": "",
     "organizations": [],
     "tags": [],
+    "featured": false,
     "id": "people/zachary-schneirov",
     "title": "Zachary Schneirov",
     "path": "references/people/zachary-schneirov.md"
@@ -4859,6 +5078,7 @@
     "updated": "2026-12-06",
     "organizations": [],
     "tags": [],
+    "featured": false,
     "id": "people/zef-hemel",
     "title": "Zef Hemel",
     "path": "references/people/zef-hemel.md"
@@ -6222,6 +6442,7 @@
       "editor",
       "open-source"
     ],
+    "featured": false,
     "id": "tools/abricotine",
     "path": "references/tools/abricotine.md"
   },
@@ -6255,6 +6476,7 @@
       "ios",
       "free"
     ],
+    "featured": false,
     "id": "tools/abyss",
     "path": "references/tools/abyss.md"
   },
@@ -6283,6 +6505,7 @@
       "tool",
       "notes"
     ],
+    "featured": false,
     "id": "tools/acreom",
     "path": "references/tools/acreom.md"
   },
@@ -6316,6 +6539,7 @@
       "freemium",
       "open-source"
     ],
+    "featured": false,
     "id": "tools/affine",
     "path": "references/tools/affine.md"
   },
@@ -6344,6 +6568,7 @@
       "notes",
       "freemium"
     ],
+    "featured": false,
     "id": "tools/amplenote",
     "path": "references/tools/amplenote.md"
   },
@@ -6371,6 +6596,7 @@
       "macos",
       "paid"
     ],
+    "featured": false,
     "id": "tools/annexedit",
     "path": "references/tools/annexedit.md"
   },
@@ -6402,6 +6628,7 @@
       "free",
       "open-source"
     ],
+    "featured": false,
     "id": "tools/anql",
     "path": "references/tools/anql.md"
   },
@@ -6428,6 +6655,7 @@
       "free",
       "ai"
     ],
+    "featured": false,
     "id": "tools/antalogy",
     "path": "references/tools/antalogy.md"
   },
@@ -6465,6 +6693,7 @@
       "linux",
       "freemium"
     ],
+    "featured": false,
     "id": "tools/anyslate",
     "path": "references/tools/anyslate.md"
   },
@@ -6494,6 +6723,7 @@
       "android",
       "freemium"
     ],
+    "featured": false,
     "id": "tools/anytype",
     "path": "references/tools/anytype.md"
   },
@@ -6524,6 +6754,7 @@
       "free",
       "open-source"
     ],
+    "featured": false,
     "id": "tools/apex",
     "path": "references/tools/apex.md"
   },
@@ -6548,6 +6779,7 @@
       "linux",
       "open-source"
     ],
+    "featured": false,
     "id": "tools/apostrophe",
     "path": "references/tools/apostrophe.md"
   },
@@ -6575,6 +6807,7 @@
       "ios",
       "free"
     ],
+    "featured": false,
     "id": "tools/apple-notes",
     "path": "references/tools/apple-notes.md"
   },
@@ -6601,6 +6834,7 @@
       "free",
       "open-source"
     ],
+    "featured": false,
     "id": "tools/aster",
     "path": "references/tools/aster.md"
   },
@@ -6626,6 +6860,7 @@
       "linux",
       "open-source"
     ],
+    "featured": false,
     "id": "tools/atom",
     "path": "references/tools/atom.md"
   },
@@ -6646,6 +6881,7 @@
       "tool",
       "web"
     ],
+    "featured": false,
     "id": "tools/autype",
     "path": "references/tools/autype.md"
   },
@@ -6669,6 +6905,7 @@
       "web",
       "free"
     ],
+    "featured": false,
     "id": "tools/babelmark",
     "path": "references/tools/babelmark.md"
   },
@@ -6690,6 +6927,7 @@
       "tool",
       "web"
     ],
+    "featured": false,
     "id": "tools/babelmark-2",
     "path": "references/tools/babelmark-2.md"
   },
@@ -6716,6 +6954,7 @@
       "macos",
       "freemium"
     ],
+    "featured": false,
     "id": "tools/bbedit",
     "path": "references/tools/bbedit.md"
   },
@@ -6746,6 +6985,7 @@
       "web",
       "freemium"
     ],
+    "featured": false,
     "id": "tools/bear",
     "path": "references/tools/bear.md"
   },
@@ -6772,6 +7012,7 @@
       "linux",
       "open-source"
     ],
+    "featured": false,
     "id": "tools/binderus",
     "path": "references/tools/binderus.md"
   },
@@ -6799,6 +7040,7 @@
       "cli",
       "freemium"
     ],
+    "featured": false,
     "id": "tools/blackbear",
     "path": "references/tools/blackbear.md"
   },
@@ -6825,6 +7067,7 @@
       "free",
       "open-source"
     ],
+    "featured": false,
     "id": "tools/blogatto",
     "path": "references/tools/blogatto.md"
   },
@@ -6849,6 +7092,7 @@
       "macos",
       "paid"
     ],
+    "featured": false,
     "id": "tools/blogbook",
     "path": "references/tools/blogbook.md"
   },
@@ -6873,6 +7117,7 @@
       "cli",
       "open-source"
     ],
+    "featured": false,
     "id": "tools/blogmore",
     "path": "references/tools/blogmore.md"
   },
@@ -6897,6 +7142,7 @@
       "cli",
       "open-source"
     ],
+    "featured": false,
     "id": "tools/blogr",
     "path": "references/tools/blogr.md"
   },
@@ -6924,6 +7170,7 @@
       "free",
       "open-source"
     ],
+    "featured": false,
     "id": "tools/bokuchi",
     "path": "references/tools/bokuchi.md"
   },
@@ -6951,6 +7198,7 @@
       "ios",
       "paid"
     ],
+    "featured": false,
     "id": "tools/breveto",
     "path": "references/tools/breveto.md"
   },
@@ -6975,6 +7223,7 @@
       "android",
       "web"
     ],
+    "featured": false,
     "id": "tools/bundled-notes",
     "path": "references/tools/bundled-notes.md"
   },
@@ -7004,6 +7253,7 @@
       "macos",
       "ios"
     ],
+    "featured": false,
     "id": "tools/byword",
     "path": "references/tools/byword.md"
   },
@@ -7031,6 +7281,7 @@
       "android",
       "web"
     ],
+    "featured": false,
     "id": "tools/caliu",
     "path": "references/tools/caliu.md"
   },
@@ -7062,6 +7313,7 @@
       "linux",
       "paid"
     ],
+    "featured": false,
     "id": "tools/caret",
     "path": "references/tools/caret.md"
   },
@@ -7085,6 +7337,7 @@
       "macos",
       "open-source"
     ],
+    "featured": false,
     "id": "tools/cheaters",
     "path": "references/tools/cheaters.md"
   },
@@ -7111,6 +7364,7 @@
       "macos",
       "freemium"
     ],
+    "featured": false,
     "id": "tools/cirrus",
     "path": "references/tools/cirrus.md"
   },
@@ -7133,6 +7387,7 @@
       "lisp",
       "open-source"
     ],
+    "featured": false,
     "id": "tools/cl-cmark",
     "path": "references/tools/cl-cmark.md"
   },
@@ -7159,6 +7414,7 @@
       "free",
       "open-source"
     ],
+    "featured": false,
     "id": "tools/clearly",
     "path": "references/tools/clearly.md"
   },
@@ -7185,6 +7441,7 @@
       "cli",
       "open-source"
     ],
+    "featured": false,
     "id": "tools/cmark",
     "path": "references/tools/cmark.md"
   },
@@ -7210,6 +7467,7 @@
       "javascript",
       "open-source"
     ],
+    "featured": false,
     "id": "tools/codemirror",
     "path": "references/tools/codemirror.md"
   },
@@ -7240,6 +7498,7 @@
       "paid",
       "ai"
     ],
+    "featured": false,
     "id": "tools/coffee",
     "path": "references/tools/coffee.md"
   },
@@ -7264,6 +7523,7 @@
       "editor",
       "macos"
     ],
+    "featured": false,
     "id": "tools/cogito",
     "path": "references/tools/cogito.md"
   },
@@ -7286,6 +7546,7 @@
       "editor",
       "web"
     ],
+    "featured": false,
     "id": "tools/colibri",
     "path": "references/tools/colibri.md"
   },
@@ -7307,6 +7568,7 @@
       "editor",
       "open-source"
     ],
+    "featured": false,
     "id": "tools/collabmd",
     "path": "references/tools/collabmd.md"
   },
@@ -7331,6 +7593,7 @@
       "web",
       "ai"
     ],
+    "featured": false,
     "id": "tools/composer-md",
     "path": "references/tools/composer-md.md"
   },
@@ -7353,6 +7616,7 @@
       "editor",
       "macos"
     ],
+    "featured": false,
     "id": "tools/cordelia",
     "path": "references/tools/cordelia.md"
   },
@@ -7373,6 +7637,7 @@
       "tool",
       "open-source"
     ],
+    "featured": false,
     "id": "tools/criticmarkup",
     "path": "references/tools/criticmarkup.md"
   },
@@ -7395,6 +7660,7 @@
       "web",
       "free"
     ],
+    "featured": false,
     "id": "tools/csv-to-markdown",
     "path": "references/tools/csv-to-markdown.md"
   },
@@ -7421,6 +7687,7 @@
       "macos",
       "freemium"
     ],
+    "featured": false,
     "id": "tools/curio",
     "path": "references/tools/curio.md"
   },
@@ -7446,6 +7713,7 @@
       "macos",
       "ios"
     ],
+    "featured": false,
     "id": "tools/cyberwriter",
     "path": "references/tools/cyberwriter.md"
   },
@@ -7472,6 +7740,7 @@
       "macos",
       "free"
     ],
+    "featured": false,
     "id": "tools/dackel",
     "path": "references/tools/dackel.md"
   },
@@ -7500,6 +7769,7 @@
       "web",
       "paid"
     ],
+    "featured": false,
     "id": "tools/daracms",
     "path": "references/tools/daracms.md"
   },
@@ -7524,6 +7794,7 @@
       "cli",
       "open-source"
     ],
+    "featured": false,
     "id": "tools/daux-io",
     "path": "references/tools/daux-io.md"
   },
@@ -7548,6 +7819,7 @@
       "slides",
       "web"
     ],
+    "featured": false,
     "id": "tools/deckless",
     "path": "references/tools/deckless.md"
   },
@@ -7574,6 +7846,7 @@
       "ios",
       "paid"
     ],
+    "featured": false,
     "id": "tools/deckset",
     "path": "references/tools/deckset.md"
   },
@@ -7597,6 +7870,7 @@
       "converter",
       "web"
     ],
+    "featured": false,
     "id": "tools/defuddle",
     "path": "references/tools/defuddle.md"
   },
@@ -7623,6 +7897,7 @@
       "ios",
       "paid"
     ],
+    "featured": false,
     "id": "tools/devonthink",
     "path": "references/tools/devonthink.md"
   },
@@ -7647,6 +7922,7 @@
       "android",
       "open-source"
     ],
+    "featured": false,
     "id": "tools/diary-bill-farmer",
     "path": "references/tools/diary-bill-farmer.md"
   },
@@ -7669,6 +7945,7 @@
       "web",
       "free"
     ],
+    "featured": false,
     "id": "tools/dillinger",
     "path": "references/tools/dillinger.md"
   },
@@ -7692,6 +7969,7 @@
       "editor",
       "macos"
     ],
+    "featured": false,
     "id": "tools/dinkus",
     "path": "references/tools/dinkus.md"
   },
@@ -7717,6 +7995,7 @@
       "free",
       "open-source"
     ],
+    "featured": false,
     "id": "tools/divan",
     "path": "references/tools/divan.md"
   },
@@ -7742,6 +8021,7 @@
       "free",
       "open-source"
     ],
+    "featured": false,
     "id": "tools/docmd",
     "path": "references/tools/docmd.md"
   },
@@ -7769,6 +8049,7 @@
       "cli",
       "open-source"
     ],
+    "featured": false,
     "id": "tools/docusaurus",
     "path": "references/tools/docusaurus.md"
   },
@@ -7799,6 +8080,7 @@
       "free",
       "open-source"
     ],
+    "featured": false,
     "id": "tools/dodeca",
     "path": "references/tools/dodeca.md"
   },
@@ -7822,6 +8104,7 @@
       "free",
       "open-source"
     ],
+    "featured": false,
     "id": "tools/downright",
     "path": "references/tools/downright.md"
   },
@@ -7846,6 +8129,7 @@
       "editor",
       "android"
     ],
+    "featured": false,
     "id": "tools/drafting",
     "path": "references/tools/drafting.md"
   },
@@ -7872,6 +8156,7 @@
       "ios",
       "freemium"
     ],
+    "featured": false,
     "id": "tools/drafts",
     "path": "references/tools/drafts.md"
   },
@@ -7893,6 +8178,7 @@
       "notes",
       "open-source"
     ],
+    "featured": false,
     "id": "tools/dumbnote",
     "path": "references/tools/dumbnote.md"
   },
@@ -7916,6 +8202,7 @@
       "java",
       "open-source"
     ],
+    "featured": false,
     "id": "tools/easymark",
     "path": "references/tools/easymark.md"
   },
@@ -7938,6 +8225,7 @@
       "macos",
       "open-source"
     ],
+    "featured": false,
     "id": "tools/edgemark",
     "path": "references/tools/edgemark.md"
   },
@@ -7961,6 +8249,7 @@
       "web",
       "open-source"
     ],
+    "featured": false,
     "id": "tools/editor-md",
     "path": "references/tools/editor-md.md"
   },
@@ -7983,6 +8272,7 @@
       "ios",
       "paid"
     ],
+    "featured": false,
     "id": "tools/editorial",
     "path": "references/tools/editorial.md"
   },
@@ -8004,6 +8294,7 @@
       "editor",
       "cli"
     ],
+    "featured": false,
     "id": "tools/editxr",
     "path": "references/tools/editxr.md"
   },
@@ -8025,6 +8316,7 @@
       "editor",
       "macos"
     ],
+    "featured": false,
     "id": "tools/edmund",
     "path": "references/tools/edmund.md"
   },
@@ -8050,6 +8342,7 @@
       "ios",
       "android"
     ],
+    "featured": false,
     "id": "tools/effie",
     "path": "references/tools/effie.md"
   },
@@ -8072,6 +8365,7 @@
       "cli",
       "open-source"
     ],
+    "featured": false,
     "id": "tools/ekphos",
     "path": "references/tools/ekphos.md"
   },
@@ -8095,6 +8389,7 @@
       "notes",
       "android"
     ],
+    "featured": false,
     "id": "tools/enwrite",
     "path": "references/tools/enwrite.md"
   },
@@ -8116,6 +8411,7 @@
       "static-site",
       "open-source"
     ],
+    "featured": false,
     "id": "tools/eziwiki",
     "path": "references/tools/eziwiki.md"
   },
@@ -8137,6 +8433,7 @@
       "editor",
       "open-source"
     ],
+    "featured": false,
     "id": "tools/ferrite",
     "path": "references/tools/ferrite.md"
   },
@@ -8162,6 +8459,7 @@
       "ios",
       "paid"
     ],
+    "featured": false,
     "id": "tools/finis",
     "path": "references/tools/finis.md"
   },
@@ -8194,6 +8492,7 @@
       "freemium",
       "open-source"
     ],
+    "featured": false,
     "id": "tools/flowershow",
     "path": "references/tools/flowershow.md"
   },
@@ -8227,6 +8526,7 @@
       "open-source",
       "free"
     ],
+    "featured": false,
     "id": "tools/flutter-markdown-editor",
     "path": "references/tools/flutter-markdown-editor.md"
   },
@@ -8249,6 +8549,7 @@
       "macos",
       "ios"
     ],
+    "featured": false,
     "id": "tools/foldnotes",
     "path": "references/tools/foldnotes.md"
   },
@@ -8269,6 +8570,7 @@
       "tool",
       "open-source"
     ],
+    "featured": false,
     "id": "tools/fountain",
     "path": "references/tools/fountain.md"
   },
@@ -8292,6 +8594,7 @@
       "ios",
       "open-source"
     ],
+    "featured": false,
     "id": "tools/fsnotes",
     "path": "references/tools/fsnotes.md"
   },
@@ -8317,6 +8620,7 @@
       "ios",
       "android"
     ],
+    "featured": false,
     "id": "tools/futo-notes",
     "path": "references/tools/futo-notes.md"
   },
@@ -8348,6 +8652,7 @@
       "cli",
       "open-source"
     ],
+    "featured": false,
     "id": "tools/gatsby",
     "path": "references/tools/gatsby.md"
   },
@@ -8369,6 +8674,7 @@
       "editor",
       "open-source"
     ],
+    "featured": false,
     "id": "tools/ghostmd",
     "path": "references/tools/ghostmd.md"
   },
@@ -8394,6 +8700,7 @@
       "linux",
       "open-source"
     ],
+    "featured": false,
     "id": "tools/ghostwriter",
     "path": "references/tools/ghostwriter.md"
   },
@@ -8416,6 +8723,7 @@
       "web",
       "freemium"
     ],
+    "featured": false,
     "id": "tools/gitbook",
     "path": "references/tools/gitbook.md"
   },
@@ -8439,6 +8747,7 @@
       "library",
       "open-source"
     ],
+    "featured": false,
     "id": "tools/github-markdown-css",
     "path": "references/tools/github-markdown-css.md"
   },
@@ -8465,6 +8774,7 @@
       "web",
       "free"
     ],
+    "featured": false,
     "id": "tools/github-pages",
     "path": "references/tools/github-pages.md"
   },
@@ -8490,6 +8800,7 @@
       "ios",
       "open-source"
     ],
+    "featured": false,
     "id": "tools/gitjournal",
     "path": "references/tools/gitjournal.md"
   },
@@ -8512,6 +8823,7 @@
       "ios",
       "android"
     ],
+    "featured": false,
     "id": "tools/gitwriter",
     "path": "references/tools/gitwriter.md"
   },
@@ -8543,6 +8855,7 @@
       "open-source",
       "ai"
     ],
+    "featured": false,
     "id": "tools/glyph",
     "path": "references/tools/glyph.md"
   },
@@ -8573,6 +8886,7 @@
       "free",
       "open-source"
     ],
+    "featured": false,
     "id": "tools/gnu-emacs",
     "path": "references/tools/gnu-emacs.md"
   },
@@ -8602,6 +8916,7 @@
       "free",
       "open-source"
     ],
+    "featured": false,
     "id": "tools/hackmyresume",
     "path": "references/tools/hackmyresume.md"
   },
@@ -8629,6 +8944,7 @@
       "notes",
       "open-source"
     ],
+    "featured": false,
     "id": "tools/hal-md",
     "path": "references/tools/hal-md.md"
   },
@@ -8656,6 +8972,7 @@
       "web",
       "open-source"
     ],
+    "featured": false,
     "id": "tools/haptic",
     "path": "references/tools/haptic.md"
   },
@@ -8685,6 +9002,7 @@
       "macos",
       "free"
     ],
+    "featured": false,
     "id": "tools/header",
     "path": "references/tools/header.md"
   },
@@ -8711,6 +9029,7 @@
       "web",
       "free"
     ],
+    "featured": false,
     "id": "tools/heck-yes-markdown",
     "path": "references/tools/heck-yes-markdown.md"
   },
@@ -8744,6 +9063,7 @@
       "web",
       "open-source"
     ],
+    "featured": false,
     "id": "tools/hedgedoc",
     "path": "references/tools/hedgedoc.md"
   },
@@ -8774,6 +9094,7 @@
       "tool",
       "notes"
     ],
+    "featured": false,
     "id": "tools/helixnotes",
     "path": "references/tools/helixnotes.md"
   },
@@ -8805,6 +9126,7 @@
       "free",
       "ai"
     ],
+    "featured": false,
     "id": "tools/hermesmarkdown",
     "path": "references/tools/hermesmarkdown.md"
   },
@@ -8826,6 +9148,7 @@
       "web",
       "paid"
     ],
+    "featured": false,
     "id": "tools/heroku",
     "path": "references/tools/heroku.md"
   },
@@ -8859,6 +9182,7 @@
       "free",
       "open-source"
     ],
+    "featured": false,
     "id": "tools/hexo",
     "path": "references/tools/hexo.md"
   },
@@ -8887,6 +9211,7 @@
       "free",
       "open-source"
     ],
+    "featured": false,
     "id": "tools/hike",
     "path": "references/tools/hike.md"
   },
@@ -8907,6 +9232,7 @@
       "tool",
       "static-site"
     ],
+    "featured": false,
     "id": "tools/hotdog-cms",
     "path": "references/tools/hotdog-cms.md"
   },
@@ -8931,6 +9257,7 @@
       "python",
       "open-source"
     ],
+    "featured": false,
     "id": "tools/html2text",
     "path": "references/tools/html2text.md"
   },
@@ -8953,6 +9280,7 @@
       "cli",
       "open-source"
     ],
+    "featured": false,
     "id": "tools/hugo",
     "path": "references/tools/hugo.md"
   },
@@ -8975,6 +9303,7 @@
       "cli",
       "open-source"
     ],
+    "featured": false,
     "id": "tools/hydephp",
     "path": "references/tools/hydephp.md"
   },
@@ -8997,6 +9326,7 @@
       "macos",
       "ios"
     ],
+    "featured": false,
     "id": "tools/hyperdeck",
     "path": "references/tools/hyperdeck.md"
   },
@@ -9017,6 +9347,7 @@
       "tool",
       "ai"
     ],
+    "featured": false,
     "id": "tools/hypermarkdown",
     "path": "references/tools/hypermarkdown.md"
   },
@@ -9044,6 +9375,7 @@
       "android",
       "paid"
     ],
+    "featured": false,
     "id": "tools/ia-writer",
     "path": "references/tools/ia-writer.md"
   },
@@ -9073,6 +9405,7 @@
       "android",
       "paid"
     ],
+    "featured": false,
     "id": "tools/inkdrop",
     "path": "references/tools/inkdrop.md"
   },
@@ -9100,6 +9433,7 @@
       "macos",
       "free"
     ],
+    "featured": false,
     "id": "tools/inkio",
     "path": "references/tools/inkio.md"
   },
@@ -9124,6 +9458,7 @@
       "linux",
       "freemium"
     ],
+    "featured": false,
     "id": "tools/inkwell",
     "path": "references/tools/inkwell.md"
   },
@@ -9150,6 +9485,7 @@
       "web",
       "free"
     ],
+    "featured": false,
     "id": "tools/interactive-markdown-editor-wds",
     "path": "references/tools/interactive-markdown-editor-wds.md"
   },
@@ -9178,6 +9514,7 @@
       "cli",
       "open-source"
     ],
+    "featured": false,
     "id": "tools/jekyll",
     "path": "references/tools/jekyll.md"
   },
@@ -9207,6 +9544,7 @@
       "android",
       "open-source"
     ],
+    "featured": false,
     "id": "tools/joplin",
     "path": "references/tools/joplin.md"
   },
@@ -9234,6 +9572,7 @@
       "android",
       "freemium"
     ],
+    "featured": false,
     "id": "tools/jotterpad",
     "path": "references/tools/jotterpad.md"
   },
@@ -9258,6 +9597,7 @@
       "web",
       "history"
     ],
+    "featured": false,
     "id": "tools/jottit",
     "path": "references/tools/jottit.md"
   },
@@ -9287,6 +9627,7 @@
       "free",
       "open-source"
     ],
+    "featured": false,
     "id": "tools/keenwrite",
     "path": "references/tools/keenwrite.md"
   },
@@ -9315,6 +9656,7 @@
       "free",
       "open-source"
     ],
+    "featured": false,
     "id": "tools/kept",
     "path": "references/tools/kept.md"
   },
@@ -9342,6 +9684,7 @@
       "macos",
       "paid"
     ],
+    "featured": false,
     "id": "tools/keyboard-maestro",
     "path": "references/tools/keyboard-maestro.md"
   },
@@ -9370,6 +9713,7 @@
       "free",
       "open-source"
     ],
+    "featured": false,
     "id": "tools/khi",
     "path": "references/tools/khi.md"
   },
@@ -9395,6 +9739,7 @@
       "web",
       "free"
     ],
+    "featured": false,
     "id": "tools/kinetic-notes",
     "path": "references/tools/kinetic-notes.md"
   },
@@ -9419,6 +9764,7 @@
       "linux",
       "ios"
     ],
+    "featured": false,
     "id": "tools/kolada",
     "path": "references/tools/kolada.md"
   },
@@ -9444,6 +9790,7 @@
       "free",
       "open-source"
     ],
+    "featured": false,
     "id": "tools/kova",
     "path": "references/tools/kova.md"
   },
@@ -9466,6 +9813,7 @@
       "converter",
       "open-source"
     ],
+    "featured": false,
     "id": "tools/kramdown",
     "path": "references/tools/kramdown.md"
   },
@@ -9488,6 +9836,7 @@
       "cli",
       "open-source"
     ],
+    "featured": false,
     "id": "tools/landslide",
     "path": "references/tools/landslide.md"
   },
@@ -9511,6 +9860,7 @@
       "notes",
       "android"
     ],
+    "featured": false,
     "id": "tools/leaf-note",
     "path": "references/tools/leaf-note.md"
   },
@@ -9532,6 +9882,7 @@
       "web",
       "freemium"
     ],
+    "featured": false,
     "id": "tools/leanpub",
     "path": "references/tools/leanpub.md"
   },
@@ -9564,6 +9915,7 @@
       "ios",
       "paid"
     ],
+    "featured": false,
     "id": "tools/leif",
     "path": "references/tools/leif.md"
   },
@@ -9591,6 +9943,7 @@
       "cli",
       "open-source"
     ],
+    "featured": false,
     "id": "tools/linkedin-md",
     "path": "references/tools/linkedin-md.md"
   },
@@ -9612,6 +9965,7 @@
       "library",
       "web"
     ],
+    "featured": false,
     "id": "tools/lobster-js",
     "path": "references/tools/lobster-js.md"
   },
@@ -9633,6 +9987,7 @@
       "notes",
       "macos"
     ],
+    "featured": false,
     "id": "tools/localeditor",
     "path": "references/tools/localeditor.md"
   },
@@ -9659,6 +10014,7 @@
       "android",
       "open-source"
     ],
+    "featured": false,
     "id": "tools/logseq",
     "path": "references/tools/logseq.md"
   },
@@ -9680,6 +10036,7 @@
       "notes",
       "ai"
     ],
+    "featured": false,
     "id": "tools/lumen",
     "path": "references/tools/lumen.md"
   },
@@ -9702,6 +10059,7 @@
       "windows",
       "macos"
     ],
+    "featured": false,
     "id": "tools/lumina",
     "path": "references/tools/lumina.md"
   },
@@ -9723,6 +10081,7 @@
       "editor",
       "web"
     ],
+    "featured": false,
     "id": "tools/lydie",
     "path": "references/tools/lydie.md"
   },
@@ -9746,6 +10105,7 @@
       "free",
       "open-source"
     ],
+    "featured": false,
     "id": "tools/macdown",
     "path": "references/tools/macdown.md"
   },
@@ -9772,6 +10132,7 @@
       "free",
       "open-source"
     ],
+    "featured": false,
     "id": "tools/macdown-3000",
     "path": "references/tools/macdown-3000.md"
   },
@@ -9793,6 +10154,7 @@
       "macos",
       "paid"
     ],
+    "featured": false,
     "id": "tools/macmd-viewer",
     "path": "references/tools/macmd-viewer.md"
   },
@@ -9814,6 +10176,7 @@
       "static-site",
       "open-source"
     ],
+    "featured": false,
     "id": "tools/madblog",
     "path": "references/tools/madblog.md"
   },
@@ -9837,6 +10200,7 @@
       "macos",
       "paid"
     ],
+    "featured": false,
     "id": "tools/mailmate",
     "path": "references/tools/mailmate.md"
   },
@@ -9857,6 +10221,7 @@
       "tool",
       "static-site"
     ],
+    "featured": false,
     "id": "tools/makko",
     "path": "references/tools/makko.md"
   },
@@ -9879,6 +10244,7 @@
       "web",
       "open-source"
     ],
+    "featured": false,
     "id": "tools/many-notes",
     "path": "references/tools/many-notes.md"
   },
@@ -9900,6 +10266,7 @@
       "editor",
       "open-source"
     ],
+    "featured": false,
     "id": "tools/marco",
     "path": "references/tools/marco.md"
   },
@@ -9929,6 +10296,7 @@
       "freemium",
       "ai"
     ],
+    "featured": false,
     "id": "tools/mardo",
     "path": "references/tools/mardo.md"
   },
@@ -9950,6 +10318,7 @@
       "notes",
       "macos"
     ],
+    "featured": false,
     "id": "tools/margin",
     "path": "references/tools/margin.md"
   },
@@ -9972,6 +10341,7 @@
       "linux",
       "open-source"
     ],
+    "featured": false,
     "id": "tools/mark-my-words",
     "path": "references/tools/mark-my-words.md"
   },
@@ -10003,6 +10373,7 @@
       "free",
       "open-source"
     ],
+    "featured": false,
     "id": "tools/mark-us-down",
     "path": "references/tools/mark-us-down.md"
   },
@@ -10028,6 +10399,7 @@
       "free",
       "open-source"
     ],
+    "featured": false,
     "id": "tools/marka",
     "path": "references/tools/marka.md"
   },
@@ -10053,6 +10425,7 @@
       "free",
       "open-source"
     ],
+    "featured": false,
     "id": "tools/marka-md",
     "path": "references/tools/marka-md.md"
   },
@@ -10076,6 +10449,7 @@
       "android",
       "open-source"
     ],
+    "featured": false,
     "id": "tools/markdeditor",
     "path": "references/tools/markdeditor.md"
   },
@@ -10107,6 +10481,7 @@
       "web",
       "freemium"
     ],
+    "featured": false,
     "id": "tools/markdific",
     "path": "references/tools/markdific.md"
   },
@@ -10132,6 +10507,7 @@
       "open-source",
       "microsoft"
     ],
+    "featured": false,
     "id": "tools/markdig",
     "path": "references/tools/markdig.md"
   },
@@ -10156,6 +10532,7 @@
       "docs",
       "open-source"
     ],
+    "featured": false,
     "id": "tools/markdoc",
     "path": "references/tools/markdoc.md"
   },
@@ -10181,6 +10558,7 @@
       "free",
       "open-source"
     ],
+    "featured": false,
     "id": "tools/markdown-here",
     "path": "references/tools/markdown-here.md"
   },
@@ -10205,6 +10583,7 @@
       "javascript",
       "open-source"
     ],
+    "featured": false,
     "id": "tools/markdown-it",
     "path": "references/tools/markdown-it.md"
   },
@@ -10230,6 +10609,7 @@
       "web",
       "free"
     ],
+    "featured": false,
     "id": "tools/markdown-lipsum",
     "path": "references/tools/markdown-lipsum.md"
   },
@@ -10252,6 +10632,7 @@
       "web",
       "free"
     ],
+    "featured": false,
     "id": "tools/markdown-live-preview",
     "path": "references/tools/markdown-live-preview.md"
   },
@@ -10275,6 +10656,7 @@
       "editor",
       "open-source"
     ],
+    "featured": false,
     "id": "tools/markdown-mode",
     "path": "references/tools/markdown-mode.md"
   },
@@ -10298,6 +10680,7 @@
       "android",
       "freemium"
     ],
+    "featured": false,
     "id": "tools/markdown-mono",
     "path": "references/tools/markdown-mono.md"
   },
@@ -10320,6 +10703,7 @@
       "windows",
       "paid"
     ],
+    "featured": false,
     "id": "tools/markdown-monster",
     "path": "references/tools/markdown-monster.md"
   },
@@ -10341,6 +10725,7 @@
       "notes",
       "open-source"
     ],
+    "featured": false,
     "id": "tools/markdown-neuraxis",
     "path": "references/tools/markdown-neuraxis.md"
   },
@@ -10361,6 +10746,7 @@
       "tool",
       "open-source"
     ],
+    "featured": false,
     "id": "tools/markdown-outliner",
     "path": "references/tools/markdown-outliner.md"
   },
@@ -10387,6 +10773,7 @@
       "rust",
       "open-source"
     ],
+    "featured": false,
     "id": "tools/markdown-rs",
     "path": "references/tools/markdown-rs.md"
   },
@@ -10410,6 +10797,7 @@
       "converter",
       "open-source"
     ],
+    "featured": false,
     "id": "tools/markdown-to-pdf",
     "path": "references/tools/markdown-to-pdf.md"
   },
@@ -10438,6 +10826,7 @@
       "free",
       "javascript"
     ],
+    "featured": false,
     "id": "tools/markdowndb",
     "path": "references/tools/markdowndb.md"
   },
@@ -10463,6 +10852,7 @@
       "library",
       "open-source"
     ],
+    "featured": false,
     "id": "tools/markdownlint",
     "path": "references/tools/markdownlint.md"
   },
@@ -10487,6 +10877,7 @@
       "linux",
       "free"
     ],
+    "featured": false,
     "id": "tools/markdownmate",
     "path": "references/tools/markdownmate.md"
   },
@@ -10509,6 +10900,7 @@
       "windows",
       "freemium"
     ],
+    "featured": false,
     "id": "tools/markdownpad",
     "path": "references/tools/markdownpad.md"
   },
@@ -10531,6 +10923,7 @@
       "web",
       "paid"
     ],
+    "featured": false,
     "id": "tools/markdowntopdf",
     "path": "references/tools/markdowntopdf.md"
   },
@@ -10552,6 +10945,7 @@
       "web",
       "free"
     ],
+    "featured": false,
     "id": "tools/markdownutils-diff",
     "path": "references/tools/markdownutils-diff.md"
   },
@@ -10578,6 +10972,7 @@
       "macos",
       "paid"
     ],
+    "featured": false,
     "id": "tools/marked",
     "path": "references/tools/marked.md"
   },
@@ -10602,6 +10997,7 @@
       "cli",
       "open-source"
     ],
+    "featured": false,
     "id": "tools/marked-js",
     "path": "references/tools/marked-js.md"
   },
@@ -10626,6 +11022,7 @@
       "macos",
       "paid"
     ],
+    "featured": false,
     "id": "tools/marked-ql",
     "path": "references/tools/marked-ql.md"
   },
@@ -10649,6 +11046,7 @@
       "web",
       "freemium"
     ],
+    "featured": false,
     "id": "tools/marked-share",
     "path": "references/tools/marked-share.md"
   },
@@ -10672,6 +11070,7 @@
       "free",
       "open-source"
     ],
+    "featured": false,
     "id": "tools/markedit",
     "path": "references/tools/markedit.md"
   },
@@ -10700,6 +11099,7 @@
       "microsoft",
       "ai"
     ],
+    "featured": false,
     "id": "tools/markitdown",
     "path": "references/tools/markitdown.md"
   },
@@ -10721,6 +11121,7 @@
       "editor",
       "macos"
     ],
+    "featured": false,
     "id": "tools/markjason",
     "path": "references/tools/markjason.md"
   },
@@ -10742,6 +11143,7 @@
       "editor",
       "cli"
     ],
+    "featured": false,
     "id": "tools/markln",
     "path": "references/tools/markln.md"
   },
@@ -10762,6 +11164,7 @@
       "tool",
       "open-source"
     ],
+    "featured": false,
     "id": "tools/markmello",
     "path": "references/tools/markmello.md"
   },
@@ -10786,6 +11189,7 @@
       "linux",
       "open-source"
     ],
+    "featured": false,
     "id": "tools/marknote",
     "path": "references/tools/marknote.md"
   },
@@ -10810,6 +11214,7 @@
       "android",
       "open-source"
     ],
+    "featured": false,
     "id": "tools/marknote-android",
     "path": "references/tools/marknote-android.md"
   },
@@ -10835,6 +11240,7 @@
       "android",
       "open-source"
     ],
+    "featured": false,
     "id": "tools/markor",
     "path": "references/tools/markor.md"
   },
@@ -10857,6 +11263,7 @@
       "web",
       "open-source"
     ],
+    "featured": false,
     "id": "tools/markoun",
     "path": "references/tools/markoun.md"
   },
@@ -10880,6 +11287,7 @@
       "macos",
       "linux"
     ],
+    "featured": false,
     "id": "tools/markpad",
     "path": "references/tools/markpad.md"
   },
@@ -10903,6 +11311,7 @@
       "macos",
       "ios"
     ],
+    "featured": false,
     "id": "tools/markschrift",
     "path": "references/tools/markschrift.md"
   },
@@ -10923,6 +11332,7 @@
       "tool",
       "macos"
     ],
+    "featured": false,
     "id": "tools/markset",
     "path": "references/tools/markset.md"
   },
@@ -10957,6 +11367,7 @@
       "freemium",
       "eol"
     ],
+    "featured": false,
     "id": "tools/markslides",
     "path": "references/tools/markslides.md"
   },
@@ -10987,6 +11398,7 @@
       "free",
       "open-source"
     ],
+    "featured": false,
     "id": "tools/marktext",
     "path": "references/tools/marktext.md"
   },
@@ -11007,6 +11419,7 @@
       "tool",
       "editor"
     ],
+    "featured": false,
     "id": "tools/markup-editor",
     "path": "references/tools/markup-editor.md"
   },
@@ -11031,6 +11444,7 @@
       "linux",
       "free"
     ],
+    "featured": false,
     "id": "tools/markview",
     "path": "references/tools/markview.md"
   },
@@ -11052,6 +11466,7 @@
       "diagram",
       "web"
     ],
+    "featured": false,
     "id": "tools/markwhen",
     "path": "references/tools/markwhen.md"
   },
@@ -11074,6 +11489,7 @@
       "android",
       "open-source"
     ],
+    "featured": false,
     "id": "tools/markwon",
     "path": "references/tools/markwon.md"
   },
@@ -11108,6 +11524,7 @@
       "free",
       "open-source"
     ],
+    "featured": false,
     "id": "tools/marp",
     "path": "references/tools/marp.md"
   },
@@ -11135,6 +11552,7 @@
       "macos",
       "paid"
     ],
+    "featured": false,
     "id": "tools/marsedit",
     "path": "references/tools/marsedit.md"
   },
@@ -11159,6 +11577,7 @@
       "free",
       "open-source"
     ],
+    "featured": false,
     "id": "tools/masscode",
     "path": "references/tools/masscode.md"
   },
@@ -11184,6 +11603,7 @@
       "static-site",
       "open-source"
     ],
+    "featured": false,
     "id": "tools/material-for-mkdocs",
     "path": "references/tools/material-for-mkdocs.md"
   },
@@ -11208,6 +11628,7 @@
       "linux",
       "free"
     ],
+    "featured": false,
     "id": "tools/md-studio",
     "path": "references/tools/md-studio.md"
   },
@@ -11232,6 +11653,7 @@
       "macos",
       "paid"
     ],
+    "featured": false,
     "id": "tools/mdash",
     "path": "references/tools/mdash.md"
   },
@@ -11253,6 +11675,7 @@
       "web",
       "free"
     ],
+    "featured": false,
     "id": "tools/mdconvert-diff",
     "path": "references/tools/mdconvert-diff.md"
   },
@@ -11277,6 +11700,7 @@
       "cli",
       "open-source"
     ],
+    "featured": false,
     "id": "tools/mdl",
     "path": "references/tools/mdl.md"
   },
@@ -11299,6 +11723,7 @@
       "windows",
       "android"
     ],
+    "featured": false,
     "id": "tools/mdnote",
     "path": "references/tools/mdnote.md"
   },
@@ -11323,6 +11748,7 @@
       "macos",
       "open-source"
     ],
+    "featured": false,
     "id": "tools/mdp",
     "path": "references/tools/mdp.md"
   },
@@ -11346,6 +11772,7 @@
       "cli",
       "open-source"
     ],
+    "featured": false,
     "id": "tools/mdterm",
     "path": "references/tools/mdterm.md"
   },
@@ -11377,6 +11804,7 @@
       "ai",
       "freemium"
     ],
+    "featured": false,
     "id": "tools/mdvedit",
     "path": "references/tools/mdvedit.md"
   },
@@ -11402,6 +11830,7 @@
       "library",
       "open-source"
     ],
+    "featured": false,
     "id": "tools/mdx",
     "path": "references/tools/mdx.md"
   },
@@ -11424,6 +11853,7 @@
       "web",
       "open-source"
     ],
+    "featured": false,
     "id": "tools/memos",
     "path": "references/tools/memos.md"
   },
@@ -11446,6 +11876,7 @@
       "web",
       "free"
     ],
+    "featured": false,
     "id": "tools/merge2md",
     "path": "references/tools/merge2md.md"
   },
@@ -11469,6 +11900,7 @@
       "web",
       "open-source"
     ],
+    "featured": false,
     "id": "tools/mermaid",
     "path": "references/tools/mermaid.md"
   },
@@ -11493,6 +11925,7 @@
       "converter",
       "open-source"
     ],
+    "featured": false,
     "id": "tools/message-md",
     "path": "references/tools/message-md.md"
   },
@@ -11516,6 +11949,7 @@
       "ios",
       "open-source"
     ],
+    "featured": false,
     "id": "tools/miaoyan",
     "path": "references/tools/miaoyan.md"
   },
@@ -11539,6 +11973,7 @@
       "library",
       "open-source"
     ],
+    "featured": false,
     "id": "tools/micromark",
     "path": "references/tools/micromark.md"
   },
@@ -11561,6 +11996,7 @@
       "editor",
       "open-source"
     ],
+    "featured": false,
     "id": "tools/milkdown",
     "path": "references/tools/milkdown.md"
   },
@@ -11583,6 +12019,7 @@
       "open-source",
       "ai"
     ],
+    "featured": false,
     "id": "tools/mineru",
     "path": "references/tools/mineru.md"
   },
@@ -11604,6 +12041,7 @@
       "notes",
       "open-source"
     ],
+    "featured": false,
     "id": "tools/minoo",
     "path": "references/tools/minoo.md"
   },
@@ -11625,6 +12063,7 @@
       "android",
       "free"
     ],
+    "featured": false,
     "id": "tools/mixplorer",
     "path": "references/tools/mixplorer.md"
   },
@@ -11653,6 +12092,7 @@
       "cli",
       "open-source"
     ],
+    "featured": false,
     "id": "tools/mkdocs",
     "path": "references/tools/mkdocs.md"
   },
@@ -11674,6 +12114,7 @@
       "editor",
       "web"
     ],
+    "featured": false,
     "id": "tools/mkeditor",
     "path": "references/tools/mkeditor.md"
   },
@@ -11696,6 +12137,7 @@
       "windows",
       "open-source"
     ],
+    "featured": false,
     "id": "tools/monoleaf",
     "path": "references/tools/monoleaf.md"
   },
@@ -11718,6 +12160,7 @@
       "macos",
       "paid"
     ],
+    "featured": false,
     "id": "tools/mote",
     "path": "references/tools/mote.md"
   },
@@ -11739,6 +12182,7 @@
       "macos",
       "open-source"
     ],
+    "featured": false,
     "id": "tools/mud",
     "path": "references/tools/mud.md"
   },
@@ -11763,6 +12207,7 @@
       "converter",
       "open-source"
     ],
+    "featured": false,
     "id": "tools/multimarkdown",
     "path": "references/tools/multimarkdown.md"
   },
@@ -11787,6 +12232,7 @@
       "macos",
       "ios"
     ],
+    "featured": false,
     "id": "tools/multimarkdown-composer",
     "path": "references/tools/multimarkdown-composer.md"
   },
@@ -11811,6 +12257,7 @@
       "ios",
       "paid"
     ],
+    "featured": false,
     "id": "tools/mweb",
     "path": "references/tools/mweb.md"
   },
@@ -11834,6 +12281,7 @@
       "ios",
       "open-source"
     ],
+    "featured": false,
     "id": "tools/neon-vision-editor",
     "path": "references/tools/neon-vision-editor.md"
   },
@@ -11856,6 +12304,7 @@
       "android",
       "open-source"
     ],
+    "featured": false,
     "id": "tools/neutrinote",
     "path": "references/tools/neutrinote.md"
   },
@@ -11878,6 +12327,7 @@
       "ai",
       "open-source"
     ],
+    "featured": false,
     "id": "tools/neverwrite",
     "path": "references/tools/neverwrite.md"
   },
@@ -11903,6 +12353,7 @@
       "android",
       "open-source"
     ],
+    "featured": false,
     "id": "tools/nextcloud-notes",
     "path": "references/tools/nextcloud-notes.md"
   },
@@ -11925,6 +12376,7 @@
       "ai",
       "open-source"
     ],
+    "featured": false,
     "id": "tools/nimbalyst",
     "path": "references/tools/nimbalyst.md"
   },
@@ -11948,6 +12400,7 @@
       "converter",
       "open-source"
     ],
+    "featured": false,
     "id": "tools/node-pandoc",
     "path": "references/tools/node-pandoc.md"
   },
@@ -11978,6 +12431,7 @@
       "web",
       "open-source"
     ],
+    "featured": false,
     "id": "tools/nodebook",
     "path": "references/tools/nodebook.md"
   },
@@ -11999,6 +12453,7 @@
       "notes",
       "macos"
     ],
+    "featured": false,
     "id": "tools/nodes",
     "path": "references/tools/nodes.md"
   },
@@ -12026,6 +12481,7 @@
       "macos",
       "free"
     ],
+    "featured": false,
     "id": "tools/nota",
     "path": "references/tools/nota.md"
   },
@@ -12050,6 +12506,7 @@
       "linux",
       "free"
     ],
+    "featured": false,
     "id": "tools/notable",
     "path": "references/tools/notable.md"
   },
@@ -12080,6 +12537,7 @@
       "web",
       "freemium"
     ],
+    "featured": false,
     "id": "tools/notanic",
     "path": "references/tools/notanic.md"
   },
@@ -12110,6 +12568,7 @@
       "free",
       "open-source"
     ],
+    "featured": false,
     "id": "tools/notational-velocity",
     "path": "references/tools/notational-velocity.md"
   },
@@ -12132,6 +12591,7 @@
       "web",
       "free"
     ],
+    "featured": false,
     "id": "tools/notchpad",
     "path": "references/tools/notchpad.md"
   },
@@ -12159,6 +12619,7 @@
       "web",
       "free"
     ],
+    "featured": false,
     "id": "tools/noteapps",
     "path": "references/tools/noteapps.md"
   },
@@ -12183,6 +12644,7 @@
       "windows",
       "paid"
     ],
+    "featured": false,
     "id": "tools/notebooks",
     "path": "references/tools/notebooks.md"
   },
@@ -12205,6 +12667,7 @@
       "web",
       "open-source"
     ],
+    "featured": false,
     "id": "tools/notediscovery",
     "path": "references/tools/notediscovery.md"
   },
@@ -12227,6 +12690,7 @@
       "ios",
       "free"
     ],
+    "featured": false,
     "id": "tools/notelane",
     "path": "references/tools/notelane.md"
   },
@@ -12249,6 +12713,7 @@
       "macos",
       "free"
     ],
+    "featured": false,
     "id": "tools/notenik",
     "path": "references/tools/notenik.md"
   },
@@ -12273,6 +12738,7 @@
       "android",
       "open-source"
     ],
+    "featured": false,
     "id": "tools/notepad-farmerbb",
     "path": "references/tools/notepad-farmerbb.md"
   },
@@ -12296,6 +12762,7 @@
       "free",
       "open-source"
     ],
+    "featured": false,
     "id": "tools/notepad-plus-plus",
     "path": "references/tools/notepad-plus-plus.md"
   },
@@ -12318,6 +12785,7 @@
       "windows",
       "freemium"
     ],
+    "featured": false,
     "id": "tools/notepadmd",
     "path": "references/tools/notepadmd.md"
   },
@@ -12347,6 +12815,7 @@
       "web",
       "paid"
     ],
+    "featured": false,
     "id": "tools/noteplan",
     "path": "references/tools/noteplan.md"
   },
@@ -12371,6 +12840,7 @@
       "android",
       "open-source"
     ],
+    "featured": false,
     "id": "tools/notes-bill-farmer",
     "path": "references/tools/notes-bill-farmer.md"
   },
@@ -12392,6 +12862,7 @@
       "android",
       "open-source"
     ],
+    "featured": false,
     "id": "tools/notes-widget-for-markdown",
     "path": "references/tools/notes-widget-for-markdown.md"
   },
@@ -12416,6 +12887,7 @@
       "ios",
       "windows"
     ],
+    "featured": false,
     "id": "tools/noteshub",
     "path": "references/tools/noteshub.md"
   },
@@ -12438,6 +12910,7 @@
       "web",
       "open-source"
     ],
+    "featured": false,
     "id": "tools/notesme",
     "path": "references/tools/notesme.md"
   },
@@ -12475,6 +12948,7 @@
       "web",
       "open-source"
     ],
+    "featured": false,
     "id": "tools/notesnook",
     "path": "references/tools/notesnook.md"
   },
@@ -12503,6 +12977,7 @@
       "web",
       "freemium"
     ],
+    "featured": false,
     "id": "tools/notion",
     "path": "references/tools/notion.md"
   },
@@ -12524,6 +12999,7 @@
       "windows",
       "open-source"
     ],
+    "featured": false,
     "id": "tools/nppmarkdownpanel",
     "path": "references/tools/nppmarkdownpanel.md"
   },
@@ -12549,6 +13025,7 @@
       "free",
       "open-source"
     ],
+    "featured": false,
     "id": "tools/nvalt",
     "path": "references/tools/nvalt.md"
   },
@@ -12574,6 +13051,7 @@
       "macos",
       "paid"
     ],
+    "featured": false,
     "id": "tools/nvultra",
     "path": "references/tools/nvultra.md"
   },
@@ -12584,6 +13062,7 @@
     "aliases": [],
     "url": "https://obsidian.md/",
     "state": "active",
+    "featured": true,
     "source": "personal use",
     "added": "2026-11-22",
     "updated": "2026-11-29",
@@ -12628,6 +13107,7 @@
       "slides",
       "open-source"
     ],
+    "featured": false,
     "id": "tools/obsidian-advanced-slides",
     "path": "references/tools/obsidian-advanced-slides.md"
   },
@@ -12650,6 +13130,7 @@
       "macos",
       "paid"
     ],
+    "featured": false,
     "id": "tools/octarine",
     "path": "references/tools/octarine.md"
   },
@@ -12671,6 +13152,7 @@
       "editor",
       "ai"
     ],
+    "featured": false,
     "id": "tools/openknowledge",
     "path": "references/tools/openknowledge.md"
   },
@@ -12692,6 +13174,7 @@
       "editor",
       "ai"
     ],
+    "featured": false,
     "id": "tools/openmarkdown",
     "path": "references/tools/openmarkdown.md"
   },
@@ -12720,6 +13203,7 @@
       "free",
       "open-source"
     ],
+    "featured": false,
     "id": "tools/oryx",
     "path": "references/tools/oryx.md"
   },
@@ -12741,6 +13225,7 @@
       "notes",
       "open-source"
     ],
+    "featured": false,
     "id": "tools/otterly",
     "path": "references/tools/otterly.md"
   },
@@ -12762,6 +13247,7 @@
       "web",
       "open-source"
     ],
+    "featured": false,
     "id": "tools/otterwiki",
     "path": "references/tools/otterwiki.md"
   },
@@ -12783,6 +13269,7 @@
       "notes",
       "open-source"
     ],
+    "featured": false,
     "id": "tools/outl",
     "path": "references/tools/outl.md"
   },
@@ -12810,6 +13297,7 @@
       "linux",
       "open-source"
     ],
+    "featured": false,
     "id": "tools/pandoc",
     "path": "references/tools/pandoc.md"
   },
@@ -12840,6 +13328,7 @@
       "ios",
       "freemium"
     ],
+    "featured": false,
     "id": "tools/paper",
     "path": "references/tools/paper.md"
   },
@@ -12871,6 +13360,7 @@
       "free",
       "open-source"
     ],
+    "featured": false,
     "id": "tools/paperling",
     "path": "references/tools/paperling.md"
   },
@@ -12896,6 +13386,7 @@
       "library",
       "converter"
     ],
+    "featured": false,
     "id": "tools/parsedown",
     "path": "references/tools/parsedown.md"
   },
@@ -12923,6 +13414,7 @@
       "free",
       "open-source"
     ],
+    "featured": false,
     "id": "tools/paste-as-markdown",
     "path": "references/tools/paste-as-markdown.md"
   },
@@ -12956,6 +13448,7 @@
       "android",
       "paid"
     ],
+    "featured": false,
     "id": "tools/pellet",
     "path": "references/tools/pellet.md"
   },
@@ -12983,6 +13476,7 @@
       "converter",
       "open-source"
     ],
+    "featured": false,
     "id": "tools/php-markdown",
     "path": "references/tools/php-markdown.md"
   },
@@ -13011,6 +13505,7 @@
       "free",
       "open-source"
     ],
+    "featured": false,
     "id": "tools/pixel-and-paper",
     "path": "references/tools/pixel-and-paper.md"
   },
@@ -13042,6 +13537,7 @@
       "ios",
       "open-source"
     ],
+    "featured": false,
     "id": "tools/plainva",
     "path": "references/tools/plainva.md"
   },
@@ -13069,6 +13565,7 @@
       "free",
       "open-source"
     ],
+    "featured": false,
     "id": "tools/poe",
     "path": "references/tools/poe.md"
   },
@@ -13094,6 +13591,7 @@
       "free",
       "microsoft"
     ],
+    "featured": false,
     "id": "tools/powertoys-file-explorer",
     "path": "references/tools/powertoys-file-explorer.md"
   },
@@ -13122,6 +13620,7 @@
       "free",
       "open-source"
     ],
+    "featured": false,
     "id": "tools/presenterm",
     "path": "references/tools/presenterm.md"
   },
@@ -13148,6 +13647,7 @@
       "open-source",
       "free"
     ],
+    "featured": false,
     "id": "tools/prosemirror",
     "path": "references/tools/prosemirror.md"
   },
@@ -13171,6 +13671,7 @@
       "static-site",
       "open-source"
     ],
+    "featured": false,
     "id": "tools/pure-blog",
     "path": "references/tools/pure-blog.md"
   },
@@ -13195,6 +13696,7 @@
       "android",
       "ios"
     ],
+    "featured": false,
     "id": "tools/pure-writer",
     "path": "references/tools/pure-writer.md"
   },
@@ -13218,6 +13720,7 @@
       "cli",
       "open-source"
     ],
+    "featured": false,
     "id": "tools/python-markdown",
     "path": "references/tools/python-markdown.md"
   },
@@ -13248,6 +13751,7 @@
       "linux",
       "open-source"
     ],
+    "featured": false,
     "id": "tools/qownnotes",
     "path": "references/tools/qownnotes.md"
   },
@@ -13270,6 +13774,7 @@
       "static-site",
       "open-source"
     ],
+    "featured": false,
     "id": "tools/quarkdown",
     "path": "references/tools/quarkdown.md"
   },
@@ -13302,6 +13807,7 @@
       "free",
       "open-source"
     ],
+    "featured": false,
     "id": "tools/quarto",
     "path": "references/tools/quarto.md"
   },
@@ -13325,6 +13831,7 @@
       "android",
       "open-source"
     ],
+    "featured": false,
     "id": "tools/quillnote",
     "path": "references/tools/quillnote.md"
   },
@@ -13349,6 +13856,7 @@
       "android",
       "open-source"
     ],
+    "featured": false,
     "id": "tools/quillpad",
     "path": "references/tools/quillpad.md"
   },
@@ -13371,6 +13879,7 @@
       "web",
       "freemium"
     ],
+    "featured": false,
     "id": "tools/read-the-docs",
     "path": "references/tools/read-the-docs.md"
   },
@@ -13391,6 +13900,7 @@
       "tool",
       "macos"
     ],
+    "featured": false,
     "id": "tools/readdown",
     "path": "references/tools/readdown.md"
   },
@@ -13412,6 +13922,7 @@
       "library",
       "open-source"
     ],
+    "featured": false,
     "id": "tools/redcarpet",
     "path": "references/tools/redcarpet.md"
   },
@@ -13438,6 +13949,7 @@
       "free",
       "open-source"
     ],
+    "featured": false,
     "id": "tools/remark",
     "path": "references/tools/remark.md"
   },
@@ -13467,6 +13979,7 @@
       "cli",
       "open-source"
     ],
+    "featured": false,
     "id": "tools/remark-unified",
     "path": "references/tools/remark-unified.md"
   },
@@ -13490,6 +14003,7 @@
       "windows",
       "open-source"
     ],
+    "featured": false,
     "id": "tools/remarkable",
     "path": "references/tools/remarkable.md"
   },
@@ -13511,6 +14025,7 @@
       "editor",
       "web"
     ],
+    "featured": false,
     "id": "tools/rendermd",
     "path": "references/tools/rendermd.md"
   },
@@ -13533,6 +14048,7 @@
       "linux",
       "open-source"
     ],
+    "featured": false,
     "id": "tools/retext",
     "path": "references/tools/retext.md"
   },
@@ -13557,6 +14073,7 @@
       "free",
       "open-source"
     ],
+    "featured": false,
     "id": "tools/reveal-js",
     "path": "references/tools/reveal-js.md"
   },
@@ -13580,6 +14097,7 @@
       "renderer",
       "free"
     ],
+    "featured": false,
     "id": "tools/rich-markdown-diff",
     "path": "references/tools/rich-markdown-diff.md"
   },
@@ -13616,6 +14134,7 @@
       "android",
       "paid"
     ],
+    "featured": false,
     "id": "tools/roam-research",
     "path": "references/tools/roam-research.md"
   },
@@ -13646,6 +14165,7 @@
       "free",
       "open-source"
     ],
+    "featured": false,
     "id": "tools/rocin",
     "path": "references/tools/rocin.md"
   },
@@ -13671,6 +14191,7 @@
       "android",
       "open-source"
     ],
+    "featured": false,
     "id": "tools/ruslin",
     "path": "references/tools/ruslin.md"
   },
@@ -13696,6 +14217,7 @@
       "free",
       "open-source"
     ],
+    "featured": false,
     "id": "tools/sarala",
     "path": "references/tools/sarala.md"
   },
@@ -13717,6 +14239,7 @@
       "notes",
       "open-source"
     ],
+    "featured": false,
     "id": "tools/scratch",
     "path": "references/tools/scratch.md"
   },
@@ -13741,6 +14264,7 @@
       "ios",
       "paid"
     ],
+    "featured": false,
     "id": "tools/scrivener",
     "path": "references/tools/scrivener.md"
   },
@@ -13767,6 +14291,7 @@
       "free",
       "open-source"
     ],
+    "featured": false,
     "id": "tools/searchlink",
     "path": "references/tools/searchlink.md"
   },
@@ -13787,6 +14312,7 @@
       "tool",
       "notes"
     ],
+    "featured": false,
     "id": "tools/seychl",
     "path": "references/tools/seychl.md"
   },
@@ -13809,6 +14335,7 @@
       "cli",
       "open-source"
     ],
+    "featured": false,
     "id": "tools/shoin",
     "path": "references/tools/shoin.md"
   },
@@ -13831,6 +14358,7 @@
       "macos",
       "paid"
     ],
+    "featured": false,
     "id": "tools/sidenotes",
     "path": "references/tools/sidenotes.md"
   },
@@ -13859,6 +14387,7 @@
       "cli",
       "open-source"
     ],
+    "featured": false,
     "id": "tools/signal-jsonl-md",
     "path": "references/tools/signal-jsonl-md.md"
   },
@@ -13885,6 +14414,7 @@
       "free",
       "open-source"
     ],
+    "featured": false,
     "id": "tools/silentnotes",
     "path": "references/tools/silentnotes.md"
   },
@@ -13909,6 +14439,7 @@
       "web",
       "open-source"
     ],
+    "featured": false,
     "id": "tools/silverbullet",
     "path": "references/tools/silverbullet.md"
   },
@@ -13934,6 +14465,7 @@
       "free",
       "open-source"
     ],
+    "featured": false,
     "id": "tools/simple-markdown",
     "path": "references/tools/simple-markdown.md"
   },
@@ -13961,6 +14493,7 @@
       "web",
       "free"
     ],
+    "featured": false,
     "id": "tools/simplenote",
     "path": "references/tools/simplenote.md"
   },
@@ -13990,6 +14523,7 @@
       "freemium",
       "open-source"
     ],
+    "featured": false,
     "id": "tools/siyuan",
     "path": "references/tools/siyuan.md"
   },
@@ -14012,6 +14546,7 @@
       "macos",
       "free"
     ],
+    "featured": false,
     "id": "tools/skein",
     "path": "references/tools/skein.md"
   },
@@ -14034,6 +14569,7 @@
       "web",
       "open-source"
     ],
+    "featured": false,
     "id": "tools/slidev",
     "path": "references/tools/slidev.md"
   },
@@ -14056,6 +14592,7 @@
       "macos",
       "ios"
     ],
+    "featured": false,
     "id": "tools/smolpad",
     "path": "references/tools/smolpad.md"
   },
@@ -14083,6 +14620,7 @@
       "android",
       "open-source"
     ],
+    "featured": false,
     "id": "tools/sms-backup-md",
     "path": "references/tools/sms-backup-md.md"
   },
@@ -14109,6 +14647,7 @@
       "android",
       "free"
     ],
+    "featured": false,
     "id": "tools/solomd",
     "path": "references/tools/solomd.md"
   },
@@ -14131,6 +14670,7 @@
       "macos",
       "ios"
     ],
+    "featured": false,
     "id": "tools/soot",
     "path": "references/tools/soot.md"
   },
@@ -14153,6 +14693,7 @@
       "web",
       "free"
     ],
+    "featured": false,
     "id": "tools/stackedit",
     "path": "references/tools/stackedit.md"
   },
@@ -14175,6 +14716,7 @@
       "web",
       "freemium"
     ],
+    "featured": false,
     "id": "tools/standard-notes",
     "path": "references/tools/standard-notes.md"
   },
@@ -14198,6 +14740,7 @@
       "free",
       "open-source"
     ],
+    "featured": false,
     "id": "tools/subethaedit",
     "path": "references/tools/subethaedit.md"
   },
@@ -14222,6 +14765,7 @@
       "linux",
       "paid"
     ],
+    "featured": false,
     "id": "tools/sublime-text",
     "path": "references/tools/sublime-text.md"
   },
@@ -14244,6 +14788,7 @@
       "web",
       "freemium"
     ],
+    "featured": false,
     "id": "tools/supernotes",
     "path": "references/tools/supernotes.md"
   },
@@ -14266,6 +14811,7 @@
       "web",
       "free"
     ],
+    "featured": false,
     "id": "tools/sveltemark",
     "path": "references/tools/sveltemark.md"
   },
@@ -14288,6 +14834,7 @@
       "web",
       "ai"
     ],
+    "featured": false,
     "id": "tools/tablacognita",
     "path": "references/tools/tablacognita.md"
   },
@@ -14309,6 +14856,7 @@
       "macos",
       "paid"
     ],
+    "featured": false,
     "id": "tools/tableflip",
     "path": "references/tools/tableflip.md"
   },
@@ -14330,6 +14878,7 @@
       "converter",
       "web"
     ],
+    "featured": false,
     "id": "tools/tables-generator",
     "path": "references/tools/tables-generator.md"
   },
@@ -14357,6 +14906,7 @@
       "web",
       "open-source"
     ],
+    "featured": false,
     "id": "tools/tagspaces",
     "path": "references/tools/tagspaces.md"
   },
@@ -14380,6 +14930,7 @@
       "ios",
       "freemium"
     ],
+    "featured": false,
     "id": "tools/taio",
     "path": "references/tools/taio.md"
   },
@@ -14404,6 +14955,7 @@
       "linux",
       "open-source"
     ],
+    "featured": false,
     "id": "tools/tangent-notes",
     "path": "references/tools/tangent-notes.md"
   },
@@ -14425,6 +14977,7 @@
       "notes",
       "open-source"
     ],
+    "featured": false,
     "id": "tools/tape",
     "path": "references/tools/tape.md"
   },
@@ -14447,6 +15000,7 @@
       "macos",
       "ios"
     ],
+    "featured": false,
     "id": "tools/telescopo",
     "path": "references/tools/telescopo.md"
   },
@@ -14470,6 +15024,7 @@
       "ios",
       "freemium"
     ],
+    "featured": false,
     "id": "tools/textexpander",
     "path": "references/tools/textexpander.md"
   },
@@ -14490,6 +15045,7 @@
       "tool",
       "notes"
     ],
+    "featured": false,
     "id": "tools/tine",
     "path": "references/tools/tine.md"
   },
@@ -14512,6 +15068,7 @@
       "editor",
       "open-source"
     ],
+    "featured": false,
     "id": "tools/tiptap",
     "path": "references/tools/tiptap.md"
   },
@@ -14533,6 +15090,7 @@
       "notes",
       "open-source"
     ],
+    "featured": false,
     "id": "tools/tokyo-notes",
     "path": "references/tools/tokyo-notes.md"
   },
@@ -14556,6 +15114,7 @@
       "free",
       "open-source"
     ],
+    "featured": false,
     "id": "tools/tolaria",
     "path": "references/tools/tolaria.md"
   },
@@ -14583,6 +15142,7 @@
       "ios",
       "freemium"
     ],
+    "featured": false,
     "id": "tools/traverse",
     "path": "references/tools/traverse.md"
   },
@@ -14605,6 +15165,7 @@
       "web",
       "open-source"
     ],
+    "featured": false,
     "id": "tools/trilium-notes",
     "path": "references/tools/trilium-notes.md"
   },
@@ -14629,6 +15190,7 @@
       "library",
       "open-source"
     ],
+    "featured": false,
     "id": "tools/turndown",
     "path": "references/tools/turndown.md"
   },
@@ -14651,6 +15213,7 @@
       "web",
       "open-source"
     ],
+    "featured": false,
     "id": "tools/typemill",
     "path": "references/tools/typemill.md"
   },
@@ -14672,6 +15235,7 @@
       "converter",
       "web"
     ],
+    "featured": false,
     "id": "tools/typen",
     "path": "references/tools/typen.md"
   },
@@ -14702,6 +15266,7 @@
       "linux",
       "paid"
     ],
+    "featured": false,
     "id": "tools/typora",
     "path": "references/tools/typora.md"
   },
@@ -14723,6 +15288,7 @@
       "web",
       "freemium"
     ],
+    "featured": false,
     "id": "tools/typst",
     "path": "references/tools/typst.md"
   },
@@ -14751,6 +15317,7 @@
       "ios",
       "free"
     ],
+    "featured": false,
     "id": "tools/ufocus",
     "path": "references/tools/ufocus.md"
   },
@@ -14774,6 +15341,7 @@
       "ios",
       "paid"
     ],
+    "featured": false,
     "id": "tools/ulysses",
     "path": "references/tools/ulysses.md"
   },
@@ -14801,6 +15369,7 @@
       "library",
       "open-source"
     ],
+    "featured": false,
     "id": "tools/unified",
     "path": "references/tools/unified.md"
   },
@@ -14822,6 +15391,7 @@
       "notes",
       "freemium"
     ],
+    "featured": false,
     "id": "tools/upnote",
     "path": "references/tools/upnote.md"
   },
@@ -14849,6 +15419,7 @@
       "ios",
       "paid"
     ],
+    "featured": false,
     "id": "tools/verso-writer",
     "path": "references/tools/verso-writer.md"
   },
@@ -14869,6 +15440,7 @@
       "tool",
       "open-source"
     ],
+    "featured": false,
     "id": "tools/voiden",
     "path": "references/tools/voiden.md"
   },
@@ -14904,6 +15476,7 @@
       "web",
       "free"
     ],
+    "featured": false,
     "id": "tools/vs-code",
     "path": "references/tools/vs-code.md"
   },
@@ -14930,6 +15503,7 @@
       "free",
       "open-source"
     ],
+    "featured": false,
     "id": "tools/vscodium",
     "path": "references/tools/vscodium.md"
   },
@@ -14952,6 +15526,7 @@
       "cli",
       "open-source"
     ],
+    "featured": false,
     "id": "tools/vuepress",
     "path": "references/tools/vuepress.md"
   },
@@ -14980,6 +15555,7 @@
       "open-source",
       "ai"
     ],
+    "featured": false,
     "id": "tools/wako",
     "path": "references/tools/wako.md"
   },
@@ -15002,6 +15578,7 @@
       "macos",
       "ios"
     ],
+    "featured": false,
     "id": "tools/wander",
     "path": "references/tools/wander.md"
   },
@@ -15026,6 +15603,7 @@
       "web",
       "open-source"
     ],
+    "featured": false,
     "id": "tools/word-to-markdown",
     "path": "references/tools/word-to-markdown.md"
   },
@@ -15047,6 +15625,7 @@
       "editor",
       "linux"
     ],
+    "featured": false,
     "id": "tools/wordmark",
     "path": "references/tools/wordmark.md"
   },
@@ -15071,6 +15650,7 @@
       "free",
       "open-source"
     ],
+    "featured": false,
     "id": "tools/wrangle",
     "path": "references/tools/wrangle.md"
   },
@@ -15092,6 +15672,7 @@
       "editor",
       "windows"
     ],
+    "featured": false,
     "id": "tools/writemonkey",
     "path": "references/tools/writemonkey.md"
   },
@@ -15120,6 +15701,7 @@
       "free",
       "open-source"
     ],
+    "featured": false,
     "id": "tools/writer-computer",
     "path": "references/tools/writer-computer.md"
   },
@@ -15145,6 +15727,7 @@
       "editor",
       "android"
     ],
+    "featured": false,
     "id": "tools/writer-plus",
     "path": "references/tools/writer-plus.md"
   },
@@ -15169,6 +15752,7 @@
       "macos",
       "paid"
     ],
+    "featured": false,
     "id": "tools/writeroom",
     "path": "references/tools/writeroom.md"
   },
@@ -15193,6 +15777,7 @@
       "linux",
       "open-source"
     ],
+    "featured": false,
     "id": "tools/yank-note",
     "path": "references/tools/yank-note.md"
   },
@@ -15215,6 +15800,7 @@
       "macos",
       "free"
     ],
+    "featured": false,
     "id": "tools/yay",
     "path": "references/tools/yay.md"
   },
@@ -15241,6 +15827,7 @@
       "editor",
       "macos"
     ],
+    "featured": false,
     "id": "tools/yiana-writer",
     "path": "references/tools/yiana-writer.md"
   },
@@ -15271,6 +15858,7 @@
       "linux",
       "open-source"
     ],
+    "featured": false,
     "id": "tools/zed",
     "path": "references/tools/zed.md"
   },
@@ -15291,6 +15879,7 @@
       "tool",
       "notes"
     ],
+    "featured": false,
     "id": "tools/zennotes",
     "path": "references/tools/zennotes.md"
   },
@@ -15324,6 +15913,7 @@
       "cli",
       "open-source"
     ],
+    "featured": false,
     "id": "tools/zensical",
     "path": "references/tools/zensical.md"
   },
@@ -15353,6 +15943,7 @@
       "android",
       "free"
     ],
+    "featured": false,
     "id": "tools/zettel-notes",
     "path": "references/tools/zettel-notes.md"
   },
@@ -15381,6 +15972,7 @@
       "android",
       "open-source"
     ],
+    "featured": false,
     "id": "tools/zettelstore",
     "path": "references/tools/zettelstore.md"
   },
@@ -15405,6 +15997,7 @@
       "linux",
       "open-source"
     ],
+    "featured": false,
     "id": "tools/zettlr",
     "path": "references/tools/zettlr.md"
   },
@@ -15435,6 +16028,7 @@
       "free",
       "open-source"
     ],
+    "featured": false,
     "id": "tools/zim",
     "path": "references/tools/zim.md"
   }

@@ -42,6 +42,7 @@ city:
 province: 
 country: 
 state: draft
+featured: no
 source: 
 added: 
 updated: 

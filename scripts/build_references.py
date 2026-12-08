@@ -27,6 +27,8 @@ SECTIONS = {
 }
 # Types that often have no single canonical URL.
 URL_OPTIONAL = {"Person", "Book"}
+# `featured: yes` highlights an entry on the site. Default no.
+FEATURED_SECTIONS = {"people", "organizations", "tools"}
 STATES = {"draft", "active", "watch", "stale", "broken", "retired"}
 REQUIRED = ["type", "slug", "state", "source", "added"]
 # Types for documents that aren't reference entries. We define these; see docs/conventions.md.
@@ -93,6 +95,16 @@ def collect():
             added = e.get("added")
             if added and not re.match(r"^\d{4}-\d{2}-\d{2}$", str(added)):
                 errors.append(f"{where}: added must be YYYY-MM-DD")
+            # YAML reads yes/no as true/false. Blank means no.
+            featured = e.get("featured", "")
+            if featured not in (True, False, ""):
+                errors.append(f"{where}: featured must be yes or no")
+            elif featured is True and folder not in FEATURED_SECTIONS:
+                errors.append(f"{where}: featured is only for {', '.join(sorted(FEATURED_SECTIONS))}")
+            if folder in FEATURED_SECTIONS:
+                e["featured"] = featured is True
+            else:
+                e.pop("featured", None)
             e["_path"] = path.relative_to(REFS).as_posix()
             entries[folder].append(e)
 

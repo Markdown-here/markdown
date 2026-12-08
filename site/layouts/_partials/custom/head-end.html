@@ -12,3 +12,11 @@
     new MutationObserver(dark).observe(html, { attributes: true, attributeFilter: ["class"] });
   })();
 </script>
+{{- /* Featured entries (`featured: yes`, references.json): a green star after the
+   name in the left-hand list. Hextra builds the sidebar, so this marks its
+   links by address. Styles in custom.css (.mdh-featured). */ -}}
+{{- $featured := slice -}}
+{{- range resources.Get "src/references/references.json" | transform.Unmarshal -}}
+  {{- if .featured }}{{ $featured = $featured | append (printf `.hextra-sidebar-container a[href$="/%s/"] > span::after` .id) }}{{ end -}}
+{{- end -}}
+{{- with $featured }}<style>{{ delimit . ", " | safeCSS }} { content: ""; display: inline-block; width: 0.8em; height: 0.8em; margin-left: 0.35em; vertical-align: -0.05em; background: var(--mdh-green); -webkit-mask: var(--mdh-star) center / contain no-repeat; mask: var(--mdh-star) center / contain no-repeat; }</style>{{ end }}
