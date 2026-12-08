@@ -1,0 +1,63 @@
+---
+type: Person
+first_name: Aditya
+last_name: Ramesh
+aliases:
+  - adeeteya
+  - Aditya R
+slug: aditya-ramesh
+url: https://adeeteya.me
+image: https://avatars.githubusercontent.com/adeeteya?v=4
+github_id: adeeteya
+linkedin_id: adeeteya
+instagram_id: adeeteya
+bsky_id: adeeteya.bsky.social
+reddit_id: user/adeeteya
+email: lightningbolt340@gmail.com
+city: San Francisco
+country: United States
+state: active
+source: tools/flutter-markdown-editor
+added: 2026-12-08
+updated:
+organizations:
+  - 
+tags:
+  - 
+---
+
+# Aditya Ramesh
+
+## Bio
+
+Software engineer who builds apps with Flutter, including [Flutter Markdown Editor](../tools/flutter-markdown-editor.md), an open-source Markdown editor for Android, Linux, Windows, and the web. He has a Master of Science in Computer Science from Purdue University. [1] [2] [3]
+
+## Quotes
+
+> 
+
+## References
+
+1. <https://adeeteya.me>
+2. <https://github.com/adeeteya>
+3. <https://github.com/adeeteya/FlutterMarkdownEditor>
+4. <https://www.linkedin.com/in/adeeteya>
+5. <https://www.instagram.com/adeeteya>
+6. <https://bsky.app/profile/adeeteya.bsky.social>
+7. <https://www.reddit.com/user/adeeteya>
+
+## Products
+
+- [Flutter Markdown Editor](../tools/flutter-markdown-editor.md) - App
+
+## Positions
+
+- 
+
+## People
+
+- 
+
+## Notes
+
+-

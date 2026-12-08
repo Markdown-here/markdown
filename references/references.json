@@ -1372,6 +1372,35 @@
   },
   {
     "type": "Person",
+    "first_name": "Aditya",
+    "last_name": "Ramesh",
+    "aliases": [
+      "adeeteya",
+      "Aditya R"
+    ],
+    "slug": "aditya-ramesh",
+    "url": "https://adeeteya.me",
+    "image": "https://avatars.githubusercontent.com/adeeteya?v=4",
+    "github_id": "adeeteya",
+    "linkedin_id": "adeeteya",
+    "instagram_id": "adeeteya",
+    "bsky_id": "adeeteya.bsky.social",
+    "reddit_id": "user/adeeteya",
+    "email": "lightningbolt340@gmail.com",
+    "city": "San Francisco",
+    "country": "United States",
+    "state": "active",
+    "source": "tools/flutter-markdown-editor",
+    "added": "2026-12-08",
+    "updated": "",
+    "organizations": [],
+    "tags": [],
+    "id": "people/aditya-ramesh",
+    "title": "Aditya Ramesh",
+    "path": "references/people/aditya-ramesh.md"
+  },
+  {
+    "type": "Person",
     "first_name": "Ahmet",
     "last_name": "Bektes",
     "aliases": [
@@ -8171,20 +8200,31 @@
     "type": "App",
     "slug": "flutter-markdown-editor",
     "title": "Flutter Markdown Editor",
-    "aliases": [],
+    "aliases": [
+      "Markdown Editor"
+    ],
     "url": "https://github.com/adeeteya/FlutterMarkdownEditor",
+    "github_id": "adeeteya/FlutterMarkdownEditor",
+    "email": "lightningbolt340@gmail.com",
+    "year": 2023,
     "organizations": [],
-    "people": [],
+    "people": [
+      "aditya-ramesh"
+    ],
     "integrations": [],
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-21/",
     "added": "2026-11-29",
-    "updated": "",
+    "updated": "2026-12-08",
     "tags": [
       "tool",
       "editor",
       "android",
-      "open-source"
+      "linux",
+      "windows",
+      "web",
+      "open-source",
+      "free"
     ],
     "id": "tools/flutter-markdown-editor",
     "path": "references/tools/flutter-markdown-editor.md"

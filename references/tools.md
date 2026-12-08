@@ -91,7 +91,7 @@ Editors, converters, libraries, and services. 373 entries. Schema: [README.md](R
 | [Ferrite](tools/ferrite.md) | App | active | `#editor` `#open-source` | <https://github.com/OlaProeis/Ferrite> |
 | [Finis](tools/finis.md) | App | active | `#editor` `#macos` `#ios` `#paid` | <https://getfinis.com/> |
 | [Flowershow](tools/flowershow.md) | Service | active | `#static-site` `#web` `#freemium` `#open-source` | <https://flowershow.app/> |
-| [Flutter Markdown Editor](tools/flutter-markdown-editor.md) | App | active | `#editor` `#android` `#open-source` | <https://github.com/adeeteya/FlutterMarkdownEditor> |
+| [Flutter Markdown Editor](tools/flutter-markdown-editor.md) | App | active | `#editor` `#android` `#linux` `#windows` `#web` `#open-source` `#free` | <https://github.com/adeeteya/FlutterMarkdownEditor> |
 | [FoldNotes](tools/foldnotes.md) | App | active | `#notes` `#macos` `#ios` | <https://foldnotes.io/> |
 | [Fountain](tools/fountain.md) | Technology | active | `#open-source` | <https://fountain.io/> |
 | [FSNotes](tools/fsnotes.md) | App | active | `#notes` `#macos` `#ios` `#open-source` | <https://fsnot.es/> |
