@@ -3,14 +3,17 @@ type: Organization
 slug: devontechnologies
 title: DEVONtechnologies
 aliases:
-  - 
+  - DEVONtechnologies, LLC
 url: https://www.devontechnologies.com/
+city: Coeur d'Alene
+province: Idaho
+country: USA
 people:
   - 
 state: active
 source: https://brettterpstra.com/2026/12/01/bretts-favorites-2026/
 added: 2026-12-04
-updated: 
+updated: 2026-12-08
 tags:
   - 
 ---
@@ -19,11 +22,18 @@ tags:
 
 ## Summary
 
-Makes [DEVONthink](../tools/devonthink.md) for Mac, iPhone, and iPad.
+Small Mac software company in Coeur d'Alene, Idaho. It makes [DEVONthink](../tools/devonthink.md) for Mac, iPhone, and iPad. [1] [2]
+
+## Quotes
+
+> Eric, our president, works with chief developer Christian (our mastermind since the Atari ST days) and Alan (who lives in Devon, UK, because one of us has to) on our apps. Neo makes the Network Utility.
+>
+> From [2]
 
 ## References
 
 1. <https://www.devontechnologies.com/apps/devonthink>
+2. [About Us](https://www.devontechnologies.com/about), DEVONtechnologies
 
 ## Products
 

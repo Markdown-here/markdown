@@ -251,13 +251,18 @@
     "type": "Organization",
     "slug": "devontechnologies",
     "title": "DEVONtechnologies",
-    "aliases": [],
+    "aliases": [
+      "DEVONtechnologies, LLC"
+    ],
     "url": "https://www.devontechnologies.com/",
+    "city": "Coeur d'Alene",
+    "province": "Idaho",
+    "country": "USA",
     "people": [],
     "state": "active",
     "source": "https://brettterpstra.com/2026/12/01/bretts-favorites-2026/",
     "added": "2026-12-04",
-    "updated": "",
+    "updated": "2026-12-08",
     "tags": [],
     "id": "organizations/devontechnologies",
     "path": "references/organizations/devontechnologies.md"
@@ -7449,6 +7454,7 @@
     "title": "DEVONthink",
     "aliases": [],
     "url": "https://www.devontechnologies.com/apps/devonthink",
+    "email": "sales@devontechnologies.com",
     "organizations": [
       "devontechnologies"
     ],
@@ -7457,7 +7463,7 @@
     "state": "active",
     "source": "https://brettterpstra.com/2026/12/01/bretts-favorites-2026/",
     "added": "2026-12-04",
-    "updated": "",
+    "updated": "2026-12-08",
     "tags": [
       "tool",
       "notes",
