@@ -6,7 +6,7 @@ aliases:
   - 
 slug: stone
 url: https://github.com/thephm
-image: https://avatars.githubusercontent.com/u/8527588?v=4
+image: /media/people/stone.jpg
 github_id: thephm
 city: Toronto area
 province: Ontario
@@ -14,7 +14,7 @@ country: Canada
 state: active
 source: personal use
 added: 2026-11-29
-updated: 2026-12-06
+updated: 2026-12-08
 organizations:
   - 
 tags:
