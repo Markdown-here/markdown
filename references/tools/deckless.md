@@ -5,16 +5,17 @@ title: Deckless
 aliases:
   - 
 url: https://deckless.app/
+email: darren@deckless.app
 organizations:
   - 
 people:
-  - 
+  - darren-kim
 integrations:
   - 
 state: active
 source: https://md-handbook.com/blog/markdown-link-no-30/
 added: 2026-11-29
-updated: 
+updated: 2026-12-08
 tags:
   - tool
   - slides
@@ -25,7 +26,9 @@ tags:
 
 ## Summary
 
-Turns Markdown into presentation slides as you type.
+[Darren Kim](../people/darren-kim.md)'s web app that turns Markdown into slides as you type. A split view shows the editor beside a live preview, and slides sit on a canvas grid you can pan and zoom. Share a deck with a link, and viewers see your edits live while you present. It has a few color themes with dark mode, an image library, and autosave. In beta. [1]
+
+Try the editor on the home page without an account. Sign-up is free, by email or Google. [1] [2]
 
 ## Quotes
 
@@ -34,7 +37,13 @@ Turns Markdown into presentation slides as you type.
 ## References
 
 1. <https://deckless.app/>
+2. [Privacy policy](https://deckless.app/privacy)
+3. [Deckless blog](https://deckless.app/blog)
+
+## People
+
+- [Darren Kim](../people/darren-kim.md) - maker
 
 ## Notes
 
-- Its site lists [Deckset](deckset.md) and [Hyperdeck](hyperdeck.md) among the alternatives.
+- Its site lists [Marp](marp.md), MarkSlides, [Deckset](deckset.md), [Slidev](slidev.md), iA Presenter, and [Hyperdeck](hyperdeck.md) among the alternatives.
