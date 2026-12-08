@@ -60,7 +60,7 @@ Editors, converters, libraries, and services. 370 entries. Schema: [README.md](R
 | [CSV to Markdown](tools/csv-to-markdown.md) | Service | active | `#converter` `#web` `#free` | <https://csvtomarkdown.com/> |
 | [Curio](tools/curio.md) | App | active | `#notes` `#macos` `#freemium` | <https://www.zengobi.com/curio/> |
 | [Cyberwriter](tools/cyberwriter.md) | App | active | `#notes` `#macos` `#ios` | <https://cyberwriter.app/> |
-| [Dackel](tools/dackel.md) | App | active | `#editor` | <https://dackelapp.com/> |
+| [Dackel](tools/dackel.md) | App | active | `#editor` `#notes` `#macos` `#free` | <https://dackelapp.com/> |
 | [DaraCMS](tools/daracms.md) | Service | active | `#static-site` `#web` | <https://daracms.com/> |
 | [Daux.io](tools/daux-io.md) | App | active | `#static-site` `#cli` `#open-source` | <https://daux.io/> |
 | [Deckless](tools/deckless.md) | Service | active | `#slides` `#web` | <https://deckless.app/> |
