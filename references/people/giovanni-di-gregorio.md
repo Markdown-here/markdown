@@ -6,13 +6,17 @@ aliases:
   - 
 slug: giovanni-di-gregorio
 url: https://www.linkedin.com/in/giovannidigregorio
+image: https://avatars.githubusercontent.com/u/315168?v=4
+github_id: shaithana
+x_id: shaithana
+facebook_id: shaithana
 linkedin_id: giovannidigregorio
 province: Abruzzi
 country: Italy
 state: active
 source: https://brettterpstra.com/2026/12/01/bretts-favorites-2026/
 added: 2026-12-04
-updated: 2026-12-07
+updated: 2026-12-08
 organizations:
   - 
 tags:
@@ -33,6 +37,9 @@ tags:
 
 1. <https://getfinis.com/>
 2. <https://www.linkedin.com/in/giovannidigregorio>
+3. <https://github.com/shaithana>
+4. <https://x.com/shaithana>
+5. <https://www.facebook.com/shaithana>
 
 ## Products
 
