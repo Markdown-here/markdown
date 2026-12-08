@@ -1299,6 +1299,31 @@
   },
   {
     "type": "Person",
+    "first_name": "Ahmet",
+    "last_name": "Bektes",
+    "aliases": [
+      "abektes"
+    ],
+    "slug": "ahmet-bektes",
+    "url": "",
+    "image": "https://avatars.githubusercontent.com/u/3226152?v=4",
+    "github_id": "abektes",
+    "linkedin_id": "ahmetbektes",
+    "x_id": "abektes",
+    "city": "Zevenaar",
+    "country": "Netherlands",
+    "state": "active",
+    "source": "tools/divan",
+    "added": "2026-12-08",
+    "updated": "",
+    "organizations": [],
+    "tags": [],
+    "id": "people/ahmet-bektes",
+    "title": "Ahmet Bektes",
+    "path": "references/people/ahmet-bektes.md"
+  },
+  {
+    "type": "Person",
     "first_name": "Alexandre",
     "last_name": "Mutel",
     "aliases": [
@@ -7519,12 +7544,14 @@
     "aliases": [],
     "url": "https://divan.lumaform.xyz/",
     "organizations": [],
-    "people": [],
+    "people": [
+      "ahmet-bektes"
+    ],
     "integrations": [],
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-55/",
     "added": "2026-11-29",
-    "updated": "",
+    "updated": "2026-12-08",
     "tags": [
       "tool",
       "editor",
