@@ -5,6 +5,9 @@ title: Deckset
 aliases:
   - 
 url: https://www.deckset.com/
+github_id: deckset
+x_id: decksetapp
+email: support@deckset.com
 organizations:
   - 
 people:
@@ -14,7 +17,7 @@ integrations:
 state: active
 source: tools/deckless
 added: 2026-11-29
-updated:
+updated: 2026-12-08
 tags:
   - tool
   - slides
@@ -31,11 +34,15 @@ Turns a Markdown file into designed slides on Mac, iPhone, and iPad. On the Mac 
 
 ## Quotes
 
+> Turn your Markdown notes into beautiful presentations: write the content, we'll make your slides.
 >
+> From [2]
 
 ## References
 
 1. <https://www.deckset.com/>
+2. <https://x.com/decksetapp>
+3. <https://github.com/deckset>
 
 ## Notes
 
