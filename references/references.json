@@ -572,6 +572,29 @@
   },
   {
     "type": "Organization",
+    "slug": "meta-platforms",
+    "title": "Meta Platforms",
+    "aliases": [
+      "Meta",
+      "Meta Open Source"
+    ],
+    "url": "https://opensource.fb.com/",
+    "github_id": "meta",
+    "x_id": "MetaOpenSource",
+    "city": "Menlo Park",
+    "province": "California",
+    "country": "USA",
+    "state": "active",
+    "source": "tools/docusaurus",
+    "added": "2026-12-08",
+    "updated": "",
+    "people": [],
+    "tags": [],
+    "id": "organizations/meta-platforms",
+    "path": "references/organizations/meta-platforms.md"
+  },
+  {
+    "type": "Organization",
     "slug": "metaclassy",
     "title": "Metaclassy",
     "aliases": [
@@ -7599,13 +7622,18 @@
     "title": "Docusaurus",
     "aliases": [],
     "url": "https://docusaurus.io/",
-    "organizations": [],
+    "github_id": "meta/docusaurus",
+    "x_id": "docusaurus",
+    "discord": "https://discord.com/invite/docusaurus",
+    "organizations": [
+      "meta-platforms"
+    ],
     "people": [],
     "integrations": [],
     "state": "active",
     "source": "resources/the-markdown-guide-book",
     "added": "2026-11-29",
-    "updated": "",
+    "updated": "2026-12-08",
     "tags": [
       "tool",
       "static-site",
