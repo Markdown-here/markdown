@@ -647,6 +647,28 @@
   },
   {
     "type": "Organization",
+    "slug": "mazze-studios",
+    "title": "Mazze Studios",
+    "aliases": [],
+    "url": "https://www.mazzestudios.com/",
+    "email": "help@mazzestudios.com",
+    "city": "New Tehri",
+    "province": "Uttarakhand",
+    "country": "India",
+    "state": "active",
+    "featured": false,
+    "source": "Bob",
+    "added": "2026-12-09",
+    "updated": "",
+    "people": [
+      "nitin-bartwal"
+    ],
+    "tags": [],
+    "id": "organizations/mazze-studios",
+    "path": "references/organizations/mazze-studios.md"
+  },
+  {
+    "type": "Organization",
     "slug": "meta-platforms",
     "title": "Meta Platforms",
     "aliases": [
@@ -3829,6 +3851,34 @@
     "id": "people/nikita-prokopov",
     "title": "Nikita Prokopov",
     "path": "references/people/nikita-prokopov.md"
+  },
+  {
+    "type": "Person",
+    "first_name": "Nitin",
+    "last_name": "Bartwal",
+    "aliases": [
+      "htcni"
+    ],
+    "slug": "nitin-bartwal",
+    "url": "https://www.mazzestudios.com/",
+    "email": "help@mazzestudios.com",
+    "image": "https://avatars.githubusercontent.com/u/17424605?v=4",
+    "linkedin_id": "nitinbartwal",
+    "github_id": "htcni",
+    "x_id": "bartwalX",
+    "country": "India",
+    "state": "active",
+    "featured": false,
+    "source": "Bob",
+    "added": "2026-12-09",
+    "updated": "",
+    "organizations": [
+      "mazze-studios"
+    ],
+    "tags": [],
+    "id": "people/nitin-bartwal",
+    "title": "Nitin Bartwal",
+    "path": "references/people/nitin-bartwal.md"
   },
   {
     "type": "Person",
@@ -14636,6 +14686,40 @@
   },
   {
     "type": "App",
+    "slug": "simple-markdown-editor-mazze",
+    "title": "Simple Markdown Editor",
+    "aliases": [
+      {
+        "MD Viewer": "Open Markdown Files"
+      }
+    ],
+    "url": "https://www.mazzestudios.com/apps/simple-markdown-editor/",
+    "email": "help@mazzestudios.com",
+    "country": "India",
+    "organizations": [
+      "mazze-studios"
+    ],
+    "people": [
+      "nitin-bartwal"
+    ],
+    "integrations": [],
+    "state": "active",
+    "featured": false,
+    "source": "Bob",
+    "added": "2026-12-09",
+    "updated": "",
+    "tags": [
+      "tool",
+      "editor",
+      "notes",
+      "android",
+      "free"
+    ],
+    "id": "tools/simple-markdown-editor-mazze",
+    "path": "references/tools/simple-markdown-editor-mazze.md"
+  },
+  {
+    "type": "App",
     "slug": "simplenote",
     "title": "Simplenote",
     "aliases": [],
@@ -15358,6 +15442,39 @@
     "featured": false,
     "id": "tools/turndown",
     "path": "references/tools/turndown.md"
+  },
+  {
+    "type": "App",
+    "slug": "typed",
+    "title": "Typed",
+    "aliases": [
+      "Typed: Markdown Notes & Editor"
+    ],
+    "url": "https://www.mazzestudios.com/apps/typed/",
+    "email": "help@mazzestudios.com",
+    "playstore_rating": 4.9,
+    "country": "India",
+    "organizations": [
+      "mazze-studios"
+    ],
+    "people": [
+      "nitin-bartwal"
+    ],
+    "integrations": [],
+    "state": "active",
+    "featured": false,
+    "source": "Bob",
+    "added": "2026-12-09",
+    "updated": "",
+    "tags": [
+      "tool",
+      "editor",
+      "notes",
+      "android",
+      "freemium"
+    ],
+    "id": "tools/typed",
+    "path": "references/tools/typed.md"
   },
   {
     "type": "App",
