@@ -1,0 +1,51 @@
+---
+type: Person
+first_name: Björn
+last_name: Michelsen
+aliases:
+  - 
+slug: bjorn-michelsen
+url: 
+linkedin_id: bjoernmichelsen
+city: 
+province: 
+country: Germany
+state: active
+featured: no
+source: tools/nuclino
+added: 2026-12-09
+updated: 
+organizations:
+  - 
+tags:
+  - 
+---
+
+# Björn Michelsen
+
+## Bio
+
+Co-founder and CEO of [Nuclino](../tools/nuclino.md), which he started with [Jonathan Kienzle](jonathan-kienzle.md) in 2015. He studied information systems at the Technical University of Munich. [2] [3]
+
+## References
+
+1. <https://www.linkedin.com/in/bjoernmichelsen>
+2. <https://www.nuclino.com/about>
+3. [Nuclino review on NoteApps.ca](https://www.noteapps.ca/nuclino/)
+
+## Products
+
+- [Nuclino](../tools/nuclino.md) - App
+
+## Positions
+
+- Co-founder and CEO, Nuclino
+
+## People
+
+- [Jonathan Kienzle](jonathan-kienzle.md) - co-founder
+- [Anastasia Churazova](anastasia-churazova.md) - colleague
+
+## Notes
+
+-
