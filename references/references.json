@@ -345,6 +345,28 @@
   },
   {
     "type": "Organization",
+    "slug": "eco-mobile",
+    "title": "Eco Mobile",
+    "aliases": [
+      "Eco Mobile for Work",
+      "Công ty Cổ Phần Eco Mobile"
+    ],
+    "url": "https://www.ecomobile.vn/",
+    "email": "info@ecomobile.vn",
+    "city": "Hanoi",
+    "country": "Vietnam",
+    "people": [],
+    "state": "active",
+    "featured": false,
+    "source": "tools/writez",
+    "added": "2026-12-09",
+    "updated": "",
+    "tags": [],
+    "id": "organizations/eco-mobile",
+    "path": "references/organizations/eco-mobile.md"
+  },
+  {
+    "type": "Organization",
     "slug": "egroup-labs",
     "title": "E-Group Labs",
     "aliases": [],
@@ -16093,6 +16115,35 @@
     "featured": false,
     "id": "tools/writeroom",
     "path": "references/tools/writeroom.md"
+  },
+  {
+    "type": "App",
+    "slug": "writez",
+    "title": "Writez",
+    "aliases": [
+      "Writez - Writing app & Markdown Editor",
+      "Writing App, Markdown Editor"
+    ],
+    "url": "https://play.google.com/store/apps/details?id=com.eco.writing",
+    "playstore_rating": 4.2,
+    "organizations": [
+      "eco-mobile"
+    ],
+    "people": [],
+    "integrations": [],
+    "state": "active",
+    "featured": false,
+    "source": "Bob",
+    "added": "2026-12-09",
+    "updated": "",
+    "tags": [
+      "tool",
+      "editor",
+      "android",
+      "freemium"
+    ],
+    "id": "tools/writez",
+    "path": "references/tools/writez.md"
   },
   {
     "type": "App",
