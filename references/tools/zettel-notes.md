@@ -8,6 +8,7 @@ url: https://www.zettelnotes.com/
 youtube_id: zettelnotes
 telegram: https://t.me/zettelnotes
 email: info@thedoc.eu.org
+playstore_rating: 4.3
 country: India
 organizations:
   - 
@@ -18,7 +19,7 @@ integrations:
 state: active
 source: https://www.noteapps.ca/
 added: 2026-11-29
-updated: 2026-12-06
+updated: 2026-12-09
 tags:
   - tool
   - notes

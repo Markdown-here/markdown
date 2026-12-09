@@ -8,14 +8,14 @@ slug: rohit-sharma
 url: https://thedoc.eu.org/
 image: https://avatars.githubusercontent.com/u/6530843?v=4
 github_id: damionx7
-email: info@thedoc.eu.org
-city: 
-province: 
+email: rohitsharma.royal@gmail.com
+city: Charkhi Dadri
+province: Haryana
 country: India
 state: active
 source: tools/zettel-notes
 added: 2026-12-06
-updated: 2026-12-06
+updated: 2026-12-09
 organizations:
   - 
 tags:
@@ -26,7 +26,7 @@ tags:
 
 ## Bio
 
-Solo Android developer in India who makes [Zettel Notes](../tools/zettel-notes.md), a Zettelkasten app that keeps notes as plain Markdown files. [1] [2]
+Solo Android developer in India who makes [Zettel Notes](../tools/zettel-notes.md), a Zettelkasten app that keeps notes as plain Markdown files. [1] [2] [3]
 
 His site, Albega, lists his other apps, including Bibtex Manager, Book Tracker, Study Helper, and Random Notifications, plus an Anki True Tag Replacer add-on, and hosts an F-Droid repository for them. [1]
 
@@ -34,6 +34,7 @@ His site, Albega, lists his other apps, including Bibtex Manager, Book Tracker, 
 
 1. <https://thedoc.eu.org/>
 2. <https://github.com/damionx7>
+3. [Zettel Notes on Google Play](https://play.google.com/store/apps/details?id=org.eu.thedoc.zettelnotes)
 
 ## Products
 
