@@ -12214,6 +12214,28 @@
   },
   {
     "type": "App",
+    "slug": "metn",
+    "title": "Metn",
+    "aliases": [],
+    "url": "https://metn.app/",
+    "organizations": [],
+    "people": [],
+    "integrations": [],
+    "state": "draft",
+    "source": "https://metn.app/",
+    "added": "2026-12-07",
+    "tags": [
+      "tool",
+      "editor",
+      "macos",
+      "free"
+    ],
+    "featured": false,
+    "id": "tools/metn",
+    "path": "references/tools/metn.md"
+  },
+  {
+    "type": "App",
     "slug": "miaoyan",
     "title": "MiaoYan",
     "aliases": [],
