@@ -2159,6 +2159,36 @@
   },
   {
     "type": "Person",
+    "first_name": "Daniele",
+    "last_name": "Ziaco",
+    "aliases": [
+      "ErZicky",
+      "ZetaDevs"
+    ],
+    "slug": "daniele-ziaco",
+    "url": "https://zetadevs.com/",
+    "email": "devszeta@gmail.com",
+    "image": "https://avatars.githubusercontent.com/u/105796952?v=4",
+    "linkedin_id": "danieleziaco",
+    "github_id": "ErZicky",
+    "gitlab": "https://gitlab.gnome.org/ErZicky",
+    "x_id": "Zckyyyy1",
+    "bsky_id": "erzicky.bsky.social",
+    "city": "Milan",
+    "country": "Italy",
+    "state": "active",
+    "featured": false,
+    "source": "tools/pocketmark",
+    "added": "2026-12-09",
+    "updated": "",
+    "organizations": [],
+    "tags": [],
+    "id": "people/daniele-ziaco",
+    "title": "Daniele Ziaco",
+    "path": "references/people/daniele-ziaco.md"
+  },
+  {
+    "type": "Person",
     "first_name": "Darren",
     "last_name": "Kim",
     "aliases": [],
@@ -13567,6 +13597,37 @@
     "featured": false,
     "id": "tools/plainva",
     "path": "references/tools/plainva.md"
+  },
+  {
+    "type": "App",
+    "slug": "pocketmark",
+    "title": "PocketMark",
+    "aliases": [
+      "Markdown editor - PocketMark"
+    ],
+    "url": "https://zetadevs.com/PocketMarkPage.html",
+    "email": "devszeta@gmail.com",
+    "playstore_rating": 3.5,
+    "country": "Italy",
+    "organizations": [],
+    "people": [
+      "daniele-ziaco"
+    ],
+    "integrations": [],
+    "state": "active",
+    "featured": false,
+    "source": "Bob",
+    "added": "2026-12-09",
+    "updated": "",
+    "tags": [
+      "tool",
+      "editor",
+      "notes",
+      "android",
+      "freemium"
+    ],
+    "id": "tools/pocketmark",
+    "path": "references/tools/pocketmark.md"
   },
   {
     "type": "Service",
