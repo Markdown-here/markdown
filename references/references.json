@@ -1560,6 +1560,34 @@
   },
   {
     "type": "Person",
+    "first_name": "Alex",
+    "last_name": "Titarenko",
+    "aliases": [],
+    "slug": "alex-titarenko",
+    "url": "https://alextitarenko.me/",
+    "image": "https://avatars.githubusercontent.com/u/3290313?v=4",
+    "github_id": "alex-titarenko",
+    "x_id": "al_titarenko",
+    "instagram_id": "alex.titarenko",
+    "bsky_id": "alextitarenko.bsky.social",
+    "threads": "https://www.threads.com/@alex.titarenko",
+    "email": "contact@alextitarenko.me",
+    "city": "Mill Creek",
+    "province": "Washington",
+    "country": "United States",
+    "state": "active",
+    "featured": false,
+    "source": "tools/noteshub",
+    "added": "2026-12-09",
+    "updated": "",
+    "organizations": [],
+    "tags": [],
+    "id": "people/alex-titarenko",
+    "title": "Alex Titarenko",
+    "path": "references/people/alex-titarenko.md"
+  },
+  {
+    "type": "Person",
     "first_name": "Alexandre",
     "last_name": "Mutel",
     "aliases": [
@@ -13125,24 +13153,37 @@
     "type": "App",
     "slug": "noteshub",
     "title": "NotesHub",
-    "aliases": [],
-    "url": "https://www.noteshub.app/",
+    "aliases": [
+      "NotesHub: Notes, Kanban Boards"
+    ],
+    "url": "https://noteshub.app/",
+    "x_id": "noteshubapp",
+    "reddit_id": "r/noteshub",
+    "email": "contact@noteshub.app",
     "organizations": [],
-    "people": [],
-    "integrations": [],
+    "people": [
+      "alex-titarenko"
+    ],
+    "integrations": [
+      "github"
+    ],
     "state": "active",
+    "featured": false,
     "source": "https://www.noteapps.ca/",
     "added": "2026-11-29",
-    "updated": "",
+    "updated": "2026-12-09",
     "tags": [
       "tool",
       "notes",
       "editor",
       "android",
       "ios",
-      "windows"
+      "macos",
+      "windows",
+      "linux",
+      "web",
+      "paid"
     ],
-    "featured": false,
     "id": "tools/noteshub",
     "path": "references/tools/noteshub.md"
   },

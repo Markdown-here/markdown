@@ -265,7 +265,7 @@ Editors, converters, libraries, and services. 382 entries. Schema: [README.md](R
 | [NotePlan](tools/noteplan.md) | App | active | `#notes` `#macos` `#ios` `#web` `#paid` | <https://noteplan.co/> |
 | [Notes (Bill Farmer)](tools/notes-bill-farmer.md) | App | active | `#notes` `#android` `#open-source` | <https://billthefarmer.github.io/notes/> |
 | [Notes Widget for Markdown](tools/notes-widget-for-markdown.md) | App | active | `#android` `#open-source` | <https://github.com/marfolog/notes-widget-for-markdown> |
-| [NotesHub](tools/noteshub.md) | App | active | `#notes` `#editor` `#android` `#ios` `#windows` | <https://www.noteshub.app/> |
+| [NotesHub](tools/noteshub.md) | App | active | `#notes` `#editor` `#android` `#ios` `#macos` `#windows` `#linux` `#web` `#paid` | <https://noteshub.app/> |
 | [NotesMe](tools/notesme.md) | App | active | `#notes` `#web` `#open-source` | <https://notesme.cloud/> |
 | [Notesnook](tools/notesnook.md) | App | active | `#notes` `#windows` `#macos` `#linux` `#ios` `#android` `#web` `#open-source` | <https://notesnook.com/> |
 | [Notion](tools/notion.md) | App | active | `#notes` `#windows` `#macos` `#ios` `#android` `#web` `#freemium` | <https://www.notion.com/> |
