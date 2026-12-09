@@ -8,13 +8,14 @@ url: https://www.effie.pro/
 organizations:
   - 
 people:
-  - 
+  - min-shen
+  - nate-lee
 integrations:
   - 
 state: active
 source: https://www.noteapps.ca/
 added: 2026-11-29
-updated:
+updated: 2026-12-09
 tags:
   - tool
   - editor
@@ -39,6 +40,11 @@ Minimalist writing app for notes, outlines, and mind maps that uses Markdown syn
 
 1. <https://www.effie.pro/>
 2. [Effie review on NoteApps.ca](https://www.noteapps.ca/effie/)
+
+## People
+
+- [Min Shen](../people/min-shen.md) - co-founder and CTO
+- [Nate Lee](../people/nate-lee.md) - co-founder
 
 ## Notes
 
