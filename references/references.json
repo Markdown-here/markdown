@@ -5009,6 +5009,33 @@
   },
   {
     "type": "Person",
+    "first_name": "Yuki",
+    "last_name": "Tanaike",
+    "aliases": [
+      "棚池 祐樹"
+    ],
+    "slug": "yuki-tanaike",
+    "url": "https://tanaike.jp/",
+    "email": "yuki.tanaike@gmail.com",
+    "image": "https://pbs.twimg.com/profile_images/1562020868410118145/FEQXQQ0A_400x400.jpg",
+    "linkedin_id": "yuki-tanaike-20873b33",
+    "x_id": "yuki_tanaike",
+    "facebook_id": "yuki.tanaike",
+    "city": "Tokyo",
+    "country": "Japan",
+    "state": "active",
+    "featured": false,
+    "source": "tools/simple-markdown-editor",
+    "added": "2026-12-09",
+    "updated": "",
+    "organizations": [],
+    "tags": [],
+    "id": "people/yuki-tanaike",
+    "title": "Yuki Tanaike",
+    "path": "references/people/yuki-tanaike.md"
+  },
+  {
+    "type": "Person",
     "first_name": "Yuri",
     "last_name": "Karamian",
     "aliases": [
@@ -14468,6 +14495,34 @@
     "featured": false,
     "id": "tools/simple-markdown",
     "path": "references/tools/simple-markdown.md"
+  },
+  {
+    "type": "App",
+    "slug": "simple-markdown-editor",
+    "title": "Simple Markdown Editor",
+    "aliases": [],
+    "url": "https://play.google.com/store/apps/details?id=jp.tanaike.markdown",
+    "email": "yuki.tanaike@gmail.com",
+    "country": "Japan",
+    "organizations": [],
+    "people": [
+      "yuki-tanaike"
+    ],
+    "integrations": [],
+    "state": "active",
+    "featured": false,
+    "source": "https://play.google.com/store/apps/details?id=jp.tanaike.markdown",
+    "added": "2026-12-09",
+    "updated": "",
+    "tags": [
+      "tool",
+      "editor",
+      "notes",
+      "android",
+      "freemium"
+    ],
+    "id": "tools/simple-markdown-editor",
+    "path": "references/tools/simple-markdown-editor.md"
   },
   {
     "type": "App",
