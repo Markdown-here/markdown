@@ -4957,6 +4957,28 @@
   },
   {
     "type": "Person",
+    "first_name": "Uttam",
+    "last_name": "Arinav",
+    "aliases": [],
+    "slug": "uttam-arinav",
+    "url": "https://uttamarinav.freedev.app",
+    "email": "uttamarinav1@gmail.com",
+    "city": "Nalanda",
+    "province": "Bihar",
+    "country": "India",
+    "state": "active",
+    "featured": false,
+    "source": "Bob",
+    "added": "2026-12-09",
+    "updated": "",
+    "organizations": [],
+    "tags": [],
+    "id": "people/uttam-arinav",
+    "title": "Uttam Arinav",
+    "path": "references/people/uttam-arinav.md"
+  },
+  {
+    "type": "Person",
     "first_name": "V.",
     "last_name": "Subhash",
     "aliases": [],
@@ -10951,6 +10973,37 @@
     "featured": false,
     "id": "tools/markdown-reader-and-editor",
     "path": "references/tools/markdown-reader-and-editor.md"
+  },
+  {
+    "type": "App",
+    "slug": "markdown-reader-arinav",
+    "title": "Markdown- Reader",
+    "aliases": [
+      "Markdown- Reader & Viewer Edit",
+      "MarkPress"
+    ],
+    "url": "https://play.google.com/store/apps/details?id=com.arinav.markdown",
+    "email": "uttamarinav1@gmail.com",
+    "country": "India",
+    "organizations": [],
+    "people": [
+      "uttam-arinav"
+    ],
+    "integrations": [],
+    "state": "active",
+    "featured": false,
+    "source": "Bob",
+    "added": "2026-12-09",
+    "updated": "",
+    "tags": [
+      "tool",
+      "editor",
+      "converter",
+      "android",
+      "free"
+    ],
+    "id": "tools/markdown-reader-arinav",
+    "path": "references/tools/markdown-reader-arinav.md"
   },
   {
     "type": "Technology",
