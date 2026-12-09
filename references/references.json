@@ -4028,6 +4028,30 @@
   },
   {
     "type": "Person",
+    "first_name": "Paweł",
+    "last_name": "Leks",
+    "aliases": [
+      "Paweł Grzegorz Leks"
+    ],
+    "slug": "pawel-leks",
+    "url": "",
+    "email": "pilcrowmd@gmail.com",
+    "linkedin_id": "pawelleks",
+    "city": "",
+    "country": "Poland",
+    "state": "active",
+    "featured": false,
+    "source": "tools/pilcrowmd",
+    "added": "2026-12-09",
+    "updated": "",
+    "organizations": [],
+    "tags": [],
+    "id": "people/pawel-leks",
+    "title": "Paweł Leks",
+    "path": "references/people/pawel-leks.md"
+  },
+  {
+    "type": "Person",
     "first_name": "Pedro",
     "last_name": "Thomaz",
     "aliases": [],
@@ -13635,6 +13659,38 @@
     "featured": false,
     "id": "tools/php-markdown",
     "path": "references/tools/php-markdown.md"
+  },
+  {
+    "type": "App",
+    "slug": "pilcrowmd",
+    "title": "PilcrowMD",
+    "aliases": [
+      "Markdown Reader - PilcrowMD"
+    ],
+    "url": "https://pilcrowmd.com",
+    "github_id": "pilcrowmd/pilcrow",
+    "email": "pilcrowmd@gmail.com",
+    "country": "Poland",
+    "organizations": [],
+    "people": [
+      "pawel-leks"
+    ],
+    "integrations": [],
+    "state": "active",
+    "featured": false,
+    "source": "Bob",
+    "added": "2026-12-09",
+    "updated": "",
+    "tags": [
+      "tool",
+      "editor",
+      "android",
+      "macos",
+      "open-source",
+      "free"
+    ],
+    "id": "tools/pilcrowmd",
+    "path": "references/tools/pilcrowmd.md"
   },
   {
     "type": "App",
