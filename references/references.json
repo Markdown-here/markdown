@@ -115,6 +115,27 @@
   },
   {
     "type": "Organization",
+    "slug": "automattic",
+    "title": "Automattic",
+    "aliases": [
+      "Automattic Inc."
+    ],
+    "url": "https://automattic.com/about/",
+    "github_id": "Automattic",
+    "x_id": "automattic",
+    "linkedin_id": "automattic",
+    "state": "active",
+    "featured": false,
+    "source": "tools/simplenote",
+    "added": "2026-12-09",
+    "updated": "",
+    "people": [],
+    "tags": [],
+    "id": "organizations/automattic",
+    "path": "references/organizations/automattic.md"
+  },
+  {
+    "type": "Organization",
     "slug": "bare-bones-software",
     "title": "Bare Bones Software",
     "aliases": [
@@ -1010,6 +1031,27 @@
     "featured": false,
     "id": "organizations/shiny-frog",
     "path": "references/organizations/shiny-frog.md"
+  },
+  {
+    "type": "Organization",
+    "slug": "simperium",
+    "title": "Simperium",
+    "aliases": [],
+    "url": "https://simperium.com/",
+    "email": "contact@simperium.com",
+    "x_id": "simperium",
+    "state": "active",
+    "featured": false,
+    "source": "tools/simplenote",
+    "added": "2026-12-09",
+    "updated": "",
+    "organizations": [
+      "automattic"
+    ],
+    "people": [],
+    "tags": [],
+    "id": "organizations/simperium",
+    "path": "references/organizations/simperium.md"
   },
   {
     "type": "Organization",
@@ -14998,13 +15040,20 @@
     "title": "Simplenote",
     "aliases": [],
     "url": "https://simplenote.com/",
-    "organizations": [],
+    "email": "support@simplenoteapp.com",
+    "x_id": "simplenoteapp",
+    "reddit_id": "r/Simplenote",
+    "playstore_rating": 3.7,
+    "organizations": [
+      "automattic",
+      "simperium"
+    ],
     "people": [],
     "integrations": [],
     "state": "active",
     "source": "c:\notes",
     "added": "2026-11-29",
-    "updated": "",
+    "updated": "2026-12-09",
     "tags": [
       "tool",
       "notes",
