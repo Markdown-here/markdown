@@ -36,7 +36,7 @@ tags:
 
 ## Summary
 
-Markdown note-taking app by [Alex Titarenko](../people/alex-titarenko.md) for Android, iPhone, iPad, Mac, Windows, and Linux, plus a web app. Notes are plain Markdown files on your device. You sync them through [GitHub](github.md), any Git server, the file system, or iCloud Drive, so you aren't tied to one vendor. It works offline and adds Kanban boards, whiteboards, Mermaid diagrams, and math. A one-time purchase, no subscription. [1] [2] [3] [4] [5] [6]
+Markdown note-taking app by [Alex Titarenko](../people/alex-titarenko.md) for Android, iPhone, iPad, Mac, Windows, and Linux, plus a web app. Notes are plain Markdown files on your device. You sync them through [GitHub](../organizations/github.md), any Git server, the file system, or iCloud Drive, so you aren't tied to one vendor. It works offline and adds Kanban boards, whiteboards, Mermaid diagrams, and math. A one-time purchase, no subscription. [1] [2] [3] [4] [5] [6]
 
 ## Quotes
 
