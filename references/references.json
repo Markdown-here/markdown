@@ -6153,6 +6153,26 @@
     "path": "references/resources/markdown-cheat-sheet-wds.md"
   },
   {
+    "type": "Resource",
+    "slug": "markdown-course",
+    "title": "Markdown Course",
+    "url": "https://markdowncourse.com/",
+    "email": "hi@markdowncourse.com",
+    "state": "active",
+    "source": "personal use",
+    "added": "2026-12-10",
+    "updated": "",
+    "people": [],
+    "organizations": [],
+    "tags": [
+      "tutorial",
+      "beginner",
+      "free"
+    ],
+    "id": "resources/markdown-course",
+    "path": "references/resources/markdown-course.md"
+  },
+  {
     "type": "Video",
     "slug": "markdown-crash-course-jenks",
     "title": "Comprehensive Markdown Crash Course",
