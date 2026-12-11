@@ -5307,10 +5307,11 @@
     "url": "https://github.com/wmahfoudh",
     "image": "https://avatars.githubusercontent.com/u/19792122?v=4",
     "github_id": "wmahfoudh",
+    "linkedin_id": "jevois",
     "state": "active",
     "source": "tools/oryx",
     "added": "2026-12-07",
-    "updated": "",
+    "updated": "2026-12-11",
     "organizations": [],
     "tags": [],
     "featured": false,
@@ -13794,7 +13795,9 @@
     "type": "App",
     "slug": "oryx",
     "title": "Oryx",
-    "aliases": [],
+    "aliases": [
+      "Oryx Editor"
+    ],
     "url": "https://github.com/wmahfoudh/oryx",
     "github_id": "wmahfoudh/oryx",
     "organizations": [],
@@ -13805,7 +13808,7 @@
     "state": "active",
     "source": "https://md-handbook.com/markdown-editors/",
     "added": "2026-12-07",
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "tags": [
       "tool",
       "editor",
