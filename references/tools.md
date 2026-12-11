@@ -362,7 +362,7 @@ Editors, converters, libraries, and services. 393 entries. Schema: [README.md](R
 | [Tape](tools/tape.md) | App | active | `#notes` `#editor` `#windows` `#macos` `#linux` `#open-source` | <https://tape.a2n.dev/> |
 | [Telescopo](tools/telescopo.md) | App | active | `#editor` `#macos` `#ios` `#freemium` | <https://www.telescopo.app/> |
 | [TextExpander](tools/textexpander.md) | App | active | `#windows` `#macos` `#ios` `#freemium` | <https://textexpander.com/> |
-| [Tine](tools/tine.md) | App | active | `#notes` | <https://tine.page/> |
+| [Tine](tools/tine.md) | App | active | `#notes` `#windows` `#macos` `#linux` `#ios` `#android` `#open-source` `#offline` | <https://tine.page/> |
 | [Tiptap](tools/tiptap.md) | Technology | active | `#library` `#editor` `#open-source` `#freemium` | <https://tiptap.dev/> |
 | [Tokyo Notes](tools/tokyo-notes.md) | App | active | `#notes` `#macos` `#linux` `#open-source` | <https://github.com/tanay1337/tokyo-notes> |
 | [Tolaria](tools/tolaria.md) | App | active | `#notes` `#ai` `#macos` `#windows` `#linux` `#ios` `#free` `#open-source` | <https://tolaria.md/> |
