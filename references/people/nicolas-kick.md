@@ -7,6 +7,7 @@ aliases:
 slug: nicolas-kick
 url: https://desairem.com/wordpress/about/
 email: info@desairem.com
+image: /media/people/nicolas-kick.jpg
 mastodon: https://mastodon.social/@nicolaskick
 city: Zurich
 country: Switzerland
