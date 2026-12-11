@@ -2866,6 +2866,28 @@
   },
   {
     "type": "Person",
+    "first_name": "Hideaki",
+    "last_name": "Tanabe",
+    "aliases": [],
+    "slug": "hideaki-tanabe",
+    "url": "https://kaihatsubu.com/",
+    "image": "https://avatars.githubusercontent.com/u/14134?v=4",
+    "github_id": "tanabe",
+    "x_id": "tanabe",
+    "country": "Japan",
+    "state": "active",
+    "source": "tools/markdown-live-preview",
+    "added": "2026-12-10",
+    "updated": "",
+    "organizations": [],
+    "tags": [],
+    "featured": false,
+    "id": "people/hideaki-tanabe",
+    "title": "Hideaki Tanabe",
+    "path": "references/people/hideaki-tanabe.md"
+  },
+  {
+    "type": "Person",
     "first_name": "Ian",
     "last_name": "Chen",
     "aliases": [],
@@ -11045,17 +11067,20 @@
     "aliases": [],
     "url": "https://markdownlivepreview.com/",
     "organizations": [],
-    "people": [],
+    "people": [
+      "hideaki-tanabe"
+    ],
     "integrations": [],
     "state": "active",
     "source": "resources/how-to-use-markdown",
     "added": "2026-11-29",
-    "updated": "",
+    "updated": "2026-12-10",
     "tags": [
       "tool",
       "editor",
       "web",
-      "free"
+      "free",
+      "open-source"
     ],
     "featured": false,
     "id": "tools/markdown-live-preview",

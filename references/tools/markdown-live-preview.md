@@ -8,33 +8,41 @@ url: https://markdownlivepreview.com/
 organizations:
   - 
 people:
-  - 
+  - hideaki-tanabe
 integrations:
   - 
 state: active
 source: resources/how-to-use-markdown
 added: 2026-11-29
-updated:
+updated: 2026-12-10
 tags:
   - tool
   - editor
   - web
   - free
+  - open-source
 ---
 
 # Markdown Live Preview
 
 ## Summary
 
-Web page with Markdown on the left and the rendered result on the right. Nothing to install, and it can export a PDF. Handy for trying out syntax.
+Free, open source web page with Markdown on the left and the rendered result on the right. Nothing to install. It keeps the two sides scrolled together, has a dark mode, and can export a PDF. Handy for trying out syntax.
 
 ## Quotes
 
+> A tiny, Web-based markdown editor with live preview
 >
+> From [2]
 
 ## References
 
 1. <https://markdownlivepreview.com/>
+2. <https://github.com/tanabe/markdown-live-preview>
+
+## People
+
+- [Hideaki Tanabe](../people/hideaki-tanabe.md) - creator
 
 ## Notes
 

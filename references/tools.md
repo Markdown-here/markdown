@@ -172,7 +172,7 @@ Editors, converters, libraries, and services. 383 entries. Schema: [README.md](R
 | [Markdown Editor & MD Viewer](tools/mdvedit.md) | App | active | `#editor` `#android` `#ios` `#ai` `#freemium` | <https://cosmovexapps.com/apps/mdvedit> |
 | [Markdown Here](tools/markdown-here.md) | App | active | `#converter` `#web` `#free` `#open-source` | <https://github.com/adam-p/markdown-here> |
 | [Markdown Lipsum](tools/markdown-lipsum.md) | Service | active | `#web` `#free` | <https://brettterpstra.com/md-lipsum/> |
-| [Markdown Live Preview](tools/markdown-live-preview.md) | App | active | `#editor` `#web` `#free` | <https://markdownlivepreview.com/> |
+| [Markdown Live Preview](tools/markdown-live-preview.md) | App | active | `#editor` `#web` `#free` `#open-source` | <https://markdownlivepreview.com/> |
 | [Markdown Mono](tools/markdown-mono.md) | App | active | `#editor` `#android` `#freemium` | <https://play.google.com/store/apps/details?id=nl.ramsesinteractive.markdownmono> |
 | [Markdown Monster](tools/markdown-monster.md) | App | draft | `#editor` `#windows` `#paid` | <https://markdownmonster.west-wind.com/> |
 | [Markdown Neuraxis](tools/markdown-neuraxis.md) | App | active | `#notes` `#open-source` | <https://github.com/timabell/markdown-neuraxis> |
