@@ -14,7 +14,7 @@ integrations:
 state: active
 source: "c:\notes"
 added: 2026-11-22
-updated: 2026-11-29
+updated: 2026-12-10
 tags:
   - tool
   - notes
@@ -25,6 +25,7 @@ tags:
   - ios
   - android
   - open-source
+  - offline
 ---
 
 # Joplin

@@ -123,13 +123,13 @@ Editors, converters, libraries, and services. 383 entries. Schema: [README.md](R
 | [HydePHP](tools/hydephp.md) | App | active | `#static-site` `#cli` `#open-source` | <https://hydephp.com/> |
 | [Hyperdeck](tools/hyperdeck.md) | App | active | `#slides` `#macos` `#ios` | <https://hyperdeck.io/> |
 | [HyperMarkdown](tools/hypermarkdown.md) | Technology | active | `#ai` | <https://hypermarkdown.org/> |
-| [iA Writer](tools/ia-writer.md) | App | active | `#editor` `#windows` `#macos` `#ios` `#android` `#paid` | <https://ia.net/writer> |
+| [iA Writer](tools/ia-writer.md) | App | active | `#editor` `#windows` `#macos` `#ios` `#android` `#paid` `#offline` | <https://ia.net/writer> |
 | [Inkdrop](tools/inkdrop.md) | App | active | `#notes` `#windows` `#macos` `#linux` `#ios` `#android` `#paid` | <https://www.inkdrop.app/> |
 | [Inkio](tools/inkio.md) | App | active | `#notes` `#macos` `#free` | <https://apps.apple.com/us/app/id6453291713> |
 | [Inkwell](tools/inkwell.md) | App | active | `#editor` `#windows` `#macos` `#linux` `#freemium` | <https://inkwell.4worlds.dev/> |
 | [Interactive Markdown Editor](tools/interactive-markdown-editor-wds.md) | App | active | `#editor` `#web` `#free` | <https://blog.webdevsimplified.com/2023-06/markdown-crash-course/#interactive-markdown-editor> |
 | [Jekyll](tools/jekyll.md) | App | active | `#static-site` `#cli` `#open-source` | <https://jekyllrb.com/> |
-| [Joplin](tools/joplin.md) | App | active | `#notes` `#editor` `#windows` `#macos` `#linux` `#ios` `#android` `#open-source` | <https://joplinapp.org/> |
+| [Joplin](tools/joplin.md) | App | active | `#notes` `#editor` `#windows` `#macos` `#linux` `#ios` `#android` `#open-source` `#offline` | <https://joplinapp.org/> |
 | [JotterPad](tools/jotterpad.md) | App | active | `#editor` `#web` `#android` `#freemium` | <https://jotterpad.app/> |
 | [Jottit](tools/jottit.md) | Service | broken | `#web` `#history` | <https://jottit.com/> |
 | [KeenWrite](tools/keenwrite.md) | App | active | `#editor` `#windows` `#macos` `#linux` `#free` `#open-source` | <https://keenwrite.com/> |
@@ -147,7 +147,7 @@ Editors, converters, libraries, and services. 383 entries. Schema: [README.md](R
 | [linkedin_md](tools/linkedin-md.md) | App | active | `#converter` `#cli` `#open-source` | <https://github.com/thephm/linkedin_md> |
 | [Lobster.js](tools/lobster-js.md) | Technology | active | `#library` `#web` | <https://hacknock.github.io/lobsterjs/> |
 | [LocalEditor](tools/localeditor.md) | App | active | `#notes` `#macos` | <https://localeditor.app/> |
-| [Logseq](tools/logseq.md) | App | active | `#notes` `#windows` `#macos` `#linux` `#ios` `#android` `#open-source` | <https://logseq.com/> |
+| [Logseq](tools/logseq.md) | App | active | `#notes` `#windows` `#macos` `#linux` `#ios` `#android` `#open-source` `#offline` | <https://logseq.com/> |
 | [Lumen](tools/lumen.md) | App | active | `#notes` `#ai` | <https://lumentodo.com/> |
 | [Lumina](tools/lumina.md) | App | active | `#editor` `#windows` `#macos` | <https://www.luminaeditor.com/> |
 | [Lydie](tools/lydie.md) | App | active | `#editor` `#web` | <https://lydie.co/> |
@@ -201,7 +201,7 @@ Editors, converters, libraries, and services. 383 entries. Schema: [README.md](R
 | [MarkMello](tools/markmello.md) | App | active | `#open-source` | <https://github.com/dartdavros/MarkMello> |
 | [Marknote](tools/marknote.md) | App | active | `#notes` `#linux` `#open-source` | <https://apps.kde.org/marknote/> |
 | [MarkNote (Android)](tools/marknote-android.md) | App | active | `#notes` `#android` `#open-source` | <https://github.com/Shouheng88/MarkNote> |
-| [Markor](tools/markor.md) | App | active | `#editor` `#notes` `#android` `#open-source` | <https://github.com/gsantner/markor> |
+| [Markor](tools/markor.md) | App | active | `#editor` `#notes` `#android` `#open-source` `#offline` | <https://github.com/gsantner/markor> |
 | [Markoun](tools/markoun.md) | App | active | `#editor` `#web` `#open-source` | <https://github.com/tropical-algae/markoun> |
 | [Markpad](tools/markpad.md) | App | active | `#editor` `#windows` `#macos` `#linux` | <https://markpad.sftwr.dev/> |
 | [MarkSchrift](tools/markschrift.md) | App | active | `#editor` `#notes` `#macos` `#ios` | <https://markschrift.com/> |
@@ -273,7 +273,7 @@ Editors, converters, libraries, and services. 383 entries. Schema: [README.md](R
 | [Nuclino](tools/nuclino.md) | App | active | `#notes` `#windows` `#macos` `#linux` `#ios` `#android` `#web` `#freemium` | <https://www.nuclino.com/> |
 | [nvALT](tools/nvalt.md) | App | active | `#notes` `#macos` `#free` `#open-source` | <https://brettterpstra.com/projects/nvalt/> |
 | [nvUltra](tools/nvultra.md) | App | active | `#notes` `#macos` `#paid` | <https://nvultra.com/> |
-| [Obsidian](tools/obsidian.md) | App | active | `#notes` `#editor` `#windows` `#macos` `#linux` `#ios` `#android` `#freemium` | <https://obsidian.md/> |
+| [Obsidian](tools/obsidian.md) | App | active | `#notes` `#editor` `#windows` `#macos` `#linux` `#ios` `#android` `#freemium` `#offline` | <https://obsidian.md/> |
 | [Octarine](tools/octarine.md) | App | active | `#notes` `#macos` `#paid` | <https://octarine.app/> |
 | [OpenKnowledge](tools/openknowledge.md) | App | active | `#editor` `#ai` | <https://openknowledge.ai/> |
 | [OpenMarkdown](tools/openmarkdown.md) | App | active | `#editor` `#ai` | <https://openmarkdown.dev/> |
@@ -389,7 +389,7 @@ Editors, converters, libraries, and services. 383 entries. Schema: [README.md](R
 | [Zed](tools/zed.md) | App | active | `#editor` `#windows` `#macos` `#linux` `#open-source` | <https://zed.dev/> |
 | [ZenNotes](tools/zennotes.md) | App | active | `#notes` | <https://zennotes.org/> |
 | [Zensical](tools/zensical.md) | App | active | `#static-site` `#cli` `#open-source` | <https://zensical.org/> |
-| [Zettel Notes](tools/zettel-notes.md) | App | active | `#notes` `#editor` `#android` `#free` | <https://www.zettelnotes.com/> |
+| [Zettel Notes](tools/zettel-notes.md) | App | active | `#notes` `#editor` `#android` `#free` `#offline` | <https://www.zettelnotes.com/> |
 | [Zettelstore](tools/zettelstore.md) | App | active | `#notes` `#windows` `#macos` `#linux` `#android` `#open-source` | <https://zettelstore.de/> |
 | [Zettlr](tools/zettlr.md) | App | active | `#editor` `#windows` `#macos` `#linux` `#open-source` | <https://zettlr.com/> |
 | [Zim](tools/zim.md) | App | active | `#notes` `#windows` `#macos` `#linux` `#free` `#open-source` | <https://zim-wiki.org/> |

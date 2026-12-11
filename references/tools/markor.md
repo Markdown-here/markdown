@@ -14,13 +14,14 @@ integrations:
 state: active
 source: "c:\notes"
 added: 2026-11-29
-updated:
+updated: 2026-12-10
 tags:
   - tool
   - editor
   - notes
   - android
   - open-source
+  - offline
 ---
 
 # Markor

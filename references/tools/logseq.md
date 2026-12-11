@@ -14,7 +14,7 @@ integrations:
 state: active
 source: https://md-handbook.com/blog/markdown-link-no-49/
 added: 2026-11-29
-updated: 2026-11-29
+updated: 2026-12-10
 tags:
   - tool
   - notes
@@ -24,6 +24,7 @@ tags:
   - ios
   - android
   - open-source
+  - offline
 ---
 
 # Logseq

@@ -9787,7 +9787,7 @@
     "state": "active",
     "source": "c:\notes",
     "added": "2026-11-22",
-    "updated": "2026-11-29",
+    "updated": "2026-12-10",
     "tags": [
       "tool",
       "editor",
@@ -9795,7 +9795,8 @@
       "macos",
       "ios",
       "android",
-      "paid"
+      "paid",
+      "offline"
     ],
     "featured": false,
     "id": "tools/ia-writer",
@@ -9954,7 +9955,7 @@
     "state": "active",
     "source": "c:\notes",
     "added": "2026-11-22",
-    "updated": "2026-11-29",
+    "updated": "2026-12-10",
     "tags": [
       "tool",
       "notes",
@@ -9964,7 +9965,8 @@
       "linux",
       "ios",
       "android",
-      "open-source"
+      "open-source",
+      "offline"
     ],
     "featured": false,
     "id": "tools/joplin",
@@ -10425,7 +10427,7 @@
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-49/",
     "added": "2026-11-29",
-    "updated": "2026-11-29",
+    "updated": "2026-12-10",
     "tags": [
       "tool",
       "notes",
@@ -10434,7 +10436,8 @@
       "linux",
       "ios",
       "android",
-      "open-source"
+      "open-source",
+      "offline"
     ],
     "featured": false,
     "id": "tools/logseq",
@@ -11712,13 +11715,14 @@
     "state": "active",
     "source": "c:\notes",
     "added": "2026-11-29",
-    "updated": "",
+    "updated": "2026-12-10",
     "tags": [
       "tool",
       "editor",
       "notes",
       "android",
-      "open-source"
+      "open-source",
+      "offline"
     ],
     "featured": false,
     "id": "tools/markor",
@@ -13594,7 +13598,7 @@
     "featured": true,
     "source": "personal use",
     "added": "2026-11-22",
-    "updated": "2026-11-29",
+    "updated": "2026-12-10",
     "organizations": [],
     "people": [
       "shida-li",
@@ -13610,7 +13614,8 @@
       "linux",
       "ios",
       "android",
-      "freemium"
+      "freemium",
+      "offline"
     ],
     "id": "tools/obsidian",
     "path": "references/tools/obsidian.md"
@@ -16659,13 +16664,14 @@
     "state": "active",
     "source": "https://www.noteapps.ca/",
     "added": "2026-11-29",
-    "updated": "2026-12-09",
+    "updated": "2026-12-10",
     "tags": [
       "tool",
       "notes",
       "editor",
       "android",
-      "free"
+      "free",
+      "offline"
     ],
     "featured": false,
     "id": "tools/zettel-notes",

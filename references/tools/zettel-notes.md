@@ -19,13 +19,14 @@ integrations:
 state: active
 source: https://www.noteapps.ca/
 added: 2026-11-29
-updated: 2026-12-09
+updated: 2026-12-10
 tags:
   - tool
   - notes
   - editor
   - android
   - free
+  - offline
 ---
 
 # Zettel Notes
