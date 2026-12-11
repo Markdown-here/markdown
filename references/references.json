@@ -2760,6 +2760,33 @@
   },
   {
     "type": "Person",
+    "first_name": "Dominik",
+    "last_name": "Biedebach",
+    "aliases": [
+      "bdbch"
+    ],
+    "slug": "dominik-biedebach",
+    "url": "https://bdbch.com/",
+    "image": "https://avatars.githubusercontent.com/u/6538827?v=4",
+    "email": "dominik@bdbch.com",
+    "github_id": "bdbch",
+    "linkedin_id": "dominik-biedebach-195a5062",
+    "bsky_id": "bdbch.com",
+    "city": "Berlin",
+    "country": "Germany",
+    "state": "active",
+    "source": "tools/tiptap",
+    "added": "2026-12-11",
+    "updated": "",
+    "organizations": [],
+    "tags": [],
+    "featured": false,
+    "id": "people/dominik-biedebach",
+    "title": "Dominik Biedebach",
+    "path": "references/people/dominik-biedebach.md"
+  },
+  {
+    "type": "Person",
     "first_name": "Dougal",
     "last_name": "Matthews",
     "aliases": [],
@@ -3733,6 +3760,31 @@
     "id": "people/kev-quirk",
     "title": "Kev Quirk",
     "path": "references/people/kev-quirk.md"
+  },
+  {
+    "type": "Person",
+    "first_name": "Kevin",
+    "last_name": "Hosey",
+    "aliases": [
+      "KevinHosey"
+    ],
+    "slug": "kevin-hosey",
+    "url": "https://kevinhosey.com/",
+    "image": "https://avatars.githubusercontent.com/u/33280637?v=4",
+    "email": "mail@kevinhosey.com",
+    "github_id": "KevinHosey",
+    "linkedin_id": "kev-ops",
+    "country": "Spain",
+    "state": "active",
+    "source": "tools/tiptap",
+    "added": "2026-12-11",
+    "updated": "",
+    "organizations": [],
+    "tags": [],
+    "featured": false,
+    "id": "people/kevin-hosey",
+    "title": "Kevin Hosey",
+    "path": "references/people/kevin-hosey.md"
   },
   {
     "type": "Person",
@@ -5525,6 +5577,32 @@
     "id": "people/stuart-marshall",
     "title": "Stuart Marshall",
     "path": "references/people/stuart-marshall.md"
+  },
+  {
+    "type": "Person",
+    "first_name": "Sven",
+    "last_name": "Adlung",
+    "aliases": [
+      "svenadlung"
+    ],
+    "slug": "sven-adlung",
+    "url": "https://tiptap.dev/",
+    "image": "https://avatars.githubusercontent.com/u/11420688?v=4",
+    "github_id": "svenadlung",
+    "linkedin_id": "sven-adlung",
+    "x_id": "svenadlung",
+    "city": "Berlin",
+    "country": "Germany",
+    "state": "active",
+    "source": "tools/tiptap",
+    "added": "2026-12-11",
+    "updated": "",
+    "organizations": [],
+    "tags": [],
+    "featured": false,
+    "id": "people/sven-adlung",
+    "title": "Sven Adlung",
+    "path": "references/people/sven-adlung.md"
   },
   {
     "type": "Person",
@@ -16868,18 +16946,28 @@
     "title": "Tiptap",
     "aliases": [],
     "url": "https://tiptap.dev/",
+    "github_id": "ueberdosis/tiptap",
+    "linkedin_id": "company/tiptapdev",
+    "x_id": "tiptap_editor",
+    "discord": "https://discord.com/invite/DDXcGKt4Zk",
+    "email": "humans@tiptap.dev",
     "organizations": [],
-    "people": [],
+    "people": [
+      "sven-adlung",
+      "dominik-biedebach",
+      "kevin-hosey"
+    ],
     "integrations": [],
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-36/",
     "added": "2026-11-29",
-    "updated": "",
+    "updated": "2026-12-11",
     "tags": [
       "tool",
       "library",
       "editor",
-      "open-source"
+      "open-source",
+      "freemium"
     ],
     "featured": false,
     "id": "tools/tiptap",
