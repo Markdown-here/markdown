@@ -45,6 +45,8 @@
   {{- with .Params.opencollective }}{{ $urls = $urls | append . }}{{ end -}}
   {{- with .Params.bilibili }}{{ $urls = $urls | append . }}{{ end -}}
   {{- with .Params.soundcloud }}{{ $urls = $urls | append . }}{{ end -}}
+  {{- with .Params.devto }}{{ $urls = $urls | append . }}{{ end -}}
+  {{- with .Params.pling }}{{ $urls = $urls | append . }}{{ end -}}
   {{- with .Params.slack }}{{ $urls = $urls | append . }}{{ end -}}
   {{- with .Params.gitlab }}{{ $urls = $urls | append . }}{{ end -}}
   {{- with .Params.pixelfed }}{{ $urls = $urls | append . }}{{ end -}}

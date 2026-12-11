@@ -359,7 +359,7 @@ Editors, converters, libraries, and services. 393 entries. Schema: [README.md](R
 | [TagSpaces](tools/tagspaces.md) | App | active | `#notes` `#windows` `#macos` `#linux` `#ios` `#android` `#web` `#open-source` | <https://www.tagspaces.org/> |
 | [Taio](tools/taio.md) | App | active | `#editor` `#macos` `#ios` `#freemium` | <https://taio.app/> |
 | [Tangent Notes](tools/tangent-notes.md) | App | active | `#notes` `#windows` `#macos` `#linux` `#open-source` | <https://www.tangentnotes.com/> |
-| [Tape](tools/tape.md) | App | active | `#notes` `#open-source` | <https://tape.a2n.dev/> |
+| [Tape](tools/tape.md) | App | active | `#notes` `#editor` `#windows` `#macos` `#linux` `#open-source` | <https://tape.a2n.dev/> |
 | [Telescopo](tools/telescopo.md) | App | active | `#editor` `#macos` `#ios` | <https://www.telescopo.app/> |
 | [TextExpander](tools/textexpander.md) | App | active | `#windows` `#macos` `#ios` `#freemium` | <https://textexpander.com/> |
 | [Tine](tools/tine.md) | App | active | `#notes` | <https://tine.page/> |
