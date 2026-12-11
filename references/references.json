@@ -3875,6 +3875,31 @@
   },
   {
     "type": "Person",
+    "first_name": "Luca",
+    "last_name": "Rossi",
+    "aliases": [
+      "lucaronin"
+    ],
+    "slug": "luca-rossi",
+    "url": "https://refactoring.fm/",
+    "image": "/media/people/luca-rossi.jpg",
+    "github_id": "LucaRonin",
+    "x_id": "lucaronin",
+    "city": "Rome",
+    "country": "Italy",
+    "state": "active",
+    "source": "tools/tolaria",
+    "added": "2026-12-11",
+    "updated": "",
+    "organizations": [],
+    "tags": [],
+    "featured": false,
+    "id": "people/luca-rossi",
+    "title": "Luca Rossi",
+    "path": "references/people/luca-rossi.md"
+  },
+  {
+    "type": "Person",
     "first_name": "Manuel",
     "last_name": "Genovés",
     "aliases": [
@@ -16862,17 +16887,25 @@
     "title": "Tolaria",
     "aliases": [],
     "url": "https://tolaria.md/",
+    "github_id": "refactoringhq/tolaria",
+    "x_id": "tolariamd",
     "organizations": [],
-    "people": [],
+    "people": [
+      "luca-rossi"
+    ],
     "integrations": [],
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-47/",
     "added": "2026-11-29",
-    "updated": "",
+    "updated": "2026-12-11",
     "tags": [
       "tool",
       "notes",
       "ai",
+      "macos",
+      "windows",
+      "linux",
+      "ios",
       "free",
       "open-source"
     ],
