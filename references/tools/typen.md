@@ -5,6 +5,7 @@ title: typen.ink
 aliases:
   - 
 url: https://typen.ink/
+email: support@typen.ink
 organizations:
   - 
 people:
@@ -14,7 +15,7 @@ integrations:
 state: active
 source: https://md-handbook.com/blog/markdown-link-no-69/
 added: 2026-11-29
-updated: 
+updated: 2026-12-11
 tags:
   - tool
   - converter
