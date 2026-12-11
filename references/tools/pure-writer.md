@@ -20,6 +20,7 @@ tags:
   - editor
   - android
   - ios
+  - ipados
 ---
 
 # Pure Writer

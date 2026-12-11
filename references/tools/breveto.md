@@ -22,6 +22,7 @@ tags:
   - notes
   - macos
   - ios
+  - ipados
   - paid
 ---
 

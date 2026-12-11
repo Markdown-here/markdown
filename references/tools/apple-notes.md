@@ -20,6 +20,7 @@ tags:
   - notes
   - macos
   - ios
+  - ipados
   - free
 ---
 

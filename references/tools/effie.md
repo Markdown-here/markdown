@@ -23,6 +23,7 @@ tags:
   - macos
   - windows
   - ios
+  - ipados
   - android
 ---
 

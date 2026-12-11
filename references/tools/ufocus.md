@@ -21,6 +21,7 @@ tags:
   - editor
   - macos
   - ios
+  - ipados
   - free
 ---
 

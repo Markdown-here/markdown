@@ -25,6 +25,7 @@ tags:
   - editor
   - android
   - ios
+  - ipados
   - macos
   - windows
   - linux

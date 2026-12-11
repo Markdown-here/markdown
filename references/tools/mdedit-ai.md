@@ -26,6 +26,7 @@ tags:
   - windows
   - linux
   - ios
+  - ipados
   - android
   - cli
   - ai

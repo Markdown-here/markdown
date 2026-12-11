@@ -24,6 +24,7 @@ tags:
   - notes
   - macos
   - ios
+  - ipados
   - web
   - freemium
 ---

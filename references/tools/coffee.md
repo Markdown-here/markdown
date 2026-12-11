@@ -21,6 +21,7 @@ tags:
   - notes
   - macos
   - ios
+  - ipados
   - web
   - paid
   - ai

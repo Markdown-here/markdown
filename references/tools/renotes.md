@@ -26,6 +26,7 @@ tags:
   - web
   - android
   - ios
+  - ipados
   - macos
   - free
   - open-source

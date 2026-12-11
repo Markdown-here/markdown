@@ -23,6 +23,7 @@ tags:
   - notes
   - macos
   - ios
+  - ipados
 ---
 
 # Cyberwriter

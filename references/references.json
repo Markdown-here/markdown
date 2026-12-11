@@ -7921,6 +7921,7 @@
       "editor",
       "macos",
       "ios",
+      "ipados",
       "free"
     ],
     "featured": false,
@@ -8252,6 +8253,7 @@
       "notes",
       "macos",
       "ios",
+      "ipados",
       "free"
     ],
     "featured": false,
@@ -8429,6 +8431,7 @@
       "notes",
       "macos",
       "ios",
+      "ipados",
       "web",
       "freemium"
     ],
@@ -8643,6 +8646,7 @@
       "notes",
       "macos",
       "ios",
+      "ipados",
       "paid"
     ],
     "featured": false,
@@ -8698,7 +8702,8 @@
       "tool",
       "editor",
       "macos",
-      "ios"
+      "ios",
+      "ipados"
     ],
     "featured": false,
     "id": "tools/byword",
@@ -8725,6 +8730,7 @@
       "notes",
       "macos",
       "ios",
+      "ipados",
       "android",
       "web"
     ],
@@ -8941,6 +8947,7 @@
       "notes",
       "macos",
       "ios",
+      "ipados",
       "web",
       "paid",
       "ai"
@@ -9158,7 +9165,8 @@
       "tool",
       "notes",
       "macos",
-      "ios"
+      "ios",
+      "ipados"
     ],
     "featured": false,
     "id": "tools/cyberwriter",
@@ -9291,6 +9299,7 @@
       "slides",
       "macos",
       "ios",
+      "ipados",
       "paid"
     ],
     "featured": false,
@@ -9342,6 +9351,7 @@
       "notes",
       "macos",
       "ios",
+      "ipados",
       "paid"
     ],
     "featured": false,
@@ -9630,6 +9640,7 @@
       "notes",
       "macos",
       "ios",
+      "ipados",
       "freemium"
     ],
     "featured": false,
@@ -9746,6 +9757,7 @@
       "tool",
       "editor",
       "ios",
+      "ipados",
       "paid"
     ],
     "featured": false,
@@ -9819,6 +9831,7 @@
       "macos",
       "windows",
       "ios",
+      "ipados",
       "android"
     ],
     "featured": false,
@@ -9936,6 +9949,7 @@
       "editor",
       "macos",
       "ios",
+      "ipados",
       "paid"
     ],
     "featured": false,
@@ -11455,6 +11469,7 @@
       "editor",
       "macos",
       "ios",
+      "ipados",
       "paid"
     ],
     "featured": false,
@@ -12968,7 +12983,8 @@
       "editor",
       "notes",
       "macos",
-      "ios"
+      "ios",
+      "ipados"
     ],
     "featured": false,
     "id": "tools/markschrift",
@@ -13366,6 +13382,7 @@
       "windows",
       "linux",
       "ios",
+      "ipados",
       "android",
       "cli",
       "ai",
@@ -13498,6 +13515,7 @@
       "editor",
       "android",
       "ios",
+      "ipados",
       "ai",
       "freemium"
     ],
@@ -13678,6 +13696,7 @@
       "notes",
       "macos",
       "ios",
+      "ipados",
       "open-source"
     ],
     "featured": false,
@@ -14010,6 +14029,7 @@
       "editor",
       "macos",
       "ios",
+      "ipados",
       "open-source"
     ],
     "featured": false,
@@ -14424,6 +14444,7 @@
       "tool",
       "notes",
       "ios",
+      "ipados",
       "free"
     ],
     "featured": false,
@@ -14548,6 +14569,7 @@
       "notes",
       "macos",
       "ios",
+      "ipados",
       "web",
       "paid"
     ],
@@ -14631,6 +14653,7 @@
       "editor",
       "android",
       "ios",
+      "ipados",
       "macos",
       "windows",
       "linux",
@@ -15114,6 +15137,7 @@
       "editor",
       "macos",
       "ios",
+      "ipados",
       "freemium"
     ],
     "featured": false,
@@ -15598,7 +15622,8 @@
       "tool",
       "editor",
       "android",
-      "ios"
+      "ios",
+      "ipados"
     ],
     "featured": false,
     "id": "tools/pure-writer",
@@ -15971,6 +15996,7 @@
       "web",
       "android",
       "ios",
+      "ipados",
       "macos",
       "free",
       "open-source",
@@ -16610,7 +16636,8 @@
       "tool",
       "notes",
       "macos",
-      "ios"
+      "ios",
+      "ipados"
     ],
     "featured": false,
     "id": "tools/smolpad",
@@ -16713,7 +16740,8 @@
       "tool",
       "notes",
       "macos",
-      "ios"
+      "ios",
+      "ipados"
     ],
     "featured": false,
     "id": "tools/soot",
@@ -16973,6 +17001,7 @@
       "editor",
       "macos",
       "ios",
+      "ipados",
       "freemium"
     ],
     "featured": false,
@@ -17497,6 +17526,7 @@
       "editor",
       "macos",
       "ios",
+      "ipados",
       "free"
     ],
     "featured": false,
@@ -17523,6 +17553,7 @@
       "editor",
       "macos",
       "ios",
+      "ipados",
       "paid"
     ],
     "featured": false,
@@ -17611,6 +17642,7 @@
       "editor",
       "macos",
       "ios",
+      "ipados",
       "paid"
     ],
     "featured": false,

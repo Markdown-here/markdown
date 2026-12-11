@@ -23,6 +23,7 @@ tags:
   - slides
   - macos
   - ios
+  - ipados
   - paid
 ---
 

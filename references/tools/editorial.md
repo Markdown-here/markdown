@@ -19,6 +19,7 @@ tags:
   - tool
   - editor
   - ios
+  - ipados
   - paid
 ---
 

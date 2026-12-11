@@ -23,6 +23,7 @@ tags:
   - editor
   - macos
   - ios
+  - ipados
   - paid
 ---
 

@@ -21,6 +21,7 @@ tags:
   - editor
   - android
   - ios
+  - ipados
   - ai
   - freemium
 ---
