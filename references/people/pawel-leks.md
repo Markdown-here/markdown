@@ -7,6 +7,7 @@ aliases:
 slug: pawel-leks
 url: 
 email: pilcrowmd@gmail.com
+image: /media/people/pawel-leks.jpg
 linkedin_id: pawelleks
 city: 
 country: Poland
