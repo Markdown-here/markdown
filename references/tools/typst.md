@@ -19,6 +19,8 @@ organizations:
 people:
   - martin-haug
   - laurenz-maedje
+  - ana-gelez
+  - tobias-schmitz
 integrations:
   - 
 state: active
@@ -47,11 +49,14 @@ Markup-based typesetting system, an alternative to LaTeX. Its markup is its own,
 
 1. <https://typst.app/>
 2. <https://github.com/typst>
+3. [About Typst](https://typst.app/about/)
 
 ## People
 
 - [Martin Haug](../people/martin-haug.md) - founder
 - [Laurenz Mädje](../people/laurenz-maedje.md) - founder, CTO
+- [Ana Gelez](../people/ana-gelez.md) - software engineer
+- [Tobias Schmitz](../people/tobias-schmitz.md) - software engineer
 
 ## Notes
 

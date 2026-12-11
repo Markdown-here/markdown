@@ -1836,6 +1836,30 @@
   },
   {
     "type": "Person",
+    "first_name": "Ana",
+    "last_name": "Gelez",
+    "aliases": [
+      "Ana Velez",
+      "elegaanz"
+    ],
+    "slug": "ana-gelez",
+    "url": "https://ana.gelez.xyz/",
+    "image": "https://ana.gelez.xyz/avatar.png",
+    "github_id": "elegaanz",
+    "mastodon": "https://pipou.academy/@na",
+    "state": "active",
+    "source": "tools/typst",
+    "added": "2026-12-11",
+    "updated": "",
+    "organizations": [],
+    "tags": [],
+    "featured": false,
+    "id": "people/ana-gelez",
+    "title": "Ana Gelez",
+    "path": "references/people/ana-gelez.md"
+  },
+  {
+    "type": "Person",
     "first_name": "Anastasia",
     "last_name": "Churazova",
     "aliases": [],
@@ -5571,6 +5595,29 @@
     "id": "people/tobias-berg",
     "title": "Tobias Berg",
     "path": "references/people/tobias-berg.md"
+  },
+  {
+    "type": "Person",
+    "first_name": "Tobias",
+    "last_name": "Schmitz",
+    "aliases": [
+      "Saecki"
+    ],
+    "slug": "tobias-schmitz",
+    "url": "https://github.com/saecki",
+    "image": "https://avatars.githubusercontent.com/u/43008152?v=4",
+    "email": "tobiasschmitz2001@gmail.com",
+    "github_id": "saecki",
+    "state": "active",
+    "source": "tools/typst",
+    "added": "2026-12-11",
+    "updated": "",
+    "organizations": [],
+    "tags": [],
+    "featured": false,
+    "id": "people/tobias-schmitz",
+    "title": "Tobias Schmitz",
+    "path": "references/people/tobias-schmitz.md"
   },
   {
     "type": "Person",
@@ -16915,7 +16962,9 @@
     "organizations": [],
     "people": [
       "martin-haug",
-      "laurenz-maedje"
+      "laurenz-maedje",
+      "ana-gelez",
+      "tobias-schmitz"
     ],
     "integrations": [],
     "state": "active",
