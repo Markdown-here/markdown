@@ -5,10 +5,19 @@ title: GitHub
 aliases:
   - 
 url: https://github.com/
+city: San Francisco
+province: California
+country: USA
+x_id: github
+facebook_id: GitHub
+linkedin_id: github
+youtube_id: github
+twitch: https://www.twitch.tv/github
+tiktok: https://www.tiktok.com/@github
 state: active
 source: personal use
 added: 2026-11-22
-updated: 2026-12-05
+updated: 2026-12-11
 organizations:
   - microsoft
 people:
@@ -44,4 +53,4 @@ Maintains [GitHub Flavored Markdown](../resources/gfm-spec.md), likely the most 
 
 ## Notes
 
--
+- Headquarters: 88 Colin P Kelly Jr St, San Francisco, CA 94107, USA.
