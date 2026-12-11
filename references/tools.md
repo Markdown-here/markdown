@@ -373,7 +373,7 @@ Editors, converters, libraries, and services. 393 entries. Schema: [README.md](R
 | [Typemill](tools/typemill.md) | App | active | `#static-site` `#web` `#open-source` | <https://typemill.net/> |
 | [typen.ink](tools/typen.md) | Service | active | `#converter` `#web` | <https://typen.ink/> |
 | [Typora](tools/typora.md) | App | active | `#editor` `#windows` `#macos` `#linux` `#paid` | <https://typora.io/> |
-| [Typst](tools/typst.md) | Technology | active | `#web` `#freemium` | <https://typst.app/> |
+| [Typst](tools/typst.md) | Technology | active | `#web` `#cli` `#freemium` `#open-source` | <https://typst.app/> |
 | [uFocus](tools/ufocus.md) | App | active | `#editor` `#macos` `#ios` `#free` | <https://desairem.com/wordpress/ufocus/> |
 | [Ulysses](tools/ulysses.md) | App | active | `#editor` `#macos` `#ios` `#paid` | <https://ulysses.app/> |
 | [unified](tools/unified.md) | Technology | active | `#library` `#open-source` | <https://unifiedjs.com/> |

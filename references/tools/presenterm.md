@@ -32,7 +32,7 @@ tags:
 
 Turns a Markdown file into a slideshow you present in the terminal.
 
-It has built-in and custom themes, code highlighting, column layouts, and images, including animated GIFs in terminals that can show them. It renders Mermaid, D2, LaTeX, and Typst blocks, and can run code snippets on a slide. You also get pauses, transitions, speaker notes, hot reload, and export to PDF or HTML.
+It has built-in and custom themes, code highlighting, column layouts, and images, including animated GIFs in terminals that can show them. It renders Mermaid, D2, LaTeX, and [Typst](typst.md) blocks, and can run code snippets on a slide. You also get pauses, transitions, speaker notes, hot reload, and export to PDF or HTML.
 
 ## Quotes
 
