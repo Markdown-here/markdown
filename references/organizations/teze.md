@@ -10,7 +10,7 @@ github_id: teze-ltd
 city: Brighton
 country: United Kingdom
 people:
-  - 
+  - tomasz-smieja
 state: active
 source: https://brettterpstra.com/2026/12/01/bretts-favorites-2026/
 added: 2026-12-04
@@ -23,7 +23,7 @@ tags:
 
 ## Summary
 
-One-person software business in Brighton and Hove, UK. Makes Mac and web apps, including [Verso Writer](../tools/verso-writer.md) and [Skein](../tools/skein.md), and builds custom software for small businesses.
+One-person software business in Brighton and Hove, UK, run by [Tomasz Smieja](../people/tomasz-smieja.md). Makes Mac and web apps, including [Verso Writer](../tools/verso-writer.md) and [Skein](../tools/skein.md), and builds custom software for small businesses.
 
 ## References
 
@@ -40,7 +40,7 @@ One-person software business in Brighton and Hove, UK. Makes Mac and web apps, i
 
 ## People
 
-- 
+- [Tomasz Smieja](../people/tomasz-smieja.md) - developer
 
 ## Notes
 

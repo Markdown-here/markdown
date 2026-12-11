@@ -1244,7 +1244,9 @@
     "github_id": "teze-ltd",
     "city": "Brighton",
     "country": "United Kingdom",
-    "people": [],
+    "people": [
+      "tomasz-smieja"
+    ],
     "state": "active",
     "source": "https://brettterpstra.com/2026/12/01/bretts-favorites-2026/",
     "added": "2026-12-04",
@@ -6067,6 +6069,29 @@
     "id": "people/tom-preston-werner",
     "title": "Tom Preston-Werner",
     "path": "references/people/tom-preston-werner.md"
+  },
+  {
+    "type": "Person",
+    "first_name": "Tomasz",
+    "last_name": "Smieja",
+    "aliases": [],
+    "slug": "tomasz-smieja",
+    "url": "https://www.teze.app/",
+    "image": "https://www.skeinnotes.app/_next/image?url=%2Ftomasz.jpg&w=128&q=75&dpl=dpl_7zK6kRyQ2YBmdop7Ep3VunR3sHyL",
+    "city": "Brighton",
+    "country": "United Kingdom",
+    "state": "active",
+    "source": "tools/skein",
+    "added": "2026-12-11",
+    "updated": "",
+    "organizations": [
+      "teze"
+    ],
+    "tags": [],
+    "featured": false,
+    "id": "people/tomasz-smieja",
+    "title": "Tomasz Smieja",
+    "path": "references/people/tomasz-smieja.md"
   },
   {
     "type": "Person",
@@ -16628,8 +16653,11 @@
     "organizations": [
       "teze"
     ],
-    "people": [],
+    "people": [
+      "tomasz-smieja"
+    ],
     "integrations": [],
+    "appstore_rating": 4.0,
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-65/",
     "added": "2026-11-29",

@@ -195,6 +195,7 @@ People who created, shaped, or teach Markdown. 204 entries. Schema: [README.md](
 | [Tobias Schmitz](people/tobias-schmitz.md) | Person | active |  | <https://github.com/saecki> |
 | [Tom Christie](people/tom-christie.md) | Person | active |  | <https://github.com/tomchristie> |
 | [Tom Preston-Werner](people/tom-preston-werner.md) | Person | active |  | <https://tom.preston-werner.com/> |
+| [Tomasz Smieja](people/tomasz-smieja.md) | Person | active |  | <https://www.teze.app/> |
 | [Ultrabug](people/ultrabug.md) | Person | active |  | <https://www.ultrabug.fr> |
 | [Uttam Arinav](people/uttam-arinav.md) | Person | active |  | <https://uttamarinav.freedev.app> |
 | [UX designer](people/bruno-monteiro.md) | Person | active |  | <https://workingbruno.com/> |

@@ -79,6 +79,7 @@
       {{- $rows = $rows | append (printf `<dt>%s</dt><dd>%s</dd>` (cond (eq $kind "people") "Work" "Related") (delimit $work ", ")) -}}
     {{- end -}}
   {{- end -}}
+  {{- with .Params.appstore_rating }}{{ $rows = $rows | append (printf `<dt>App Store rating</dt><dd>%.1f out of 5</dd>` (float .)) }}{{ end -}}
   {{- with .Params.playstore_rating }}{{ $rows = $rows | append (printf `<dt>Play Store rating</dt><dd>%v out of 5</dd>` .) }}{{ end -}}
 
   {{- /* The cached logo (media/logos/<kind>/<slug>.*), shown at the top right

@@ -45,6 +45,7 @@ Everything is also exported to [`references.json`](references.json) for AI agent
 | `image` | no | People only. URL of a photo the person publishes on their own site, like `https://bob1german.com/wp-content/uploads/2015/02/bob-german-3.jpg`. Shown round at the top of the box. Link it, don't copy it into the repo |
 | `email` | no | A plain address, like `office@marespopa.com`. Shown as a mail link in the box, so only use an address the person or organization publishes |
 | `featured` | no | People, organizations, and tools. `yes` or `no`, default `no`. A featured entry gets a green star beside its name in the left-hand list and on its card. The JSON has it as `true` or `false` |
+| `appstore_rating` | no | Tools only. The Apple App Store star rating out of 5, like `4.0`. Shown as a fact in the box |
 | `playstore_rating` | no | Tools only. The Google Play star rating out of 5, like `3.7`. Shown as a fact in the box |
 
 Each template also keeps its HAL_md-specific fields (`organizations`, `people`, `integrations`, `skills`, and so on) and body sections (`## Summary`, `## Bio`, `## References`, `## Positions`, and so on).
