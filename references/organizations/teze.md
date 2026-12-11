@@ -3,8 +3,9 @@ type: Organization
 slug: teze
 title: TeZe
 aliases:
-  - 
-url: https://www.versowriter.app/
+  - TeZe Ltd
+url: https://www.teze.app/
+email: hello@teze.app
 city: Brighton
 country: United Kingdom
 people:
@@ -12,7 +13,7 @@ people:
 state: active
 source: https://brettterpstra.com/2026/12/01/bretts-favorites-2026/
 added: 2026-12-04
-updated: 2026-12-05
+updated: 2026-12-11
 tags:
   - 
 ---
@@ -21,11 +22,12 @@ tags:
 
 ## Summary
 
-Company in Brighton, UK, that makes [Verso Writer](../tools/verso-writer.md).
+One-person software business in Brighton and Hove, UK. Makes Mac and web apps, including [Verso Writer](../tools/verso-writer.md), and builds custom software for small businesses.
 
 ## References
 
-1. <https://www.versowriter.app/>
+1. <https://www.teze.app/>
+2. <https://www.versowriter.app/>
 
 ## Products
 

@@ -65,7 +65,7 @@ Spec bodies, companies, and projects that shape Markdown. 67 entries. Schema: [R
 | [Stairways Software](organizations/stairways-software.md) | Organization | active | `#macos` | <https://www.stairways.com/> |
 | [Streetwriters](organizations/streetwriters.md) | Organization | active |  | <https://streetwriters.co/> |
 | [Stripe](organizations/stripe.md) | Organization | active |  | <https://stripe.com/> |
-| [TeZe](organizations/teze.md) | Organization | active |  | <https://www.versowriter.app/> |
+| [TeZe](organizations/teze.md) | Organization | active |  | <https://www.teze.app/> |
 | [Two App Studio](organizations/two-app-studio.md) | Organization | active |  | <https://2appstudio.com/> |
 | [unified collective](organizations/unified-collective.md) | Organization | active | `#open-source` | <https://unifiedjs.com/> |
 | [Vivaldi Technologies](organizations/vivaldi-technologies.md) | Organization | active |  | <https://vivaldi.com/> |
