@@ -377,7 +377,7 @@ Editors, converters, libraries, and services. 393 entries. Schema: [README.md](R
 | [uFocus](tools/ufocus.md) | App | active | `#editor` `#macos` `#ios` `#free` | <https://desairem.com/wordpress/ufocus/> |
 | [Ulysses](tools/ulysses.md) | App | active | `#editor` `#macos` `#ios` `#paid` | <https://ulysses.app/> |
 | [unified](tools/unified.md) | Technology | active | `#library` `#open-source` | <https://unifiedjs.com/> |
-| [UpNote](tools/upnote.md) | App | active | `#notes` `#freemium` | <https://getupnote.com/> |
+| [UpNote](tools/upnote.md) | App | active | `#notes` `#ios` `#android` `#macos` `#windows` `#linux` `#freemium` | <https://getupnote.com/> |
 | [Verso Writer](tools/verso-writer.md) | App | active | `#editor` `#macos` `#ios` `#paid` | <https://www.versowriter.app/> |
 | [Visual Studio Code](tools/vs-code.md) | App | active | `#editor` `#windows` `#macos` `#linux` `#web` `#free` | <https://code.visualstudio.com/> |
 | [Voiden](tools/voiden.md) | App | active | `#offline` `#macos` `#windows` `#linux` `#free` `#open-source` | <https://voiden.md/> |
