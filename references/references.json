@@ -447,6 +447,28 @@
   },
   {
     "type": "Organization",
+    "slug": "fundacja-reborn",
+    "title": "Fundacja Reborn",
+    "aliases": [
+      "Reborn Foundation",
+      "Reborn"
+    ],
+    "url": "https://reborn.org.pl/",
+    "github_id": "fundacja-reborn",
+    "city": "Nowy Sącz",
+    "country": "Poland",
+    "state": "active",
+    "source": "tools/renotes",
+    "added": "2026-12-10",
+    "updated": "",
+    "people": [],
+    "tags": [],
+    "featured": false,
+    "id": "organizations/fundacja-reborn",
+    "path": "references/organizations/fundacja-reborn.md"
+  },
+  {
+    "type": "Organization",
     "slug": "github",
     "title": "GitHub",
     "aliases": [],
@@ -14650,6 +14672,43 @@
     "featured": false,
     "id": "tools/rendermd",
     "path": "references/tools/rendermd.md"
+  },
+  {
+    "type": "App",
+    "slug": "renotes",
+    "title": "re/notes",
+    "aliases": [
+      "re/note",
+      "Reborn Apps"
+    ],
+    "url": "https://reapps.eu/notes",
+    "github_id": "fundacja-reborn/reapps",
+    "mastodon": "https://mastodon.social/@reapps_eu",
+    "email": "dev@reapps.eu",
+    "organizations": [
+      "fundacja-reborn"
+    ],
+    "people": [],
+    "integrations": [],
+    "state": "active",
+    "source": "Bob",
+    "added": "2026-12-10",
+    "updated": "",
+    "tags": [
+      "tool",
+      "notes",
+      "editor",
+      "web",
+      "android",
+      "ios",
+      "macos",
+      "free",
+      "open-source",
+      "offline"
+    ],
+    "featured": false,
+    "id": "tools/renotes",
+    "path": "references/tools/renotes.md"
   },
   {
     "type": "App",
