@@ -285,6 +285,7 @@ Editors, converters, libraries, and services. 384 entries. Schema: [README.md](R
 | [Paperling](tools/paperling.md) | App | active | `#editor` `#windows` `#macos` `#linux` `#android` `#free` `#open-source` | <https://razee4315.github.io/Paperling/> |
 | [Parsedown](tools/parsedown.md) | Technology | active | `#library` `#converter` | <https://parsedown.org/> |
 | [Paste as Markdown](tools/paste-as-markdown.md) | App | active | `#converter` `#linux` `#free` `#open-source` | <https://github.com/cclambie/libre-office-paste-markdown> |
+| [pdf.markdown](tools/pdf-markdown.md) | Service | active | `#converter` `#web` `#freemium` | <https://pdfmarkdown.app/> |
 | [Pellet](tools/pellet.md) | App | active | `#notes` `#editor` `#macos` `#windows` `#linux` `#ios` `#android` `#paid` | <https://getpellet.app/> |
 | [PHP Markdown](tools/php-markdown.md) | Technology | active | `#library` `#converter` `#open-source` | <https://michelf.ca/projects/php-markdown/> |
 | [PilcrowMD](tools/pilcrowmd.md) | App | active | `#editor` `#android` `#macos` `#open-source` `#free` | <https://pilcrowmd.com> |
