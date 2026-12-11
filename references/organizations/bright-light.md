@@ -50,4 +50,4 @@ From the [Bright Light site](https://brightlight.rocks/). [1]
 
 ## Notes
 
-- Registered 2 April 2019, from Bob's notes. The site doesn't give a date. **(verify)** against the NZ Companies Office.
+- Registered 2 April 2019.
