@@ -1548,6 +1548,31 @@
   {
     "type": "Person",
     "first_name": "Adam",
+    "last_name": "Bard",
+    "aliases": [],
+    "slug": "adam-bard",
+    "url": "https://adambard.com/",
+    "image": "https://avatars.githubusercontent.com/u/515720?v=4",
+    "github_id": "adambard",
+    "linkedin_id": "adambard",
+    "x_id": "adambard",
+    "city": "Victoria",
+    "province": "British Columbia",
+    "country": "Canada",
+    "state": "active",
+    "source": "resources/learn-markdown-in-y-minutes",
+    "added": "2026-12-11",
+    "updated": "",
+    "organizations": [],
+    "tags": [],
+    "featured": false,
+    "id": "people/adam-bard",
+    "title": "Adam Bard",
+    "path": "references/people/adam-bard.md"
+  },
+  {
+    "type": "Person",
+    "first_name": "Adam",
     "last_name": "Pavlisin",
     "aliases": [
       "hackal_"
@@ -6195,12 +6220,14 @@
     "slug": "learn-markdown-in-y-minutes",
     "title": "Learn Markdown in Y Minutes",
     "url": "https://learnxinyminutes.com/markdown",
-    "people": [],
+    "people": [
+      "adam-bard"
+    ],
     "organizations": [],
     "state": "active",
     "source": "Bob",
     "added": "2026-12-11",
-    "updated": "",
+    "updated": "2026-12-11",
     "tags": [
       "tutorial",
       "cheatsheet",
