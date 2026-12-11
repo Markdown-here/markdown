@@ -502,13 +502,17 @@
     "title": "Freron Software",
     "aliases": [],
     "url": "https://freron.com/",
+    "email": "mm-info@freron.com",
+    "github_id": "freron",
     "city": "Copenhagen",
     "country": "Denmark",
-    "people": [],
+    "people": [
+      "benny-kjaer-nielsen"
+    ],
     "state": "active",
     "source": "https://brettterpstra.com/2026/12/01/bretts-favorites-2026/",
     "added": "2026-12-04",
-    "updated": "",
+    "updated": "2026-12-11",
     "tags": [],
     "featured": false,
     "id": "organizations/freron-software",
@@ -2189,6 +2193,31 @@
     "id": "people/ben-balter",
     "title": "Ben Balter",
     "path": "references/people/ben-balter.md"
+  },
+  {
+    "type": "Person",
+    "first_name": "Benny",
+    "last_name": "Kjær Nielsen",
+    "aliases": [],
+    "slug": "benny-kjaer-nielsen",
+    "url": "https://freron.com/about/",
+    "image": "/media/people/benny-kjaer-nielsen.jpg",
+    "email": "kjaer@freron.com",
+    "researchgate": "https://www.researchgate.net/profile/Benny-Nielsen",
+    "city": "Copenhagen",
+    "country": "Denmark",
+    "state": "active",
+    "source": "organizations/freron-software",
+    "added": "2026-12-11",
+    "updated": "",
+    "organizations": [
+      "freron-software"
+    ],
+    "tags": [],
+    "featured": false,
+    "id": "people/benny-kjaer-nielsen",
+    "title": "Benny Kjær Nielsen",
+    "path": "references/people/benny-kjaer-nielsen.md"
   },
   {
     "type": "Person",
@@ -11759,12 +11788,14 @@
     "organizations": [
       "freron-software"
     ],
-    "people": [],
+    "people": [
+      "benny-kjaer-nielsen"
+    ],
     "integrations": [],
     "state": "active",
     "source": "https://brettterpstra.com/2026/12/01/bretts-favorites-2026/",
     "added": "2026-12-04",
-    "updated": "",
+    "updated": "2026-12-11",
     "tags": [
       "tool",
       "macos",

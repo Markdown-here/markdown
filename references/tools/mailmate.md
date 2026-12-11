@@ -8,13 +8,13 @@ url: https://freron.com/
 organizations:
   - freron-software
 people:
-  - 
+  - benny-kjaer-nielsen
 integrations:
   - 
 state: active
 source: https://brettterpstra.com/2026/12/01/bretts-favorites-2026/
 added: 2026-12-04
-updated: 
+updated: 2026-12-11
 tags:
   - tool
   - macos
@@ -37,6 +37,10 @@ A subscription after a 14-day trial. When the subscription stops, it falls back 
 
 1. <https://freron.com/>
 2. <https://freron.com/pricing/>
+
+## People
+
+- [Benny Kjær Nielsen](../people/benny-kjaer-nielsen.md) - maker
 
 ## Organizations
 
