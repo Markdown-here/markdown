@@ -5,10 +5,14 @@ title: ArkHost
 aliases:
   - 
 url: https://arkhost.com/
+linkedin_id: arkhost
+gitlab: https://gitlab.com/ArkHost
+matrix: https://matrix.to/#/#arkhost:matrix.arkhost.com
+fluxer: https://community.arkhost.com/invite/NN9XgLET
 state: active
 source: tools/helixnotes
 added: 2026-12-03
-updated:
+updated: 2026-12-11
 people:
   - yuri-karamian
 tags:
