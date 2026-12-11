@@ -3261,6 +3261,31 @@
   },
   {
     "type": "Person",
+    "first_name": "Hasan",
+    "last_name": "Hasanli",
+    "aliases": [],
+    "slug": "hasan-hasanli",
+    "url": "https://bolm.app/",
+    "image": "/media/people/hasan-hasanli.jpg",
+    "email": "gasanello@gmail.com",
+    "github_id": "hasan-li",
+    "linkedin_id": "hasan-hasanli-b2419740",
+    "city": "Warsaw",
+    "province": "Mazowieckie",
+    "country": "Poland",
+    "state": "active",
+    "source": "tools/metn",
+    "added": "2026-12-11",
+    "updated": "",
+    "organizations": [],
+    "tags": [],
+    "featured": false,
+    "id": "people/hasan-hasanli",
+    "title": "Hasan Hasanli",
+    "path": "references/people/hasan-hasanli.md"
+  },
+  {
+    "type": "Person",
     "first_name": "Henry",
     "last_name": "van den Broek",
     "aliases": [
@@ -13605,6 +13630,35 @@
     "featured": false,
     "id": "tools/message-md",
     "path": "references/tools/message-md.md"
+  },
+  {
+    "type": "App",
+    "slug": "metn",
+    "title": "Metn",
+    "aliases": [],
+    "url": "https://metn.app/",
+    "github_id": "hasan-li/metn-releases",
+    "email": "hello@metn.app",
+    "organizations": [],
+    "people": [
+      "hasan-hasanli"
+    ],
+    "integrations": [],
+    "state": "active",
+    "source": "personal use",
+    "added": "2026-12-11",
+    "updated": "",
+    "tags": [
+      "tool",
+      "editor",
+      "notes",
+      "macos",
+      "freemium",
+      "offline"
+    ],
+    "featured": false,
+    "id": "tools/metn",
+    "path": "references/tools/metn.md"
   },
   {
     "type": "App",
