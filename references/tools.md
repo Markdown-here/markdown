@@ -124,7 +124,7 @@ Editors, converters, libraries, and services. 394 entries. Schema: [README.md](R
 | [html2text](tools/html2text.md) | Technology | stale | `#converter` `#python` `#open-source` | <https://github.com/aaronsw/html2text> |
 | [Hugo](tools/hugo.md) | App | active | `#static-site` `#cli` `#open-source` | <https://gohugo.io/> |
 | [HydePHP](tools/hydephp.md) | App | active | `#static-site` `#cli` `#open-source` | <https://hydephp.com/> |
-| [Hyperdeck](tools/hyperdeck.md) | App | active | `#slides` `#macos` `#ios` | <https://hyperdeck.io/> |
+| [Hyperdeck](tools/hyperdeck.md) | App | active | `#slides` `#macos` | <https://hyperdeck.io/> |
 | [HyperMarkdown](tools/hypermarkdown.md) | Technology | active | `#ai` | <https://hypermarkdown.org/> |
 | [iA Writer](tools/ia-writer.md) | App | active | `#editor` `#windows` `#macos` `#ios` `#android` `#paid` `#offline` | <https://ia.net/writer> |
 | [Inkdrop](tools/inkdrop.md) | App | active | `#notes` `#windows` `#macos` `#linux` `#ios` `#android` `#paid` | <https://www.inkdrop.app/> |

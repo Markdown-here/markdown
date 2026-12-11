@@ -14,19 +14,18 @@ integrations:
 state: active
 source: tools/deckless
 added: 2026-11-29
-updated:
+updated: 2026-12-11
 tags:
   - tool
   - slides
   - macos
-  - ios
 ---
 
 # Hyperdeck
 
 ## Summary
 
-Presentation app for iPad and Mac: type slides in Markdown, then style and animate them with buttons. Good support for source code and tables.
+Presentation app for the Mac: type slides in Markdown, then style and animate them with buttons. Good support for source code and tables.
 
 ## Quotes
 

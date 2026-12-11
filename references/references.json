@@ -10873,12 +10873,11 @@
     "state": "active",
     "source": "tools/deckless",
     "added": "2026-11-29",
-    "updated": "",
+    "updated": "2026-12-11",
     "tags": [
       "tool",
       "slides",
-      "macos",
-      "ios"
+      "macos"
     ],
     "featured": false,
     "id": "tools/hyperdeck",
