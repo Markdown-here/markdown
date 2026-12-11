@@ -1573,6 +1573,31 @@
   {
     "type": "Person",
     "first_name": "Adam",
+    "last_name": "Dullage",
+    "aliases": [
+      "Dullage"
+    ],
+    "slug": "adam-dullage",
+    "url": "https://adam.dullage.com",
+    "image": "https://avatars.githubusercontent.com/u/16575268?v=4",
+    "github_id": "Dullage",
+    "linkedin_id": "adamdullage",
+    "email": "adam@dullage.com",
+    "country": "United Kingdom",
+    "state": "active",
+    "source": "tools/flatnotes",
+    "added": "2026-12-11",
+    "updated": "",
+    "organizations": [],
+    "tags": [],
+    "featured": false,
+    "id": "people/adam-dullage",
+    "title": "Adam Dullage",
+    "path": "references/people/adam-dullage.md"
+  },
+  {
+    "type": "Person",
+    "first_name": "Adam",
     "last_name": "Pavlisin",
     "aliases": [
       "hackal_"
@@ -9256,6 +9281,36 @@
     "featured": false,
     "id": "tools/finis",
     "path": "references/tools/finis.md"
+  },
+  {
+    "type": "App",
+    "slug": "flatnotes",
+    "title": "Flatnotes",
+    "aliases": [
+      "flatnotes"
+    ],
+    "url": "https://github.com/Dullage/flatnotes",
+    "github_id": "Dullage/flatnotes",
+    "organizations": [],
+    "people": [
+      "adam-dullage"
+    ],
+    "integrations": [],
+    "state": "active",
+    "source": "Bob",
+    "added": "2026-12-11",
+    "updated": "",
+    "tags": [
+      "tool",
+      "notes",
+      "editor",
+      "web",
+      "free",
+      "open-source"
+    ],
+    "featured": false,
+    "id": "tools/flatnotes",
+    "path": "references/tools/flatnotes.md"
   },
   {
     "type": "Service",
