@@ -897,8 +897,10 @@
     "state": "active",
     "source": "tools/gatsby",
     "added": "2026-12-05",
-    "updated": "",
-    "people": [],
+    "updated": "2026-12-11",
+    "people": [
+      "kyle-mathews"
+    ],
     "tags": [],
     "featured": false,
     "id": "organizations/netlify",
@@ -3696,7 +3698,7 @@
     "state": "active",
     "source": "tools/gatsby",
     "added": "2026-12-05",
-    "updated": "2026-12-06",
+    "updated": "2026-12-11",
     "organizations": [],
     "tags": [],
     "featured": false,

@@ -8,9 +8,9 @@ url: https://www.netlify.com/
 state: active
 source: tools/gatsby
 added: 2026-12-05
-updated: 
+updated: 2026-12-11
 people:
-  - 
+  - kyle-mathews
 tags:
   - 
 ---
@@ -19,12 +19,11 @@ tags:
 
 ## Summary
 
-Platform for building, deploying, and hosting websites and apps from a repository, an AI agent, or uploaded files. [1] Bought [Gatsby](../tools/gatsby.md), the company and the open source project, in 2023. [2]
+Platform for building, deploying, and hosting websites and apps from a repository, an AI agent, or uploaded files. [1] Bought [Gatsby](../tools/gatsby.md), the company and the open source project, in 2023.
 
 ## References
 
 1. <https://www.netlify.com/>
-2. [About Kyle Mathews](https://www.bricolage.io/about/) - Kyle Mathews
 
 ## Products
 
@@ -32,7 +31,7 @@ Platform for building, deploying, and hosting websites and apps from a repositor
 
 ## People
 
-- 
+- [Kyle Mathews](../people/kyle-mathews.md) - Gatsby founder
 
 ## Notes
 
