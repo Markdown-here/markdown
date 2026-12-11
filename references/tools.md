@@ -385,7 +385,7 @@ Editors, converters, libraries, and services. 393 entries. Schema: [README.md](R
 | [VuePress](tools/vuepress.md) | App | active | `#static-site` `#cli` `#open-source` | <https://vuepress.vuejs.org/> |
 | [wako](tools/wako.md) | App | active | `#notes` `#web` `#linux` `#free` `#open-source` `#ai` | <https://wako.henryvandenbroek.com/> |
 | [Wander](tools/wander.md) | App | active | `#editor` `#macos` `#ios` | <https://wander.md/> |
-| [Word to Markdown](tools/word-to-markdown.md) | App | active | `#converter` `#web` `#open-source` | <https://word2md.com/> |
+| [Word to Markdown](tools/word-to-markdown.md) | App | active | `#converter` `#web` `#cli` `#library` `#free` `#open-source` | <https://word2md.com/> |
 | [WordMark](tools/wordmark.md) | App | stale | `#editor` `#linux` | <https://github.com/wordmark/wordmark> |
 | [Wrangle](tools/wrangle.md) | App | active | `#editor` `#macos` `#ai` `#free` `#open-source` | <https://www.wrangleapp.dev/> |
 | [Writemonkey](tools/writemonkey.md) | App | active | `#editor` `#windows` `#macos` `#linux` `#free` | <https://writemonkey.com/> |

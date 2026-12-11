@@ -6,7 +6,7 @@ aliases:
   - 
 slug: ben-balter
 url: https://ben.balter.com/
-image: https://avatars.githubusercontent.com/u/282759?v=4
+image: /media/people/ben-balter.jpg
 vcard: https://ben.balter.com/vcard.vcf
 bsky_id: ben.balter.com
 linkedin_id: benbalter
@@ -14,7 +14,7 @@ github_id: benbalter
 state: active
 source: "c:\notes"
 added: 2026-11-22
-updated: 2026-12-06
+updated: 2026-12-11
 organizations:
   - 
 tags:
@@ -25,7 +25,9 @@ tags:
 
 ## Bio
 
-> Principal PM, API Experience at Cloudflare. 10+ years at [GitHub](../organizations/github.md): trust and safety PM, rewrote [GitHub Pages](../tools/github-pages.md), maintained [Jekyll](../tools/jekyll.md). Built [word2md.com](../tools/word-to-markdown.md). Author of Open and Async. Lawyer who ships code. Former Presidential Innovation Fellow.
+> I'm a principal product manager for API (developer) experience at Cloudflare, where I work on making it an even better place to build, for developers and their agents. Before that, I spent over a decade building developer platforms at [GitHub](../organizations/github.md). For five years I was a product manager for trust and safety, shipping 500+ features and policies to 50M+ developers, plus github.com API endpoints for trust and safety workflows. I also led a bottom-up rewrite of [GitHub Pages](../tools/github-pages.md), maintained [Jekyll](../tools/jekyll.md), and wrote the plugins most GitHub Pages sites run on. My open source projects have hundreds of millions of downloads. I wrote Open and Async, the playbook for remote and distributed teams.
+>
+> From [3]
 
 ## References
 

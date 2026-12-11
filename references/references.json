@@ -2008,7 +2008,7 @@
     "aliases": [],
     "slug": "ben-balter",
     "url": "https://ben.balter.com/",
-    "image": "https://avatars.githubusercontent.com/u/282759?v=4",
+    "image": "/media/people/ben-balter.jpg",
     "vcard": "https://ben.balter.com/vcard.vcf",
     "bsky_id": "ben.balter.com",
     "linkedin_id": "benbalter",
@@ -2016,7 +2016,7 @@
     "state": "active",
     "source": "c:\notes",
     "added": "2026-11-22",
-    "updated": "2026-12-06",
+    "updated": "2026-12-11",
     "organizations": [],
     "tags": [],
     "featured": false,
@@ -17096,8 +17096,12 @@
     "type": "App",
     "slug": "word-to-markdown",
     "title": "Word to Markdown",
-    "aliases": [],
+    "aliases": [
+      "w2m",
+      "word2md"
+    ],
     "url": "https://word2md.com/",
+    "github_id": "benbalter/word-to-markdown-js",
     "organizations": [],
     "people": [
       "ben-balter"
@@ -17106,11 +17110,14 @@
     "state": "active",
     "source": "c:\notes",
     "added": "2026-11-22",
-    "updated": "",
+    "updated": "2026-12-11",
     "tags": [
       "tool",
       "converter",
       "web",
+      "cli",
+      "library",
+      "free",
       "open-source"
     ],
     "featured": false,
