@@ -3334,6 +3334,34 @@
   {
     "type": "Person",
     "first_name": "John",
+    "last_name": "Kreisher",
+    "aliases": [
+      "J-Krush",
+      "jkrush"
+    ],
+    "slug": "john-kreisher",
+    "url": "https://jkrush.dev",
+    "image": "https://avatars.githubusercontent.com/u/22059594?v=4",
+    "github_id": "J-Krush",
+    "linkedin_id": "john-kreisher-792aa34b",
+    "instagram_id": "__jkrush__",
+    "city": "Asheville",
+    "province": "North Carolina",
+    "country": "United States",
+    "state": "active",
+    "source": "Bob",
+    "added": "2026-12-11",
+    "updated": "",
+    "organizations": [],
+    "tags": [],
+    "featured": false,
+    "id": "people/john-kreisher",
+    "title": "John Kreisher",
+    "path": "references/people/john-kreisher.md"
+  },
+  {
+    "type": "Person",
+    "first_name": "John",
     "last_name": "MacFarlane",
     "aliases": [],
     "slug": "john-macfarlane",
@@ -17152,13 +17180,16 @@
     "title": "Wrangle",
     "aliases": [],
     "url": "https://www.wrangleapp.dev/",
+    "github_id": "J-Krush/wrangle",
     "organizations": [],
-    "people": [],
+    "people": [
+      "john-kreisher"
+    ],
     "integrations": [],
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-26/",
     "added": "2026-11-29",
-    "updated": "",
+    "updated": "2026-12-11",
     "tags": [
       "tool",
       "editor",

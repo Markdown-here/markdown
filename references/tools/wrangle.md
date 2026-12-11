@@ -5,16 +5,17 @@ title: Wrangle
 aliases:
   - 
 url: https://www.wrangleapp.dev/
+github_id: J-Krush/wrangle
 organizations:
   - 
 people:
-  - 
+  - john-kreisher
 integrations:
   - 
 state: active
 source: https://md-handbook.com/blog/markdown-link-no-26/
 added: 2026-11-29
-updated: 
+updated: 2026-12-11
 tags:
   - tool
   - editor
@@ -37,6 +38,11 @@ Free Mac Markdown editor for people working with AI agents, with token counts an
 ## References
 
 1. <https://www.wrangleapp.dev/>
+2. <https://github.com/J-Krush/wrangle>
+
+## People
+
+- [John Kreisher](../people/john-kreisher.md) - creator
 
 ## Notes
 
