@@ -63,7 +63,14 @@
   {{- range $urls }}{{ $k := strings.TrimSuffix "/" (lower .) }}{{ if not (in $seen $k) }}{{ $seen = $seen | append $k }}{{ $uniq = $uniq | append . }}{{ end }}{{ end -}}
   {{- $urls = $uniq -}}
   {{- $links := slice -}}
-  {{- range $urls }}{{ $links = $links | append (printf `<a href="%s" target="_blank" rel="noopener">%s%s</a>` . (partial "social-icon.html" (dict "url" . "any" true "kind" (cond (eq . ($.Params.mastodon | default "")) "mastodon" (cond (eq . ($.Params.pixelfed | default "")) "pixelfed" (cond (eq . ($.Params.fluxer | default "")) "fluxer" ""))))) (partial "short-url.html" .)) }}{{ end -}}
+  {{- $wide := slice -}}
+  {{- $all := slice -}}
+  {{- range $urls }}{{ $link := (printf `<a href="%s" target="_blank" rel="noopener">%s%s</a>` . (partial "social-icon.html" (dict "url" . "any" true "kind" (cond (eq . ($.Params.mastodon | default "")) "mastodon" (cond (eq . ($.Params.pixelfed | default "")) "pixelfed" (cond (eq . ($.Params.fluxer | default "")) "fluxer" ""))))) (partial "short-url.html" .)) }}
+    {{- /* The entry's own site and email are long, so they get their own full-width
+         row under the photo or logo (see below) */ -}}
+    {{- if or (eq . ($.Params.url | default "")) (hasPrefix . "mailto:") }}{{ $wide = $wide | append $link }}{{ else }}{{ $links = $links | append $link }}{{ end -}}
+    {{- $all = $all | append $link -}}
+  {{- end -}}
 
   {{- /* Facts. People and organizations are in the page's own ## People and
        ## Organizations sections, with their roles */ -}}
@@ -89,7 +96,11 @@
 
   {{- if or $tags $links $rows .Params.image $logo }}
 <div class="mdh-head">
-  {{- if or $links $logo .Params.image }}
+  {{- $pic := or $logo .Params.image -}}
+  {{- /* Without a photo or logo, or with no short links to sit beside it, all
+       links share one row, as before */ -}}
+  {{- if or (not $pic) (not $links) }}{{ $links = $all }}{{ $wide = slice }}{{ end -}}
+  {{- if or $links $pic }}
   <div class="mdh-head-top">
     {{- with $links }}
     <p class="mdh-links">{{ delimit . "" | safeHTML }}</p>
@@ -99,6 +110,11 @@
     {{- end }}
     {{- with $logo }}
     <img class="mdh-logo{{ if eq $kind "people" }} mdh-logo-round{{ end }}" src="{{ relURL (strings.TrimPrefix "/" .) }}" alt="{{ $.Title }} logo" width="80" height="80" loading="lazy">
+    {{- end }}
+    {{- with $wide }}
+    {{- /* On phones they go full width under the picture only when there are
+         enough short links (3+) to fill the space beside it */ -}}
+    <p class="mdh-links{{ if ge (len $links) 3 }} mdh-links-wide{{ end }}">{{ delimit . "" | safeHTML }}</p>
     {{- end }}
   </div>
   {{- end }}
