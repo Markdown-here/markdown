@@ -2827,6 +2827,32 @@
   },
   {
     "type": "Person",
+    "first_name": "Elian",
+    "last_name": "Doran",
+    "aliases": [
+      "eliandoran"
+    ],
+    "slug": "elian-doran",
+    "url": "",
+    "image": "https://avatars.githubusercontent.com/u/21236836?v=4",
+    "email": "doran.adoris.elian@gmail.com",
+    "github_id": "eliandoran",
+    "linkedin_id": "eliandoran",
+    "city": "Sibiu",
+    "country": "Romania",
+    "state": "active",
+    "source": "tools/trilium-notes",
+    "added": "2026-12-11",
+    "updated": "",
+    "organizations": [],
+    "tags": [],
+    "featured": false,
+    "id": "people/elian-doran",
+    "title": "Elian Doran",
+    "path": "references/people/elian-doran.md"
+  },
+  {
+    "type": "Person",
     "first_name": "Emanuil",
     "last_name": "Rusev",
     "aliases": [],
@@ -16866,19 +16892,32 @@
     "type": "App",
     "slug": "trilium-notes",
     "title": "Trilium Notes",
-    "aliases": [],
+    "aliases": [
+      "Trillium Notes",
+      "TriliumNext"
+    ],
     "url": "https://triliumnotes.org/",
+    "github_id": "TriliumNext/Trilium",
+    "reddit_id": "r/Trilium",
+    "matrix": "https://matrix.to/#/#triliumnext:matrix.org",
     "organizations": [],
-    "people": [],
+    "people": [
+      "elian-doran"
+    ],
     "integrations": [],
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-18/",
     "added": "2026-11-29",
-    "updated": "",
+    "updated": "2026-12-11",
     "tags": [
       "tool",
       "notes",
       "web",
+      "windows",
+      "macos",
+      "linux",
+      "android",
+      "free",
       "open-source"
     ],
     "featured": false,

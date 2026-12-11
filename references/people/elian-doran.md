@@ -1,0 +1,58 @@
+---
+type: Person
+first_name: Elian
+last_name: Doran
+aliases:
+  - eliandoran
+slug: elian-doran
+url: 
+image: https://avatars.githubusercontent.com/u/21236836?v=4
+email: doran.adoris.elian@gmail.com
+github_id: eliandoran
+linkedin_id: eliandoran
+city: Sibiu
+country: Romania
+state: active
+source: tools/trilium-notes
+added: 2026-12-11
+updated: 
+organizations:
+  - 
+tags:
+  - 
+---
+
+# Elian Doran
+
+## Bio
+
+Software developer in Sibiu, Romania. Main developer of [Trilium Notes](../tools/trilium-notes.md), continued under the TriliumNext name after its original author handed the project over to the community. [1] [2]
+
+## Quotes
+
+> Passionate Software Programmer & Web Developer
+>
+> From [1]
+
+## References
+
+1. <https://github.com/eliandoran>
+2. <https://github.com/TriliumNext/Trilium>
+3. <https://www.linkedin.com/in/eliandoran>
+4. [Star History](https://www.star-history.com/eliandoran)
+
+## Products
+
+- [Trilium Notes](../tools/trilium-notes.md) - App
+
+## Positions
+
+- Software Developer, MicroEJ, 2018 to 2025
+
+## People
+
+- 
+
+## Notes
+
+-

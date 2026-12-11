@@ -367,7 +367,7 @@ Editors, converters, libraries, and services. 393 entries. Schema: [README.md](R
 | [Tokyo Notes](tools/tokyo-notes.md) | App | active | `#notes` `#open-source` | <https://github.com/tanay1337/tokyo-notes> |
 | [Tolaria](tools/tolaria.md) | App | active | `#notes` `#ai` `#free` `#open-source` | <https://tolaria.md/> |
 | [Traverse](tools/traverse.md) | App | active | `#editor` `#macos` `#ios` `#freemium` | <https://apps.shakingthehabitual.com/traverse/> |
-| [Trilium Notes](tools/trilium-notes.md) | App | active | `#notes` `#web` `#open-source` | <https://triliumnotes.org/> |
+| [Trilium Notes](tools/trilium-notes.md) | App | active | `#notes` `#web` `#windows` `#macos` `#linux` `#android` `#free` `#open-source` | <https://triliumnotes.org/> |
 | [Turndown](tools/turndown.md) | Technology | active | `#converter` `#library` `#open-source` | <https://github.com/mixmark-io/turndown> |
 | [Typed](tools/typed.md) | App | active | `#editor` `#notes` `#android` `#freemium` | <https://www.mazzestudios.com/apps/typed/> |
 | [Typemill](tools/typemill.md) | App | active | `#static-site` `#web` `#freemium` `#open-source` `#ai` | <https://typemill.net/> |
