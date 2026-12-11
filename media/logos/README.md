@@ -22,6 +22,7 @@ To add one, save it in its section's folder as `<slug>.svg`, `<slug>.png`, or `<
 | abyss | <https://abyss.md/apple-touch-icon.png> |
 | annexedit | <https://annexedit.com/assets/images/products/annexedit-appicon-basic.png?v=1792064512> |
 | anyslate | <https://AnySlate.io/apple-touch-icon.png> |
+| anytype | Supplied by Bob (the app icon) |
 | autype | <https://autype.com/apple-touch-icon.png> |
 | bear | <https://bear.app/images/website-icons/apple-touch-icon.png> |
 | binderus | <https://www.binderus.com/apple-touch-icon.png> |
