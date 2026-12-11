@@ -4788,6 +4788,27 @@
   },
   {
     "type": "Person",
+    "first_name": "Scott",
+    "last_name": "McClaugherty",
+    "aliases": [],
+    "slug": "scott-mcclaugherty",
+    "url": "https://github.com/gamefreak",
+    "email": "gamefreak4321@gmail.com",
+    "image": "https://avatars.githubusercontent.com/u/120919?v=4",
+    "github_id": "gamefreak",
+    "state": "active",
+    "source": "Bob",
+    "added": "2026-12-11",
+    "updated": "",
+    "organizations": [],
+    "tags": [],
+    "featured": false,
+    "id": "people/scott-mcclaugherty",
+    "title": "Scott McClaugherty",
+    "path": "references/people/scott-mcclaugherty.md"
+  },
+  {
+    "type": "Person",
     "first_name": "Shawn",
     "last_name": "Olson",
     "aliases": [
@@ -15523,6 +15544,31 @@
     "featured": false,
     "id": "tools/sms-backup-md",
     "path": "references/tools/sms-backup-md.md"
+  },
+  {
+    "type": "Technology",
+    "slug": "snuownd",
+    "title": "SnuOwnd",
+    "aliases": [],
+    "url": "https://github.com/gamefreak/snuownd",
+    "organizations": [],
+    "people": [
+      "scott-mcclaugherty"
+    ],
+    "integrations": [],
+    "state": "active",
+    "source": "Bob",
+    "added": "2026-12-11",
+    "updated": "",
+    "tags": [
+      "tool",
+      "library",
+      "javascript",
+      "open-source"
+    ],
+    "featured": false,
+    "id": "tools/snuownd",
+    "path": "references/tools/snuownd.md"
   },
   {
     "type": "App",
