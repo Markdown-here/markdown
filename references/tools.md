@@ -226,7 +226,7 @@ Editors, converters, libraries, and services. 389 entries. Schema: [README.md](R
 | [mdp](tools/mdp.md) | App | active | `#slides` `#cli` `#linux` `#macos` `#open-source` | <https://github.com/visit1985/mdp> |
 | [mdterm](tools/mdterm.md) | App | active | `#cli` `#open-source` | <https://github.com/bahdotsh/mdterm> |
 | [MDX](tools/mdx.md) | Technology | active | `#library` `#open-source` | <https://mdxjs.com/> |
-| [Memos](tools/memos.md) | App | active | `#notes` `#web` `#open-source` | <https://usememos.com/> |
+| [Memos](tools/memos.md) | App | active | `#notes` `#web` `#free` `#open-source` | <https://usememos.com/> |
 | [merge2md](tools/merge2md.md) | App | active | `#converter` `#web` `#free` | <https://ms-soft.jp/en/tools/merge2md/> |
 | [Mermaid](tools/mermaid.md) | App | active | `#diagram` `#renderer` `#web` `#open-source` | <https://mermaid.js.org/> |
 | [message_md](tools/message-md.md) | Technology | active | `#library` `#converter` `#open-source` | <https://github.com/thephm/message_md> |
