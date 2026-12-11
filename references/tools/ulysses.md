@@ -5,6 +5,8 @@ title: Ulysses
 aliases:
   - 
 url: https://ulysses.app/
+x_id: ulyssesapp
+mastodon: https://social.ulysses.app/@ulyssesapp
 organizations:
   - 
 people:
