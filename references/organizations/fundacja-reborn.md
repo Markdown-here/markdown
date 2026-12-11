@@ -6,13 +6,14 @@ aliases:
   - Reborn Foundation
   - Reborn
 url: https://reborn.org.pl/
+email: info@reborn.org.pl
 github_id: fundacja-reborn
 city: Nowy Sącz
 country: Poland
 state: active
 source: tools/renotes
 added: 2026-12-10
-updated:
+updated: 2026-12-11
 people:
   - 
 tags:
@@ -40,4 +41,4 @@ Polish non-profit foundation in Nowy Sącz, founded in 2017. Besides yoga and fu
 
 ## Notes
 
--
+- Address: ul. Lwowska 35/5, 33-300 Nowy Sącz, Polska
