@@ -5213,6 +5213,32 @@
   },
   {
     "type": "Person",
+    "first_name": "Timothé",
+    "last_name": "Poznanski",
+    "aliases": [
+      "timothepoznanski"
+    ],
+    "slug": "timothe-poznanski",
+    "url": "",
+    "image": "https://avatars.githubusercontent.com/u/8541705?v=4",
+    "github_id": "timothepoznanski",
+    "linkedin_id": "timothe-poznanski",
+    "city": "Angers",
+    "province": "",
+    "country": "France",
+    "state": "active",
+    "source": "tools/poznote",
+    "added": "2026-12-11",
+    "updated": "",
+    "organizations": [],
+    "tags": [],
+    "featured": false,
+    "id": "people/timothe-poznanski",
+    "title": "Timothé Poznanski",
+    "path": "references/people/timothe-poznanski.md"
+  },
+  {
+    "type": "Person",
     "first_name": "Timothée",
     "last_name": "Mazzucotelli",
     "aliases": [
@@ -14670,6 +14696,35 @@
     "featured": false,
     "id": "tools/powertoys-file-explorer",
     "path": "references/tools/powertoys-file-explorer.md"
+  },
+  {
+    "type": "App",
+    "slug": "poznote",
+    "title": "Poznote",
+    "aliases": [],
+    "url": "https://poznote.com/",
+    "github_id": "timothepoznanski/poznote",
+    "discord": "https://discord.com/invite/ADyrkPVMAf",
+    "email": "contact.poznote@gmail.com",
+    "organizations": [],
+    "people": [
+      "timothe-poznanski"
+    ],
+    "integrations": [],
+    "state": "active",
+    "source": "Bob",
+    "added": "2026-12-11",
+    "updated": "",
+    "tags": [
+      "tool",
+      "notes",
+      "web",
+      "free",
+      "open-source"
+    ],
+    "featured": false,
+    "id": "tools/poznote",
+    "path": "references/tools/poznote.md"
   },
   {
     "type": "App",
