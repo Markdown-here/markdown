@@ -237,6 +237,32 @@
   },
   {
     "type": "Organization",
+    "slug": "charm",
+    "title": "Charm",
+    "aliases": [
+      "Charmbracelet, Inc."
+    ],
+    "url": "https://charm.land/",
+    "email": "vt100@charm.land",
+    "github_id": "charmbracelet",
+    "x_id": "charmcli",
+    "bsky_id": "charm.land",
+    "youtube_id": "charmcli",
+    "mastodon": "https://mastodon.social/@charmcli",
+    "state": "active",
+    "source": "tools/glow",
+    "added": "2026-12-11",
+    "updated": "",
+    "people": [],
+    "tags": [
+      "open-source"
+    ],
+    "featured": false,
+    "id": "organizations/charm",
+    "path": "references/organizations/charm.md"
+  },
+  {
+    "type": "Organization",
     "slug": "commonmark",
     "title": "CommonMark",
     "aliases": [],
@@ -9487,6 +9513,37 @@
     "featured": false,
     "id": "tools/gitwriter",
     "path": "references/tools/gitwriter.md"
+  },
+  {
+    "type": "App",
+    "slug": "glow",
+    "title": "Glow",
+    "aliases": [],
+    "url": "https://github.com/charmbracelet/glow",
+    "github_id": "charmbracelet/glow",
+    "organizations": [
+      "charm"
+    ],
+    "people": [],
+    "integrations": [],
+    "state": "active",
+    "source": "Bob",
+    "added": "2026-12-11",
+    "updated": "",
+    "tags": [
+      "tool",
+      "renderer",
+      "cli",
+      "macos",
+      "linux",
+      "windows",
+      "android",
+      "free",
+      "open-source"
+    ],
+    "featured": false,
+    "id": "tools/glow",
+    "path": "references/tools/glow.md"
   },
   {
     "type": "App",
