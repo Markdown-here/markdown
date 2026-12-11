@@ -300,7 +300,7 @@ Editors, converters, libraries, and services. 385 entries. Schema: [README.md](R
 | [Pure Writer](tools/pure-writer.md) | App | active | `#editor` `#android` `#ios` | <https://writer.drakeet.com/> |
 | [Python-Markdown](tools/python-markdown.md) | Technology | active | `#library` `#converter` `#cli` `#open-source` | <https://python-markdown.github.io/> |
 | [QOwnNotes](tools/qownnotes.md) | App | active | `#notes` `#windows` `#macos` `#linux` `#open-source` | <https://www.qownnotes.org/> |
-| [Quarkdown](tools/quarkdown.md) | Technology | active | `#slides` `#static-site` `#open-source` | <https://quarkdown.com/> |
+| [Quarkdown](tools/quarkdown.md) | Technology | active | `#slides` `#static-site` `#cli` `#windows` `#macos` `#linux` `#free` `#open-source` | <https://quarkdown.com/> |
 | [Quarto](tools/quarto.md) | App | watch | `#slides` `#converter` `#static-site` `#windows` `#macos` `#linux` `#cli` `#free` `#open-source` | <https://quarto.org/> |
 | [Quillnote](tools/quillnote.md) | App | stale | `#eol` `#notes` `#android` `#open-source` | <https://github.com/msoultanidis/quillnote> |
 | [Quillpad](tools/quillpad.md) | App | active | `#notes` `#android` `#open-source` | <https://quillpad.github.io/> |
