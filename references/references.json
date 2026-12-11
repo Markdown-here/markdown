@@ -1263,6 +1263,34 @@
   },
   {
     "type": "Organization",
+    "slug": "ueberdosis",
+    "title": "ueberdosis",
+    "aliases": [
+      "Tiptap GmbH"
+    ],
+    "url": "https://tiptap.dev/",
+    "email": "humans@tiptap.dev",
+    "github_id": "ueberdosis",
+    "linkedin_id": "company/tiptapdev",
+    "x_id": "tiptap_editor",
+    "city": "Berlin",
+    "country": "Germany",
+    "state": "active",
+    "source": "tools/tiptap",
+    "added": "2026-12-11",
+    "updated": "",
+    "people": [
+      "sven-adlung",
+      "dominik-biedebach",
+      "kevin-hosey"
+    ],
+    "tags": [],
+    "featured": false,
+    "id": "organizations/ueberdosis",
+    "path": "references/organizations/ueberdosis.md"
+  },
+  {
+    "type": "Organization",
     "slug": "unified-collective",
     "title": "unified collective",
     "aliases": [
@@ -2778,7 +2806,9 @@
     "source": "tools/tiptap",
     "added": "2026-12-11",
     "updated": "",
-    "organizations": [],
+    "organizations": [
+      "ueberdosis"
+    ],
     "tags": [],
     "featured": false,
     "id": "people/dominik-biedebach",
@@ -3779,7 +3809,9 @@
     "source": "tools/tiptap",
     "added": "2026-12-11",
     "updated": "",
-    "organizations": [],
+    "organizations": [
+      "ueberdosis"
+    ],
     "tags": [],
     "featured": false,
     "id": "people/kevin-hosey",
@@ -5597,7 +5629,9 @@
     "source": "tools/tiptap",
     "added": "2026-12-11",
     "updated": "",
-    "organizations": [],
+    "organizations": [
+      "ueberdosis"
+    ],
     "tags": [],
     "featured": false,
     "id": "people/sven-adlung",
@@ -16950,8 +16984,12 @@
     "linkedin_id": "company/tiptapdev",
     "x_id": "tiptap_editor",
     "discord": "https://discord.com/invite/DDXcGKt4Zk",
+    "bsky_id": "tiptap.dev",
+    "youtube_id": "tiptap-editor",
     "email": "humans@tiptap.dev",
-    "organizations": [],
+    "organizations": [
+      "ueberdosis"
+    ],
     "people": [
       "sven-adlung",
       "dominik-biedebach",

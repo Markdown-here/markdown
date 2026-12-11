@@ -9,9 +9,11 @@ github_id: ueberdosis/tiptap
 linkedin_id: company/tiptapdev
 x_id: tiptap_editor
 discord: https://discord.com/invite/DDXcGKt4Zk
+bsky_id: tiptap.dev
+youtube_id: tiptap-editor
 email: humans@tiptap.dev
 organizations:
-  - 
+  - ueberdosis
 people:
   - sven-adlung
   - dominik-biedebach
@@ -55,7 +57,7 @@ The editor is MIT licensed. Pro extensions for collaboration, comments, versioni
 
 ## Organizations
 
-- ueberdosis - maker
+- [ueberdosis](../organizations/ueberdosis.md) - maker
 
 ## Notes
 

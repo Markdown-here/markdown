@@ -17,7 +17,7 @@ source: tools/tiptap
 added: 2026-12-11
 updated: 
 organizations:
-  - 
+  - ueberdosis
 tags:
   - 
 ---
@@ -26,7 +26,7 @@ tags:
 
 ## Bio
 
-Co-founder of ueberdosis, the company behind [Tiptap](../tools/tiptap.md), and CTO of Tiptap since January 2023. He lives in Berlin. [1] [2]
+Co-founder of [ueberdosis](../organizations/ueberdosis.md), the company behind [Tiptap](../tools/tiptap.md), and CTO of Tiptap since January 2023. He lives in Berlin. [1] [2]
 
 ## References
 
