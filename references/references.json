@@ -4499,6 +4499,31 @@
   },
   {
     "type": "Person",
+    "first_name": "Philip",
+    "last_name": "Okugbe",
+    "aliases": [
+      "Philipinho"
+    ],
+    "slug": "philip-okugbe",
+    "url": "",
+    "image": "https://avatars.githubusercontent.com/u/16838612?v=4",
+    "github_id": "Philipinho",
+    "linkedin_id": "philip-okugbe",
+    "email": "philip@docmost.com",
+    "country": "United Kingdom",
+    "state": "active",
+    "source": "tools/docmost",
+    "added": "2026-12-11",
+    "updated": "",
+    "organizations": [],
+    "tags": [],
+    "featured": false,
+    "id": "people/philip-okugbe",
+    "title": "Philip Okugbe",
+    "path": "references/people/philip-okugbe.md"
+  },
+  {
+    "type": "Person",
     "first_name": "Ran",
     "last_name": "Luo",
     "aliases": [
@@ -8544,6 +8569,35 @@
     "featured": false,
     "id": "tools/docmd",
     "path": "references/tools/docmd.md"
+  },
+  {
+    "type": "App",
+    "slug": "docmost",
+    "title": "Docmost",
+    "aliases": [],
+    "url": "https://docmost.com/",
+    "github_id": "docmost/docmost",
+    "x_id": "docmostHQ",
+    "linkedin_id": "company/104338375",
+    "organizations": [],
+    "people": [
+      "philip-okugbe"
+    ],
+    "integrations": [],
+    "state": "active",
+    "source": "Bob",
+    "added": "2026-12-11",
+    "updated": "",
+    "tags": [
+      "tool",
+      "notes",
+      "web",
+      "freemium",
+      "open-source"
+    ],
+    "featured": false,
+    "id": "tools/docmost",
+    "path": "references/tools/docmost.md"
   },
   {
     "type": "App",

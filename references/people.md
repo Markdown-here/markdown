@@ -136,6 +136,7 @@ People who created, shaped, or teach Markdown. 175 entries. Schema: [README.md](
 | [Peter Mukhortov](people/peter-mukhortov.md) | Person | active |  | <https://www.mukhortov.com/> |
 | [Peter N. Lewis](people/peter-n-lewis.md) | Person | active |  | <https://www.stairways.com/main/history> |
 | [Peter Sydén](people/peter-syden.md) | Person | active |  | <https://producing.se/team/> |
+| [Philip Okugbe](people/philip-okugbe.md) | Person | active |  |  |
 | [Professor, Hochschule Heilbronn](people/detlef-stern.md) | Person | active |  | <https://t73f.de/> |
 | [Ran Luo](people/ran-luo.md) | Person | active |  | <https://www.jocs.me/> |
 | [Raul Bloch](people/raul-bloch.md) | Person | active |  | <https://rblch.com/> |
