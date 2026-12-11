@@ -33,7 +33,9 @@ Free Mac Markdown editor for people working with AI agents, with token counts an
 
 ## Quotes
 
-> 
+> A native macOS markdown editor purpose-built for developers working with AI agents
+>
+> From [2]
 
 ## References
 
