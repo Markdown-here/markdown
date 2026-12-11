@@ -2735,6 +2735,31 @@
   },
   {
     "type": "Person",
+    "first_name": "Dom",
+    "last_name": "Christie",
+    "aliases": [
+      "domchristie"
+    ],
+    "slug": "dom-christie",
+    "url": "https://domchristie.co.uk/",
+    "image": "https://avatars.githubusercontent.com/u/111734?v=4",
+    "github_id": "domchristie",
+    "email": "christiedom@gmail.com",
+    "city": "Brighton",
+    "country": "United Kingdom",
+    "state": "active",
+    "source": "tools/turndown",
+    "added": "2026-12-11",
+    "updated": "",
+    "organizations": [],
+    "tags": [],
+    "featured": false,
+    "id": "people/dom-christie",
+    "title": "Dom Christie",
+    "path": "references/people/dom-christie.md"
+  },
+  {
+    "type": "Person",
     "first_name": "Dougal",
     "last_name": "Matthews",
     "aliases": [],
@@ -16868,13 +16893,16 @@
       "to-markdown"
     ],
     "url": "https://github.com/mixmark-io/turndown",
+    "github_id": "mixmark-io/turndown",
     "organizations": [],
-    "people": [],
+    "people": [
+      "dom-christie"
+    ],
     "integrations": [],
     "state": "active",
     "source": "c:\notes",
     "added": "2026-11-29",
-    "updated": "",
+    "updated": "2026-12-11",
     "tags": [
       "tool",
       "converter",

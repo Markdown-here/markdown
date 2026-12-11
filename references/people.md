@@ -58,6 +58,7 @@ People who created, shaped, or teach Markdown. 192 entries. Schema: [README.md](
 | [David Anson](people/david-anson.md) | Person | active |  | <https://dlaa.me/> |
 | [David Sparks](people/david-sparks.md) | Person | active |  | <https://www.macsparky.com/> |
 | [Denis Laca](people/denis-laca.md) | Person | active |  |  |
+| [Dom Christie](people/dom-christie.md) | Person | active |  | <https://domchristie.co.uk/> |
 | [Dougal Matthews](people/dougal-matthews.md) | Person | active |  | <http://dougalmatthews.com> |
 | [Dustin Curtis](people/dustin-curtis.md) | Person | active |  | <https://dcurt.is/> |
 | [Eddie Smith](people/eddie-smith.md) | Person | active |  | <http://www.practicallyefficient.com/> |

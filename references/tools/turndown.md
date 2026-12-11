@@ -5,16 +5,17 @@ title: Turndown
 aliases:
   - to-markdown
 url: https://github.com/mixmark-io/turndown
+github_id: mixmark-io/turndown
 organizations:
   - 
 people:
-  - 
+  - dom-christie
 integrations:
   - 
 state: active
 source: "c:\notes"
 added: 2026-11-29
-updated:
+updated: 2026-12-11
 tags:
   - tool
   - converter
@@ -35,6 +36,10 @@ Converts HTML to Markdown in JavaScript, in the browser or Node.js. Formerly cal
 ## References
 
 1. <https://github.com/mixmark-io/turndown>
+
+## People
+
+- [Dom Christie](../people/dom-christie.md) - maker
 
 ## Notes
 
