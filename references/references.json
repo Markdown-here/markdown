@@ -1241,7 +1241,8 @@
     ],
     "url": "https://www.teze.app/",
     "email": "hello@teze.app",
-    "city": "London",
+    "github_id": "teze-ltd",
+    "city": "Brighton",
     "country": "United Kingdom",
     "people": [],
     "state": "active",
@@ -16620,19 +16621,24 @@
     "type": "App",
     "slug": "skein",
     "title": "Skein",
-    "aliases": [],
+    "aliases": [
+      "Skein Notes"
+    ],
     "url": "https://www.skeinnotes.app/",
-    "organizations": [],
+    "organizations": [
+      "teze"
+    ],
     "people": [],
     "integrations": [],
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-65/",
     "added": "2026-11-29",
-    "updated": "",
+    "updated": "2026-12-11",
     "tags": [
       "tool",
       "notes",
       "macos",
+      "ios",
       "free"
     ],
     "featured": false,

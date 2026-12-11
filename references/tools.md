@@ -341,7 +341,7 @@ Editors, converters, libraries, and services. 394 entries. Schema: [README.md](R
 | [Simple Markdown Editor](tools/simple-markdown-editor.md) | App | active | `#editor` `#notes` `#android` `#freemium` | <https://play.google.com/store/apps/details?id=jp.tanaike.markdown> |
 | [Simplenote](tools/simplenote.md) | App | active | `#notes` `#windows` `#macos` `#linux` `#ios` `#android` `#web` `#free` | <https://simplenote.com/> |
 | [SiYuan](tools/siyuan.md) | App | active | `#notes` `#windows` `#macos` `#linux` `#ios` `#android` `#freemium` `#open-source` | <https://b3log.org/siyuan/en/> |
-| [Skein](tools/skein.md) | App | active | `#notes` `#macos` `#free` | <https://www.skeinnotes.app/> |
+| [Skein](tools/skein.md) | App | active | `#notes` `#macos` `#ios` `#free` | <https://www.skeinnotes.app/> |
 | [Slidev](tools/slidev.md) | App | draft | `#slides` `#web` `#open-source` | <https://sli.dev/> |
 | [Smolpad](tools/smolpad.md) | App | active | `#notes` `#macos` `#ios` `#ipados` | <https://www.smolpad.com/> |
 | [sms_backup_md](tools/sms-backup-md.md) | App | active | `#converter` `#cli` `#android` `#open-source` | <https://github.com/thephm/sms_backup_md> |
