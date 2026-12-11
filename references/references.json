@@ -404,6 +404,7 @@
       "DEVONtechnologies, LLC"
     ],
     "url": "https://www.devontechnologies.com/",
+    "email": "sales@devontechnologies.com",
     "city": "Coeur d'Alene",
     "province": "Idaho",
     "country": "USA",
@@ -411,7 +412,7 @@
     "state": "active",
     "source": "https://brettterpstra.com/2026/12/01/bretts-favorites-2026/",
     "added": "2026-12-04",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "tags": [],
     "featured": false,
     "id": "organizations/devontechnologies",
@@ -2535,6 +2536,34 @@
     "id": "people/chikhna-diouf",
     "title": "Cheikhna Diouf",
     "path": "references/people/chikhna-diouf.md"
+  },
+  {
+    "type": "Person",
+    "first_name": "Christian",
+    "last_name": "Tietze",
+    "aliases": [
+      "DivineDominion",
+      "ctietze"
+    ],
+    "slug": "christian-tietze",
+    "url": "https://christiantietze.de/",
+    "image": "https://christiantietze.de/contact/profile-square.jpg",
+    "github_id": "DivineDominion",
+    "mastodon": "https://mastodon.social/@ctietze",
+    "email": "hi@christiantietze.de",
+    "city": "Bielefeld",
+    "province": "",
+    "country": "Germany",
+    "state": "active",
+    "source": "tools/devonthink",
+    "added": "2026-12-11",
+    "updated": "2026-12-11",
+    "organizations": [],
+    "tags": [],
+    "featured": false,
+    "id": "people/christian-tietze",
+    "title": "Christian Tietze",
+    "path": "references/people/christian-tietze.md"
   },
   {
     "type": "Person",
@@ -9413,7 +9442,7 @@
     "state": "active",
     "source": "https://brettterpstra.com/2026/12/01/bretts-favorites-2026/",
     "added": "2026-12-04",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "tags": [
       "tool",
       "notes",

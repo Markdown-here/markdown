@@ -15,7 +15,7 @@ integrations:
 state: active
 source: https://brettterpstra.com/2026/12/01/bretts-favorites-2026/
 added: 2026-12-04
-updated: 2026-12-08
+updated: 2026-12-11
 tags:
   - tool
   - notes
@@ -40,6 +40,7 @@ One-time licenses in Standard, Pro, and Server editions, with a free trial. Need
 ## References
 
 1. <https://www.devontechnologies.com/apps/devonthink>
+2. [DEVONthink and Zettelkasten](https://christiantietze.de/posts/2014/12/devonthink-zettelkasten-review/), christiantietze.de
 
 ## Organizations
 
@@ -48,3 +49,4 @@ One-time licenses in Standard, Pro, and Server editions, with a free trial. Need
 ## Notes
 
 - [Brett Terpstra](../people/brett-terpstra.md) keeps his notes there as Markdown and says it uses [Heck Yes Markdown](heck-yes-markdown.md) to clip web pages.
+- [Christian Tietze](../people/christian-tietze.md) has written about using it as a Zettelkasten. [2]
