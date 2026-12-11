@@ -219,6 +219,7 @@ Editors, converters, libraries, and services. 389 entries. Schema: [README.md](R
 | [massCode](tools/masscode.md) | App | active | `#windows` `#macos` `#linux` `#free` `#open-source` | <https://masscode.io/> |
 | [Material for MkDocs](tools/material-for-mkdocs.md) | App | active | `#static-site` `#open-source` | <https://squidfunk.github.io/mkdocs-material/> |
 | [MD Studio](tools/md-studio.md) | App | active | `#editor` `#windows` `#macos` `#linux` `#free` | <https://releases.jonbarnes.dev/md-studio/> |
+| [md/utils](tools/markdownutils.md) | Service | active | `#web` `#free` | <https://markdownutils.com/> |
 | [MDash](tools/mdash.md) | App | active | `#editor` `#converter` `#macos` `#paid` | <https://usemdash.com/> |
 | [MDConvert Markdown Diff](tools/mdconvert-diff.md) | Service | active | `#web` `#free` | <https://mdconvert.app/diff> |
 | [mdedit.ai](tools/mdedit-ai.md) | App | active | `#editor` `#web` `#macos` `#windows` `#linux` `#ios` `#android` `#cli` `#ai` `#offline` `#freemium` | <https://mdedit.ai/> |

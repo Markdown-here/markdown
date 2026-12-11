@@ -11765,6 +11765,31 @@
   },
   {
     "type": "Service",
+    "slug": "markdownutils",
+    "title": "md/utils",
+    "aliases": [
+      "Markdown Utils"
+    ],
+    "url": "https://markdownutils.com/",
+    "email": "markdownutilities@gmail.com",
+    "organizations": [],
+    "people": [],
+    "integrations": [],
+    "state": "active",
+    "featured": false,
+    "source": "Bob",
+    "added": "2026-12-11",
+    "updated": "",
+    "tags": [
+      "tool",
+      "web",
+      "free"
+    ],
+    "id": "tools/markdownutils",
+    "path": "references/tools/markdownutils.md"
+  },
+  {
+    "type": "Service",
     "slug": "markdownutils-diff",
     "title": "Markdown Utils Diff",
     "aliases": [],
