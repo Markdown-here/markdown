@@ -6453,6 +6453,26 @@
     "path": "references/resources/markdown-crash-course-wds-video.md"
   },
   {
+    "type": "Article",
+    "slug": "markdown-documentation-best-practices-ibm",
+    "title": "Markdown Documentation: Best Practices for Documentation",
+    "url": "https://community.ibm.com/community/user/blogs/hiren-dave/2025/05/27/markdown-documentation-best-practices-for-document",
+    "people": [],
+    "organizations": [],
+    "date": "2025-05-27",
+    "state": "active",
+    "source": "Bob",
+    "added": "2026-12-11",
+    "updated": "",
+    "tags": [
+      "article",
+      "style-guide",
+      "free"
+    ],
+    "id": "resources/markdown-documentation-best-practices-ibm",
+    "path": "references/resources/markdown-documentation-best-practices-ibm.md"
+  },
+  {
     "type": "Book",
     "slug": "markdown-dreams",
     "title": "Markdown Dreams",
