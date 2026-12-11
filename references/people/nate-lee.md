@@ -6,6 +6,7 @@ aliases:
   - 
 slug: nate-lee
 url: 
+image: /media/people/nate-lee.jpg
 linkedin_id: nateleex
 city: Shanghai
 country: China
