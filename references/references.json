@@ -1891,6 +1891,34 @@
   },
   {
     "type": "Person",
+    "first_name": "Anton",
+    "last_name": "Podviaznikov",
+    "aliases": [
+      "podviaznikov"
+    ],
+    "slug": "anton-podviaznikov",
+    "url": "https://podviaznikov.com/",
+    "image": "https://avatars.githubusercontent.com/u/429706?v=4",
+    "github_id": "podviaznikov",
+    "x_id": "podviaznikov",
+    "linkedin_id": "podviaznikov",
+    "email": "anton@podviaznikov.com",
+    "city": "Miami",
+    "province": "Florida",
+    "country": "United States",
+    "state": "active",
+    "source": "tools/wander",
+    "added": "2026-12-11",
+    "updated": "",
+    "organizations": [],
+    "tags": [],
+    "featured": false,
+    "id": "people/anton-podviaznikov",
+    "title": "Anton Podviaznikov",
+    "path": "references/people/anton-podviaznikov.md"
+  },
+  {
+    "type": "Person",
     "first_name": "Antone",
     "last_name": "Heyward",
     "aliases": [],
@@ -17104,12 +17132,14 @@
     "aliases": [],
     "url": "https://wander.md/",
     "organizations": [],
-    "people": [],
+    "people": [
+      "anton-podviaznikov"
+    ],
     "integrations": [],
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-44/",
     "added": "2026-11-29",
-    "updated": "",
+    "updated": "2026-12-11",
     "tags": [
       "tool",
       "editor",
