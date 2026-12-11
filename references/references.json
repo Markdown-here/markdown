@@ -284,6 +284,30 @@
   },
   {
     "type": "Organization",
+    "slug": "comquas",
+    "title": "COMQUAS",
+    "aliases": [
+      "COMQUAS Co., Ltd"
+    ],
+    "url": "https://www.comquas.com/",
+    "email": "hello@comquas.com",
+    "github_id": "comquas",
+    "linkedin_id": "comquas",
+    "facebook_id": "comquas",
+    "city": "Yangon",
+    "country": "Myanmar",
+    "people": [],
+    "state": "active",
+    "source": "tools/yay",
+    "added": "2026-12-11",
+    "updated": "",
+    "tags": [],
+    "featured": false,
+    "id": "organizations/comquas",
+    "path": "references/organizations/comquas.md"
+  },
+  {
+    "type": "Organization",
     "slug": "cosmovex",
     "title": "CosmoVex",
     "aliases": [
@@ -17213,13 +17237,15 @@
     "title": "Yay",
     "aliases": [],
     "url": "https://yay.myanmars.app/",
-    "organizations": [],
+    "organizations": [
+      "comquas"
+    ],
     "people": [],
     "integrations": [],
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-53/",
     "added": "2026-11-29",
-    "updated": "",
+    "updated": "2026-12-11",
     "tags": [
       "tool",
       "editor",
