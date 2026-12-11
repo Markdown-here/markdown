@@ -380,7 +380,7 @@ Editors, converters, libraries, and services. 393 entries. Schema: [README.md](R
 | [UpNote](tools/upnote.md) | App | active | `#notes` `#freemium` | <https://getupnote.com/> |
 | [Verso Writer](tools/verso-writer.md) | App | active | `#editor` `#macos` `#ios` `#paid` | <https://www.versowriter.app/> |
 | [Visual Studio Code](tools/vs-code.md) | App | active | `#editor` `#windows` `#macos` `#linux` `#web` `#free` | <https://code.visualstudio.com/> |
-| [Voiden](tools/voiden.md) | App | active | `#open-source` | <https://voiden.md/> |
+| [Voiden](tools/voiden.md) | App | active | `#offline` `#macos` `#windows` `#linux` `#free` `#open-source` | <https://voiden.md/> |
 | [VSCodium](tools/vscodium.md) | App | active | `#editor` `#windows` `#macos` `#linux` `#free` `#open-source` | <https://vscodium.com/> |
 | [VuePress](tools/vuepress.md) | App | active | `#static-site` `#cli` `#open-source` | <https://vuepress.vuejs.org/> |
 | [wako](tools/wako.md) | App | active | `#notes` `#web` `#linux` `#free` `#open-source` `#ai` | <https://wako.henryvandenbroek.com/> |
