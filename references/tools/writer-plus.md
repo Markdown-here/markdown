@@ -5,6 +5,7 @@ title: Writer Plus
 aliases:
   - WriterPlus
 url: https://play.google.com/store/apps/details?id=co.easy4u.writer
+playstore_rating: 4
 organizations:
   - easy4u
 people:
