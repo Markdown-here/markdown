@@ -145,6 +145,7 @@ People who created, shaped, or teach Markdown. 184 entries. Schema: [README.md](
 | [Ran Luo](people/ran-luo.md) | Person | active |  | <https://www.jocs.me/> |
 | [Raul Bloch](people/raul-bloch.md) | Person | active |  | <https://rblch.com/> |
 | [Rich Siegel](people/rich-siegel.md) | Person | active |  |  |
+| [Richard Littauer](people/richard-littauer.md) | Person | active |  | <https://burntfen.com/> |
 | [Rohit Sharma](people/rohit-sharma.md) | Person | active |  | <https://thedoc.eu.org/> |
 | [Rufus Pollock](people/rufus-pollock.md) | Person | active |  | <https://flowershow.app/people/rufuspollock> |
 | [Sahana A S](people/sahana-a-s.md) | Person | active |  | <https://cosmovexapps.com/> |

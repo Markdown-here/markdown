@@ -13,6 +13,7 @@ added: 2026-12-05
 updated: 2026-12-11
 people:
   - titus-wormer
+  - richard-littauer
 tags:
   - open-source
 ---
@@ -39,6 +40,7 @@ Open source group behind [unified](../tools/unified.md) and the hundreds of pack
 ## People
 
 - [Titus Wormer](../people/titus-wormer.md) - admin
+- [Richard Littauer](../people/richard-littauer.md) - core contributor
 
 ## Notes
 
