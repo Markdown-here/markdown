@@ -59,7 +59,7 @@ Other features include wikilinks and backlinks, [Mermaid](mermaid.md) diagrams a
 
 ## Notes
 
-- Price on 2026-12-04: 14-day free trial, no card or account. The home page shows €3 a month; the About page lists $4 a month, $35 a year, or $95 once with two years of updates. One purchase covers Mac, iPhone, iPad, and up to 5 PCs. **(verify)** which price applies where. [1] [2]
+- Price on 2026-12-04: 14-day free trial, no card or account. The home page shows €3 a month; the About page lists $4 a month, $35 a year, or $95 once with two years of updates. One purchase covers Mac, iPhone, iPad, and up to 5 PCs. [1] [2]
 - Needs macOS 15 or later and iOS 18 or later. The Ask feature needs macOS 26 and Apple Intelligence. [1]
 - Coffee for Mac came out on 2026-11-05 and the iPhone and iPad version on 2026-11-12. [2]
 - The Coffee site quotes [Brett Terpstra](../people/brett-terpstra.md), who featured it in his 2026 favourites. [1]

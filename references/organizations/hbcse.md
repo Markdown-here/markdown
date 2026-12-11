@@ -50,7 +50,3 @@ Science and math education centre of the Tata Institute of Fundamental Research 
 ## Organizations
 
 - [Gnowledge Lab](gnowledge-lab.md) - lab
-
-## Notes
-
-- YouTube link on its site is /c/HBCSETIFRMumbai; the @HBCSETIFRMumbai handle is **(verify)**.

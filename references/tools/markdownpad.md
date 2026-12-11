@@ -38,5 +38,5 @@ Markdown editor for Windows with an instant HTML preview. There is a free versio
 
 ## Notes
 
-- The site lists Windows XP, Vista, 7, and 8, so it looks unmaintained **(verify)**.
+- The site lists Windows XP, Vista, 7, and 8, so it looks unmaintained.
 - Also in the editor lists from the books in [inbox.md](../inbox.md).

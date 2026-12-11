@@ -43,4 +43,4 @@ Exports a WordPress, Micro.blog, or Ghost blog to Markdown or EPUB, filtered by 
 
 ## Notes
 
-- Sold on the Mac App Store. Brett's post (December 2026) says it was in private beta at $35 **(verify)**.
+- Sold on the Mac App Store. Brett's post (December 2026) says it was in private beta at $35.

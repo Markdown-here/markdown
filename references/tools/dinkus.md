@@ -44,4 +44,4 @@ Needs an Apple silicon Mac with macOS 12 or later. Sold on the Mac App Store.
 
 ## Notes
 
-- [Brett Terpstra](../people/brett-terpstra.md) lists it in his favorites for 2026 as a one-time purchase **(verify)**.
+- [Brett Terpstra](../people/brett-terpstra.md) lists it in his favorites for 2026 as a one-time purchase.

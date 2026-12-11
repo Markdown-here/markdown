@@ -65,7 +65,7 @@ From the command line: `npx @marp-team/marp-cli slides.md --pdf` (or `--pptx`, `
 ## Gotchas
 
 - Export needs a local Chrome, Edge, or Firefox. Edge is already on Windows.
-- By default each `.pptx` slide is an image, so people can present it but not edit it in PowerPoint. An experimental editable PPTX export exists and needs LibreOffice **(verify)**.
+- By default each `.pptx` slide is an image, so people can present it but not edit it in PowerPoint. An experimental editable PPTX export exists and needs LibreOffice.
 - Export is turned off in VS Code's untrusted workspaces and in VS Code for the Web.
 - Less interactive than [Slidev](slidev.md) or [reveal.js](reveal-js.md): no live code or click-through animations.
 
@@ -77,4 +77,4 @@ From the command line: `npx @marp-team/marp-cli slides.md --pdf` (or `--pptx`, `
 
 ## Notes
 
-- VS Code extension ID: `marp-team.marp-vscode`. Check that it's allowed on work laptops **(verify)**.
+- VS Code extension ID: `marp-team.marp-vscode`.

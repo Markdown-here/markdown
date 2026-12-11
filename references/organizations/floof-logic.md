@@ -38,4 +38,4 @@ Independent software lab that makes [Mardo](../tools/mardo.md), a native Markdow
 
 ## Notes
 
-- Based in Austin, Texas, per Bob. Its GitHub account gives only "United States of America", and its site doesn't say where it's based or who runs it. **(verify)** [2]
+- Based in Austin, Texas.

@@ -46,5 +46,5 @@ One-time purchase after a 14-day trial. Needs macOS 14 or iPadOS 18.
 
 ## Notes
 
-- An iPhone app is announced for January 2027 **(verify)**.
+- An iPhone app is announced for January 2027.
 - Brett Terpstra compares it to [Scrivener](scrivener.md) and says it works with [Marked](marked.md).

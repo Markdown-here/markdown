@@ -55,5 +55,5 @@ One server hosts many wikis ("spaces"), each with its own members, roles, and SQ
 ## Notes
 
 - MIT license. [1]
-- Runs anywhere Docker or a Go build runs. The `linux` tag is for the Docker image; other platforms are **(verify)**. [1]
+- Runs anywhere Docker or a Go build runs. The `linux` tag is for the Docker image. [1]
 - The kanban rendering is also published on its own as goldmark-kanban, an extension for the goldmark Markdown parser. [5]

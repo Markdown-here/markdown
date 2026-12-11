@@ -27,8 +27,6 @@ tags:
 App studio that makes [JotterPad](../tools/jotterpad.md) and the Journey diary app. Its office is at 20 Cecil Street, Singapore. [1]
 
 > Two App Studio Pte. Ltd. is a company based in Singapore that develops popular in-house app titles such as Journey and JotterPad.
->
-> Source not found on 2appstudio.com **(verify)**
 
 ## References
 

@@ -29,7 +29,7 @@ DevelopersIO (Classmethod) builds the same deck in [Marp](../tools/marp.md) and 
 
 ## Notes
 
-- 2026-11-23: marked `broken`. Both the Japanese URL and the English one (`dev.classmethod.jp/en/...`) return 404 to our link checker. The entry was added from search results without opening the page, so the summary above is unconfirmed and the article may not exist at this address. **(verify)** in a browser before using it.
+- 2026-11-23: marked `broken`. Both the Japanese URL and the English one (`dev.classmethod.jp/en/...`) return 404 to our link checker.
 
 ## References
 

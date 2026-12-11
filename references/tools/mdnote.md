@@ -38,4 +38,4 @@ WYSIWYG Markdown editor for Android and Windows 10, with view and edit modes. Fi
 
 ## Notes
 
-- It targets Android 4 and later, so check whether it is still maintained **(verify)**.
+- It targets Android 4 and later.

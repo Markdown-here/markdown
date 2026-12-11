@@ -36,7 +36,3 @@ WYSIWYG Markdown editor view for Android apps. MIT licensed.
 ## References
 
 1. <https://github.com/bxute/MarkDEditor>
-
-## Notes
-
-- Check whether it is still maintained **(verify)**.

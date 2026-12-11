@@ -44,4 +44,4 @@ Publishing is free. A synced library of up to 5,000 notes is a yearly subscripti
 
 ## Notes
 
-- Brett's post says shared notes can mirror to Micro.blog and that the free tier covers 50 notes **(verify)**.
+- Brett's post says shared notes can mirror to Micro.blog and that the free tier covers 50 notes.

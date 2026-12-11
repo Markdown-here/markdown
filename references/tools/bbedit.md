@@ -26,7 +26,7 @@ tags:
 
 ## Summary
 
-Long-running text and code editor for the Mac from [Bare Bones Software](../organizations/bare-bones-software.md). It colors Markdown syntax and lets you preview rendered Markdown in a separate window **(verify)**. Since version 16.1, fenced code blocks in Markdown are colored in the language named after the opening fence. After a 30-day trial it keeps working in a free mode, and a paid license unlocks the rest. BBEdit 16 needs macOS 14 or later. [Rich Siegel](../people/rich-siegel.md) created it and leads its engineering. [3]
+Long-running text and code editor for the Mac from [Bare Bones Software](../organizations/bare-bones-software.md). It colors Markdown syntax and lets you preview rendered Markdown in a separate window. Since version 16.1, fenced code blocks in Markdown are colored in the language named after the opening fence. After a 30-day trial it keeps working in a free mode, and a paid license unlocks the rest. BBEdit 16 needs macOS 14 or later. [Rich Siegel](../people/rich-siegel.md) created it and leads its engineering. [3]
 
 ## Quotes
 

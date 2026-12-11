@@ -43,7 +43,3 @@ Small software studio for Apple platforms, founded by [Jorge Pedroso](../people/
 ## People
 
 - [Jorge Pedroso](../people/jorge-pedroso.md) - founder
-
-## Notes
-
-- Coimbra as its city is not stated on metaclassy.com or bywordapp.com **(verify)**.

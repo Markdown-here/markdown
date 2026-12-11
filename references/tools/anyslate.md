@@ -43,7 +43,7 @@ Saves your sessions with ChatGPT, Claude, and Cursor as Markdown documents you o
 
 Desktop apps for macOS, Windows, and Linux, or a cloud version in the browser. Free plan, with paid Pro and Unlimited plans. Closed source: the terms grant a license to use the software, and the site calls it a managed cloud service. [1] [5] [7]
 
-Founded in 2024 and based in the United Arab Emirates, in Dubai **(verify)**. [6]
+Founded in 2024 and based in the United Arab Emirates, in Dubai. [6]
 
 ## Quotes
 

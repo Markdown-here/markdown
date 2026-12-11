@@ -36,7 +36,3 @@ Edits a `.md` file as a document: comments, tracked changes, page setup, and met
 
 1. <https://github.com/vibingbiochemist/Monoleaf>
 2. <https://monoleaf.org/>
-
-## Notes
-
-- Platforms other than Windows **(verify)**.

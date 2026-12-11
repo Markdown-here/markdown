@@ -40,4 +40,3 @@ Open source Markdown editor you can embed in a web page. Supports CommonMark and
 ## Notes
 
 - One of the three online editors recommended in It's FOSS's [Getting Started With Markdown](../resources/getting-started-with-markdown.md).
-- Check how recently it was updated **(verify)**.

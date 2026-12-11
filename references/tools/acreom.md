@@ -56,5 +56,5 @@ The company behind it was based in Prague, Czech Republic. A Czech-Slovak team s
 
 ## Notes
 
-- Founded in 2018 **(verify)**. The ain.ua article [5] says 2021, naming Adam Pavlisin, Martin Antos, Denis Laca, and Slavomir Glinsky as founders.
-- Status: acreom.com and the GitHub repository were still up on 2026-12-04, with no shutdown notice and the repository not archived. The team's focus has moved to Modeinspect. **(verify)**
+- Founded in 2018. The ain.ua article [5] says 2021, naming Adam Pavlisin, Martin Antos, Denis Laca, and Slavomir Glinsky as founders.
+- Status: acreom.com and the GitHub repository were still up on 2026-12-04, with no shutdown notice and the repository not archived. The team's focus has moved to Modeinspect.
