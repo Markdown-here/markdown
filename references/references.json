@@ -5423,6 +5423,35 @@
   },
   {
     "type": "Person",
+    "first_name": "Vivek",
+    "last_name": "Maskara",
+    "aliases": [
+      "maskaravivek",
+      "Vivek Kumar Maskara"
+    ],
+    "slug": "vivek-maskara",
+    "url": "https://www.maskaravivek.com/",
+    "image": "https://avatars.githubusercontent.com/u/3069373?v=4",
+    "github_id": "maskaravivek",
+    "x_id": "maskaravivek",
+    "linkedin_id": "maskaravivek",
+    "email": "maskaravivek@gmail.com",
+    "city": "Toronto",
+    "province": "Ontario",
+    "country": "Canada",
+    "state": "active",
+    "featured": false,
+    "source": "Bob",
+    "added": "2026-12-11",
+    "updated": "",
+    "organizations": [],
+    "tags": [],
+    "id": "people/vivek-maskara",
+    "title": "Vivek Maskara",
+    "path": "references/people/vivek-maskara.md"
+  },
+  {
+    "type": "Person",
     "first_name": "Walid",
     "last_name": "Mahfoudh",
     "aliases": [
@@ -6676,6 +6705,31 @@
     ],
     "id": "resources/markdown-yaml-cheat-sheet",
     "path": "references/resources/markdown-yaml-cheat-sheet.md"
+  },
+  {
+    "type": "Resource",
+    "slug": "markdownlist",
+    "title": "MarkdownList",
+    "aliases": [
+      "markdownlist.com"
+    ],
+    "url": "https://markdownlist.com/",
+    "email": "hello@markdownlist.com",
+    "reddit_id": "r/MarkdownList",
+    "people": [
+      "vivek-maskara"
+    ],
+    "organizations": [],
+    "state": "active",
+    "source": "Bob",
+    "added": "2026-12-11",
+    "updated": "",
+    "tags": [
+      "guide",
+      "free"
+    ],
+    "id": "resources/markdownlist",
+    "path": "references/resources/markdownlist.md"
   },
   {
     "type": "Article",
@@ -12461,6 +12515,44 @@
     "featured": false,
     "id": "tools/mdconvert-diff",
     "path": "references/tools/mdconvert-diff.md"
+  },
+  {
+    "type": "App",
+    "slug": "mdedit-ai",
+    "title": "mdedit.ai",
+    "aliases": [
+      "mdedit"
+    ],
+    "url": "https://mdedit.ai/",
+    "email": "support@mdedit.ai",
+    "reddit_id": "r/mdedit",
+    "discord": "https://discord.gg/YZGEtBkS95",
+    "organizations": [],
+    "people": [
+      "vivek-maskara"
+    ],
+    "integrations": [],
+    "state": "active",
+    "source": "Bob",
+    "added": "2026-12-11",
+    "updated": "",
+    "tags": [
+      "tool",
+      "editor",
+      "web",
+      "macos",
+      "windows",
+      "linux",
+      "ios",
+      "android",
+      "cli",
+      "ai",
+      "offline",
+      "freemium"
+    ],
+    "featured": false,
+    "id": "tools/mdedit-ai",
+    "path": "references/tools/mdedit-ai.md"
   },
   {
     "type": "App",
