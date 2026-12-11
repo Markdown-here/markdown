@@ -31,7 +31,7 @@
 }
 .content .mdh-head p { margin: 0; }
 /* A person's photo, from the image field: a URL on their own site */
-.content .mdh-head .mdh-photo { width: 96px; height: 96px; object-fit: cover; border-radius: 50%; margin: 0; }
+.content .mdh-head .mdh-photo { flex: none; width: 96px; height: 96px; object-fit: cover; border-radius: 50%; margin: 0 0 0 auto; }
 /* Links on the left, the entry's logo at the top right */
 .mdh-head-top { display: flex; align-items: flex-start; gap: 1rem; }
 .mdh-head-top .mdh-links { flex: 1; min-width: 0; }
