@@ -859,8 +859,11 @@
     "state": "active",
     "source": "personal use",
     "added": "2026-11-22",
-    "updated": "2026-11-30",
-    "people": [],
+    "updated": "2026-12-11",
+    "people": [
+      "david-anson",
+      "bob-german"
+    ],
     "tags": [],
     "featured": false,
     "id": "organizations/microsoft",
