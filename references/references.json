@@ -11583,6 +11583,35 @@
   },
   {
     "type": "App",
+    "slug": "markdown-paste",
+    "title": "Markdown Paste",
+    "aliases": [
+      "MarkdownPaste"
+    ],
+    "url": "https://www.markdownpaste.com/",
+    "x_id": "markdownpaste",
+    "email": "support@markdownpaste.com",
+    "country": "India",
+    "organizations": [],
+    "people": [],
+    "integrations": [],
+    "state": "active",
+    "source": "Bob",
+    "added": "2026-12-11",
+    "updated": "",
+    "tags": [
+      "tool",
+      "editor",
+      "converter",
+      "web",
+      "free"
+    ],
+    "featured": false,
+    "id": "tools/markdown-paste",
+    "path": "references/tools/markdown-paste.md"
+  },
+  {
+    "type": "App",
     "slug": "markdown-reader-and-editor",
     "title": "Markdown Reader & Editor",
     "aliases": [
