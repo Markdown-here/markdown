@@ -6136,6 +6136,26 @@
   },
   {
     "type": "Resource",
+    "slug": "learn-markdown-in-y-minutes",
+    "title": "Learn Markdown in Y Minutes",
+    "url": "https://learnxinyminutes.com/markdown",
+    "people": [],
+    "organizations": [],
+    "state": "active",
+    "source": "Bob",
+    "added": "2026-12-11",
+    "updated": "",
+    "tags": [
+      "tutorial",
+      "cheatsheet",
+      "beginner",
+      "free"
+    ],
+    "id": "resources/learn-markdown-in-y-minutes",
+    "path": "references/resources/learn-markdown-in-y-minutes.md"
+  },
+  {
+    "type": "Resource",
     "slug": "learn-markdown-reference",
     "title": "Learn Markdown reference",
     "url": "https://learn.microsoft.com/en-us/contribute/content/markdown-reference",
