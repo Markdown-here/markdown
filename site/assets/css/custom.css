@@ -32,6 +32,11 @@
 .content .mdh-head p { margin: 0; }
 /* A person's photo, from the image field: a URL on their own site */
 .content .mdh-head .mdh-photo { width: 96px; height: 96px; object-fit: cover; border-radius: 50%; margin: 0; }
+/* Links on the left, the entry's logo at the top right */
+.mdh-head-top { display: flex; align-items: flex-start; gap: 1rem; }
+.mdh-head-top .mdh-links { flex: 1; min-width: 0; }
+.content .mdh-head .mdh-logo { flex: none; width: 80px; height: 80px; margin: 0 0 0 auto; border-radius: 0.75rem; object-fit: contain; background: #fff; }
+.content .mdh-head .mdh-logo-round { border-radius: 50%; object-fit: cover; }
 .content .mdh-head .mdh-tags { display: flex; flex-wrap: wrap; gap: 0.35rem; margin: 0; }
 .mdh-links { display: flex; flex-wrap: wrap; gap: 0.35rem 1.25rem; }
 .content .mdh-links a { display: inline-flex; align-items: center; gap: 0.4em; }

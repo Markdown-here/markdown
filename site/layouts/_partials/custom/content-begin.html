@@ -80,13 +80,25 @@
   {{- end -}}
   {{- with .Params.playstore_rating }}{{ $rows = $rows | append (printf `<dt>Play Store rating</dt><dd>%v out of 5</dd>` .) }}{{ end -}}
 
-  {{- if or $tags $links $rows .Params.image }}
+  {{- /* The cached logo (media/logos/<kind>/<slug>.*), shown at the top right
+       beside the links. A person's photo (image) takes its place. */ -}}
+  {{- $logo := "" -}}
+  {{- if not .Params.image }}{{ $logo = partial "logo-path.html" (printf "%s/%s" $kind (strings.TrimSuffix ".md" (path.Base $source))) }}{{ end -}}
+
+  {{- if or $tags $links $rows .Params.image $logo }}
 <div class="mdh-head">
   {{- with .Params.image }}
   <img class="mdh-photo" src="{{ . }}" alt="{{ $.Title }}" width="96" height="96" loading="lazy" referrerpolicy="no-referrer">
   {{- end }}
-  {{- with $links }}
-  <p class="mdh-links">{{ delimit . "" | safeHTML }}</p>
+  {{- if or $links $logo }}
+  <div class="mdh-head-top">
+    {{- with $links }}
+    <p class="mdh-links">{{ delimit . "" | safeHTML }}</p>
+    {{- end }}
+    {{- with $logo }}
+    <img class="mdh-logo{{ if eq $kind "people" }} mdh-logo-round{{ end }}" src="{{ relURL (strings.TrimPrefix "/" .) }}" alt="{{ $.Title }} logo" width="80" height="80" loading="lazy">
+    {{- end }}
+  </div>
   {{- end }}
   {{- with $tags }}
   <p class="mdh-tags">{{ delimit . "" | safeHTML }}</p>
