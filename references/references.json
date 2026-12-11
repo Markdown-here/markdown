@@ -2828,6 +2828,32 @@
   },
   {
     "type": "Person",
+    "first_name": "Guillermo",
+    "last_name": "Villar",
+    "aliases": [
+      "gamosoft"
+    ],
+    "slug": "guillermo-villar",
+    "url": "https://www.gamosoft.com/",
+    "image": "https://avatars.githubusercontent.com/u/9968384?v=4",
+    "github_id": "gamosoft",
+    "x_id": "gamosoft",
+    "reddit_id": "user/gamosoft",
+    "city": "Madrid",
+    "country": "Spain",
+    "state": "active",
+    "source": "tools/notediscovery",
+    "added": "2026-12-11",
+    "updated": "",
+    "organizations": [],
+    "tags": [],
+    "featured": false,
+    "id": "people/guillermo-villar",
+    "title": "Guillermo Villar",
+    "path": "references/people/guillermo-villar.md"
+  },
+  {
+    "type": "Person",
     "first_name": "hacksalot",
     "last_name": "",
     "aliases": [],
@@ -13184,19 +13210,24 @@
     "slug": "notediscovery",
     "title": "NoteDiscovery",
     "aliases": [],
-    "url": "https://github.com/gamosoft/NoteDiscovery",
+    "url": "https://www.notediscovery.com/",
+    "github_id": "gamosoft/NoteDiscovery",
     "organizations": [],
-    "people": [],
+    "people": [
+      "guillermo-villar"
+    ],
     "integrations": [],
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-24/",
     "added": "2026-11-29",
-    "updated": "",
+    "updated": "2026-12-11",
     "tags": [
       "tool",
       "notes",
       "web",
-      "open-source"
+      "free",
+      "open-source",
+      "ai"
     ],
     "featured": false,
     "id": "tools/notediscovery",

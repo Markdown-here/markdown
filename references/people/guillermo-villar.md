@@ -1,0 +1,57 @@
+---
+type: Person
+first_name: Guillermo
+last_name: Villar
+aliases:
+  - gamosoft
+slug: guillermo-villar
+url: https://www.gamosoft.com/
+image: https://avatars.githubusercontent.com/u/9968384?v=4
+github_id: gamosoft
+x_id: gamosoft
+reddit_id: user/gamosoft
+city: Madrid
+country: Spain
+state: active
+source: tools/notediscovery
+added: 2026-12-11
+updated:
+organizations:
+  - 
+tags:
+  - 
+---
+
+# Guillermo Villar
+
+## Bio
+
+Developer in Madrid, Spain, who made [NoteDiscovery](../tools/notediscovery.md), a self-hosted Markdown knowledge base. Works under the name Gamosoft. [1] [4] [5]
+
+> I'm an architect and lead developer with many years of overall experience in several IT related fields, working with different teams across the globe.
+>
+> From [1]
+
+## References
+
+1. <https://github.com/gamosoft>
+2. <https://x.com/gamosoft>
+3. <https://www.reddit.com/user/gamosoft>
+4. <https://www.gamosoft.com/>
+5. <https://github.com/gamosoft/NoteDiscovery>
+
+## Products
+
+- [NoteDiscovery](../tools/notediscovery.md) - App
+
+## Positions
+
+- 
+
+## People
+
+- 
+
+## Notes
+
+-
