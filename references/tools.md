@@ -50,7 +50,7 @@ Editors, converters, libraries, and services. 394 entries. Schema: [README.md](R
 | [Clearly](tools/clearly.md) | App | active | `#editor` `#macos` `#ios` `#free` `#open-source` | <https://clearly.md/> |
 | [cmark](tools/cmark.md) | Technology | active | `#library` `#cli` `#open-source` | <https://github.com/commonmark/cmark> |
 | [CodeMirror 6](tools/codemirror.md) | Technology | draft | `#library` `#editor` `#javascript` `#open-source` | <https://codemirror.net/> |
-| [Coffee](tools/coffee.md) | App | active | `#editor` `#notes` `#macos` `#ios` `#ipados` `#web` `#paid` `#ai` | <https://coffeetext.app/> |
+| [Coffee](tools/coffee.md) | App | active | `#editor` `#notes` `#macos` `#ios` `#ipados` `#windows` `#web` `#paid` `#ai` | <https://coffeetext.app/> |
 | [Cogito](tools/cogito.md) | App | active | `#editor` `#macos` | <https://cogito.md/> |
 | [Colibri](tools/colibri.md) | Service | active | `#editor` `#web` | <https://www.get-colibri.com/> |
 | [CollabMD](tools/collabmd.md) | App | active | `#editor` `#open-source` | <https://github.com/andes90/collabmd> |
