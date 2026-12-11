@@ -5552,6 +5552,32 @@
   },
   {
     "type": "Person",
+    "first_name": "Tanay",
+    "last_name": "Pant",
+    "aliases": [
+      "tanay1337"
+    ],
+    "slug": "tanay-pant",
+    "url": "https://github.com/tanay1337",
+    "image": "https://avatars.githubusercontent.com/u/7481165?v=4",
+    "github_id": "tanay1337",
+    "x_id": "tanay1337",
+    "soundcloud": "https://soundcloud.com/technicallytrue",
+    "city": "Berlin",
+    "country": "Germany",
+    "state": "active",
+    "source": "tools/tokyo-notes",
+    "added": "2026-12-11",
+    "updated": "",
+    "organizations": [],
+    "tags": [],
+    "featured": false,
+    "id": "people/tanay-pant",
+    "title": "Tanay Pant",
+    "path": "references/people/tanay-pant.md"
+  },
+  {
+    "type": "Person",
     "first_name": "Taylor",
     "last_name": "Hadden",
     "aliases": [],
@@ -16865,16 +16891,21 @@
     "title": "Tokyo Notes",
     "aliases": [],
     "url": "https://github.com/tanay1337/tokyo-notes",
+    "github_id": "tanay1337/tokyo-notes",
     "organizations": [],
-    "people": [],
+    "people": [
+      "tanay-pant"
+    ],
     "integrations": [],
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-29/",
     "added": "2026-11-29",
-    "updated": "",
+    "updated": "2026-12-11",
     "tags": [
       "tool",
       "notes",
+      "macos",
+      "linux",
       "open-source"
     ],
     "featured": false,
