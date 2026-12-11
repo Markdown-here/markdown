@@ -14,9 +14,9 @@ email: tituswormer@gmail.com
 state: active
 source: tools/micromark
 added: 2026-11-29
-updated: 2026-12-06
+updated: 2026-12-11
 organizations:
-  - 
+  - unified-collective
 tags:
   -
 ---
@@ -41,7 +41,7 @@ tags:
 
 ## Positions
 
--
+- Admin, [unified collective](../organizations/unified-collective.md)
 
 ## People
 

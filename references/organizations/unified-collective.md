@@ -6,12 +6,13 @@ aliases:
   - unifiedjs
 url: https://unifiedjs.com/
 github_id: unifiedjs
+opencollective: https://opencollective.com/unified
 state: active
 source: tools/remark-unified
 added: 2026-12-05
-updated:
+updated: 2026-12-11
 people:
-  - 
+  - titus-wormer
 tags:
   - open-source
 ---
@@ -37,7 +38,7 @@ Open source group behind [unified](../tools/unified.md) and the hundreds of pack
 
 ## People
 
--
+- [Titus Wormer](../people/titus-wormer.md) - admin
 
 ## Notes
 

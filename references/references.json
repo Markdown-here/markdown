@@ -1245,11 +1245,14 @@
     ],
     "url": "https://unifiedjs.com/",
     "github_id": "unifiedjs",
+    "opencollective": "https://opencollective.com/unified",
     "state": "active",
     "source": "tools/remark-unified",
     "added": "2026-12-05",
-    "updated": "",
-    "people": [],
+    "updated": "2026-12-11",
+    "people": [
+      "titus-wormer"
+    ],
     "tags": [
       "open-source"
     ],
@@ -5381,8 +5384,10 @@
     "state": "active",
     "source": "tools/micromark",
     "added": "2026-11-29",
-    "updated": "2026-12-06",
-    "organizations": [],
+    "updated": "2026-12-11",
+    "organizations": [
+      "unified-collective"
+    ],
     "tags": [],
     "featured": false,
     "id": "people/titus-wormer",
