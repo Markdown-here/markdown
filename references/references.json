@@ -136,6 +136,25 @@
   },
   {
     "type": "Organization",
+    "slug": "badkom",
+    "title": "Badkom",
+    "aliases": [
+      "Bad Command AI"
+    ],
+    "url": "https://www.badkom.com/",
+    "email": "support@badcommand.ai",
+    "state": "active",
+    "source": "tools/telescopo",
+    "added": "2026-12-11",
+    "updated": "",
+    "people": [],
+    "tags": [],
+    "featured": false,
+    "id": "organizations/badkom",
+    "path": "references/organizations/badkom.md"
+  },
+  {
+    "type": "Organization",
     "slug": "bare-bones-software",
     "title": "Bare Bones Software",
     "aliases": [
@@ -16946,20 +16965,27 @@
     "type": "App",
     "slug": "telescopo",
     "title": "Telescopo",
-    "aliases": [],
+    "aliases": [
+      "Telescopo Markdown Studio",
+      "Telescopo: Markdown & Notes"
+    ],
     "url": "https://www.telescopo.app/",
-    "organizations": [],
+    "email": "support@badcommand.ai",
+    "organizations": [
+      "badkom"
+    ],
     "people": [],
     "integrations": [],
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-47/",
     "added": "2026-11-29",
-    "updated": "",
+    "updated": "2026-12-11",
     "tags": [
       "tool",
       "editor",
       "macos",
-      "ios"
+      "ios",
+      "freemium"
     ],
     "featured": false,
     "id": "tools/telescopo",
