@@ -6,6 +6,7 @@ aliases:
   -
 slug: nathan-sobo
 url: https://zed.dev/team
+image: /media/people/nathan-sobo.jpg
 linkedin_id: nathan-sobo-92b46720
 x_id: nathansobo
 state: active
