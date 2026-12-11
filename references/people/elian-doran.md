@@ -7,7 +7,7 @@ aliases:
 slug: elian-doran
 url: 
 image: https://avatars.githubusercontent.com/u/21236836?v=4
-email: doran.adoris.elian@gmail.com
+email: contact@eliandoran.me
 github_id: eliandoran
 linkedin_id: eliandoran
 city: Sibiu
@@ -40,6 +40,7 @@ Software developer in Sibiu, Romania. Main developer of [Trilium Notes](../tools
 2. <https://github.com/TriliumNext/Trilium>
 3. <https://www.linkedin.com/in/eliandoran>
 4. [Star History](https://www.star-history.com/eliandoran)
+5. <mailto:doran.adoris.elian@gmail.com>
 
 ## Products
 
@@ -47,11 +48,12 @@ Software developer in Sibiu, Romania. Main developer of [Trilium Notes](../tools
 
 ## Positions
 
+- Esevo Tech [1]
 - Software Developer, MicroEJ, 2018 to 2025
 
 ## People
 
-- 
+- [zadam](zadam.md) - original creator of Trilium Notes
 
 ## Notes
 

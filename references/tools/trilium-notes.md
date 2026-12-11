@@ -12,6 +12,7 @@ matrix: https://matrix.to/#/#triliumnext:matrix.org
 organizations:
   - 
 people:
+  - zadam
   - elian-doran
 integrations:
   - 
@@ -49,6 +50,7 @@ App for building a large personal knowledge base as a tree of notes. Runs on the
 
 ## People
 
+- [zadam](../people/zadam.md) - creator
 - [Elian Doran](../people/elian-doran.md) - main developer
 
 ## Notes

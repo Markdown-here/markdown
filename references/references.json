@@ -2835,7 +2835,7 @@
     "slug": "elian-doran",
     "url": "",
     "image": "https://avatars.githubusercontent.com/u/21236836?v=4",
-    "email": "doran.adoris.elian@gmail.com",
+    "email": "contact@eliandoran.me",
     "github_id": "eliandoran",
     "linkedin_id": "eliandoran",
     "city": "Sibiu",
@@ -6112,6 +6112,26 @@
     "id": "people/zachary-schneirov",
     "title": "Zachary Schneirov",
     "path": "references/people/zachary-schneirov.md"
+  },
+  {
+    "type": "Person",
+    "first_name": "zadam",
+    "last_name": "",
+    "aliases": [],
+    "slug": "zadam",
+    "url": "https://github.com/zadam",
+    "image": "https://avatars.githubusercontent.com/u/617641?v=4",
+    "github_id": "zadam",
+    "state": "active",
+    "source": "tools/trilium-notes",
+    "added": "2026-12-11",
+    "updated": "",
+    "organizations": [],
+    "tags": [],
+    "featured": false,
+    "id": "people/zadam",
+    "title": "zadam",
+    "path": "references/people/zadam.md"
   },
   {
     "type": "Person",
@@ -16902,6 +16922,7 @@
     "matrix": "https://matrix.to/#/#triliumnext:matrix.org",
     "organizations": [],
     "people": [
+      "zadam",
       "elian-doran"
     ],
     "integrations": [],
