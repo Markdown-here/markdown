@@ -6,7 +6,7 @@ aliases:
   - TeZe Ltd
 url: https://www.teze.app/
 email: hello@teze.app
-city: Brighton
+city: London
 country: United Kingdom
 people:
   - 
@@ -22,7 +22,7 @@ tags:
 
 ## Summary
 
-One-person software business in Brighton and Hove, UK. Makes Mac and web apps, including [Verso Writer](../tools/verso-writer.md), and builds custom software for small businesses.
+One-person software business in the UK. Makes Mac and web apps, including [Verso Writer](../tools/verso-writer.md), and builds custom software for small businesses.
 
 ## References
 
