@@ -14,7 +14,7 @@ integrations:
 state: active
 source: "c:\notes"
 added: 2026-11-29
-updated:
+updated: 2026-12-11
 tags:
   - tool
   - web
@@ -25,7 +25,7 @@ tags:
 
 ## Summary
 
-Free web page that compares two Markdown files side by side, as source or as rendered output. Runs in your browser with no upload.
+Free web page that compares two Markdown files side by side, as source or as rendered output. Runs in your browser with no upload. One of the nine tools on [md/utils](markdownutils.md).
 
 ## Quotes
 
