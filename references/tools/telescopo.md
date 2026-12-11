@@ -22,6 +22,7 @@ tags:
   - editor
   - macos
   - ios
+  - ipados
   - freemium
 ---
 
