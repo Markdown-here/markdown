@@ -3142,6 +3142,32 @@
   },
   {
     "type": "Person",
+    "first_name": "Iztok",
+    "last_name": "Stržinar",
+    "aliases": [
+      "Iztok Strzinar"
+    ],
+    "slug": "iztok-strzinar",
+    "url": "https://writemonkey.com/",
+    "image": "https://avatars.githubusercontent.com/u/4973443?v=4",
+    "github_id": "writemonkey",
+    "x_id": "writemonkey",
+    "email": "master@pomarancha.com",
+    "city": "Ljubljana",
+    "country": "Slovenia",
+    "state": "active",
+    "source": "Bob",
+    "added": "2026-12-11",
+    "updated": "",
+    "organizations": [],
+    "tags": [],
+    "featured": false,
+    "id": "people/iztok-strzinar",
+    "title": "Iztok Stržinar",
+    "path": "references/people/iztok-strzinar.md"
+  },
+  {
+    "type": "Person",
     "first_name": "Jaap",
     "last_name": "Karssenberg",
     "aliases": [
@@ -17103,20 +17129,27 @@
   {
     "type": "App",
     "slug": "writemonkey",
-    "title": "WriteMonkey",
-    "aliases": [],
+    "title": "Writemonkey",
+    "aliases": [
+      "WriteMonkey"
+    ],
     "url": "https://writemonkey.com/",
     "organizations": [],
-    "people": [],
+    "people": [
+      "iztok-strzinar"
+    ],
     "integrations": [],
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-24/",
     "added": "2026-11-29",
-    "updated": "",
+    "updated": "2026-12-11",
     "tags": [
       "tool",
       "editor",
-      "windows"
+      "windows",
+      "macos",
+      "linux",
+      "free"
     ],
     "featured": false,
     "id": "tools/writemonkey",

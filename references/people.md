@@ -77,6 +77,7 @@ People who created, shaped, or teach Markdown. 183 entries. Schema: [README.md](
 | [Ian Chen](people/ian-chen.md) | Person | active |  | <https://www.linkedin.com/in/ianchen83/> |
 | [Iko](people/iko.md) | Person | active |  | <https://www.ateliereffe.com/> |
 | [Inje Lee](people/inje-lee.md) | Person | active |  | <https://www.soaple.io/> |
+| [Iztok Stržinar](people/iztok-strzinar.md) | Person | active |  | <https://writemonkey.com/> |
 | [Jaap Karssenberg](people/jaap-karssenberg.md) | Person | active |  | <https://github.com/jaap-karssenberg> |
 | [Jason Blevins](people/jason-blevins.md) | Person | active |  | <https://jblevins.org/> |
 | [Jeff Porter](people/jeff-porter.md) | Person | active |  | <https://wordius.com/> |

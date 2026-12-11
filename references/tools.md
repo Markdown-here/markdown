@@ -388,7 +388,7 @@ Editors, converters, libraries, and services. 393 entries. Schema: [README.md](R
 | [Word to Markdown](tools/word-to-markdown.md) | App | active | `#converter` `#web` `#open-source` | <https://word2md.com/> |
 | [WordMark](tools/wordmark.md) | App | stale | `#editor` `#linux` | <https://github.com/wordmark/wordmark> |
 | [Wrangle](tools/wrangle.md) | App | active | `#editor` `#macos` `#ai` `#free` `#open-source` | <https://www.wrangleapp.dev/> |
-| [WriteMonkey](tools/writemonkey.md) | App | active | `#editor` `#windows` | <https://writemonkey.com/> |
+| [Writemonkey](tools/writemonkey.md) | App | active | `#editor` `#windows` `#macos` `#linux` `#free` | <https://writemonkey.com/> |
 | [Writer Computer](tools/writer-computer.md) | App | active | `#editor` `#macos` `#free` `#open-source` | <https://writer.computer/> |
 | [Writer Plus](tools/writer-plus.md) | App | active | `#editor` `#android` | <https://play.google.com/store/apps/details?id=co.easy4u.writer> |
 | [WriteRoom](tools/writeroom.md) | App | active | `#editor` `#macos` `#paid` | <https://www.hogbaysoftware.com/writeroom/> |
