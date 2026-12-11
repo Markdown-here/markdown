@@ -8,13 +8,13 @@ url: https://yank-note.com/
 organizations:
   - 
 people:
-  - 
+  - purocean
 integrations:
   - 
 state: active
 source: https://md-handbook.com/blog/markdown-link-no-31/
 added: 2026-11-29
-updated: 
+updated: 2026-12-11
 tags:
   - tool
   - editor
@@ -37,6 +37,11 @@ Highly extensible Markdown editor with plugins and encrypted files.
 ## References
 
 1. <https://yank-note.com/>
+2. <https://github.com/purocean/yn>
+
+## People
+
+- [Purocean](../people/purocean.md) - developer
 
 ## Notes
 
