@@ -9,13 +9,14 @@ url: https://www.gamosoft.com/
 image: https://avatars.githubusercontent.com/u/9968384?v=4
 github_id: gamosoft
 x_id: gamosoft
+linkedin_id: guillermovillar
 reddit_id: user/gamosoft
 city: Madrid
 country: Spain
 state: active
 source: tools/notediscovery
 added: 2026-12-11
-updated:
+updated: 2026-12-11
 organizations:
   - 
 tags:
@@ -39,6 +40,7 @@ Developer in Madrid, Spain, who made [NoteDiscovery](../tools/notediscovery.md),
 3. <https://www.reddit.com/user/gamosoft>
 4. <https://www.gamosoft.com/>
 5. <https://github.com/gamosoft/NoteDiscovery>
+6. <https://www.linkedin.com/in/guillermovillar>
 
 ## Products
 
