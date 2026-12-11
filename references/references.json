@@ -1220,6 +1220,26 @@
   },
   {
     "type": "Organization",
+    "slug": "trendschau-digital",
+    "title": "Trendschau Digital",
+    "aliases": [
+      "Trendschau"
+    ],
+    "url": "https://trendschau.net/trendschau-digital",
+    "state": "active",
+    "source": "tools/typemill",
+    "added": "2026-12-11",
+    "updated": "",
+    "people": [
+      "sebastian-schuermanns"
+    ],
+    "tags": [],
+    "featured": false,
+    "id": "organizations/trendschau-digital",
+    "path": "references/organizations/trendschau-digital.md"
+  },
+  {
+    "type": "Organization",
     "slug": "two-app-studio",
     "title": "Two App Studio",
     "aliases": [
@@ -5135,6 +5155,36 @@
     "id": "people/scott-mcclaugherty",
     "title": "Scott McClaugherty",
     "path": "references/people/scott-mcclaugherty.md"
+  },
+  {
+    "type": "Person",
+    "first_name": "Sebastian",
+    "last_name": "Schürmanns",
+    "aliases": [
+      "Sebastian Schuermanns",
+      "trendschau"
+    ],
+    "slug": "sebastian-schuermanns",
+    "url": "https://trendschau.net/",
+    "image": "https://avatars.githubusercontent.com/u/2714547?v=4",
+    "github_id": "trendschau",
+    "linkedin_id": "sebastian-schuermanns-7b340230",
+    "email": "hallo@trendschau.net",
+    "city": "Bielefeld",
+    "province": "North Rhine-Westphalia",
+    "country": "Germany",
+    "state": "active",
+    "source": "tools/typemill",
+    "added": "2026-12-11",
+    "updated": "",
+    "organizations": [
+      "trendschau-digital"
+    ],
+    "tags": [],
+    "featured": false,
+    "id": "people/sebastian-schuermanns",
+    "title": "Sebastian Schürmanns",
+    "path": "references/people/sebastian-schuermanns.md"
   },
   {
     "type": "Person",
@@ -16874,18 +16924,29 @@
     "title": "Typemill",
     "aliases": [],
     "url": "https://typemill.net/",
-    "organizations": [],
-    "people": [],
+    "github_id": "typemill/typemill",
+    "linkedin_id": "company/typemill",
+    "bsky_id": "typemill.bsky.social",
+    "youtube_id": "typemillcms",
+    "mastodon": "https://mastodon.social/@typemill",
+    "organizations": [
+      "trendschau-digital"
+    ],
+    "people": [
+      "sebastian-schuermanns"
+    ],
     "integrations": [],
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-24/",
     "added": "2026-11-29",
-    "updated": "",
+    "updated": "2026-12-11",
     "tags": [
       "tool",
       "static-site",
       "web",
-      "open-source"
+      "freemium",
+      "open-source",
+      "ai"
     ],
     "featured": false,
     "id": "tools/typemill",

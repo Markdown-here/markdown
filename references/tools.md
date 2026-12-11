@@ -370,7 +370,7 @@ Editors, converters, libraries, and services. 393 entries. Schema: [README.md](R
 | [Trilium Notes](tools/trilium-notes.md) | App | active | `#notes` `#web` `#open-source` | <https://triliumnotes.org/> |
 | [Turndown](tools/turndown.md) | Technology | active | `#converter` `#library` `#open-source` | <https://github.com/mixmark-io/turndown> |
 | [Typed](tools/typed.md) | App | active | `#editor` `#notes` `#android` `#freemium` | <https://www.mazzestudios.com/apps/typed/> |
-| [Typemill](tools/typemill.md) | App | active | `#static-site` `#web` `#open-source` | <https://typemill.net/> |
+| [Typemill](tools/typemill.md) | App | active | `#static-site` `#web` `#freemium` `#open-source` `#ai` | <https://typemill.net/> |
 | [typen.ink](tools/typen.md) | Service | active | `#converter` `#web` | <https://typen.ink/> |
 | [Typora](tools/typora.md) | App | active | `#editor` `#windows` `#macos` `#linux` `#paid` | <https://typora.io/> |
 | [Typst](tools/typst.md) | Technology | active | `#web` `#cli` `#freemium` `#open-source` | <https://typst.app/> |
