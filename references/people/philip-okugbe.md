@@ -6,7 +6,7 @@ aliases:
   - Philipinho
 slug: philip-okugbe
 url: 
-image: https://avatars.githubusercontent.com/u/16838612?v=4
+image: /media/people/philip-okugbe.jpg
 github_id: Philipinho
 linkedin_id: philip-okugbe
 email: philip@docmost.com
@@ -14,7 +14,7 @@ country: United Kingdom
 state: active
 source: tools/docmost
 added: 2026-12-11
-updated: 
+updated: 2026-12-12
 organizations:
   - 
 tags:
