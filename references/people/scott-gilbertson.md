@@ -6,11 +6,12 @@ aliases:
   - 
 slug: scott-gilbertson
 url: https://www.wired.com/author/scott-gilbertson/
+image: /media/people/scott-gilbertson.jpg
 linkedin_id: luxagraf
 state: active
 source: "c:\notes"
 added: 2026-11-22
-updated: 2026-11-30
+updated: 2026-12-12
 organizations:
   - wired
 tags:
