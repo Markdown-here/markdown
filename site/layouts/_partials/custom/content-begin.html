@@ -65,7 +65,8 @@
   {{- $links := slice -}}
   {{- $wide := slice -}}
   {{- $all := slice -}}
-  {{- range $urls }}{{ $link := (printf `<a href="%s" target="_blank" rel="noopener">%s%s</a>` . (partial "social-icon.html" (dict "url" . "any" true "kind" (cond (eq . ($.Params.mastodon | default "")) "mastodon" (cond (eq . ($.Params.pixelfed | default "")) "pixelfed" (cond (eq . ($.Params.fluxer | default "")) "fluxer" ""))))) (partial "short-url.html" .)) }}
+  {{- /* The entry's own site shows just its domain; the link keeps the full URL */ -}}
+  {{- range $urls }}{{ $link := (printf `<a href="%s" target="_blank" rel="noopener">%s%s</a>` . (partial "social-icon.html" (dict "url" . "any" true "kind" (cond (eq . ($.Params.mastodon | default "")) "mastodon" (cond (eq . ($.Params.pixelfed | default "")) "pixelfed" (cond (eq . ($.Params.fluxer | default "")) "fluxer" ""))))) (cond (eq . ($.Params.url | default "")) (strings.TrimPrefix "www." (lower (urls.Parse .).Host)) (partial "short-url.html" .))) }}
     {{- /* The entry's own site and email are long, so they get their own full-width
          row under the photo or logo (see below) */ -}}
     {{- if or (eq . ($.Params.url | default "")) (hasPrefix . "mailto:") }}{{ $wide = $wide | append $link }}{{ else }}{{ $links = $links | append $link }}{{ end -}}
