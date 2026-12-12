@@ -6,6 +6,7 @@ aliases:
   - 
 slug: antone-heyward
 url: https://productivematters.com/
+image: /media/people/antone-heyward.jpg
 linkedin_id: antoneheyward
 youtube_id: antoneheyward
 state: active
