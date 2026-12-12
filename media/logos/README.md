@@ -193,6 +193,7 @@ To add one, save it in its section's folder as `<slug>.svg`, `<slug>.png`, or `<
 |---|---|
 | comquas | |
 | commonmark | <https://commonmark.org/images/markdown-mark-apple-touch.png> |
+| cosmovex |  |
 | datopian |  |
 | eco-mobile |  |
 | floof-logic |  |
