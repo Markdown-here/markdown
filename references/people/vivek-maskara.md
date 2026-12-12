@@ -11,6 +11,7 @@ image: https://avatars.githubusercontent.com/u/3069373?v=4
 github_id: maskaravivek
 x_id: maskaravivek
 linkedin_id: maskaravivek
+reddit_id: u/System_Independent
 email: maskaravivek@gmail.com
 city: Toronto
 province: Ontario
@@ -50,6 +51,7 @@ Software engineer in Toronto, Canada, who made the Markdown editor [mdedit.ai](.
 4. <https://www.linkedin.com/in/maskaravivek>
 5. [Vivek Kumar Maskara](https://fingerprint.com/blog/author/vivek-kumar-maskara/) - author page on the Fingerprint blog
 6. [About mdedit.ai](https://mdedit.ai/about)
+7. <https://www.reddit.com/u/System_Independent>
 
 ## Products
 
