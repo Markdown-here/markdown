@@ -1,11 +1,12 @@
 {{- /* One card for the index pages (Tools, Resources, People, Organizations, tags,
-   Courses): name, a one-sentence description, then a bottom row with the tags
-   on the left and the logo, if there is one, on the right. No address: the
+   Courses): name, a one-sentence description, then a bottom row with the tags.
+   A photo or logo, if there is one, sits at the top right beside the name. No address: the
    card itself is the link, to the entry's page. Returns HTML.
    Takes dict: href, title, desc (plain text), tags (slice of strings), logo
    (site path like /media/logos/tools/bear.png, or ""), and optional photo (a
    person's `image` URL, shown round at the top right beside the name, in
-   place of the logo), and optional featured (true for `featured: yes`: a
+   place of the logo; a logo takes the same spot and size, with rounded
+   corners), and optional featured (true for `featured: yes`: a
    green star right after the name, clear of the photo). */ -}}
 {{- $tags := slice -}}
 {{- range .tags -}}{{- if and . (ne . "tool") -}}{{- $tags = $tags | append (printf `<span class="mdh-tag%s">%s</span>` (cond (in (slice "eol" "deceased") .) " mdh-tag-alert" "") (htmlEscape .)) -}}{{- end -}}{{- end -}}
@@ -14,7 +15,7 @@
 {{- with .photo -}}
   {{- $photo = printf `<img class="mdh-card-photo" src="%s" alt="" width="56" height="56" loading="lazy" referrerpolicy="no-referrer">` . -}}
 {{- else -}}
-  {{- with .logo -}}{{- $img = printf `<img class="mdh-card-logo" src="%s" alt="" loading="lazy">` (relURL (strings.TrimPrefix "/" .)) -}}{{- end -}}
+  {{- with .logo -}}{{- $photo = printf `<img class="mdh-card-photo mdh-card-logo" src="%s" alt="" width="56" height="56" loading="lazy">` (relURL (strings.TrimPrefix "/" .)) -}}{{- end -}}
 {{- end -}}
 {{- $desc := "" -}}
 {{- with .desc -}}{{- $desc = printf `<span class="mdh-card-desc">%s</span>` (htmlEscape .) -}}{{- end -}}

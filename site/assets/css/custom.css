@@ -275,12 +275,11 @@ a[class~="hx:bg-primary-600"]:is(:hover, :focus-visible) { background-color: var
 .content a.mdh-card:hover { border-color: var(--mdh-green); }
 .mdh-card-name { font-family: var(--mdh-display); font-size: 1.2rem; font-weight: 700; line-height: 1.2; color: #fff; margin-bottom: 0.55rem; }
 .mdh-card-desc { font-size: 0.9rem; line-height: 1.45; color: var(--mdh-muted); margin-bottom: 0.75rem; }
-/* Bottom row, the same spot on every card: tags left, logo right */
+/* Bottom row, the same spot on every card: tags */
 .mdh-card-foot { margin-top: auto; display: flex; align-items: flex-end; justify-content: space-between; gap: 0.75rem; }
-.mdh-card-logo { flex: none; width: 2.75rem; height: 2.75rem; border-radius: 0.5rem; object-fit: contain; background: #fff; }
-.content .mdh-card img.mdh-card-logo { margin: 0; }
-/* People cards: round photo at the top right. Name and description wrap
-   beside it; tags stay on the bottom row. Fixed square size plus cover so a
+/* Photo or logo at the top right (people round, tools and organizations a
+   rounded square, same size). Name and description wrap beside it; tags
+   stay on the bottom row. Fixed square size plus cover so a
    photo that isn't square still shows as a circle, not an oval. */
 .content a.mdh-card.mdh-card-has-photo {
   display: grid;
@@ -296,6 +295,7 @@ a[class~="hx:bg-primary-600"]:is(:hover, :focus-visible) { background-color: var
   width: 3.5rem; height: 3.5rem; max-width: none; aspect-ratio: 1;
   margin: 0; border-radius: 50%; object-fit: cover; background: #fff;
 }
+.content .mdh-card img.mdh-card-logo { border-radius: 0.6rem; object-fit: contain; }
 .mdh-card-tags { display: flex; flex-wrap: wrap; gap: 0.25rem; }
 .mdh-card-tags .mdh-tag {
   display: inline-block;
