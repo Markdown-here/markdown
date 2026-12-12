@@ -89,6 +89,7 @@ To add one, save it in its section's folder as `<slug>.svg`, `<slug>.png`, or `<
 | notepad-plus-plus | <https://notepad-plus-plus.org/apple-touch-icon.png> |
 | notepadmd | <https://notepadmd.com/images/NotepadMDIconSmall.p939xj2ajt.png> |
 | notesme | <https://notesme.cloud/logo.svg> |
+| notion |  |
 | nvultra | <https://nvultra.com/favicon/apple-icon-180x180.png?ckcachebust=327F396DADDF7E5951B1F9033DD237DC> |
 | obsidian | <https://obsidian.md/apple-touch-icon.png> |
 | octarine | <https://octarine.app/img/meta/apple-touch-icon.png> |
@@ -211,6 +212,7 @@ To add one, save it in its section's folder as `<slug>.svg`, `<slug>.png`, or `<
 | microsoft | <https://github.com/microsoft.png> (Microsoft's GitHub organization) |
 | mobiway-technology |  |
 | nextcloud |  |
+| notion |  |
 | rocketmade-productions |  |
 | stripe | <https://images.stripeassets.com/fzn2n1nzq965/1hgcBNd12BfT9VLgbId7By/01d91920114b124fb4cf6d448f9f06eb/favicon.svg> |
 | ueberdosis |  |
