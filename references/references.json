@@ -804,6 +804,25 @@
   },
   {
     "type": "Organization",
+    "slug": "mango-app-studio",
+    "title": "Mango App Studio",
+    "aliases": [],
+    "url": "https://mangoappstudio.com",
+    "github_id": "mangoappstudio",
+    "people": [
+      "vivek-maskara"
+    ],
+    "state": "active",
+    "source": "Bob",
+    "added": "2026-12-12",
+    "updated": "",
+    "tags": [],
+    "featured": false,
+    "id": "organizations/mango-app-studio",
+    "path": "references/organizations/mango-app-studio.md"
+  },
+  {
+    "type": "Organization",
     "slug": "mazze-studios",
     "title": "Mazze Studios",
     "aliases": [],
@@ -6388,7 +6407,9 @@
     "source": "Bob",
     "added": "2026-12-11",
     "updated": "",
-    "organizations": [],
+    "organizations": [
+      "mango-app-studio"
+    ],
     "tags": [],
     "id": "people/vivek-maskara",
     "title": "Vivek Maskara",
@@ -7685,7 +7706,9 @@
     "people": [
       "vivek-maskara"
     ],
-    "organizations": [],
+    "organizations": [
+      "mango-app-studio"
+    ],
     "state": "active",
     "source": "Bob",
     "added": "2026-12-11",
@@ -13661,7 +13684,9 @@
     "email": "support@mdedit.ai",
     "reddit_id": "r/mdedit",
     "discord": "https://discord.gg/YZGEtBkS95",
-    "organizations": [],
+    "organizations": [
+      "mango-app-studio"
+    ],
     "people": [
       "vivek-maskara"
     ],

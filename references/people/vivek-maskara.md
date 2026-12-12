@@ -22,7 +22,7 @@ source: Bob
 added: 2026-12-11
 updated:
 organizations:
-  - 
+  - mango-app-studio
 tags:
   - 
 ---

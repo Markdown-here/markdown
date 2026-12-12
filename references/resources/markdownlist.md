@@ -10,7 +10,7 @@ reddit_id: r/MarkdownList
 people:
   - vivek-maskara
 organizations:
-  - 
+  - mango-app-studio
 state: active
 source: Bob
 added: 2026-12-11
@@ -44,6 +44,10 @@ On Dec 9, 2026 they listed 151 tools across 7 categories: Editors, Viewers, Note
 ## People
 
 - [Vivek Maskara](../people/vivek-maskara.md) - creator
+
+## Organizations
+
+- [Mango App Studio](../organizations/mango-app-studio.md) - maker
 
 ## Notes
 

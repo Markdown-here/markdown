@@ -9,7 +9,7 @@ email: support@mdedit.ai
 reddit_id: r/mdedit
 discord: https://discord.gg/YZGEtBkS95
 organizations:
-  - 
+  - mango-app-studio
 people:
   - vivek-maskara
 integrations:
@@ -55,10 +55,15 @@ Free plan with limits, plus Standard and Premium subscriptions. [1]
 3. [Downloads](https://mdedit.ai/downloads)
 4. [Contact](https://mdedit.ai/contact)
 5. <https://www.reddit.com/r/mdedit/>
+6. [Google Play](https://play.google.com/store/apps/details?id=ai.mdedit.androidapp)
 
 ## People
 
 - [Vivek Maskara](../people/vivek-maskara.md) - creator
+
+## Organizations
+
+- [Mango App Studio](../organizations/mango-app-studio.md) - maker
 
 ## Notes
 
