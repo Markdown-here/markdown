@@ -48,6 +48,8 @@
   {{- with .Params.researchgate }}{{ $urls = $urls | append . }}{{ end -}}
   {{- with .Params.devto }}{{ $urls = $urls | append . }}{{ end -}}
   {{- with .Params.pling }}{{ $urls = $urls | append . }}{{ end -}}
+  {{- with .Params.producthunt }}{{ $urls = $urls | append . }}{{ end -}}
+  {{- with .Params.hackernews }}{{ $urls = $urls | append . }}{{ end -}}
   {{- with .Params.slack }}{{ $urls = $urls | append . }}{{ end -}}
   {{- with .Params.gitlab }}{{ $urls = $urls | append . }}{{ end -}}
   {{- with .Params.pixelfed }}{{ $urls = $urls | append . }}{{ end -}}

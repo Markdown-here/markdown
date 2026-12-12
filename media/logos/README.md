@@ -55,6 +55,7 @@ To add one, save it in its section's folder as `<slug>.svg`, `<slug>.png`, or `<
 | hypermarkdown | <https://hypermarkdown.org/wiki/assets/favicon.svg> |
 | ia-writer | <https://static.ia.net/favicon-192.png> |
 | inkio |  |
+| kanwas |  |
 | keenwrite | <https://keenwrite.com/images/logo/title.svg> |
 | kept | <https://kept.work/static/logo.png> |
 | kolada | <https://kolada.app/logo.svg> |
