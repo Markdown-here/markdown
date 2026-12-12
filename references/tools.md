@@ -209,7 +209,7 @@ Editors, converters, libraries, and services. 396 entries. Schema: [README.md](R
 | [MarkNote (Android)](tools/marknote-android.md) | App | active | `#notes` `#android` `#open-source` | <https://github.com/Shouheng88/MarkNote> |
 | [Markor](tools/markor.md) | App | active | `#editor` `#notes` `#android` `#open-source` `#offline` | <https://github.com/gsantner/markor> |
 | [Markoun](tools/markoun.md) | App | active | `#editor` `#web` `#open-source` | <https://github.com/tropical-algae/markoun> |
-| [Markpad](tools/markpad.md) | App | active | `#editor` `#windows` `#macos` `#linux` | <https://markpad.sftwr.dev/> |
+| [Markpad](tools/markpad.md) | App | active | `#editor` `#open-source` `#windows` `#macos` `#linux` | <https://markpad.dev/> |
 | [MarkSchrift](tools/markschrift.md) | App | active | `#editor` `#notes` `#macos` `#ios` `#ipados` | <https://markschrift.com/> |
 | [Markset](tools/markset.md) | App | active | `#macos` | <https://www.markset.app/> |
 | [MarkSlides](tools/markslides.md) | Service | active | `#slides` `#web` `#freemium` `#eol` | <https://www.markslides.ai/> |

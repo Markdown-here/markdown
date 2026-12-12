@@ -1878,6 +1878,35 @@
   },
   {
     "type": "Person",
+    "first_name": "Alec",
+    "last_name": "Ames",
+    "aliases": [
+      "alecdotdev"
+    ],
+    "slug": "alec-ames",
+    "url": "https://alecames.dev/",
+    "image": "/media/people/alec-ames.jpg",
+    "email": "hello@alecames.dev",
+    "github_id": "alecdotdev",
+    "linkedin_id": "alecames",
+    "x_id": "alecdotdev",
+    "kofi": "https://ko-fi.com/alecdotdev",
+    "city": "",
+    "province": "Ontario",
+    "country": "Canada",
+    "state": "active",
+    "source": "tools/markpad",
+    "added": "2026-12-12",
+    "updated": "",
+    "organizations": [],
+    "tags": [],
+    "featured": false,
+    "id": "people/alec-ames",
+    "title": "Alec Ames",
+    "path": "references/people/alec-ames.md"
+  },
+  {
+    "type": "Person",
     "first_name": "Alex",
     "last_name": "Titarenko",
     "aliases": [],
@@ -13264,18 +13293,24 @@
     "type": "App",
     "slug": "markpad",
     "title": "Markpad",
-    "aliases": [],
-    "url": "https://markpad.sftwr.dev/",
+    "aliases": [
+      "MarkPad"
+    ],
+    "url": "https://markpad.dev/",
+    "github_id": "sftwrdotdev/Markpad",
     "organizations": [],
-    "people": [],
+    "people": [
+      "alec-ames"
+    ],
     "integrations": [],
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-27/",
     "added": "2026-11-29",
-    "updated": "",
+    "updated": "2026-12-12",
     "tags": [
       "tool",
       "editor",
+      "open-source",
       "windows",
       "macos",
       "linux"
