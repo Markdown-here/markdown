@@ -217,6 +217,7 @@ To add one, save it in its section's folder as `<slug>.svg`, `<slug>.png`, or `<
 | notion |  |
 | red-sweater |  |
 | rocketmade-productions |  |
+| shiny-frog |  |
 | simperium |  |
 | stairways-software |  |
 | streetwriters | |
