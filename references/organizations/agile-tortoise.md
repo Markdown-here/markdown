@@ -4,7 +4,10 @@ slug: agile-tortoise
 title: Agile Tortoise
 aliases:
   - 
-url: https://getdrafts.com/
+url: https://agiletortoise.com
+email: info@agiletortoise.com
+province: Texas
+country: United States
 people:
   - 
 state: active
@@ -23,7 +26,8 @@ Makes [Drafts](../tools/drafts.md). Agile Tortoise, Inc. holds the Drafts tradem
 
 ## References
 
-1. <https://getdrafts.com/>
+1. <https://agiletortoise.com>
+2. <https://getdrafts.com/>
 
 ## Products
 

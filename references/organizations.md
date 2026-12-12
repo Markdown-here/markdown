@@ -10,7 +10,7 @@ Spec bodies, companies, and projects that shape Markdown. 70 entries. Schema: [R
 
 | Name | Type | State | Tags | Link |
 |:---|:---|:---|:---|:---|
-| [Agile Tortoise](organizations/agile-tortoise.md) | Organization | active |  | <https://getdrafts.com/> |
+| [Agile Tortoise](organizations/agile-tortoise.md) | Organization | active |  | <https://agiletortoise.com> |
 | [Alloy](organizations/alloy.md) | Organization | active |  | <https://alloy.dev/> |
 | [Answer.AI](organizations/answer-ai.md) | Organization | active | `#ai` | <https://www.answer.ai/> |
 | [Apple](organizations/apple.md) | Organization | active |  | <https://www.apple.com/> |

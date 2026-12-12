@@ -42,6 +42,7 @@ To add one, save it in its section's folder as `<slug>.svg`, `<slug>.png`, or `<
 | docusaurus | <https://docusaurus.io/img/docusaurus.png> |
 | dodeca | <https://dodeca.bearcove.eu/favicon.634o024e1e41.svg> |
 | downright | <https://downright.cc/apple-touch-icon.png> |
+| drafts |  |
 | editxr | <https://editxr.org/editxr.png> |
 | edmund | <https://edmund.md/apple-touch-icon.png> |
 | fountain | <https://fountain.io/wp-content/uploads/2023/05/fountain-sign-164.png> |
