@@ -192,6 +192,7 @@ To add one, save it in its section's folder as `<slug>.svg`, `<slug>.png`, or `<
 | Slug | Source |
 |---|---|
 | commonmark | <https://commonmark.org/images/markdown-mark-apple-touch.png> |
+| datopian | Supplied by Bob |
 | eco-mobile | Supplied by Bob |
 | floof-logic | Supplied by Bob |
 | gitlab | <https://about.gitlab.com/images/ico/favicon-192x192.png> |
