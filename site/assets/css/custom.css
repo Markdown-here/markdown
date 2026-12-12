@@ -36,11 +36,16 @@
 .mdh-head-top { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: start; gap: 0.75rem 1rem; }
 .mdh-head-top .mdh-links { grid-column: 1; }
 .mdh-head-top .mdh-photo, .mdh-head-top .mdh-logo { grid-column: 2; grid-row: 1 / span 2; }
-/* The site and email: under the short links, and the full width of the box on phones */
+/* On phones: one link per row, the picture floats right, and rows below it
+   use the full width of the box */
 @media (max-width: 640px) {
-  .mdh-head-top:has(.mdh-links-wide) .mdh-photo, .mdh-head-top:has(.mdh-links-wide) .mdh-logo { grid-row: 1; }
-  .mdh-head-top .mdh-links-wide { grid-column: 1 / -1; }
+  .mdh-head-top { display: block; }
+  .mdh-head-top::after { content: ""; display: block; clear: both; }
+  .content .mdh-head-top .mdh-photo, .content .mdh-head-top .mdh-logo { float: right; margin: 0 0 0.5rem 1rem; }
+  .mdh-head-top .mdh-links { display: block; }
+  .content .mdh-head-top .mdh-links a { display: flex; margin-bottom: 0.35rem; }
 }
+
 .content .mdh-head .mdh-logo { flex: none; width: 80px; height: 80px; margin: 0 0 0 auto; border-radius: 0.75rem; object-fit: contain; background: #fff; }
 .content .mdh-head .mdh-logo-round { border-radius: 50%; object-fit: cover; }
 .content .mdh-head .mdh-tags { display: flex; flex-wrap: wrap; gap: 0.35rem; margin: 0; }

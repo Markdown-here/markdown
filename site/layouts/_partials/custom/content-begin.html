@@ -98,24 +98,23 @@
   {{- if or $tags $links $rows .Params.image $logo }}
 <div class="mdh-head">
   {{- $pic := or $logo .Params.image -}}
-  {{- /* Without a photo or logo, or with no short links to sit beside it, all
-       links share one row, as before */ -}}
-  {{- if or (not $pic) (not $links) }}{{ $links = $all }}{{ $wide = slice }}{{ end -}}
+  {{- /* Without a photo or logo, all links share one row, as before */ -}}
+  {{- if not $pic }}{{ $links = $all }}{{ $wide = slice }}{{ end -}}
   {{- if or $links $pic }}
   <div class="mdh-head-top">
-    {{- with $links }}
-    <p class="mdh-links">{{ delimit . "" | safeHTML }}</p>
-    {{- end }}
     {{- with .Params.image }}
     <img class="mdh-photo" src="{{ . }}" alt="{{ $.Title }}" width="96" height="96" loading="lazy" referrerpolicy="no-referrer">
     {{- end }}
     {{- with $logo }}
     <img class="mdh-logo{{ if eq $kind "people" }} mdh-logo-round{{ end }}" src="{{ relURL (strings.TrimPrefix "/" .) }}" alt="{{ $.Title }} logo" width="80" height="80" loading="lazy">
     {{- end }}
+    {{- /* The picture comes first so that on phones it floats right and the
+         rows under it use the full width of the box */ -}}
+    {{- with $links }}
+    <p class="mdh-links">{{ delimit . "" | safeHTML }}</p>
+    {{- end }}
     {{- with $wide }}
-    {{- /* On phones they go full width under the picture only when there are
-         enough short links (3+) to fill the space beside it */ -}}
-    <p class="mdh-links{{ if ge (len $links) 3 }} mdh-links-wide{{ end }}">{{ delimit . "" | safeHTML }}</p>
+    <p class="mdh-links mdh-links-wide">{{ delimit . "" | safeHTML }}</p>
     {{- end }}
   </div>
   {{- end }}
