@@ -216,6 +216,7 @@ To add one, save it in its section's folder as `<slug>.svg`, `<slug>.png`, or `<
 | notion |  |
 | red-sweater |  |
 | rocketmade-productions |  |
+| streetwriters | |
 | stripe | <https://images.stripeassets.com/fzn2n1nzq965/1hgcBNd12BfT9VLgbId7By/01d91920114b124fb4cf6d448f9f06eb/favicon.svg> |
 | teze |  |
 | ueberdosis |  |
