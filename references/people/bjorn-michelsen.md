@@ -6,6 +6,7 @@ aliases:
   - 
 slug: bjorn-michelsen
 url: 
+image: /media/people/bjorn-michelsen.jpg
 linkedin_id: bjoernmichelsen
 city: 
 province: 
@@ -14,7 +15,7 @@ state: active
 featured: no
 source: tools/nuclino
 added: 2026-12-09
-updated: 
+updated: 2026-12-12
 organizations:
   - 
 tags:
