@@ -212,6 +212,7 @@ To add one, save it in its section's folder as `<slug>.svg`, `<slug>.png`, or `<
 | information-architects |  |
 | its-foss | <https://github.com/itsfoss.png> |
 | kde |  |
+| ma-kom-agentur |  |
 | metaclassy |  |
 | microsoft | <https://github.com/microsoft.png> (Microsoft's GitHub organization) |
 | mobiway-technology |  |
