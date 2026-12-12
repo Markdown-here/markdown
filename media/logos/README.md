@@ -22,7 +22,7 @@ To add one, save it in its section's folder as `<slug>.svg`, `<slug>.png`, or `<
 | abyss | <https://abyss.md/apple-touch-icon.png> |
 | annexedit | <https://annexedit.com/assets/images/products/annexedit-appicon-basic.png?v=1792064512> |
 | anyslate | <https://AnySlate.io/apple-touch-icon.png> |
-| anytype | Supplied by Bob (the app icon) |
+| anytype |  |
 | autype | <https://autype.com/apple-touch-icon.png> |
 | bear | <https://bear.app/images/website-icons/apple-touch-icon.png> |
 | binderus | <https://www.binderus.com/apple-touch-icon.png> |
@@ -70,7 +70,7 @@ To add one, save it in its section's folder as `<slug>.svg`, `<slug>.png`, or `<
 | markdown-monster | <https://markdownmonster.west-wind.com/favicon-192x192.png> |
 | markdownmate | <https://markdownmate.homielab.com/assets/app-icon.png?v=2> |
 | markjason | <https://markjason.sh/favicon.svg> |
-| markor | Supplied by Bob (the app icon) |
+| markor |  |
 | markpad | <https://markpad.sftwr.dev/icon.png> |
 | markup-editor | <https://storage.ghost.io/c/2f/c4/2fc40fad-901f-42f0-af44-0b89a10cdbe0/content/images/size/w256h256/2026/10/favicon-padded-512.png> |
 | marp | <https://marp.app/apple-touch-icon-180x180.png> |
@@ -130,7 +130,7 @@ To add one, save it in its section's folder as `<slug>.svg`, `<slug>.png`, or `<
 | typen | <https://typen.ink/apple-icon.png> |
 | typora | <https://typora.io/img/favicon-128.png> |
 | typst | <https://typst.app/assets/apple-touch-icon.png> |
-| ufocus | Supplied by Bob (the app icon) |
+| ufocus |  |
 | ulysses | <https://ulysses.app/assets/images/favicon/apple-touch-icon.png?v1> |
 | voiden | <https://voiden.md/icon-192.png> |
 | vs-code | <https://code.visualstudio.com/assets/apple-touch-icon.png> |
@@ -192,9 +192,9 @@ To add one, save it in its section's folder as `<slug>.svg`, `<slug>.png`, or `<
 | Slug | Source |
 |---|---|
 | commonmark | <https://commonmark.org/images/markdown-mark-apple-touch.png> |
-| datopian | Supplied by Bob |
-| eco-mobile | Supplied by Bob |
-| floof-logic | Supplied by Bob |
+| datopian |  |
+| eco-mobile |  |
+| floof-logic |  |
 | gitlab | <https://about.gitlab.com/images/ico/favicon-192x192.png> |
 | its-foss | <https://github.com/itsfoss.png> |
 | stripe | <https://images.stripeassets.com/fzn2n1nzq965/1hgcBNd12BfT9VLgbId7By/01d91920114b124fb4cf6d448f9f06eb/favicon.svg> |
