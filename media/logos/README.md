@@ -233,3 +233,4 @@ To add one, save it in its section's folder as `<slug>.svg`, `<slug>.png`, or `<
 | unified-collective | |
 | vivaldi-technologies | |
 | web-dev-simplified | |
+| white-magic-software | |
