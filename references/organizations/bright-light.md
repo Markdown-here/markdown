@@ -7,13 +7,14 @@ aliases:
   - Bright Light Interstellar Ltd
 url: https://brightlight.rocks/
 email: hello@brightlight.rocks
-city: Kerikeri
+city: Haruru
+province: Northland
 country: New Zealand
 year: 2019
 state: active
 source: tools/mark-us-down
 added: 2026-11-29
-updated: 2026-12-05
+updated: 2026-12-12
 people:
   - markus-hofer
 tags:
@@ -24,7 +25,7 @@ tags:
 
 ## Summary
 
-Independent studio in Kerikeri, New Zealand. [Markus Hofer](../people/markus-hofer.md) builds its tools. It splits its work in two. Paid games and apps, such as the VR modular synth SYNTHSPACE and GlyphSmith (turns SVG artwork into fonts on the Mac), pay the bills. Free and open source projects, including the Markdown editor [Mark-us-Down](../tools/mark-us-down.md), are how it gives back. It takes no outside investment and says nothing it makes has ads or dark patterns. Patreon backers get early access to new work. The company name is Bright Light Interstellar Ltd. [1] [2]
+Independent studio in Haruru, Northland, New Zealand. [Markus Hofer](../people/markus-hofer.md) builds its tools. It splits its work in two. Paid games and apps, such as the VR modular synth SYNTHSPACE and GlyphSmith (turns SVG artwork into fonts on the Mac), pay the bills. Free and open source projects, including the Markdown editor [Mark-us-Down](../tools/mark-us-down.md), are how it gives back. It takes no outside investment and says nothing it makes has ads or dark patterns. Patreon backers get early access to new work. The company name is Bright Light Interstellar Ltd. [1] [2]
 
 ## Quotes
 

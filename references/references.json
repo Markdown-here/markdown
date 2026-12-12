@@ -221,13 +221,14 @@
     ],
     "url": "https://brightlight.rocks/",
     "email": "hello@brightlight.rocks",
-    "city": "Kerikeri",
+    "city": "Haruru",
+    "province": "Northland",
     "country": "New Zealand",
     "year": 2019,
     "state": "active",
     "source": "tools/mark-us-down",
     "added": "2026-11-29",
-    "updated": "2026-12-05",
+    "updated": "2026-12-12",
     "people": [
       "markus-hofer"
     ],
