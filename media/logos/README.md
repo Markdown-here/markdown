@@ -234,4 +234,5 @@ To add one, save it in its section's folder as `<slug>.svg`, `<slug>.png`, or `<
 | vivaldi-technologies | |
 | web-dev-simplified | |
 | white-magic-software | |
+| zed-industries |  |
 | zengobi | |
