@@ -3313,6 +3313,33 @@
   },
   {
     "type": "Person",
+    "first_name": "GyeongTaek",
+    "last_name": "Kim",
+    "aliases": [
+      "mansuiki"
+    ],
+    "slug": "gyeongtaek-kim",
+    "url": "https://www.kuku.mom/",
+    "image": "https://avatars.githubusercontent.com/u/46621637?v=4",
+    "github_id": "mansuiki",
+    "linkedin_id": "mansuiki",
+    "email": "iam@gyeongtaek.kim",
+    "city": "Seoul",
+    "province": "",
+    "country": "South Korea",
+    "state": "active",
+    "source": "tools/kuku",
+    "added": "2026-12-12",
+    "updated": "",
+    "organizations": [],
+    "tags": [],
+    "featured": false,
+    "id": "people/gyeongtaek-kim",
+    "title": "GyeongTaek Kim",
+    "path": "references/people/gyeongtaek-kim.md"
+  },
+  {
+    "type": "Person",
     "first_name": "hacksalot",
     "last_name": "",
     "aliases": [],
@@ -4672,6 +4699,29 @@
     "id": "people/min-shen",
     "title": "Min Shen",
     "path": "references/people/min-shen.md"
+  },
+  {
+    "type": "Person",
+    "first_name": "Minkyu",
+    "last_name": "Lee",
+    "aliases": [
+      "bigmacfive"
+    ],
+    "slug": "minkyu-lee",
+    "url": "",
+    "image": "https://avatars.githubusercontent.com/u/28479028?v=4",
+    "github_id": "bigmacfive",
+    "linkedin_id": "minkyu-lee-833343282",
+    "state": "active",
+    "source": "tools/kuku",
+    "added": "2026-12-12",
+    "updated": "",
+    "organizations": [],
+    "tags": [],
+    "featured": false,
+    "id": "people/minkyu-lee",
+    "title": "Minkyu Lee",
+    "path": "references/people/minkyu-lee.md"
   },
   {
     "type": "Person",
@@ -11494,6 +11544,40 @@
     "featured": false,
     "id": "tools/kramdown",
     "path": "references/tools/kramdown.md"
+  },
+  {
+    "type": "App",
+    "slug": "kuku",
+    "title": "Kuku",
+    "aliases": [],
+    "url": "https://www.kuku.mom/",
+    "github_id": "kuku-mom/kuku",
+    "year": 2026,
+    "organizations": [],
+    "people": [
+      "gyeongtaek-kim",
+      "minkyu-lee"
+    ],
+    "integrations": [],
+    "city": "Fishkill",
+    "province": "New York",
+    "country": "United States",
+    "state": "active",
+    "source": "https://www.producthunt.com/products/kuku",
+    "added": "2026-12-12",
+    "updated": "",
+    "tags": [
+      "tool",
+      "editor",
+      "notes",
+      "macos",
+      "open-source",
+      "freemium",
+      "ai"
+    ],
+    "featured": false,
+    "id": "tools/kuku",
+    "path": "references/tools/kuku.md"
   },
   {
     "type": "App",
