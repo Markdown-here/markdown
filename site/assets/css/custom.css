@@ -296,6 +296,10 @@ a[class~="hx:bg-primary-600"]:is(:hover, :focus-visible) { background-color: var
   margin: 0; border-radius: 50%; object-fit: cover; background: #fff;
 }
 .content .mdh-card img.mdh-card-logo { border-radius: 0.6rem; object-fit: contain; }
+/* Logo cards (tools, organizations): the name runs the full width and the
+   logo's top lines up with the top of the description */
+.mdh-card-has-logo .mdh-card-name { grid-column: 1 / -1; }
+.content .mdh-card-has-logo img.mdh-card-logo { grid-row: 2; }
 .mdh-card-tags { display: flex; flex-wrap: wrap; gap: 0.25rem; }
 .mdh-card-tags .mdh-tag {
   display: inline-block;
