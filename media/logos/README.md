@@ -130,6 +130,7 @@ To add one, save it in its section's folder as `<slug>.svg`, `<slug>.png`, or `<
 | typen | <https://typen.ink/apple-icon.png> |
 | typora | <https://typora.io/img/favicon-128.png> |
 | typst | <https://typst.app/assets/apple-touch-icon.png> |
+| ufocus | Supplied by Bob (the app icon) |
 | ulysses | <https://ulysses.app/assets/images/favicon/apple-touch-icon.png?v1> |
 | voiden | <https://voiden.md/icon-192.png> |
 | vs-code | <https://code.visualstudio.com/assets/apple-touch-icon.png> |
