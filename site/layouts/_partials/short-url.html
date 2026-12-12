@@ -1,12 +1,12 @@
-{{- /* A URL shown short: the profile name for GitHub, LinkedIn, X, Instagram, YouTube,
-   Facebook, Threads, TikTok, Twitch, Medium, Patreon, Open Collective, SoundCloud, dev.to, Pling and ResearchGate, the workspace for a Slack invite, the iD for ORCID (owner/repo for a GitHub repo), otherwise the address without
+{{- /* A URL shown short: the profile name for GitHub, GitLab, LinkedIn, X, Instagram, YouTube,
+   Facebook, Threads, TikTok, Twitch, Medium, Patreon, Open Collective, SoundCloud, dev.to, Pling and ResearchGate, the workspace for a Slack invite, the iD for ORCID (owner/repo for a GitHub or GitLab repo), otherwise the address without
    https:// and www. Used by render-link.html and content-begin.html. */ -}}
 {{- $u := urls.Parse . -}}
 {{- $host := strings.TrimPrefix "www." (lower $u.Host) -}}
 {{- $segs := slice -}}
 {{- range split (strings.Trim $u.Path "/") "/" }}{{ with . }}{{ $segs = $segs | append . }}{{ end }}{{ end -}}
 {{- $short := strings.TrimSuffix "/" (printf "%s%s" $host $u.Path) -}}
-{{- if and (eq $host "github.com") $segs -}}
+{{- if and (or (eq $host "github.com") (eq $host "gitlab.com") (hasPrefix $host "gitlab.")) $segs -}}
   {{- $short = delimit (first 2 $segs) "/" -}}
 {{- else if and (strings.HasSuffix $host "linkedin.com") (ge (len $segs) 2) -}}
   {{- $short = index $segs 1 -}}
