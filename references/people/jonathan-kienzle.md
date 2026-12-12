@@ -6,6 +6,7 @@ aliases:
   - 
 slug: jonathan-kienzle
 url: 
+image: /media/people/jonathan-kienzle.jpg
 linkedin_id: jonathan-kienzle-7a68a378
 city: 
 province: 
@@ -14,7 +15,7 @@ state: active
 featured: no
 source: tools/nuclino
 added: 2026-12-09
-updated: 
+updated: 2026-12-12
 organizations:
   - 
 tags:
