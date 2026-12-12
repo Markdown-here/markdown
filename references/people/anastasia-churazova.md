@@ -6,6 +6,7 @@ aliases:
   - 
 slug: anastasia-churazova
 url: 
+image: /media/people/anastasia-churazova.jpg
 linkedin_id: anastasia-churazova
 city: Munich
 province: Bavaria
@@ -14,7 +15,7 @@ state: active
 featured: no
 source: tools/nuclino
 added: 2026-12-09
-updated: 
+updated: 2026-12-12
 organizations:
   - 
 tags:
