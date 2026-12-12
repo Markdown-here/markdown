@@ -6,10 +6,15 @@ aliases:
   - 
 slug: bill-harding
 url: 
+image: /media/people/bill-harding.jpg
+linkedin_id: wiharding
+city: Seattle
+province: Washington
+country: United States
 state: active
 source: https://alloy.dev/
 added: 2026-11-29
-updated: 2026-12-06
+updated: 2026-12-12
 organizations:
   - alloy
 tags:
@@ -20,11 +25,18 @@ tags:
 
 ## Bio
 
-> Programmer, founder and CEO of [Alloy](../organizations/alloy.md), which makes [Amplenote](../tools/amplenote.md). He has programmed since 1992, when he was a kid in rural Washington, and cares most about measurement and personal productivity. [1]
+Programmer, founder and CEO of [Alloy](../organizations/alloy.md), which makes [Amplenote](../tools/amplenote.md). He has programmed since 1992, when he was a kid in rural Washington, and cares most about measurement and personal productivity. [1]
+
+## Quotes
+
+> Bill leads [Alloy.dev](../organizations/alloy.md), a company whose products include GitClear and [Amplenote](../tools/amplenote.md). Bill started programming as a teenager and it has been greatest passion ever since.
+>
+> From [2]
 
 ## References
 
 1. <https://alloy.dev/>
+2. <https://www.linkedin.com/in/wiharding>
 
 ## Products
 
