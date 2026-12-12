@@ -191,6 +191,7 @@ To add one, save it in its section's folder as `<slug>.svg`, `<slug>.png`, or `<
 
 | Slug | Source |
 |---|---|
+| apple | <https://github.com/apple.png> (Apple's GitHub organization) |
 | charm | |
 | comquas | |
 | commonmark | <https://commonmark.org/images/markdown-mark-apple-touch.png> |
@@ -204,4 +205,5 @@ To add one, save it in its section's folder as `<slug>.svg`, `<slug>.png`, or `<
 | hottest-lab |  |
 | ideapunch |  |
 | its-foss | <https://github.com/itsfoss.png> |
+| microsoft | <https://github.com/microsoft.png> (Microsoft's GitHub organization) |
 | stripe | <https://images.stripeassets.com/fzn2n1nzq965/1hgcBNd12BfT9VLgbId7By/01d91920114b124fb4cf6d448f9f06eb/favicon.svg> |
