@@ -16,7 +16,7 @@ country: USA
 state: active
 source: "c:\notes"
 added: 2026-11-22
-updated: 2026-12-08
+updated: 2026-12-12
 organizations:
   - 
 tags:
@@ -29,7 +29,7 @@ tags:
 
 > Author of the eBook *[Learning Markdown](../resources/learning-markdown.md)* (MakeUseOf). Founder of [Kinetic Notes](../tools/kinetic-notes.md).
 
-> I'm an independent web designer, software founder, and digital productivity enthusiast with a particular interest in how technology can help people better manage information, knowledge, and everyday workflows. I'm the founder and developer of Kinetic Notes, a productivity application that helps users rediscover and engage with their notes through scheduled resurfacing. Unlike traditional note-taking applications that primarily focus on capturing and organizing information, Kinetic Notes encourages users to review, expand, act on, reschedule, or archive their notes. Using Base44 and AI-assisted development, I'm building a family of productivity applications that address practical challenges in personal knowledge management, journaling, learning, and workflow automation. My long-term goal is to establish a sustainable software business focused on helping people turn stored information into active knowledge. My background in website design, digital automation, content development, and working with small businesses and nonprofit organizations informs my approach to building accessible, practical, and user-centered software.
+> I'm the founder and developer of Kinetic Notes, a productivity application that helps users rediscover and engage with their notes through scheduled resurfacing. ... My long-term goal is to establish a sustainable software business focused on helping people turn stored information into active knowledge.
 >
 > From [1]
 
