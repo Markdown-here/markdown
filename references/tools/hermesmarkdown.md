@@ -7,6 +7,7 @@ aliases:
   - HermesMD
 url: https://hermesmarkdown.com/
 github_id: marespopa/hermesmarkdown
+email: office@marespopa.com
 year: 2023
 organizations:
   - 
@@ -17,7 +18,7 @@ integrations:
 state: active
 source: https://md-handbook.com/blog/markdown-link-no-42/
 added: 2026-11-29
-updated: 2026-12-03
+updated: 2026-12-12
 tags:
   - tool
   - editor
