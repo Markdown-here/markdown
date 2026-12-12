@@ -3759,10 +3759,12 @@
     "aliases": [],
     "slug": "jordan-phillips",
     "url": "",
+    "image": "/media/people/jordan-phillips.jpg",
+    "github_id": "jordoh",
     "state": "active",
     "source": "https://alloy.dev/",
     "added": "2026-11-29",
-    "updated": "2026-12-06",
+    "updated": "2026-12-12",
     "organizations": [
       "alloy"
     ],
