@@ -196,6 +196,7 @@ To add one, save it in its section's folder as `<slug>.svg`, `<slug>.png`, or `<
 | datopian |  |
 | eco-mobile |  |
 | floof-logic |  |
+| github |  |
 | gitlab | <https://about.gitlab.com/images/ico/favicon-192x192.png> |
 | hbcse | |
 | its-foss | <https://github.com/itsfoss.png> |
