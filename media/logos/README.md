@@ -199,6 +199,7 @@ To add one, save it in its section's folder as `<slug>.svg`, `<slug>.png`, or `<
 
 | Slug | Source |
 |---|---|
+| agile-tortoise |  |
 | answer-ai |  |
 | apple | <https://github.com/apple.png> (Apple's GitHub organization) |
 | appmakes |  |
