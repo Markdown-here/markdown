@@ -8,9 +8,14 @@ url: https://commonmark.org/
 state: active
 source: personal use
 added: 2026-11-22
-updated: 2026-11-24
+updated: 2026-12-13
 people:
   - john-macfarlane
+  - martin-woodward
+  - david-greenspan
+  - vicent-marti
+  - neil-williams
+  - benjamin-dumke-von-der-ehe
 tags:
   - spec
   - open-source
@@ -20,7 +25,11 @@ tags:
 
 ## Summary
 
-Community effort that produced a standard, unambiguous [Markdown spec](../resources/commonmark-spec.md) and reference implementations.
+Community effort that produced a standard, unambiguous [Markdown spec](../resources/commonmark-spec.md) and reference implementations, such as [cmark](../tools/cmark.md). [1]
+
+It started in 2014, because Markdown implementations had drifted apart in the ten years since Markdown.pl's last update and there was no spec or test suite to settle differences. The 2014 group came from companies running Markdown at large scale and from people who had written parsers: [John MacFarlane](../people/john-macfarlane.md) (Pandoc), [David Greenspan](../people/david-greenspan.md) (Meteor), [Vicent Martí](../people/vicent-marti.md) ([GitHub](github.md)), [Neil Williams](../people/neil-williams.md) (Reddit), [Benjamin Dumke-von der Ehe](../people/benjamin-dumke-von-der-ehe.md) (Stack Overflow / Stack Exchange) and Jeff Atwood (Discourse). [1]
+
+Today the group is John MacFarlane, [Martin Woodward](../people/martin-woodward.md) and Jeff Atwood. Sites that have adopted CommonMark include Discourse, [GitHub](github.md), [GitLab](gitlab.md), Reddit, Qt, Stack Overflow / Stack Exchange and Swift. [1]
 
 ## References
 
@@ -34,7 +43,13 @@ Community effort that produced a standard, unambiguous [Markdown spec](../resour
 
 ## People
 
-- [John MacFarlane](../people/john-macfarlane.md) - spec editor
+- [John MacFarlane](../people/john-macfarlane.md) - spec editor; 2014 group, for Pandoc, and group today
+- Jeff Atwood - 2014 group, for Discourse, and group today
+- [Martin Woodward](../people/martin-woodward.md) - group today
+- [David Greenspan](../people/david-greenspan.md) - 2014 group, for Meteor
+- [Vicent Martí](../people/vicent-marti.md) - 2014 group, for GitHub
+- [Neil Williams](../people/neil-williams.md) - 2014 group, for Reddit
+- [Benjamin Dumke-von der Ehe](../people/benjamin-dumke-von-der-ehe.md) - 2014 group, for Stack Overflow / Stack Exchange
 
 ## Notes
 

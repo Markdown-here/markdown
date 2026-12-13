@@ -8,13 +8,13 @@ url: https://github.com/vmg/redcarpet
 organizations:
   - 
 people:
-  - 
+  - vicent-marti
 integrations:
   - 
 state: active
 source: "c:\notes"
 added: 2026-11-29
-updated:
+updated: 2026-12-13
 tags:
   - tool
   - library
@@ -25,7 +25,7 @@ tags:
 
 ## Summary
 
-Ruby library for safe Markdown processing. Written by Vicent Martí, maintained by Robin Dupret and Matt Rogers. MIT licensed.
+Ruby library for safe Markdown processing. Written by [Vicent Martí](../people/vicent-marti.md) on top of the C parser Sundown, maintained by Robin Dupret and Matt Rogers. MIT licensed.
 
 ## Quotes
 
@@ -34,6 +34,10 @@ Ruby library for safe Markdown processing. Written by Vicent Martí, maintained 
 ## References
 
 1. <https://github.com/vmg/redcarpet>
+
+## People
+
+- [Vicent Martí](../people/vicent-marti.md) - creator
 
 ## Notes
 

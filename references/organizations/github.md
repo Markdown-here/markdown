@@ -17,11 +17,13 @@ tiktok: https://www.tiktok.com/@github
 state: active
 source: personal use
 added: 2026-11-22
-updated: 2026-12-11
+updated: 2026-12-13
 organizations:
   - microsoft
 people:
-  - 
+  - tom-preston-werner
+  - vicent-marti
+  - martin-woodward
 tags:
   - 
 ---
@@ -46,6 +48,8 @@ Maintains [GitHub Flavored Markdown](../resources/gfm-spec.md), likely the most 
 ## People
 
 - [Tom Preston-Werner](../people/tom-preston-werner.md) - co-founder
+- [Vicent Martí](../people/vicent-marti.md) - engineer, 2010 to 2020; wrote Sundown and Redcarpet
+- [Martin Woodward](../people/martin-woodward.md) - former VP of Developer Relations
 
 ## Organizations
 

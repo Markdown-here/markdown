@@ -297,9 +297,14 @@
     "state": "active",
     "source": "personal use",
     "added": "2026-11-22",
-    "updated": "2026-11-24",
+    "updated": "2026-12-13",
     "people": [
-      "john-macfarlane"
+      "john-macfarlane",
+      "martin-woodward",
+      "david-greenspan",
+      "vicent-marti",
+      "neil-williams",
+      "benjamin-dumke-von-der-ehe"
     ],
     "tags": [
       "spec",
@@ -596,11 +601,15 @@
     "state": "active",
     "source": "personal use",
     "added": "2026-11-22",
-    "updated": "2026-12-11",
+    "updated": "2026-12-13",
     "organizations": [
       "microsoft"
     ],
-    "people": [],
+    "people": [
+      "tom-preston-werner",
+      "vicent-marti",
+      "martin-woodward"
+    ],
     "tags": [],
     "featured": false,
     "id": "organizations/github",
@@ -930,10 +939,11 @@
     "state": "active",
     "source": "personal use",
     "added": "2026-11-22",
-    "updated": "2026-12-11",
+    "updated": "2026-12-13",
     "people": [
       "david-anson",
-      "bob-german"
+      "bob-german",
+      "martin-woodward"
     ],
     "tags": [],
     "featured": false,
@@ -2300,6 +2310,35 @@
   },
   {
     "type": "Person",
+    "first_name": "Benjamin",
+    "last_name": "Dumke-von der Ehe",
+    "aliases": [
+      "balpha",
+      "Ben"
+    ],
+    "slug": "benjamin-dumke-von-der-ehe",
+    "url": "https://balpha.de/",
+    "image": "https://avatars.githubusercontent.com/u/1763000?v=4",
+    "linkedin_id": "benjamin-dumke-von-der-ehe",
+    "mastodon": "https://social.balpha.de/@balpha",
+    "github_id": "balpha",
+    "city": "Berlin",
+    "country": "Germany",
+    "state": "active",
+    "source": "Bob",
+    "added": "2026-12-13",
+    "updated": "",
+    "organizations": [
+      "commonmark"
+    ],
+    "tags": [],
+    "featured": false,
+    "id": "people/benjamin-dumke-von-der-ehe",
+    "title": "Benjamin Dumke-von der Ehe",
+    "path": "references/people/benjamin-dumke-von-der-ehe.md"
+  },
+  {
+    "type": "Person",
     "first_name": "Benny",
     "last_name": "Kjær Nielsen",
     "aliases": [],
@@ -2919,6 +2958,30 @@
     "id": "people/david-anson",
     "title": "David Anson",
     "path": "references/people/david-anson.md"
+  },
+  {
+    "type": "Person",
+    "first_name": "David",
+    "last_name": "Greenspan",
+    "aliases": [
+      "dgreensp"
+    ],
+    "slug": "david-greenspan",
+    "url": "https://github.com/dgreensp",
+    "image": "https://avatars.githubusercontent.com/u/155814?v=4",
+    "github_id": "dgreensp",
+    "state": "active",
+    "source": "Bob",
+    "added": "2026-12-13",
+    "updated": "",
+    "organizations": [
+      "commonmark"
+    ],
+    "tags": [],
+    "featured": false,
+    "id": "people/david-greenspan",
+    "title": "David Greenspan",
+    "path": "references/people/david-greenspan.md"
   },
   {
     "type": "Person",
@@ -3891,7 +3954,7 @@
     "tagline": "Pandoc, CommonMark",
     "source": "personal use",
     "added": "2026-11-22",
-    "updated": "2026-12-07",
+    "updated": "2026-12-13",
     "organizations": [
       "commonmark"
     ],
@@ -4619,6 +4682,39 @@
   },
   {
     "type": "Person",
+    "first_name": "Martin",
+    "last_name": "Woodward",
+    "aliases": [],
+    "slug": "martin-woodward",
+    "url": "https://www.woodwardweb.com/",
+    "email": "hello@woodwardweb.com",
+    "image": "https://avatars.githubusercontent.com/u/856858?v=4",
+    "linkedin_id": "martinwoodward",
+    "x_id": "martinwoodward",
+    "bsky_id": "martin.social",
+    "facebook_id": "martinwoodward",
+    "mastodon": "https://hachyderm.io/@martinwoodward",
+    "threads": "https://www.threads.net/@mw00dward",
+    "github_id": "martinwoodward",
+    "city": "Randalstown",
+    "country": "UK",
+    "state": "active",
+    "source": "Bob",
+    "added": "2026-12-13",
+    "updated": "",
+    "organizations": [
+      "commonmark",
+      "github",
+      "microsoft"
+    ],
+    "tags": [],
+    "featured": false,
+    "id": "people/martin-woodward",
+    "title": "Martin Woodward",
+    "path": "references/people/martin-woodward.md"
+  },
+  {
+    "type": "Person",
     "first_name": "Matias",
     "last_name": "Fontanini",
     "aliases": [
@@ -4973,6 +5069,34 @@
     "id": "people/nathan-sobo",
     "title": "Nathan Sobo",
     "path": "references/people/nathan-sobo.md"
+  },
+  {
+    "type": "Person",
+    "first_name": "Neil",
+    "last_name": "Williams",
+    "aliases": [
+      "spladug"
+    ],
+    "slug": "neil-williams",
+    "url": "https://spladug.net/",
+    "image": "https://avatars.githubusercontent.com/u/338853?v=4",
+    "linkedin_id": "ndwilliams",
+    "github_id": "spladug",
+    "city": "San Francisco",
+    "province": "California",
+    "country": "USA",
+    "state": "active",
+    "source": "Bob",
+    "added": "2026-12-13",
+    "updated": "",
+    "organizations": [
+      "commonmark"
+    ],
+    "tags": [],
+    "featured": false,
+    "id": "people/neil-williams",
+    "title": "Neil Williams",
+    "path": "references/people/neil-williams.md"
   },
   {
     "type": "Person",
@@ -6436,6 +6560,35 @@
     "id": "people/v-subhash",
     "title": "V. Subhash",
     "path": "references/people/v-subhash.md"
+  },
+  {
+    "type": "Person",
+    "first_name": "Vicent",
+    "last_name": "Martí",
+    "aliases": [
+      "vmg"
+    ],
+    "slug": "vicent-marti",
+    "url": "https://strn.cat/",
+    "email": "vmg@strn.cat",
+    "image": "https://avatars.githubusercontent.com/u/42793?v=4",
+    "x_id": "vmg",
+    "github_id": "vmg",
+    "city": "Madrid",
+    "country": "Spain",
+    "state": "active",
+    "source": "Bob",
+    "added": "2026-12-13",
+    "updated": "",
+    "organizations": [
+      "commonmark",
+      "github"
+    ],
+    "tags": [],
+    "featured": false,
+    "id": "people/vicent-marti",
+    "title": "Vicent Martí",
+    "path": "references/people/vicent-marti.md"
   },
   {
     "type": "Person",
@@ -16281,12 +16434,14 @@
     "aliases": [],
     "url": "https://github.com/vmg/redcarpet",
     "organizations": [],
-    "people": [],
+    "people": [
+      "vicent-marti"
+    ],
     "integrations": [],
     "state": "active",
     "source": "c:\notes",
     "added": "2026-11-29",
-    "updated": "",
+    "updated": "2026-12-13",
     "tags": [
       "tool",
       "library",

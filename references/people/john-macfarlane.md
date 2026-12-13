@@ -12,7 +12,7 @@ featured: yes
 tagline: Pandoc, CommonMark
 source: personal use
 added: 2026-11-22
-updated: 2026-12-07
+updated: 2026-12-13
 organizations:
   - commonmark
 tags:
@@ -41,7 +41,8 @@ tags:
 
 ## People
 
-- 
+- [David Greenspan](david-greenspan.md), [Vicent Martí](vicent-marti.md), [Neil Williams](neil-williams.md), [Benjamin Dumke-von der Ehe](benjamin-dumke-von-der-ehe.md) - CommonMark, 2014
+- [Martin Woodward](martin-woodward.md) - CommonMark group today
 
 ## Organizations
 

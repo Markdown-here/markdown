@@ -8,10 +8,11 @@ url: https://www.microsoft.com/
 state: active
 source: personal use
 added: 2026-11-22
-updated: 2026-12-11
+updated: 2026-12-13
 people:
   - david-anson
   - bob-german
+  - martin-woodward
 tags:
   - 
 ---
@@ -40,6 +41,7 @@ Maker of [Visual Studio Code](../tools/vs-code.md), one of the most popular Mark
 
 - [David Anson](../people/david-anson.md) - software developer
 - [Bob German](../people/bob-german.md) - Partner Technology Architect
+- [Martin Woodward](../people/martin-woodward.md) - developer relations; set up Microsoft's GitHub presence
 
 ## Notes
 
