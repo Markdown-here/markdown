@@ -23,7 +23,7 @@ SECTIONS = {
                   "Books, specs, guides, articles, and videos about Markdown."),
     "tools": ("Tools", {"App", "Technology", "Service"}, "Editors, converters, libraries, and services."),
     "people": ("People", {"Person"}, "People who created, shaped, or teach Markdown."),
-    "organizations": ("Organizations", {"Organization"}, "Spec bodies, companies, and projects that shape Markdown."),
+    "organizations": ("Organizations", {"Organization"}, "Spec bodies, app developers, companies, and organizations that shape Markdown."),
 }
 # Types that often have no single canonical URL.
 URL_OPTIONAL = {"Person", "Book"}
