@@ -402,3 +402,16 @@ a[class~="hx:bg-primary-600"]:is(:hover, :focus-visible) { background-color: var
 .mdh-side-name { font-size: 1.05rem; font-weight: 700; line-height: 1.25; }
 .mdh-side a:hover .mdh-side-name { color: var(--mdh-green); }
 .mdh-side-desc { font-size: 0.78rem; line-height: 1.3; color: var(--mdh-muted); margin-top: 0.1rem; }
+
+/* Home page cards: the number of entries, large, on the right */
+.mdh-home-card-body { display: flex; align-items: center; gap: 1rem; }
+.mdh-home-card-text { flex: 1 1 auto; min-width: 0; }
+.mdh-home-card .mdh-count {
+  flex: none;
+  font-family: var(--mdh-display);
+  font-size: 2rem;
+  font-weight: 400;
+  line-height: 1;
+  color: var(--mdh-soft);
+  font-variant-numeric: tabular-nums;
+}

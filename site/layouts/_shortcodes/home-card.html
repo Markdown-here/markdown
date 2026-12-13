@@ -1,0 +1,30 @@
+{{- /*
+  Home page card: Hextra's feature card, plus a large count of the entries in
+  a reference folder on the right. The count comes from references.json and
+  leaves out entries in `hideStates`, so it matches what the list page shows.
+
+  {{< home-card title="Tools" link="tools/" folder="tools" subtitle="..." >}}
+  Without `folder`, the card has no count.
+*/ -}}
+{{- $title := .Get "title" -}}
+{{- $link := .Get "link" -}}
+{{- $folder := .Get "folder" -}}
+{{- $count := 0 -}}
+{{- with $folder -}}
+  {{- $hide := site.Params.hideStates | default slice -}}
+  {{- $prefix := printf "%s/" . -}}
+  {{- range resources.Get "src/references/references.json" | transform.Unmarshal -}}
+    {{- if and (hasPrefix .id $prefix) (not (in $hide .state)) -}}{{- $count = add $count 1 -}}{{- end -}}
+  {{- end -}}
+{{- end -}}
+<a href="{{ $link }}" class="mdh-home-card hextra-feature-card not-prose hx:block hx:relative hx:overflow-hidden hx:rounded-3xl hx:border hx:border-gray-200 hx:hover:border-gray-300 hx:dark:border-neutral-800 hx:dark:hover:border-neutral-700 hx:before:pointer-events-none hx:before:absolute hx:before:inset-0 hx:before:bg-glass-gradient">
+  <div class="mdh-home-card-body hx:relative hx:w-full hx:p-6">
+    <div class="mdh-home-card-text">
+      <h3 class="hx:text-2xl hx:font-medium hx:leading-6 hx:mb-2">{{ $title }}</h3>
+      <p class="hx:text-gray-500 hx:dark:text-gray-400 hx:text-sm hx:leading-6">{{ .Get "subtitle" | markdownify }}</p>
+    </div>
+    {{- with $count }}
+    <span class="mdh-count">{{ lang.FormatNumber 0 . }}</span>
+    {{- end }}
+  </div>
+</a>
