@@ -8,6 +8,7 @@ slug: stone
 url: https://github.com/thephm
 image: /media/people/stone.jpg
 github_id: thephm
+medium: https://medium.com/@noteapps
 city: Toronto area
 province: Ontario
 country: Canada
@@ -17,7 +18,7 @@ featured_order: 7
 tagline: NoteApps.ca
 source: personal use
 added: 2026-11-29
-updated: 2026-12-08
+updated: 2026-12-13
 organizations:
   - 
 tags:
