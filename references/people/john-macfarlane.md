@@ -6,7 +6,9 @@ aliases:
   - 
 slug: john-macfarlane
 url: https://johnmacfarlane.net/
+email: jgm@berkeley.edu
 image: /media/people/john-macfarlane.jpg
+orcid: https://orcid.org/0000-0003-2557-9090
 state: active
 featured: yes
 featured_order: 3
