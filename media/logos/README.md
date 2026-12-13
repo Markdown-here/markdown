@@ -235,6 +235,7 @@ To add one, save it in its section's folder as `<slug>.svg`, `<slug>.png`, or `<
 | nextcloud |  |
 | noteplan | |
 | notion |  |
+| nurtured-bits |  |
 | red-sweater |  |
 | rocketmade-productions |  |
 | shaking-the-habitual | |
