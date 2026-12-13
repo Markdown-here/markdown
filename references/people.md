@@ -16,7 +16,7 @@ People who created, shaped, or teach Markdown. 217 entries. Schema: [README.md](
 | [Abner Lee](people/abner-lee.md) | Person | active |  | <https://github.com/abnerlee> |
 | [Adam Bard](people/adam-bard.md) | Person | active |  | <https://adambard.com/> |
 | [Adam Dullage](people/adam-dullage.md) | Person | active |  | <https://adam.dullage.com> |
-| [Adam Pavlisin](people/adam-pavlisin.md) | Person | active | `#alumni` | <https://modeinspect.com/> |
+| [Adam Pavlisin](people/adam-pavlisin.md) | Person | active |  | <https://modeinspect.com/> |
 | [Adam Pritchard](people/adam-pritchard.md) | Person | active |  | <https://adam-p.ca/> |
 | [Aditya Ramesh](people/aditya-ramesh.md) | Person | active |  | <https://adeeteya.me> |
 | [Ahmet Bektes](people/ahmet-bektes.md) | Person | active |  |  |
@@ -186,7 +186,7 @@ People who created, shaped, or teach Markdown. 217 entries. Schema: [README.md](
 | [Shouheng Wang](people/shouheng-wang.md) | Person | active |  | <https://ailecode.com/> |
 | [Simon Carstensen](people/simon-carstensen.md) | Person | active |  | <https://simonbc.com/> |
 | [Sindre Sorhus](people/sindre-sorhus.md) | Person | active |  | <https://sindresorhus.com/> |
-| [Slavo Glinsky](people/slavo-glinsky.md) | Person | active | `#alumni` | <https://www.slavoglinsky.com/> |
+| [Slavo Glinsky](people/slavo-glinsky.md) | Person | active |  | <https://www.slavoglinsky.com/> |
 | [Software engineer](people/henry-van-den-broek.md) | Person | active |  | <https://www.henryvandenbroek.com/> |
 | [Sri Venkateswaran](people/sri-venkateswaran.md) | Person | active |  | <https://github.com/srivenkateswaran6002> |
 | [Steph Ango](people/steph-ango.md) | Person | active |  | <https://stephango.com/> |

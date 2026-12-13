@@ -12,11 +12,11 @@ x_id: hackal_
 state: active
 source: tools/acreom
 added: 2026-12-04
-updated: 2026-12-06
+updated: 2026-12-13
 organizations:
   - 
 tags:
-  - alumni
+  - 
 ---
 
 # Adam Pavlisin
@@ -40,7 +40,7 @@ Co-founder of [acreom](../tools/acreom.md), where he worked from 2021 to October
 
 ## Positions
 
-- Co-founder, [acreom](../tools/acreom.md), 2021 to 2024-10 (alumni) [1] [4]
+- Co-founder, [acreom](../tools/acreom.md), 2021 to 2024-10 [1] [4]
 - Co-founder, [Modeinspect](https://modeinspect.com/) [3]
 
 ## People

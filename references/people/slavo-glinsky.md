@@ -14,11 +14,11 @@ x_id: slavomier
 state: active
 source: tools/acreom
 added: 2026-12-04
-updated: 2026-12-06
+updated: 2026-12-13
 organizations:
   - 
 tags:
-  - alumni
+  - 
 ---
 
 # Slavo Glinsky
@@ -48,7 +48,7 @@ Product designer who has been building websites since 2005. [1] He co-founded [a
 
 ## Positions
 
-- Co-founder, [acreom](../tools/acreom.md), 2022-06 to 2024-11 (alumni) [3] [5]
+- Co-founder, [acreom](../tools/acreom.md), 2022-06 to 2024-11 [3] [5]
 - Co-founder, [Modeinspect](https://modeinspect.com/) [1]
 
 ## People

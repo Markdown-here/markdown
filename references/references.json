@@ -1801,11 +1801,9 @@
     "state": "active",
     "source": "tools/acreom",
     "added": "2026-12-04",
-    "updated": "2026-12-06",
+    "updated": "2026-12-13",
     "organizations": [],
-    "tags": [
-      "alumni"
-    ],
+    "tags": [],
     "featured": false,
     "id": "people/adam-pavlisin",
     "title": "Adam Pavlisin",
@@ -6024,11 +6022,9 @@
     "state": "active",
     "source": "tools/acreom",
     "added": "2026-12-04",
-    "updated": "2026-12-06",
+    "updated": "2026-12-13",
     "organizations": [],
-    "tags": [
-      "alumni"
-    ],
+    "tags": [],
     "featured": false,
     "id": "people/slavo-glinsky",
     "title": "Slavo Glinsky",
@@ -8456,7 +8452,7 @@
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-19/",
     "added": "2026-11-29",
-    "updated": "2026-12-04",
+    "updated": "2026-12-13",
     "tags": [
       "tool",
       "notes"

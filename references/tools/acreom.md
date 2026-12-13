@@ -20,7 +20,7 @@ integrations:
 state: active
 source: https://md-handbook.com/blog/markdown-link-no-19/
 added: 2026-11-29
-updated: 2026-12-04
+updated: 2026-12-13
 tags:
   - tool
   - notes
@@ -49,8 +49,8 @@ The company behind it was based in Prague, Czech Republic. A Czech-Slovak team s
 
 ## People
 
-- [Adam Pavlisin](../people/adam-pavlisin.md) - co-founder, 2021 to 2024-10 (alumni)
-- [Slavo Glinsky](../people/slavo-glinsky.md) - co-founder, 2022-06 to 2024-11 (alumni)
+- [Adam Pavlisin](../people/adam-pavlisin.md) - co-founder, 2021 to 2024-10
+- [Slavo Glinsky](../people/slavo-glinsky.md) - co-founder, 2022-06 to 2024-11
 - [Denis Laca](../people/denis-laca.md) - co-founder, from 2021-06
 - [Peter Bokor](../people/peter-bokor.md) - built keycheck
 
