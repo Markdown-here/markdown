@@ -36,6 +36,7 @@ tags:
 - [Pandoc](../tools/pandoc.md) - App
 - [CommonMark Spec](../resources/commonmark-spec.md) - Resource
 - [cmark](../tools/cmark.md) - Technology
+- [Djot](https://djot.net/) - created a light markup syntax
 - [Club TWiT: Off By One With Jeff Atwood #5 - Markdown Mayhem With John MacFarlane](https://www.youtube.com/watch?v=oVIQ0rR_BF0&t=165s) - Video, with [Jeff Atwood](jeff-atwood.md), Leo Laporte, 2026-08-28
 
 ## Positions
