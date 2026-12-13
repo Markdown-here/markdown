@@ -24,68 +24,68 @@
 <rect x="1297" y="426" width="6" height="28" rx="3" fill="#ffd43b"/>
 <rect x="1327" y="346" width="6" height="28" rx="3" fill="#38d9a9"/>
 <circle cx="90" cy="360" r="7.5" fill="#fff" stroke="#e9ecef" stroke-width="4"/>
-<text x="90" y="390" font-size="15" fill="#f1f3f5" text-anchor="start" font-weight="bold">Markdown.pl</text>
+<text x="90" y="390" font-size="17" fill="#f1f3f5" text-anchor="start" font-weight="bold">Markdown.pl</text>
 <text x="90" y="407" font-size="12" fill="#adb5bd" text-anchor="start" font-weight="normal">Mar 2004 · Gruber</text>
 <circle cx="230" cy="360" r="7.5" fill="#fff" stroke="#e9ecef" stroke-width="4"/>
-<text x="230" y="390" font-size="15" fill="#f1f3f5" text-anchor="start" font-weight="bold">Markdown.pl 1.0.1</text>
+<text x="230" y="390" font-size="17" fill="#f1f3f5" text-anchor="start" font-weight="bold">Markdown.pl 1.0.1</text>
 <text x="230" y="407" font-size="12" fill="#adb5bd" text-anchor="start" font-weight="normal">Dec 2004 · last update</text>
 <text x="500" y="348" font-size="12" fill="#f1f3f5" text-anchor="middle" font-weight="normal"></text>
 <circle cx="450" cy="120" r="7.5" fill="#fff" stroke="#f783ac" stroke-width="4"/>
-<text x="450" y="86" font-size="15" fill="#f1f3f5" text-anchor="middle" font-weight="bold">PHP Markdown + Extra</text>
+<text x="450" y="86" font-size="17" fill="#f1f3f5" text-anchor="middle" font-weight="bold">PHP Markdown + Extra</text>
 <text x="450" y="103" font-size="12" fill="#adb5bd" text-anchor="middle" font-weight="normal">2004 · Michel Fortin</text>
 <circle cx="1150" cy="120" r="7.5" fill="#fff" stroke="#f783ac" stroke-width="4"/>
-<text x="1150" y="86" font-size="15" fill="#f1f3f5" text-anchor="end" font-weight="bold">PHP Markdown 2.0</text>
+<text x="1150" y="86" font-size="17" fill="#f1f3f5" text-anchor="end" font-weight="bold">PHP Markdown 2.0</text>
 <text x="1150" y="103" font-size="12" fill="#adb5bd" text-anchor="end" font-weight="normal">2022</text>
 <circle cx="500" cy="200" r="7.5" fill="#fff" stroke="#b197fc" stroke-width="4"/>
-<text x="500" y="166" font-size="15" fill="#f1f3f5" text-anchor="middle" font-weight="bold">MultiMarkdown</text>
+<text x="500" y="166" font-size="17" fill="#f1f3f5" text-anchor="middle" font-weight="bold">MultiMarkdown</text>
 <text x="500" y="183" font-size="12" fill="#adb5bd" text-anchor="middle" font-weight="normal">2005 · Fletcher Penney</text>
 <circle cx="640" cy="200" r="7.5" fill="#fff" stroke="#b197fc" stroke-width="4"/>
-<text x="640" y="166" font-size="15" fill="#f1f3f5" text-anchor="middle" font-weight="bold">2.0</text>
+<text x="640" y="166" font-size="17" fill="#f1f3f5" text-anchor="middle" font-weight="bold">2.0</text>
 <text x="640" y="183" font-size="12" fill="#adb5bd" text-anchor="middle" font-weight="normal">2006</text>
 <circle cx="760" cy="200" r="7.5" fill="#fff" stroke="#b197fc" stroke-width="4"/>
-<text x="760" y="166" font-size="15" fill="#f1f3f5" text-anchor="middle" font-weight="bold">v3 in C</text>
+<text x="760" y="166" font-size="17" fill="#f1f3f5" text-anchor="middle" font-weight="bold">v3 in C</text>
 <text x="760" y="183" font-size="12" fill="#adb5bd" text-anchor="middle" font-weight="normal">2010</text>
 <circle cx="1000" cy="200" r="7.5" fill="#fff" stroke="#b197fc" stroke-width="4"/>
-<text x="1000" y="166" font-size="15" fill="#f1f3f5" text-anchor="middle" font-weight="bold">v6</text>
+<text x="1000" y="166" font-size="17" fill="#f1f3f5" text-anchor="middle" font-weight="bold">v6</text>
 <text x="1000" y="183" font-size="12" fill="#adb5bd" text-anchor="middle" font-weight="normal">2016</text>
 <circle cx="1300" cy="200" r="7.5" fill="#fff" stroke="#b197fc" stroke-width="4"/>
-<text x="1300" y="166" font-size="15" fill="#f1f3f5" text-anchor="end" font-weight="bold">v7</text>
+<text x="1300" y="166" font-size="17" fill="#f1f3f5" text-anchor="end" font-weight="bold">v7</text>
 <text x="1300" y="183" font-size="12" fill="#adb5bd" text-anchor="end" font-weight="normal">in progress</text>
 <circle cx="560" cy="280" r="7.5" fill="#fff" stroke="#4dabf7" stroke-width="4"/>
-<text x="560" y="246" font-size="15" fill="#f1f3f5" text-anchor="middle" font-weight="bold">Pandoc 0.1</text>
+<text x="560" y="246" font-size="17" fill="#f1f3f5" text-anchor="middle" font-weight="bold">Pandoc 0.1</text>
 <text x="560" y="263" font-size="12" fill="#adb5bd" text-anchor="middle" font-weight="normal">Aug 2006 · John MacFarlane</text>
 <circle cx="1300" cy="280" r="7.5" fill="#fff" stroke="#4dabf7" stroke-width="4"/>
-<text x="1300" y="246" font-size="15" fill="#f1f3f5" text-anchor="end" font-weight="bold">Pandoc 3.14</text>
+<text x="1300" y="246" font-size="17" fill="#f1f3f5" text-anchor="end" font-weight="bold">Pandoc 3.14</text>
 <text x="1300" y="263" font-size="12" fill="#adb5bd" text-anchor="end" font-weight="normal">Nov 2026</text>
 <circle cx="700" cy="520" r="7.5" fill="#fff" stroke="#00ed64" stroke-width="4"/>
-<text x="700" y="486" font-size="15" fill="#f1f3f5" text-anchor="start" font-weight="bold">Sundown</text>
+<text x="700" y="486" font-size="17" fill="#f1f3f5" text-anchor="start" font-weight="bold">Sundown</text>
 <text x="700" y="503" font-size="12" fill="#adb5bd" text-anchor="start" font-weight="normal">2011 · Vicent Martí, GitHub · from Upskirt</text>
 <text x="856" y="525" font-size="12" fill="#adb5bd" text-anchor="start" font-weight="normal">last commit 2012</text>
 <circle cx="960" cy="680" r="7.5" fill="#fff" stroke="#ff4d4d" stroke-width="4"/>
-<text x="960" y="710" font-size="15" fill="#f1f3f5" text-anchor="middle" font-weight="bold">Redcarpet 2.0</text>
+<text x="960" y="710" font-size="17" fill="#f1f3f5" text-anchor="middle" font-weight="bold">Redcarpet 2.0</text>
 <text x="960" y="727" font-size="12" fill="#adb5bd" text-anchor="middle" font-weight="normal">Dec 2011 · Ruby, on Sundown</text>
 <circle cx="1250" cy="680" r="7.5" fill="#fff" stroke="#ff4d4d" stroke-width="4"/>
-<text x="1250" y="710" font-size="15" fill="#f1f3f5" text-anchor="end" font-weight="bold">Redcarpet 3.6.1</text>
+<text x="1250" y="710" font-size="17" fill="#f1f3f5" text-anchor="end" font-weight="bold">Redcarpet 3.6.1</text>
 <text x="1250" y="727" font-size="12" fill="#adb5bd" text-anchor="end" font-weight="normal">Feb 2025</text>
 <circle cx="990" cy="600" r="7.5" fill="#fff" stroke="#ff922b" stroke-width="4"/>
-<text x="990" y="566" font-size="15" fill="#f1f3f5" text-anchor="middle" font-weight="bold">Snudown</text>
+<text x="990" y="566" font-size="17" fill="#f1f3f5" text-anchor="middle" font-weight="bold">Snudown</text>
 <text x="990" y="583" font-size="12" fill="#adb5bd" text-anchor="middle" font-weight="normal">Reddit · Neil Williams, 2012 to 2015</text>
 <circle cx="1250" cy="600" r="7.5" fill="#fff" stroke="#ff922b" stroke-width="4"/>
-<text x="1250" y="566" font-size="15" fill="#f1f3f5" text-anchor="end" font-weight="bold">Snudown today</text>
+<text x="1250" y="566" font-size="17" fill="#f1f3f5" text-anchor="end" font-weight="bold">Snudown today</text>
 <text x="1250" y="583" font-size="12" fill="#adb5bd" text-anchor="end" font-weight="normal">last commit May 2025</text>
 <circle cx="760" cy="360" r="13" fill="#fff" stroke="#0d1117" stroke-width="4"/><circle cx="760" cy="360" r="13" fill="none" stroke="#fff" stroke-width="2"/>
-<text x="760" y="390" font-size="15" fill="#f1f3f5" text-anchor="middle" font-weight="bold">Standard Markdown → CommonMark</text>
+<text x="760" y="390" font-size="17" fill="#f1f3f5" text-anchor="middle" font-weight="bold">Standard Markdown → CommonMark</text>
 <text x="760" y="407" font-size="12" fill="#adb5bd" text-anchor="middle" font-weight="normal">Sep 2014</text>
 <circle cx="880" cy="360" r="7.5" fill="#fff" stroke="#38d9a9" stroke-width="4"/>
-<text x="880" y="326" font-size="15" fill="#f1f3f5" text-anchor="middle" font-weight="bold">commonmark.js</text>
+<text x="880" y="326" font-size="17" fill="#f1f3f5" text-anchor="middle" font-weight="bold">commonmark.js</text>
 <text x="880" y="343" font-size="12" fill="#adb5bd" text-anchor="middle" font-weight="normal">Nov 2014 · and cmark (C)</text>
 <circle cx="1080" cy="440" r="7.5" fill="#fff" stroke="#ffd43b" stroke-width="4"/>
-<text x="1080" y="470" font-size="15" fill="#f1f3f5" text-anchor="middle" font-weight="bold">GitHub Flavored Markdown spec</text>
+<text x="1080" y="470" font-size="17" fill="#f1f3f5" text-anchor="middle" font-weight="bold">GitHub Flavored Markdown spec</text>
 <text x="1080" y="487" font-size="12" fill="#adb5bd" text-anchor="middle" font-weight="normal">Mar 2017 · CommonMark + extensions, cmark-based</text>
 <circle cx="1200" cy="360" r="7.5" fill="#fff" stroke="#38d9a9" stroke-width="4"/>
-<text x="1200" y="326" font-size="15" fill="#f1f3f5" text-anchor="middle" font-weight="bold">Spec 0.31.2</text>
+<text x="1200" y="326" font-size="17" fill="#f1f3f5" text-anchor="middle" font-weight="bold">Spec 0.31.2</text>
 <text x="1200" y="343" font-size="12" fill="#adb5bd" text-anchor="middle" font-weight="normal">Jan 2024</text>
-<text x="1340" y="390" font-size="15" fill="#f1f3f5" text-anchor="end" font-weight="bold">Today</text>
+<text x="1340" y="390" font-size="17" fill="#f1f3f5" text-anchor="end" font-weight="bold">Today</text>
 <text x="1340" y="407" font-size="12" fill="#adb5bd" text-anchor="end" font-weight="normal">MacFarlane, Woodward, Atwood</text>
 <text x="300" y="390" font-size="12" fill="#f1f3f5" text-anchor="middle" font-weight="normal"></text>
 <text x="560" y="348" font-size="13" fill="#adb5bd" text-anchor="middle" font-style="italic"></text>
