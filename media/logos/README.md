@@ -211,6 +211,7 @@ To add one, save it in its section's folder as `<slug>.svg`, `<slug>.png`, or `<
 | commonmark | <https://commonmark.org/images/markdown-mark-apple-touch.png> |
 | cosmovex |  |
 | datopian |  |
+| devontechnologies |  |
 | eco-mobile |  |
 | eff | |
 | floof-logic |  |
