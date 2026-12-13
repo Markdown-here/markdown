@@ -10,6 +10,7 @@ image: https://avatars.githubusercontent.com/u/97321?v=4
 github_id: fletcher
 x_id: multimarkdown
 state: active
+featured: yes
 source: "c:\notes"
 added: 2026-11-22
 updated: 2026-12-06

@@ -11,6 +11,7 @@ github_id: DavidAnson
 mastodon: https://mastodon.social/@DavidAnson
 bsky_id: davidanson.bsky.social
 state: active
+featured: yes
 source: tools/markdownlint
 added: 2026-11-29
 updated: 2026-12-03

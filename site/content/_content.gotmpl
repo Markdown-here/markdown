@@ -114,6 +114,8 @@
 
     {{- /* Order: a weight, or right after a lesson */ -}}
     {{- $weight := $extra.weight | default 0 -}}
+    {{- /* Featured people go first in the left-hand list (weight 0 sorts last) */ -}}
+    {{- if and (hasPrefix $repoPath "references/people/") (in (slice "true" "yes") (printf "%v" $fm.featured)) (not $weight) -}}{{- $weight = 1 -}}{{- end -}}
     {{- with $extra.after -}}
       {{- $key := printf "%s/%s" (path.Dir $target.path) . -}}
       {{- $base := index $lessonWeights $key -}}
@@ -166,7 +168,9 @@
             {{- /* `card:` in an entry's frontmatter replaces the first-sentence card text */ -}}
             {{- with $entry.fm.card -}}{{- $summary = . -}}{{- end -}}
             {{- $card := partial "card.html" (dict "href" (relURL (printf "%s/" $e.id)) "title" $e.title "desc" $summary "tags" ($e.tags | default slice) "logo" (partial "logo-path.html" $e.id) "photo" (cond (hasPrefix $e.id "people/") ($e.image | default "") "") "featured" $e.featured) -}}
-            {{- $cards = $cards | append (dict "sort" (lower $e.title) "card" $card) -}}
+            {{- /* People: featured first, then the rest, each alphabetical */ -}}
+            {{- $first := cond (and (eq $folder "people") (eq (printf "%v" $e.featured) "true")) "0" "1" -}}
+            {{- $cards = $cards | append (dict "sort" (printf "%s %s" $first (lower $e.title)) "card" $card) -}}
           {{- end -}}
         {{- end -}}
         {{- with $cards -}}

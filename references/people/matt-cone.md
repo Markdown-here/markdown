@@ -10,6 +10,7 @@ image: https://avatars.githubusercontent.com/u/40424?v=4
 linkedin_id: matthewcone
 github_id: mattcone
 state: active
+featured: yes
 source: "c:\notes"
 added: 2026-11-22
 updated: 2026-12-06

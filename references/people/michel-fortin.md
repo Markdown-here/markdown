@@ -9,6 +9,7 @@ url: https://michelf.ca/
 image: /media/people/michel-fortin.jpg
 github_id: michelf
 state: active
+featured: yes
 source: resources/daring-fireball-markdown
 added: 2026-11-29
 updated: 2026-12-06

@@ -12,6 +12,7 @@ x_id: LeeAbner
 city: Shanghai
 country: China
 state: active
+featured: yes
 source: https://www.fastcompany.com/90702638/typora-distraction-free-writing
 added: 2026-11-29
 updated: 2026-12-06

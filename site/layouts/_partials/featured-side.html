@@ -1,0 +1,30 @@
+{{- /* The right-hand column on the People list page: the featured people
+   (`featured: yes` in references.json) as small cards: photo, name, and a few words, in place of the
+   empty table of contents. Uses Hextra's toc column classes so it sits in the
+   same place and hides on narrow screens. Styles in custom.css (.mdh-side). */ -}}
+{{- $hide := site.Params.hideStates | default slice -}}
+{{- $people := slice -}}
+{{- range resources.Get "src/references/references.json" | transform.Unmarshal -}}
+  {{- if and .featured (hasPrefix .id "people/") (not (in $hide .state)) -}}
+    {{- $photo := .image | default (partial "logo-path.html" .id) -}}
+    {{- /* A few words: the first sentence of the summary, cut to two lines in custom.css */ -}}
+    {{- $entry := partial "parse.html" (resources.Get (printf "src/%s" .path)).Content -}}
+    {{- $desc := partial "summary.html" $entry.body | replaceRE `\[([^\]]+)\]\([^)]*\)` "$1" | replaceRE "[`*]" "" -}}
+    {{- with findRESubmatch `^(.+?[.!?])(\s|$)` $desc 1 -}}{{- $desc = index (index . 0) 1 -}}{{- end -}}
+    {{- $people = $people | append (dict "sort" (lower .title) "title" .title "href" (relURL (printf "%s/" .id)) "photo" $photo "desc" $desc) -}}
+  {{- end -}}
+{{- end -}}
+<nav class="hextra-toc hx:order-last hx:hidden hx:w-64 hx:shrink-0 hx:xl:block hx:print:hidden hx:px-4" aria-label="Featured people">
+  {{- with $people }}
+  <div class="mdh-side hextra-scrollbar hx:sticky hx:top-[var(--hextra-navbar-height)] hx:overflow-y-auto hx:pt-6 hx:pb-8 hx:text-sm hx:max-h-[calc(100vh-var(--hextra-navbar-height))]">
+    <p class="mdh-side-title">Featured people</p>
+    <ul>
+      {{- range sort . "sort" }}
+      <li><a href="{{ .href }}">
+        {{- with .photo }}<img src="{{ if hasPrefix . "/" }}{{ relURL (strings.TrimPrefix "/" .) }}{{ else }}{{ . }}{{ end }}" alt="" width="44" height="44" loading="lazy" referrerpolicy="no-referrer">{{ else }}<span class="mdh-side-nophoto"></span>{{ end -}}
+        <span class="mdh-side-text"><span class="mdh-side-name">{{ .title }}</span>{{ with .desc }}<span class="mdh-side-desc">{{ . }}</span>{{ end }}</span></a></li>
+      {{- end }}
+    </ul>
+  </div>
+  {{- end }}
+</nav>

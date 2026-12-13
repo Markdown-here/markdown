@@ -9,6 +9,7 @@ url: https://marijnhaverbeke.nl/
 mastodon: https://mastodon.social/@marijn
 email: marijn@haverbeke.berlin
 state: active
+featured: yes
 source: tools/prosemirror
 added: 2026-11-29
 updated: 2026-12-06

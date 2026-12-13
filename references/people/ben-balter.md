@@ -12,6 +12,7 @@ bsky_id: ben.balter.com
 linkedin_id: benbalter
 github_id: benbalter
 state: active
+featured: yes
 source: "c:\notes"
 added: 2026-11-22
 updated: 2026-12-11
