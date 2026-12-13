@@ -46,7 +46,6 @@ tags:
 - [Djot](https://djot.net/) - created a light markup syntax
 - [yst](https://github.com/jgm/yst) - static websites from YAML and string templates, written in Haskell
 - [Books](https://johnmacfarlane.net/books.html) - Assessment Sensitivity (2014), Philosophical Logic (2021), Word and Plan (2026)
-- [Club TWiT: Off By One With Jeff Atwood #5 - Markdown Mayhem With John MacFarlane](https://www.youtube.com/watch?v=oVIQ0rR_BF0&t=165s) - Video, with [Jeff Atwood](jeff-atwood.md), Leo Laporte, 2026-08-28
 
 ## Positions
 
