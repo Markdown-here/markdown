@@ -499,9 +499,11 @@
     "state": "active",
     "source": "tools/kept",
     "added": "2026-12-03",
-    "updated": "",
+    "updated": "2026-12-13",
     "people": [],
-    "tags": [],
+    "tags": [
+      "open-source"
+    ],
     "featured": false,
     "id": "organizations/egroup-labs",
     "path": "references/organizations/egroup-labs.md"

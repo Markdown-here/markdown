@@ -29,7 +29,7 @@ Spec bodies, companies, and projects that shape Markdown. 72 entries. Schema: [R
 | [Datopian](organizations/datopian.md) | Organization | active | `#open-source` | <https://www.datopian.com/> |
 | [Desairem](organizations/desairem.md) | Organization | active |  | <https://desairem.com/wordpress/> |
 | [DEVONtechnologies](organizations/devontechnologies.md) | Organization | active |  | <https://www.devontechnologies.com/> |
-| [E-Group Labs](organizations/egroup-labs.md) | Organization | active |  | <https://github.com/egroup-labs> |
+| [E-Group Labs](organizations/egroup-labs.md) | Organization | active | `#open-source` | <https://github.com/egroup-labs> |
 | [Easy4U](organizations/easy4u.md) | Organization | active |  | <https://play.google.com/store/apps/details?id=co.easy4u.writer> |
 | [Eco Mobile](organizations/eco-mobile.md) | Organization | active |  | <https://www.ecomobile.vn/> |
 | [Electronic Frontier Foundation](organizations/eff.md) | Organization | active | `#nonprofit` `#digital-rights` | <https://www.eff.org/> |
