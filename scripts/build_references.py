@@ -101,6 +101,11 @@ def collect():
                 errors.append(f"{where}: featured must be yes or no")
             elif featured is True and folder not in FEATURED_SECTIONS:
                 errors.append(f"{where}: featured is only for {', '.join(sorted(FEATURED_SECTIONS))}")
+            # `featured_order` ranks featured people in the People page's right column.
+            order = e.get("featured_order", "")
+            if order != "" and (folder != "people" or featured is not True or isinstance(order, bool)
+                                or not isinstance(order, int) or order < 1):
+                errors.append(f"{where}: featured_order must be a whole number from 1, on featured people only")
             if folder in FEATURED_SECTIONS:
                 e["featured"] = featured is True
             else:

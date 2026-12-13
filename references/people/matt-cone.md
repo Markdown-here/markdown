@@ -11,6 +11,7 @@ linkedin_id: matthewcone
 github_id: mattcone
 state: active
 featured: yes
+featured_order: 6
 tagline: Markdown Guide
 source: "c:\notes"
 added: 2026-11-22

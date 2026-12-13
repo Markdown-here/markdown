@@ -13,6 +13,7 @@ city: Shanghai
 country: China
 state: active
 featured: yes
+featured_order: 12
 tagline: Typora
 source: https://www.fastcompany.com/90702638/typora-distraction-free-writing
 added: 2026-11-29

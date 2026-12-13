@@ -9,6 +9,7 @@ url: https://daringfireball.net/
 image: https://s3.amazonaws.com/daringfireball/iphone-xs-review/jg-portrait-b-xs_thumb.jpg
 state: active
 featured: yes
+featured_order: 1
 tagline: Creator of Markdown
 source: personal use
 added: 2026-11-22

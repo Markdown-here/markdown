@@ -13,6 +13,7 @@ linkedin_id: benbalter
 github_id: benbalter
 state: active
 featured: yes
+featured_order: 11
 tagline: ex-GitHub
 source: "c:\notes"
 added: 2026-11-22

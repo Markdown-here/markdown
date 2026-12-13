@@ -47,6 +47,7 @@ Everything is also exported to [`references.json`](references.json) for AI agent
 | `featured` | no | People, organizations, and tools. `yes` or `no`, default `no`. A featured entry gets a green star beside its name in the left-hand list and on its card. The JSON has it as `true` or `false` |
 | `card` | no | Plain text for the entry's card on list and tag pages, in place of the first sentence of its Summary or Bio. Use it when that first sentence alone says too little |
 | `tagline` | no | People only. A few words for a featured person's card in the right-hand column of the People page, like `Pandoc, CommonMark`. Without it, the card shows the first sentence of the Bio |
+| `featured_order` | no | Featured people only. Their place in the right-hand column of the People page: `1` comes first. The column shows 7 at a time, and its arrow buttons page through the rest. People without one come after, by name |
 | `appstore_rating` | no | Tools only. The Apple App Store star rating out of 5, like `4.0`. Shown as a fact in the box |
 | `playstore_rating` | no | Tools only. The Google Play star rating out of 5, like `3.7`. Shown in the box as "Play Store: 3.7*" |
 

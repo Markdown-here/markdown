@@ -11,6 +11,7 @@ github_id: fletcher
 x_id: multimarkdown
 state: active
 featured: yes
+featured_order: 4
 tagline: MultiMarkdown
 source: "c:\notes"
 added: 2026-11-22

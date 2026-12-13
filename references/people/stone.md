@@ -13,6 +13,7 @@ province: Ontario
 country: Canada
 state: active
 featured: yes
+featured_order: 7
 tagline: NoteApps.ca
 source: personal use
 added: 2026-11-29

@@ -14,6 +14,7 @@ threads: https://www.threads.com/@anildash
 bsky_id: anildash.com
 state: active
 featured: yes
+featured_order: 10
 tagline: Entrepreneur and writer
 source: tools/gitwriter
 added: 2026-11-29

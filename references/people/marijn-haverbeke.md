@@ -10,6 +10,7 @@ mastodon: https://mastodon.social/@marijn
 email: marijn@haverbeke.berlin
 state: active
 featured: yes
+featured_order: 9
 tagline: CodeMirror and ProseMirror
 source: tools/prosemirror
 added: 2026-11-29
