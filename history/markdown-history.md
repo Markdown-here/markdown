@@ -26,14 +26,15 @@ The syntax page didn't settle every case, so people who wrote new parsers checke
 - [John MacFarlane](../references/people/john-macfarlane.md) released [Pandoc](../references/tools/pandoc.md) 0.1 in August 2006. [5]
 - [Vicent Martí](../references/people/vicent-marti.md) built Sundown at [GitHub](../references/organizations/github.md) from Natacha Porté's Upskirt parser, and wrapped it for Ruby as [Redcarpet](../references/tools/redcarpet.md) 2.0 in 2011. [6] [7]
 - Reddit forked Sundown as Snudown. [Vicent Martí](../references/people/vicent-marti.md) wrote its first version, and [Neil Williams](../references/people/neil-williams.md) maintained it. [8]
+- In October 2012 [Jeff Atwood](../references/people/jeff-atwood.md)'s essay "The Future of Markdown" warned that sites were "accidentally fragmenting Markdown while popularizing it" and called for a shared spec. [17]
 
 By 2014 there were dozens of implementations, and no test suite to judge them by. [Babelmark](../references/tools/babelmark.md) compares their output side by side. [2]
 
 ### 2014: Standard Markdown becomes CommonMark
 
-[David Greenspan](../references/people/david-greenspan.md) of Meteor proposed that Stack Exchange, [GitHub](../references/organizations/github.md), Meteor, Reddit and other busy sites write a Markdown spec together. [9] On 3 September 2014, Jeff Atwood announced the result, a spec and test suite called Standard Markdown, mostly written by [John MacFarlane](../references/people/john-macfarlane.md). [9]
+[David Greenspan](../references/people/david-greenspan.md) of Meteor proposed that Stack Exchange, [GitHub](../references/organizations/github.md), Meteor, Reddit and other busy sites write a Markdown spec together. [9] On 3 September 2014, [Jeff Atwood](../references/people/jeff-atwood.md) announced the result, a spec and test suite called Standard Markdown, mostly written by [John MacFarlane](../references/people/john-macfarlane.md). [9]
 
-[Gruber](../references/people/john-gruber.md) objected to the name. On 4 September it became Common Markdown, and soon after that **[CommonMark](../references/organizations/commonmark.md)**, with no form of "Markdown" in the name. [10]
+[Gruber](../references/people/john-gruber.md) objected to the name and asked for a new one, an apology, and the standardmarkdown.com domain shut down. The next day, 4 September, Atwood apologized and renamed it Common Markdown. When Gruber said no form of "Markdown" in the name was acceptable, it became **[CommonMark](../references/organizations/commonmark.md)**. [10]
 
 The 2014 group came from companies running Markdown at large scale and from people who had written parsers: [2]
 
@@ -42,7 +43,7 @@ The 2014 group came from companies running Markdown at large scale and from peop
 - [Vicent Martí](../references/people/vicent-marti.md), from [GitHub](../references/organizations/github.md)
 - [Neil Williams](../references/people/neil-williams.md), from Reddit
 - [Benjamin Dumke-von der Ehe](../references/people/benjamin-dumke-von-der-ehe.md), from Stack Overflow and Stack Exchange
-- Jeff Atwood, from Discourse
+- [Jeff Atwood](../references/people/jeff-atwood.md), from Discourse
 
 ### The spec and its reference code
 
@@ -56,7 +57,7 @@ The 2014 group came from companies running Markdown at large scale and from peop
 
 ### Today
 
-[CommonMark](../references/organizations/commonmark.md)'s group is now [John MacFarlane](../references/people/john-macfarlane.md), [Martin Woodward](../references/people/martin-woodward.md) and Jeff Atwood. [2]
+[CommonMark](../references/organizations/commonmark.md)'s group is now [John MacFarlane](../references/people/john-macfarlane.md), [Martin Woodward](../references/people/martin-woodward.md) and [Jeff Atwood](../references/people/jeff-atwood.md). [2]
 
 ## Markdown implementations
 
@@ -92,3 +93,4 @@ Not all of these follow CommonMark. Each one supports its own dialect.
 14. [michelf/php-markdown on Packagist](https://packagist.org/packages/michelf/php-markdown)
 15. [redcarpet on RubyGems](https://rubygems.org/gems/redcarpet)
 16. <https://github.com/commonmark/cmark>
+17. [The Future of Markdown](https://blog.codinghorror.com/the-future-of-markdown/) - Article, Coding Horror, 2012-10-25

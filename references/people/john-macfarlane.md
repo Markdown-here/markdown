@@ -29,12 +29,14 @@ tags:
 ## References
 
 1. [johnmacfarlane.net](https://johnmacfarlane.net/)
+2. [Club TWiT: Off By One With Jeff Atwood #5 - Markdown Mayhem With John MacFarlane](https://www.youtube.com/watch?v=oVIQ0rR_BF0&t=165s) - Video, Leo Laporte, 2026-08-28
 
 ## Products
 
 - [Pandoc](../tools/pandoc.md) - App
 - [CommonMark Spec](../resources/commonmark-spec.md) - Resource
 - [cmark](../tools/cmark.md) - Technology
+- [Club TWiT: Off By One With Jeff Atwood #5 - Markdown Mayhem With John MacFarlane](https://www.youtube.com/watch?v=oVIQ0rR_BF0&t=165s) - Video, with [Jeff Atwood](jeff-atwood.md), Leo Laporte, 2026-08-28
 
 ## Positions
 
@@ -43,7 +45,7 @@ tags:
 ## People
 
 - [David Greenspan](david-greenspan.md), [Vicent Martí](vicent-marti.md), [Neil Williams](neil-williams.md), [Benjamin Dumke-von der Ehe](benjamin-dumke-von-der-ehe.md) - CommonMark, 2014
-- [Martin Woodward](martin-woodward.md) - CommonMark group today
+- [Martin Woodward](martin-woodward.md), [Jeff Atwood](jeff-atwood.md) - CommonMark group today
 
 ## Organizations
 

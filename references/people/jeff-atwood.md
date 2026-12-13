@@ -1,0 +1,67 @@
+---
+type: Person
+first_name: Jeff
+last_name: Atwood
+aliases:
+  - codinghorror
+slug: jeff-atwood
+url: https://blog.codinghorror.com/
+image: https://avatars.githubusercontent.com/u/187158?v=4
+mastodon: https://infosec.exchange/@codinghorror
+github_id: codinghorror
+city: Alameda
+province: California
+country: USA
+state: active
+source: Bob
+added: 2026-12-13
+updated:
+organizations:
+  - commonmark
+tags:
+  - 
+---
+
+# Jeff Atwood
+
+## Bio
+
+Co-founder of Stack Overflow and Discourse, who has written the Coding Horror blog since 2004. [1] He built Stack Overflow with Joel Spolsky from 2008 and left Stack Exchange in 2012, then started Discourse in 2013 and stepped down from its day-to-day running in January 2023. [1] He helped maintain [MarkdownSharp](https://github.com/StackExchange/MarkdownSharp), an open-source C# Markdown processor used on Stack Overflow and across Stack Exchange. [2]
+
+In 2012 his essay "The Future of Markdown" warned that sites were "accidentally fragmenting Markdown while popularizing it". [3] In September 2014 he and [John MacFarlane](john-macfarlane.md), with developers from [GitHub](../organizations/github.md), Reddit, Stack Exchange and Meteor, released a strict Markdown spec with a full test suite. He announced it as Standard Markdown on 3 September. [4] [John Gruber](john-gruber.md) objected to the name and asked for an apology, a new name, and the standardmarkdown.com domain shut down. Within a day Atwood apologized and renamed the project Common Markdown, then, when Gruber said no name with "Markdown" in it would do, [CommonMark](../organizations/commonmark.md). [6] He represented Discourse in that group, and is still one of its three members, with John MacFarlane and [Martin Woodward](martin-woodward.md). [5]
+
+## References
+
+1. [About me](https://blog.codinghorror.com/about-me/) - Coding Horror
+2. <https://github.com/StackExchange/MarkdownSharp>
+3. [The Future of Markdown](https://blog.codinghorror.com/the-future-of-markdown/) - Article, Coding Horror, 2012-10-25
+4. [Standard Flavored Markdown](https://blog.codinghorror.com/standard-flavored-markdown/) - Article, Coding Horror, 2014-09-03
+5. <https://commonmark.org/>
+6. [Standard Markdown is now Common Markdown](https://blog.codinghorror.com/standard-markdown-is-now-common-markdown/) - Article, Coding Horror, 2014-09-04
+7. [Club TWiT: Off By One With Jeff Atwood #5 - Markdown Mayhem With John MacFarlane](https://www.youtube.com/watch?v=oVIQ0rR_BF0&t=165s) - Video, Leo Laporte, 2026-08-28
+
+## Products
+
+- [MarkdownSharp](https://github.com/StackExchange/MarkdownSharp) - Technology, maintainer
+- [The Future of Markdown](https://blog.codinghorror.com/the-future-of-markdown/) - Article, 2012-10-25
+- [Toward a Better Markdown Tutorial](https://blog.codinghorror.com/toward-a-better-markdown-tutorial/) - Article, 2015-03-27
+- [Club TWiT: Off By One With Jeff Atwood #5 - Markdown Mayhem With John MacFarlane](https://www.youtube.com/watch?v=oVIQ0rR_BF0&t=165s) - Video, with [John MacFarlane](john-macfarlane.md), Leo Laporte, 2026-08-28
+
+## Positions
+
+- Co-founder, Stack Overflow, 2008 to 2012 [1]
+- Co-founder, Discourse, from 2013; stepped down from day-to-day operations in January 2023 [1]
+
+## People
+
+- [John MacFarlane](john-macfarlane.md) - CommonMark, 2014 and today
+- [Martin Woodward](martin-woodward.md) - CommonMark today
+- [David Greenspan](david-greenspan.md), [Vicent Martí](vicent-marti.md), [Neil Williams](neil-williams.md), [Benjamin Dumke-von der Ehe](benjamin-dumke-von-der-ehe.md) - CommonMark, 2014
+
+## Organizations
+
+- [CommonMark](../organizations/commonmark.md) - 2014 group, for Discourse, and group today [5]
+
+## Notes
+
+-

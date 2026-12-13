@@ -304,7 +304,8 @@
       "david-greenspan",
       "vicent-marti",
       "neil-williams",
-      "benjamin-dumke-von-der-ehe"
+      "benjamin-dumke-von-der-ehe",
+      "jeff-atwood"
     ],
     "tags": [
       "spec",
@@ -3776,6 +3777,34 @@
     "id": "people/jason-blevins",
     "title": "Jason Blevins",
     "path": "references/people/jason-blevins.md"
+  },
+  {
+    "type": "Person",
+    "first_name": "Jeff",
+    "last_name": "Atwood",
+    "aliases": [
+      "codinghorror"
+    ],
+    "slug": "jeff-atwood",
+    "url": "https://blog.codinghorror.com/",
+    "image": "https://avatars.githubusercontent.com/u/187158?v=4",
+    "mastodon": "https://infosec.exchange/@codinghorror",
+    "github_id": "codinghorror",
+    "city": "Alameda",
+    "province": "California",
+    "country": "USA",
+    "state": "active",
+    "source": "Bob",
+    "added": "2026-12-13",
+    "updated": "",
+    "organizations": [
+      "commonmark"
+    ],
+    "tags": [],
+    "featured": false,
+    "id": "people/jeff-atwood",
+    "title": "Jeff Atwood",
+    "path": "references/people/jeff-atwood.md"
   },
   {
     "type": "Person",

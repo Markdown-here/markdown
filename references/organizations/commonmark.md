@@ -16,6 +16,7 @@ people:
   - vicent-marti
   - neil-williams
   - benjamin-dumke-von-der-ehe
+  - jeff-atwood
 tags:
   - spec
   - open-source
@@ -34,9 +35,9 @@ It started in 2014, because Markdown implementations had drifted apart in the te
 - [Vicent Martí](../people/vicent-marti.md), from [GitHub](github.md)
 - [Neil Williams](../people/neil-williams.md), from Reddit
 - [Benjamin Dumke-von der Ehe](../people/benjamin-dumke-von-der-ehe.md), from Stack Overflow and Stack Exchange
-- Jeff Atwood, from Discourse
+- [Jeff Atwood](../people/jeff-atwood.md), from Discourse
 
-Today the group is John MacFarlane, [Martin Woodward](../people/martin-woodward.md) and Jeff Atwood. Sites that have adopted CommonMark include Discourse, [GitHub](github.md), [GitLab](gitlab.md), Reddit, Qt, Stack Overflow / Stack Exchange and Swift. [1]
+Today the group is John MacFarlane, [Martin Woodward](../people/martin-woodward.md) and [Jeff Atwood](../people/jeff-atwood.md). Sites that have adopted CommonMark include Discourse, [GitHub](github.md), [GitLab](gitlab.md), Reddit, Qt, Stack Overflow / Stack Exchange and Swift. [1]
 
 ## References
 
@@ -51,7 +52,7 @@ Today the group is John MacFarlane, [Martin Woodward](../people/martin-woodward.
 ## People
 
 - [John MacFarlane](../people/john-macfarlane.md) - spec editor; 2014 group, for Pandoc, and group today
-- Jeff Atwood - 2014 group, for Discourse, and group today
+- [Jeff Atwood](../people/jeff-atwood.md) - 2014 group, for Discourse, and group today
 - [Martin Woodward](../people/martin-woodward.md) - group today
 - [David Greenspan](../people/david-greenspan.md) - 2014 group, for Meteor
 - [Vicent Martí](../people/vicent-marti.md) - 2014 group, for GitHub
