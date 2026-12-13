@@ -39,7 +39,7 @@ You never edit web pages and you never commit them. The workflow builds them fre
 | `/tags/`, `/courses/` | Cards too: one per tag with its count, one per course |
 | `/tools/pandoc/` and the other entries | Each entry file in `references/` |
 | `/resources/what-works-where/` | [`markdown-support.md`](../microsoft-atlassian/markdown-support.md), pinned to the top of the Resources list |
-| `/wip/` | [`markdown-history.md`](../history/markdown-history.md): work in progress, not in the menu |
+| `/wip/` | [`markdown-history.md`](../history/markdown-history.md): work in progress, in the menu as History |
 | `/` | The home page in [`site/content/_index.md`](../site/content/_index.md) |
 
 **Not on the site:** the course plans (`course/markdown-101/README.md`, `editions/microsoft.md`), `extending.md`, `docs/`, `RELEASING.md`, `references/README.md`, `inbox.md`, `templates/`, and the rest of `microsoft-atlassian/`. Links to them from the site open them on GitHub.

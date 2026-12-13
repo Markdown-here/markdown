@@ -5,7 +5,7 @@ width: full
 
 # Markdown history and implementations (work in progress)
 
-> **Work in progress.** This page isn't linked from the menu yet. The facts below have sources. Gaps are marked "not checked yet" rather than guessed.
+> **Work in progress.** The facts below have sources. Gaps are marked "not checked yet" rather than guessed.
 
 ![Subway map of Markdown's history: the original Perl script in 2004, the implementations that branched from it, and the CommonMark line from 2014](../media/markdown-subway.svg)
 
