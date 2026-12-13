@@ -3880,6 +3880,7 @@
     "url": "https://johnmacfarlane.net/",
     "image": "https://johnmacfarlane.net/images/MacFarlanePicasso.png",
     "state": "active",
+    "featured": true,
     "source": "personal use",
     "added": "2026-11-22",
     "updated": "2026-12-07",
@@ -3887,7 +3888,6 @@
       "commonmark"
     ],
     "tags": [],
-    "featured": false,
     "id": "people/john-macfarlane",
     "title": "John MacFarlane",
     "path": "references/people/john-macfarlane.md"

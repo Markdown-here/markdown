@@ -8,6 +8,7 @@ slug: john-macfarlane
 url: https://johnmacfarlane.net/
 image: https://johnmacfarlane.net/images/MacFarlanePicasso.png
 state: active
+featured: yes
 source: personal use
 added: 2026-11-22
 updated: 2026-12-07
