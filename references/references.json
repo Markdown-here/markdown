@@ -466,6 +466,30 @@
   },
   {
     "type": "Organization",
+    "slug": "eff",
+    "title": "Electronic Frontier Foundation",
+    "aliases": [
+      "EFF"
+    ],
+    "url": "https://www.eff.org/",
+    "state": "active",
+    "source": "people/anil-dash",
+    "added": "2026-12-13",
+    "updated": "2026-12-13",
+    "people": [
+      "anil-dash",
+      "aaron-swartz"
+    ],
+    "tags": [
+      "nonprofit",
+      "digital-rights"
+    ],
+    "featured": false,
+    "id": "organizations/eff",
+    "path": "references/organizations/eff.md"
+  },
+  {
+    "type": "Organization",
     "slug": "egroup-labs",
     "title": "E-Group Labs",
     "aliases": [],
@@ -1614,8 +1638,10 @@
     "state": "active",
     "source": "personal use",
     "added": "2026-11-22",
-    "updated": "2026-12-06",
-    "organizations": [],
+    "updated": "2026-12-13",
+    "organizations": [
+      "eff"
+    ],
     "tags": [
       "deceased"
     ],
@@ -2090,7 +2116,9 @@
     "source": "tools/gitwriter",
     "added": "2026-11-29",
     "updated": "2026-12-13",
-    "organizations": [],
+    "organizations": [
+      "eff"
+    ],
     "tags": [],
     "featured": false,
     "id": "people/anil-dash",

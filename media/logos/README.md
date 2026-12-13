@@ -206,6 +206,7 @@ To add one, save it in its section's folder as `<slug>.svg`, `<slug>.png`, or `<
 | cosmovex |  |
 | datopian |  |
 | eco-mobile |  |
+| eff | |
 | floof-logic |  |
 | fundacja-reborn |  |
 | github |  |

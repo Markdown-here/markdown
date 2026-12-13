@@ -10,9 +10,9 @@ image: https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Aaron_Swartz_in
 state: active
 source: personal use
 added: 2026-11-22
-updated: 2026-12-06
+updated: 2026-12-13
 organizations:
-  - 
+  - eff
 tags:
   - deceased
 ---
@@ -21,7 +21,7 @@ tags:
 
 ## Bio
 
-> Collaborated with [John Gruber](john-gruber.md) on the design of the original Markdown syntax, and was its first beta tester. [1]
+> Collaborated with [John Gruber](john-gruber.md) on the design of the original Markdown syntax, and was its first beta tester. [1] He had strong ties to the [Electronic Frontier Foundation](../organizations/eff.md) through digital rights activism and was posthumously awarded the EFF Pioneer Award in 2013.
 
 ## References
 
@@ -41,6 +41,10 @@ tags:
 ## People
 
 - 
+
+## Organizations
+
+- [Electronic Frontier Foundation](../organizations/eff.md) - EFF Pioneer Award, 2013 (posthumous)
 
 ## Notes
 

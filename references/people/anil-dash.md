@@ -17,7 +17,7 @@ source: tools/gitwriter
 added: 2026-11-29
 updated: 2026-12-13
 organizations:
-  - 
+  - eff
 tags:
   -
 ---
@@ -27,6 +27,12 @@ tags:
 ## Bio
 
 > Tech entrepreneur and writer who has blogged since 1999 about technology and its effect on culture. Wrote [How Markdown Took Over the World](../resources/how-markdown-took-over-the-world.md). 
+
+## Quotes
+
+> I'm a technologist, writer, and entrepreneur working to make the internet more ethical, inclusive, and fun. [...] I help defend digital rights on the board of the [Electronic Frontier Foundation](../organizations/eff.md), chair the board of the Lower Eastside Girls Club, and occasionally try to earn the New York Times' description of me as a "Prince scholar."
+>
+> From [2]
 
 ## References
 
@@ -46,6 +52,10 @@ tags:
 ## People
 
 -
+
+## Organizations
+
+- [Electronic Frontier Foundation](../organizations/eff.md) - board member
 
 ## Notes
 
