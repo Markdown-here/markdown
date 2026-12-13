@@ -40,6 +40,7 @@ tags:
 ## Products
 
 - [Pandoc](../tools/pandoc.md) - App
+- [Pandoc for People](https://pandoc.org/app/) - Web-based drag n' drop converter
 - [CommonMark Spec](../resources/commonmark-spec.md) - Resource
 - [cmark](../tools/cmark.md) - Technology
 - [Djot](https://djot.net/) - created a light markup syntax
