@@ -32,6 +32,7 @@ To add one, save it in its section's folder as `<slug>.svg`, `<slug>.png`, or `<
 | apostrophe |  |
 | atom |  |
 | autype | <https://autype.com/apple-touch-icon.png> |
+| bbedit |  |
 | bear | <https://bear.app/images/website-icons/apple-touch-icon.png> |
 | binderus | <https://www.binderus.com/apple-touch-icon.png> |
 | bokuchi | <https://bokuchi.com/favicon.svg> |
