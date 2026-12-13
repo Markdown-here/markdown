@@ -2972,8 +2972,12 @@
     ],
     "slug": "david-greenspan",
     "url": "https://github.com/dgreensp",
-    "image": "https://avatars.githubusercontent.com/u/155814?v=4",
+    "image": "/media/people/david-greenspan.jpg",
+    "linkedin_id": "david-greenspan-b7b2b21b2",
     "github_id": "dgreensp",
+    "city": "Santa Cruz",
+    "province": "California",
+    "country": "USA",
     "state": "active",
     "source": "Bob",
     "added": "2026-12-13",
@@ -6625,7 +6629,7 @@
     "state": "active",
     "source": "Bob",
     "added": "2026-12-13",
-    "updated": "",
+    "updated": "2026-12-13",
     "organizations": [
       "commonmark",
       "github"
@@ -9435,13 +9439,15 @@
       "commonmark"
     ],
     "people": [
-      "john-macfarlane"
+      "john-macfarlane",
+      "david-greenspan",
+      "vicent-marti"
     ],
     "integrations": [],
     "state": "active",
     "source": "tools/cl-cmark",
     "added": "2026-11-29",
-    "updated": "",
+    "updated": "2026-12-13",
     "tags": [
       "tool",
       "library",

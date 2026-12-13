@@ -9,12 +9,14 @@ organizations:
   - commonmark
 people:
   - john-macfarlane
+  - david-greenspan
+  - vicent-marti
 integrations:
   - 
 state: active
 source: tools/cl-cmark
 added: 2026-11-29
-updated:
+updated: 2026-12-13
 tags:
   - tool
   - library
@@ -30,7 +32,9 @@ The CommonMark reference implementation: a C library and command-line program th
 
 ## Quotes
 
+> John MacFarlane wrote the original library and program. The block parsing algorithm was worked out together with David Greenspan. Vicent Marti optimized the C implementation for performance, increasing its speed tenfold. Kārlis Gaņģis helped work out a better parsing algorithm for links and emphasis, eliminating several worst-case performance issues. Nick Wellnhofer contributed many improvements, including most of the C library's API and its test harness.
 >
+> From [1]
 
 ## References
 
@@ -39,6 +43,10 @@ The CommonMark reference implementation: a C library and command-line program th
 ## People
 
 - [John MacFarlane](../people/john-macfarlane.md) - creator
+- [David Greenspan](../people/david-greenspan.md) - block parsing algorithm
+- [Vicent Martí](../people/vicent-marti.md) - performance
+- Kārlis Gaņģis - link and emphasis parsing
+- Nick Wellnhofer - C library API and test harness
 
 ## Organizations
 
