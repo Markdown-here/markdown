@@ -203,6 +203,7 @@ To add one, save it in its section's folder as `<slug>.svg`, `<slug>.png`, or `<
 | apple | <https://github.com/apple.png> (Apple's GitHub organization) |
 | arkhost |  |
 | badkom |  |
+| bare-bones-software |  |
 | bearcove | |
 | bright-light |  |
 | charm | |
