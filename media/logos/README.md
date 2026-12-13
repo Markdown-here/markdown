@@ -227,6 +227,7 @@ To add one, save it in its section's folder as `<slug>.svg`, `<slug>.png`, or `<
 | kde |  |
 | ma-kom-agentur |  |
 | mango-app-studio |  |
+| meta-platforms |  |
 | metaclassy |  |
 | microsoft | <https://github.com/microsoft.png> (Microsoft's GitHub organization) |
 | mobiway-technology |  |
