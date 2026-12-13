@@ -29,6 +29,7 @@ To add one, save it in its section's folder as `<slug>.svg`, `<slug>.png`, or `<
 | binderus | <https://www.binderus.com/apple-touch-icon.png> |
 | bokuchi | <https://bokuchi.com/favicon.svg> |
 | caliu | <https://caliuapp.com/apple-icon.png?apple-icon.557b9dd5.png> |
+| caret |  |
 | cirrus | <https://trycirrus.app/apple-icon.png?apple-icon.0pxfvy52dme03.png> |
 | clearly | <https://clearly.md/apple-touch-icon.png> |
 | cogito | <https://cogito.md/apple-icon-light.png> |
