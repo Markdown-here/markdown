@@ -50,7 +50,7 @@ He helped work out a better parsing algorithm for links and emphasis in [cmark](
 
 ## People
 
-- [John MacFarlane](john-macfarlane.md), [David Greenspan](david-greenspan.md), [Vicent Martí](vicent-marti.md) - cmark authors
+- [John MacFarlane](john-macfarlane.md), [David Greenspan](david-greenspan.md), [Vicent Martí](vicent-marti.md), [Nick Wellnhofer](nick-wellnhofer.md) - cmark authors
 
 ## Notes
 
