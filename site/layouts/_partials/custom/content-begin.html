@@ -91,7 +91,7 @@
     {{- end -}}
   {{- end -}}
   {{- with .Params.appstore_rating }}{{ $rows = $rows | append (printf `<dt>App Store rating</dt><dd>%.1f out of 5</dd>` (float .)) }}{{ end -}}
-  {{- with .Params.playstore_rating }}{{ $rows = $rows | append (printf `<dt>Play Store</dt><dd>%v*</dd>` .) }}{{ end -}}
+  {{- with .Params.playstore_rating }}{{ $rows = $rows | append (printf `<dd class="mdh-fact-line">Play Store: %v*</dd>` .) }}{{ end -}}
 
   {{- /* The cached logo (media/logos/<kind>/<slug>.*), shown at the top right
        beside the links. A person's photo (image) takes its place, in the same spot. */ -}}

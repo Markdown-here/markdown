@@ -60,6 +60,7 @@
 }
 .content .mdh-facts dt { font-weight: 600; margin: 0; }
 .content .mdh-facts dd { margin: 0; padding: 0; }
+.content .mdh-facts .mdh-fact-line { grid-column: 1 / -1; }
 
 /* Room above every page title */
 .content h1 { margin-top: 1.5rem; }
