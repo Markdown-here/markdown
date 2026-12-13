@@ -6,7 +6,7 @@ aliases:
   - 
 slug: john-macfarlane
 url: https://johnmacfarlane.net/
-image: https://johnmacfarlane.net/images/MacFarlanePicasso.png
+image: /media/people/john-macfarlane.jpg
 state: active
 featured: yes
 featured_order: 3
