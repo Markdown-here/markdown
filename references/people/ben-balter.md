@@ -13,7 +13,7 @@ linkedin_id: benbalter
 github_id: benbalter
 state: active
 featured: yes
-tagline: Product manager at Cloudflare, ex-GitHub
+tagline: ex-GitHub
 source: "c:\notes"
 added: 2026-11-22
 updated: 2026-12-11

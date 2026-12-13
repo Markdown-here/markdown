@@ -13,7 +13,7 @@ province: Ontario
 country: Canada
 state: active
 featured: yes
-tagline: Creator of NoteApps.ca
+tagline: NoteApps.ca
 source: personal use
 added: 2026-11-29
 updated: 2026-12-08

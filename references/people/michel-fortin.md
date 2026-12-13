@@ -10,7 +10,7 @@ image: /media/people/michel-fortin.jpg
 github_id: michelf
 state: active
 featured: yes
-tagline: Author of PHP Markdown
+tagline: PHP Markdown
 source: resources/daring-fireball-markdown
 added: 2026-11-29
 updated: 2026-12-06
