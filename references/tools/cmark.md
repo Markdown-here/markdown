@@ -11,6 +11,7 @@ people:
   - john-macfarlane
   - david-greenspan
   - vicent-marti
+  - karlis-gangis
 integrations:
   - 
 state: active
@@ -45,7 +46,7 @@ The CommonMark reference implementation: a C library and command-line program th
 - [John MacFarlane](../people/john-macfarlane.md) - creator
 - [David Greenspan](../people/david-greenspan.md) - block parsing algorithm
 - [Vicent Martí](../people/vicent-marti.md) - performance
-- Kārlis Gaņģis - link and emphasis parsing
+- [Kārlis Gaņģis](../people/karlis-gangis.md) - link and emphasis parsing
 - Nick Wellnhofer - C library API and test harness
 
 ## Organizations

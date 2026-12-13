@@ -4173,6 +4173,31 @@
   },
   {
     "type": "Person",
+    "first_name": "Kārlis",
+    "last_name": "Gaņģis",
+    "aliases": [
+      "knagis"
+    ],
+    "slug": "karlis-gangis",
+    "url": "https://github.com/knagis",
+    "image": "/media/people/karlis-gangis.jpg",
+    "linkedin_id": "karlisgangis",
+    "github_id": "knagis",
+    "city": "Rīga",
+    "country": "Latvia",
+    "state": "active",
+    "source": "Bob",
+    "added": "2026-12-13",
+    "updated": "",
+    "organizations": [],
+    "tags": [],
+    "featured": false,
+    "id": "people/karlis-gangis",
+    "title": "Kārlis Gaņģis",
+    "path": "references/people/karlis-gangis.md"
+  },
+  {
+    "type": "Person",
     "first_name": "Kat",
     "last_name": "Bram",
     "aliases": [],
@@ -9441,7 +9466,8 @@
     "people": [
       "john-macfarlane",
       "david-greenspan",
-      "vicent-marti"
+      "vicent-marti",
+      "karlis-gangis"
     ],
     "integrations": [],
     "state": "active",
