@@ -71,8 +71,17 @@
 
 /* Images in lessons: slides use full-slide pictures, too big for a page */
 .content img { max-width: min(100%, 32rem); max-height: 24rem; height: auto; }
-/* Wide diagrams, like the history subway map, use the full column */
-.content img[src$="markdown-subway.svg"] { max-width: 100%; max-height: none; }
+/* Expandable diagrams: ![alt](x.svg "expand"). Full column width, with a
+   full-screen button in the top right corner */
+.content .mdh-expand { position: relative; display: block; }
+.content .mdh-expand img { max-width: 100%; max-height: none; width: 100%; }
+.mdh-expand-btn { position: absolute; top: 0.6rem; right: 0.6rem; width: 2.4rem; height: 2.4rem; display: flex; align-items: center; justify-content: center; border: 1px solid #30363d; border-radius: 0.5rem; background: rgba(13, 17, 23, 0.85); color: #00ed64; cursor: pointer; }
+.mdh-expand-btn:hover { background: #161b22; }
+.mdh-expand-btn svg { width: 1.4rem; height: 1.4rem; fill: currentColor; }
+.mdh-expand:fullscreen { display: flex; align-items: center; justify-content: center; background: #0d1117; }
+.mdh-expand:fullscreen img { width: 100%; height: 100%; object-fit: contain; }
+.mdh-expand:-webkit-full-screen { display: flex; align-items: center; justify-content: center; background: #0d1117; }
+.mdh-expand:-webkit-full-screen img { width: 100%; height: 100%; object-fit: contain; }
 
 /* Markdown headings inside code examples: the default grey is too faint */
 .chroma .gh, .chroma .gu { font-weight: 600; }

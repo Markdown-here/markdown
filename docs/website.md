@@ -85,6 +85,10 @@ Change the deck, as you would for the slides (see [Extending Markdown 101](../co
 
 Edit the file and push. Page titles come from the first `# heading`. For references, run `python scripts/build_references.py` as usual (see [Adding an entry](../references/README.md#adding-an-entry)). A new entry gets its own page, like `/tools/pandoc/`, and shows up in the list, its tag pages, and search once its state is `active`, `watch`, or `stale`.
 
+### Make a diagram expandable
+
+Give the image the title `expand`, like `![Subway map](../media/markdown-subway.svg "expand")`. The site shows it at full column width with a full-screen button in its top right corner.
+
 ### Put a page in a set place, or give it another title
 
 Under `pages` in `hugo.yaml`, keyed by the file's repo path:

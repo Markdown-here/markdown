@@ -7,9 +7,7 @@ width: full
 
 > **Work in progress.**
 
-![Subway map of Markdown's history: the original Perl script in 2004, the implementations that branched from it, and the CommonMark line from 2014](../media/markdown-subway.svg)
-
-[Open the map full size](../media/markdown-subway.svg)
+![Subway map of Markdown's history: the original Perl script in 2004, the implementations that branched from it, and the CommonMark line from 2014](../media/markdown-subway.svg "expand")
 
 ## CommonMark history
 
