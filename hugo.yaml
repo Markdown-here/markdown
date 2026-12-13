@@ -42,6 +42,7 @@ module:
     - { source: course, target: assets/src/course }
     - { source: references, target: assets/src/references }
     - { source: microsoft-atlassian, target: assets/src/microsoft-atlassian }
+    - { source: history, target: assets/src/history }
     - { source: media, target: static/media, files: ["*.svg", "*.png", "*.jpg", "logos/*/*.svg", "logos/*/*.png", "logos/*/*.jpg", "people/*.jpg"] }
 
 menu:
@@ -94,6 +95,8 @@ params:
     - { from: references/people/, to: people/ }
     - { from: references/organizations/, to: organizations/ }
     - { from: microsoft-atlassian/markdown-support.md, to: resources/what-works-where.md }
+    # Work in progress: not in the menu yet
+    - { from: history/markdown-history.md, to: wip/README.md }
 
   # Reference entries in these states aren't published
   hideStates: [draft, broken, retired]

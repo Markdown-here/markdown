@@ -71,6 +71,8 @@
 
 /* Images in lessons: slides use full-slide pictures, too big for a page */
 .content img { max-width: min(100%, 32rem); max-height: 24rem; height: auto; }
+/* Wide diagrams, like the history subway map, use the full column */
+.content img[src$="markdown-subway.svg"] { max-width: 100%; max-height: none; }
 
 /* Markdown headings inside code examples: the default grey is too faint */
 .chroma .gh, .chroma .gu { font-weight: 600; }

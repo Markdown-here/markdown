@@ -38,6 +38,7 @@ Every reference is its own Markdown file with YAML frontmatter. Its `slug` is th
 | [references/](../references/) | One file per reference entry, plus the generated lists |
 | [templates/](../templates/) | Entry templates, based on [HAL_md](https://github.com/thephm/hal_md) |
 | [microsoft-atlassian/](../microsoft-atlassian/) | Markdown in a Microsoft 365, GitHub, and Confluence workplace. The core course stays tool-neutral |
+| [history/](../history/) | Markdown history and implementations. Work in progress, published at `/wip/` but not in the menu |
 | [design/](../design/) | The Marp theme for slides and handouts |
 | [media/](../media/) | Source images and diagrams |
 | [scripts/](../scripts/) | Build scripts for the reference lists, decks, diagrams, and website checks |

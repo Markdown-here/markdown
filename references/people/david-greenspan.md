@@ -11,7 +11,7 @@ github_id: dgreensp
 state: active
 source: Bob
 added: 2026-12-13
-updated:
+updated: 2026-12-13
 organizations:
   - commonmark
 tags:
@@ -22,7 +22,7 @@ tags:
 
 ## Bio
 
-Software developer who launched [Etherpad](https://etherpad.org/), the real-time collaborative editor, with Aaron Iba and J.D. Zamfirescu in November 2008. Etherpad ran on the AppJet platform. [1] He then teamed up with Geoff Schmidt and others on Skybreak, which became the JavaScript framework [Meteor](https://github.com/meteor/meteor). [2] He represented Meteor in the group that started [CommonMark](../organizations/commonmark.md) in 2014. [3]
+Software developer who launched [Etherpad](https://etherpad.org/), the real-time collaborative editor, with Aaron Iba and J.D. Zamfirescu in November 2008. Etherpad ran on the AppJet platform. [1] He then teamed up with Geoff Schmidt and others on Skybreak, which became the JavaScript framework [Meteor](https://github.com/meteor/meteor). [2] He proposed that Stack Exchange, GitHub, Meteor, Reddit and other busy sites write a Markdown spec together, and represented Meteor in the group that started [CommonMark](../organizations/commonmark.md) in 2014. [3] [5]
 
 ## References
 
@@ -30,6 +30,7 @@ Software developer who launched [Etherpad](https://etherpad.org/), the real-time
 2. [10 Years of Meteor](https://meteor10.sachagreif.com/) - Article, by Sacha Greif
 3. <https://commonmark.org/>
 4. <https://github.com/dgreensp>
+5. [Standard Flavored Markdown](https://blog.codinghorror.com/standard-flavored-markdown/) - Post, by Jeff Atwood, Coding Horror, 2014-09-03
 
 ## Products
 
