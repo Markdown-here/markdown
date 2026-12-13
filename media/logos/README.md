@@ -226,6 +226,7 @@ To add one, save it in its section's folder as `<slug>.svg`, `<slug>.png`, or `<
 | its-foss | <https://github.com/itsfoss.png> |
 | kde |  |
 | ma-kom-agentur |  |
+| mazze-studios |  |
 | mango-app-studio |  |
 | meta-platforms |  |
 | metaclassy |  |
