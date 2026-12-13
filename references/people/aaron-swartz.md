@@ -8,6 +8,8 @@ slug: aaron-swartz
 url: https://en.wikipedia.org/wiki/Aaron_Swartz
 image: https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Aaron_Swartz_in_2011.jpg/500px-Aaron_Swartz_in_2011.jpg
 state: active
+featured: yes
+tagline: Co-designer of Markdown
 source: personal use
 added: 2026-11-22
 updated: 2026-12-13
