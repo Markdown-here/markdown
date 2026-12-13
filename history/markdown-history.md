@@ -3,9 +3,9 @@ type: Reference
 width: full
 ---
 
-# Markdown history and implementations (work in progress)
+# Markdown history
 
-> **Work in progress.** The facts below have sources. Gaps are marked "not checked yet" rather than guessed.
+> **Work in progress.**
 
 ![Subway map of Markdown's history: the original Perl script in 2004, the implementations that branched from it, and the CommonMark line from 2014](../media/markdown-subway.svg)
 
