@@ -51,5 +51,5 @@
 {{- if and $u.IsAbs (eq (string .PlainText) .Destination) -}}
   {{- $text = htmlEscape (partial "short-url.html" .Destination) -}}
 {{- end -}}
-<a href="{{ $dest | safeURL }}"{{ with .Title }} title="{{ . }}"{{ end }}{{ if $isExternal }} target="_blank" rel="noopener"{{ end }}>{{ if $u.IsAbs }}{{ partial "social-icon.html" .Destination }}{{ end }}{{ $text }}</a>
+<a href="{{ $dest | safeURL }}"{{ with .Title }} title="{{ . }}"{{ end }}{{ if $isExternal }} target="_blank" rel="noopener"{{ end }}>{{ $text }}</a>
 {{- /* no trailing newline */ -}}
