@@ -5986,12 +5986,12 @@
     "province": "Ontario",
     "country": "Canada",
     "state": "active",
+    "featured": true,
     "source": "personal use",
     "added": "2026-11-29",
     "updated": "2026-12-08",
     "organizations": [],
     "tags": [],
-    "featured": false,
     "id": "people/stone",
     "title": "Stone",
     "path": "references/people/stone.md"

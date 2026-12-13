@@ -12,6 +12,7 @@ city: Toronto area
 province: Ontario
 country: Canada
 state: active
+featured: yes
 source: personal use
 added: 2026-11-29
 updated: 2026-12-08
