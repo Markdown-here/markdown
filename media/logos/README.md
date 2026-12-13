@@ -21,6 +21,7 @@ To add one, save it in its section's folder as `<slug>.svg`, `<slug>.png`, or `<
 |---|---|
 | abyss | <https://abyss.md/apple-touch-icon.png> |
 | affine |  |
+| amplenote |  |
 | annexedit | <https://annexedit.com/assets/images/products/annexedit-appicon-basic.png?v=1792064512> |
 | anql |  |
 | anyslate | <https://AnySlate.io/apple-touch-icon.png> |
