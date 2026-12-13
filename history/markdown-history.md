@@ -19,23 +19,23 @@ width: full
 
 ### 2004 to 2013: everyone writes their own
 
-The syntax page didn't settle every case, so people who wrote new parsers checked what Markdown.pl did. Markdown.pl had bugs, and the parsers drifted apart. A document could render one way on GitHub and another way in [Pandoc](../references/tools/pandoc.md), and nobody would notice, because nothing in Markdown is a syntax error. [2]
+The syntax page didn't settle every case, so people who wrote new parsers checked what Markdown.pl did. Markdown.pl had bugs, and the parsers drifted apart. A document could render one way on [GitHub](../references/organizations/github.md) and another way in [Pandoc](../references/tools/pandoc.md), and nobody would notice, because nothing in Markdown is a syntax error. [2]
 
 - [Michel Fortin](../references/people/michel-fortin.md) ported Markdown.pl to PHP as [PHP Markdown](../references/tools/php-markdown.md) in 2004, and added PHP Markdown Extra. [3]
 - [Fletcher Penney](../references/people/fletcher-penney.md) started [MultiMarkdown](../references/tools/multimarkdown.md) in 2005 as a change to Markdown.pl. [4]
-- [John MacFarlane](../references/people/john-macfarlane.md) released Pandoc 0.1 in August 2006. [5]
+- [John MacFarlane](../references/people/john-macfarlane.md) released [Pandoc](../references/tools/pandoc.md) 0.1 in August 2006. [5]
 - [Vicent Martí](../references/people/vicent-marti.md) built Sundown at [GitHub](../references/organizations/github.md) from Natacha Porté's Upskirt parser, and wrapped it for Ruby as [Redcarpet](../references/tools/redcarpet.md) 2.0 in 2011. [6] [7]
-- Reddit forked Sundown as Snudown. Vicent Martí wrote its first version, and [Neil Williams](../references/people/neil-williams.md) maintained it. [8]
+- Reddit forked Sundown as Snudown. [Vicent Martí](../references/people/vicent-marti.md) wrote its first version, and [Neil Williams](../references/people/neil-williams.md) maintained it. [8]
 
 By 2014 there were dozens of implementations, and no test suite to judge them by. [Babelmark](../references/tools/babelmark.md) compares their output side by side. [2]
 
 ### 2014: Standard Markdown becomes CommonMark
 
-[David Greenspan](../references/people/david-greenspan.md) of Meteor proposed that Stack Exchange, GitHub, Meteor, Reddit and other busy sites write a Markdown spec together. [9] On 3 September 2014, Jeff Atwood announced the result, a spec and test suite called Standard Markdown, mostly written by John MacFarlane. [9]
+[David Greenspan](../references/people/david-greenspan.md) of Meteor proposed that Stack Exchange, [GitHub](../references/organizations/github.md), Meteor, Reddit and other busy sites write a Markdown spec together. [9] On 3 September 2014, Jeff Atwood announced the result, a spec and test suite called Standard Markdown, mostly written by [John MacFarlane](../references/people/john-macfarlane.md). [9]
 
-Gruber objected to the name. On 4 September it became Common Markdown, and soon after that **CommonMark**, with no form of "Markdown" in the name. [10]
+[Gruber](../references/people/john-gruber.md) objected to the name. On 4 September it became Common Markdown, and soon after that **[CommonMark](../references/organizations/commonmark.md)**, with no form of "Markdown" in the name. [10]
 
-The 2014 group: John MacFarlane (Pandoc), David Greenspan (Meteor), Vicent Martí (GitHub), Neil Williams (Reddit), [Benjamin Dumke-von der Ehe](../references/people/benjamin-dumke-von-der-ehe.md) (Stack Overflow / Stack Exchange) and Jeff Atwood (Discourse). [2]
+The 2014 group: [John MacFarlane](../references/people/john-macfarlane.md) ([Pandoc](../references/tools/pandoc.md)), [David Greenspan](../references/people/david-greenspan.md) (Meteor), [Vicent Martí](../references/people/vicent-marti.md) ([GitHub](../references/organizations/github.md)), [Neil Williams](../references/people/neil-williams.md) (Reddit), [Benjamin Dumke-von der Ehe](../references/people/benjamin-dumke-von-der-ehe.md) (Stack Overflow / Stack Exchange) and Jeff Atwood (Discourse). [2]
 
 ### The spec and its reference code
 
@@ -44,12 +44,12 @@ The 2014 group: John MacFarlane (Pandoc), David Greenspan (Meteor), Vicent Mart�
 
 ### Adoption
 
-- In March 2017 GitHub published a formal spec for [GitHub Flavored Markdown](../references/resources/gfm-spec.md): CommonMark plus GitHub's extensions, with a C implementation based on cmark. Vicent Martí wrote the announcement. [13]
-- commonmark.org lists Discourse, GitHub, GitLab, Reddit, Qt, Stack Overflow / Stack Exchange and Swift as adopters. [2]
+- In March 2017 [GitHub](../references/organizations/github.md) published a formal spec for [GitHub Flavored Markdown](../references/resources/gfm-spec.md): [CommonMark](../references/organizations/commonmark.md) plus [GitHub](../references/organizations/github.md)'s extensions, with a C implementation based on [cmark](../references/tools/cmark.md). [Vicent Martí](../references/people/vicent-marti.md) wrote the announcement. [13]
+- commonmark.org lists Discourse, [GitHub](../references/organizations/github.md), [GitLab](../references/organizations/gitlab.md), Reddit, Qt, Stack Overflow / Stack Exchange and Swift as adopters. [2]
 
 ### Today
 
-CommonMark's group is now John MacFarlane, [Martin Woodward](../references/people/martin-woodward.md) and Jeff Atwood. [2]
+[CommonMark](../references/organizations/commonmark.md)'s group is now [John MacFarlane](../references/people/john-macfarlane.md), [Martin Woodward](../references/people/martin-woodward.md) and Jeff Atwood. [2]
 
 ## Markdown implementations
 
@@ -59,13 +59,13 @@ Not all of these follow CommonMark. Each one supports its own dialect.
 |---|---|---|---|---|---|---|
 | Markdown.pl | [John Gruber](../references/people/john-gruber.md) | Perl | March 2004 [1] | Original Markdown | None | Last updated December 2004 [2] |
 | [PHP Markdown](../references/tools/php-markdown.md) | [Michel Fortin](../references/people/michel-fortin.md) | PHP | 2004 [3] | Markdown, Markdown Extra | Tables, footnotes, special attributes | Version 2.0.0, September 2022 [14] |
-| [MultiMarkdown](../references/tools/multimarkdown.md) | [Fletcher Penney](../references/people/fletcher-penney.md) | Perl, then C from version 3 | 2005 [4] | MultiMarkdown | Tables, footnotes, citations, metadata | Version 6 updated in 2025, version 7 in progress [4] |
-| [Pandoc](../references/tools/pandoc.md) | [John MacFarlane](../references/people/john-macfarlane.md) | Haskell | August 2006 [5] | Pandoc Markdown, CommonMark, GFM and more | Converts to and from dozens of formats | Version 3.14, November 2026 [5] |
+| [MultiMarkdown](../references/tools/multimarkdown.md) | [Fletcher Penney](../references/people/fletcher-penney.md) | Perl, then C from version 3 | 2005 [4] | [MultiMarkdown](../references/tools/multimarkdown.md) | Tables, footnotes, citations, metadata | Version 6 updated in 2025, version 7 in progress [4] |
+| [Pandoc](../references/tools/pandoc.md) | [John MacFarlane](../references/people/john-macfarlane.md) | Haskell | August 2006 [5] | [Pandoc](../references/tools/pandoc.md) Markdown, [CommonMark](../references/organizations/commonmark.md), GFM and more | Converts to and from dozens of formats | Version 3.14, November 2026 [5] |
 | Sundown | [Vicent Martí](../references/people/vicent-marti.md), from Natacha Porté's Upskirt | C | 2011 (not checked yet) | Markdown with extensions | Fenced code, tables, autolinks, strikethrough | Last commit November 2012 [6] |
 | [Redcarpet](../references/tools/redcarpet.md) | [Vicent Martí](../references/people/vicent-marti.md); maintained by Robin Dupret and Matt Rogers | Ruby over C | Gem 1.0, March 2011; 2.0 on Sundown, December 2011 [15] | Markdown with extensions | Sundown's extensions | Version 3.6.1, February 2025 [15] |
 | Snudown | Reddit; first version by [Vicent Martí](../references/people/vicent-marti.md), maintained by [Neil Williams](../references/people/neil-williams.md) | C, for Python | Not checked yet | Reddit's Markdown | Subreddit and user links | Last commit May 2025 [8] |
-| [cmark](../references/tools/cmark.md) | [John MacFarlane](../references/people/john-macfarlane.md), [CommonMark](../references/organizations/commonmark.md) | C | Not checked yet | CommonMark | None | Version 0.31.2 [16] |
-| commonmark.js | [CommonMark](../references/organizations/commonmark.md) | JavaScript | November 2014 [11] | CommonMark | None | Version 0.31.2 [11] |
+| [cmark](../references/tools/cmark.md) | [John MacFarlane](../references/people/john-macfarlane.md), [CommonMark](../references/organizations/commonmark.md) | C | Not checked yet | [CommonMark](../references/organizations/commonmark.md) | None | Version 0.31.2 [16] |
+| commonmark.js | [CommonMark](../references/organizations/commonmark.md) | JavaScript | November 2014 [11] | [CommonMark](../references/organizations/commonmark.md) | None | Version 0.31.2 [11] |
 
 ## References
 
