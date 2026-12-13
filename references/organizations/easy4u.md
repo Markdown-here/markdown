@@ -10,7 +10,7 @@ source: https://www.noteapps.ca/
 added: 2026-11-29
 updated:
 people:
-  - 
+  - eric-lu
 tags:
   - 
 ---
@@ -31,7 +31,7 @@ Company that publishes [Writer Plus](../tools/writer-plus.md) on Google Play as 
 
 ## People
 
--
+- [Eric Lu](../people/eric-lu.md) - developer
 
 ## Notes
 

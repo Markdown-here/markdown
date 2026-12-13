@@ -10,7 +10,7 @@ playstore_rating: 4
 organizations:
   - easy4u
 people:
-  - 
+  - eric-lu
 integrations:
   - 
 state: active
@@ -37,6 +37,10 @@ Android writing app for quick ideas, saved as plain-text files, with Markdown, f
 
 1. <https://play.google.com/store/apps/details?id=co.easy4u.writer>
 2. [Writer Plus review on NoteApps.ca](https://www.noteapps.ca/writerplus/)
+
+## People
+
+- [Eric Lu](../people/eric-lu.md) - developer
 
 ## Organizations
 
