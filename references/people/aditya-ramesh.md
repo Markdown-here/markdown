@@ -20,7 +20,7 @@ country: United States
 state: active
 source: tools/flutter-markdown-editor
 added: 2026-12-08
-updated:
+updated: 2026-12-13
 organizations:
   - 
 tags:
@@ -31,7 +31,7 @@ tags:
 
 ## Bio
 
-Software engineer who builds apps with Flutter, including [Flutter Markdown Editor](../tools/flutter-markdown-editor.md), an open-source Markdown editor for Android, Linux, Windows, and the web. He has a Master of Science in Computer Science from Purdue University. [1] [2] [3]
+Software engineer who builds apps with Flutter, including [Flutter Markdown Editor](../tools/flutter-markdown-editor.md). He has a Master of Science in Computer Science from Purdue University. [1] [2] [3]
 
 ## Quotes
 
