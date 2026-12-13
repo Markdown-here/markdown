@@ -35,7 +35,14 @@ By 2014 there were dozens of implementations, and no test suite to judge them by
 
 [Gruber](../references/people/john-gruber.md) objected to the name. On 4 September it became Common Markdown, and soon after that **[CommonMark](../references/organizations/commonmark.md)**, with no form of "Markdown" in the name. [10]
 
-The 2014 group: [John MacFarlane](../references/people/john-macfarlane.md) ([Pandoc](../references/tools/pandoc.md)), [David Greenspan](../references/people/david-greenspan.md) (Meteor), [Vicent Martí](../references/people/vicent-marti.md) ([GitHub](../references/organizations/github.md)), [Neil Williams](../references/people/neil-williams.md) (Reddit), [Benjamin Dumke-von der Ehe](../references/people/benjamin-dumke-von-der-ehe.md) (Stack Overflow / Stack Exchange) and Jeff Atwood (Discourse). [2]
+The 2014 group came from companies running Markdown at large scale and from people who had written parsers: [2]
+
+- [John MacFarlane](../references/people/john-macfarlane.md), from [Pandoc](../references/tools/pandoc.md)
+- [David Greenspan](../references/people/david-greenspan.md), from Meteor
+- [Vicent Martí](../references/people/vicent-marti.md), from [GitHub](../references/organizations/github.md)
+- [Neil Williams](../references/people/neil-williams.md), from Reddit
+- [Benjamin Dumke-von der Ehe](../references/people/benjamin-dumke-von-der-ehe.md), from Stack Overflow and Stack Exchange
+- Jeff Atwood, from Discourse
 
 ### The spec and its reference code
 
@@ -61,7 +68,7 @@ Not all of these follow CommonMark. Each one supports its own dialect.
 | [PHP Markdown](../references/tools/php-markdown.md) | [Michel Fortin](../references/people/michel-fortin.md) | PHP | 2004 [3] | Markdown, Markdown Extra | Tables, footnotes, special attributes | Version 2.0.0, September 2022 [14] |
 | [MultiMarkdown](../references/tools/multimarkdown.md) | [Fletcher Penney](../references/people/fletcher-penney.md) | Perl, then C from version 3 | 2005 [4] | [MultiMarkdown](../references/tools/multimarkdown.md) | Tables, footnotes, citations, metadata | Version 6 updated in 2025, version 7 in progress [4] |
 | [Pandoc](../references/tools/pandoc.md) | [John MacFarlane](../references/people/john-macfarlane.md) | Haskell | August 2006 [5] | [Pandoc](../references/tools/pandoc.md) Markdown, [CommonMark](../references/organizations/commonmark.md), GFM and more | Converts to and from dozens of formats | Version 3.14, November 2026 [5] |
-| Sundown | [Vicent Martí](../references/people/vicent-marti.md), from Natacha Porté's Upskirt | C | 2011 (not checked yet) | Markdown with extensions | Fenced code, tables, autolinks, strikethrough | Last commit November 2012 [6] |
+| Sundown | [Vicent Martí](../references/people/vicent-marti.md), from Natacha Porté's Upskirt | C | 2011, not checked yet | Markdown with extensions | Fenced code, tables, autolinks, strikethrough | Last commit November 2012 [6] |
 | [Redcarpet](../references/tools/redcarpet.md) | [Vicent Martí](../references/people/vicent-marti.md); maintained by Robin Dupret and Matt Rogers | Ruby over C | Gem 1.0, March 2011; 2.0 on Sundown, December 2011 [15] | Markdown with extensions | Sundown's extensions | Version 3.6.1, February 2025 [15] |
 | Snudown | Reddit; first version by [Vicent Martí](../references/people/vicent-marti.md), maintained by [Neil Williams](../references/people/neil-williams.md) | C, for Python | Not checked yet | Reddit's Markdown | Subreddit and user links | Last commit May 2025 [8] |
 | [cmark](../references/tools/cmark.md) | [John MacFarlane](../references/people/john-macfarlane.md), [CommonMark](../references/organizations/commonmark.md) | C | Not checked yet | [CommonMark](../references/organizations/commonmark.md) | None | Version 0.31.2 [16] |

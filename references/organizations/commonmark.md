@@ -27,7 +27,14 @@ tags:
 
 Community effort that produced a standard, unambiguous [Markdown spec](../resources/commonmark-spec.md) and reference implementations, such as [cmark](../tools/cmark.md). [1]
 
-It started in 2014, because Markdown implementations had drifted apart in the ten years since Markdown.pl's last update and there was no spec or test suite to settle differences. The 2014 group came from companies running Markdown at large scale and from people who had written parsers: [John MacFarlane](../people/john-macfarlane.md) (Pandoc), [David Greenspan](../people/david-greenspan.md) (Meteor), [Vicent Martí](../people/vicent-marti.md) ([GitHub](github.md)), [Neil Williams](../people/neil-williams.md) (Reddit), [Benjamin Dumke-von der Ehe](../people/benjamin-dumke-von-der-ehe.md) (Stack Overflow / Stack Exchange) and Jeff Atwood (Discourse). [1]
+It started in 2014, because Markdown implementations had drifted apart in the ten years since Markdown.pl's last update and there was no spec or test suite to settle differences. The 2014 group came from companies running Markdown at large scale and from people who had written parsers: [1]
+
+- [John MacFarlane](../people/john-macfarlane.md), from [Pandoc](../tools/pandoc.md)
+- [David Greenspan](../people/david-greenspan.md), from Meteor
+- [Vicent Martí](../people/vicent-marti.md), from [GitHub](github.md)
+- [Neil Williams](../people/neil-williams.md), from Reddit
+- [Benjamin Dumke-von der Ehe](../people/benjamin-dumke-von-der-ehe.md), from Stack Overflow and Stack Exchange
+- Jeff Atwood, from Discourse
 
 Today the group is John MacFarlane, [Martin Woodward](../people/martin-woodward.md) and Jeff Atwood. Sites that have adopted CommonMark include Discourse, [GitHub](github.md), [GitLab](gitlab.md), Reddit, Qt, Stack Overflow / Stack Exchange and Swift. [1]
 
