@@ -8,10 +8,14 @@ slug: anil-dash
 url: https://www.anildash.com/
 image: https://www.anildash.com/images/2025-headshot-square-1600.jpeg
 linkedin_id: anildash
+email: a@anildash.com
+mastodon: https://me.dm/@anildash
+threads: https://www.threads.com/@anildash
+bsky_id: anildash.com
 state: active
 source: tools/gitwriter
 added: 2026-11-29
-updated: 2026-12-06
+updated: 2026-12-13
 organizations:
   - 
 tags:
