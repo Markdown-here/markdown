@@ -11,8 +11,9 @@ github_id: kepano
 x_id: kepano
 state: active
 source: https://stephango.com/
+card: Also known as kepano. CEO of Obsidian and maker of Defuddle. Co-founded Lumi and Inkodye before that.
 added: 2026-11-29
-updated: 2026-12-06
+updated: 2026-12-13
 organizations:
   - 
 tags:
