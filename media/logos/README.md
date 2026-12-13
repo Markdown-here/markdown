@@ -27,6 +27,7 @@ To add one, save it in its section's folder as `<slug>.svg`, `<slug>.png`, or `<
 | anql |  |
 | anyslate | <https://AnySlate.io/apple-touch-icon.png> |
 | anytype |  |
+| apex |  |
 | autype | <https://autype.com/apple-touch-icon.png> |
 | bear | <https://bear.app/images/website-icons/apple-touch-icon.png> |
 | binderus | <https://www.binderus.com/apple-touch-icon.png> |
