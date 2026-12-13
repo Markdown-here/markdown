@@ -114,8 +114,6 @@
 
     {{- /* Order: a weight, or right after a lesson */ -}}
     {{- $weight := $extra.weight | default 0 -}}
-    {{- /* Featured people go first in the left-hand list (weight 0 sorts last) */ -}}
-    {{- if and (hasPrefix $repoPath "references/people/") (in (slice "true" "yes") (printf "%v" $fm.featured)) (not $weight) -}}{{- $weight = 1 -}}{{- end -}}
     {{- with $extra.after -}}
       {{- $key := printf "%s/%s" (path.Dir $target.path) . -}}
       {{- $base := index $lessonWeights $key -}}

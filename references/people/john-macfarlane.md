@@ -9,6 +9,7 @@ url: https://johnmacfarlane.net/
 image: https://johnmacfarlane.net/images/MacFarlanePicasso.png
 state: active
 featured: yes
+tagline: Author of Pandoc, editor of CommonMark
 source: personal use
 added: 2026-11-22
 updated: 2026-12-07

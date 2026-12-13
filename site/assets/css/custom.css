@@ -390,7 +390,7 @@ a[class~="hx:bg-primary-600"]:is(:hover, :focus-visible) { background-color: var
 }
 
 /* Featured people in the right-hand column of the People list (featured-side.html):
-   small cards with a round photo, the name a little larger, and a two-line blurb */
+   small cards with a round photo, the name a little larger, and a short tagline */
 .mdh-side-title { font-weight: 600; margin-bottom: 0.75rem; color: var(--mdh-green); }
 .mdh-side ul { display: flex; flex-direction: column; gap: 0.5rem; }
 .mdh-side a { display: flex; align-items: flex-start; gap: 0.65rem; color: inherit; text-decoration: none; border: 1px solid var(--mdh-line); border-radius: 0.6rem; padding: 0.55rem 0.65rem; transition: border-color 0.15s; }
@@ -399,4 +399,4 @@ a[class~="hx:bg-primary-600"]:is(:hover, :focus-visible) { background-color: var
 .mdh-side-text { display: flex; flex-direction: column; min-width: 0; }
 .mdh-side-name { font-size: 1.05rem; font-weight: 700; line-height: 1.25; }
 .mdh-side a:hover .mdh-side-name { color: var(--mdh-green); }
-.mdh-side-desc { font-size: 0.78rem; line-height: 1.3; color: var(--mdh-muted); display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; margin-top: 0.1rem; }
+.mdh-side-desc { font-size: 0.78rem; line-height: 1.3; color: var(--mdh-muted); margin-top: 0.1rem; }

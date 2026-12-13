@@ -16,12 +16,7 @@
    name in the left-hand list. Hextra builds the sidebar, so this marks its
    links by address. Styles in custom.css (.mdh-featured). */ -}}
 {{- $featured := slice -}}
-{{- $featuredPeople := slice -}}
 {{- range resources.Get "src/references/references.json" | transform.Unmarshal -}}
   {{- if .featured }}{{ $featured = $featured | append (printf `.hextra-sidebar-container a[href$="/%s/"] > span::after` .id) }}{{ end -}}
-  {{- if and .featured (hasPrefix .id "people/") }}{{ $featuredPeople = $featuredPeople | append (dict "id" .id "sort" (lower .title)) }}{{ end -}}
 {{- end -}}
 {{- with $featured }}<style>{{ delimit . ", " | safeCSS }} { content: ""; display: inline-block; width: 0.8em; height: 0.8em; margin-left: 0.35em; vertical-align: -0.05em; background: var(--mdh-green); -webkit-mask: var(--mdh-star) center / contain no-repeat; mask: var(--mdh-star) center / contain no-repeat; }</style>{{ end }}
-{{- /* Featured people come first in the left-hand list (_content.gotmpl gives them
-   a weight). A line under the last of them separates them from everyone else. */ -}}
-{{- with $featuredPeople }}{{ with index (sort . "sort" "desc") 0 }}<style>{{ printf `.hextra-sidebar-container li:has(> div > a[href$="/%s/"]) { border-bottom: 1px solid var(--mdh-line); padding-bottom: 0.5rem; margin-bottom: 0.25rem; }` .id | safeCSS }}</style>{{ end }}{{ end }}

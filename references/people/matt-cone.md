@@ -11,6 +11,7 @@ linkedin_id: matthewcone
 github_id: mattcone
 state: active
 featured: yes
+tagline: Creator of the Markdown Guide
 source: "c:\notes"
 added: 2026-11-22
 updated: 2026-12-06
