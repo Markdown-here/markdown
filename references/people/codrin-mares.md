@@ -11,7 +11,7 @@ linkedin_id: mares-codrin-7bb9321ab
 github_id: codrin-mares
 city: Cluj
 country: Romania
-state: active
+state: retired
 source: personal use
 added: 2026-12-13
 updated: 2026-12-13

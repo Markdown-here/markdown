@@ -52,7 +52,6 @@ People who created, shaped, or teach Markdown. 212 entries. Schema: [README.md](
 | [Christian Tietze](people/christian-tietze.md) | Person | active |  | <https://christiantietze.de/> |
 | [Christian Visintin](people/christian-visintin.md) | Person | active |  | <https://veeso.dev/> |
 | [Christo Todorov](people/christo-todorov.md) | Person | active |  | <https://www.chroxify.com/> |
-| [Codrin Mares](people/codrin-mares.md) | Person | active |  | <https://github.com/codrin-mares> |
 | [Conor White-Sullivan](people/conor-white-sullivan.md) | Person | active |  |  |
 | [Craig Lambie](people/craig-lambie.md) | Person | active |  | <https://craiglambie.com/> |
 | [Daniel Jalkut](people/daniel-jalkut.md) | Person | active |  | <https://bitsplitting.org/> |
