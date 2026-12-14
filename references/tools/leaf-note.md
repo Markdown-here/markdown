@@ -38,7 +38,7 @@ Android Markdown notes and knowledge-base app with end-to-end encryption and syn
 
 ## People
 
-- [Shouheng Wang](../people/shouheng-wang.md) - creator
+- [Yǔ Huán](../people/shouheng-wang.md) - creator
 
 ## Notes
 

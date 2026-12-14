@@ -39,7 +39,7 @@ Open source Markdown notes app for Android with a Material Design interface. Fro
 
 ## People
 
-- [Shouheng Wang](../people/shouheng-wang.md) - creator
+- [Yǔ Huán](../people/shouheng-wang.md) - creator
 
 ## Notes
 

@@ -39,7 +39,7 @@ Markdown parser, editor, and WebView-based viewer for Android apps, with MathJax
 
 ## People
 
-- [Shouheng Wang](../people/shouheng-wang.md) - creator
+- [Yǔ Huán](../people/shouheng-wang.md) - creator
 
 ## Notes
 

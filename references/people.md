@@ -186,7 +186,6 @@ People who created, shaped, or teach Markdown. 221 entries. Schema: [README.md](
 | [Sebastian Schürmanns](people/sebastian-schuermanns.md) | Person | active |  | <https://trendschau.net/> |
 | [Shawn Olson](people/shawn-olson.md) | Person | active |  |  |
 | [Shida Li](people/shida-li.md) | Person | active |  | <https://obsidian.md/about> |
-| [Shouheng Wang](people/shouheng-wang.md) | Person | active |  | <https://ailecode.com/> |
 | [Simon Carstensen](people/simon-carstensen.md) | Person | active |  | <https://simonbc.com/> |
 | [Sindre Sorhus](people/sindre-sorhus.md) | Person | active |  | <https://sindresorhus.com/> |
 | [Slavo Glinsky](people/slavo-glinsky.md) | Person | active |  | <https://www.slavoglinsky.com/> |
@@ -227,6 +226,7 @@ People who created, shaped, or teach Markdown. 221 entries. Schema: [README.md](
 | [Yugene Lee](people/yugene-lee.md) | Person | active |  | <https://yugenelee.com/> |
 | [Yuki Tanaike](people/yuki-tanaike.md) | Person | active |  | <https://tanaike.jp/> |
 | [Yuri Karamian](people/yuri-karamian.md) | Person | active |  | <https://karamian.am/> |
+| [Yǔ Huán](people/shouheng-wang.md) | Person | active |  | <https://ailecode.com/> |
 | [Zachary Schneirov](people/zachary-schneirov.md) | Person | active |  | <https://notational.net/> |
 | [zadam](people/zadam.md) | Person | active |  | <https://github.com/zadam> |
 | [Zef Hemel](people/zef-hemel.md) | Person | active |  | <https://zef.me/> |

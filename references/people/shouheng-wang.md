@@ -1,9 +1,10 @@
 ---
 type: Person
-first_name: Shouheng
-last_name: Wang
+first_name: Yǔ
+last_name: Huán
 aliases:
-  -
+  - Shouheng Wang
+  - wyuhuan
 slug: shouheng-wang
 url: https://ailecode.com/
 image: https://avatars.githubusercontent.com/u/15926470?v=4
@@ -21,7 +22,7 @@ tags:
   -
 ---
 
-# Shouheng Wang
+# Yǔ Huán
 
 ## Bio
 
