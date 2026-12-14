@@ -10,13 +10,15 @@ github_id: werk-42/swift-markdown-engine
 organizations:
   - werk-42
 people:
-  - 
+  - nicolas-von-mallinckrodt
+  - luca-chen
+  - xandaaaa
 integrations:
   - 
 state: active
 source: tools/edgemark
 added: 2026-12-14
-updated: 
+updated: 2026-12-14
 tags:
   - tool
   - library
@@ -42,6 +44,12 @@ Swift package that gives a Mac app a native Markdown editor that styles text as 
 
 1. <https://github.com/werk-42/swift-markdown-engine>
 2. [swift-markdown-engine on Werk 42](https://www.werk-42.eu/projects/swift-markdown-engine/)
+
+## People
+
+- [Nicolas von Mallinckrodt](../people/nicolas-von-mallinckrodt.md) - maker
+- [Luca Chen](../people/luca-chen.md) - maker
+- [Xander](../people/xandaaaa.md) - maker
 
 ## Organizations
 

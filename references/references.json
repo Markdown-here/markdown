@@ -1493,8 +1493,12 @@
     "state": "active",
     "source": "tools/nodes",
     "added": "2026-12-14",
-    "updated": "",
-    "people": [],
+    "updated": "2026-12-14",
+    "people": [
+      "nicolas-von-mallinckrodt",
+      "luca-chen",
+      "xandaaaa"
+    ],
     "tags": [
       "macos"
     ],
@@ -4481,6 +4485,34 @@
   {
     "type": "Person",
     "first_name": "Luca",
+    "last_name": "Chen",
+    "aliases": [
+      "luca-chen198"
+    ],
+    "slug": "luca-chen",
+    "url": "https://github.com/luca-chen198",
+    "image": "https://avatars.githubusercontent.com/u/120277108?v=4",
+    "github_id": "luca-chen198",
+    "linkedin_id": "luca-chen-39b339411",
+    "city": "Munich",
+    "province": "Bavaria",
+    "country": "Germany",
+    "state": "active",
+    "source": "tools/nodes",
+    "added": "2026-12-14",
+    "updated": "",
+    "organizations": [
+      "werk-42"
+    ],
+    "tags": [],
+    "featured": false,
+    "id": "people/luca-chen",
+    "title": "Luca Chen",
+    "path": "references/people/luca-chen.md"
+  },
+  {
+    "type": "Person",
+    "first_name": "Luca",
     "last_name": "Rossi",
     "aliases": [
       "lucaronin"
@@ -5273,6 +5305,35 @@
     "id": "people/nicolas-kick",
     "title": "Nicolas Kick",
     "path": "references/people/nicolas-kick.md"
+  },
+  {
+    "type": "Person",
+    "first_name": "Nicolas",
+    "last_name": "von Mallinckrodt",
+    "aliases": [
+      "Nico",
+      "Nicolas Mallinckrodt",
+      "Nicolas-Py"
+    ],
+    "slug": "nicolas-von-mallinckrodt",
+    "url": "https://nicolas-py.github.io/portfolio-m/",
+    "image": "https://avatars.githubusercontent.com/u/80885367?v=4",
+    "github_id": "Nicolas-Py",
+    "city": "Munich",
+    "province": "Bavaria",
+    "country": "Germany",
+    "state": "active",
+    "source": "tools/nodes",
+    "added": "2026-12-14",
+    "updated": "",
+    "organizations": [
+      "werk-42"
+    ],
+    "tags": [],
+    "featured": false,
+    "id": "people/nicolas-von-mallinckrodt",
+    "title": "Nicolas von Mallinckrodt",
+    "path": "references/people/nicolas-von-mallinckrodt.md"
   },
   {
     "type": "Person",
@@ -6937,6 +6998,32 @@
     "id": "people/william-dyer",
     "title": "William Dyer",
     "path": "references/people/william-dyer.md"
+  },
+  {
+    "type": "Person",
+    "first_name": "Xander",
+    "last_name": "",
+    "aliases": [
+      "xandaaaa"
+    ],
+    "slug": "xandaaaa",
+    "url": "https://github.com/xandaaaa",
+    "image": "https://avatars.githubusercontent.com/u/183604883?v=4",
+    "github_id": "xandaaaa",
+    "city": "Zurich",
+    "country": "Switzerland",
+    "state": "active",
+    "source": "tools/nodes",
+    "added": "2026-12-14",
+    "updated": "",
+    "organizations": [
+      "werk-42"
+    ],
+    "tags": [],
+    "featured": false,
+    "id": "people/xandaaaa",
+    "title": "Xander",
+    "path": "references/people/xandaaaa.md"
   },
   {
     "type": "Person",
@@ -14983,7 +15070,11 @@
     "organizations": [
       "werk-42"
     ],
-    "people": [],
+    "people": [
+      "nicolas-von-mallinckrodt",
+      "luca-chen",
+      "xandaaaa"
+    ],
     "integrations": [
       "swift-markdown-engine"
     ],
@@ -17704,12 +17795,16 @@
     "organizations": [
       "werk-42"
     ],
-    "people": [],
+    "people": [
+      "nicolas-von-mallinckrodt",
+      "luca-chen",
+      "xandaaaa"
+    ],
     "integrations": [],
     "state": "active",
     "source": "tools/edgemark",
     "added": "2026-12-14",
-    "updated": "",
+    "updated": "2026-12-14",
     "tags": [
       "tool",
       "library",

@@ -10,7 +10,9 @@ youtube_id: Nodes-Team
 organizations:
   - werk-42
 people:
-  - 
+  - nicolas-von-mallinckrodt
+  - luca-chen
+  - xandaaaa
 integrations:
   - swift-markdown-engine
 state: active
@@ -44,6 +46,12 @@ Free to try on the Mac App Store, with a one-time unlock. Needs macOS 14. [2]
 2. [Nodes: Markdown Notes & Editor on the App Store](https://apps.apple.com/us/app/nodes-markdown-notes-editor/id6745401961?mt=12)
 3. [Open source](https://nodes-web.com/open-source/)
 4. [Written on Nodes](https://buildingnodes.substack.com/) - Substack
+
+## People
+
+- [Nicolas von Mallinckrodt](../people/nicolas-von-mallinckrodt.md) - maker
+- [Luca Chen](../people/luca-chen.md) - maker
+- [Xander](../people/xandaaaa.md) - maker
 
 ## Organizations
 

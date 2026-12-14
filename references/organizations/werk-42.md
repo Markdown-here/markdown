@@ -14,9 +14,11 @@ country: Germany
 state: active
 source: tools/nodes
 added: 2026-12-14
-updated:
+updated: 2026-12-14
 people:
-  - 
+  - nicolas-von-mallinckrodt
+  - luca-chen
+  - xandaaaa
 tags:
   - macos
 ---
@@ -33,6 +35,12 @@ Studio in Munich that makes [Nodes](../tools/nodes.md), a Markdown writing app f
 2. <https://github.com/werk-42/swift-markdown-engine>
 3. [About Nodes](https://nodes-web.com/about/)
 4. [Written on Nodes](https://buildingnodes.substack.com/) - Substack
+
+## People
+
+- [Nicolas von Mallinckrodt](../people/nicolas-von-mallinckrodt.md) - maker
+- [Luca Chen](../people/luca-chen.md) - maker
+- [Xander](../people/xandaaaa.md) - maker
 
 ## Products
 
