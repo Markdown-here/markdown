@@ -5,6 +5,7 @@ title: Parsedown
 aliases:
   - 
 url: https://parsedown.org/
+github_id: erusev/parsedown
 organizations:
   - caret-io
 people:
@@ -14,7 +15,7 @@ integrations:
 state: active
 source: https://caret.io/about
 added: 2026-11-29
-updated:
+updated: 2026-12-14
 tags:
   - tool
   - library
