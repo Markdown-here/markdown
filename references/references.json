@@ -3264,24 +3264,30 @@
   },
   {
     "type": "Person",
-    "first_name": "Ender",
+    "first_name": "Rui (Ender)",
     "last_name": "Wang",
     "aliases": [
+      "Ender Wang",
+      "Rui Wang",
       "Ender-Wang"
     ],
     "slug": "ender-wang",
     "url": "https://github.com/Ender-Wang",
     "image": "https://avatars.githubusercontent.com/u/33310255?v=4",
     "github_id": "Ender-Wang",
+    "linkedin_id": "ender-wang",
+    "city": "Garching",
+    "province": "Bavaria",
+    "country": "Germany",
     "state": "active",
     "source": "tools/edgemark",
     "added": "2026-12-14",
-    "updated": "",
+    "updated": "2026-12-14",
     "organizations": [],
     "tags": [],
     "featured": false,
     "id": "people/ender-wang",
-    "title": "Ender Wang",
+    "title": "Rui (Ender) Wang",
     "path": "references/people/ender-wang.md"
   },
   {

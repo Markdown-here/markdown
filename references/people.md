@@ -71,7 +71,6 @@ People who created, shaped, or teach Markdown. 225 entries. Schema: [README.md](
 | [Eddie Smith](people/eddie-smith.md) | Person | active |  | <http://www.practicallyefficient.com/> |
 | [Elian Doran](people/elian-doran.md) | Person | active |  |  |
 | [Emanuil Rusev](people/emanuil-rusev.md) | Person | active |  | <https://erusev.com/> |
-| [Ender Wang](people/ender-wang.md) | Person | active |  | <https://github.com/Ender-Wang> |
 | [Eric Lu](people/eric-lu.md) | Person | active |  |  |
 | [Erica Xu](people/erica-xu.md) | Person | active |  | <https://ericaxu.com/> |
 | [Erik Michelson](people/erik-michelson.md) | Person | active |  | <https://erik.michelson.eu/> |
@@ -179,6 +178,7 @@ People who created, shaped, or teach Markdown. 225 entries. Schema: [README.md](
 | [Richard Littauer](people/richard-littauer.md) | Person | active |  | <https://burntfen.com/> |
 | [Rohit Sharma](people/rohit-sharma.md) | Person | active |  | <https://thedoc.eu.org/> |
 | [Rufus Pollock](people/rufus-pollock.md) | Person | active |  | <https://flowershow.app/people/rufuspollock> |
+| [Rui (Ender) Wang](people/ender-wang.md) | Person | active |  | <https://github.com/Ender-Wang> |
 | [Sahana A S](people/sahana-a-s.md) | Person | active |  | <https://cosmovexapps.com/> |
 | [Saita Shinya](people/saita-shinya.md) | Person | active |  | <https://shinya.dev/> |
 | [sanjith msk](people/sanjith-msk.md) | Person | active |  | <https://github.com/sanjithmsk> |
