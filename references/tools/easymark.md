@@ -8,13 +8,13 @@ url: https://github.com/Shouheng88/EasyMark
 organizations:
   - 
 people:
-  - 
+  - shouheng-wang
 integrations:
   - 
 state: stale
 source: "c:\notes"
 added: 2026-11-22
-updated: 
+updated: 2026-12-14
 tags:
   - tool
   - library
@@ -36,6 +36,10 @@ Markdown parser, editor, and WebView-based viewer for Android apps, with MathJax
 ## References
 
 1. <https://github.com/Shouheng88/EasyMark>
+
+## People
+
+- [Shouheng Wang](../people/shouheng-wang.md) - creator
 
 ## Notes
 

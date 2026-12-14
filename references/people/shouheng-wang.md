@@ -10,10 +10,11 @@ image: https://avatars.githubusercontent.com/u/15926470?v=4
 github_id: Shouheng88
 x_id: _wyuhuan
 email: shouheng2022@gmail.com
+medium: https://wyuhuan.medium.com
 state: active
 source: https://www.noteapps.ca/
 added: 2026-11-29
-updated: 2026-12-06
+updated: 2026-12-14
 organizations:
   - 
 tags:
@@ -24,9 +25,13 @@ tags:
 
 ## Bio
 
-Software engineer and indie hacker.
+Android developer who makes [Leaf Note](../tools/leaf-note.md), [MarkNote](../tools/marknote-android.md), and [EasyMark](../tools/easymark.md). [1] [2] [7]
 
-> Android developer who makes [Leaf Note](../tools/leaf-note.md) and [MarkNote](../tools/marknote-android.md). [1] [2]
+## Quotes
+
+> A software engineer and an indie hacker.
+>
+> From [3]
 
 ## References
 
@@ -36,11 +41,14 @@ Software engineer and indie hacker.
 4. <https://ailecode.com/>
 5. <https://x.com/_wyuhuan>
 6. <https://meiyan.tech/about>
+7. <https://github.com/Shouheng88/EasyMark>
+8. <https://wyuhuan.medium.com>
 
 ## Products
 
 - [Leaf Note](../tools/leaf-note.md) - Markdown knowledge base
 - [MarkNote](../tools/marknote-android.md) - open source Markdown notes
+- [EasyMark](../tools/easymark.md) - Markdown library for Android
 
 ## Positions
 
