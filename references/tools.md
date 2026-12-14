@@ -78,7 +78,7 @@ Editors, converters, libraries, and services. 396 entries. Schema: [README.md](R
 | [Downright](tools/downright.md) | App | active | `#editor` `#macos` `#free` `#open-source` | <https://downright.cc/> |
 | [Drafting](tools/drafting.md) | App | active | `#notes` `#editor` `#android` | <https://thedrafting.app/> |
 | [Drafts](tools/drafts.md) | App | active | `#notes` `#macos` `#ios` `#ipados` `#freemium` | <https://getdrafts.com/> |
-| [Dumbnote](tools/dumbnote.md) | App | active | `#notes` `#open-source` | <https://github.com/baibao577/dumbnote-page> |
+| [Dumbnote](tools/dumbnote.md) | App | active | `#notes` `#macos` `#windows` `#free` | <https://dumbnote.app> |
 | [EasyMark](tools/easymark.md) | Technology | stale | `#library` `#android` `#java` `#open-source` | <https://github.com/Shouheng88/EasyMark> |
 | [EdgeMark](tools/edgemark.md) | App | active | `#notes` `#macos` `#open-source` | <https://github.com/Ender-Wang/EdgeMark> |
 | [Editor.md](tools/editor-md.md) | Technology | active | `#editor` `#library` `#web` `#open-source` | <https://pandao.github.io/editor.md/en.html> |

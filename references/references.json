@@ -6693,6 +6693,32 @@
   },
   {
     "type": "Person",
+    "first_name": "Viriya",
+    "last_name": "Reungwai",
+    "aliases": [
+      "Knot",
+      "baibao577"
+    ],
+    "slug": "viriya-reungwai",
+    "url": "https://www.producthunt.com/@viriya_reungwai",
+    "image": "/media/people/viriya-reungwai.jpg",
+    "github_id": "baibao577",
+    "producthunt": "https://www.producthunt.com/@viriya_reungwai",
+    "city": "Bangkok",
+    "country": "Thailand",
+    "state": "active",
+    "source": "tools/dumbnote",
+    "added": "2026-12-14",
+    "updated": "",
+    "organizations": [],
+    "tags": [],
+    "featured": false,
+    "id": "people/viriya-reungwai",
+    "title": "Viriya Reungwai",
+    "path": "references/people/viriya-reungwai.md"
+  },
+  {
+    "type": "Person",
     "first_name": "Vishesh",
     "last_name": "Handa",
     "aliases": [],
@@ -10265,19 +10291,28 @@
     "type": "App",
     "slug": "dumbnote",
     "title": "Dumbnote",
-    "aliases": [],
-    "url": "https://github.com/baibao577/dumbnote-page",
+    "aliases": [
+      "DumbNote"
+    ],
+    "url": "https://dumbnote.app",
+    "github_id": "baibao577/dumbnote-page",
+    "producthunt": "https://www.producthunt.com/products/dumbnote",
+    "year": 2025,
     "organizations": [],
-    "people": [],
+    "people": [
+      "viriya-reungwai"
+    ],
     "integrations": [],
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-10/",
     "added": "2026-11-29",
-    "updated": "",
+    "updated": "2026-12-14",
     "tags": [
       "tool",
       "notes",
-      "open-source"
+      "macos",
+      "windows",
+      "free"
     ],
     "featured": false,
     "id": "tools/dumbnote",
