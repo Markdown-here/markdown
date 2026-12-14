@@ -1478,6 +1478,32 @@
   },
   {
     "type": "Organization",
+    "slug": "werk-42",
+    "title": "Werk 42",
+    "aliases": [
+      "Werk"
+    ],
+    "url": "https://www.werk-42.eu/",
+    "github_id": "werk-42",
+    "instagram_id": "werk.42",
+    "youtube_id": "Nodes-Team",
+    "city": "Munich",
+    "province": "Bavaria",
+    "country": "Germany",
+    "state": "active",
+    "source": "tools/nodes",
+    "added": "2026-12-14",
+    "updated": "",
+    "people": [],
+    "tags": [
+      "macos"
+    ],
+    "featured": false,
+    "id": "organizations/werk-42",
+    "path": "references/organizations/werk-42.md"
+  },
+  {
+    "type": "Organization",
     "slug": "white-magic-software",
     "title": "White Magic Software",
     "aliases": [
@@ -3231,6 +3257,28 @@
     "id": "people/emanuil-rusev",
     "title": "Emanuil Rusev",
     "path": "references/people/emanuil-rusev.md"
+  },
+  {
+    "type": "Person",
+    "first_name": "Ender",
+    "last_name": "Wang",
+    "aliases": [
+      "Ender-Wang"
+    ],
+    "slug": "ender-wang",
+    "url": "https://github.com/Ender-Wang",
+    "image": "https://avatars.githubusercontent.com/u/33310255?v=4",
+    "github_id": "Ender-Wang",
+    "state": "active",
+    "source": "tools/edgemark",
+    "added": "2026-12-14",
+    "updated": "",
+    "organizations": [],
+    "tags": [],
+    "featured": false,
+    "id": "people/ender-wang",
+    "title": "Ender Wang",
+    "path": "references/people/ender-wang.md"
   },
   {
     "type": "Person",
@@ -10354,18 +10402,24 @@
     "title": "EdgeMark",
     "aliases": [],
     "url": "https://github.com/Ender-Wang/EdgeMark",
+    "github_id": "Ender-Wang/EdgeMark",
     "organizations": [],
-    "people": [],
-    "integrations": [],
+    "people": [
+      "ender-wang"
+    ],
+    "integrations": [
+      "swift-markdown-engine"
+    ],
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-18/",
     "added": "2026-11-29",
-    "updated": "",
+    "updated": "2026-12-14",
     "tags": [
       "tool",
       "notes",
       "macos",
-      "open-source"
+      "open-source",
+      "free"
     ],
     "featured": false,
     "id": "tools/edgemark",
@@ -14920,19 +14974,28 @@
     "type": "App",
     "slug": "nodes",
     "title": "Nodes",
-    "aliases": [],
+    "aliases": [
+      "Nodes: Markdown Notes & Editor"
+    ],
     "url": "https://nodes-web.com/",
-    "organizations": [],
+    "instagram_id": "werk.42",
+    "youtube_id": "Nodes-Team",
+    "organizations": [
+      "werk-42"
+    ],
     "people": [],
-    "integrations": [],
+    "integrations": [
+      "swift-markdown-engine"
+    ],
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-51/",
     "added": "2026-11-29",
-    "updated": "",
+    "updated": "2026-12-14",
     "tags": [
       "tool",
       "notes",
-      "macos"
+      "macos",
+      "freemium"
     ],
     "featured": false,
     "id": "tools/nodes",
@@ -17627,6 +17690,37 @@
     "featured": false,
     "id": "tools/sveltemark",
     "path": "references/tools/sveltemark.md"
+  },
+  {
+    "type": "Technology",
+    "slug": "swift-markdown-engine",
+    "title": "swift-markdown-engine",
+    "aliases": [
+      "SwiftMarkdownEngine",
+      "MarkdownEngine"
+    ],
+    "url": "https://github.com/werk-42/swift-markdown-engine",
+    "github_id": "werk-42/swift-markdown-engine",
+    "organizations": [
+      "werk-42"
+    ],
+    "people": [],
+    "integrations": [],
+    "state": "active",
+    "source": "tools/edgemark",
+    "added": "2026-12-14",
+    "updated": "",
+    "tags": [
+      "tool",
+      "library",
+      "editor",
+      "macos",
+      "open-source",
+      "free"
+    ],
+    "featured": false,
+    "id": "tools/swift-markdown-engine",
+    "path": "references/tools/swift-markdown-engine.md"
   },
   {
     "type": "Service",

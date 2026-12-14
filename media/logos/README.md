@@ -54,6 +54,7 @@ To add one, save it in its section's folder as `<slug>.svg`, `<slug>.png`, or `<
 | downright | <https://downright.cc/apple-touch-icon.png> |
 | drafts |  |
 | dumbnote |  |
+| edgemark |  |
 | editxr | <https://editxr.org/editxr.png> |
 | edmund | <https://edmund.md/apple-touch-icon.png> |
 | fountain | <https://fountain.io/wp-content/uploads/2023/05/fountain-sign-164.png> |
@@ -135,6 +136,7 @@ To add one, save it in its section's folder as `<slug>.svg`, `<slug>.png`, or `<
 | soot | <https://sootsync.com/apple-touch-icon.png> |
 | sublime-text | <https://www.sublimetext.com/images/icon.png> |
 | supernotes | <https://supernotes.app/icons/icon-512x512.png?v=550124671f228f529f9a4ac5da88675b> |
+| swift-markdown-engine | <https://github.com/werk-42/swift-markdown-engine/blob/main/media/logo.png> |
 | tablacognita | <https://www.tablacognita.com/favicon.svg> |
 | tangent-notes | <https://www.tangentnotes.com/favicon.svg> |
 | tape | <https://tape.a2n.dev/favicons/apple-touch-icon.png> |
@@ -267,6 +269,7 @@ To add one, save it in its section's folder as `<slug>.svg`, `<slug>.png`, or `<
 | unified-collective | |
 | vivaldi-technologies | |
 | web-dev-simplified | |
+| werk-42 | <https://www.werk-42.eu/favicon.svg> |
 | white-magic-software | |
 | wired |  |
 | xavi-group |  |
