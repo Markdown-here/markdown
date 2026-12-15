@@ -11,6 +11,8 @@ on:
 # site/content is skipped: its links are root-relative site paths like
 # /tools/vs-code/ that only exist once Hugo builds the site.
 # The extra retries ride out GitHub's short 503s.
+# Sites that block checkers (LinkedIn, X and others) are listed in
+# .lycheeignore, so a red run means a link that is really broken.
 
 jobs:
   check:

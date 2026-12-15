@@ -4,6 +4,30 @@ reddit\.com
 npmjs\.com
 namecheap\.com
 medium\.com
+# Sites that refuse GitHub's runners (403, 999, 503 or a timeout) even when
+# the page is fine. Checking them only adds noise, so they're skipped.
+# Anchored so x\.com doesn't also skip dropbox.com and the like.
+^https?://(www\.)?(x|twitter)\.com/
+^https?://([a-z]+\.)?linkedin\.com/
+^https?://(www\.)?producthunt\.com/
+^https?://(www\.)?crunchbase\.com/
+^https?://(www\.)?fastcompany\.com/
+^https?://(www\.)?patreon\.com/
+^https?://([a-z0-9-]+\.)?substack\.com/
+^https?://(www\.)?stackoverflow\.com/
+^https?://(www\.)?researchgate\.net/
+^https?://(www\.)?oreilly\.com/
+^https?://(www\.)?codepen\.io/
+^https?://scholar\.google\.com/
+^https?://(www\.)?appleinsider\.com/
+^https?://(www\.)?goodreads\.com/
+^https?://(www\.)?behance\.net/
+^https?://(www\.)?last\.fm/
+^https?://(www\.)?alternativeto\.net/
+^https?://[a-z0-9-]+\.ck\.page/
+# Slack invite links only open for a signed-in browser
+^https?://join\.slack\.com/
+^https?://[a-z0-9-]+\.slack\.com/join/
 # Entries marked broken
 jottit\.com
 dev\.classmethod\.jp/(en/)?articles/marp-vs-revealjs-markdown-presentation-tools-comparison
