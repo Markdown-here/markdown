@@ -12729,6 +12729,32 @@
   },
   {
     "type": "App",
+    "slug": "mardo-ios",
+    "title": "Mardo (iOS)",
+    "aliases": [
+      "Mardo - Markdown Reader"
+    ],
+    "url": "https://mardoapp.com/",
+    "organizations": [],
+    "people": [],
+    "integrations": [],
+    "state": "active",
+    "featured": false,
+    "source": "https://apps.apple.com/us/app/id6805788150",
+    "added": "2026-12-15",
+    "updated": "",
+    "tags": [
+      "tool",
+      "renderer",
+      "ios",
+      "ipados",
+      "freemium"
+    ],
+    "id": "tools/mardo-ios",
+    "path": "references/tools/mardo-ios.md"
+  },
+  {
+    "type": "App",
     "slug": "margin",
     "title": "Margin",
     "aliases": [],
