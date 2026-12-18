@@ -4351,6 +4351,29 @@
   },
   {
     "type": "Person",
+    "first_name": "Khaja",
+    "last_name": "Hussain",
+    "aliases": [],
+    "slug": "khaja-hussain",
+    "url": "",
+    "image": "",
+    "linkedin_id": "khajahussain2",
+    "city": "Vancouver",
+    "province": "British Columbia",
+    "country": "Canada",
+    "state": "active",
+    "featured": false,
+    "source": "tools/markdownviewer",
+    "added": "2026-12-18",
+    "updated": "",
+    "organizations": [],
+    "tags": [],
+    "id": "people/khaja-hussain",
+    "title": "Khaja Hussain",
+    "path": "references/people/khaja-hussain.md"
+  },
+  {
+    "type": "Person",
     "first_name": "Kumar",
     "last_name": "Ujjawal",
     "aliases": [],
@@ -13490,6 +13513,35 @@
     "featured": false,
     "id": "tools/markdownutils-diff",
     "path": "references/tools/markdownutils-diff.md"
+  },
+  {
+    "type": "App",
+    "slug": "markdownviewer",
+    "title": "MarkdownViewer",
+    "aliases": [
+      "Markdown Viewer"
+    ],
+    "url": "https://markdownviewer.ca/",
+    "organizations": [],
+    "people": [
+      "khaja-hussain"
+    ],
+    "integrations": [],
+    "state": "active",
+    "featured": false,
+    "source": "Bob",
+    "added": "2026-12-18",
+    "updated": "",
+    "tags": [
+      "tool",
+      "editor",
+      "converter",
+      "linter",
+      "web",
+      "free"
+    ],
+    "id": "tools/markdownviewer",
+    "path": "references/tools/markdownviewer.md"
   },
   {
     "type": "App",
