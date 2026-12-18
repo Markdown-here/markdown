@@ -10,13 +10,14 @@ image: /media/people/martin-koutecky.jpg
 email: koutecky@iuuk.mff.cuni.cz
 github_id: martinkoutecky
 facebook_id: alquaknaa
+researchgate: https://www.researchgate.net/profile/Martin-Koutecky
 city: Prague
 province: 
 country: Czech Republic
 state: active
 source: tools/tine
 added: 2026-12-11
-updated:
+updated: 2026-12-18
 organizations:
   - 
 tags:
@@ -27,7 +28,7 @@ tags:
 
 ## Bio
 
-Researcher at the Computer Science Institute of Charles University in Prague, working on integer programming and combinatorial optimization. Maker of [Tine](../tools/tine.md), a Logseq-compatible outliner. [1] [3]
+Researcher at the Computer Science Institute of Charles University in Prague, working on integer programming and combinatorial optimization. Maker of [Tine](../tools/tine.md), a Logseq-compatible outliner. His research site runs on [Pelican](../tools/pelican.md). [1] [3]
 
 ## References
 
@@ -35,6 +36,7 @@ Researcher at the Computer Science Institute of Charles University in Prague, wo
 2. <https://scholar.google.com/citations?user=Ce5TEMcAAAAJ&hl=en>
 3. <https://github.com/martinkoutecky/tine>
 4. <https://github.com/martinkoutecky>
+5. <https://www.researchgate.net/profile/Martin-Koutecky>
 
 ## Products
 

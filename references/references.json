@@ -4932,13 +4932,14 @@
     "email": "koutecky@iuuk.mff.cuni.cz",
     "github_id": "martinkoutecky",
     "facebook_id": "alquaknaa",
+    "researchgate": "https://www.researchgate.net/profile/Martin-Koutecky",
     "city": "Prague",
     "province": "",
     "country": "Czech Republic",
     "state": "active",
     "source": "tools/tine",
     "added": "2026-12-11",
-    "updated": "",
+    "updated": "2026-12-18",
     "organizations": [],
     "tags": [],
     "featured": false,
@@ -16445,6 +16446,33 @@
     "featured": false,
     "id": "tools/pdf-markdown",
     "path": "references/tools/pdf-markdown.md"
+  },
+  {
+    "type": "App",
+    "slug": "pelican",
+    "title": "Pelican",
+    "aliases": [],
+    "url": "https://getpelican.com/",
+    "github_id": "getpelican",
+    "mastodon": "https://fosstodon.org/@pelican",
+    "organizations": [],
+    "people": [],
+    "integrations": [
+      "python-markdown"
+    ],
+    "state": "active",
+    "source": "https://getpelican.com/",
+    "added": "2026-12-18",
+    "updated": "",
+    "tags": [
+      "tool",
+      "static-site",
+      "cli",
+      "open-source"
+    ],
+    "featured": false,
+    "id": "tools/pelican",
+    "path": "references/tools/pelican.md"
   },
   {
     "type": "App",
