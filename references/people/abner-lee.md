@@ -6,7 +6,7 @@ aliases:
   - 
 slug: abner-lee
 url: https://github.com/abnerlee
-image: https://avatars.githubusercontent.com/u/1621242?v=4
+image: 
 github_id: abnerlee
 x_id: LeeAbner
 city: Shanghai
@@ -17,7 +17,7 @@ featured_order: 12
 tagline: Typora
 source: https://www.fastcompany.com/90702638/typora-distraction-free-writing
 added: 2026-11-29
-updated: 2026-12-06
+updated: 2026-12-18
 organizations:
   - appmakes
 tags:
