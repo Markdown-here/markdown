@@ -72,6 +72,7 @@ To add one, save it in its section's folder as `<slug>.svg`, `<slug>.png`, or `<
 | keenwrite | <https://keenwrite.com/images/logo/title.svg> |
 | kept | <https://kept.work/static/logo.png> |
 | kolada | <https://kolada.app/logo.svg> |
+| kosshi | <https://kosshi.app/apple-touch-icon.png> |
 | kova | <https://kova.md/assets/apple-touch-icon.png> |
 | kuku |  |
 | localeditor | <https://localeditor.app/assets/localeditor-icon-256.png> |
@@ -103,6 +104,7 @@ To add one, save it in its section's folder as `<slug>.svg`, `<slug>.png`, or `<
 | notchpad | <https://notchpad.cashewcrate.com/favicon.svg> |
 | notebooks | <https://www.notebooksapp.com/apple-touch-icon.png> |
 | notelane | <https://notelane.app/assets/images/apple-touch-icon.png?v=0f4753f7> |
+| notemall | <https://github.com/IndieGoodies/Notemall/blob/main/icon.png> |
 | notepad-plus-plus | <https://notepad-plus-plus.org/apple-touch-icon.png> |
 | notepadmd | <https://notepadmd.com/images/NotepadMDIconSmall.p939xj2ajt.png> |
 | noteplan | |
@@ -203,6 +205,7 @@ To add one, save it in its section's folder as `<slug>.svg`, `<slug>.png`, or `<
 | john-gruber | <https://daringfireball.net/graphics/apple-touch-icon.png> |
 | justin-pot | <https://justinpot.com/wp-content/uploads/2024/08/cropped-headshot-sunglasses-180x180.jpg> |
 | kev-quirk | <https://github.com/kevquirk.png> |
+| khoa-pham | <https://github.com/onmyway133.png> |
 | matt-cone | <https://github.com/mattcone.png> |
 | matt-gemmell | <https://mattgemmell.com/images/favicon-192.png> |
 | sindre-sorhus | <https://github.com/sindresorhus.png> |

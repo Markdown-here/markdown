@@ -752,6 +752,35 @@
   },
   {
     "type": "Organization",
+    "slug": "indie-goodies",
+    "title": "Indie Goodies",
+    "aliases": [
+      "Indie Goodies LLC"
+    ],
+    "url": "https://indiegoodies.com/",
+    "email": "support@indiegoodies.com",
+    "github_id": "IndieGoodies",
+    "x_id": "IndieGoodies",
+    "youtube_id": "indiegoodies",
+    "instagram_id": "indie.goodies",
+    "reddit_id": "r/indiegoodies",
+    "tiktok": "https://www.tiktok.com/@indiegoodies",
+    "state": "active",
+    "source": "tools/notemall",
+    "added": "2026-12-18",
+    "updated": "2026-12-18",
+    "people": [
+      "khoa-pham"
+    ],
+    "tags": [
+      "macos"
+    ],
+    "featured": false,
+    "id": "organizations/indie-goodies",
+    "path": "references/organizations/indie-goodies.md"
+  },
+  {
+    "type": "Organization",
     "slug": "information-architects",
     "title": "Information Architects",
     "aliases": [
@@ -1209,6 +1238,29 @@
     "featured": false,
     "id": "organizations/shiny-frog",
     "path": "references/organizations/shiny-frog.md"
+  },
+  {
+    "type": "Organization",
+    "slug": "shirokuma-make",
+    "title": "Shirokuma MAKE",
+    "aliases": [],
+    "url": "https://shirokumamake.com/",
+    "x_id": "shirokumamake",
+    "bsky_id": "shirokumamake.com",
+    "youtube_id": "shirokumamake",
+    "instagram_id": "shirokumamake",
+    "country": "Japan",
+    "state": "active",
+    "source": "tools/kosshi",
+    "added": "2026-12-18",
+    "updated": "2026-12-18",
+    "people": [
+      "junichi-sato"
+    ],
+    "tags": [],
+    "featured": false,
+    "id": "organizations/shirokuma-make",
+    "path": "references/organizations/shirokuma-make.md"
   },
   {
     "type": "Organization",
@@ -4186,6 +4238,28 @@
   },
   {
     "type": "Person",
+    "first_name": "Junichi",
+    "last_name": "Sato",
+    "aliases": [],
+    "slug": "junichi-sato",
+    "url": "https://shirokumamake.com/about",
+    "email": "junichi@shirokumamake.com",
+    "country": "Japan",
+    "state": "active",
+    "source": "tools/kosshi",
+    "added": "2026-12-18",
+    "updated": "2026-12-18",
+    "organizations": [
+      "shirokuma-make"
+    ],
+    "tags": [],
+    "featured": false,
+    "id": "people/junichi-sato",
+    "title": "Junichi Sato",
+    "path": "references/people/junichi-sato.md"
+  },
+  {
+    "type": "Person",
     "first_name": "Justin",
     "last_name": "Pot",
     "aliases": [],
@@ -4371,6 +4445,36 @@
     "id": "people/khaja-hussain",
     "title": "Khaja Hussain",
     "path": "references/people/khaja-hussain.md"
+  },
+  {
+    "type": "Person",
+    "first_name": "Khoa",
+    "last_name": "Pham",
+    "aliases": [
+      "onmyway133"
+    ],
+    "slug": "khoa-pham",
+    "url": "https://onmyway133.com/",
+    "email": "onmyway133@gmail.com",
+    "github_id": "onmyway133",
+    "x_id": "onmyway133",
+    "linkedin_id": "onmyway133",
+    "medium": "https://medium.com/@onmyway133",
+    "producthunt": "https://www.producthunt.com/@onmyway133",
+    "city": "Oslo",
+    "country": "Norway",
+    "state": "active",
+    "source": "tools/notemall",
+    "added": "2026-12-18",
+    "updated": "2026-12-18",
+    "organizations": [
+      "indie-goodies"
+    ],
+    "tags": [],
+    "featured": false,
+    "id": "people/khoa-pham",
+    "title": "Khoa Pham",
+    "path": "references/people/khoa-pham.md"
   },
   {
     "type": "Person",
@@ -12182,6 +12286,41 @@
   },
   {
     "type": "App",
+    "slug": "kosshi",
+    "title": "Kosshi",
+    "aliases": [
+      "Kosshi Outliner"
+    ],
+    "url": "https://kosshi.app/",
+    "x_id": "shirokumamake",
+    "bsky_id": "shirokumamake.com",
+    "organizations": [
+      "shirokuma-make"
+    ],
+    "people": [
+      "junichi-sato"
+    ],
+    "integrations": [],
+    "appstore_rating": 5.0,
+    "state": "active",
+    "source": "https://md-handbook.com/blog/markdown-link-no-80/",
+    "added": "2026-12-18",
+    "updated": "2026-12-18",
+    "tags": [
+      "tool",
+      "notes",
+      "macos",
+      "ios",
+      "ipados",
+      "paid",
+      "offline"
+    ],
+    "featured": false,
+    "id": "tools/kosshi",
+    "path": "references/tools/kosshi.md"
+  },
+  {
+    "type": "App",
     "slug": "kova",
     "title": "Kova",
     "aliases": [],
@@ -15392,6 +15531,36 @@
     "featured": false,
     "id": "tools/notelane",
     "path": "references/tools/notelane.md"
+  },
+  {
+    "type": "App",
+    "slug": "notemall",
+    "title": "Notemall",
+    "aliases": [
+      "NoteMall"
+    ],
+    "url": "https://indiegoodies.com/notemall",
+    "github_id": "IndieGoodies",
+    "organizations": [
+      "indie-goodies"
+    ],
+    "people": [
+      "khoa-pham"
+    ],
+    "integrations": [],
+    "state": "active",
+    "source": "https://md-handbook.com/blog/markdown-link-no-80/",
+    "added": "2026-12-18",
+    "updated": "2026-12-18",
+    "tags": [
+      "tool",
+      "notes",
+      "macos",
+      "freemium"
+    ],
+    "featured": false,
+    "id": "tools/notemall",
+    "path": "references/tools/notemall.md"
   },
   {
     "type": "App",
