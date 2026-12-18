@@ -7541,6 +7541,29 @@
     "path": "references/resources/commonmark-tutorial.md"
   },
   {
+    "type": "Article",
+    "slug": "commonmark-vs-gfm-formatarc",
+    "title": "CommonMark vs GitHub Flavored Markdown (GFM): Differences and Examples",
+    "url": "https://formatarc.com/en/blog/commonmark-vs-gfm/",
+    "people": [],
+    "organizations": [
+      "commonmark",
+      "github"
+    ],
+    "date": "2026-05-13",
+    "state": "active",
+    "source": "Bob",
+    "added": "2026-12-18",
+    "updated": "",
+    "tags": [
+      "article",
+      "commonmark",
+      "free"
+    ],
+    "id": "resources/commonmark-vs-gfm-formatarc",
+    "path": "references/resources/commonmark-vs-gfm-formatarc.md"
+  },
+  {
     "type": "Resource",
     "slug": "custom-css-mermaid-flow-charts-jenks",
     "title": "My Custom CSS & Mermaid Flow Charts",
