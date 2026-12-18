@@ -1,5 +1,5 @@
 {{- /* A URL shown short: the profile name for GitHub, GitLab, LinkedIn, X, Instagram, YouTube,
-   Facebook, Threads, TikTok, Twitch, Medium, Patreon, Open Collective, SoundCloud, dev.to, Ko-fi, Pling, ResearchGate and Product Hunt, the user id for Hacker News, the workspace for a Slack invite, the iD for ORCID (owner/repo for a GitHub or GitLab repo), otherwise the address without
+   Facebook, Threads, TikTok, Twitch, Medium, Patreon, Open Collective, SoundCloud, dev.to, Qiita, Zenn, Ko-fi, Pling, ResearchGate and Product Hunt, the user id for Hacker News, the workspace for a Slack invite, the iD for ORCID (owner/repo for a GitHub or GitLab repo), otherwise the address without
    https:// and www. Used by render-link.html and content-begin.html. */ -}}
 {{- $u := urls.Parse . -}}
 {{- $host := strings.TrimPrefix "www." (lower $u.Host) -}}
@@ -16,7 +16,7 @@
   {{- $short = strings.TrimPrefix "@" (index $segs 0) -}}
 {{- else if and (in (slice "twitch.tv" "m.twitch.tv" "medium.com" "orcid.org") $host) $segs -}}
   {{- $short = index $segs 0 -}}
-{{- else if and (in (slice "opencollective.com" "soundcloud.com" "m.soundcloud.com" "dev.to" "ko-fi.com") $host) $segs -}}
+{{- else if and (in (slice "opencollective.com" "soundcloud.com" "m.soundcloud.com" "dev.to" "ko-fi.com" "qiita.com" "zenn.dev") $host) $segs -}}
   {{- $short = index $segs 0 -}}
 {{- else if and (eq $host "pling.com") (eq (len $segs) 2) (eq (index $segs 0) "u") -}}
   {{- $short = index $segs 1 -}}

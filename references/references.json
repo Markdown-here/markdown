@@ -5315,6 +5315,34 @@
   },
   {
     "type": "Person",
+    "first_name": "Naoki",
+    "last_name": "Mori",
+    "aliases": [
+      "m-naoki-m"
+    ],
+    "slug": "naoki-mori",
+    "url": "https://m-naoki-m.com",
+    "image": "https://avatars.githubusercontent.com/u/194503836?v=4",
+    "github_id": "m-naoki-m",
+    "x_id": "_m_naoki_m_",
+    "qiita": "https://qiita.com/m-naoki-m",
+    "zenn": "https://zenn.dev/m_naoki_m",
+    "email": "info@m-naoki-m.com",
+    "city": "Tokyo",
+    "country": "Japan",
+    "state": "active",
+    "source": "tools/formatarc",
+    "added": "2026-12-18",
+    "updated": "",
+    "organizations": [],
+    "tags": [],
+    "featured": false,
+    "id": "people/naoki-mori",
+    "title": "Naoki Mori",
+    "path": "references/people/naoki-mori.md"
+  },
+  {
+    "type": "Person",
     "first_name": "Nate",
     "last_name": "Lee",
     "aliases": [],
@@ -7545,7 +7573,9 @@
     "slug": "commonmark-vs-gfm-formatarc",
     "title": "CommonMark vs GitHub Flavored Markdown (GFM): Differences and Examples",
     "url": "https://formatarc.com/en/blog/commonmark-vs-gfm/",
-    "people": [],
+    "people": [
+      "naoki-mori"
+    ],
     "organizations": [
       "commonmark",
       "github"
@@ -11027,6 +11057,33 @@
     "featured": false,
     "id": "tools/foldnotes",
     "path": "references/tools/foldnotes.md"
+  },
+  {
+    "type": "App",
+    "slug": "formatarc",
+    "title": "FormatArc",
+    "aliases": [],
+    "url": "https://formatarc.com",
+    "organizations": [],
+    "people": [
+      "naoki-mori"
+    ],
+    "integrations": [],
+    "state": "active",
+    "source": "Bob",
+    "added": "2026-12-18",
+    "updated": "",
+    "tags": [
+      "tool",
+      "converter",
+      "web",
+      "cli",
+      "free",
+      "open-source"
+    ],
+    "featured": false,
+    "id": "tools/formatarc",
+    "path": "references/tools/formatarc.md"
   },
   {
     "type": "Technology",
