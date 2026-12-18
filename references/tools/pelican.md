@@ -10,7 +10,8 @@ mastodon: https://fosstodon.org/@pelican
 organizations:
   - 
 people:
-  - 
+  - alexis-metaireau
+  - justin-mayer
 integrations:
   - python-markdown
 state: active
@@ -49,8 +50,8 @@ Markdown support comes from [Python-Markdown](python-markdown.md), installed wit
 
 ## People
 
-- Alexis Métaireau - creator [5]
-- Justin Mayer - lead [5]
+- [Alexis Métaireau](../people/alexis-metaireau.md) - creator [5]
+- [Justin Mayer](../people/justin-mayer.md) - lead [5]
 - [Martin Koutecký](../people/martin-koutecky.md) - runs his research site on it [6]
 
 ## Notes

@@ -2084,6 +2084,31 @@
   },
   {
     "type": "Person",
+    "first_name": "Alexis",
+    "last_name": "Métaireau",
+    "aliases": [],
+    "slug": "alexis-metaireau",
+    "url": "https://notmyidea.org/",
+    "image": "https://avatars.githubusercontent.com/u/67073?v=4",
+    "email": "alexis@notmyidea.org",
+    "github_id": "almet",
+    "gitlab": "https://gitlab.com/almet",
+    "city": "",
+    "province": "",
+    "country": "France",
+    "state": "active",
+    "source": "tools/pelican",
+    "added": "2026-12-18",
+    "updated": "",
+    "organizations": [],
+    "tags": [],
+    "featured": false,
+    "id": "people/alexis-metaireau",
+    "title": "Alexis Métaireau",
+    "path": "references/people/alexis-metaireau.md"
+  },
+  {
+    "type": "Person",
     "first_name": "Ammar",
     "last_name": "Ahmed",
     "aliases": [],
@@ -4257,6 +4282,28 @@
     "id": "people/junichi-sato",
     "title": "Junichi Sato",
     "path": "references/people/junichi-sato.md"
+  },
+  {
+    "type": "Person",
+    "first_name": "Justin",
+    "last_name": "Mayer",
+    "aliases": [],
+    "slug": "justin-mayer",
+    "url": "https://justinmayer.com/",
+    "image": "https://avatars.githubusercontent.com/u/1503700?v=4",
+    "github_id": "justinmayer",
+    "x_id": "jmayer",
+    "mastodon": "https://ramble.space/@justin",
+    "state": "active",
+    "source": "tools/pelican",
+    "added": "2026-12-18",
+    "updated": "",
+    "organizations": [],
+    "tags": [],
+    "featured": false,
+    "id": "people/justin-mayer",
+    "title": "Justin Mayer",
+    "path": "references/people/justin-mayer.md"
   },
   {
     "type": "Person",
@@ -16456,7 +16503,10 @@
     "github_id": "getpelican",
     "mastodon": "https://fosstodon.org/@pelican",
     "organizations": [],
-    "people": [],
+    "people": [
+      "alexis-metaireau",
+      "justin-mayer"
+    ],
     "integrations": [
       "python-markdown"
     ],
