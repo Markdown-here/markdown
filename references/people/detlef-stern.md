@@ -17,7 +17,7 @@ country: Germany
 state: active
 source: tools/zettelstore
 added: 2026-12-06
-updated: 2026-12-06
+updated: 2026-12-19
 organizations:
   - 
 tags:
@@ -28,7 +28,7 @@ tags:
 
 ## Bio
 
-Prof. Dr. Detlef Stern has been a professor of project management, electronic business, and software development at Hochschule Heilbronn (Heilbronn University of Applied Sciences) since 2008. [5] He makes [Zettelstore](../tools/zettelstore.md), a note store for the Zettelkasten method. He has used it daily since March 2020, and his students have used it since 2023. [1] [2] [3]
+Professor of project management, electronic business, and software development at Hochschule Heilbronn (Heilbronn University of Applied Sciences) since 2008. [5] He makes [Zettelstore](../tools/zettelstore.md), a note store for the Zettelkasten method. He has used it daily since March 2020, and his students have used it since 2023. [1] [2] [3]
 
 > Research & Interests: Distributed and decentralized collaboration, software engineering, agile methods and their adaptation to new fields, software architecture, project management, and computer-supported cooperative work.
 >

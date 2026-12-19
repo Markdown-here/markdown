@@ -13,7 +13,7 @@ country: Czechia
 state: active
 source: tools/acreom
 added: 2026-12-04
-updated: 2026-12-08
+updated: 2026-12-19
 organizations:
   - 
 tags:
@@ -24,7 +24,7 @@ tags:
 
 ## Bio
 
-Co-founder of [acreom](../tools/acreom.md), there since June 2021 [1] [3], and a co-founder of [Modeinspect](https://modeinspect.com/). [2]
+Co-founder of [acreom](../tools/acreom.md), which he joined in June 2021 [1] [3], and of [Modeinspect](https://modeinspect.com/). [2]
 
 On his education, from his LinkedIn profile:
 

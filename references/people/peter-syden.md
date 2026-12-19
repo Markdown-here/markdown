@@ -12,7 +12,7 @@ country: Sweden
 state: active
 source: tools/leif
 added: 2026-12-07
-updated: 2026-12-07
+updated: 2026-12-19
 organizations:
   - peter-producing
 tags:
@@ -23,7 +23,7 @@ tags:
 
 ## Bio
 
-Creator of the notes app [Leif](../tools/leif.md). He works on music, film, production, and software at [Peter Producing](../organizations/peter-producing.md) in Stockholm, and chairs Klevgrand Products, a music software company. [1] [2] [3]
+Creator of [Leif](../tools/leif.md), a notes app for Mac, iPhone, and iPad that keeps notes as plain Markdown files. He works on music, film, production, and software at [Peter Producing](../organizations/peter-producing.md) in Stockholm, and chairs Klevgrand Products, a music software company. [1] [2] [3]
 
 ## Quotes
 

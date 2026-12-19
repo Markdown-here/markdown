@@ -19,7 +19,7 @@ country: France
 state: active
 source: tools/dodeca
 added: 2026-12-08
-updated:
+updated: 2026-12-19
 organizations:
   - bearcove
 tags:
@@ -30,7 +30,7 @@ tags:
 
 ## Bio
 
-Better known as fasterthanlime. Amos writes long articles and makes videos about Rust and systems programming, and runs [Bearcove](../organizations/bearcove.md), the company behind [dodeca](../tools/dodeca.md). Before that, worked at itch.io, Netlify, and Fly.io. [1] [2] [4]
+Better known as fasterthanlime, Amos writes long articles and makes videos about Rust and systems programming, and runs [Bearcove](../organizations/bearcove.md), the company behind [dodeca](../tools/dodeca.md). Before that, worked at itch.io, Netlify, and Fly.io. [1] [2] [4]
 
 ## Quotes
 

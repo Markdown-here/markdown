@@ -5,6 +5,7 @@ last_name: Balter
 aliases:
   - 
 slug: ben-balter
+card: Product manager at Cloudflare who spent over a decade at GitHub, where he led a rewrite of GitHub Pages and maintained Jekyll.
 url: https://ben.balter.com/
 image: /media/people/ben-balter.jpg
 vcard: https://ben.balter.com/vcard.vcf
@@ -17,7 +18,7 @@ featured_order: 11
 tagline: ex-GitHub
 source: "c:\notes"
 added: 2026-11-22
-updated: 2026-12-11
+updated: 2026-12-19
 organizations:
   - 
 tags:

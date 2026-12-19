@@ -5,6 +5,7 @@ last_name: Karamian
 aliases:
   - LastTyper88
 slug: yuri-karamian
+card: Runs ArkHost and built HelixNotes, where he maintains the core and ships every release.
 url: https://karamian.am/
 image: https://pbs.twimg.com/profile_images/2125649726691225600/2T7x3O_D_400x400.jpg
 linkedin_id: yuri-karamian
@@ -14,7 +15,7 @@ country: Armenia
 state: active
 source: https://helixnotes.com/contributors
 added: 2026-12-03
-updated: 2026-12-06
+updated: 2026-12-19
 organizations:
   - arkhost
 tags:

@@ -16,7 +16,7 @@ country: Germany
 state: active
 source: tools/nodes
 added: 2026-12-14
-updated:
+updated: 2026-12-19
 organizations:
   - werk-42
 tags:
@@ -27,7 +27,7 @@ tags:
 
 ## Bio
 
-Goes by Nico. Runs [Werk 42](../organizations/werk-42.md) in Munich and is the developer of [Nodes](../tools/nodes.md) on the App Store. Made the first commit to Nodes in March 2025, and works on [swift-markdown-engine](../tools/swift-markdown-engine.md) too. Studies at TUM. [1] [2] [3] [4] [5]
+Runs [Werk 42](../organizations/werk-42.md) in Munich and is the developer of [Nodes](../tools/nodes.md) on the App Store. Goes by Nico. Made the first commit to Nodes in March 2025, and works on [swift-markdown-engine](../tools/swift-markdown-engine.md) too. Studies at TUM. [1] [2] [3] [4] [5]
 
 ## References
 

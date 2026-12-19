@@ -14,7 +14,7 @@ mastodon: https://fosstodon.org/@squidfunk
 state: active
 source: resources/yaml
 added: 2026-11-29
-updated: 2026-12-06
+updated: 2026-12-19
 organizations:
   - zensical-llc
 tags:
@@ -25,7 +25,7 @@ tags:
 
 ## Bio
 
-Founder of [Zensical](../tools/zensical.md). He started [Material for MkDocs](../tools/material-for-mkdocs.md) in 2015 and has led it since. At Zensical he sets product direction and leads the architecture. [1]
+Founder of [Zensical](../tools/zensical.md) and creator of [Material for MkDocs](../tools/material-for-mkdocs.md), which he started in 2015 and still leads. At Zensical he sets product direction and leads the architecture. [1]
 
 ## Quotes
 

@@ -5,6 +5,7 @@ last_name: Haverbeke
 aliases:
   -
 slug: marijn-haverbeke
+card: Made the CodeMirror code editor and the ProseMirror rich-text editor toolkit, and wrote Eloquent JavaScript.
 url: https://marijnhaverbeke.nl/
 mastodon: https://mastodon.social/@marijn
 email: marijn@haverbeke.berlin
@@ -14,7 +15,7 @@ featured_order: 9
 tagline: CodeMirror and ProseMirror
 source: tools/prosemirror
 added: 2026-11-29
-updated: 2026-12-06
+updated: 2026-12-19
 organizations:
   - 
 tags:

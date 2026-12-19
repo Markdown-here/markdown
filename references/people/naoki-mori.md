@@ -5,6 +5,7 @@ last_name: Mori
 aliases:
   - m-naoki-m
 slug: naoki-mori
+card: Software engineer in Tokyo who makes FormatArc, browser tools for converting JSON, YAML, CSV, Markdown, and HTML.
 url: https://m-naoki-m.com
 image: https://avatars.githubusercontent.com/u/194503836?v=4
 github_id: m-naoki-m
@@ -17,7 +18,7 @@ country: Japan
 state: active
 source: tools/formatarc
 added: 2026-12-18
-updated: 
+updated: 2026-12-19
 organizations:
   - 
 tags:

@@ -15,7 +15,7 @@ country: India
 state: active
 source: tools/hedgedoc
 added: 2026-12-03
-updated: 2026-12-06
+updated: 2026-12-19
 organizations:
   - 
 tags:
@@ -26,7 +26,7 @@ tags:
 
 ## Bio
 
-Contributor to [HedgeDoc](../tools/hedgedoc.md), named in the 1.12.3 release. [1]
+Contributor to [HedgeDoc](../tools/hedgedoc.md). [1]
 
 ## References
 

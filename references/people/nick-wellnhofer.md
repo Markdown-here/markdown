@@ -5,6 +5,7 @@ last_name: Wellnhofer
 aliases:
   - nwellnhof
 slug: nick-wellnhofer
+card: Made most of cmark's C library API and its test harness, and maintained libxml2 for about ten years.
 url: https://github.com/nwellnhof
 email: wellnhofer@aevum.de
 image: /media/people/nick-wellnhofer.jpg
@@ -15,7 +16,7 @@ country: Germany
 state: active
 source: Bob
 added: 2026-12-13
-updated:
+updated: 2026-12-19
 organizations:
   - 
 tags:

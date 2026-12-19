@@ -5,6 +5,7 @@ last_name: Boone
 aliases:
   - RockyRoad226
 slug: blake-boone
+card: Designer and developer in Iowa who handles community and outreach for HelixNotes.
 url: https://blakeboone.me/
 image: https://gitlab.com/uploads/-/system/user/avatar/10905956/avatar.png?v=1796545805
 x_id: RockyRoad226
@@ -15,7 +16,7 @@ country: USA
 state: active
 source: https://helixnotes.com/contributors
 added: 2026-12-03
-updated: 2026-12-06
+updated: 2026-12-19
 organizations:
   - 
 tags:

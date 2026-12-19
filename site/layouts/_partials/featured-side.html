@@ -12,7 +12,9 @@
     {{- /* A few words: `tagline:`, or else the first sentence of the Bio */ -}}
     {{- $entry := partial "parse.html" (resources.Get (printf "src/%s" .path)).Content -}}
     {{- $desc := partial "summary.html" $entry.body | replaceRE `\[([^\]]+)\]\([^)]*\)` "$1" | replaceRE "[`*]" "" -}}
+    {{- $desc = $desc | replaceRE `\b(Prof|Dr|Mr|Mrs|Ms|St|Jr|Sr|vs|Inc|Ltd|e\.g|i\.e|[A-Z])\.` "$1\x00" -}}
     {{- with findRESubmatch `^(.+?[.!?])(\s|$)` $desc 1 -}}{{- $desc = index (index . 0) 1 -}}{{- end -}}
+    {{- $desc = replace $desc "\x00" "." -}}
     {{- with $entry.fm.tagline -}}{{- $desc = . -}}{{- end -}}
     {{- /* Sort key: the order number, zero-padded, else "z" and the name */ -}}
     {{- $key := cond (gt (int ($entry.fm.featured_order | default 0)) 0) (printf "%04d" (int $entry.fm.featured_order)) (printf "z%s" (lower .title)) -}}

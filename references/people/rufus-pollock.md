@@ -11,7 +11,7 @@ github_id: rufuspollock
 state: active
 source: tools/flowershow
 added: 2026-12-06
-updated:
+updated: 2026-12-19
 organizations:
   - datopian
 tags:
@@ -22,7 +22,7 @@ tags:
 
 ## Bio
 
-Founder of [Flowershow](../tools/flowershow.md). He also founded the [Open Knowledge Foundation](https://okfn.org/) and [Datopian](../organizations/datopian.md), the company behind Flowershow, and is Datopian's president. [1] [2]
+Founder of [Flowershow](../tools/flowershow.md) and the [Open Knowledge Foundation](https://okfn.org/). He also founded [Datopian](../organizations/datopian.md), the company behind Flowershow, and is Datopian's president. [1] [2]
 
 ## Quotes
 

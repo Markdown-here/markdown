@@ -13,7 +13,7 @@ country: Germany
 state: active
 source: https://www.mkdocs.org/about/release-notes/#maintenance-team
 added: 2026-11-29
-updated: 2026-12-06
+updated: 2026-12-19
 organizations:
   - 
 tags:
@@ -24,7 +24,7 @@ tags:
 
 ## Bio
 
-> Developer in Munich. On the [MkDocs](../tools/mkdocs.md) maintenance team list, which names current and past members. [1] [2]
+> Developer in Munich and a current or past member of the [MkDocs](../tools/mkdocs.md) maintenance team. [1] [2]
 
 ## References
 

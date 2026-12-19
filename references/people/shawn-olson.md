@@ -5,6 +5,7 @@ last_name: Olson
 aliases:
   - locodarwin
 slug: shawn-olson
+card: Contributes bug fixes and Linux build testing to HelixNotes, and is active in its Discord community.
 url:
 image: https://gitlab.com/uploads/-/system/user/avatar/10830441/avatar.png?v=1795534981&width=800
 linkedin_id: shawn-olson-cissp-lead-cca-74b14b8
@@ -15,7 +16,7 @@ country: USA
 state: active
 source: https://helixnotes.com/contributors
 added: 2026-12-03
-updated: 2026-12-06
+updated: 2026-12-19
 organizations:
   - 
 tags:
