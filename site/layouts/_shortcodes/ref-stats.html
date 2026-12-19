@@ -1,0 +1,9 @@
+{{- /*
+  One line with the total of published reference entries and the date the
+  newest one was added or changed, from references.json via ref-stats.html.
+  {{< ref-stats >}}
+*/ -}}
+{{- $s := partial "ref-stats.html" "" -}}
+{{- with $s.count -}}
+<p class="mdh-stats mdh-home-stats">{{ lang.FormatNumber 0 . }} references. Last updated {{ partial "ref-updated.html" $s.updated }}.</p>
+{{- end -}}

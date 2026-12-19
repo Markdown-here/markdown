@@ -1,0 +1,2 @@
+{{- /* A YYYY-MM-DD date as "December 19, 2026", machine-readable in <time> */ -}}
+{{- with . -}}<time datetime="{{ . }}">{{ (time.AsTime .) | time.Format "January 2, 2006" }}</time>{{- end -}}

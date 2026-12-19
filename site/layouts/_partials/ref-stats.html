@@ -1,0 +1,24 @@
+{{- /*
+  Counts and freshness for the reference lists, from references.json (which
+  scripts/build_references.py generates), so every total on the site comes from
+  the same build output. Leaves out entries in `hideStates`, as the lists do.
+
+  {{ $s := partial "ref-stats.html" "tools" }}  one folder
+  {{ $s := partial "ref-stats.html" "" }}       every folder
+
+  Returns `count` (published entries) and `updated` (the newest `added` or
+  `updated` date among them, YYYY-MM-DD, or "" if none).
+*/ -}}
+{{- $hide := site.Params.hideStates | default slice -}}
+{{- $prefix := cond (eq . "") "" (printf "%s/" .) -}}
+{{- $count := 0 -}}
+{{- $updated := "" -}}
+{{- range resources.Get "src/references/references.json" | transform.Unmarshal -}}
+  {{- if and (hasPrefix .id $prefix) (not (in $hide .state)) -}}
+    {{- $count = add $count 1 -}}
+    {{- range slice (.added | default "") (.updated | default "") -}}
+      {{- if gt . $updated }}{{ $updated = . }}{{ end -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+{{- return dict "count" $count "updated" $updated -}}

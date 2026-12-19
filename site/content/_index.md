@@ -28,3 +28,5 @@ description: Learn Markdown and find everything else worth knowing about it.
   {{< home-card title="People" link="people/" folder="people" subtitle="The people who created, shaped, or teach Markdown." >}}
   {{< home-card title="Organizations" link="organizations/" folder="organizations" subtitle="Spec bodies, app developers, companies, and organizations." >}}
 {{< /hextra/feature-grid >}}
+
+{{< ref-stats >}}

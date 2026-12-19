@@ -35,12 +35,12 @@ You never edit web pages and you never commit them. The workflow builds them fre
 | `/courses/markdown-101/exercise-before/`, `exercise-after/` | The exercise files, shown as text to copy |
 | `/courses/markdown-101/cheatsheet/` | [`cheatsheet.md`](../course/markdown-101/cheatsheet.md) |
 | `/courses/markdown-101-microsoft/…` | The same, from the Microsoft edition's deck, slides, cheat sheet, and Teams recap exercise |
-| `/tools/`, `/resources/`, `/people/`, `/organizations/` | Cards built from [`references.json`](../references/references.json): the cached logo from [`media/logos/`](../media/logos/README.md) if there is one, the name, the first sentence of the summary, and the tags. Tools and resources are grouped by type |
+| `/tools/`, `/resources/`, `/people/`, `/organizations/` | Cards built from [`references.json`](../references/references.json): the cached logo from [`media/logos/`](../media/logos/README.md) if there is one, the name, the first sentence of the summary, and the tags. Tools and resources are grouped by type. Under the intro: the number of published entries and the last updated date (the newest `added` or `updated`) |
 | `/tags/`, `/courses/` | Cards too: one per tag with its count, one per course |
 | `/tools/pandoc/` and the other entries | Each entry file in `references/` |
 | `/resources/what-works-where/` | [`markdown-support.md`](../microsoft-atlassian/markdown-support.md), pinned to the top of the Resources list |
 | `/wip/` | [`markdown-history.md`](../history/markdown-history.md): work in progress, in the menu as History |
-| `/` | The home page in [`site/content/_index.md`](../site/content/_index.md) |
+| `/` | The home page in [`site/content/_index.md`](../site/content/_index.md). Its card counts and total come from the same numbers as the lists ([`ref-stats.html`](../site/layouts/_partials/ref-stats.html)) |
 
 **Not on the site:** the course plans (`course/markdown-101/README.md`, `editions/microsoft.md`), `extending.md`, `docs/`, `RELEASING.md`, `references/README.md`, `inbox.md`, `templates/`, and the rest of `microsoft-atlassian/`. Links to them from the site open them on GitHub.
 

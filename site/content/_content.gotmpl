@@ -137,7 +137,7 @@
     {{- if and $isRef (eq $docType "List") -}}
       {{- $folder := path.Base $target.path -}}
       {{- $intro := "" -}}
-      {{- with findRESubmatch `(?m)^(.+?) \d+ entries\.` $content 1 -}}{{- $intro = index (index . 0) 1 -}}{{- end -}}
+      {{- with findRESubmatch `(?m)^(.+?) \d+ entries[.,]` $content 1 -}}{{- $intro = index (index . 0) 1 -}}{{- end -}}
       {{- /* The page's meta description is this one-line intro, not the card text */ -}}
       {{- $description = $intro -}}
       {{- $groups := slice (dict "types" slice "title" "") -}}
@@ -145,6 +145,11 @@
         {{- $groups = slice (dict "types" (slice "App") "title" "Apps") (dict "types" (slice "Service") "title" "Services") (dict "types" (slice "Technology") "title" "Technologies") -}}
       {{- else if eq $folder "resources" -}}
         {{- $groups = slice (dict "types" (slice "Resource" "Technology") "title" "Guides and references") (dict "types" (slice "Book") "title" "Books") (dict "types" (slice "Article" "Post") "title" "Articles and posts") (dict "types" (slice "Video") "title" "Videos") -}}
+      {{- end -}}
+      {{- /* Count and last updated date, from the same build output as the home page cards */ -}}
+      {{- $stats := partial "ref-stats.html" $folder -}}
+      {{- with $stats.count -}}
+        {{- $intro = printf `%s <span class="mdh-stats">%s %s. Last updated %s.</span>` $intro (lang.FormatNumber 0 .) (cond (eq . 1) "entry" "entries") (partial "ref-updated.html" $stats.updated) -}}
       {{- end -}}
       {{- $out := slice $intro -}}
       {{- /* Pinned pages */ -}}
