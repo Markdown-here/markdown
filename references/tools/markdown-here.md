@@ -14,7 +14,7 @@ integrations:
 state: active
 source: resources/best-markdown-editors-linux-itsfoss
 added: 2026-11-29
-updated:
+updated: 2026-12-19
 tags:
   - tool
   - converter
@@ -27,7 +27,7 @@ tags:
 
 ## Summary
 
-Extension for writing email in Markdown. Type Markdown in the compose window, then render it to formatted text before you send. For Chrome, Firefox, Opera, and Thunderbird. MIT licensed.
+[Adam Pritchard](../people/adam-pritchard.md)'s browser extension for writing email in Markdown, separate from this site, markdown.here. Type Markdown in the compose window, then render it to formatted text before you send. For Chrome, Firefox, Opera, and Thunderbird. MIT licensed.
 
 ## Quotes
 
@@ -45,4 +45,3 @@ Extension for writing email in Markdown. Type Markdown in the compose window, th
 ## Notes
 
 - Its wiki has a Markdown cheat sheet that It's FOSS links to from [11 Best Markdown Editors for Linux](../resources/best-markdown-editors-linux-itsfoss.md).
-- Not related to this site, markdown.here, despite the name.

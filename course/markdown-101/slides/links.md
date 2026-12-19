@@ -7,14 +7,14 @@ type: Slide
 **You type:**
 
 ```markdown
-[Markdown Here](https://www.markdown.here/)
+[markdown.here](https://markdown.here/)
 ```
 
 **You get:**
 
 <div class="you-get">
 
-[Markdown Here](https://www.markdown.here/)
+[markdown.here](https://markdown.here/)
 
 </div>
 
