@@ -1149,6 +1149,31 @@
   },
   {
     "type": "Organization",
+    "slug": "ramarya",
+    "title": "Ramarya Technologies",
+    "aliases": [
+      "Ramarya Consultancy",
+      "Ramarya Software Services LLP"
+    ],
+    "url": "https://ramarya.com/",
+    "linkedin_id": "ramarya",
+    "city": "Pathankot",
+    "province": "Punjab",
+    "country": "India",
+    "state": "active",
+    "source": "tools/vb-notes",
+    "added": "2026-12-19",
+    "updated": "",
+    "people": [
+      "lavneet-sharma"
+    ],
+    "tags": [],
+    "featured": false,
+    "id": "organizations/ramarya",
+    "path": "references/organizations/ramarya.md"
+  },
+  {
+    "type": "Organization",
     "slug": "red-sweater",
     "title": "Red Sweater",
     "aliases": [
@@ -4661,6 +4686,32 @@
     "id": "people/laurenz-maedje",
     "title": "Laurenz Mädje",
     "path": "references/people/laurenz-maedje.md"
+  },
+  {
+    "type": "Person",
+    "first_name": "Lavneet",
+    "last_name": "Sharma",
+    "aliases": [],
+    "slug": "lavneet-sharma",
+    "url": "https://lavneet.com/about",
+    "email": "lavneet@ramarya.com",
+    "image": "/media/people/lavneet-sharma.jpg",
+    "github_id": "elavneet",
+    "linkedin_id": "elavneet",
+    "province": "Punjab",
+    "country": "India",
+    "state": "active",
+    "featured": false,
+    "source": "tools/vb-notes",
+    "added": "2026-12-19",
+    "updated": "",
+    "organizations": [
+      "ramarya"
+    ],
+    "tags": [],
+    "id": "people/lavneet-sharma",
+    "title": "Lavneet Sharma",
+    "path": "references/people/lavneet-sharma.md"
   },
   {
     "type": "Person",
@@ -18936,6 +18987,41 @@
     "featured": false,
     "id": "tools/upnote",
     "path": "references/tools/upnote.md"
+  },
+  {
+    "type": "App",
+    "slug": "vb-notes",
+    "title": "VB Notes",
+    "aliases": [],
+    "url": "https://vbnotes.com/",
+    "github_id": "elavneet/vbnotes.com",
+    "organizations": [
+      "ramarya"
+    ],
+    "people": [
+      "lavneet-sharma"
+    ],
+    "integrations": [],
+    "state": "active",
+    "featured": false,
+    "source": "Bob",
+    "added": "2026-12-19",
+    "updated": "",
+    "tags": [
+      "tool",
+      "notes",
+      "editor",
+      "macos",
+      "windows",
+      "linux",
+      "android",
+      "ios",
+      "free",
+      "open-source",
+      "offline"
+    ],
+    "id": "tools/vb-notes",
+    "path": "references/tools/vb-notes.md"
   },
   {
     "type": "App",
