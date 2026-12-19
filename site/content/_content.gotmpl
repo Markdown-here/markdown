@@ -133,10 +133,13 @@
          the first sentence of its summary, and its tags. Tools and resources are
          grouped by type; an entry page's breadcrumb links to its group. Pages pinned
          with `list:` in params.pages come first. */ -}}
+    {{- $description := "" -}}
     {{- if and $isRef (eq $docType "List") -}}
       {{- $folder := path.Base $target.path -}}
       {{- $intro := "" -}}
       {{- with findRESubmatch `(?m)^(.+?) \d+ entries\.` $content 1 -}}{{- $intro = index (index . 0) 1 -}}{{- end -}}
+      {{- /* The page's meta description is this one-line intro, not the card text */ -}}
+      {{- $description = $intro -}}
       {{- $groups := slice (dict "types" slice "title" "") -}}
       {{- if eq $folder "tools" -}}
         {{- $groups = slice (dict "types" (slice "App") "title" "Apps") (dict "types" (slice "Service") "title" "Services") (dict "types" (slice "Technology") "title" "Technologies") -}}
@@ -183,7 +186,6 @@
 
     {{- /* Reference entries: drop sections that only hold an empty "-", "1.", or ">", and
          sections listed in `hideSections` (none by default) */ -}}
-    {{- $description := "" -}}
     {{- if and $isRef (ne $docType "List") -}}
       {{- $description = partial "summary.html" $content -}}
       {{- /* The entry's own url and its profiles (github_id and so on) are shown at the
@@ -293,13 +295,17 @@
         "summary" (partial "site-links.html" (dict "text" . "source" $repoPath "published" $published))
       ) -}}
     {{- end -}}
-    {{- $.AddPage (dict
+    {{- $page := dict
       "path" $target.path
       "kind" $target.kind
       "title" $title
       "weight" $weight
       "params" $params
       "content" (dict "mediaType" "text/markdown" "value" $content)
-    ) -}}
+    -}}
+    {{- /* Also the page's own description, so og:description and twitter:description
+         use it instead of the page summary (on list pages, every card's text) */ -}}
+    {{- with $params.description }}{{ $page = merge $page (dict "description" .) }}{{ end -}}
+    {{- $.AddPage $page -}}
   {{- end -}}
 {{- end -}}
