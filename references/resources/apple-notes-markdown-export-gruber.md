@@ -9,6 +9,7 @@ organizations:
   - 
 date: 2025-06-04
 state: active
+best_for: history
 source: tools/apple-notes
 added: 2026-12-05
 updated: 

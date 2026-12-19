@@ -8,6 +8,7 @@ people:
 organizations:
   - web-dev-simplified
 state: active
+best_for: authoring
 source: https://webdevsimplified.com/markdown-cheat-sheet.html
 added: 2026-12-05
 updated: 

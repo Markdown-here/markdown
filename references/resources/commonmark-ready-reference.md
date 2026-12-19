@@ -14,6 +14,7 @@ format: paperback, ebook
 read: 
 rating: 
 state: active
+best_for: spec
 source: "c:\notes"
 added: 2026-11-22
 updated: 2026-12-02

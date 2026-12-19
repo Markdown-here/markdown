@@ -4,6 +4,7 @@ slug: commonmark-spec
 title: CommonMark Spec
 url: https://spec.commonmark.org/
 state: active
+best_for: spec
 source: personal use
 added: 2026-11-22
 updated: 

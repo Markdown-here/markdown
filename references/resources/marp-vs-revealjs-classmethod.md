@@ -9,6 +9,7 @@ organizations:
   - 
 date: 
 state: broken
+best_for: authoring
 source: web search
 added: 2026-11-22
 updated: 2026-11-23

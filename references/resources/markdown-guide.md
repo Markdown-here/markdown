@@ -4,6 +4,7 @@ slug: markdown-guide
 title: Markdown Guide
 url: https://www.markdownguide.org/
 state: active
+best_for: authoring
 source: personal use
 added: 2026-11-22
 updated: 

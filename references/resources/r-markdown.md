@@ -8,6 +8,7 @@ people:
 organizations:
   - 
 state: active
+best_for: directory
 source: "c:\notes"
 added: 2026-11-22
 updated: 

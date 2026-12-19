@@ -4,6 +4,7 @@ slug: daring-fireball-markdown
 title: Markdown (Daring Fireball)
 url: https://daringfireball.net/projects/markdown/
 state: active
+best_for: spec
 source: personal use
 added: 2026-11-22
 updated: 2026-11-24

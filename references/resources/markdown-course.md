@@ -5,6 +5,7 @@ title: Markdown Course
 url: https://markdowncourse.com/
 email: hi@markdowncourse.com
 state: active
+best_for: authoring
 source: personal use
 added: 2026-12-10
 updated: 

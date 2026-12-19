@@ -8,6 +8,7 @@ people:
 organizations:
   - 
 state: active
+best_for: spec
 source: "c:\notes"
 added: 2026-11-22
 updated: 

@@ -4,6 +4,7 @@ slug: llms-txt
 title: llms.txt
 url: https://llmstxt.org/
 state: watch
+best_for: spec
 source: personal use
 added: 2026-11-22
 updated: 

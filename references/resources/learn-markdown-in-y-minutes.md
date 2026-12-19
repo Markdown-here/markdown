@@ -8,6 +8,7 @@ people:
 organizations:
   - 
 state: active
+best_for: authoring
 source: Bob
 added: 2026-12-11
 updated: 2026-12-11

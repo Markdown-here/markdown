@@ -9,6 +9,7 @@ organizations:
   - wired
 date: 2025-07-01
 state: active
+best_for: authoring
 source: "c:\notes"
 added: 2026-11-22
 updated: 

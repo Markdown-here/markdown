@@ -9,6 +9,7 @@ organizations:
   - 
 format: ebook
 state: active
+best_for: authoring
 source: tools/markdown-mode
 added: 2026-11-29
 updated:

@@ -144,7 +144,10 @@
       {{- if eq $folder "tools" -}}
         {{- $groups = slice (dict "types" (slice "App") "title" "Apps") (dict "types" (slice "Service") "title" "Services") (dict "types" (slice "Technology") "title" "Technologies") -}}
       {{- else if eq $folder "resources" -}}
-        {{- $groups = slice (dict "types" (slice "Resource" "Technology") "title" "Guides and references") (dict "types" (slice "Book") "title" "Books") (dict "types" (slice "Article" "Post") "title" "Articles and posts") (dict "types" (slice "Video") "title" "Videos") -}}
+        {{- /* Resources: grouped by what each is best for (`best_for`), all types mixed.
+             Directories (tool lists, communities, related formats) close the page as a
+             short list of links instead of cards. */ -}}
+        {{- $groups = slice (dict "types" slice "best" "spec" "title" "Canonical specs") (dict "types" slice "best" "authoring" "title" "Practical authoring") (dict "types" slice "best" "history" "title" "Historical context") (dict "types" slice "best" "directory" "title" "Directories and other links" "links" true) -}}
       {{- end -}}
       {{- /* Count and last updated date, from the same build output as the home page cards */ -}}
       {{- $stats := partial "ref-stats.html" $folder -}}
@@ -166,7 +169,7 @@
         {{- $g := . -}}
         {{- $cards := slice -}}
         {{- range $refs -}}
-          {{- if and (hasPrefix .id (printf "%s/" $folder)) (or (not $g.types) (in $g.types .type)) (not (in $hide .state)) -}}
+          {{- if and (hasPrefix .id (printf "%s/" $folder)) (or (not $g.types) (in $g.types .type)) (or (not $g.best) (eq .best_for $g.best)) (not (in $hide .state)) -}}
             {{- $e := . -}}
             {{- $entry := partial "parse.html" (resources.Get (printf "src/%s" $e.path)).Content -}}
             {{- $summary := partial "summary.html" $entry.body | replaceRE `\[([^\]]+)\]\([^)]*\)` "$1" | replaceRE "[`*]" "" -}}
@@ -176,6 +179,7 @@
             {{- $card := partial "card.html" (dict "href" (relURL (printf "%s/" $e.id)) "title" $e.title "desc" $summary "tags" ($e.tags | default slice) "logo" (partial "logo-path.html" $e.id) "photo" (cond (hasPrefix $e.id "people/") ($e.image | default "") "") "featured" $e.featured) -}}
             {{- /* People: featured first, then the rest, each alphabetical */ -}}
             {{- $first := cond (and (eq $folder "people") (eq (printf "%v" $e.featured) "true")) "0" "1" -}}
+            {{- if $g.links -}}{{- $card = printf `<li><a href="%s">%s</a></li>` (relURL (printf "%s/" $e.id)) (htmlEscape $e.title) -}}{{- end -}}
             {{- $cards = $cards | append (dict "sort" (printf "%s %s" $first (lower $e.title)) "card" $card) -}}
           {{- end -}}
         {{- end -}}
@@ -183,7 +187,11 @@
           {{- $html := slice -}}
           {{- range sort . "sort" -}}{{- $html = $html | append .card -}}{{- end -}}
           {{- with $g.title }}{{ $out = $out | append "" (printf "## %s" .) }}{{ end -}}
-          {{- $out = $out | append "" (printf `<div class="mdh-cards">%s</div>` (delimit $html "")) -}}
+          {{- if $g.links -}}
+            {{- $out = $out | append "" (printf `<ul class="mdh-links">%s</ul>` (delimit $html "")) -}}
+          {{- else -}}
+            {{- $out = $out | append "" (printf `<div class="mdh-cards">%s</div>` (delimit $html "")) -}}
+          {{- end -}}
         {{- end -}}
       {{- end -}}
       {{- $content = delimit $out "\n" -}}

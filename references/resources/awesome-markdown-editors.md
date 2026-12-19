@@ -8,6 +8,7 @@ people:
 organizations:
   - 
 state: active
+best_for: directory
 source: tools/edmund
 added: 2026-11-29
 updated:

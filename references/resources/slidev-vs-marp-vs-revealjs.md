@@ -9,6 +9,7 @@ organizations:
   - 
 date: 2026
 state: draft
+best_for: authoring
 source: personal use
 added: 2026-11-22
 updated: 

@@ -8,6 +8,7 @@ people:
 organizations:
   - microsoft
 state: active
+best_for: history
 source: https://www.noteapps.ca/
 added: 2026-11-29
 updated:

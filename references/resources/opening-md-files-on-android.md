@@ -9,6 +9,7 @@ organizations:
   - 
 date: 
 state: active
+best_for: authoring
 source: "c:\notes"
 added: 2026-11-22
 updated: 

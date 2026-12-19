@@ -8,6 +8,7 @@ people:
 organizations:
   - 
 state: draft
+best_for: 
 source: 
 added: 
 updated: 

@@ -8,6 +8,7 @@ people:
 organizations:
   - 
 state: active
+best_for: history
 source: tools/gitwriter
 added: 2026-11-29
 updated:

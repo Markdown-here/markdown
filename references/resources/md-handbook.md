@@ -11,6 +11,7 @@ people:
 organizations:
   - 
 state: active
+best_for: authoring
 source: personal use
 added: 2026-11-29
 updated: 2026-11-30

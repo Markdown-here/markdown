@@ -8,6 +8,7 @@ people:
 organizations:
   - commonmark
 state: active
+best_for: authoring
 source: "c:\notes"
 added: 2026-11-29
 updated:

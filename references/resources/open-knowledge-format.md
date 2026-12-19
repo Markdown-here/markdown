@@ -4,6 +4,7 @@ slug: open-knowledge-format
 title: Open Knowledge Format (OKF)
 url: https://github.com/open-knowledge-format/open-knowledge-format
 state: watch
+best_for: spec
 source: https://cloud.google.com/blog/products/data-analytics/how-the-open-knowledge-format-can-improve-data-sharing
 added: 2026-12-05
 updated: 

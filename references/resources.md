@@ -8,41 +8,39 @@ type: List
 
 Books, specs, guides, articles, and videos about Markdown. 68 entries, last updated 2026-12-18. Schema: [README.md](README.md).
 
+## Canonical specs
+
 | Name | Type | State | Tags | Link |
 |:---|:---|:---|:---|:---|
-| [11 Best Markdown Editors for Linux](resources/best-markdown-editors-linux-itsfoss.md) | Article | active | `#article` `#linux` | <https://itsfoss.com/best-markdown-editors-linux/> |
-| [9to5Mac Reports Apple Notes Will Gain Markdown Export at WWDC, and, You'll Be Unsurprised to Know, I Have Thoughts](resources/apple-notes-markdown-export-gruber.md) | Post | active | `#article` `#free` | <https://daringfireball.net/linked/2025/06/04/apple-notes-markdown> |
-| [A book called Markdown](resources/a-book-called-markdown.md) | Article | active | `#article` `#book` `#macos` `#ios` | <http://www.practicallyefficient.com/2013/03/21/markdown.html> |
-| [AsciiDoc](resources/asciidoc.md) | Technology | active | `#format` | <https://asciidoc.org/> |
-| [Awesome Markdown Editors](resources/awesome-markdown-editors.md) | Resource | active | `#guide` `#free` | <https://github.com/mundimark/awesome-markdown-editors> |
-| [CommonMark Markdown Reference](resources/commonmark-reference.md) | Resource | active | `#cheatsheet` `#beginner` `#free` | <https://commonmark.org/help/> |
-| [CommonMark Markdown Tutorial](resources/commonmark-tutorial.md) | Resource | active | `#tutorial` `#beginner` `#free` | <https://commonmark.org/help/tutorial/> |
 | [CommonMark Ready Reference](resources/commonmark-ready-reference.md) | Book | active | `#book` | <http://www.vsubhash.in/commonmark.html> |
 | [CommonMark Spec](resources/commonmark-spec.md) | Resource | active | `#spec` `#free` `#open-source` | <https://spec.commonmark.org/> |
 | [CommonMark vs GitHub Flavored Markdown (GFM): Differences and Examples](resources/commonmark-vs-gfm-formatarc.md) | Article | active | `#article` `#commonmark` `#free` | <https://formatarc.com/en/blog/commonmark-vs-gfm/> |
+| [GitHub Flavored Markdown Spec](resources/gfm-spec.md) | Resource | active | `#spec` `#free` | <https://github.github.com/gfm/> |
+| [llms.txt](resources/llms-txt.md) | Resource | watch | `#spec` `#ai` `#free` | <https://llmstxt.org/> |
+| [Markdown (Daring Fireball)](resources/daring-fireball-markdown.md) | Resource | active | `#spec` `#free` | <https://daringfireball.net/projects/markdown/> |
+| [Open Knowledge Format (OKF)](resources/open-knowledge-format.md) | Resource | watch | `#spec` `#ai` `#free` | <https://github.com/open-knowledge-format/open-knowledge-format> |
+| [YAML](resources/yaml.md) | Technology | active | `#spec` `#yaml` | <https://yaml.org/> |
+
+## Practical authoring
+
+| Name | Type | State | Tags | Link |
+|:---|:---|:---|:---|:---|
+| [CommonMark Markdown Reference](resources/commonmark-reference.md) | Resource | active | `#cheatsheet` `#beginner` `#free` | <https://commonmark.org/help/> |
+| [CommonMark Markdown Tutorial](resources/commonmark-tutorial.md) | Resource | active | `#tutorial` `#beginner` `#free` | <https://commonmark.org/help/tutorial/> |
 | [Comprehensive Markdown Crash Course](resources/markdown-crash-course-jenks.md) | Video | active | `#video` `#tutorial` `#free` | <https://www.youtube.com/watch?v=FEa2diI2qgA> |
 | [Convert Markdown to HTML with Power Automate](resources/power-automate-markdown-to-html.md) | Video | draft | `#video` `#microsoft` | <https://www.youtube.com/watch?v=_ZnFOkbAcCo> |
-| [Dive Into Markdown](resources/dive-into-markdown.md) | Post | active | `#article` `#history` | <https://daringfireball.net/2004/03/dive_into_markdown> |
 | [Getting Started With Markdown](resources/getting-started-with-markdown.md) | Article | active | `#article` `#beginner` `#cheatsheet` | <https://itsfoss.com/markdown-guide/> |
 | [GitHub Basic Writing and Formatting Syntax](resources/github-basic-writing-syntax.md) | Resource | active | `#guide` `#free` | <https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax> |
-| [GitHub Flavored Markdown Spec](resources/gfm-spec.md) | Resource | active | `#spec` `#free` | <https://github.github.com/gfm/> |
 | [GitHub for Beginners: Getting Started with Markdown](resources/github-for-beginners-markdown.md) | Article | active | `#article` `#tutorial` `#beginner` | <https://github.blog/developer-skills/github/github-for-beginners-getting-started-with-markdown/> |
 | [Guide to Markdown Mode for Emacs](resources/markdown-mode-book.md) | Book | active | `#book` `#paid` | <https://leanpub.com/markdown-mode> |
-| [How Markdown Took Over the World](resources/how-markdown-took-over-the-world.md) | Article | active | `#article` `#history` | <https://www.anildash.com/2026/01/09/how-markdown-took-over-the-world/> |
 | [How to import and export Markdown with Apple Notes in iOS 26](resources/apple-notes-markdown-appleinsider.md) | Article | active | `#article` `#tutorial` `#ios` `#free` | <https://appleinsider.com/inside/ios-26/tips/how-to-import-and-export-markdown-with-apple-notes-in-ios-26> |
 | [How To Import Markdown Into Apple Notes (Markdown In Apple Notes)](resources/import-markdown-into-apple-notes-video.md) | Video | active | `#video` `#tutorial` `#macos` `#ios` `#free` | <https://www.youtube.com/watch?v=wVzHvrqzpFI> |
 | [How to Use Markdown](resources/how-to-use-markdown.md) | Article | active | `#article` `#beginner` | <https://www.wired.com/story/how-to-use-markdown/> |
 | [I compared Marp and Reveal.js with the same content](resources/marp-vs-revealjs-classmethod.md) | Article | broken | `#article` `#slides` | <https://dev.classmethod.jp/articles/marp-vs-revealjs-markdown-presentation-tools-comparison/> |
-| [Introducing Markdown](resources/introducing-markdown.md) | Article | active | `#article` `#history` | <https://daringfireball.net/2004/03/introducing_markdown> |
-| [JotBird](resources/jotbird.md) | Resource | active | `#service` `#web` `#freemium` | <https://www.jotbird.com/> |
 | [Learn Markdown in Y Minutes](resources/learn-markdown-in-y-minutes.md) | Resource | active | `#tutorial` `#cheatsheet` `#beginner` `#free` | <https://learnxinyminutes.com/markdown> |
 | [Learn Markdown reference](resources/learn-markdown-reference.md) | Resource | active | `#guide` `#style-guide` `#microsoft` `#free` | <https://learn.microsoft.com/en-us/contribute/content/markdown-reference> |
 | [Learning Markdown](resources/learning-markdown.md) | Book | active | `#book` |  |
-| [llms.txt](resources/llms-txt.md) | Resource | watch | `#spec` `#ai` `#free` | <https://llmstxt.org/> |
-| [Marcia, Marcia, Markdown](resources/marcia-marcia-markdown.md) | Post | active | `#article` `#history` | <https://daringfireball.net/2004/03/marcia_marcia_markdown> |
 | [Markdown & YAML Cheat Sheet](resources/markdown-yaml-cheat-sheet.md) | Article | active | `#article` `#cheatsheet` `#yaml` | <https://learn-the-web.algonquindesign.ca/topics/markdown-yaml-cheat-sheet/> |
-| [Markdown (Daring Fireball)](resources/daring-fireball-markdown.md) | Resource | active | `#spec` `#free` | <https://daringfireball.net/projects/markdown/> |
-| [Markdown 1.0](resources/markdown-1-0.md) | Post | active | `#article` `#history` | <https://daringfireball.net/2004/08/markdown_10> |
 | [Markdown 101](resources/markdown-101-ramsl.md) | Book | active | `#book` |  |
 | [Markdown best practices (PowerShell docs)](resources/markdown-best-practices-microsoft.md) | Article | active | `#article` `#style-guide` `#microsoft` | <https://learn.microsoft.com/en-us/powershell/scripting/community/contributing/general-markdown> |
 | [Markdown Cheat Sheet](resources/markdown-cheat-sheet-wds.md) | Resource | active | `#cheatsheet` | <https://webdevsimplified.com/markdown-cheat-sheet.html> |
@@ -52,29 +50,46 @@ Books, specs, guides, articles, and videos about Markdown. 68 entries, last upda
 | [Markdown Dreams](resources/markdown-dreams.md) | Book | active | `#book` | <https://www.goodreads.com/book/show/62330915-markdown-dreams> |
 | [Markdown Guide](resources/markdown-guide.md) | Resource | active | `#guide` `#cheatsheet` `#free` | <https://www.markdownguide.org/> |
 | [Markdown Heaven](resources/markdown-heaven.md) | Resource | active | `#guide` `#ai` `#free` | <https://markdownheaven.com/> |
-| [Markdown Licensing](resources/markdown-licensing.md) | Article | active | `#article` `#history` | <https://daringfireball.net/2004/12/markdown_licensing> |
-| [Markdown Mark](resources/markdown-mark.md) | Resource | active | `#free` | <https://github.com/dcurtis/markdown-mark> |
 | [Markdown Overview](resources/fossil-markdown-overview.md) | Resource | active | `#guide` `#free` | <https://fossil-scm.org/home/doc/trunk/src/markdown.md> |
-| [MarkdownList](resources/markdownlist.md) | Resource | active | `#guide` `#free` | <https://markdownlist.com/> |
 | [My Custom CSS & Mermaid Flow Charts](resources/custom-css-mermaid-flow-charts-jenks.md) | Resource | active |  | <https://bryanjenkstech.ck.page/d4ec0713d5> |
-| [Open Knowledge Format (OKF)](resources/open-knowledge-format.md) | Resource | watch | `#spec` `#ai` `#free` | <https://github.com/open-knowledge-format/open-knowledge-format> |
 | [Opening .md files on Android](resources/opening-md-files-on-android.md) | Post | active | `#article` `#android` `#how-to` | <https://www.mixplorer.com/> |
-| [Org mode](resources/org-mode.md) | Technology | draft | `#format` | <https://orgmode.org/> |
 | [Professional Markdown](resources/professional-markdown.md) | Book | active | `#book` | <https://www.amazon.ca/dp/1661669638> |
-| [r/Markdown](resources/r-markdown.md) | Resource | active | `#community` | <https://www.reddit.com/r/Markdown/> |
 | [Roam Markdown Cheatsheet](resources/roam-markdown-cheatsheet.md) | Resource | active | `#cheatsheet` `#ai` `#free` `#open-source` | <https://github.com/2b3pro/roam-research-mcp/blob/main/Roam_Markdown_Cheatsheet.md> |
 | [Slidev vs Marp vs reveal.js: code-first presentations (2026)](resources/slidev-vs-marp-vs-revealjs.md) | Article | draft | `#article` `#slides` `#guide` | <https://www.pkgpulse.com/guides/slidev-vs-marp-vs-revealjs-code-first-presentations-2026> |
-| [Textile](resources/textile.md) | Technology | active | `#format` | <https://textile-lang.com/> |
-| [The epic story of Markdown](resources/epic-story-of-markdown-vergecast.md) | Video | active | `#video` `#history` `#free` | <https://www.youtube.com/watch?v=arjKK7fRtSA> |
-| [The Eternal Truth of Markdown](resources/the-eternal-truth-of-markdown.md) | Article | active | `#article` | <https://www.wired.com/story/the-eternal-truth-of-markdown/> |
 | [The MacSparky Markdown Field Guide](resources/macsparky-markdown-field-guide.md) | Book | active | `#book` `#macos` `#ios` | <https://www.macsparky.com/markdown/> |
 | [The Markdown Guide](resources/the-markdown-guide-book.md) | Book | active | `#book` |  |
 | [The Markdown Handbook](resources/md-handbook.md) | Resource | active | `#guide` `#cheatsheet` `#free` | <https://md-handbook.com/> |
 | [The Only Markdown Crash Course You Will Ever Need](resources/markdown-crash-course-wds-video.md) | Video | active | `#video` `#tutorial` `#free` | <https://www.youtube.com/watch?v=_PPWWRV6gbA> |
-| [Unordered Lists in Markdown](resources/unordered-lists-in-markdown.md) | Post | active | `#article` | <https://daringfireball.net/2017/07/unordered_lists_in_markdown> |
 | [Using Markdown](resources/using-markdown.md) | Book | active | `#book` | <https://www.goodreads.com/book/show/39741949-using-markdown> |
-| [What I Missed: Markdown in OneDrive and SharePoint](resources/markdown-in-onedrive-and-sharepoint.md) | Post | active | `#article` `#microsoft` | <https://www.noteapps.ca/what-i-missed-markdown-in-onedrive-and-sharepoint/> |
 | [What Is Markdown and Why Should You Care](resources/what-is-markdown-vivaldi.md) | Article | active | `#article` `#beginner` | <https://vivaldi.com/blog/markdown-in-vivaldi-notes/> |
-| [What's Up With Markdown](resources/whats-up-with-markdown.md) | Article | active | `#article` `#microsoft` | <https://bob1german.com/2021/05/04/whats-up-with-markdown/> |
 | [Writing in Markdown](resources/writing-in-markdown.md) | Book | active | `#book` | <https://mattgemmell.com/books/writing-in-markdown/> |
-| [YAML](resources/yaml.md) | Technology | active | `#spec` `#yaml` | <https://yaml.org/> |
+
+## Historical context
+
+| Name | Type | State | Tags | Link |
+|:---|:---|:---|:---|:---|
+| [9to5Mac Reports Apple Notes Will Gain Markdown Export at WWDC, and, You'll Be Unsurprised to Know, I Have Thoughts](resources/apple-notes-markdown-export-gruber.md) | Post | active | `#article` `#free` | <https://daringfireball.net/linked/2025/06/04/apple-notes-markdown> |
+| [A book called Markdown](resources/a-book-called-markdown.md) | Article | active | `#article` `#book` `#macos` `#ios` | <http://www.practicallyefficient.com/2013/03/21/markdown.html> |
+| [Dive Into Markdown](resources/dive-into-markdown.md) | Post | active | `#article` `#history` | <https://daringfireball.net/2004/03/dive_into_markdown> |
+| [How Markdown Took Over the World](resources/how-markdown-took-over-the-world.md) | Article | active | `#article` `#history` | <https://www.anildash.com/2026/01/09/how-markdown-took-over-the-world/> |
+| [Introducing Markdown](resources/introducing-markdown.md) | Article | active | `#article` `#history` | <https://daringfireball.net/2004/03/introducing_markdown> |
+| [Marcia, Marcia, Markdown](resources/marcia-marcia-markdown.md) | Post | active | `#article` `#history` | <https://daringfireball.net/2004/03/marcia_marcia_markdown> |
+| [Markdown 1.0](resources/markdown-1-0.md) | Post | active | `#article` `#history` | <https://daringfireball.net/2004/08/markdown_10> |
+| [Markdown Licensing](resources/markdown-licensing.md) | Article | active | `#article` `#history` | <https://daringfireball.net/2004/12/markdown_licensing> |
+| [Textile](resources/textile.md) | Technology | active | `#format` | <https://textile-lang.com/> |
+| [The epic story of Markdown](resources/epic-story-of-markdown-vergecast.md) | Video | active | `#video` `#history` `#free` | <https://www.youtube.com/watch?v=arjKK7fRtSA> |
+| [The Eternal Truth of Markdown](resources/the-eternal-truth-of-markdown.md) | Article | active | `#article` | <https://www.wired.com/story/the-eternal-truth-of-markdown/> |
+| [Unordered Lists in Markdown](resources/unordered-lists-in-markdown.md) | Post | active | `#article` | <https://daringfireball.net/2017/07/unordered_lists_in_markdown> |
+| [What I Missed: Markdown in OneDrive and SharePoint](resources/markdown-in-onedrive-and-sharepoint.md) | Post | active | `#article` `#microsoft` | <https://www.noteapps.ca/what-i-missed-markdown-in-onedrive-and-sharepoint/> |
+| [What's Up With Markdown](resources/whats-up-with-markdown.md) | Article | active | `#article` `#microsoft` | <https://bob1german.com/2021/05/04/whats-up-with-markdown/> |
+
+## Directories and other links
+
+- [11 Best Markdown Editors for Linux](resources/best-markdown-editors-linux-itsfoss.md)
+- [AsciiDoc](resources/asciidoc.md)
+- [Awesome Markdown Editors](resources/awesome-markdown-editors.md)
+- [JotBird](resources/jotbird.md)
+- [Markdown Mark](resources/markdown-mark.md)
+- [MarkdownList](resources/markdownlist.md)
+- [Org mode](resources/org-mode.md)
+- [r/Markdown](resources/r-markdown.md)

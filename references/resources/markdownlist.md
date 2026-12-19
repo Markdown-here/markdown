@@ -12,6 +12,7 @@ people:
 organizations:
   - mango-app-studio
 state: active
+best_for: directory
 source: Bob
 added: 2026-12-11
 updated:

@@ -10,6 +10,7 @@ organizations:
   - 
 date: 2026-06-15
 state: active
+best_for: history
 source: https://youtu.be/arjKK7fRtSA
 added: 2026-12-05
 updated: 

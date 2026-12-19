@@ -10,6 +10,7 @@ people:
 organizations:
   - 
 state: active
+best_for: history
 source: resources/introducing-markdown
 added: 2026-11-29
 updated: 2026-11-30

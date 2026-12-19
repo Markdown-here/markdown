@@ -1,6 +1,8 @@
 {{- /* Hextra v0.13.0's breadcrumb, plus one crumb for a reference entry's type, so a
    tool reads Tools > Apps > Haptic. The type crumb links to that group on the
-   section page (the Tools index groups its cards by type). */ -}}
+   section page (the Tools index groups its cards by type). A resource gets its
+   `best_for` group instead, as the Resources index is grouped that way:
+   Resources > Historical context > Dive Into Markdown. */ -}}
 {{- $page := .page -}}
 {{- $enable := .enable -}}
 {{- $types := dict "App" "Apps" "Service" "Services" "Technology" "Technologies" "Book" "Books" "Article" "Articles" "Post" "Posts" "Video" "Videos" -}}
@@ -8,6 +10,10 @@
 {{- $source := $page.Params.source | default "" -}}
 {{- if and (hasPrefix $source "references/") $page.Params.docType -}}
   {{- with index $types $page.Params.docType -}}{{- $typeCrumb = . -}}{{- end -}}
+  {{- if eq $page.Section "resources" -}}
+    {{- $best := dict "spec" "Canonical specs" "authoring" "Practical authoring" "history" "Historical context" "directory" "Directories and other links" -}}
+    {{- $typeCrumb = index $best ($page.Params.best_for | default "") | default "" -}}
+  {{- end -}}
 {{- end -}}
 {{- if (default $enable $page.Params.breadcrumbs) -}}
   <div class="hx:mt-1.5 hx:flex hx:items-center hx:gap-1 hx:overflow-hidden hx:text-sm hx:text-gray-500 hx:dark:text-gray-400 hx:contrast-more:text-current">
@@ -20,7 +26,7 @@
       {{ end -}}
     {{ end -}}
     {{- with $typeCrumb }}
-      {{- $anchor := cond (eq $page.Section "tools") (printf "#%s" (anchorize .)) "" -}}
+      {{- $anchor := cond (in (slice "tools" "resources") $page.Section) (printf "#%s" (anchorize .)) "" -}}
       <div class="hx:whitespace-nowrap hx:transition-colors hx:min-w-[24px] hx:overflow-hidden hx:text-ellipsis hx:hover:text-gray-900 hx:dark:hover:text-gray-100">
         <a href="{{ $page.Parent.RelPermalink }}{{ $anchor }}" class="hx:inline-block hx:rounded-sm hx:hextra-focus-visible-inset">{{ . }}</a>
       </div>

@@ -8,6 +8,7 @@ people:
 organizations:
   - 
 state: active
+best_for: directory
 source: personal use
 added: 2026-11-28
 updated: 

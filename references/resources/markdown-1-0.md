@@ -9,6 +9,7 @@ organizations:
   - 
 date: 2004-08
 state: active
+best_for: history
 source: "c:\notes"
 added: 2026-11-22
 updated: 

@@ -8,6 +8,7 @@ people:
 organizations:
   - github
 state: active
+best_for: authoring
 source: "Markdown 201 course"
 added: 2026-12-05
 updated:

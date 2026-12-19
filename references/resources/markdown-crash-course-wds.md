@@ -9,6 +9,7 @@ organizations:
   - web-dev-simplified
 date: 2023-06-19
 state: active
+best_for: authoring
 source: https://www.youtube.com/watch?v=_PPWWRV6gbA
 added: 2026-12-05
 updated: 

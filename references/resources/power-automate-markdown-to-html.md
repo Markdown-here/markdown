@@ -8,6 +8,7 @@ people:
 organizations:
   - microsoft
 state: draft
+best_for: authoring
 source: "c:\notes"
 added: 2026-11-22
 updated: 

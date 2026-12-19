@@ -9,6 +9,7 @@ organizations:
   - 
 date: 2025-05-27
 state: active
+best_for: authoring
 source: Bob
 added: 2026-12-11
 updated: 

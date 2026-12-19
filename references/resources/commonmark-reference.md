@@ -8,6 +8,7 @@ people:
 organizations:
   - commonmark
 state: active
+best_for: authoring
 source: "Markdown 101 course"
 added: 2026-12-05
 updated:

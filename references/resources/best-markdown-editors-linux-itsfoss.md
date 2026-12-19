@@ -8,6 +8,7 @@ people:
 organizations:
   - its-foss
 state: active
+best_for: directory
 source: personal use
 added: 2026-11-29
 updated: 

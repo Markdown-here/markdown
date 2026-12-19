@@ -29,6 +29,14 @@ SECTIONS = {
 URL_OPTIONAL = {"Person", "Book"}
 # `featured: yes` highlights an entry on the site. Default no.
 FEATURED_SECTIONS = {"people", "organizations", "tools"}
+# `best_for` sorts resources into the groups on the Resources page. `directory`
+# entries (lists of tools, communities, related formats) go in a short footnote.
+BEST_FOR = {
+    "spec": "Canonical specs",
+    "authoring": "Practical authoring",
+    "history": "Historical context",
+    "directory": "Directories and other links",
+}
 STATES = {"draft", "active", "watch", "stale", "broken", "retired"}
 REQUIRED = ["type", "slug", "state", "source", "added"]
 # Types for documents that aren't reference entries. We define these; see docs/conventions.md.
@@ -95,6 +103,10 @@ def collect():
             added = e.get("added")
             if added and not re.match(r"^\d{4}-\d{2}-\d{2}$", str(added)):
                 errors.append(f"{where}: added must be YYYY-MM-DD")
+            if folder == "resources" and e.get("best_for") not in BEST_FOR:
+                errors.append(f"{where}: best_for must be one of {', '.join(BEST_FOR)}")
+            elif folder != "resources" and e.get("best_for"):
+                errors.append(f"{where}: best_for is only for resources")
             # YAML reads yes/no as true/false. Blank means no.
             featured = e.get("featured", "")
             if featured not in (True, False, ""):
@@ -144,13 +156,31 @@ def render_list(folder, es):
         "| Name | Type | State | Tags | Link |",
         "|:---|:---|:---|:---|:---|",
     ]
-    for e in sorted(es, key=lambda e: title_of(e).lower()):
-        if e.get("state") == "retired":
+    shown = [e for e in sorted(es, key=lambda e: title_of(e).lower()) if e.get("state") != "retired"]
+    if folder != "resources":
+        return "\n".join(lines + table_rows(shown)) + "\n"
+    # Resources: one table per best_for group, then the directories as a short list.
+    lines = lines[:-2]
+    for key, heading in BEST_FOR.items():
+        group = [e for e in shown if e.get("best_for") == key]
+        if not group:
             continue
+        lines += [f"## {heading}", ""]
+        if key == "directory":
+            lines += [f"- [{title_of(e)}]({e['_path']})" for e in group]
+        else:
+            lines += ["| Name | Type | State | Tags | Link |", "|:---|:---|:---|:---|:---|"] + table_rows(group)
+        lines.append("")
+    return "\n".join(lines[:-1]) + "\n"
+
+
+def table_rows(es):
+    rows = []
+    for e in es:
         tags = " ".join(f"`#{t}`" for t in e.get("tags", []) if t != "tool")
         link = f"<{e['url']}>" if e.get("url") else ""
-        lines.append(f"| [{title_of(e)}]({e['_path']}) | {e.get('type', '')} | {e.get('state', '')} | {tags} | {link} |")
-    return "\n".join(lines) + "\n"
+        rows.append(f"| [{title_of(e)}]({e['_path']}) | {e.get('type', '')} | {e.get('state', '')} | {tags} | {link} |")
+    return rows
 
 
 def render_json(entries):
