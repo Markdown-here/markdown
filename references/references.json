@@ -2900,6 +2900,32 @@
   },
   {
     "type": "Person",
+    "first_name": "Claude",
+    "last_name": "Bezeaud",
+    "aliases": [
+      "CEBEDEV"
+    ],
+    "slug": "claude-bezeaud",
+    "url": "",
+    "image": "/media/people/claude-bezeaud.jpg",
+    "x_id": "CEBEDEV",
+    "linkedin_id": "claude-bezeaud-466999401",
+    "medium": "https://medium.com/@lbezeaud",
+    "city": "Annemasse",
+    "country": "France",
+    "state": "active",
+    "source": "tools/steelnote",
+    "added": "2026-12-19",
+    "updated": "",
+    "organizations": [],
+    "tags": [],
+    "featured": false,
+    "id": "people/claude-bezeaud",
+    "title": "Claude Bezeaud",
+    "path": "references/people/claude-bezeaud.md"
+  },
+  {
+    "type": "Person",
     "first_name": "Conor",
     "last_name": "White-Sullivan",
     "aliases": [
@@ -18122,6 +18148,36 @@
     "featured": false,
     "id": "tools/standard-notes",
     "path": "references/tools/standard-notes.md"
+  },
+  {
+    "type": "App",
+    "slug": "steelnote",
+    "title": "SteelNote",
+    "aliases": [
+      "SteelNote - Markdown Notes"
+    ],
+    "url": "https://steelnoteapp.com",
+    "email": "contact@steelnoteapp.com",
+    "organizations": [],
+    "people": [
+      "claude-bezeaud"
+    ],
+    "integrations": [],
+    "state": "active",
+    "source": "https://apps.apple.com/us/app/steelnote-markdown-notes/id6765892871",
+    "added": "2026-12-19",
+    "updated": "",
+    "tags": [
+      "tool",
+      "notes",
+      "ios",
+      "ipados",
+      "macos",
+      "paid"
+    ],
+    "featured": false,
+    "id": "tools/steelnote",
+    "path": "references/tools/steelnote.md"
   },
   {
     "type": "App",
