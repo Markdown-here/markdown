@@ -6,7 +6,6 @@ aliases:
   - 
 slug: alexis-metaireau
 url: https://notmyidea.org/
-image: https://avatars.githubusercontent.com/u/67073?v=4
 email: alexis@notmyidea.org
 github_id: almet
 gitlab: https://gitlab.com/almet
@@ -16,7 +15,7 @@ country: France
 state: active
 source: tools/pelican
 added: 2026-12-18
-updated:
+updated: 2026-12-19
 organizations:
   - 
 tags:
@@ -43,7 +42,7 @@ French developer who created [Pelican](../tools/pelican.md) in 2010 and worked o
 ## Positions
 
 - Independent developer, since 2023
-- Mozilla, Services team, 2011 to 2016
+- Developer, Services team, Mozilla, 2011 to 2016
 
 ## People
 

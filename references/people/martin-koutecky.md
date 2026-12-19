@@ -17,7 +17,7 @@ country: Czech Republic
 state: active
 source: tools/tine
 added: 2026-12-11
-updated: 2026-12-18
+updated: 2026-12-19
 organizations:
   - 
 tags:
@@ -44,7 +44,7 @@ Researcher at the Computer Science Institute of Charles University in Prague, wo
 
 ## Positions
 
-- Computer Science Institute, Faculty of Mathematics and Physics, Charles University
+- Researcher, Computer Science Institute, Faculty of Mathematics and Physics, Charles University
 
 ## People
 

@@ -13,7 +13,7 @@ mastodon: https://ramble.space/@justin
 state: active
 source: tools/pelican
 added: 2026-12-18
-updated:
+updated: 2026-12-19
 organizations:
   - 
 tags:
@@ -40,7 +40,7 @@ Investor, SaaS founder, and open source maintainer who leads [Pelican](../tools/
 
 ## Positions
 
-- Pelican, lead maintainer
+- Lead maintainer, [Pelican](../tools/pelican.md)
 
 ## People
 
