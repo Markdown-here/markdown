@@ -33,7 +33,7 @@
 /* A person's photo, from the image field: a URL on their own site */
 .content .mdh-head .mdh-photo { flex: none; width: 96px; height: 96px; object-fit: cover; border-radius: 50%; margin: 0 0 0 auto; }
 /* Links on the left, the entry's logo at the top right */
-.mdh-head-top { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: start; gap: 0.75rem 1rem; }
+.mdh-head-top { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: start; gap: 0.75rem 1.5rem; }
 .mdh-head-top .mdh-links { grid-column: 1; }
 .mdh-head-top .mdh-photo, .mdh-head-top .mdh-logo { grid-column: 2; grid-row: 1 / span 2; }
 /* On phones: one link per row, the picture floats right, and rows below it
@@ -41,9 +41,15 @@
 @media (max-width: 640px) {
   .mdh-head-top { display: block; }
   .mdh-head-top::after { content: ""; display: block; clear: both; }
-  .content .mdh-head-top .mdh-photo, .content .mdh-head-top .mdh-logo { float: right; margin: 0 0 0.5rem 1rem; }
+  /* .mdh-head in the selector so this beats the logo's margin rule further down */
+  .content .mdh-head .mdh-head-top .mdh-photo, .content .mdh-head .mdh-head-top .mdh-logo { float: right; margin: 0 0 0.75rem 1.25rem; }
   .mdh-head-top .mdh-links { display: block; }
-  .content .mdh-head-top .mdh-links a { display: flex; margin-bottom: 0.35rem; }
+  /* break-word (not the box's anywhere) keeps each link's narrowest width at its
+     full text, so a link too long for the room beside the picture moves below it
+     instead of wrapping mid-word */
+  .content .mdh-head-top .mdh-links a { display: flex; margin-bottom: 0.35rem; overflow-wrap: break-word; }
+  /* A Mastodon handle is long, so it starts below the picture to get the full width */
+  .content .mdh-head-top .mdh-links a.mdh-link-long { clear: right; }
 }
 
 .content .mdh-head .mdh-logo { flex: none; width: 80px; height: 80px; margin: 0 0 0 auto; border-radius: 0.75rem; object-fit: contain; background: #fff; }
