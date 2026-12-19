@@ -48,8 +48,11 @@
      full text, so a link too long for the room beside the picture moves below it
      instead of wrapping mid-word */
   .content .mdh-head-top .mdh-links a { display: flex; margin-bottom: 0.35rem; overflow-wrap: break-word; }
-  /* A Mastodon handle is long, so it starts below the picture to get the full width */
+  /* A Mastodon handle or other long link starts below the picture to get the full width */
   .content .mdh-head-top .mdh-links a.mdh-link-long { clear: right; }
+  /* Without min-width: 0 the text keeps its full width and runs over the picture;
+     with it, text that still doesn't fit wraps inside its own column */
+  .content .mdh-head-top .mdh-links .mdh-link-text { min-width: 0; }
 }
 
 .content .mdh-head .mdh-logo { flex: none; width: 80px; height: 80px; margin: 0 0 0 auto; border-radius: 0.75rem; object-fit: contain; background: #fff; }
