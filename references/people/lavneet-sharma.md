@@ -45,7 +45,7 @@ Entrepreneur and full-stack engineer in Punjab, India, who made [VB Notes](../to
 
 ## Positions
 
-- [Ramarya Technologies](../organizations/ramarya.md) - founder, 2023
+- Founder, [Ramarya Technologies](../organizations/ramarya.md), 2023
 
 ## People
 
