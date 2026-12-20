@@ -8045,6 +8045,27 @@
     "path": "references/resources/epic-story-of-markdown-vergecast.md"
   },
   {
+    "type": "Article",
+    "slug": "flywrite-markdown-glossary",
+    "title": "What is Markdown? (Flywrite glossary)",
+    "url": "https://flywrite.app/glossary/markdown",
+    "people": [],
+    "organizations": [],
+    "date": "2026-11-19",
+    "state": "active",
+    "best_for": "authoring",
+    "source": "Bob",
+    "added": "2026-12-20",
+    "updated": "",
+    "tags": [
+      "article",
+      "beginner",
+      "free"
+    ],
+    "id": "resources/flywrite-markdown-glossary",
+    "path": "references/resources/flywrite-markdown-glossary.md"
+  },
+  {
     "type": "Resource",
     "slug": "fossil-markdown-overview",
     "title": "Markdown Overview",
@@ -11576,6 +11597,32 @@
     "featured": false,
     "id": "tools/flutter-markdown-editor",
     "path": "references/tools/flutter-markdown-editor.md"
+  },
+  {
+    "type": "App",
+    "slug": "flywrite",
+    "title": "Flywrite",
+    "aliases": [],
+    "url": "https://flywrite.app/",
+    "email": "support@flywrite.app",
+    "x_id": "",
+    "organizations": [],
+    "people": [],
+    "integrations": [],
+    "state": "active",
+    "source": "Bob",
+    "added": "2026-12-20",
+    "updated": "",
+    "tags": [
+      "tool",
+      "editor",
+      "macos",
+      "ai",
+      "paid"
+    ],
+    "featured": false,
+    "id": "tools/flywrite",
+    "path": "references/tools/flywrite.md"
   },
   {
     "type": "App",
