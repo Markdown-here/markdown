@@ -52,6 +52,7 @@ To add one, save it in its section's folder as `<slug>.svg`, `<slug>.png`, or `<
 | cloudconvert |  |
 | coffee |  |
 | cogito | <https://cogito.md/apple-icon-light.png> |
+| collabmd |  |
 | composer-md | <https://usecomposer.md/favicon.svg> |
 | csv-to-markdown | <https://csvtomarkdown.com/apple-touch-icon.png> |
 | cyberwriter | <https://cyberwriter.app/images/icon.png> |
