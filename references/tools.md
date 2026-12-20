@@ -85,7 +85,7 @@ Editors, converters, libraries, and services. 413 entries, last updated 2026-12-
 | [Editor.md](tools/editor-md.md) | Technology | active | `#editor` `#library` `#web` `#open-source` | <https://pandao.github.io/editor.md/en.html> |
 | [Editorial](tools/editorial.md) | App | active | `#editor` `#ios` `#ipados` `#paid` | <https://www.omz-software.com/editorial/> |
 | [editxr](tools/editxr.md) | App | active | `#editor` `#cli` | <https://editxr.org/> |
-| [Edmund](tools/edmund.md) | App | active | `#editor` `#macos` | <https://edmund.md/> |
+| [Edmund](tools/edmund.md) | App | active | `#editor` `#macos` `#free` `#open-source` | <https://edmund.md/> |
 | [Effie](tools/effie.md) | App | active | `#editor` `#notes` `#macos` `#windows` `#ios` `#ipados` `#android` | <https://www.effie.pro/> |
 | [Ekphos](tools/ekphos.md) | App | active | `#notes` `#cli` `#open-source` | <https://github.com/nostacks/ekphos> |
 | [Enwrite](tools/enwrite.md) | App | active | `#notes` `#android` | <https://play.google.com/store/apps/details?id=com.chuck.unrealnotepad> |

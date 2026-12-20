@@ -4038,6 +4038,34 @@
   },
   {
     "type": "Person",
+    "first_name": "Ina",
+    "last_name": "Tang",
+    "aliases": [
+      "Yina Tang",
+      "I7T5"
+    ],
+    "slug": "ina-tang",
+    "url": "https://i7t5.com",
+    "image": "https://avatars.githubusercontent.com/u/105357663?v=4",
+    "github_id": "I7T5",
+    "linkedin_id": "yina-Tang",
+    "email": "hello@i7t5.com",
+    "city": "Grove City",
+    "province": "Pennsylvania",
+    "country": "United States",
+    "state": "active",
+    "source": "tools/edmund",
+    "added": "2026-12-20",
+    "updated": "",
+    "organizations": [],
+    "tags": [],
+    "featured": false,
+    "id": "people/ina-tang",
+    "title": "Ina Tang",
+    "path": "references/people/ina-tang.md"
+  },
+  {
+    "type": "Person",
     "first_name": "Inje",
     "last_name": "Lee",
     "aliases": [
@@ -11467,17 +11495,22 @@
     "title": "Edmund",
     "aliases": [],
     "url": "https://edmund.md/",
+    "github_id": "I7T5/Edmund",
     "organizations": [],
-    "people": [],
+    "people": [
+      "ina-tang"
+    ],
     "integrations": [],
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-52/",
     "added": "2026-11-29",
-    "updated": "",
+    "updated": "2026-12-20",
     "tags": [
       "tool",
       "editor",
-      "macos"
+      "macos",
+      "free",
+      "open-source"
     ],
     "featured": false,
     "id": "tools/edmund",
