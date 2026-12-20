@@ -6501,6 +6501,30 @@
   },
   {
     "type": "Person",
+    "first_name": "Shu",
+    "last_name": "Ding",
+    "aliases": [],
+    "slug": "shu-ding",
+    "url": "https://shud.in/",
+    "image": "https://avatars.githubusercontent.com/u/3676859?v=4",
+    "github_id": "shuding",
+    "x_id": "shuding",
+    "linkedin_id": "shuding",
+    "bsky_id": "shud.in",
+    "country": "Singapore",
+    "state": "active",
+    "source": "tools/nextra",
+    "added": "2026-12-20",
+    "updated": "",
+    "organizations": [],
+    "tags": [],
+    "featured": false,
+    "id": "people/shu-ding",
+    "title": "Shu Ding",
+    "path": "references/people/shu-ding.md"
+  },
+  {
+    "type": "Person",
     "first_name": "Simon",
     "last_name": "Carstensen",
     "aliases": [],
@@ -15552,6 +15576,33 @@
     "featured": false,
     "id": "tools/nextcloud-notes",
     "path": "references/tools/nextcloud-notes.md"
+  },
+  {
+    "type": "App",
+    "slug": "nextra",
+    "title": "Nextra",
+    "aliases": [],
+    "url": "https://nextra.site/",
+    "github_id": "shuding/nextra",
+    "organizations": [],
+    "people": [
+      "shu-ding"
+    ],
+    "integrations": [
+      "mdx"
+    ],
+    "state": "active",
+    "source": "https://nextra.site/",
+    "added": "2026-12-20",
+    "updated": "",
+    "tags": [
+      "tool",
+      "static-site",
+      "open-source"
+    ],
+    "featured": false,
+    "id": "tools/nextra",
+    "path": "references/tools/nextra.md"
   },
   {
     "type": "App",
