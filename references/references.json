@@ -1020,11 +1020,12 @@
     "state": "active",
     "source": "personal use",
     "added": "2026-11-22",
-    "updated": "2026-12-13",
+    "updated": "2026-12-20",
     "people": [
       "david-anson",
       "bob-german",
-      "martin-woodward"
+      "martin-woodward",
+      "adam-fourney"
     ],
     "tags": [],
     "featured": false,
@@ -1588,6 +1589,32 @@
   },
   {
     "type": "Organization",
+    "slug": "university-of-waterloo",
+    "title": "University of Waterloo",
+    "aliases": [
+      "UWaterloo"
+    ],
+    "url": "https://uwaterloo.ca/",
+    "city": "Waterloo",
+    "province": "Ontario",
+    "country": "Canada",
+    "state": "active",
+    "source": "people/adam-fourney",
+    "added": "2026-12-20",
+    "updated": "",
+    "people": [
+      "shida-li",
+      "erica-xu",
+      "adam-fourney",
+      "simon-wu"
+    ],
+    "tags": [],
+    "featured": false,
+    "id": "organizations/university-of-waterloo",
+    "path": "references/organizations/university-of-waterloo.md"
+  },
+  {
+    "type": "Organization",
     "slug": "vivaldi-technologies",
     "title": "Vivaldi Technologies",
     "aliases": [
@@ -1983,6 +2010,35 @@
     "id": "people/adam-dullage",
     "title": "Adam Dullage",
     "path": "references/people/adam-dullage.md"
+  },
+  {
+    "type": "Person",
+    "first_name": "Adam",
+    "last_name": "Fourney",
+    "aliases": [
+      "afourney"
+    ],
+    "slug": "adam-fourney",
+    "url": "https://www.adamfourney.com/",
+    "email": "adam@adamfourney.com",
+    "image": "/media/people/adam-fourney.jpg",
+    "github_id": "afourney",
+    "linkedin_id": "adamfourney",
+    "x_id": "adamfourney",
+    "orcid": "https://orcid.org/0000-0002-4986-7794",
+    "state": "active",
+    "featured": false,
+    "source": "tools/markitdown",
+    "added": "2026-12-20",
+    "updated": "",
+    "organizations": [
+      "microsoft",
+      "university-of-waterloo"
+    ],
+    "tags": [],
+    "id": "people/adam-fourney",
+    "title": "Adam Fourney",
+    "path": "references/people/adam-fourney.md"
   },
   {
     "type": "Person",
@@ -3568,8 +3624,10 @@
     "state": "active",
     "source": "https://www.noteapps.ca/",
     "added": "2026-11-29",
-    "updated": "2026-11-30",
-    "organizations": [],
+    "updated": "2026-12-20",
+    "organizations": [
+      "university-of-waterloo"
+    ],
     "tags": [],
     "featured": false,
     "id": "people/erica-xu",
@@ -6672,8 +6730,10 @@
     "state": "active",
     "source": "https://www.noteapps.ca/",
     "added": "2026-11-29",
-    "updated": "2026-12-06",
-    "organizations": [],
+    "updated": "2026-12-20",
+    "organizations": [
+      "university-of-waterloo"
+    ],
     "tags": [],
     "featured": false,
     "id": "people/shida-li",
@@ -6753,6 +6813,35 @@
     "id": "people/simon-carstensen",
     "title": "Simon Carstensen",
     "path": "references/people/simon-carstensen.md"
+  },
+  {
+    "type": "Person",
+    "first_name": "Simon",
+    "last_name": "Wu",
+    "aliases": [
+      "realsimonwu"
+    ],
+    "slug": "simon-wu",
+    "url": "https://www.simonwu.dev",
+    "image": "/media/people/simon-wu.jpg",
+    "github_id": "realsimonwu",
+    "linkedin_id": "realsimonwu",
+    "x_id": "realsimonwu",
+    "city": "Mississauga",
+    "province": "Ontario",
+    "country": "Canada",
+    "state": "active",
+    "featured": false,
+    "source": "tools/highmark",
+    "added": "2026-12-20",
+    "updated": "",
+    "organizations": [
+      "university-of-waterloo"
+    ],
+    "tags": [],
+    "id": "people/simon-wu",
+    "title": "Simon Wu",
+    "path": "references/people/simon-wu.md"
   },
   {
     "type": "Person",
@@ -12414,6 +12503,32 @@
   },
   {
     "type": "App",
+    "slug": "highmark",
+    "title": "HighMark",
+    "aliases": [],
+    "url": "https://github.com/realsimonwu/highmark",
+    "organizations": [],
+    "people": [
+      "simon-wu"
+    ],
+    "integrations": [],
+    "state": "active",
+    "source": "people/simon-wu",
+    "added": "2026-12-20",
+    "updated": "",
+    "tags": [
+      "tool",
+      "editor",
+      "web",
+      "javascript",
+      "open-source"
+    ],
+    "featured": false,
+    "id": "tools/highmark",
+    "path": "references/tools/highmark.md"
+  },
+  {
+    "type": "App",
     "slug": "hike",
     "title": "Hike",
     "aliases": [],
@@ -14598,12 +14713,14 @@
     "organizations": [
       "microsoft"
     ],
-    "people": [],
+    "people": [
+      "adam-fourney"
+    ],
     "integrations": [],
     "state": "active",
     "source": "c:\notes",
     "added": "2026-11-22",
-    "updated": "2026-11-24",
+    "updated": "2026-12-20",
     "tags": [
       "tool",
       "converter",

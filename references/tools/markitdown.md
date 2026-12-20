@@ -8,13 +8,13 @@ url: https://github.com/microsoft/markitdown
 organizations:
   - microsoft
 people:
-  - 
+  - adam-fourney
 integrations:
   - 
 state: active
 source: "c:\notes"
 added: 2026-11-22
-updated: 2026-11-24
+updated: 2026-12-20
 tags:
   - tool
   - converter
@@ -39,6 +39,11 @@ tags:
 ## References
 
 1. <https://github.com/microsoft/markitdown>
+
+## People
+
+- [Adam Fourney](../people/adam-fourney.md) - project lead and main developer, to 2026-12
+- [Gagan Bansal](https://github.com/gagb) - early contributor
 
 ## Organizations
 

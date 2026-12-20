@@ -10,9 +10,9 @@ image: https://obsidian.md/images/team/silver.jpg
 state: active
 source: https://www.noteapps.ca/
 added: 2026-11-29
-updated: 2026-11-30
+updated: 2026-12-20
 organizations:
-  - 
+  - university-of-waterloo
 tags:
   -
 ---
@@ -41,6 +41,10 @@ Co-founder and COO of [Obsidian](../tools/obsidian.md). Goes by @silver. [1]
 ## People
 
 - [Shida Li](shida-li.md) - partner and Obsidian co-founder
+
+## Organizations
+
+- [University of Waterloo](../organizations/university-of-waterloo.md) - studied there
 
 ## Notes
 
