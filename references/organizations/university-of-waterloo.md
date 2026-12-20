@@ -36,8 +36,8 @@ tags:
 
 ## People
 
-- [Shida Li](../people/shida-li.md) - Obsidian co-founder
-- [Erica Xu](../people/erica-xu.md) - Obsidian co-founder
+- [Shida Li](../people/shida-li.md) - [Obsidian](../tools/obsidian.md) co-founder
+- [Erica Xu](../people/erica-xu.md) - [Obsidian](../tools/obsidian.md) co-founder
 - [Adam Fourney](../people/adam-fourney.md) - master's and doctoral degrees
 - [Simon Wu](../people/simon-wu.md) - student, 2022-09 to 2027-05
 
