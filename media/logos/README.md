@@ -193,6 +193,7 @@ To add one, save it in its section's folder as `<slug>.svg`, `<slug>.png`, or `<
 | daring-fireball-markdown | <https://daringfireball.net/graphics/apple-touch-icon.png> |
 | dive-into-markdown | <https://daringfireball.net/graphics/apple-touch-icon.png> |
 | getting-started-with-markdown | <https://itsfoss.com/content/images/size/w256h256/2025/11/android-chrome-512x512.png> |
+| gfm-spec |  |
 | introducing-markdown | <https://daringfireball.net/graphics/apple-touch-icon.png> |
 | jotbird | <https://www.jotbird.com/apple-touch-icon.png> |
 | macsparky-markdown-field-guide | <https://www.macsparky.com/wp-content/uploads/2026/05/cropped-MacSparky-Bolt-1-180x180.png> |
