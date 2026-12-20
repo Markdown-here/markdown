@@ -128,6 +128,7 @@ To add one, save it in its section's folder as `<slug>.svg`, `<slug>.png`, or `<
 | read-the-docs | <https://about.readthedocs.com/theme/img/apple-touch-icon.png> |
 | readdown | <https://heya.studio/readdown/icon.png> |
 | rendermd | <https://www.rendermd.link/icon.png?icon.2qujp74ymy0r1.png> |
+| reproof |  |
 | reveal-js | <https://revealjs.com/images/favicon.svg> |
 | sarala | <https://sarala.solancer.com/assets/icon-180.png> |
 | scrivener | <https://www.literatureandlatte.com/wp-content/uploads/2023/05/favicon.svg> |
@@ -212,6 +213,7 @@ To add one, save it in its section's folder as `<slug>.svg`, `<slug>.png`, or `<
 | khoa-pham | <https://github.com/onmyway133.png> |
 | matt-cone | <https://github.com/mattcone.png> |
 | matt-gemmell | <https://mattgemmell.com/images/favicon-192.png> |
+| matthew-guay |  |
 | sindre-sorhus | <https://github.com/sindresorhus.png> |
 | william-dyer | <http://www.dyrobooks.com/apple-touch-icon.png> |
 

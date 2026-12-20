@@ -5225,6 +5225,30 @@
   },
   {
     "type": "Person",
+    "first_name": "Matthew",
+    "last_name": "Guay",
+    "aliases": [],
+    "slug": "matthew-guay",
+    "url": "https://medium.com/@maguay",
+    "image": "https://miro.medium.com/v2/resize:fill:176:176/1*ToI5Gri1fxSGpb0pBidGXQ.png",
+    "x_id": "maguay",
+    "linkedin_id": "matthewguay",
+    "medium": "https://medium.com/@maguay",
+    "city": "Bangkok",
+    "country": "Thailand",
+    "state": "active",
+    "source": "https://zapier.com/blog/beginner-ultimate-guide-markdown/",
+    "added": "2026-12-19",
+    "updated": "",
+    "organizations": [],
+    "tags": [],
+    "featured": false,
+    "id": "people/matthew-guay",
+    "title": "Matthew Guay",
+    "path": "references/people/matthew-guay.md"
+  },
+  {
+    "type": "Person",
     "first_name": "Mattias",
     "last_name": "Linder",
     "aliases": [
@@ -8526,6 +8550,30 @@
     "path": "references/resources/markdown-licensing.md"
   },
   {
+    "type": "Article",
+    "slug": "markdown-manual-zapier",
+    "title": "Write faster: Your manual to Markdown, the web's simplest plain-text syntax",
+    "url": "https://zapier.com/blog/beginner-ultimate-guide-markdown/",
+    "people": [
+      "matthew-guay"
+    ],
+    "organizations": [],
+    "date": "2025-02-18",
+    "state": "active",
+    "best_for": "authoring",
+    "source": "https://zapier.com/blog/beginner-ultimate-guide-markdown/",
+    "added": "2026-12-19",
+    "updated": "",
+    "tags": [
+      "article",
+      "guide",
+      "beginner",
+      "free"
+    ],
+    "id": "resources/markdown-manual-zapier",
+    "path": "references/resources/markdown-manual-zapier.md"
+  },
+  {
     "type": "Resource",
     "slug": "markdown-mark",
     "title": "Markdown Mark",
@@ -8897,6 +8945,28 @@
     ],
     "id": "resources/the-markdown-guide-book",
     "path": "references/resources/the-markdown-guide-book.md"
+  },
+  {
+    "type": "Resource",
+    "slug": "tiny-markdown-course",
+    "title": "The Tiny Markdown Course",
+    "url": "https://reproof.app/blog/learn-markdown",
+    "people": [
+      "matthew-guay"
+    ],
+    "organizations": [],
+    "date": "2023-01-18",
+    "state": "active",
+    "best_for": "authoring",
+    "source": "Bob",
+    "added": "2026-12-19",
+    "updated": "",
+    "tags": [
+      "tutorial",
+      "beginner"
+    ],
+    "id": "resources/tiny-markdown-course",
+    "path": "references/resources/tiny-markdown-course.md"
   },
   {
     "type": "Post",
@@ -17438,6 +17508,37 @@
   },
   {
     "type": "App",
+    "slug": "reproof",
+    "title": "Reproof",
+    "aliases": [],
+    "url": "https://reproof.app/",
+    "email": "support@reproof.app",
+    "x_id": "reproofapp",
+    "facebook_id": "reproofapp",
+    "city": "Dallas",
+    "province": "Texas",
+    "country": "USA",
+    "organizations": [],
+    "people": [
+      "matthew-guay"
+    ],
+    "integrations": [],
+    "state": "active",
+    "featured": false,
+    "source": "Bob",
+    "added": "2026-12-19",
+    "updated": "",
+    "tags": [
+      "tool",
+      "editor",
+      "web",
+      "freemium"
+    ],
+    "id": "tools/reproof",
+    "path": "references/tools/reproof.md"
+  },
+  {
+    "type": "App",
     "slug": "retext",
     "title": "ReText",
     "aliases": [],
@@ -18628,6 +18729,33 @@
     "featured": false,
     "id": "tools/textexpander",
     "path": "references/tools/textexpander.md"
+  },
+  {
+    "type": "App",
+    "slug": "texts",
+    "title": "Texts",
+    "aliases": [],
+    "url": "http://www.texts.io/",
+    "email": "support@texts.io",
+    "organizations": [],
+    "people": [],
+    "integrations": [
+      "pandoc"
+    ],
+    "state": "stale",
+    "featured": false,
+    "source": "https://zapier.com/blog/beginner-ultimate-guide-markdown/",
+    "added": "2026-12-19",
+    "updated": "",
+    "tags": [
+      "tool",
+      "editor",
+      "macos",
+      "windows",
+      "free"
+    ],
+    "id": "tools/texts",
+    "path": "references/tools/texts.md"
   },
   {
     "type": "App",
