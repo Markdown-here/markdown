@@ -50,6 +50,7 @@ To add one, save it in its section's folder as `<slug>.svg`, `<slug>.png`, or `<
 | cirrus | <https://trycirrus.app/apple-icon.png?apple-icon.0pxfvy52dme03.png> |
 | clearly | <https://clearly.md/apple-touch-icon.png> |
 | cloudconvert |  |
+| coffee |  |
 | cogito | <https://cogito.md/apple-icon-light.png> |
 | composer-md | <https://usecomposer.md/favicon.svg> |
 | csv-to-markdown | <https://csvtomarkdown.com/apple-touch-icon.png> |
