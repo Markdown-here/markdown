@@ -40,6 +40,7 @@ To add one, save it in its section's folder as `<slug>.svg`, `<slug>.png`, or `<
 | caret |  |
 | cirrus | <https://trycirrus.app/apple-icon.png?apple-icon.0pxfvy52dme03.png> |
 | clearly | <https://clearly.md/apple-touch-icon.png> |
+| cloudconvert |  |
 | cogito | <https://cogito.md/apple-icon-light.png> |
 | composer-md | <https://usecomposer.md/favicon.svg> |
 | csv-to-markdown | <https://csvtomarkdown.com/apple-touch-icon.png> |
@@ -211,6 +212,7 @@ To add one, save it in its section's folder as `<slug>.svg`, `<slug>.png`, or `<
 | jeff-porter | <https://github.com/Wordius.png> |
 | jesse-grosjean | <https://github.com/jessegrosjean.png> |
 | john-gruber | <https://daringfireball.net/graphics/apple-touch-icon.png> |
+| josias-montag |  |
 | justin-pot | <https://justinpot.com/wp-content/uploads/2024/08/cropped-headshot-sunglasses-180x180.jpg> |
 | kev-quirk | <https://github.com/kevquirk.png> |
 | khoa-pham | <https://github.com/onmyway133.png> |
@@ -256,6 +258,7 @@ To add one, save it in its section's folder as `<slug>.svg`, `<slug>.png`, or `<
 | information-architects |  |
 | its-foss | <https://github.com/itsfoss.png> |
 | kde |  |
+| lunaweb |  |
 | ma-kom-agentur |  |
 | mazze-studios |  |
 | mango-app-studio |  |
