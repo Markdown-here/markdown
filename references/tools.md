@@ -381,7 +381,7 @@ Editors, converters, libraries, and services. 416 entries, last updated 2026-12-
 | [Tape](tools/tape.md) | App | active | `#notes` `#editor` `#windows` `#macos` `#linux` `#open-source` | <https://tape.a2n.dev/> |
 | [Telescopo](tools/telescopo.md) | App | active | `#editor` `#macos` `#ios` `#ipados` `#freemium` | <https://www.telescopo.app/> |
 | [TextExpander](tools/textexpander.md) | App | active | `#windows` `#macos` `#ios` `#freemium` | <https://textexpander.com/> |
-| [Texts](tools/texts.md) | App | stale | `#stale` `#editor` `#macos` `#windows` `#free` | <http://www.texts.io/> |
+| [Texts](tools/texts.md) | App | stale | `#eol` `#editor` `#macos` `#windows` `#free` | <http://www.texts.io/> |
 | [Tine](tools/tine.md) | App | active | `#notes` `#windows` `#macos` `#linux` `#ios` `#android` `#open-source` `#offline` | <https://tine.page/> |
 | [Tiptap](tools/tiptap.md) | Technology | active | `#library` `#editor` `#open-source` `#freemium` | <https://tiptap.dev/> |
 | [Tokyo Notes](tools/tokyo-notes.md) | App | active | `#notes` `#macos` `#linux` `#open-source` | <https://github.com/tanay1337/tokyo-notes> |
