@@ -7,7 +7,6 @@ aliases:
 slug: vicent-marti
 url: https://strn.cat/
 email: vmg@strn.cat
-image: https://avatars.githubusercontent.com/u/42793?v=4
 x_id: vmg
 github_id: vmg
 city: Madrid
@@ -15,7 +14,7 @@ country: Spain
 state: active
 source: Bob
 added: 2026-12-13
-updated: 2026-12-13
+updated: 2026-12-20
 organizations:
   - commonmark
   - github
