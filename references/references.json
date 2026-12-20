@@ -14323,7 +14323,9 @@
     "organizations": [
       "alpstack-technologies"
     ],
-    "people": [],
+    "people": [
+      "renish-bhaskaran"
+    ],
     "integrations": [],
     "state": "active",
     "featured": false,

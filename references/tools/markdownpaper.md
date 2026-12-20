@@ -9,7 +9,7 @@ email: markdownpaper@alpstack.com
 organizations:
   - alpstack-technologies
 people:
-  - 
+  - renish-bhaskaran
 integrations:
   - 
 state: active
@@ -52,6 +52,10 @@ The web reader is free, and so are a Chrome extension and the `mdpaper` command 
 5. [Microsoft Store](https://apps.microsoft.com/detail/9P15NV9J49F3)
 6. [Chrome Web Store](https://chromewebstore.google.com/detail/ladoockcbkloepeocfhkjlbmjcbffmnh)
 7. [mdpaper on npm](https://www.npmjs.com/package/mdpaper)
+
+## People
+
+- [Renish Bhaskaran](../people/renish-bhaskaran.md) - founder
 
 ## Organizations
 
