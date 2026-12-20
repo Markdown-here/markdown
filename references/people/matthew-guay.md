@@ -5,11 +5,13 @@ last_name: Guay
 aliases:
   - 
 slug: matthew-guay
-url: https://medium.com/@maguay
+url: https://techinch.com/
+email: maguay@techinch.com
 image: https://miro.medium.com/v2/resize:fill:176:176/1*ToI5Gri1fxSGpb0pBidGXQ.png
 x_id: maguay
 linkedin_id: matthewguay
 medium: https://medium.com/@maguay
+hackernews: https://news.ycombinator.com/user?id=maguay
 city: Bangkok
 country: Thailand
 state: active
@@ -26,7 +28,7 @@ tags:
 
 ## Bio
 
-Writer and editor in Bangkok who co-founded the writing app [Reproof](../tools/reproof.md). He wrote Zapier's Markdown guide while a senior editor there, and later *[The Tiny Markdown Course](../resources/tiny-markdown-course.md)*. [1] [2] [3]
+Writer and editor in Bangkok who co-founded the writing app [Reproof](../tools/reproof.md) and writes the blog Techinch. He wrote Zapier's Markdown guide while a senior editor there, and later *[The Tiny Markdown Course](../resources/tiny-markdown-course.md)*. [1] [2] [3]
 
 ## Quotes
 
@@ -41,12 +43,17 @@ Writer and editor in Bangkok who co-founded the writing app [Reproof](../tools/r
 3. <https://reproof.app/about>
 4. <https://x.com/maguay>
 5. <https://www.linkedin.com/in/matthewguay>
+6. <https://techinch.com/> - Blog
+7. <https://news.ycombinator.com/user?id=maguay>
 
 ## Products
 
 - [Reproof](../tools/reproof.md) - App
 - [Write faster: Your manual to Markdown](../resources/markdown-manual-zapier.md) - Article
 - [The Tiny Markdown Course](../resources/tiny-markdown-course.md) - Resource
+- [The story behind Markdown](https://techinch.com/blog/markdown-history) - Post
+- [Deckset: Markdown Simplicity Meets Presentations](https://techinch.com/blog/Deckset) - Post, a review of [Deckset](../tools/deckset.md)
+- [iA Writer: Simple Markdown Writing, Perfected](https://techinch.com/blog/ia-writer) - Post, a review of [iA Writer](../tools/ia-writer.md)
 
 ## Positions
 

@@ -146,7 +146,7 @@ People who created, shaped, or teach Markdown. 233 entries, last updated 2026-12
 | [Matias Fontanini](people/matias-fontanini.md) | Person | active |  | <https://github.com/mfontanini> |
 | [Matt Cone](people/matt-cone.md) | Person | active |  | <https://www.mattcone.com/> |
 | [Matt Gemmell](people/matt-gemmell.md) | Person | active |  | <https://mattgemmell.com/> |
-| [Matthew Guay](people/matthew-guay.md) | Person | active |  | <https://medium.com/@maguay> |
+| [Matthew Guay](people/matthew-guay.md) | Person | active |  | <https://techinch.com/> |
 | [Matthäus Szturc](people/matthaeus-szturc.md) | Person | active |  | <https://mszturc.lernende-organisation.org/en/> |
 | [Mattias Linder](people/mattias-linder.md) | Person | active |  |  |
 | [Max Brunsfeld](people/max-brunsfeld.md) | Person | active |  | <https://zed.dev/team> |

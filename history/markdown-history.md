@@ -11,6 +11,14 @@ width: full
 
 ## CommonMark history
 
+### Before 2004: email, atx, and Textile
+
+Plain-text email had no bold or italics, so people wrapped words in asterisks and underscores, started lists with dashes, and quoted replies with `>`. Gruber told [Matthew Guay](../references/people/matthew-guay.md) that `*this*` and `_this_` were "extremely common" in 1990s email. Markdown made those habits a format. [18]
+
+- In 2002 [Aaron Swartz](../references/people/aaron-swartz.md) wrote atx: a blank line started a paragraph, hashes made headings, underscores made italics, and asterisks made bold. It had no way to write links yet. [18] [19]
+- Also in 2002, Dean Allen released [Textile](../references/resources/textile.md), which aimed for correct typography in HTML. Basecamp used it for formatting. [18]
+- Gruber kept asking Allen to change Textile's syntax. Allen told him to put his ideas in his own format, and Gruber and Swartz worked through Markdown's syntax together. [18]
+
 ### 2004: Markdown
 
 [John Gruber](../references/people/john-gruber.md) released Markdown on 15 March 2004, with [Aaron Swartz](../references/people/aaron-swartz.md) as his collaborator. It came as a [syntax description](../references/resources/daring-fireball-markdown.md) plus a Perl script, Markdown.pl, that turned Markdown into HTML. [1] [2] Markdown.pl was last updated on 17 December 2004. [2]
@@ -92,3 +100,5 @@ Not all of these follow CommonMark. Each one supports its own dialect.
 15. [redcarpet on RubyGems](https://rubygems.org/gems/redcarpet)
 16. <https://github.com/commonmark/cmark>
 17. [The Future of Markdown](https://blog.codinghorror.com/the-future-of-markdown/) - Article, Coding Horror, 2012-10-25
+18. [The story behind Markdown](https://techinch.com/blog/markdown-history) - Post by [Matthew Guay](../references/people/matthew-guay.md), Techinch, 2026-03-27 (first published on the Capiche blog, 2020-10-22)
+19. [atx, the true structured text format](http://www.aaronsw.com/2002/atx/intro) - Aaron Swartz, 2002

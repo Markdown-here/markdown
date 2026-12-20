@@ -44,6 +44,7 @@ Turns a Markdown file into designed slides on Mac, iPhone, and iPad. On the Mac 
 1. <https://www.deckset.com/>
 2. <https://x.com/decksetapp>
 3. <https://github.com/deckset>
+4. [Deckset: Markdown Simplicity Meets Presentations](https://techinch.com/blog/Deckset) - Review by [Matthew Guay](../people/matthew-guay.md), Techinch, 2014-04-23
 
 ## Notes
 

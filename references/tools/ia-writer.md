@@ -40,6 +40,7 @@ Minimal writing app focused on distraction-free writing in Markdown.
 
 1. <https://ia.net/writer>
 2. [iA Writer review on NoteApps.ca](https://www.noteapps.ca/iawriter/)
+3. [iA Writer: Simple Markdown Writing, Perfected](https://techinch.com/blog/ia-writer) - Review by [Matthew Guay](../people/matthew-guay.md), Techinch, 2017-03-25
 
 ## Organizations
 
