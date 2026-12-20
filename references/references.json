@@ -2377,6 +2377,32 @@
   },
   {
     "type": "Person",
+    "first_name": "André",
+    "last_name": "Wanlin",
+    "aliases": [
+      "awanlin",
+      "Ahhhndre"
+    ],
+    "slug": "andre-wanlin",
+    "image": "https://avatars.githubusercontent.com/u/67169551?v=4",
+    "linkedin_id": "andré-wanlin-31a00a16a",
+    "github_id": "awanlin",
+    "city": "Winnipeg",
+    "province": "Manitoba",
+    "country": "Canada",
+    "state": "active",
+    "source": "tools/backstage",
+    "added": "2026-12-20",
+    "updated": "",
+    "organizations": [],
+    "tags": [],
+    "featured": false,
+    "id": "people/andre-wanlin",
+    "title": "André Wanlin",
+    "path": "references/people/andre-wanlin.md"
+  },
+  {
+    "type": "Person",
     "first_name": "Angela",
     "last_name": "Alcorn",
     "aliases": [],
@@ -2588,6 +2614,30 @@
     "id": "people/ben-balter",
     "title": "Ben Balter",
     "path": "references/people/ben-balter.md"
+  },
+  {
+    "type": "Person",
+    "first_name": "Ben",
+    "last_name": "Lambert",
+    "aliases": [
+      "benjdlambert"
+    ],
+    "slug": "ben-lambert",
+    "image": "https://avatars.githubusercontent.com/u/3645856?v=4",
+    "linkedin_id": "benlambert1",
+    "github_id": "benjdlambert",
+    "city": "Stockholm",
+    "country": "Sweden",
+    "state": "active",
+    "source": "tools/backstage",
+    "added": "2026-12-20",
+    "updated": "",
+    "organizations": [],
+    "tags": [],
+    "featured": false,
+    "id": "people/ben-lambert",
+    "title": "Ben Lambert",
+    "path": "references/people/ben-lambert.md"
   },
   {
     "type": "Person",
@@ -3708,6 +3758,30 @@
   },
   {
     "type": "Person",
+    "first_name": "Gary",
+    "last_name": "Niemen",
+    "aliases": [
+      "garyniemen"
+    ],
+    "slug": "gary-niemen",
+    "image": "https://avatars.githubusercontent.com/u/65337273?v=4",
+    "linkedin_id": "garyniemen",
+    "github_id": "garyniemen",
+    "city": "Katrineholm",
+    "country": "Sweden",
+    "state": "active",
+    "source": "tools/backstage",
+    "added": "2026-12-20",
+    "updated": "",
+    "organizations": [],
+    "tags": [],
+    "featured": false,
+    "id": "people/gary-niemen",
+    "title": "Gary Niemen",
+    "path": "references/people/gary-niemen.md"
+  },
+  {
+    "type": "Person",
     "first_name": "George",
     "last_name": "Browning",
     "aliases": [],
@@ -3725,6 +3799,31 @@
     "id": "people/george-browning",
     "title": "George Browning",
     "path": "references/people/george-browning.md"
+  },
+  {
+    "type": "Person",
+    "first_name": "Gerald",
+    "last_name": "Bauer",
+    "aliases": [
+      "geraldb"
+    ],
+    "slug": "gerald-bauer",
+    "url": "https://mundimark.github.io/",
+    "image": "/media/people/gerald-bauer.jpg",
+    "x_id": "geraldbauer",
+    "github_id": "mundimark",
+    "city": "Vienna",
+    "country": "Austria",
+    "state": "active",
+    "source": "personal use",
+    "added": "2026-12-20",
+    "updated": "",
+    "organizations": [],
+    "tags": [],
+    "featured": false,
+    "id": "people/gerald-bauer",
+    "title": "Gerald Bauer",
+    "path": "references/people/gerald-bauer.md"
   },
   {
     "type": "Person",
@@ -4964,6 +5063,30 @@
   },
   {
     "type": "Person",
+    "first_name": "Lee",
+    "last_name": "Mills",
+    "aliases": [
+      "leemills83"
+    ],
+    "slug": "lee-mills",
+    "image": "/media/people/lee-mills.jpg",
+    "linkedin_id": "leeam",
+    "github_id": "leemills83",
+    "city": "Manchester",
+    "country": "UK",
+    "state": "active",
+    "source": "tools/backstage",
+    "added": "2026-12-20",
+    "updated": "",
+    "organizations": [],
+    "tags": [],
+    "featured": false,
+    "id": "people/lee-mills",
+    "title": "Lee Mills",
+    "path": "references/people/lee-mills.md"
+  },
+  {
+    "type": "Person",
     "first_name": "Luca",
     "last_name": "Chen",
     "aliases": [
@@ -6052,6 +6175,28 @@
   },
   {
     "type": "Person",
+    "first_name": "Patrik",
+    "last_name": "Oldsberg",
+    "aliases": [
+      "Rugvip"
+    ],
+    "slug": "patrik-oldsberg",
+    "image": "https://avatars.githubusercontent.com/u/4984472?v=4",
+    "linkedin_id": "patrik-oldsberg",
+    "github_id": "Rugvip",
+    "state": "active",
+    "source": "tools/backstage",
+    "added": "2026-12-20",
+    "updated": "",
+    "organizations": [],
+    "tags": [],
+    "featured": false,
+    "id": "people/patrik-oldsberg",
+    "title": "Patrik Oldsberg",
+    "path": "references/people/patrik-oldsberg.md"
+  },
+  {
+    "type": "Person",
     "first_name": "Patrizio",
     "last_name": "Bekerle",
     "aliases": [],
@@ -6940,6 +7085,28 @@
     "id": "people/sri-venkateswaran",
     "title": "Sri Venkateswaran",
     "path": "references/people/sri-venkateswaran.md"
+  },
+  {
+    "type": "Person",
+    "first_name": "Stefan",
+    "last_name": "Ålund",
+    "aliases": [
+      "stalund"
+    ],
+    "slug": "stefan-alund",
+    "x_id": "stalund",
+    "city": "Stockholm",
+    "country": "Sweden",
+    "state": "active",
+    "source": "tools/backstage",
+    "added": "2026-12-20",
+    "updated": "",
+    "organizations": [],
+    "tags": [],
+    "featured": false,
+    "id": "people/stefan-alund",
+    "title": "Stefan Ålund",
+    "path": "references/people/stefan-alund.md"
   },
   {
     "type": "Person",
@@ -7956,19 +8123,41 @@
     "slug": "awesome-markdown-editors",
     "title": "Awesome Markdown Editors",
     "url": "https://github.com/mundimark/awesome-markdown-editors",
-    "people": [],
+    "people": [
+      "gerald-bauer"
+    ],
     "organizations": [],
     "state": "active",
     "best_for": "directory",
     "source": "tools/edmund",
     "added": "2026-11-29",
-    "updated": "",
+    "updated": "2026-12-20",
     "tags": [
       "guide",
       "free"
     ],
     "id": "resources/awesome-markdown-editors",
     "path": "references/resources/awesome-markdown-editors.md"
+  },
+  {
+    "type": "Article",
+    "slug": "backstage-techdocs-documentation-culture",
+    "title": "Backstage TechDocs: Turning Documentation From Obligation to Culture",
+    "url": "https://drodil.medium.com/backstage-techdocs-turning-documentation-from-obligation-to-culture-38464c53c266",
+    "people": [],
+    "organizations": [],
+    "date": "2026-03-30",
+    "state": "active",
+    "best_for": "authoring",
+    "source": "tools/backstage",
+    "added": "2026-12-20",
+    "updated": "",
+    "tags": [
+      "article",
+      "free"
+    ],
+    "id": "resources/backstage-techdocs-documentation-culture",
+    "path": "references/resources/backstage-techdocs-documentation-culture.md"
   },
   {
     "type": "Article",
@@ -8685,6 +8874,25 @@
     "path": "references/resources/markdown-cheat-sheet-wds.md"
   },
   {
+    "type": "Article",
+    "slug": "markdown-considered-harmful",
+    "title": "markdown considered harmful",
+    "url": "https://medium.com/the-bower/markdown-considered-harmful-495ccfe24a52",
+    "people": [],
+    "organizations": [],
+    "state": "active",
+    "best_for": "history",
+    "source": "people/gerald-bauer",
+    "added": "2026-12-20",
+    "updated": "",
+    "tags": [
+      "article",
+      "free"
+    ],
+    "id": "resources/markdown-considered-harmful",
+    "path": "references/resources/markdown-considered-harmful.md"
+  },
+  {
     "type": "Resource",
     "slug": "markdown-course",
     "title": "Markdown Course",
@@ -9246,6 +9454,26 @@
     ],
     "id": "resources/roam-markdown-cheatsheet",
     "path": "references/resources/roam-markdown-cheatsheet.md"
+  },
+  {
+    "type": "Article",
+    "slug": "say-yes-to-markdown-no-to-ms-word",
+    "title": "Say yes to Markdown, no to MS Word",
+    "url": "https://drodil.medium.com/say-yes-to-markdown-no-to-ms-word-be4692e7a8cd",
+    "people": [],
+    "organizations": [],
+    "date": "2018-03-15",
+    "state": "active",
+    "best_for": "authoring",
+    "source": "people/gerald-bauer",
+    "added": "2026-12-20",
+    "updated": "",
+    "tags": [
+      "article",
+      "free"
+    ],
+    "id": "resources/say-yes-to-markdown-no-to-ms-word",
+    "path": "references/resources/say-yes-to-markdown-no-to-ms-word.md"
   },
   {
     "type": "Article",
@@ -10028,6 +10256,41 @@
     "featured": false,
     "id": "tools/babelmark-2",
     "path": "references/tools/babelmark-2.md"
+  },
+  {
+    "type": "App",
+    "slug": "backstage",
+    "title": "Backstage",
+    "aliases": [
+      "TechDocs"
+    ],
+    "url": "https://backstage.io/",
+    "discord": "https://discord.gg/backstage-687207715902193673",
+    "organizations": [],
+    "people": [
+      "stefan-alund",
+      "lee-mills",
+      "gary-niemen",
+      "patrik-oldsberg",
+      "ben-lambert",
+      "andre-wanlin"
+    ],
+    "integrations": [
+      "mkdocs"
+    ],
+    "state": "active",
+    "featured": false,
+    "source": "people/gerald-bauer",
+    "added": "2026-12-20",
+    "updated": "",
+    "tags": [
+      "tool",
+      "web",
+      "open-source",
+      "free"
+    ],
+    "id": "tools/backstage",
+    "path": "references/tools/backstage.md"
   },
   {
     "type": "App",

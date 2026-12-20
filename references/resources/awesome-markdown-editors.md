@@ -4,14 +4,14 @@ slug: awesome-markdown-editors
 title: Awesome Markdown Editors
 url: https://github.com/mundimark/awesome-markdown-editors
 people:
-  - 
+  - gerald-bauer
 organizations:
   - 
 state: active
 best_for: directory
 source: tools/edmund
 added: 2026-11-29
-updated:
+updated: 2026-12-20
 tags:
   - guide
   - free
@@ -26,6 +26,10 @@ Community list on GitHub of Markdown editors and previewers for Linux, macOS, Wi
 ## References
 
 1. <https://github.com/mundimark/awesome-markdown-editors>
+
+## People
+
+- [Gerald Bauer](../people/gerald-bauer.md) - maintainer, started the list in 2017
 
 ## Notes
 
