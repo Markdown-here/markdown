@@ -5858,6 +5858,28 @@
   },
   {
     "type": "Person",
+    "first_name": "Paul",
+    "last_name": "Thurrott",
+    "aliases": [],
+    "slug": "paul-thurrott",
+    "url": "https://www.thurrott.com/",
+    "x_id": "thurrott",
+    "city": "Lower Macungie",
+    "province": "Pennsylvania",
+    "country": "United States",
+    "state": "active",
+    "source": "https://www.thurrott.com/paul/344936/typecraft-1-0-7-aligns-the-app-with-the-markdown-book",
+    "added": "2026-12-20",
+    "updated": "",
+    "organizations": [],
+    "tags": [],
+    "featured": false,
+    "id": "people/paul-thurrott",
+    "title": "Paul Thurrott",
+    "path": "references/people/paul-thurrott.md"
+  },
+  {
+    "type": "Person",
     "first_name": "Paweł",
     "last_name": "Leks",
     "aliases": [
@@ -12248,7 +12270,7 @@
     "state": "active",
     "source": "c:\notes",
     "added": "2026-11-22",
-    "updated": "2026-12-10",
+    "updated": "2026-12-20",
     "tags": [
       "tool",
       "editor",
@@ -12256,6 +12278,7 @@
       "macos",
       "ios",
       "android",
+      "linux",
       "paid",
       "offline"
     ],
@@ -19047,6 +19070,33 @@
     "featured": false,
     "id": "tools/turndown",
     "path": "references/tools/turndown.md"
+  },
+  {
+    "type": "App",
+    "slug": "typecraft",
+    "title": "Typecraft",
+    "aliases": [],
+    "url": "https://github.com/thurrott/Typecraft",
+    "github_id": "thurrott/Typecraft",
+    "organizations": [],
+    "people": [
+      "paul-thurrott"
+    ],
+    "integrations": [],
+    "state": "active",
+    "source": "https://www.thurrott.com/paul/344936/typecraft-1-0-7-aligns-the-app-with-the-markdown-book",
+    "added": "2026-12-20",
+    "updated": "",
+    "tags": [
+      "tool",
+      "editor",
+      "windows",
+      "macos",
+      "android"
+    ],
+    "featured": false,
+    "id": "tools/typecraft",
+    "path": "references/tools/typecraft.md"
   },
   {
     "type": "App",
