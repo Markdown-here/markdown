@@ -189,6 +189,7 @@ To add one, save it in its section's folder as `<slug>.svg`, `<slug>.png`, or `<
 |---|---|
 | best-markdown-editors-linux-itsfoss | <https://itsfoss.com/content/images/size/w256h256/2025/11/android-chrome-512x512.png> |
 | commonmark-spec |  |
+| commonmark-vs-gfm-formatarc | <https://formatarc.com/apple-icon.png> |
 | daring-fireball-markdown | <https://daringfireball.net/graphics/apple-touch-icon.png> |
 | dive-into-markdown | <https://daringfireball.net/graphics/apple-touch-icon.png> |
 | getting-started-with-markdown | <https://itsfoss.com/content/images/size/w256h256/2025/11/android-chrome-512x512.png> |
