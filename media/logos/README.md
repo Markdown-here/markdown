@@ -223,6 +223,7 @@ To add one, save it in its section's folder as `<slug>.svg`, `<slug>.png`, or `<
 | markdown-cheat-sheet-wds |  |
 | markdown-crash-course-wds |  |
 | markdown-crash-course-wds-video |  |
+| markdown-documentation-best-practices-ibm | IBM 8-bar logo from the <https://www.ibm.com/> masthead |
 | markdown-guide | <https://www.markdownguide.org/assets/favicons/apple-touch-icon.png> |
 | markdown-heaven | <https://markdownheaven.com/apple-touch-icon.png> |
 | markdown-in-onedrive-and-sharepoint | <https://storage.ghost.io/c/cc/ab/ccab8320-6881-4f00-a181-c9547b33ad7a/content/images/size/w256h256/2022/01/color_bgwhite_v_screen---image.png> |
