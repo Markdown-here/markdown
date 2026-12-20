@@ -125,6 +125,7 @@ To add one, save it in its section's folder as `<slug>.svg`, `<slug>.png`, or `<
 | outl | <https://outl.app/apple-touch-icon.png> |
 | pandoc | <https://pandoc.org/pandoc-icon.svg?v=20261007184000> |
 | paper | <https://paper.pro/favicon-1024.png> |
+| pdf-markdown | <https://pdfmarkdown.app/favicon.svg> |
 | pelican | <https://github.com/getpelican/pelican/blob/main/docs/_static/pelican-logo.svg> |
 | pellet | <https://getpellet.app/favicon.svg> |
 | php-markdown |  |
