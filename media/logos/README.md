@@ -188,25 +188,59 @@ To add one, save it in its section's folder as `<slug>.svg`, `<slug>.png`, or `<
 
 | Slug | Source |
 |---|---|
+| a-book-called-markdown | <http://www.practicallyefficient.com/img/logo.svg> |
+| apple-notes-markdown-appleinsider | <https://media.appleinsider.com/v11/icon-512.png> |
+| apple-notes-markdown-export-gruber | <https://daringfireball.net/graphics/apple-touch-icon.png> |
+| asciidoc | <https://asciidoc.org/assets/img/asciidoc-horizontal-color.svg> (mark only) |
+| awesome-markdown-editors | mundimark GitHub avatar |
 | best-markdown-editors-linux-itsfoss | <https://itsfoss.com/content/images/size/w256h256/2025/11/android-chrome-512x512.png> |
+| commonmark-reference | <https://commonmark.org/images/markdown-mark-apple-touch.png> |
 | commonmark-spec |  |
+| commonmark-tutorial | <https://commonmark.org/images/markdown-mark-apple-touch.png> |
 | commonmark-vs-gfm-formatarc | <https://formatarc.com/apple-icon.png> |
 | daring-fireball-markdown | <https://daringfireball.net/graphics/apple-touch-icon.png> |
 | dive-into-markdown | <https://daringfireball.net/graphics/apple-touch-icon.png> |
+| epic-story-of-markdown-vergecast | The Verge YouTube channel avatar |
+| flywrite-markdown-glossary |  |
 | getting-started-with-markdown | <https://itsfoss.com/content/images/size/w256h256/2025/11/android-chrome-512x512.png> |
 | gfm-spec |  |
+| github-basic-writing-syntax |  |
+| github-for-beginners-markdown |  |
+| how-markdown-took-over-the-world | <https://www.anildash.com/images/apple-touch-icon.png> |
+| how-to-use-markdown |  |
+| import-markdown-into-apple-notes-video | Think Tutorial YouTube channel avatar |
 | introducing-markdown | <https://daringfireball.net/graphics/apple-touch-icon.png> |
 | jotbird | <https://www.jotbird.com/apple-touch-icon.png> |
+| learn-markdown-in-y-minutes | <https://learnxinyminutes.com/favicon.ico> |
+| learn-markdown-reference | <https://github.com/microsoft.png> (Microsoft's GitHub organization) |
+| learning-markdown | <https://www.makeuseof.com/public/build/images/favicon-240x240.png> |
 | llms-txt |  |
 | macsparky-markdown-field-guide | <https://www.macsparky.com/wp-content/uploads/2026/05/cropped-MacSparky-Bolt-1-180x180.png> |
 | marcia-marcia-markdown | <https://daringfireball.net/graphics/apple-touch-icon.png> |
 | markdown-1-0 | <https://daringfireball.net/graphics/apple-touch-icon.png> |
+| markdown-best-practices-microsoft | <https://github.com/microsoft.png> (Microsoft's GitHub organization) |
+| markdown-cheat-sheet-wds |  |
+| markdown-crash-course-wds |  |
+| markdown-crash-course-wds-video |  |
 | markdown-guide | <https://www.markdownguide.org/assets/favicons/apple-touch-icon.png> |
+| markdown-heaven | <https://markdownheaven.com/apple-touch-icon.png> |
+| markdown-in-onedrive-and-sharepoint | <https://storage.ghost.io/c/cc/ab/ccab8320-6881-4f00-a181-c9547b33ad7a/content/images/size/w256h256/2022/01/color_bgwhite_v_screen---image.png> |
 | markdown-licensing | <https://daringfireball.net/graphics/apple-touch-icon.png> |
+| markdown-manual-zapier | <https://cdn.zapier.com/zapier/images/favicon.ico> |
+| markdown-mark | <https://github.com/dcurtis/markdown-mark/blob/master/svg/markdown-mark.svg> |
+| markdown-mode-book | <https://leanpub.com/apple-touch-icon.png> |
 | markdown-yaml-cheat-sheet | <https://learn-the-web.algonquindesign.ca/favicon-cheat-sheet.png> |
+| markdownlist | <https://markdownlist.com/apple-icon> |
 | org-mode | <https://orgmode.org/resources/img/favicons/apple-touch-icon.png> |
+| power-automate-markdown-to-html | <https://github.com/microsoft.png> (Microsoft's GitHub organization) |
+| quarto-markdown-basics | <https://github.com/quarto-dev/quarto-web/blob/main/assets/images/favicon.png> |
 | slidev-vs-marp-vs-revealjs | <https://www.pkgpulse.com/apple-icon.png?apple-icon.0ztm5k_6njirf.png> |
+| textile | <https://textile-lang.com/icon.svg> |
+| the-eternal-truth-of-markdown |  |
+| the-markdown-guide-book | <https://www.markdownguide.org/assets/favicons/apple-touch-icon.png> |
+| tiny-markdown-course |  |
 | unordered-lists-in-markdown | <https://daringfireball.net/graphics/apple-touch-icon.png> |
+| what-is-markdown-markdownpaper | <https://markdownpaper.app/icon-180.png> |
 | what-is-markdown-vivaldi | <https://vivaldi.com/wp-content/uploads/cropped-favicon-180x180.png> |
 | writing-in-markdown | <https://mattgemmell.com/images/favicon-192.png> |
 | yaml | <https://yaml.org/assets/favicon.svg> |
