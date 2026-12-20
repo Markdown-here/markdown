@@ -1,0 +1,44 @@
+---
+type: Organization
+slug: alpstack-technologies
+title: Alpstack Technologies
+aliases:
+  - Alpstack
+url: https://alpstack.com/
+linkedin_id: alpstack-technologies
+city: Coimbatore
+province: Tamil Nadu
+country: India
+people:
+  - 
+state: active
+featured: no
+source: tools/markdownpaper
+added: 2026-12-20
+updated:
+tags:
+  - 
+---
+
+# Alpstack Technologies
+
+## Summary
+
+Sole proprietorship in Coimbatore, India, owned by Renish Bhaskaran, that makes [MarkdownPaper](../tools/markdownpaper.md). [1]
+
+## References
+
+1. [MarkdownPaper About](https://markdownpaper.app/about/)
+2. <https://alpstack.com/>
+
+## Products
+
+- [MarkdownPaper](../tools/markdownpaper.md) - App
+
+## People
+
+- Renish Bhaskaran - owner
+
+## Notes
+
+-

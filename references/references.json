@@ -45,6 +45,28 @@
   },
   {
     "type": "Organization",
+    "slug": "alpstack-technologies",
+    "title": "Alpstack Technologies",
+    "aliases": [
+      "Alpstack"
+    ],
+    "url": "https://alpstack.com/",
+    "linkedin_id": "alpstack-technologies",
+    "city": "Coimbatore",
+    "province": "Tamil Nadu",
+    "country": "India",
+    "people": [],
+    "state": "active",
+    "featured": false,
+    "source": "tools/markdownpaper",
+    "added": "2026-12-20",
+    "updated": "",
+    "tags": [],
+    "id": "organizations/alpstack-technologies",
+    "path": "references/organizations/alpstack-technologies.md"
+  },
+  {
+    "type": "Organization",
     "slug": "answer-ai",
     "title": "Answer.AI",
     "aliases": [],
@@ -9103,6 +9125,28 @@
     "path": "references/resources/using-markdown.md"
   },
   {
+    "type": "Resource",
+    "slug": "what-is-markdown-markdownpaper",
+    "title": "What is Markdown?",
+    "url": "https://markdownpaper.app/guides/what-is-markdown/",
+    "people": [],
+    "organizations": [
+      "alpstack-technologies"
+    ],
+    "state": "active",
+    "best_for": "authoring",
+    "source": "tools/markdownpaper",
+    "added": "2026-12-20",
+    "updated": "",
+    "tags": [
+      "guide",
+      "beginner",
+      "free"
+    ],
+    "id": "resources/what-is-markdown-markdownpaper",
+    "path": "references/resources/what-is-markdown-markdownpaper.md"
+  },
+  {
     "type": "Article",
     "slug": "what-is-markdown-vivaldi",
     "title": "What Is Markdown and Why Should You Care",
@@ -14026,6 +14070,37 @@
     "featured": false,
     "id": "tools/markdownpad",
     "path": "references/tools/markdownpad.md"
+  },
+  {
+    "type": "App",
+    "slug": "markdownpaper",
+    "title": "MarkdownPaper",
+    "aliases": [],
+    "url": "https://markdownpaper.app/",
+    "email": "markdownpaper@alpstack.com",
+    "organizations": [
+      "alpstack-technologies"
+    ],
+    "people": [],
+    "integrations": [],
+    "state": "active",
+    "featured": false,
+    "source": "personal use",
+    "added": "2026-12-20",
+    "updated": "",
+    "tags": [
+      "tool",
+      "renderer",
+      "converter",
+      "web",
+      "macos",
+      "windows",
+      "cli",
+      "freemium",
+      "offline"
+    ],
+    "id": "tools/markdownpaper",
+    "path": "references/tools/markdownpaper.md"
   },
   {
     "type": "Service",
