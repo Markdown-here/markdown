@@ -373,6 +373,10 @@ a[class~="hx:bg-primary-600"]:is(:hover, :focus-visible) { background-color: var
 .content .mdh-tag.mdh-tag-alert, .mdh-card-tags .mdh-tag.mdh-tag-alert { color: #d32f2f; background: #ffffff; border-color: #d32f2f; font-weight: 600; }
 .content a.mdh-tag.mdh-tag-alert:hover { color: #b71c1c; border-color: #b71c1c; background: #fff5f5; }
 
+/* stale (no updates in 2+ years): dark text on yellow, a step down from the red eol */
+.content .mdh-tag.mdh-tag-warn, .mdh-card-tags .mdh-tag.mdh-tag-warn { color: #3e2c00; background: #ffd54f; border-color: #ffd54f; font-weight: 600; }
+.content a.mdh-tag.mdh-tag-warn:hover { color: #3e2c00; border-color: #ffca28; background: #ffe082; }
+
 /* Header box links: quiet off-white with a matching icon, green on hover */
 .content .mdh-links a { color: var(--mdh-ink); text-decoration: none; }
 .content .mdh-links a .mdh-social { color: var(--mdh-ink); }

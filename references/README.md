@@ -72,7 +72,8 @@ Each template also keeps its HAL_md-specific fields (`organizations`, `people`, 
 - **Resource type:** `spec` `guide` `tutorial` `cheatsheet` `video` `book` `article` `ai` `service` (a hosted site you use, like JotBird)
 - **Cost:** `free` `paid` `freemium` `open-source`
 - **Use:** `offline` (works without an internet connection)
-- **Status:** `eol` (end of life: its own site or repository says it's discontinued, archived, or no longer maintained). The site shows it in red
+- **Status:** `eol` (end of life: its own site or repository says it's discontinued, archived, or no longer maintained). The site shows it in red.
+  `stale` (no release, commit, or site update in 2 years or more, with no word that it's ended). Goes with `state: stale`. The site shows it in yellow. Use `eol` instead when the maker says it's over, not both.
 
 ## Adding an entry
 

@@ -100,6 +100,11 @@ def collect():
                 errors.append(f"{where}: filename must match slug `{slug}.md`")
             if e.get("state") and e["state"] not in STATES:
                 errors.append(f"{where}: state `{e['state']}` not one of {sorted(STATES)}")
+            tags = e.get("tags") or []
+            if "stale" in tags and e.get("state") != "stale":
+                errors.append(f"{where}: tag `stale` needs `state: stale`")
+            if "stale" in tags and "eol" in tags:
+                errors.append(f"{where}: use `eol` or `stale`, not both")
             added = e.get("added")
             if added and not re.match(r"^\d{4}-\d{2}-\d{2}$", str(added)):
                 errors.append(f"{where}: added must be YYYY-MM-DD")

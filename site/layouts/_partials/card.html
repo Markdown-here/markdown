@@ -9,7 +9,7 @@
    featured (true for `featured: yes`: a green star right after the name,
    clear of the photo). */ -}}
 {{- $tags := slice -}}
-{{- range .tags -}}{{- if and . (ne . "tool") -}}{{- $tags = $tags | append (printf `<span class="mdh-tag%s">%s</span>` (cond (in (slice "eol" "deceased") .) " mdh-tag-alert" "") (htmlEscape .)) -}}{{- end -}}{{- end -}}
+{{- range .tags -}}{{- if and . (ne . "tool") -}}{{- $tags = $tags | append (printf `<span class="mdh-tag%s">%s</span>` (cond (in (slice "eol" "deceased") .) " mdh-tag-alert" (cond (eq . "stale") " mdh-tag-warn" "")) (htmlEscape .)) -}}{{- end -}}{{- end -}}
 {{- $img := "" -}}
 {{- $photo := "" -}}
 {{- with .photo -}}
