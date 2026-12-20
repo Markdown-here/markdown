@@ -67,6 +67,7 @@ To add one, save it in its section's folder as `<slug>.svg`, `<slug>.png`, or `<
 | dillinger | <https://dillinger.io/apple-touch-icon.png> |
 | dinkus | <https://dinkus.textualize.io/assets/img/apple-touch-icon.png> |
 | divan | <https://divan.lumaform.xyz/apple-touch-icon.png> |
+| docmd |  |
 | docusaurus | <https://docusaurus.io/img/docusaurus.png> |
 | dodeca | <https://dodeca.bearcove.eu/favicon.634o024e1e41.svg> |
 | downright | <https://downright.cc/apple-touch-icon.png> |
