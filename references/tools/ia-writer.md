@@ -5,6 +5,10 @@ title: iA Writer
 aliases:
   - 
 url: https://ia.net/writer
+linkedin_id: company/information-architects-gmbh
+youtube_id: iAInc101
+mastodon: https://mastodon.online/@ia
+tiktok: https://www.tiktok.com/@iadotnet
 organizations:
   - information-architects
 people:
