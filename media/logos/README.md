@@ -196,6 +196,7 @@ To add one, save it in its section's folder as `<slug>.svg`, `<slug>.png`, or `<
 | gfm-spec |  |
 | introducing-markdown | <https://daringfireball.net/graphics/apple-touch-icon.png> |
 | jotbird | <https://www.jotbird.com/apple-touch-icon.png> |
+| llms-txt |  |
 | macsparky-markdown-field-guide | <https://www.macsparky.com/wp-content/uploads/2026/05/cropped-MacSparky-Bolt-1-180x180.png> |
 | marcia-marcia-markdown | <https://daringfireball.net/graphics/apple-touch-icon.png> |
 | markdown-1-0 | <https://daringfireball.net/graphics/apple-touch-icon.png> |

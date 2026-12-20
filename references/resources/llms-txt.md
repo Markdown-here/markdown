@@ -3,6 +3,8 @@ type: Resource
 slug: llms-txt
 title: llms.txt
 url: https://llmstxt.org/
+github_id: answerdotai/llms-txt
+x_id: answerdotai
 state: watch
 best_for: spec
 source: personal use
@@ -27,6 +29,8 @@ A proposal for sites to publish a Markdown file that helps LLMs understand them.
 ## References
 
 1. <https://llmstxt.org/>
+2. <https://github.com/answerdotai/llms-txt>
+3. <https://x.com/answerdotai>
 
 ## People
 

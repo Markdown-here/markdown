@@ -8491,6 +8491,8 @@
     "slug": "llms-txt",
     "title": "llms.txt",
     "url": "https://llmstxt.org/",
+    "github_id": "answerdotai/llms-txt",
+    "x_id": "answerdotai",
     "state": "watch",
     "best_for": "spec",
     "source": "personal use",
