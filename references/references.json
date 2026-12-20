@@ -1404,6 +1404,24 @@
   },
   {
     "type": "Organization",
+    "slug": "tolaria-alliance",
+    "title": "Tolaria Alliance",
+    "aliases": [],
+    "url": "https://refactoring.fm/p/introducing-the-tolaria-alliance",
+    "state": "active",
+    "featured": false,
+    "source": "tools/tolaria",
+    "added": "2026-12-20",
+    "updated": "",
+    "people": [
+      "luca-rossi"
+    ],
+    "tags": [],
+    "id": "organizations/tolaria-alliance",
+    "path": "references/organizations/tolaria-alliance.md"
+  },
+  {
+    "type": "Organization",
     "slug": "trendschau-digital",
     "title": "Trendschau Digital",
     "aliases": [
@@ -4785,13 +4803,16 @@
     "image": "/media/people/luca-rossi.jpg",
     "github_id": "LucaRonin",
     "x_id": "lucaronin",
+    "linkedin_id": "lucaronin",
     "city": "Rome",
     "country": "Italy",
     "state": "active",
     "source": "tools/tolaria",
     "added": "2026-12-11",
-    "updated": "",
-    "organizations": [],
+    "updated": "2026-12-20",
+    "organizations": [
+      "tolaria-alliance"
+    ],
     "tags": [],
     "featured": false,
     "id": "people/luca-rossi",
@@ -18954,7 +18975,9 @@
     "url": "https://tolaria.md/",
     "github_id": "refactoringhq/tolaria",
     "x_id": "tolariamd",
-    "organizations": [],
+    "organizations": [
+      "tolaria-alliance"
+    ],
     "people": [
       "luca-rossi"
     ],
@@ -18962,7 +18985,7 @@
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-47/",
     "added": "2026-11-29",
-    "updated": "2026-12-11",
+    "updated": "2026-12-20",
     "tags": [
       "tool",
       "notes",
@@ -18971,6 +18994,7 @@
       "windows",
       "linux",
       "ios",
+      "ipados",
       "free",
       "open-source"
     ],
