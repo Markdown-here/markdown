@@ -55,7 +55,9 @@
     "city": "Coimbatore",
     "province": "Tamil Nadu",
     "country": "India",
-    "people": [],
+    "people": [
+      "renish-bhaskaran"
+    ],
     "state": "active",
     "featured": false,
     "source": "tools/markdownpaper",
@@ -6190,6 +6192,30 @@
     "id": "people/raul-bloch",
     "title": "Raul Bloch",
     "path": "references/people/raul-bloch.md"
+  },
+  {
+    "type": "Person",
+    "first_name": "Renish",
+    "last_name": "Bhaskaran",
+    "aliases": [],
+    "slug": "renish-bhaskaran",
+    "url": "http://renishb.in/",
+    "github_id": "renishb10",
+    "linkedin_id": "renishb",
+    "instagram_id": "renishb10",
+    "medium": "https://medium.com/@renishb10",
+    "state": "active",
+    "source": "tools/markdownpaper",
+    "added": "2026-12-20",
+    "updated": "",
+    "organizations": [
+      "alpstack-technologies"
+    ],
+    "tags": [],
+    "featured": false,
+    "id": "people/renish-bhaskaran",
+    "title": "Renish Bhaskaran",
+    "path": "references/people/renish-bhaskaran.md"
   },
   {
     "type": "Person",
