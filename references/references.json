@@ -8821,6 +8821,25 @@
   },
   {
     "type": "Resource",
+    "slug": "quarto-markdown-basics",
+    "title": "Quarto Markdown Basics",
+    "url": "https://quarto.org/docs/authoring/markdown-basics.html",
+    "people": [],
+    "organizations": [],
+    "state": "active",
+    "best_for": "authoring",
+    "source": "https://quarto.org/docs/authoring/markdown-basics.html",
+    "added": "2026-12-20",
+    "updated": "",
+    "tags": [
+      "guide",
+      "free"
+    ],
+    "id": "resources/quarto-markdown-basics",
+    "path": "references/resources/quarto-markdown-basics.md"
+  },
+  {
+    "type": "Resource",
     "slug": "r-markdown",
     "title": "r/Markdown",
     "url": "https://www.reddit.com/r/Markdown/",
