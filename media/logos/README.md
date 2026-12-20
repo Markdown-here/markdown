@@ -64,6 +64,7 @@ To add one, save it in its section's folder as `<slug>.svg`, `<slug>.png`, or `<
 | fountain | <https://fountain.io/wp-content/uploads/2023/05/fountain-sign-164.png> |
 | futo-notes | <https://notes.futo.tech/screenshots/icon.svg> |
 | gitbook | <https://framerusercontent.com/images/RixubGcwFjRRIx4k36fKy7kV8Y.png> |
+| gramax |  |
 | header | <https://headernotes.com/assets/header-mark.png> |
 | hermesmarkdown | <https://hermesmarkdown.com/apple-icon.png?apple-icon.0j3urgrjkk0jg.png> |
 | hexo | <https://hexo.io/icon/apple-touch-icon-152x152.png> |
