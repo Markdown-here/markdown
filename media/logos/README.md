@@ -30,6 +30,7 @@ To add one, save it in its section's folder as `<slug>.svg`, `<slug>.png`, or `<
 | anytype |  |
 | apex |  |
 | apostrophe |  |
+| apple-notes |  |
 | atom |  |
 | autype | <https://autype.com/apple-touch-icon.png> |
 | backstage | <https://github.com/backstage/backstage/blob/master/microsite/static/img/favicon.svg> |
