@@ -7,7 +7,7 @@ aliases:
 slug: matthew-guay
 url: https://techinch.com/
 email: maguay@techinch.com
-image: https://miro.medium.com/v2/resize:fill:176:176/1*ToI5Gri1fxSGpb0pBidGXQ.png
+image: /media/people/matthew-guay.jpg
 x_id: maguay
 linkedin_id: matthewguay
 medium: https://medium.com/@maguay
