@@ -39,6 +39,7 @@ To add one, save it in its section's folder as `<slug>.svg`, `<slug>.png`, or `<
 | bbedit |  |
 | bear | <https://bear.app/images/website-icons/apple-touch-icon.png> |
 | binderus | <https://www.binderus.com/apple-touch-icon.png> |
+| blackbear |  |
 | bokuchi | <https://bokuchi.com/favicon.svg> |
 | caliu | <https://caliuapp.com/apple-icon.png?apple-icon.557b9dd5.png> |
 | caret |  |
