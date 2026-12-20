@@ -57,6 +57,7 @@ To add one, save it in its section's folder as `<slug>.svg`, `<slug>.png`, or `<
 | cordelia |  |
 | criticmarkup |  |
 | csv-to-markdown | <https://csvtomarkdown.com/apple-touch-icon.png> |
+| curio |  |
 | cyberwriter | <https://cyberwriter.app/images/icon.png> |
 | dackel | <https://dackelapp.com/assets/dackel-apple-touch-icon-c06fd930.png> |
 | deckless | <https://deckless.app/apple-touch-icon.png> |
