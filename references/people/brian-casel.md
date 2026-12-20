@@ -37,6 +37,7 @@ Bootstrapped software founder who makes [Flywrite](../tools/flywrite.md), a Mark
 
 1. <https://briancasel.com/>
 2. <https://flywrite.app/about>
+3. [How Brian Casel Turned 20 Years of Startup Experience into Builder Methods With YouTube, Community, and AI Agents](https://www.nichepursuits.com/brian-casel/) - Article, Niche Pursuits, July 1, 2026
 
 ## Products
 
