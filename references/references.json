@@ -819,8 +819,10 @@
     "state": "active",
     "source": "https://www.noteapps.ca/",
     "added": "2026-11-29",
-    "updated": "2026-12-04",
-    "people": [],
+    "updated": "2026-12-20",
+    "people": [
+      "oliver-reichenstein"
+    ],
     "tags": [],
     "featured": false,
     "id": "organizations/information-architects",
@@ -5800,6 +5802,33 @@
     "id": "people/oleh-prypin",
     "title": "Oleh Prypin",
     "path": "references/people/oleh-prypin.md"
+  },
+  {
+    "type": "Person",
+    "first_name": "Oliver",
+    "last_name": "Reichenstein",
+    "aliases": [],
+    "slug": "oliver-reichenstein",
+    "linkedin_id": "informationarchitect",
+    "threads": "https://www.threads.com/@oreichenstein",
+    "instagram_id": "oreichenstein",
+    "mastodon": "https://mastodon.social/@reichenstein",
+    "github_id": "iaolo",
+    "city": "Dübendorf",
+    "province": "Zurich",
+    "country": "Switzerland",
+    "state": "active",
+    "source": "https://www.linkedin.com/in/informationarchitect",
+    "added": "2026-12-20",
+    "updated": "",
+    "organizations": [
+      "information-architects"
+    ],
+    "tags": [],
+    "featured": false,
+    "id": "people/oliver-reichenstein",
+    "title": "Oliver Reichenstein",
+    "path": "references/people/oliver-reichenstein.md"
   },
   {
     "type": "Person",
@@ -12360,7 +12389,9 @@
     "organizations": [
       "information-architects"
     ],
-    "people": [],
+    "people": [
+      "oliver-reichenstein"
+    ],
     "integrations": [],
     "state": "active",
     "source": "c:\notes",

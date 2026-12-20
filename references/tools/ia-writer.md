@@ -12,7 +12,7 @@ tiktok: https://www.tiktok.com/@iadotnet
 organizations:
   - information-architects
 people:
-  - 
+  - oliver-reichenstein
 integrations:
   - 
 state: active
@@ -50,6 +50,10 @@ Minimal writing app focused on distraction-free writing in Markdown.
 5. [Hello, Linux](https://ia.net/topics/ia-writer-for-linux) - Post, Information Architects, 2026-12-16
 6. [iA Writer and iA Presenter Are Updated for iPhone Duo](https://www.thurrott.com/mobile/ios/343214/ia-writer-and-ia-presenter-are-updated-for-iphone-duo) - Post by [Paul Thurrott](../people/paul-thurrott.md), Thurrott.com, 2026-10-24
 7. [iA Details iA Writer for Linux](https://www.thurrott.com/linux/345002/ia-details-ia-writer-for-linux) - Post by [Paul Thurrott](../people/paul-thurrott.md), Thurrott.com, 2026-12-16
+
+## People
+
+- [Oliver Reichenstein](../people/oliver-reichenstein.md) - founder and CEO/Director, [Information Architects](../organizations/information-architects.md)
 
 ## Organizations
 
