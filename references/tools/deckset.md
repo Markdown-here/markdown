@@ -17,7 +17,7 @@ integrations:
 state: active
 source: tools/deckless
 added: 2026-11-29
-updated: 2026-12-08
+updated: 2026-12-20
 tags:
   - tool
   - slides
