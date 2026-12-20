@@ -150,6 +150,7 @@ To add one, save it in its section's folder as `<slug>.svg`, `<slug>.png`, or `<
 | tape | <https://tape.a2n.dev/favicons/apple-touch-icon.png> |
 | telescopo | <https://www.telescopo.app/images/apple-touch-icon.png> |
 | textexpander | <https://textexpander.com/wp-content/themes/textexpander-web/images/icons/apple-touch-icon-180x180.png> |
+| texts |  |
 | tine | <https://tine.page/favicon.svg> |
 | tiptap | <https://cdn.prod.website-files.com/645a9acecda2e0594fac6126/657b06d9fe0642a8d7efeabc_tiptap_webclip.png> |
 | tolaria | <https://tolaria.md/apple-touch-icon.png> |
