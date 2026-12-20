@@ -55,6 +55,7 @@ To add one, save it in its section's folder as `<slug>.svg`, `<slug>.png`, or `<
 | collabmd |  |
 | composer-md | <https://usecomposer.md/favicon.svg> |
 | cordelia |  |
+| criticmarkup |  |
 | csv-to-markdown | <https://csvtomarkdown.com/apple-touch-icon.png> |
 | cyberwriter | <https://cyberwriter.app/images/icon.png> |
 | dackel | <https://dackelapp.com/assets/dackel-apple-touch-icon-c06fd930.png> |
