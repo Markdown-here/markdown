@@ -207,6 +207,7 @@ To add one, save it in its section's folder as `<slug>.svg`, `<slug>.png`, or `<
 | abhishek-prakash | <https://itsfoss.com/content/images/size/w256h256/2025/11/android-chrome-512x512.png> |
 | ben-balter | <https://ben.balter.com/apple-touch-icon.png> |
 | brett-terpstra | <https://github.com/ttscoff.png> |
+| brian-casel |  |
 | dave-pearson | <https://github.com/davep.png> |
 | david-sparks | <https://www.macsparky.com/wp-content/uploads/2026/05/cropped-MacSparky-Bolt-1-180x180.png> |
 | fletcher-penney | <https://github.com/fletcher.png> |

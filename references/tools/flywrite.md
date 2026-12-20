@@ -10,7 +10,7 @@ x_id:
 organizations:
   - 
 people:
-  - 
+  - brian-casel
 integrations:
   - 
 state: active
@@ -47,7 +47,7 @@ Markdown writing app for Mac with a terminal under the page, so Claude Code, Cod
 
 ## People
 
-- Brian Casel - creator
+- [Brian Casel](../people/brian-casel.md) - creator
 
 ## Notes
 

@@ -2754,6 +2754,26 @@
   },
   {
     "type": "Person",
+    "first_name": "Brian",
+    "last_name": "Casel",
+    "aliases": [],
+    "slug": "brian-casel",
+    "url": "https://briancasel.com/",
+    "x_id": "casjam",
+    "youtube_id": "briancasel",
+    "state": "active",
+    "featured": false,
+    "source": "tools/flywrite",
+    "added": "2026-12-20",
+    "updated": "",
+    "organizations": [],
+    "tags": [],
+    "id": "people/brian-casel",
+    "title": "Brian Casel",
+    "path": "references/people/brian-casel.md"
+  },
+  {
+    "type": "Person",
     "first_name": "Bruno",
     "last_name": "Monteiro",
     "aliases": [
@@ -11607,7 +11627,9 @@
     "email": "support@flywrite.app",
     "x_id": "",
     "organizations": [],
-    "people": [],
+    "people": [
+      "brian-casel"
+    ],
     "integrations": [],
     "state": "active",
     "source": "Bob",

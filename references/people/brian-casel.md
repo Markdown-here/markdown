@@ -1,0 +1,51 @@
+---
+type: Person
+first_name: Brian
+last_name: Casel
+aliases:
+  - 
+slug: brian-casel
+url: https://briancasel.com/
+x_id: casjam
+youtube_id: briancasel
+state: active
+featured: no
+source: tools/flywrite
+added: 2026-12-20
+updated: 
+organizations:
+  - 
+tags:
+  - 
+---
+
+# Brian Casel
+
+## Bio
+
+Bootstrapped software founder who makes [Flywrite](../tools/flywrite.md), a Markdown writing app for working with an AI agent. He writes newsletters, YouTube scripts, and courses for a living, mostly with Claude Code. [1] [2]
+
+> I'm a builder. Also: Designer, marketer, architect, product manager, creator, strategist. Bootstrapper.
+>
+> I've been at it since 2008. Over the years I built a long list of products and businesses in software, services, and education.
+>
+> These days I coach fellow builders through my community and my YouTube channel, while I continue to create new products.
+>
+> From [1]
+
+## References
+
+1. <https://briancasel.com/>
+2. <https://flywrite.app/about>
+
+## Products
+
+- [Flywrite](../tools/flywrite.md) - App
+
+## Positions
+
+- Creator, [Flywrite](../tools/flywrite.md)
+
+## Notes
+
+-
