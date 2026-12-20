@@ -42,6 +42,7 @@ Bootstrapped software founder who makes [Flywrite](../tools/flywrite.md), a Mark
 ## Products
 
 - [Flywrite](../tools/flywrite.md) - App
+- [Builder Methods](https://buildermethods.com/about) - a community of builders
 
 ## Positions
 
