@@ -10571,6 +10571,8 @@
     "title": "Bundled Notes",
     "aliases": [],
     "url": "https://bundlednotes.com/",
+    "email": "support@bundlednotes.com",
+    "playstore_rating": 4.2,
     "organizations": [],
     "people": [
       "xavier-tobin"
@@ -10579,7 +10581,7 @@
     "state": "active",
     "source": "https://www.noteapps.ca/",
     "added": "2026-11-29",
-    "updated": "",
+    "updated": "2026-12-20",
     "tags": [
       "tool",
       "notes",
