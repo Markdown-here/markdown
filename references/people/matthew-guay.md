@@ -28,23 +28,21 @@ tags:
 
 ## Bio
 
-Writer and editor in Bangkok who co-founded the writing app [Reproof](../tools/reproof.md) and writes the blog Techinch. He wrote Zapier's Markdown guide while a senior editor there, and later *[The Tiny Markdown Course](../resources/tiny-markdown-course.md)*. [1] [2] [3]
+Writer and editor in Bangkok who co-founded the writing app [Reproof](../tools/reproof.md) and writes the blog Techinch. He wrote Zapier's Markdown guide while a senior editor there, and later *[The Tiny Markdown Course](../resources/tiny-markdown-course.md)*. [1] [2]
 
 ## Quotes
 
 > Building the writing tool for today's creative writing teams, with ideas from my past decade of working on remote writing teams around the globe.
 >
-> From [5]
+> From LinkedIn
 
 ## References
 
 1. <https://medium.com/@maguay>
-2. <https://zapier.com/blog/beginner-ultimate-guide-markdown/>
-3. <https://reproof.app/about>
-4. <https://x.com/maguay>
-5. <https://www.linkedin.com/in/matthewguay>
-6. <https://techinch.com/> - Blog
-7. <https://news.ycombinator.com/user?id=maguay>
+2. <https://reproof.app/about>
+3. <https://x.com/maguay>
+4. <https://techinch.com/> - Blog
+5. <https://news.ycombinator.com/user?id=maguay>
 
 ## Products
 
@@ -57,8 +55,8 @@ Writer and editor in Bangkok who co-founded the writing app [Reproof](../tools/r
 
 ## Positions
 
-- Co-founder, Pith & Pip [5]
-- Co-founder, [Reproof](../tools/reproof.md), 2021-10 to present [5]
+- Co-founder, Pith & Pip
+- Co-founder, [Reproof](../tools/reproof.md), 2021-10 to present
 - Founding editor, Racket [1]
 - Founding editor, Capiche [1]
 - Senior editor, Zapier [1]
