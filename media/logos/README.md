@@ -63,6 +63,7 @@ To add one, save it in its section's folder as `<slug>.svg`, `<slug>.png`, or `<
 | deckless | <https://deckless.app/apple-touch-icon.png> |
 | deckset |  |
 | devonthink |  |
+| diary-bill-farmer |  |
 | dillinger | <https://dillinger.io/apple-touch-icon.png> |
 | dinkus | <https://dinkus.textualize.io/assets/img/apple-touch-icon.png> |
 | divan | <https://divan.lumaform.xyz/apple-touch-icon.png> |
