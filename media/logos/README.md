@@ -159,6 +159,7 @@ To add one, save it in its section's folder as `<slug>.svg`, `<slug>.png`, or `<
 | tine | <https://tine.page/favicon.svg> |
 | tiptap | <https://cdn.prod.website-files.com/645a9acecda2e0594fac6126/657b06d9fe0642a8d7efeabc_tiptap_webclip.png> |
 | tolaria | <https://tolaria.md/apple-touch-icon.png> |
+| turndown |  |
 | typed | <https://www.mazzestudios.com/_astro/typed.DGG4UOJs_cPl4e.webp> |
 | typemill | <https://typemill.net/media/custom/favicon-180x180.png> |
 | typen | <https://typen.ink/apple-icon.png> |
