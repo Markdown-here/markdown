@@ -6,7 +6,7 @@ aliases:
   - 
 url: https://ms-soft.jp/en/tools/merge2md/
 organizations:
-  - 
+  - musashino-software
 people:
   - 
 integrations:
@@ -14,7 +14,7 @@ integrations:
 state: active
 source: "c:\notes"
 added: 2026-11-29
-updated:
+updated: 2026-12-20
 tags:
   - tool
   - converter
@@ -35,6 +35,11 @@ Free browser tool that combines Markdown and other text files into one `.md` or 
 ## References
 
 1. <https://ms-soft.jp/en/tools/merge2md/>
+2. <https://ms-soft.jp/tools/merge2md>
+
+## Organizations
+
+- [Musashino Software](../organizations/musashino-software.md) - maker
 
 ## Notes
 

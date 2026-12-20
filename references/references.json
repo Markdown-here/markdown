@@ -1074,6 +1074,25 @@
   },
   {
     "type": "Organization",
+    "slug": "musashino-software",
+    "title": "Musashino Software",
+    "aliases": [],
+    "url": "https://ms-soft.jp/",
+    "github_id": "mssoftjp",
+    "x_id": "mssoftjp",
+    "country": "Japan",
+    "state": "active",
+    "source": "tools/merge2md",
+    "added": "2026-12-20",
+    "updated": "",
+    "people": [],
+    "tags": [],
+    "featured": false,
+    "id": "organizations/musashino-software",
+    "path": "references/organizations/musashino-software.md"
+  },
+  {
+    "type": "Organization",
     "slug": "netlify",
     "title": "Netlify",
     "aliases": [],
@@ -15414,13 +15433,15 @@
     "title": "merge2md",
     "aliases": [],
     "url": "https://ms-soft.jp/en/tools/merge2md/",
-    "organizations": [],
+    "organizations": [
+      "musashino-software"
+    ],
     "people": [],
     "integrations": [],
     "state": "active",
     "source": "c:\notes",
     "added": "2026-11-29",
-    "updated": "",
+    "updated": "2026-12-20",
     "tags": [
       "tool",
       "converter",
