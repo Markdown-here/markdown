@@ -74,6 +74,7 @@ To add one, save it in its section's folder as `<slug>.svg`, `<slug>.png`, or `<
 | docusaurus | <https://docusaurus.io/img/docusaurus.png> |
 | dodeca | <https://dodeca.bearcove.eu/favicon.634o024e1e41.svg> |
 | downright | <https://downright.cc/apple-touch-icon.png> |
+| drafting |  |
 | drafts |  |
 | dumbnote |  |
 | edgemark |  |
