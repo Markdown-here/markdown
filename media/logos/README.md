@@ -131,6 +131,7 @@ To add one, save it in its section's folder as `<slug>.svg`, `<slug>.png`, or `<
 | nota | <https://nota.md/assets/icon-safari.png> |
 | notanic | <https://notanic.com/logoOnWhite.svg> |
 | notchpad | <https://notchpad.cashewcrate.com/favicon.svg> |
+| noteapps |  |
 | notebooks | <https://www.notebooksapp.com/apple-touch-icon.png> |
 | notelane | <https://notelane.app/assets/images/apple-touch-icon.png?v=0f4753f7> |
 | notemall | <https://github.com/IndieGoodies/Notemall/blob/main/icon.png> |
@@ -245,7 +246,7 @@ To add one, save it in its section's folder as `<slug>.svg`, `<slug>.png`, or `<
 | markdown-documentation-best-practices-ibm | IBM 8-bar logo from the <https://www.ibm.com/> masthead |
 | markdown-guide | <https://www.markdownguide.org/assets/favicons/apple-touch-icon.png> |
 | markdown-heaven | <https://markdownheaven.com/apple-touch-icon.png> |
-| markdown-in-onedrive-and-sharepoint | <https://storage.ghost.io/c/cc/ab/ccab8320-6881-4f00-a181-c9547b33ad7a/content/images/size/w256h256/2022/01/color_bgwhite_v_screen---image.png> |
+| markdown-in-onedrive-and-sharepoint |  |
 | markdown-licensing | <https://daringfireball.net/graphics/apple-touch-icon.png> |
 | markdown-manual-zapier | <https://cdn.zapier.com/zapier/images/favicon.ico> |
 | markdown-mark | <https://github.com/dcurtis/markdown-mark/blob/master/svg/markdown-mark.svg> |
