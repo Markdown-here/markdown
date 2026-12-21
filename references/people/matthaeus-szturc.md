@@ -11,7 +11,7 @@ github_id: MSzturc
 email: matthaeus@lernende-organisation.org
 city: Cologne
 country: Germany
-state: active
+state: retired
 source: tools/obsidian-advanced-slides
 added: 2026-12-04
 updated: 2026-12-21

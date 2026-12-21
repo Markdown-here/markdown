@@ -12,10 +12,10 @@ people:
   - matthaeus-szturc
 integrations:
   - 
-state: active
+state: retired
 source: https://md-handbook.com/blog/markdown-link-no-6/
 added: 2026-11-29
-updated: 2026-12-04
+updated: 2026-12-21
 tags:
   - tool
   - slides
