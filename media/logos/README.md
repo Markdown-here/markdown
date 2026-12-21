@@ -256,6 +256,7 @@ To add one, save it in its section's folder as `<slug>.svg`, `<slug>.png`, or `<
 | markdown-1-0 | <https://daringfireball.net/graphics/apple-touch-icon.png> |
 | markdown-best-practices-microsoft | <https://github.com/microsoft.png> (Microsoft's GitHub organization) |
 | markdown-cheat-sheet-wds |  |
+| markdown-crash-course-jenks |  |
 | markdown-crash-course-wds |  |
 | markdown-crash-course-wds-video |  |
 | markdown-documentation-best-practices-ibm | IBM 8-bar logo from the <https://www.ibm.com/> masthead |
