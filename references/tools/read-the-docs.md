@@ -26,7 +26,7 @@ tags:
 
 ## Summary
 
-Hosts documentation built from a Git repository. It builds Sphinx and MkDocs projects on every push and keeps a version per branch or tag.
+Hosts documentation built from a Git repository. It builds Sphinx and [MkDocs](mkdocs.md) projects on every push and keeps a version per branch or tag.
 
 ## Quotes
 
