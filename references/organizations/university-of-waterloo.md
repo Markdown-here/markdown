@@ -11,12 +11,13 @@ country: Canada
 state: active
 source: people/adam-fourney
 added: 2026-12-20
-updated: 
+updated: 2026-12-21
 people:
   - shida-li
   - erica-xu
   - adam-fourney
   - simon-wu
+  - jeff-avery
 tags:
   - 
 ---
@@ -29,10 +30,13 @@ tags:
 
 [MarkItDown](../tools/markitdown.md) project lead and main developer [Adam Fourney](../people/adam-fourney.md) earned his M.Math. and Ph.D. in Computer Science from the University of Waterloo before working at Microsoft Research and Microsoft AI at [Microsoft](microsoft.md) (through December 2026).
 
+[Jeff Avery](../people/jeff-avery.md) is an Associate Professor, Teaching Stream in the Cheriton School of Computer Science. He wrote a review of [Ulysses](../tools/ulysses.md) and [Typora](../tools/typora.md) as editors for his Markdown course notes.
+
 ## References
 
 1. <https://uwaterloo.ca/>
 2. <https://www.adamfourney.com/>
+3. <https://cs.uwaterloo.ca/~j2avery/>
 
 ## People
 
@@ -40,6 +44,7 @@ tags:
 - [Erica Xu](../people/erica-xu.md) - [Obsidian](../tools/obsidian.md) co-founder
 - [Adam Fourney](../people/adam-fourney.md) - master's and doctoral degrees
 - [Simon Wu](../people/simon-wu.md) - student, 2022-09 to 2027-05
+- [Jeff Avery](../people/jeff-avery.md) - Associate Professor, Teaching Stream
 
 ## Notes
 

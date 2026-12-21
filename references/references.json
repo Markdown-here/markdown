@@ -1601,12 +1601,13 @@
     "state": "active",
     "source": "people/adam-fourney",
     "added": "2026-12-20",
-    "updated": "",
+    "updated": "2026-12-21",
     "people": [
       "shida-li",
       "erica-xu",
       "adam-fourney",
-      "simon-wu"
+      "simon-wu",
+      "jeff-avery"
     ],
     "tags": [],
     "featured": false,
@@ -4296,6 +4297,34 @@
     "id": "people/jeff-atwood",
     "title": "Jeff Atwood",
     "path": "references/people/jeff-atwood.md"
+  },
+  {
+    "type": "Person",
+    "first_name": "Jeff",
+    "last_name": "Avery",
+    "aliases": [
+      "j2avery"
+    ],
+    "slug": "jeff-avery",
+    "title": "Associate Professor, Teaching Stream",
+    "organizations": [
+      "university-of-waterloo"
+    ],
+    "url": "https://cs.uwaterloo.ca/~j2avery/",
+    "image": "/media/people/jeff-avery.jpg",
+    "linkedin_id": "jfavery",
+    "researchgate": "https://www.researchgate.net/profile/Jeff-Avery",
+    "city": "Waterloo",
+    "province": "Ontario",
+    "country": "Canada",
+    "state": "active",
+    "featured": false,
+    "source": "organizations/university-of-waterloo",
+    "added": "2026-12-21",
+    "updated": "",
+    "tags": [],
+    "id": "people/jeff-avery",
+    "path": "references/people/jeff-avery.md"
   },
   {
     "type": "Person",
