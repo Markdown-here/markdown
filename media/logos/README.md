@@ -297,6 +297,7 @@ To add one, save it in its section's folder as `<slug>.svg`, `<slug>.png`, or `<
 | using-markdown |  |
 | what-is-markdown-markdownpaper | <https://markdownpaper.app/icon-180.png> |
 | what-is-markdown-vivaldi | <https://vivaldi.com/wp-content/uploads/cropped-favicon-180x180.png> |
+| whats-up-with-markdown |  |
 | writing-in-markdown | <https://mattgemmell.com/images/favicon-192.png> |
 | yaml | <https://yaml.org/assets/favicon.svg> |
 
