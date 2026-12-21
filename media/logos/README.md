@@ -383,6 +383,7 @@ To add one, save it in its section's folder as `<slug>.svg`, `<slug>.png`, or `<
 | two-app-studio | |
 | ueberdosis |  |
 | unified-collective | |
+| university-of-waterloo | <https://uwaterloo.ca/profiles/uw_base_profile/themes/uw_fdsu_theme_resp/apple-touch-icon.png> |
 | vivaldi-technologies | |
 | web-dev-simplified | |
 | werk-42 | <https://www.werk-42.eu/favicon.svg> |
