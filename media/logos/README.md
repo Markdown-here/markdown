@@ -90,6 +90,7 @@ To add one, save it in its section's folder as `<slug>.svg`, `<slug>.png`, or `<
 | flowershow |  |
 | flutter-markdown-editor |  |
 | flywrite |  |
+| foldnotes |  |
 | formatarc | <https://formatarc.com/apple-icon.png> |
 | fountain | <https://fountain.io/wp-content/uploads/2023/05/fountain-sign-164.png> |
 | futo-notes | <https://notes.futo.tech/screenshots/icon.svg> |
