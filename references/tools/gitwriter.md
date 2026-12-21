@@ -27,7 +27,7 @@ tags:
 
 ## Summary
 
-Mobile Markdown editor that syncs with GitHub repositories.
+Markdown editor for iOS, Android and Mac that syncs with GitHub repositories.
 
 ## Quotes
 

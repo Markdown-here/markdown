@@ -235,6 +235,7 @@ To add one, save it in its section's folder as `<slug>.svg`, `<slug>.png`, or `<
 | commonmark-spec |  |
 | commonmark-tutorial | <https://commonmark.org/images/markdown-mark-apple-touch.png> |
 | commonmark-vs-gfm-formatarc | <https://formatarc.com/apple-icon.png> |
+| custom-css-mermaid-flow-charts-jenks |  |
 | daring-fireball-markdown | <https://daringfireball.net/graphics/apple-touch-icon.png> |
 | dive-into-markdown | <https://daringfireball.net/graphics/apple-touch-icon.png> |
 | epic-story-of-markdown-vergecast | The Verge YouTube channel avatar |
