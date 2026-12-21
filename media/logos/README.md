@@ -282,6 +282,7 @@ To add one, save it in its section's folder as `<slug>.svg`, `<slug>.png`, or `<
 | opening-md-files-on-android |  |
 | org-mode | <https://orgmode.org/resources/img/favicons/apple-touch-icon.png> |
 | power-automate-markdown-to-html | <https://github.com/microsoft.png> (Microsoft's GitHub organization) |
+| professional-markdown |  |
 | quarto-markdown-basics | <https://github.com/quarto-dev/quarto-web/blob/main/assets/images/favicon.png> |
 | r-markdown |  |
 | slidev-vs-marp-vs-revealjs | <https://www.pkgpulse.com/apple-icon.png?apple-icon.0ztm5k_6njirf.png> |
