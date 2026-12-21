@@ -47,7 +47,7 @@ Books, specs, guides, articles, and videos about Markdown. 75 entries, last upda
 | [Markdown Course](resources/markdown-course.md) | Resource | active | `#tutorial` `#beginner` `#free` | <https://markdowncourse.com/> |
 | [Markdown Crash Course](resources/markdown-crash-course-wds.md) | Article | active | `#article` `#tutorial` `#free` | <https://blog.webdevsimplified.com/2023-06/markdown-crash-course/> |
 | [Markdown Documentation: Best Practices for Documentation](resources/markdown-documentation-best-practices-ibm.md) | Article | active | `#article` `#style-guide` `#free` | <https://community.ibm.com/community/user/blogs/hiren-dave/2025/05/27/markdown-documentation-best-practices-for-document> |
-| [Markdown Dreams](resources/markdown-dreams.md) | Book | active | `#book` | <https://www.goodreads.com/book/show/62330915-markdown-dreams> |
+| [Markdown Dreams](resources/markdown-dreams.md) | Book | active | `#book` | <https://www.amazon.ca/dp/B08JF5KLHL> |
 | [Markdown Guide](resources/markdown-guide.md) | Resource | active | `#guide` `#cheatsheet` `#free` | <https://www.markdownguide.org/> |
 | [Markdown Heaven](resources/markdown-heaven.md) | Resource | active | `#guide` `#ai` `#free` | <https://markdownheaven.com/> |
 | [Markdown Overview](resources/fossil-markdown-overview.md) | Resource | active | `#guide` `#free` | <https://fossil-scm.org/home/doc/trunk/src/markdown.md> |
