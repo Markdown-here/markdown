@@ -227,6 +227,7 @@ To add one, save it in its section's folder as `<slug>.svg`, `<slug>.png`, or `<
 | apple-notes-markdown-export-gruber | <https://daringfireball.net/graphics/apple-touch-icon.png> |
 | asciidoc | <https://asciidoc.org/assets/img/asciidoc-horizontal-color.svg> (mark only) |
 | awesome-markdown-editors | mundimark GitHub avatar |
+| backstage-techdocs-documentation-culture |  |
 | best-markdown-editors-linux-itsfoss | <https://itsfoss.com/content/images/size/w256h256/2025/11/android-chrome-512x512.png> |
 | commonmark-ready-reference |  |
 | commonmark-reference | <https://commonmark.org/images/markdown-mark-apple-touch.png> |
