@@ -228,6 +228,7 @@ To add one, save it in its section's folder as `<slug>.svg`, `<slug>.png`, or `<
 | asciidoc | <https://asciidoc.org/assets/img/asciidoc-horizontal-color.svg> (mark only) |
 | awesome-markdown-editors | mundimark GitHub avatar |
 | best-markdown-editors-linux-itsfoss | <https://itsfoss.com/content/images/size/w256h256/2025/11/android-chrome-512x512.png> |
+| commonmark-ready-reference |  |
 | commonmark-reference | <https://commonmark.org/images/markdown-mark-apple-touch.png> |
 | commonmark-spec |  |
 | commonmark-tutorial | <https://commonmark.org/images/markdown-mark-apple-touch.png> |
