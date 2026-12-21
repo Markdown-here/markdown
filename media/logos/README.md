@@ -264,6 +264,7 @@ To add one, save it in its section's folder as `<slug>.svg`, `<slug>.png`, or `<
 | markdown-101-ramsl |  |
 | markdown-best-practices-microsoft | <https://github.com/microsoft.png> (Microsoft's GitHub organization) |
 | markdown-cheat-sheet-wds |  |
+| markdown-course | The # tile in the <https://markdowncourse.com/> header, drawn in CSS and rendered at 128 x 128 |
 | markdown-crash-course-jenks |  |
 | markdown-crash-course-wds |  |
 | markdown-crash-course-wds-video |  |
