@@ -3,7 +3,7 @@ type: Book
 slug: markdown-dreams
 title: Markdown Dreams
 subtitle: 
-url: https://www.amazon.ca/dp/B08JF5KLHL
+url: https://books.google.ca/books/about/Markdown_Dreams.html?id=IZUKzgEACAAJ
 people:
   - peter-conrad
 organizations:
@@ -34,8 +34,10 @@ A practical survey of Markdown tooling from a working documentation writer, with
 
 ## References
 
-1. <https://www.amazon.ca/dp/B08JF5KLHL>
-2. [Markdown Dreams on Goodreads](https://www.goodreads.com/book/show/62330915-markdown-dreams)
+1. [books.google.ca](https://books.google.ca/books/about/Markdown_Dreams.html?id=IZUKzgEACAAJ)
+2. <https://peterconrad.com/writing/books/>
+3. <https://www.amazon.ca/dp/B08JF5KLHL>
+4. [Markdown Dreams on Goodreads](https://www.goodreads.com/book/show/62330915-markdown-dreams)
 
 ## People
 
