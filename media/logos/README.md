@@ -88,6 +88,7 @@ To add one, save it in its section's folder as `<slug>.svg`, `<slug>.png`, or `<
 | finis |  |
 | flatnotes |  |
 | flowershow |  |
+| flutter-markdown-editor |  |
 | flywrite |  |
 | formatarc | <https://formatarc.com/apple-icon.png> |
 | fountain | <https://fountain.io/wp-content/uploads/2023/05/fountain-sign-164.png> |
