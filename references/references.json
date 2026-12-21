@@ -2118,6 +2118,34 @@
   },
   {
     "type": "Person",
+    "first_name": "Adrian",
+    "last_name": "Fathan",
+    "aliases": [
+      "MasFana"
+    ],
+    "slug": "adrian-fathan",
+    "url": "https://masfana.github.io/",
+    "email": "fanaapi425@gmail.com",
+    "image": "/media/people/adrian-fathan.jpg",
+    "linkedin_id": "adrianfathan",
+    "x_id": "masfana_",
+    "github_id": "MasFana",
+    "city": "Jember",
+    "province": "East Java",
+    "country": "Indonesia",
+    "state": "active",
+    "featured": false,
+    "source": "tools/sveltemark",
+    "added": "2026-12-21",
+    "updated": "",
+    "organizations": [],
+    "tags": [],
+    "id": "people/adrian-fathan",
+    "title": "Adrian Fathan",
+    "path": "references/people/adrian-fathan.md"
+  },
+  {
+    "type": "Person",
     "first_name": "Ahmet",
     "last_name": "Bektes",
     "aliases": [
@@ -19429,12 +19457,14 @@
     "aliases": [],
     "url": "https://sm.fana.my.id/",
     "organizations": [],
-    "people": [],
+    "people": [
+      "adrian-fathan"
+    ],
     "integrations": [],
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-25/",
     "added": "2026-11-29",
-    "updated": "",
+    "updated": "2026-12-21",
     "tags": [
       "tool",
       "editor",
