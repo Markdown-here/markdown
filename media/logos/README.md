@@ -287,6 +287,7 @@ To add one, save it in its section's folder as `<slug>.svg`, `<slug>.png`, or `<
 | professional-markdown |  |
 | quarto-markdown-basics | <https://github.com/quarto-dev/quarto-web/blob/main/assets/images/favicon.png> |
 | r-markdown |  |
+| roam-markdown-cheatsheet |  |
 | slidev-vs-marp-vs-revealjs | <https://www.pkgpulse.com/apple-icon.png?apple-icon.0ztm5k_6njirf.png> |
 | textile | <https://textile-lang.com/icon.svg> |
 | the-eternal-truth-of-markdown |  |
