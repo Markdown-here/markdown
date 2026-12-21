@@ -97,6 +97,7 @@ To add one, save it in its section's folder as `<slug>.svg`, `<slug>.png`, or `<
 | futo-notes | <https://notes.futo.tech/screenshots/icon.svg> |
 | gitbook | <https://framerusercontent.com/images/RixubGcwFjRRIx4k36fKy7kV8Y.png> |
 | github-pages |  |
+| gitwriter |  |
 | gramax |  |
 | header | <https://headernotes.com/assets/header-mark.png> |
 | hermesmarkdown | <https://hermesmarkdown.com/apple-icon.png?apple-icon.0j3urgrjkk0jg.png> |
