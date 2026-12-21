@@ -268,6 +268,7 @@ To add one, save it in its section's folder as `<slug>.svg`, `<slug>.png`, or `<
 | markdown-yaml-cheat-sheet | <https://learn-the-web.algonquindesign.ca/favicon-cheat-sheet.png> |
 | markdownlist | <https://markdownlist.com/apple-icon> |
 | md-handbook |  |
+| open-knowledge-format | <https://github.com/google.png> (Google's GitHub organization) |
 | org-mode | <https://orgmode.org/resources/img/favicons/apple-touch-icon.png> |
 | power-automate-markdown-to-html | <https://github.com/microsoft.png> (Microsoft's GitHub organization) |
 | quarto-markdown-basics | <https://github.com/quarto-dev/quarto-web/blob/main/assets/images/favicon.png> |
