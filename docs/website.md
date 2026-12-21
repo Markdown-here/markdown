@@ -37,7 +37,7 @@ You never edit web pages and you never commit them. The workflow builds them fre
 | `/courses/markdown-101-microsoft/…` | The same, from the Microsoft edition's deck, slides, cheat sheet, and Teams recap exercise |
 | `/tools/`, `/resources/`, `/people/`, `/organizations/` | Cards built from [`references.json`](../references/references.json): the cached logo from [`media/logos/`](../media/logos/README.md) if there is one, the name, the first sentence of the summary, and the tags. Tools and resources are grouped by type. Under the intro: the number of published entries and the last updated date (the newest `added` or `updated`) |
 | `/tags/`, `/courses/` | Cards too: one per tag with its count, one per course |
-| `/tools/pandoc/` and the other entries | Each entry file in `references/` |
+| `/tools/pandoc/` and the other entries | Each entry file in `references/`. In its People, Organizations, and Products sections, a bullet that starts with a link to another entry becomes a small card with the picture, name, and role ([`link-cards.html`](../site/layouts/_partials/link-cards.html)). Outside links stay bullets. Write plain bullets in the source |
 | `/resources/what-works-where/` | [`markdown-support.md`](../microsoft-atlassian/markdown-support.md), pinned to the top of the Resources list |
 | `/wip/` | [`markdown-history.md`](../history/markdown-history.md): work in progress, in the menu as History |
 | `/` | The home page in [`site/content/_index.md`](../site/content/_index.md). Its card counts and total come from the same numbers as the lists ([`ref-stats.html`](../site/layouts/_partials/ref-stats.html)) |

@@ -458,3 +458,40 @@ a[class~="hx:bg-primary-600"]:is(:hover, :focus-visible) { background-color: var
 /* Totals and last updated date (ref-stats.html): quiet, after the list intro and under the home cards */
 .mdh-stats { color: var(--mdh-muted); font-variant-numeric: tabular-nums; }
 .mdh-home-stats { margin-top: 1.5rem; font-size: 0.875rem; }
+
+/* Linked entries on entry pages (People, Organizations, Products): a small card
+   each, with a picture, the name, and the role. From _partials/link-cards.html.
+   The name's link covers the whole card; a link inside the role sits above it. */
+.content .mdh-minis { margin: 1rem 0 1.5rem; }
+.content .mdh-minis > ul {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(15rem, 100%), 1fr));
+  gap: 0.6rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.content .mdh-minis li {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin: 0;
+  padding: 0.6rem 0.75rem;
+  border: 1px solid var(--mdh-line);
+  border-radius: 0.6rem;
+  background: #00283a;
+  transition: border-color 0.15s;
+}
+.content .mdh-minis li:is(:hover, :focus-within, :active) { border-color: var(--mdh-green); }
+.content .mdh-mini-pic { flex: none; width: 44px; height: 44px; max-width: none; margin: 0; border-radius: 0.5rem; object-fit: contain; background: #fff; }
+.content .mdh-mini-person { border-radius: 50%; object-fit: cover; }
+.content .mdh-mini-icon { background: none; }
+.content .mdh-mini-letter { display: flex; align-items: center; justify-content: center; background: #0d4152; color: var(--mdh-soft); font-size: 1.25rem; font-weight: 700; }
+.mdh-mini-text { display: flex; flex-direction: column; min-width: 0; overflow-wrap: anywhere; }
+.mdh-mini-name { font-size: 1.05rem; font-weight: 700; line-height: 1.25; }
+.dark .content .mdh-mini-name a { color: #fff; text-decoration: none; }
+.dark .content .mdh-minis li:hover .mdh-mini-name a { color: var(--mdh-green); }
+.content .mdh-mini-name a::after { content: ""; position: absolute; inset: 0; border-radius: 0.6rem; }
+.mdh-mini-role { font-size: 0.875rem; line-height: 1.35; color: var(--mdh-muted); margin-top: 0.1rem; }
+.content .mdh-mini-role a { position: relative; z-index: 1; }

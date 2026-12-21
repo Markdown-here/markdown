@@ -17,10 +17,10 @@
 {{- $branch := site.Params.branch -}}
 {{- $hide := site.Params.hideStates | default slice -}}
 {{- $refs := resources.Get "src/references/references.json" | transform.Unmarshal -}}
-{{- /* Published reference entries, by ID like "tools/pandoc" */ -}}
+{{- /* Published reference entries from references.json, by ID like "tools/pandoc" */ -}}
 {{- $published := dict -}}
 {{- range $refs -}}
-  {{- if not (in $hide .state) -}}{{- $published = merge $published (dict .id true) -}}{{- end -}}
+  {{- if not (in $hide .state) -}}{{- $published = merge $published (dict .id .) -}}{{- end -}}
 {{- end -}}
 
 {{- /* 1. Courses */ -}}
@@ -297,6 +297,8 @@
         {{- end -}}
       {{- end -}}
       {{- $content = delimit $kept "\n## " -}}
+      {{- /* Bullets that link to other entries become small cards */ -}}
+      {{- $content = partial "link-cards.html" (dict "text" $content "source" $repoPath "entries" $published) -}}
     {{- end -}}
 
     {{- /* Tags, without empty entries */ -}}

@@ -1,0 +1,86 @@
+{{- /*
+  On entry pages, draw the bullets that link to other entries as small cards:
+  picture, name, and role or type. Only in the sections named in $sections.
+  The source files keep plain bullets, so GitHub still shows a list.
+
+  A bullet becomes a card when it starts with a link to a published entry:
+    - [Pandoc](../tools/pandoc.md) - App
+  Two or more names on one bullet, "[A](a.md), [B](b.md) - role", get a card
+  each with the same role. Everything else (outside links, names without an
+  entry) stays a bullet, below the cards. Text before the first bullet stays
+  above them.
+
+  The result is still a Markdown list, so links go through render-link.html as
+  usual. Styles in custom.css (.mdh-minis).
+
+  Takes a dict: text (the entry's Markdown), source (its repo path), and
+  entries (a dict of published entries from references.json, by ID).
+  Returns the Markdown.
+*/ -}}
+{{- $source := .source -}}
+{{- $entries := .entries -}}
+{{- $sections := slice "People" "Organizations" "Products" "Tools" "Resources" -}}
+{{- $icons := resources.Get "logos/icons.json" | transform.Unmarshal -}}
+{{- $link := `\[[^\]]+\]\([^)\s]+\)` -}}
+{{- $bullet := printf `^- (%s(?:, %s)*)(?: - (.+))?$` $link $link -}}
+{{- $parts := split .text "\n## " -}}
+{{- $out := slice (index $parts 0) -}}
+{{- range after 1 $parts -}}
+  {{- $part := . -}}
+  {{- $lines := split $part "\n" -}}
+  {{- $heading := index $lines 0 | strings.TrimSpace -}}
+  {{- if in $sections $heading -}}
+    {{- $intro := slice -}}
+    {{- $cards := slice -}}
+    {{- $rest := slice -}}
+    {{- range after 1 $lines -}}
+      {{- $line := strings.TrimRight " " . -}}
+      {{- $made := slice -}}
+      {{- $names := 0 -}}
+      {{- with findRESubmatch $bullet $line 1 -}}
+        {{- $role := index (index . 0) 2 -}}
+        {{- range findRESubmatch `\[([^\]]+)\]\(([^)\s]+)\)` (index (index . 0) 1) -1 -}}
+          {{- $names = add $names 1 -}}
+          {{- $name := index . 1 -}}
+          {{- $entry := false -}}
+          {{- if not (findRE `^[a-z][a-z0-9+.-]*:` (index . 2) 1) -}}
+            {{- $target := partial "site-path.html" (path.Join (path.Dir $source) (index (split (index . 2) "#") 0)) -}}
+            {{- if $target -}}{{- $entry = index $entries $target.path -}}{{- end -}}
+          {{- end -}}
+          {{- if $entry -}}
+            {{- /* People: photo, else logo. Others: logo. Neither: the first letter. */ -}}
+            {{- $isPerson := hasPrefix $entry.id "people/" -}}
+            {{- $class := printf "mdh-mini-pic%s" (cond $isPerson " mdh-mini-person" "") -}}
+            {{- $pic := "" -}}
+            {{- $photo := cond $isPerson ($entry.image | default "") "" -}}
+            {{- $logo := partialCached "logo-path.html" $entry.id $entry.id -}}
+            {{- if $photo -}}
+              {{- $pic = printf `<img class="%s" src="%s" alt="" width="44" height="44" loading="lazy" referrerpolicy="no-referrer">` $class $photo -}}
+            {{- else if $logo -}}
+              {{- if in $icons $entry.id -}}{{- $class = printf "%s mdh-mini-icon" $class -}}{{- end -}}
+              {{- $pic = printf `<img class="%s" src="%s" alt="" width="44" height="44" loading="lazy">` $class (relURL (strings.TrimPrefix "/" $logo)) -}}
+            {{- else -}}
+              {{- $letter := index (findRE `[\p{L}\p{N}]` $name 1) 0 | default "" | upper -}}
+              {{- $pic = printf `<span class="%s mdh-mini-letter" aria-hidden="true">%s</span>` $class $letter -}}
+            {{- end -}}
+            {{- $text := printf `<span class="mdh-mini-name">%s</span>` (index . 0) -}}
+            {{- with $role -}}{{- $text = printf `%s <span class="mdh-mini-role">%s</span>` $text . -}}{{- end -}}
+            {{- $made = $made | append (printf `- %s<span class="mdh-mini-text">%s</span>` $pic $text) -}}
+          {{- end -}}
+        {{- end -}}
+      {{- end -}}
+      {{- if and $made (eq (len $made) $names) -}}
+        {{- $cards = $cards | append $made -}}
+      {{- else if and (not $cards) (not $rest) (not (hasPrefix $line "- ")) -}}
+        {{- $intro = $intro | append . -}}
+      {{- else -}}
+        {{- $rest = $rest | append . -}}
+      {{- end -}}
+    {{- end -}}
+    {{- if $cards -}}
+      {{- $part = printf "%s\n\n%s\n\n<div class=\"mdh-minis\">\n\n%s\n\n</div>\n\n%s\n" $heading (strings.Trim (delimit $intro "\n") "\n") (delimit $cards "\n") (strings.Trim (delimit $rest "\n") "\n") -}}
+    {{- end -}}
+  {{- end -}}
+  {{- $out = $out | append $part -}}
+{{- end -}}
+{{- return delimit $out "\n## " -}}
