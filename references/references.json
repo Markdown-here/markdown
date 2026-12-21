@@ -7189,6 +7189,34 @@
   },
   {
     "type": "Person",
+    "first_name": "Stéphane",
+    "last_name": "Sulikowski",
+    "aliases": [
+      "sulistef"
+    ],
+    "slug": "stephane-sulikowski",
+    "url": "https://suliworld.com",
+    "image": "/media/people/stephane-sulikowski.jpg",
+    "github_id": "sulistef",
+    "linkedin_id": "stephanesulikowski",
+    "x_id": "sulistef",
+    "mastodon": "https://pkm.social/@stephane",
+    "medium": "https://medium.com/@sulistef",
+    "province": "Alsace",
+    "country": "France",
+    "state": "active",
+    "source": "tools/lemonize",
+    "added": "2026-12-21",
+    "updated": "",
+    "organizations": [],
+    "tags": [],
+    "featured": false,
+    "id": "people/stephane-sulikowski",
+    "title": "Stéphane Sulikowski",
+    "path": "references/people/stephane-sulikowski.md"
+  },
+  {
+    "type": "Person",
     "first_name": "Stone",
     "last_name": "",
     "aliases": [],
@@ -13698,6 +13726,41 @@
     "featured": false,
     "id": "tools/leif",
     "path": "references/tools/leif.md"
+  },
+  {
+    "type": "App",
+    "slug": "lemonize",
+    "title": "Lemonize",
+    "aliases": [
+      "Lemonize Pocket"
+    ],
+    "url": "https://www.getlemonize.com",
+    "email": "contact@getlemonize.com",
+    "country": "France",
+    "organizations": [],
+    "people": [
+      "stephane-sulikowski"
+    ],
+    "integrations": [
+      "obsidian",
+      "bear",
+      "devonthink"
+    ],
+    "state": "active",
+    "source": "https://www.getlemonize.com",
+    "added": "2026-12-21",
+    "updated": "",
+    "tags": [
+      "tool",
+      "notes",
+      "macos",
+      "ios",
+      "ipados",
+      "freemium"
+    ],
+    "featured": false,
+    "id": "tools/lemonize",
+    "path": "references/tools/lemonize.md"
   },
   {
     "type": "App",

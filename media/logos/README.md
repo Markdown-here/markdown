@@ -251,6 +251,7 @@ To add one, save it in its section's folder as `<slug>.svg`, `<slug>.png`, or `<
 | learn-markdown-in-y-minutes | <https://learnxinyminutes.com/favicon.ico> |
 | learn-markdown-reference | <https://github.com/microsoft.png> (Microsoft's GitHub organization) |
 | learning-markdown | <https://www.makeuseof.com/public/build/images/favicon-240x240.png> |
+| lemonize | <https://www.getlemonize.com/assets/apple-touch-icon.png> |
 | llms-txt |  |
 | macsparky-markdown-field-guide | <https://www.macsparky.com/wp-content/uploads/2026/05/cropped-MacSparky-Bolt-1-180x180.png> |
 | marcia-marcia-markdown | <https://daringfireball.net/graphics/apple-touch-icon.png> |
