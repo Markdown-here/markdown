@@ -155,13 +155,13 @@
         {{- $intro = printf `%s <span class="mdh-stats">%s %s. Last updated %s.</span>` $intro (lang.FormatNumber 0 .) (cond (eq . 1) "entry" "entries") (partial "ref-updated.html" $stats.updated) -}}
       {{- end -}}
       {{- $out := slice $intro -}}
-      {{- /* Pinned pages */ -}}
+      {{- /* Pinned pages: our own, so they carry the markdown.here M↓ */ -}}
       {{- $pinned := slice -}}
       {{- range $key, $page := site.Params.pages -}}
         {{- if eq $page.list $folder -}}
           {{- $p := partial "site-path.html" $key -}}
           {{- $desc := $page.summary | default "" | replaceRE `\[([^\]]+)\]\([^)]*\)` "$1" -}}
-          {{- $pinned = $pinned | append (partial "card.html" (dict "href" (relURL (printf "%s/" $p.path)) "title" $page.title "desc" $desc "tags" slice "logo" "")) -}}
+          {{- $pinned = $pinned | append (partial "card.html" (dict "href" (relURL (printf "%s/" $p.path)) "title" $page.title "desc" $desc "tags" slice "logo" "/media/logos/site/markdown-here.svg")) -}}
         {{- end -}}
       {{- end -}}
       {{- with $pinned }}{{ $out = $out | append "" (printf `<div class="mdh-cards">%s</div>` (delimit . "")) }}{{ end -}}

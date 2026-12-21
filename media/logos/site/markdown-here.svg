@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-10 -24 96 96" width="96" height="96" role="img" aria-label="markdown.here">
+  <title>markdown.here</title>
+  <!-- The M↓ mark from design/logo/markdown-here-logo-green.svg on the site's background, as a square tile for cards. -->
+  <rect x="-10" y="-24" width="96" height="96" fill="#001e2b"/>
+  <rect x="2" y="2" width="72" height="44" rx="8" fill="none" stroke="#00ed64" stroke-width="4"/>
+  <path d="M17.02 34.70L17.02 13.30L21.07 13.30L27.72 22.17L34.37 13.30L38.42 13.30L38.42 34.70L35.02 34.70L35.02 18.10L27.72 27.83L20.42 18.10L20.42 34.70ZM51.02 13.30L54.42 13.30L54.42 26.30L58.98 26.30L52.72 33.95L46.46 26.30L51.02 26.30Z" fill="#00ed64" stroke="#00ed64" stroke-width="2.6" stroke-linejoin="round"/>
+</svg>

@@ -43,6 +43,8 @@ module:
     - { source: references, target: assets/src/references }
     - { source: microsoft-atlassian, target: assets/src/microsoft-atlassian }
     - { source: history, target: assets/src/history }
+    # Logos that are full app icons get no white tile (scripts/logo_shapes.py)
+    - { source: media/logos, target: assets/logos, files: ["icons.json"] }
     - { source: media, target: static/media, files: ["*.svg", "*.png", "*.jpg", "logos/*/*.svg", "logos/*/*.png", "logos/*/*.jpg", "people/*.jpg"] }
 
 menu:

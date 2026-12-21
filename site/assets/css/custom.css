@@ -57,6 +57,7 @@
 
 .content .mdh-head .mdh-logo { flex: none; width: 80px; height: 80px; margin: 0 0 0 auto; border-radius: 0.75rem; object-fit: contain; background: #fff; }
 .content .mdh-head .mdh-logo-round { border-radius: 50%; object-fit: cover; }
+.content .mdh-head .mdh-logo-icon { background: none; }
 .content .mdh-head .mdh-tags { display: flex; flex-wrap: wrap; gap: 0.35rem; margin: 0; }
 .mdh-links { display: flex; flex-wrap: wrap; gap: 0.35rem 1.25rem; }
 .content .mdh-links a { display: inline-flex; align-items: center; gap: 0.4em; }
@@ -330,6 +331,7 @@ a[class~="hx:bg-primary-600"]:is(:hover, :focus-visible) { background-color: var
   margin: 0 0 0.75rem; border-radius: 50%; object-fit: cover; background: #fff;
 }
 .content .mdh-card img.mdh-card-logo { border-radius: 0.6rem; object-fit: contain; }
+.content .mdh-card img.mdh-card-icon { background: none; }
 .mdh-card-tags { display: flex; flex-wrap: wrap; gap: 0.25rem; }
 .mdh-card-tags .mdh-tag {
   display: inline-block;

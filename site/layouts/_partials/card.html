@@ -15,7 +15,12 @@
 {{- with .photo -}}
   {{- $photo = printf `<img class="mdh-card-photo" src="%s" alt="" width="56" height="56" loading="lazy" referrerpolicy="no-referrer">` . -}}
 {{- else -}}
-  {{- with .logo -}}{{- $photo = printf `<img class="mdh-card-photo mdh-card-logo" src="%s" alt="" width="56" height="56" loading="lazy">` (relURL (strings.TrimPrefix "/" .)) -}}{{- end -}}
+  {{- with .logo -}}
+    {{- /* Full app icons and our own tile have their own background: no white tile */ -}}
+    {{- $id := replaceRE `^/media/logos/(.*)\.\w+$` "$1" . -}}
+    {{- $icon := or (eq $id "site/markdown-here") (in (resources.Get "logos/icons.json" | transform.Unmarshal) $id) -}}
+    {{- $photo = printf `<img class="mdh-card-photo mdh-card-logo%s" src="%s" alt="" width="56" height="56" loading="lazy">` (cond $icon " mdh-card-icon" "") (relURL (strings.TrimPrefix "/" .)) -}}
+  {{- end -}}
 {{- end -}}
 {{- $desc := "" -}}
 {{- with .desc -}}{{- $desc = printf `<span class="mdh-card-desc">%s</span>` (htmlEscape .) -}}{{- end -}}

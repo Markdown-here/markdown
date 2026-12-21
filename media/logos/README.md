@@ -13,6 +13,9 @@ The icons on the site's cards: tools, resources, people, and organizations. Each
 
 To add one, save it in its section's folder as `<slug>.svg`, `<slug>.png`, or `<slug>.jpg` and note the source below.
 
+- **Background:** logos sit on a white tile so dark marks stay readable. A full app icon (rounded or round, with see-through corners) skips the tile. After adding or replacing a PNG, run `python scripts/logo_shapes.py` to update the list of those icons in `icons.json`. A white logo on a see-through background needs a dark background of its own (the site's `#001e2b`), or it disappears on the tile.
+- **Our own pages:** pages pinned to a list, like What works where, show the markdown.here M↓ from `site/markdown-here.svg`.
+
 ## Sources
 
 ### Tools
@@ -240,6 +243,7 @@ To add one, save it in its section's folder as `<slug>.svg`, `<slug>.png`, or `<
 | dive-into-markdown | <https://daringfireball.net/graphics/apple-touch-icon.png> |
 | epic-story-of-markdown-vergecast | The Verge YouTube channel avatar |
 | flywrite-markdown-glossary |  |
+| fossil-markdown-overview |  |
 | getting-started-with-markdown | <https://itsfoss.com/content/images/size/w256h256/2025/11/android-chrome-512x512.png> |
 | gfm-spec |  |
 | github-basic-writing-syntax |  |
@@ -275,6 +279,7 @@ To add one, save it in its section's folder as `<slug>.svg`, `<slug>.png`, or `<
 | markdownlist | <https://markdownlist.com/apple-icon> |
 | md-handbook |  |
 | open-knowledge-format | <https://github.com/google.png> (Google's GitHub organization) |
+| opening-md-files-on-android |  |
 | org-mode | <https://orgmode.org/resources/img/favicons/apple-touch-icon.png> |
 | power-automate-markdown-to-html | <https://github.com/microsoft.png> (Microsoft's GitHub organization) |
 | quarto-markdown-basics | <https://github.com/quarto-dev/quarto-web/blob/main/assets/images/favicon.png> |
