@@ -269,6 +269,7 @@ To add one, save it in its section's folder as `<slug>.svg`, `<slug>.png`, or `<
 | markdown-crash-course-wds |  |
 | markdown-crash-course-wds-video |  |
 | markdown-documentation-best-practices-ibm | IBM 8-bar logo from the <https://www.ibm.com/> masthead |
+| markdown-dreams |  |
 | markdown-guide | <https://www.markdownguide.org/assets/favicons/apple-touch-icon.png> |
 | markdown-heaven | <https://markdownheaven.com/apple-touch-icon.png> |
 | markdown-in-onedrive-and-sharepoint |  |
