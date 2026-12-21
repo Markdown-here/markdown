@@ -294,6 +294,7 @@ To add one, save it in its section's folder as `<slug>.svg`, `<slug>.png`, or `<
 | the-markdown-guide-book | <https://www.markdownguide.org/assets/favicons/apple-touch-icon.png> |
 | tiny-markdown-course |  |
 | unordered-lists-in-markdown | <https://daringfireball.net/graphics/apple-touch-icon.png> |
+| using-markdown |  |
 | what-is-markdown-markdownpaper | <https://markdownpaper.app/icon-180.png> |
 | what-is-markdown-vivaldi | <https://vivaldi.com/wp-content/uploads/cropped-favicon-180x180.png> |
 | writing-in-markdown | <https://mattgemmell.com/images/favicon-192.png> |
