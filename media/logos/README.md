@@ -82,6 +82,7 @@ To add one, save it in its section's folder as `<slug>.svg`, `<slug>.png`, or `<
 | editxr | <https://editxr.org/editxr.png> |
 | edmund | <https://edmund.md/apple-touch-icon.png> |
 | effie |  |
+| ekphos |  |
 | flowershow |  |
 | flywrite |  |
 | formatarc | <https://formatarc.com/apple-icon.png> |
