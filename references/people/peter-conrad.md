@@ -7,14 +7,14 @@ aliases:
 slug: peter-conrad
 card: Documentation writer and author of Markdown Dreams.
 url: https://peterconrad.com/
-image: https://avatars.githubusercontent.com/u/165230?v=4
+image: /media/people/peter-conrad.jpg
 linkedin_id: peterconrad
 x_id: Peter_S_Conrad
 github_id: pconrad-fb
 state: active
 source: "c:\notes"
 added: 2026-11-22
-updated: 2026-12-19
+updated: 2026-12-21
 organizations:
   - 
 tags:
