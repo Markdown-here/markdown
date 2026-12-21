@@ -75,6 +75,7 @@ To add one, save it in its section's folder as `<slug>.svg`, `<slug>.png`, or `<
 | drafts |  |
 | dumbnote |  |
 | edgemark |  |
+| editorial |  |
 | editxr | <https://editxr.org/editxr.png> |
 | edmund | <https://edmund.md/apple-touch-icon.png> |
 | flywrite |  |
