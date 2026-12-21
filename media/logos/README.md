@@ -84,6 +84,7 @@ To add one, save it in its section's folder as `<slug>.svg`, `<slug>.png`, or `<
 | effie |  |
 | ekphos |  |
 | enwrite |  |
+| eziwiki |  |
 | flowershow |  |
 | flywrite |  |
 | formatarc | <https://formatarc.com/apple-icon.png> |
