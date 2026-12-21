@@ -10,14 +10,13 @@ image: https://avatars.githubusercontent.com/u/27995909?v=4
 github_id: veeso
 x_id: veeso_dev
 linkedin_id: christian-visintin
-mastodon: https://hachyderm.io/@veeso_dev
 email: info@veeso.dev
 city: Udine
 country: Italy
 state: active
 source: tools/blogatto
 added: 2026-11-29
-updated: 2026-12-06
+updated: 2026-12-21
 organizations:
   - 
 tags:
@@ -34,16 +33,15 @@ Freelance software engineer in Udine, Italy. He started in 2017 as an embedded d
 >
 > Rust is my favorite programming language - I'm an active member of the Rust community, with numerous contributions to open source projects and several technical articles featured in the Rust Weekly newsletter.
 >
-> From [6]
+> From [5]
 
 ## References
 
 1. <https://veeso.dev/>
 2. <https://github.com/veeso>
 3. <https://blog.veeso.dev/>
-4. <https://hachyderm.io/@veeso_dev>
-5. <https://x.com/veeso_dev>
-6. <https://www.linkedin.com/in/christian-visintin/>
+4. <https://x.com/veeso_dev>
+5. <https://www.linkedin.com/in/christian-visintin/>
 
 ## Products
 

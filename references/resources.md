@@ -68,7 +68,7 @@ Books, specs, guides, articles, and videos about Markdown. 75 entries, last upda
 | [What is Markdown?](resources/what-is-markdown-markdownpaper.md) | Resource | active | `#guide` `#beginner` `#free` | <https://markdownpaper.app/guides/what-is-markdown/> |
 | [What is Markdown? (Flywrite glossary)](resources/flywrite-markdown-glossary.md) | Article | active | `#article` `#beginner` `#free` | <https://flywrite.app/glossary/markdown> |
 | [Write faster: Your manual to Markdown, the web's simplest plain-text syntax](resources/markdown-manual-zapier.md) | Article | active | `#article` `#guide` `#beginner` `#free` | <https://zapier.com/blog/beginner-ultimate-guide-markdown/> |
-| [Writing in Markdown](resources/writing-in-markdown.md) | Book | active | `#book` | <https://mattgemmell.com/books/writing-in-markdown/> |
+| [Writing in Markdown](resources/writing-in-markdown.md) | Book | active | `#book` | <https://mattgemmell.gumroad.com/l/writing-in-markdown> |
 
 ## Historical context
 

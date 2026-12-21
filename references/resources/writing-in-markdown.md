@@ -3,7 +3,7 @@ type: Book
 slug: writing-in-markdown
 title: Writing in Markdown
 subtitle: 
-url: https://mattgemmell.com/books/writing-in-markdown/
+url: https://mattgemmell.gumroad.com/l/writing-in-markdown
 people:
   - matt-gemmell
 organizations:
@@ -17,7 +17,7 @@ state: active
 best_for: authoring
 source: "c:\notes"
 added: 2026-11-22
-updated: 2026-11-24
+updated: 2026-12-21
 tags:
   - book
 ---
@@ -34,7 +34,7 @@ A short, opinionated guide for writers. Best known for its suggested style rules
 
 ## References
 
-1. [Writing in Markdown](https://mattgemmell.com/books/writing-in-markdown/)
+1. [Writing in Markdown](https://mattgemmell.gumroad.com/l/writing-in-markdown)
 2. [Writing in Markdown on Goodreads](https://www.goodreads.com/book/show/29811282-writing-in-markdown)
 
 ## People

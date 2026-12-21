@@ -15,7 +15,7 @@ integrations:
 state: active
 source: https://md-handbook.com/blog/markdown-link-no-74/
 added: 2026-12-04
-updated:
+updated: 2026-12-21
 tags:
   - tool
   - notes
@@ -44,9 +44,8 @@ One server hosts many wikis ("spaces"), each with its own members, roles, and SQ
 
 1. <https://wako.henryvandenbroek.com/>
 2. <https://github.com/hbroek/wako>
-3. [Live demo](https://wako-demo.henryvandenbroek.com/demo/welcome)
-4. [Docker guide](https://github.com/hbroek/wako/blob/main/deploy/docker.md)
-5. [goldmark-kanban](https://github.com/hbroek/goldmark-kanban)
+3. [Docker guide](https://github.com/hbroek/wako/blob/main/deploy/docker.md)
+4. [goldmark-kanban](https://github.com/hbroek/goldmark-kanban)
 
 ## People
 
@@ -56,4 +55,4 @@ One server hosts many wikis ("spaces"), each with its own members, roles, and SQ
 
 - MIT license. [1]
 - Runs anywhere Docker or a Go build runs. The `linux` tag is for the Docker image. [1]
-- The kanban rendering is also published on its own as goldmark-kanban, an extension for the goldmark Markdown parser. [5]
+- The kanban rendering is also published on its own as goldmark-kanban, an extension for the goldmark Markdown parser. [4]

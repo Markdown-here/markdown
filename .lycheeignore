@@ -19,12 +19,20 @@ medium\.com
 ^https?://(www\.)?oreilly\.com/
 ^https?://(www\.)?codepen\.io/
 ^https?://scholar\.google\.com/
-^https?://(www\.)?appleinsider\.com/
+^https?://([a-z]+\.)?appleinsider\.com/
 ^https?://(www\.)?goodreads\.com/
 ^https?://(www\.)?behance\.net/
 ^https?://(www\.)?last\.fm/
 ^https?://(www\.)?alternativeto\.net/
 ^https?://[a-z0-9-]+\.ck\.page/
+^https?://(www\.)?tracxn\.com/
+^https?://[a-z0-9-]+\.sched\.com/
+# Mastodon server that turns away checkers; the profile is live
+^https?://expressional\.social/
+# Public HedgeDoc demo asks checkers to sign in (401); the project still links it
+^https?://demo\.hedgedoc\.org/
+# Answers checkers with 403
+^https?://(www\.)?gnowgi\.org/
 # Slack invite links only open for a signed-in browser
 ^https?://join\.slack\.com/
 ^https?://[a-z0-9-]+\.slack\.com/join/

@@ -14,7 +14,7 @@ country: Germany
 state: active
 source: tools/obsidian-advanced-slides
 added: 2026-12-04
-updated: 2026-12-06
+updated: 2026-12-21
 organizations:
   - 
 tags:
@@ -39,7 +39,6 @@ Matthäus Szturc, on his site. [1]
 2. <https://github.com/MSzturc>
 3. [Obsidian Hub profile](https://publish.obsidian.md/hub/01+-+Community/People/MSzturc)
 4. [XING](https://xing.com/profile/Matthaeus_Szturc)
-5. [Lernende Organisation](https://www.lernende-organisation.org/)
 
 ## Products
 

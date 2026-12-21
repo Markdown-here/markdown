@@ -197,7 +197,7 @@ People who created, shaped, or teach Markdown. 252 entries, last updated 2026-12
 | [Purocean](people/purocean.md) | Person | active |  | <https://blog-purocean.vercel.app> |
 | [Ran Luo](people/ran-luo.md) | Person | active |  | <https://www.jocs.me/> |
 | [Raul Bloch](people/raul-bloch.md) | Person | active |  | <https://rblch.com/> |
-| [Renish Bhaskaran](people/renish-bhaskaran.md) | Person | active |  | <http://renishb.in/> |
+| [Renish Bhaskaran](people/renish-bhaskaran.md) | Person | active |  | <https://renish.me/> |
 | [Rich Siegel](people/rich-siegel.md) | Person | active |  |  |
 | [Richard Littauer](people/richard-littauer.md) | Person | active |  | <https://burntfen.com/> |
 | [Rohit Sharma](people/rohit-sharma.md) | Person | active |  | <https://thedoc.eu.org/> |
@@ -254,7 +254,7 @@ People who created, shaped, or teach Markdown. 252 entries, last updated 2026-12
 | [Will McGugan](people/will-mcgugan.md) | Person | active |  | <https://willmcgugan.github.io/> |
 | [William Dyer](people/william-dyer.md) | Person | active |  | <http://www.dyrobooks.com/> |
 | [Xander](people/xandaaaa.md) | Person | active |  | <https://github.com/xandaaaa> |
-| [Xavier Tobin](people/xavier-tobin.md) | Person | active |  | <https://reveried.com/> |
+| [Xavier Tobin](people/xavier-tobin.md) | Person | active |  |  |
 | [Yugene Lee](people/yugene-lee.md) | Person | active |  | <https://yugenelee.com/> |
 | [Yuki Tanaike](people/yuki-tanaike.md) | Person | active |  | <https://tanaike.jp/> |
 | [Yuri Karamian](people/yuri-karamian.md) | Person | active |  | <https://karamian.am/> |

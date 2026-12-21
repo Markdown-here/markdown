@@ -5,7 +5,7 @@ last_name: Bhaskaran
 aliases:
   - 
 slug: renish-bhaskaran
-url: http://renishb.in/
+url: https://renish.me/
 github_id: renishb10
 linkedin_id: renishb
 instagram_id: renishb10
@@ -13,7 +13,7 @@ medium: https://medium.com/@renishb10
 state: active
 source: tools/markdownpaper
 added: 2026-12-20
-updated:
+updated: 2026-12-21
 organizations:
   - alpstack-technologies
 tags:
@@ -36,7 +36,7 @@ Software developer who founded [Alpstack Technologies](../organizations/alpstack
 
 1. [MarkdownPaper About](https://markdownpaper.app/about/)
 2. <https://www.linkedin.com/in/renishb/>
-3. <http://renishb.in/>
+3. <https://renish.me/>
 4. <https://github.com/renishb10>
 
 ## Products
