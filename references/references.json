@@ -4112,6 +4112,28 @@
   },
   {
     "type": "Person",
+    "first_name": "Ian",
+    "last_name": "Shen",
+    "aliases": [
+      "2b3pro"
+    ],
+    "slug": "ian-shen",
+    "url": "https://github.com/2b3pro",
+    "image": "/media/people/ian-shen.jpg",
+    "github_id": "2b3pro",
+    "state": "active",
+    "featured": false,
+    "source": "resources/roam-markdown-cheatsheet",
+    "added": "2026-12-21",
+    "updated": "",
+    "organizations": [],
+    "tags": [],
+    "id": "people/ian-shen",
+    "title": "Ian Shen",
+    "path": "references/people/ian-shen.md"
+  },
+  {
+    "type": "Person",
     "first_name": "Iko",
     "last_name": "",
     "aliases": [
@@ -9496,13 +9518,15 @@
     "slug": "roam-markdown-cheatsheet",
     "title": "Roam Markdown Cheatsheet",
     "url": "https://github.com/2b3pro/roam-research-mcp/blob/main/Roam_Markdown_Cheatsheet.md",
-    "people": [],
+    "people": [
+      "ian-shen"
+    ],
     "organizations": [],
     "state": "active",
     "best_for": "authoring",
     "source": "personal use",
     "added": "2026-12-05",
-    "updated": "",
+    "updated": "2026-12-21",
     "tags": [
       "cheatsheet",
       "ai",
