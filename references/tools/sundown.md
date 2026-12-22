@@ -14,8 +14,9 @@ integrations:
 state: stale
 source: tools/redcarpet
 added: 2026-12-21
-updated:
+updated: 2026-12-22
 tags:
+  - stale
   - tool
   - library
   - parser

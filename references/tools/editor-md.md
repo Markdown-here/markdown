@@ -15,14 +15,14 @@ integrations:
 state: stale
 source: resources/getting-started-with-markdown
 added: 2026-11-29
-updated:
+updated: 2026-12-22
 tags:
+  - stale
   - tool
   - editor
   - library
   - web
   - open-source
-  - stale
 ---
 
 # Editor.md

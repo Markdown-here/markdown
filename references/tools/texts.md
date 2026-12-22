@@ -16,8 +16,9 @@ state: stale
 featured: no
 source: https://zapier.com/blog/beginner-ultimate-guide-markdown/
 added: 2026-12-19
-updated: 
+updated: 2026-12-22
 tags:
+  - stale
   - tool
   - editor
   - macos

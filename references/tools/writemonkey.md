@@ -11,11 +11,12 @@ people:
   - iztok-strzinar
 integrations:
   - 
-state: active
+state: stale
 source: https://md-handbook.com/blog/markdown-link-no-24/
 added: 2026-11-29
-updated: 2026-12-11
+updated: 2026-12-22
 tags:
+  - stale
   - tool
   - editor
   - windows

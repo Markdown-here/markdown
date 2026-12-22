@@ -14,8 +14,9 @@ integrations:
 state: stale
 source: resources/how-to-use-markdown
 added: 2026-11-29
-updated:
+updated: 2026-12-22
 tags:
+  - stale
   - tool
   - editor
   - windows

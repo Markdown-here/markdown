@@ -14,11 +14,12 @@ people:
   - kat-bram
 integrations:
   - 
-state: active
+state: stale
 source: resources/using-markdown
 added: 2026-11-29
-updated: 2026-11-29
+updated: 2026-12-22
 tags:
+  - stale
   - tool
   - editor
   - windows

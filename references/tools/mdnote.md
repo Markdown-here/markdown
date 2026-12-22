@@ -11,11 +11,12 @@ people:
   - 
 integrations:
   - 
-state: draft
+state: stale
 source: "c:\notes"
 added: 2026-11-29
-updated:
+updated: 2026-12-22
 tags:
+  - stale
   - tool
   - editor
   - windows

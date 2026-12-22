@@ -19,13 +19,13 @@ integrations:
 state: active
 source: tools/deckless
 added: 2026-12-08
-updated: 
+updated: 2026-12-22
 tags:
+  - eol
   - tool
   - slides
   - web
   - freemium
-  - eol
 ---
 
 # MarkSlides

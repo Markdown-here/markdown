@@ -17,6 +17,7 @@ source: resources/markdown-101-ramsl
 added: 2026-11-29
 updated: 2026-12-22
 tags:
+  - stale
   - tool
   - converter
   - cli
@@ -25,7 +26,6 @@ tags:
   - linux
   - free
   - open-source
-  - stale
 ---
 
 # HackMyResume

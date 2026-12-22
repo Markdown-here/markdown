@@ -11,11 +11,12 @@ people:
   - simon-wu
 integrations:
   - 
-state: active
+state: stale
 source: people/simon-wu
 added: 2026-12-20
-updated: 
+updated: 2026-12-22
 tags:
+  - stale
   - tool
   - editor
   - web

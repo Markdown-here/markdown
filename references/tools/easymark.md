@@ -14,8 +14,9 @@ integrations:
 state: stale
 source: "c:\notes"
 added: 2026-11-22
-updated: 2026-12-14
+updated: 2026-12-22
 tags:
+  - stale
   - tool
   - library
   - parser

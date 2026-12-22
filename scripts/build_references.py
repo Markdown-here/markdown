@@ -107,6 +107,9 @@ def collect():
                 errors.append(f"{where}: tag `stale` needs `state: stale`")
             if "stale" in tags and "eol" in tags:
                 errors.append(f"{where}: use `eol` or `stale`, not both")
+            for status in ("eol", "stale"):
+                if status in tags and tags[0] != status:
+                    errors.append(f"{where}: put the `{status}` tag first")
             added = e.get("added")
             if added and not re.match(r"^\d{4}-\d{2}-\d{2}$", str(added)):
                 errors.append(f"{where}: added must be YYYY-MM-DD")

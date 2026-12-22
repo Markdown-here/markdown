@@ -14,8 +14,9 @@ integrations:
 state: stale
 source: references/inbox.md
 added: 2026-11-22
-updated: 2026-12-05
+updated: 2026-12-22
 tags:
+  - stale
   - tool
   - slides
   - library
