@@ -139,6 +139,7 @@ To add one, save it in its section's folder as `<slug>.svg`, `<slug>.png`, or `<
 | marka-md | <https://markamd.vercel.app/mascot/logo.png> |
 | markdific |  |
 | markdown-monster | <https://markdownmonster.west-wind.com/favicon-192x192.png> |
+| markdowndb |  |
 | markdownmate | <https://markdownmate.homielab.com/assets/app-icon.png?v=2> |
 | markdownpaper | <https://markdownpaper.app/icon-180.png> |
 | markdownviewer | <https://markdownviewer.ca/apple-icon.png> |

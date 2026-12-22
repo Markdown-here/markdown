@@ -16,7 +16,7 @@ integrations:
 state: active
 source: tools/flowershow
 added: 2026-11-29
-updated: 2026-12-06
+updated: 2026-12-22
 tags:
   - tool
   - library
