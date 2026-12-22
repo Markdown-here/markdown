@@ -161,6 +161,7 @@ To add one, save it in its section's folder as `<slug>.svg`, `<slug>.png`, or `<
 | mdx |  |
 | memos | <https://usememos.com/brand/apple-touch-icon.png?v=celadon> |
 | merge2md |  |
+| mermaid | <https://mermaid.js.org/favicon.svg> |
 | micromark | <https://github.com/micromark.png> (micromark's GitHub organization) |
 | milkdown | <https://milkdown.dev/apple-touch-icon.png> |
 | mote | <https://www.getmote.md/icon.png> |
