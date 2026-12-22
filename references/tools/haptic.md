@@ -6,6 +6,7 @@ aliases:
   - 
 url: https://www.haptic.md/
 github_id: chroxify/haptic
+x_id: chroxify
 organizations:
   - 
 people:
@@ -15,7 +16,7 @@ integrations:
 state: active
 source: https://md-handbook.com/blog/markdown-link-no-19/
 added: 2026-11-29
-updated: 2026-12-03
+updated: 2026-12-22
 tags:
   - tool
   - notes

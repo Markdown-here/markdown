@@ -68,6 +68,7 @@
  "tools/gitwriter",
  "tools/glyph",
  "tools/gnu-emacs",
+ "tools/haptic",
  "tools/header",
  "tools/hedgedoc",
  "tools/helixnotes",

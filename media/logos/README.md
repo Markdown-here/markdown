@@ -111,6 +111,7 @@ To add one, save it in its section's folder as `<slug>.svg`, `<slug>.png`, or `<
 | glyph |  |
 | gnu-emacs |  |
 | gramax |  |
+| haptic |  |
 | header | <https://headernotes.com/assets/header-mark.png> |
 | hedgedoc |  |
 | helixnotes |  |
