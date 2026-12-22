@@ -3419,6 +3419,33 @@
   },
   {
     "type": "Person",
+    "first_name": "David",
+    "last_name": "Wong",
+    "aliases": [
+      "mimoo"
+    ],
+    "slug": "david-wong",
+    "url": "https://www.davidwong.fr",
+    "image": "/media/people/david-wong.jpg",
+    "github_id": "mimoo",
+    "x_id": "cryptodavidw",
+    "youtube_id": "cryptodavidw",
+    "city": "New York",
+    "province": "New York",
+    "country": "USA",
+    "state": "active",
+    "featured": false,
+    "source": "tools/ghostmd",
+    "added": "2026-12-21",
+    "updated": "",
+    "organizations": [],
+    "tags": [],
+    "id": "people/david-wong",
+    "title": "David Wong",
+    "path": "references/people/david-wong.md"
+  },
+  {
+    "type": "Person",
     "first_name": "Denis",
     "last_name": "Laca",
     "aliases": [],
@@ -12321,16 +12348,22 @@
     "title": "GhostMD",
     "aliases": [],
     "url": "https://mimoo.github.io/ghostmd/",
+    "github_id": "mimoo/ghostmd",
     "organizations": [],
-    "people": [],
+    "people": [
+      "david-wong"
+    ],
     "integrations": [],
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-7/",
     "added": "2026-11-29",
-    "updated": "",
+    "updated": "2026-12-21",
     "tags": [
       "tool",
       "editor",
+      "notes",
+      "macos",
+      "free",
       "open-source"
     ],
     "featured": false,

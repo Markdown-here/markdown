@@ -102,7 +102,7 @@ Editors, converters, libraries, and services. 414 entries, last updated 2026-12-
 | [FSNotes](tools/fsnotes.md) | App | active | `#notes` `#macos` `#ios` `#open-source` | <https://fsnot.es/> |
 | [FUTO Notes](tools/futo-notes.md) | App | active | `#notes` `#windows` `#macos` `#linux` `#ios` `#android` | <https://notes.futo.tech/> |
 | [Gatsby](tools/gatsby.md) | App | active | `#static-site` `#cli` `#open-source` | <https://www.gatsbyjs.com/> |
-| [GhostMD](tools/ghostmd.md) | App | active | `#editor` `#open-source` | <https://mimoo.github.io/ghostmd/> |
+| [GhostMD](tools/ghostmd.md) | App | active | `#editor` `#notes` `#macos` `#free` `#open-source` | <https://mimoo.github.io/ghostmd/> |
 | [ghostwriter](tools/ghostwriter.md) | App | active | `#editor` `#windows` `#linux` `#open-source` | <https://ghostwriter.kde.org/> |
 | [GitBook](tools/gitbook.md) | Service | active | `#static-site` `#web` `#freemium` | <https://www.gitbook.com/> |
 | [GitHub Pages](tools/github-pages.md) | Service | active | `#static-site` `#web` `#free` | <https://pages.github.com/> |
