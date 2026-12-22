@@ -102,6 +102,7 @@ To add one, save it in its section's folder as `<slug>.svg`, `<slug>.png`, or `<
 | gatsby | <https://www.gatsbyjs.com/Gatsby-Monogram.svg> |
 | gitbook | <https://framerusercontent.com/images/RixubGcwFjRRIx4k36fKy7kV8Y.png> |
 | github-pages |  |
+| gitjournal |  |
 | gitwriter |  |
 | gramax |  |
 | header | <https://headernotes.com/assets/header-mark.png> |

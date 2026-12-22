@@ -6,15 +6,15 @@ aliases:
   -
 slug: vishesh-handa
 url: https://vhanda.in/
-image: https://vhanda.in/images/profile.jpg
-github_id: vhanda
+image: /media/people/vishesh-handa.jpg
+github_id: vHanda
 x_id: visheshhanda
 linkedin_id: visheshhanda
-email: me@vhanda.in
+email: vhanda@gitjournal.io
 state: active
 source: https://www.noteapps.ca/
 added: 2026-11-29
-updated: 2026-12-02
+updated: 2026-12-22
 organizations:
   - 
 tags:
@@ -25,13 +25,18 @@ tags:
 
 ## Bio
 
-> Developer in Barcelona who created [GitJournal](../tools/gitjournal.md). [1] [2]
+Developer in Barcelona who created [GitJournal](../tools/gitjournal.md). [1] [2]
+
+> I believe that we the people should be in control of our own data, and I'm increasingly frustrated by me sacrificing my privacy because the alternatives are just too burdensome.
+>
+> From [4]
 
 ## References
 
 1. <https://github.com/vhanda>
 2. <https://github.com/GitJournal/GitJournal>
 3. <https://vhanda.in/about/>
+4. <https://gitjournal.io/about/>
 
 ## Products
 
