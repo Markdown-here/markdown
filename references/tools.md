@@ -157,7 +157,7 @@ Editors, converters, libraries, and services. 416 entries, last updated 2026-12-
 | [Leif](tools/leif.md) | App | active | `#notes` `#editor` `#macos` `#ios` `#ipados` `#paid` | <https://leif.md/> |
 | [Lemonize](tools/lemonize.md) | App | active | `#notes` `#macos` `#ios` `#ipados` `#freemium` | <https://www.getlemonize.com> |
 | [linkedin_md](tools/linkedin-md.md) | App | active | `#converter` `#cli` `#open-source` | <https://github.com/thephm/linkedin_md> |
-| [Lobster.js](tools/lobster-js.md) | Technology | active | `#library` `#web` | <https://hacknock.github.io/lobsterjs/> |
+| [Lobster.js](tools/lobster-js.md) | Technology | active | `#library` `#parser` `#web` `#open-source` | <https://hacknock.github.io/lobsterjs/> |
 | [LocalEditor](tools/localeditor.md) | App | active | `#notes` `#macos` | <https://localeditor.app/> |
 | [Logseq](tools/logseq.md) | App | active | `#notes` `#windows` `#macos` `#linux` `#ios` `#android` `#open-source` `#offline` | <https://logseq.com/> |
 | [Lumen](tools/lumen.md) | App | active | `#notes` `#ai` | <https://lumentodo.com/> |

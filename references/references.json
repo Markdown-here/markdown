@@ -7531,6 +7531,34 @@
   },
   {
     "type": "Person",
+    "first_name": "Takuto",
+    "last_name": "Nakamura",
+    "aliases": [
+      "Kyome"
+    ],
+    "slug": "takuto-nakamura",
+    "url": "https://kyome.io",
+    "email": "kyomesuke@icloud.com",
+    "image": "https://avatars.githubusercontent.com/u/19896354?v=4",
+    "github_id": "Kyome22",
+    "x_id": "Kyomesuke",
+    "qiita": "https://qiita.com/Kyome",
+    "zenn": "https://zenn.dev/kyome",
+    "city": "Tsukuba",
+    "country": "Japan",
+    "state": "active",
+    "source": "tools/lobster-js",
+    "added": "2026-12-22",
+    "updated": "",
+    "organizations": [],
+    "tags": [],
+    "featured": false,
+    "id": "people/takuto-nakamura",
+    "title": "Takuto Nakamura",
+    "path": "references/people/takuto-nakamura.md"
+  },
+  {
+    "type": "Person",
     "first_name": "Takuya",
     "last_name": "Matsuyama",
     "aliases": [],
@@ -14173,17 +14201,22 @@
     "title": "Lobster.js",
     "aliases": [],
     "url": "https://hacknock.github.io/lobsterjs/",
+    "github_id": "Hacknock/lobsterjs",
     "organizations": [],
-    "people": [],
+    "people": [
+      "takuto-nakamura"
+    ],
     "integrations": [],
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-5/",
     "added": "2026-11-29",
-    "updated": "",
+    "updated": "2026-12-22",
     "tags": [
       "tool",
       "library",
-      "web"
+      "parser",
+      "web",
+      "open-source"
     ],
     "featured": false,
     "id": "tools/lobster-js",
