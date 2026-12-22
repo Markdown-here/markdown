@@ -3728,6 +3728,30 @@
   },
   {
     "type": "Person",
+    "first_name": "Emma",
+    "last_name": "De Silva",
+    "aliases": [],
+    "slug": "emma-de-silva",
+    "url": "https://emma.desilva.se/",
+    "image": "/media/people/emma-de-silva.jpg",
+    "github_id": "emmadesilva",
+    "x_id": "EmmaDSCodes",
+    "bsky_id": "emmadesilva.bsky.social",
+    "city": "Malmö",
+    "country": "Sweden",
+    "state": "active",
+    "source": "tools/hydephp",
+    "added": "2026-12-22",
+    "updated": "",
+    "organizations": [],
+    "tags": [],
+    "featured": false,
+    "id": "people/emma-de-silva",
+    "title": "Emma De Silva",
+    "path": "references/people/emma-de-silva.md"
+  },
+  {
+    "type": "Person",
     "first_name": "Rui (Ender)",
     "last_name": "Wang",
     "aliases": [
@@ -13426,7 +13450,9 @@
     "opencollective": "https://opencollective.com/hydephp",
     "email": "hello@hydephp.com",
     "organizations": [],
-    "people": [],
+    "people": [
+      "emma-de-silva"
+    ],
     "integrations": [],
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-41/",

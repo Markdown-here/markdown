@@ -13,7 +13,7 @@ email: hello@hydephp.com
 organizations:
   - 
 people:
-  - 
+  - emma-de-silva
 integrations:
   - 
 state: active
@@ -44,6 +44,10 @@ Laravel-based static site generator for blogs and docs written in Markdown.
 3. <https://www.youtube.com/@hydephp>
 4. <https://x.com/HydeFramework>
 5. <https://opencollective.com/hydephp>
+
+## People
+
+- [Emma De Silva](../people/emma-de-silva.md) - founder
 
 ## Notes
 
