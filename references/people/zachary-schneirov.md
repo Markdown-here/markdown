@@ -6,13 +6,13 @@ aliases:
   - scrod
 slug: zachary-schneirov
 url: https://notational.net/
-image: https://avatars.githubusercontent.com/u/123837?v=4
+image:
 github_id: scrod
 email: scrod@notational.net
 state: active
 source: tools/notational-velocity
 added: 2026-12-06
-updated:
+updated: 2026-12-22
 organizations:
   - 
 tags:
