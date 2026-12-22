@@ -28,7 +28,7 @@ tags:
 
 ## Bio
 
-Software developer in Vienna who created [kramdown](../tools/kramdown.md), the Markdown converter for Ruby. Has programmed in Ruby since about 2001, and also wrote the HexaPDF library and the webgen static site generator. [1] [2] [3]
+Software developer in Vienna who created [kramdown](../tools/kramdown.md), the Markdown converter for Ruby. Has programmed in Ruby since about 2001, and also wrote the HexaPDF library and the [webgen](../tools/webgen.md) static site generator. [1] [2] [3]
 
 ## References
 
@@ -41,6 +41,7 @@ Software developer in Vienna who created [kramdown](../tools/kramdown.md), the M
 ## Products
 
 - [kramdown](../tools/kramdown.md) - Technology
+- [webgen](../tools/webgen.md) - App
 
 ## Positions
 

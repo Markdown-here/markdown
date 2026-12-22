@@ -232,6 +232,7 @@ To add one, save it in its section's folder as `<slug>.svg`, `<slug>.png`, or `<
 | vs-code | <https://code.visualstudio.com/assets/apple-touch-icon.png> |
 | vuepress | <https://vuepress.vuejs.org/images/icons/apple-touch-icon.png> |
 | wander | <https://wander.md/apple-touch-icon.png> |
+| webgen | <https://github.com/gettalong/webgen/blob/master/misc/logo.svg> |
 | word-to-markdown | <https://word2md.com/apple-touch-icon.png> |
 | wrangle | <https://www.wrangleapp.dev/images/wrangle-logo-13.png> |
 | writeroom | <https://www.hogbaysoftware.com/apple-touch-icon.png> |
