@@ -129,12 +129,12 @@
 .content ul.mdh-tags { list-style: none; padding: 0; margin-inline-start: 0; columns: 12rem; column-gap: 1.5rem; }
 .content ul.mdh-tags li { margin: 0; padding: 0.15rem 0; break-inside: avoid; }
 
-/* Tags as pills */
+/* Tags: slightly rounded rectangles, like the cards */
 .content a.mdh-tag {
   display: inline-block;
-  padding: 0.05rem 0.55rem;
+  padding: 0.05rem 0.5rem;
   margin: 0.1rem 0;
-  border-radius: 999px;
+  border-radius: 0.3rem;
   font-size: 0.85em;
   line-height: 1.6;
   text-decoration: none;
@@ -335,8 +335,8 @@ a[class~="hx:bg-primary-600"]:is(:hover, :focus-visible) { background-color: var
 .mdh-card-tags { display: flex; flex-wrap: wrap; gap: 0.25rem; }
 .mdh-card-tags .mdh-tag {
   display: inline-block;
-  padding: 0 0.45rem;
-  border-radius: 999px;
+  padding: 0 0.4rem;
+  border-radius: 0.25rem;
   font-size: 0.75rem;
   line-height: 1.6;
   color: var(--mdh-soft);
@@ -505,7 +505,7 @@ a[class~="hx:bg-primary-600"]:is(:hover, :focus-visible) { background-color: var
 .mdh-filter[hidden], .mdh-filter [hidden], .content .mdh-filtered, .hextra-toc .mdh-filtered { display: none !important; }
 .mdh-filter-tags { display: flex; flex-wrap: wrap; gap: 0.5rem; }
 .mdh-filter button { cursor: pointer; font-size: 0.9rem; line-height: 1.4; }
-.mdh-filter-tag, .mdh-filter-more { min-height: 2.25rem; padding: 0.3rem 0.8rem; border-radius: 999px; }
+.mdh-filter-tag, .mdh-filter-more { min-height: 2.25rem; padding: 0.3rem 0.7rem; border-radius: 0.4rem; }
 .mdh-filter-tag { color: var(--mdh-ink); background: #08303f; border: 1px solid #367386; }
 .mdh-filter-n { margin-left: 0.4em; color: var(--mdh-muted); font-size: 0.85em; font-variant-numeric: tabular-nums; }
 .mdh-filter-tag[aria-pressed="true"] { color: var(--mdh-bg); background: var(--mdh-green); border-color: var(--mdh-green); font-weight: 700; }
