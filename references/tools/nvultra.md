@@ -15,7 +15,7 @@ integrations:
 state: active
 source: https://md-handbook.com/blog/markdown-link-no-41/
 added: 2026-11-29
-updated: 
+updated: 2026-12-21
 tags:
   - tool
   - notes
@@ -27,7 +27,7 @@ tags:
 
 ## Summary
 
-Fast, searchable MultiMarkdown notes for Mac, by Brett Terpstra and Fletcher Penney.
+Fast, searchable [MultiMarkdown](multimarkdown.md) notes for Mac.
 
 ## Quotes
 
