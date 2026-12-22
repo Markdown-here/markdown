@@ -19,6 +19,7 @@ tags:
   - tool
   - cli
   - library
+  - parser
   - javascript
   - open-source
 ---

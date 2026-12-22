@@ -18,6 +18,7 @@ updated: 2026-11-29
 tags:
   - tool
   - library
+  - parser
   - dotnet
   - open-source
   - microsoft

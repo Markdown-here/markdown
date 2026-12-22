@@ -10966,6 +10966,7 @@
     "tags": [
       "tool",
       "library",
+      "parser",
       "lisp",
       "open-source"
     ],
@@ -11056,6 +11057,7 @@
     "tags": [
       "tool",
       "library",
+      "parser",
       "cli",
       "open-source"
     ],
@@ -11864,6 +11866,7 @@
     "tags": [
       "tool",
       "library",
+      "parser",
       "android",
       "java",
       "open-source"
@@ -13760,6 +13763,7 @@
       "tool",
       "cli",
       "library",
+      "parser",
       "converter",
       "open-source"
     ],
@@ -14526,6 +14530,7 @@
     "tags": [
       "tool",
       "library",
+      "parser",
       "dotnet",
       "open-source",
       "microsoft"
@@ -14604,6 +14609,7 @@
       "tool",
       "cli",
       "library",
+      "parser",
       "javascript",
       "open-source"
     ],
@@ -14885,6 +14891,7 @@
     "tags": [
       "tool",
       "library",
+      "parser",
       "rust",
       "open-source"
     ],
@@ -15196,6 +15203,7 @@
     "tags": [
       "tool",
       "library",
+      "parser",
       "cli",
       "open-source"
     ],
@@ -16266,6 +16274,7 @@
     "tags": [
       "tool",
       "library",
+      "parser",
       "open-source"
     ],
     "featured": false,
@@ -17815,6 +17824,7 @@
     "tags": [
       "tool",
       "library",
+      "parser",
       "converter"
     ],
     "featured": false,
@@ -17958,6 +17968,7 @@
     "tags": [
       "tool",
       "library",
+      "parser",
       "converter",
       "open-source"
     ],
@@ -18294,6 +18305,7 @@
     "tags": [
       "tool",
       "library",
+      "parser",
       "converter",
       "cli",
       "open-source"
@@ -18511,6 +18523,7 @@
       "tool",
       "cli",
       "library",
+      "parser",
       "open-source"
     ],
     "featured": false,
@@ -18567,6 +18580,7 @@
     "tags": [
       "tool",
       "library",
+      "parser",
       "cli",
       "open-source"
     ],
@@ -19381,6 +19395,7 @@
     "tags": [
       "tool",
       "library",
+      "parser",
       "javascript",
       "open-source"
     ],

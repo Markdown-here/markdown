@@ -18,6 +18,7 @@ updated:
 tags:
   - tool
   - library
+  - parser
   - converter
   - cli
   - open-source

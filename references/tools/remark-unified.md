@@ -19,6 +19,7 @@ updated: 2026-12-05
 tags:
   - tool
   - library
+  - parser
   - cli
   - open-source
 ---

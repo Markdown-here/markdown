@@ -46,10 +46,10 @@ Editors, converters, libraries, and services. 414 entries, last updated 2026-12-
 | [Caret](tools/caret.md) | App | active | `#editor` `#windows` `#macos` `#linux` `#paid` | <https://caret.io/> |
 | [Cheaters](tools/cheaters.md) | App | active | `#macos` `#open-source` | <https://brettterpstra.com/projects/cheaters/> |
 | [Cirrus](tools/cirrus.md) | App | active | `#notes` `#macos` `#freemium` | <https://trycirrus.app/> |
-| [cl-cmark](tools/cl-cmark.md) | Technology | draft | `#library` `#lisp` `#open-source` | <https://github.com/hiphish/cl-cmark> |
+| [cl-cmark](tools/cl-cmark.md) | Technology | draft | `#library` `#parser` `#lisp` `#open-source` | <https://github.com/hiphish/cl-cmark> |
 | [Clearly](tools/clearly.md) | App | active | `#editor` `#macos` `#ios` `#free` `#open-source` | <https://clearly.md/> |
 | [CloudConvert](tools/cloudconvert.md) | Service | active | `#converter` `#web` `#freemium` | <https://cloudconvert.com/md-converter> |
-| [cmark](tools/cmark.md) | Technology | active | `#library` `#cli` `#open-source` | <https://github.com/commonmark/cmark> |
+| [cmark](tools/cmark.md) | Technology | active | `#library` `#parser` `#cli` `#open-source` | <https://github.com/commonmark/cmark> |
 | [CodeMirror 6](tools/codemirror.md) | Technology | draft | `#library` `#editor` `#javascript` `#open-source` | <https://codemirror.net/> |
 | [Coffee](tools/coffee.md) | App | active | `#editor` `#notes` `#macos` `#ios` `#ipados` `#windows` `#web` `#paid` `#ai` | <https://coffeetext.app/> |
 | [Cogito](tools/cogito.md) | App | active | `#editor` `#macos` | <https://cogito.md/> |
@@ -80,7 +80,7 @@ Editors, converters, libraries, and services. 414 entries, last updated 2026-12-
 | [Drafting](tools/drafting.md) | App | active | `#notes` `#editor` `#android` | <https://thedrafting.app/> |
 | [Drafts](tools/drafts.md) | App | active | `#notes` `#macos` `#ios` `#ipados` `#freemium` | <https://getdrafts.com/> |
 | [Dumbnote](tools/dumbnote.md) | App | active | `#notes` `#macos` `#windows` `#free` | <https://dumbnote.app> |
-| [EasyMark](tools/easymark.md) | Technology | stale | `#library` `#android` `#java` `#open-source` | <https://github.com/Shouheng88/EasyMark> |
+| [EasyMark](tools/easymark.md) | Technology | stale | `#library` `#parser` `#android` `#java` `#open-source` | <https://github.com/Shouheng88/EasyMark> |
 | [EdgeMark](tools/edgemark.md) | App | active | `#notes` `#macos` `#open-source` `#free` | <https://github.com/Ender-Wang/EdgeMark> |
 | [Editor.md](tools/editor-md.md) | Technology | active | `#editor` `#library` `#web` `#open-source` | <https://pandao.github.io/editor.md/en.html> |
 | [Editorial](tools/editorial.md) | App | active | `#editor` `#ios` `#ipados` `#paid` | <https://www.omz-software.com/editorial/> |
@@ -149,7 +149,7 @@ Editors, converters, libraries, and services. 414 entries, last updated 2026-12-
 | [Kolada](tools/kolada.md) | App | active | `#notes` `#windows` `#macos` `#linux` `#ios` | <https://kolada.app/> |
 | [Kosshi](tools/kosshi.md) | App | active | `#notes` `#macos` `#ios` `#ipados` `#paid` `#offline` | <https://kosshi.app/> |
 | [Kova](tools/kova.md) | App | active | `#slides` `#windows` `#macos` `#linux` `#free` `#open-source` | <https://kova.md/> |
-| [kramdown](tools/kramdown.md) | Technology | active | `#cli` `#library` `#converter` `#open-source` | <https://kramdown.gettalong.org/> |
+| [kramdown](tools/kramdown.md) | Technology | active | `#cli` `#library` `#parser` `#converter` `#open-source` | <https://kramdown.gettalong.org/> |
 | [Kuku](tools/kuku.md) | App | active | `#editor` `#notes` `#macos` `#open-source` `#freemium` `#ai` | <https://www.kuku.mom/> |
 | [Landslide](tools/landslide.md) | App | stale | `#slides` `#cli` `#open-source` | <https://github.com/adamzap/landslide> |
 | [Leaf Note](tools/leaf-note.md) | App | active | `#notes` `#android` | <https://play.google.com/store/apps/details?id=me.shouheng.leafnote> |
@@ -179,7 +179,7 @@ Editors, converters, libraries, and services. 414 entries, last updated 2026-12-
 | [marka.md](tools/marka-md.md) | App | active | `#editor` `#windows` `#macos` `#linux` `#free` `#open-source` | <https://markamd.vercel.app/> |
 | [MarkDEditor](tools/markdeditor.md) | Technology | draft | `#editor` `#library` `#android` `#open-source` | <https://github.com/bxute/MarkDEditor> |
 | [Markdific](tools/markdific.md) | App | active | `#editor` `#macos` `#windows` `#linux` `#web` `#freemium` | <https://markdific.com/> |
-| [Markdig](tools/markdig.md) | Technology | active | `#library` `#dotnet` `#open-source` `#microsoft` | <https://github.com/xoofx/markdig> |
+| [Markdig](tools/markdig.md) | Technology | active | `#library` `#parser` `#dotnet` `#open-source` `#microsoft` | <https://github.com/xoofx/markdig> |
 | [Markdoc](tools/markdoc.md) | Technology | active | `#framework` `#docs` `#open-source` | <https://markdoc.io/> |
 | [Markdown Editor & MD Viewer](tools/mdvedit.md) | App | active | `#editor` `#android` `#ios` `#ipados` `#ai` `#freemium` | <https://cosmovexapps.com/apps/mdvedit> |
 | [Markdown Here](tools/markdown-here.md) | App | active | `#converter` `#web` `#free` `#open-source` | <https://github.com/adam-p/markdown-here> |
@@ -194,9 +194,9 @@ Editors, converters, libraries, and services. 414 entries, last updated 2026-12-
 | [Markdown to PDF](tools/markdowntopdf.md) | Service | active | `#converter` `#web` `#paid` | <https://www.markdowntopdf.com/> |
 | [Markdown Utils Diff](tools/markdownutils-diff.md) | Service | active | `#web` `#free` | <https://markdownutils.com/markdown-diff/> |
 | [Markdown- Reader](tools/markdown-reader-arinav.md) | App | active | `#editor` `#converter` `#android` `#free` | <https://play.google.com/store/apps/details?id=com.arinav.markdown> |
-| [markdown-it](tools/markdown-it.md) | Technology | active | `#cli` `#library` `#javascript` `#open-source` | <https://github.com/markdown-it/markdown-it> |
+| [markdown-it](tools/markdown-it.md) | Technology | active | `#cli` `#library` `#parser` `#javascript` `#open-source` | <https://github.com/markdown-it/markdown-it> |
 | [markdown-mode](tools/markdown-mode.md) | App | active | `#editor` `#open-source` | <https://github.com/jrblevin/markdown-mode> |
-| [markdown-rs](tools/markdown-rs.md) | Technology | active | `#library` `#rust` `#open-source` | <https://github.com/wooorm/markdown-rs> |
+| [markdown-rs](tools/markdown-rs.md) | Technology | active | `#library` `#parser` `#rust` `#open-source` | <https://github.com/wooorm/markdown-rs> |
 | [markdown-to-pdf (GitHub Action)](tools/markdown-to-pdf.md) | Technology | active | `#converter` `#open-source` | <https://bryanpaget.com/markdown-to-pdf/> |
 | [MarkdownDB](tools/markdowndb.md) | Technology | active | `#library` `#cli` `#open-source` `#free` `#javascript` | <https://markdowndb.com/> |
 | [markdownlint](tools/markdownlint.md) | App | active | `#linter` `#cli` `#library` `#open-source` | <https://github.com/DavidAnson/markdownlint> |
@@ -206,7 +206,7 @@ Editors, converters, libraries, and services. 414 entries, last updated 2026-12-
 | [MarkdownPaper](tools/markdownpaper.md) | App | active | `#renderer` `#converter` `#web` `#macos` `#windows` `#cli` `#freemium` `#offline` | <https://markdownpaper.app/> |
 | [MarkdownViewer](tools/markdownviewer.md) | App | active | `#editor` `#converter` `#linter` `#web` `#free` | <https://markdownviewer.ca/> |
 | [Marked](tools/marked.md) | App | active | `#macos` `#paid` | <https://markedapp.com/> |
-| [Marked (JavaScript)](tools/marked-js.md) | Technology | active | `#library` `#cli` `#open-source` | <https://marked.js.org/> |
+| [Marked (JavaScript)](tools/marked-js.md) | Technology | active | `#library` `#parser` `#cli` `#open-source` | <https://marked.js.org/> |
 | [Marked QL](tools/marked-ql.md) | App | active | `#renderer` `#macos` `#paid` | <https://markedapp.com/ql/> |
 | [Marked Share](tools/marked-share.md) | Service | active | `#web` `#freemium` | <https://share.markedapp.com/> |
 | [MarkEdit](tools/markedit.md) | App | active | `#editor` `#macos` `#free` `#open-source` | <https://github.com/MarkEdit-app/MarkEdit> |
@@ -246,7 +246,7 @@ Editors, converters, libraries, and services. 414 entries, last updated 2026-12-
 | [message_md](tools/message-md.md) | Technology | active | `#library` `#converter` `#open-source` | <https://github.com/thephm/message_md> |
 | [Metn](tools/metn.md) | App | active | `#editor` `#notes` `#macos` `#freemium` `#offline` | <https://metn.app/> |
 | [MiaoYan](tools/miaoyan.md) | App | active | `#notes` `#macos` `#ios` `#ipados` `#open-source` | <https://github.com/tw93/MiaoYan> |
-| [micromark](tools/micromark.md) | Technology | active | `#library` `#open-source` | <https://github.com/micromark/micromark> |
+| [micromark](tools/micromark.md) | Technology | active | `#library` `#parser` `#open-source` | <https://github.com/micromark/micromark> |
 | [Milkdown](tools/milkdown.md) | Technology | active | `#library` `#editor` `#open-source` | <https://milkdown.dev/> |
 | [MinerU](tools/mineru.md) | App | draft | `#cli` `#converter` `#open-source` `#ai` | <https://github.com/opendatalab/MinerU> |
 | [Minoo](tools/minoo.md) | App | active | `#notes` `#open-source` | <https://github.com/ScepticDope/Minoo> |
@@ -303,12 +303,12 @@ Editors, converters, libraries, and services. 414 entries, last updated 2026-12-
 | [Pandoc](tools/pandoc.md) | App | active | `#converter` `#cli` `#windows` `#macos` `#linux` `#open-source` | <https://pandoc.org/> |
 | [Paper](tools/paper.md) | App | active | `#editor` `#macos` `#ios` `#ipados` `#freemium` | <https://paper.pro/> |
 | [Paperling](tools/paperling.md) | App | active | `#editor` `#windows` `#macos` `#linux` `#android` `#free` `#open-source` | <https://razee4315.github.io/Paperling/> |
-| [Parsedown](tools/parsedown.md) | Technology | active | `#library` `#converter` | <https://parsedown.org/> |
+| [Parsedown](tools/parsedown.md) | Technology | active | `#library` `#parser` `#converter` | <https://parsedown.org/> |
 | [Paste as Markdown](tools/paste-as-markdown.md) | App | active | `#converter` `#linux` `#free` `#open-source` | <https://github.com/cclambie/libre-office-paste-markdown> |
 | [pdf.markdown](tools/pdf-markdown.md) | Service | active | `#converter` `#web` `#freemium` | <https://pdfmarkdown.app/> |
 | [Pelican](tools/pelican.md) | App | active | `#static-site` `#cli` `#open-source` | <https://getpelican.com/> |
 | [Pellet](tools/pellet.md) | App | active | `#notes` `#editor` `#macos` `#windows` `#linux` `#ios` `#android` `#paid` | <https://getpellet.app/> |
-| [PHP Markdown](tools/php-markdown.md) | Technology | active | `#library` `#converter` `#open-source` | <https://michelf.ca/projects/php-markdown/> |
+| [PHP Markdown](tools/php-markdown.md) | Technology | active | `#library` `#parser` `#converter` `#open-source` | <https://michelf.ca/projects/php-markdown/> |
 | [PilcrowMD](tools/pilcrowmd.md) | App | active | `#editor` `#android` `#macos` `#open-source` `#free` | <https://pilcrowmd.com> |
 | [Pixel and Paper](tools/pixel-and-paper.md) | App | active | `#converter` `#web` `#free` `#open-source` | <https://pixelppr.com/> |
 | [Plainva](tools/plainva.md) | App | active | `#notes` `#windows` `#macos` `#linux` `#android` `#ios` `#open-source` | <https://plainva.com/> |
@@ -320,7 +320,7 @@ Editors, converters, libraries, and services. 414 entries, last updated 2026-12-
 | [ProseMirror](tools/prosemirror.md) | Technology | active | `#library` `#editor` `#web` `#open-source` `#free` | <https://prosemirror.net/> |
 | [Pure Blog](tools/pure-blog.md) | App | active | `#static-site` `#open-source` | <https://kevquirk.com/blog/introducing-pure-blog/> |
 | [Pure Writer](tools/pure-writer.md) | App | active | `#editor` `#android` `#ios` `#ipados` | <https://writer.drakeet.com/> |
-| [Python-Markdown](tools/python-markdown.md) | Technology | active | `#library` `#converter` `#cli` `#open-source` | <https://python-markdown.github.io/> |
+| [Python-Markdown](tools/python-markdown.md) | Technology | active | `#library` `#parser` `#converter` `#cli` `#open-source` | <https://python-markdown.github.io/> |
 | [QOwnNotes](tools/qownnotes.md) | App | active | `#notes` `#windows` `#macos` `#linux` `#open-source` | <https://www.qownnotes.org/> |
 | [Quarkdown](tools/quarkdown.md) | Technology | active | `#slides` `#static-site` `#cli` `#windows` `#macos` `#linux` `#free` `#open-source` | <https://quarkdown.com/> |
 | [Quarto](tools/quarto.md) | App | watch | `#slides` `#converter` `#static-site` `#windows` `#macos` `#linux` `#cli` `#free` `#open-source` | <https://quarto.org/> |
@@ -329,9 +329,9 @@ Editors, converters, libraries, and services. 414 entries, last updated 2026-12-
 | [re/notes](tools/renotes.md) | App | active | `#notes` `#editor` `#web` `#android` `#ios` `#ipados` `#macos` `#free` `#open-source` `#offline` | <https://reapps.eu/notes> |
 | [Read the Docs](tools/read-the-docs.md) | Service | active | `#static-site` `#web` `#freemium` | <https://about.readthedocs.com/> |
 | [Readdown](tools/readdown.md) | App | active | `#macos` | <https://heya.studio/readdown/> |
-| [Redcarpet](tools/redcarpet.md) | Technology | active | `#cli` `#library` `#open-source` | <https://github.com/vmg/redcarpet> |
+| [Redcarpet](tools/redcarpet.md) | Technology | active | `#cli` `#library` `#parser` `#open-source` | <https://github.com/vmg/redcarpet> |
 | [remark (slideshow)](tools/remark.md) | Technology | stale | `#slides` `#library` `#web` `#free` `#open-source` | <https://remarkjs.com/> |
-| [remark (unified)](tools/remark-unified.md) | Technology | active | `#library` `#cli` `#open-source` | <https://github.com/remarkjs/remark> |
+| [remark (unified)](tools/remark-unified.md) | Technology | active | `#library` `#parser` `#cli` `#open-source` | <https://github.com/remarkjs/remark> |
 | [Remarkable](tools/remarkable.md) | App | active | `#editor` `#linux` `#windows` `#open-source` | <https://remarkableapp.github.io/> |
 | [RenderMD](tools/rendermd.md) | Service | active | `#editor` `#web` | <https://www.rendermd.link/> |
 | [Reproof](tools/reproof.md) | App | active | `#editor` `#web` `#freemium` | <https://reproof.app/> |
@@ -360,7 +360,7 @@ Editors, converters, libraries, and services. 414 entries, last updated 2026-12-
 | [Slidev](tools/slidev.md) | App | draft | `#cli` `#slides` `#web` `#open-source` | <https://sli.dev/> |
 | [Smolpad](tools/smolpad.md) | App | active | `#notes` `#macos` `#ios` `#ipados` | <https://www.smolpad.com/> |
 | [sms_backup_md](tools/sms-backup-md.md) | App | active | `#converter` `#cli` `#android` `#open-source` | <https://github.com/thephm/sms_backup_md> |
-| [SnuOwnd](tools/snuownd.md) | Technology | active | `#library` `#javascript` `#open-source` | <https://github.com/gamefreak/snuownd> |
+| [SnuOwnd](tools/snuownd.md) | Technology | active | `#library` `#parser` `#javascript` `#open-source` | <https://github.com/gamefreak/snuownd> |
 | [SoloMD](tools/solomd.md) | App | active | `#editor` `#windows` `#macos` `#linux` `#ios` `#android` `#free` | <https://solomd.app/> |
 | [Soot](tools/soot.md) | App | active | `#notes` `#macos` `#ios` `#ipados` | <https://sootsync.com/> |
 | [StackEdit](tools/stackedit.md) | App | active | `#editor` `#web` `#free` | <https://stackedit.io/> |
