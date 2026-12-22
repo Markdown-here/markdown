@@ -10,7 +10,7 @@ People who shape, teach, or build for Markdown. 267 entries, last updated 2026-1
 
 | Name | Type | State | Tags | Link |
 |:---|:---|:---|:---|:---|
-| [Aaron Swartz](people/aaron-swartz.md) | Person | active | `#deceased` `#developer` | <https://en.wikipedia.org/wiki/Aaron_Swartz> |
+| [Aaron Swartz](people/aaron-swartz.md) | Person | active | `#developer` | <https://en.wikipedia.org/wiki/Aaron_Swartz> |
 | [Abdullah Atta](people/abdullah-atta.md) | Person | active | `#developer` | <https://github.com/thecodrr> |
 | [Abhishek Prakash](people/abhishek-prakash.md) | Person | active | `#writer` | <https://itsfoss.com/author/abhishek/> |
 | [Abner Lee](people/abner-lee.md) | Person | active | `#founder` `#developer` | <https://github.com/abnerlee> |
