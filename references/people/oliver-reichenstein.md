@@ -5,6 +5,7 @@ last_name: Reichenstein
 aliases:
   - 
 slug: oliver-reichenstein
+image: /media/people/oliver-reichenstein.jpg
 linkedin_id: informationarchitect
 threads: https://www.threads.com/@oreichenstein
 instagram_id: oreichenstein
@@ -16,7 +17,7 @@ country: Switzerland
 state: active
 source: https://www.linkedin.com/in/informationarchitect
 added: 2026-12-20
-updated: 
+updated: 2026-12-22
 organizations:
   - information-architects
 tags:
