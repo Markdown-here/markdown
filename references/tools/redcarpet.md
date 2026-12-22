@@ -14,7 +14,7 @@ integrations:
 state: active
 source: "c:\notes"
 added: 2026-11-29
-updated: 2026-12-13
+updated: 2026-12-21
 tags:
   - tool
   - cli
@@ -27,7 +27,7 @@ tags:
 
 ## Summary
 
-Ruby library for safe Markdown processing. Written by [Vicent Martí](../people/vicent-marti.md) on top of the C parser Sundown, maintained by Robin Dupret and Matt Rogers. MIT licensed.
+Ruby library for safe Markdown processing. Written by [Vicent Martí](../people/vicent-marti.md) on top of the C parser [Sundown](https://github.com/vmg/sundown), maintained by [Robin Dupret](https://github.com/robin850) and [Matt Rogers](https://github.com/mattr-). MIT licensed.
 
 ## Quotes
 
