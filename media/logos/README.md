@@ -64,6 +64,7 @@ To add one, save it in its section's folder as `<slug>.svg`, `<slug>.png`, or `<
 | cyberwriter | <https://cyberwriter.app/images/icon.png> |
 | dackel | <https://dackelapp.com/assets/dackel-apple-touch-icon-c06fd930.png> |
 | daracms |  |
+| daux-io |  |
 | deckless | <https://deckless.app/apple-touch-icon.png> |
 | deckset |  |
 | defuddle | <https://github.com/kepano.png> (Steph Ango's GitHub avatar) |
