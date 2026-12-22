@@ -10,12 +10,11 @@
 
 {{- /* Reference entries: one box under the title with the links (the entry's own
    site, then for people and organizations their profiles), the tags, and the
-   facts (people, organizations, work). Each link is a green icon and a short
+   facts (app store ratings). Each link is a green icon and a short
    name. The type is in the breadcrumb (see _partials/breadcrumb.html). */ -}}
 {{- $source := .Params.source | default "" -}}
 {{- if and (hasPrefix $source "references/") (ne (path.Base $source) "README.md") (strings.Contains (strings.TrimPrefix "references/" $source) "/") -}}
   {{- $kind := path.Base (path.Dir $source) -}}
-  {{- $isWho := in (slice "people" "organizations") $kind -}}
 
   {{- /* Tags */ -}}
   {{- $tags := slice -}}
@@ -84,20 +83,9 @@
     {{- $all = $all | append $link -}}
   {{- end -}}
 
-  {{- /* Facts. People and organizations are in the page's own ## People and
-       ## Organizations sections, with their roles */ -}}
+  {{- /* Facts. People, organizations, and products are in the page's own ## People,
+       ## Organizations, and ## Products sections, with their roles */ -}}
   {{- $rows := slice -}}
-  {{- /* People and organizations: the resources and tools that name them, unless the
-       page lists them itself under ## Products */ -}}
-  {{- if and $isWho .Params.slug (not (findRE `(?m)^## Products\s*\n+\s*- \S` .RawContent)) -}}
-    {{- $named := where site.RegularPages (printf "Params.%s" $kind) "intersect" (slice .Params.slug) -}}
-    {{- $named = where $named "Section" "in" (slice "resources" "tools") -}}
-    {{- with sort $named "Title" -}}
-      {{- $work := slice -}}
-      {{- range . }}{{ $work = $work | append (printf `<a href="%s">%s</a>` .RelPermalink .Title) }}{{ end -}}
-      {{- $rows = $rows | append (printf `<dt>%s</dt><dd>%s</dd>` (cond (eq $kind "people") "Work" "Related") (delimit $work ", ")) -}}
-    {{- end -}}
-  {{- end -}}
   {{- with .Params.appstore_rating }}{{ $rows = $rows | append (printf `<dt>App Store rating</dt><dd>%.1f out of 5</dd>` (float .)) }}{{ end -}}
   {{- with .Params.playstore_rating }}{{ $rows = $rows | append (printf `<dd class="mdh-fact-line">Play Store: %v*</dd>` .) }}{{ end -}}
 
