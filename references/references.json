@@ -4519,7 +4519,6 @@
       "j2avery"
     ],
     "slug": "jeff-avery",
-    "title": "Associate Professor, Teaching Stream",
     "organizations": [
       "university-of-waterloo"
     ],
@@ -4534,9 +4533,10 @@
     "featured": false,
     "source": "organizations/university-of-waterloo",
     "added": "2026-12-21",
-    "updated": "",
+    "updated": "2026-12-22",
     "tags": [],
     "id": "people/jeff-avery",
+    "title": "Jeff Avery",
     "path": "references/people/jeff-avery.md"
   },
   {

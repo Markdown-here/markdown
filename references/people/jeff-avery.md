@@ -5,7 +5,6 @@ last_name: Avery
 aliases:
   - j2avery
 slug: jeff-avery
-title: Associate Professor, Teaching Stream
 organizations:
   - university-of-waterloo
 url: https://cs.uwaterloo.ca/~j2avery/
@@ -19,7 +18,7 @@ state: active
 featured: no
 source: organizations/university-of-waterloo
 added: 2026-12-21
-updated: 
+updated: 2026-12-22
 tags:
   - 
 ---

@@ -39,7 +39,6 @@ People who created, shaped, or teach Markdown. 263 entries, last updated 2026-12
 | [Antonio Stoilkov](people/antonio-stoilkov.md) | Person | active |  | <https://astoilkov.com/> |
 | [Artem Yunusov](people/artem-yunusov.md) | Person | active |  |  |
 | [Arumugam Jeganathan](people/arumugam-jeganathan.md) | Person | active |  | <https://arumugam.net/> |
-| [Associate Professor, Teaching Stream](people/jeff-avery.md) | Person | active |  | <https://cs.uwaterloo.ca/~j2avery/> |
 | [Bakari Chavanu](people/bakari-chavanu.md) | Person | active |  | <https://kinetic-notes.com/> |
 | [Ben Balter](people/ben-balter.md) | Person | active |  | <https://ben.balter.com/> |
 | [Ben Lambert](people/ben-lambert.md) | Person | active |  |  |
@@ -114,6 +113,7 @@ People who created, shaped, or teach Markdown. 263 entries, last updated 2026-12
 | [Jaap Karssenberg](people/jaap-karssenberg.md) | Person | active |  | <https://github.com/jaap-karssenberg> |
 | [Jason Blevins](people/jason-blevins.md) | Person | active |  | <https://jblevins.org/> |
 | [Jeff Atwood](people/jeff-atwood.md) | Person | active |  | <https://blog.codinghorror.com/> |
+| [Jeff Avery](people/jeff-avery.md) | Person | active |  | <https://cs.uwaterloo.ca/~j2avery/> |
 | [Jeff Porter](people/jeff-porter.md) | Person | active |  | <https://wordius.com/> |
 | [Jeremy Howard](people/jeremy-howard.md) | Person | active |  | <https://jeremy.fast.ai/> |
 | [Jesse Grosjean](people/jesse-grosjean.md) | Person | active |  | <https://www.hogbaysoftware.com/> |
