@@ -5,13 +5,14 @@ title: Editor.md
 aliases:
   - 
 url: https://pandao.github.io/editor.md/en.html
+github_id: pandao/editor.md
 organizations:
   - 
 people:
   - 
 integrations:
   - 
-state: active
+state: stale
 source: resources/getting-started-with-markdown
 added: 2026-11-29
 updated:
@@ -21,13 +22,14 @@ tags:
   - library
   - web
   - open-source
+  - stale
 ---
 
 # Editor.md
 
 ## Summary
 
-Open source Markdown editor you can embed in a web page. Supports CommonMark and GitHub Flavored Markdown, with real-time preview, task lists, TeX math, and flowcharts. MIT licensed.
+Open source Markdown editor you can embed in a web page. Supports CommonMark and GitHub Flavored Markdown, with real-time preview, task lists, TeX math, and flowcharts.
 
 ## Quotes
 
@@ -36,6 +38,7 @@ Open source Markdown editor you can embed in a web page. Supports CommonMark and
 ## References
 
 1. <https://pandao.github.io/editor.md/en.html>
+2. <https://github.com/pandao/editor.md>
 
 ## Notes
 

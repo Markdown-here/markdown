@@ -12092,10 +12092,11 @@
     "title": "Editor.md",
     "aliases": [],
     "url": "https://pandao.github.io/editor.md/en.html",
+    "github_id": "pandao/editor.md",
     "organizations": [],
     "people": [],
     "integrations": [],
-    "state": "active",
+    "state": "stale",
     "source": "resources/getting-started-with-markdown",
     "added": "2026-11-29",
     "updated": "",
@@ -12104,7 +12105,8 @@
       "editor",
       "library",
       "web",
-      "open-source"
+      "open-source",
+      "stale"
     ],
     "featured": false,
     "id": "tools/editor-md",

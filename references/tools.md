@@ -82,7 +82,7 @@ Editors, converters, libraries, and services. 416 entries, last updated 2026-12-
 | [Dumbnote](tools/dumbnote.md) | App | active | `#notes` `#macos` `#windows` `#free` | <https://dumbnote.app> |
 | [EasyMark](tools/easymark.md) | Technology | stale | `#library` `#parser` `#android` `#java` `#open-source` | <https://github.com/Shouheng88/EasyMark> |
 | [EdgeMark](tools/edgemark.md) | App | active | `#notes` `#macos` `#open-source` `#free` | <https://github.com/Ender-Wang/EdgeMark> |
-| [Editor.md](tools/editor-md.md) | Technology | active | `#editor` `#library` `#web` `#open-source` | <https://pandao.github.io/editor.md/en.html> |
+| [Editor.md](tools/editor-md.md) | Technology | stale | `#editor` `#library` `#web` `#open-source` `#stale` | <https://pandao.github.io/editor.md/en.html> |
 | [Editorial](tools/editorial.md) | App | active | `#editor` `#ios` `#ipados` `#paid` | <https://www.omz-software.com/editorial/> |
 | [editxr](tools/editxr.md) | App | active | `#editor` `#cli` | <https://editxr.org/> |
 | [Edmund](tools/edmund.md) | App | active | `#editor` `#macos` `#free` `#open-source` | <https://edmund.md/> |
