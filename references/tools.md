@@ -238,7 +238,7 @@ Editors, converters, libraries, and services. 414 entries, last updated 2026-12-
 | [mdedit.ai](tools/mdedit-ai.md) | App | active | `#editor` `#web` `#macos` `#windows` `#linux` `#ios` `#ipados` `#android` `#cli` `#ai` `#offline` `#freemium` | <https://mdedit.ai/> |
 | [mdNote](tools/mdnote.md) | App | draft | `#editor` `#windows` `#android` | <https://alekseychan.github.io/mdNote/> |
 | [mdp](tools/mdp.md) | App | active | `#slides` `#cli` `#linux` `#macos` `#open-source` | <https://github.com/visit1985/mdp> |
-| [mdterm](tools/mdterm.md) | App | active | `#cli` `#open-source` | <https://github.com/bahdotsh/mdterm> |
+| [mdterm](tools/mdterm.md) | App | active | `#viewer` `#macos` `#linux` `#cli` `#open-source` | <https://github.com/bahdotsh/mdterm> |
 | [MDX](tools/mdx.md) | Technology | active | `#library` `#open-source` | <https://mdxjs.com/> |
 | [Memos](tools/memos.md) | App | active | `#notes` `#web` `#free` `#open-source` | <https://usememos.com/> |
 | [merge2md](tools/merge2md.md) | App | active | `#converter` `#web` `#free` | <https://ms-soft.jp/en/tools/merge2md/> |

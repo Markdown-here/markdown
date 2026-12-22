@@ -17,6 +17,9 @@ added: 2026-11-29
 updated: 2026-12-21
 tags:
   - tool
+  - viewer
+  - macos
+  - linux
   - cli
   - open-source
 ---

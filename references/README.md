@@ -68,7 +68,7 @@ Each template also keeps its HAL_md-specific fields (`organizations`, `people`, 
 ## Tag vocabulary
 
 - **Platform:** `windows` `macos` `linux` `ios` `ipados` `android` `web` `cli`
-- **Kind (tools):** `tool` (always) `editor` `notes` `converter` `linter` `renderer` `static-site` `diagram` `slides` `library`
+- **Kind (tools):** `tool` (always) `editor` `viewer` (reads Markdown, no editing) `notes` `converter` `linter` `renderer` `static-site` `diagram` `slides` `library`
 - **Resource type:** `spec` `guide` `course` (a set of lessons you work through, not a single video or article; also listed on the [Courses](https://markdown.here/courses/) page) `tutorial` `cheatsheet` `video` `book` `article` `ai` `service` (a hosted site you use, like JotBird)
 - **Cost:** `free` `paid` `freemium` `open-source`
 - **Use:** `offline` (works without an internet connection)
