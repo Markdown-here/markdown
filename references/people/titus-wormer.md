@@ -6,7 +6,7 @@ aliases:
   -
 slug: titus-wormer
 url: https://wooorm.com/
-image: https://avatars.githubusercontent.com/u/944406?v=4
+image:
 github_id: wooorm
 bsky_id: wooorm.com
 mastodon: https://mastodon.social/@wooorm
@@ -14,7 +14,7 @@ email: tituswormer@gmail.com
 state: active
 source: tools/micromark
 added: 2026-11-29
-updated: 2026-12-11
+updated: 2026-12-22
 organizations:
   - unified-collective
 tags:
