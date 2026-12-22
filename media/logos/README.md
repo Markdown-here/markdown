@@ -180,6 +180,7 @@ To add one, save it in its section's folder as `<slug>.svg`, `<slug>.png`, or `<
 | pellet | <https://getpellet.app/favicon.svg> |
 | php-markdown |  |
 | poe | <https://poemd.dev/apple-touch-icon.png> |
+| python-markdown |  |
 | qownnotes | <https://www.qownnotes.org/favicon.png> |
 | quarkdown | <https://quarkdown.com/apple-touch-icon.png> |
 | read-the-docs | <https://about.readthedocs.com/theme/img/apple-touch-icon.png> |
