@@ -14,7 +14,7 @@ integrations:
 state: active
 source: resources/org-mode
 added: 2026-11-29
-updated:
+updated: 2026-12-22
 tags:
   - tool
   - editor
@@ -34,11 +34,19 @@ Free, extensible text editor for Linux, the BSDs, Windows, macOS, and Android. E
 
 ## Quotes
 
+> Emacs was originally implemented in 1976 on the MIT AI Lab's Incompatible Timesharing System (ITS), as a collection of TECO macros. The name “Emacs” was originally chosen as an abbreviation of “Editor MACroS”. This version of Emacs, GNU Emacs, was originally written in 1984.
 >
+> From [2]
 
 ## References
 
 1. <https://www.gnu.org/software/emacs/>
+2. <https://www.gnu.org/software/emacs/further-information.html>
+3. [bug-gnu-emacs mailing list](https://mail.gnu.org/mailman/listinfo/bug-gnu-emacs)
+
+## Organizations
+
+- Free Software Foundation
 
 ## Notes
 
