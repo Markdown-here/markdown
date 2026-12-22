@@ -6,6 +6,7 @@ aliases:
   - MDVEdit
   - Markdown Reader & Editor - MD
 url: https://cosmovexapps.com/apps/mdvedit
+email: contact@cosmovex.com
 organizations:
   - cosmovex
 people:

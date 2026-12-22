@@ -78,6 +78,7 @@
  "tools/markor",
  "tools/markpad",
  "tools/mdash",
+ "tools/mdvedit",
  "tools/merge2md",
  "tools/mote",
  "tools/mweb",
