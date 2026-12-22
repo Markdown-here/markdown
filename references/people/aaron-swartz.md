@@ -52,3 +52,4 @@ tags:
 ## Notes
 
 - Photo by Jason Scott, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/), via Wikimedia Commons. [2]
+- Aaron passed away on January 11, 2013, at age 26. [1]
