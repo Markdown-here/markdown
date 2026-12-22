@@ -3828,6 +3828,34 @@
   },
   {
     "type": "Person",
+    "first_name": "Fabio",
+    "last_name": "Spampinato",
+    "aliases": [],
+    "slug": "fabio-spampinato",
+    "url": "https://fabiospampinato.com/",
+    "email": "fabio@notable.app",
+    "image": "/media/people/fabio-spampinato.jpg",
+    "github_id": "fabiospampinato",
+    "x_id": "fabiospampinato",
+    "linkedin_id": "fabio-spampinato-9505a667",
+    "city": "London",
+    "province": "England",
+    "country": "United Kingdom",
+    "state": "active",
+    "source": "tools/prettier",
+    "added": "2026-12-22",
+    "updated": "",
+    "organizations": [
+      "meta-platforms"
+    ],
+    "tags": [],
+    "featured": false,
+    "id": "people/fabio-spampinato",
+    "title": "Fabio Spampinato",
+    "path": "references/people/fabio-spampinato.md"
+  },
+  {
+    "type": "Person",
     "first_name": "Fabrizio",
     "last_name": "Rinaldi",
     "aliases": [
@@ -3849,6 +3877,31 @@
     "id": "people/fabrizio-rinaldi",
     "title": "Fabrizio Rinaldi",
     "path": "references/people/fabrizio-rinaldi.md"
+  },
+  {
+    "type": "Person",
+    "first_name": "Fisker",
+    "last_name": "Cheung",
+    "aliases": [],
+    "slug": "fisker-cheung",
+    "url": "https://fiskercheung.com/",
+    "image": "/media/people/fisker-cheung.jpg",
+    "github_id": "fisker",
+    "linkedin_id": "fisker-cheung-15272782",
+    "bsky_id": "fiskercheung.com",
+    "youtube_id": "fiskerCheung",
+    "province": "Jiangsu",
+    "country": "China",
+    "state": "active",
+    "source": "tools/prettier",
+    "added": "2026-12-22",
+    "updated": "",
+    "organizations": [],
+    "tags": [],
+    "featured": false,
+    "id": "people/fisker-cheung",
+    "title": "Fisker Cheung",
+    "path": "references/people/fisker-cheung.md"
   },
   {
     "type": "Person",
@@ -16968,12 +17021,14 @@
     "aliases": [],
     "url": "https://notable.app/",
     "organizations": [],
-    "people": [],
+    "people": [
+      "fabio-spampinato"
+    ],
     "integrations": [],
     "state": "active",
     "source": "c:\notes",
     "added": "2026-11-29",
-    "updated": "",
+    "updated": "2026-12-22",
     "tags": [
       "tool",
       "notes",
@@ -18340,6 +18395,34 @@
     "featured": false,
     "id": "tools/presenterm",
     "path": "references/tools/presenterm.md"
+  },
+  {
+    "type": "App",
+    "slug": "prettier",
+    "title": "Prettier",
+    "aliases": [],
+    "url": "https://prettier.io/",
+    "github_id": "prettier/prettier",
+    "x_id": "PrettierCode",
+    "organizations": [],
+    "people": [
+      "fisker-cheung",
+      "fabio-spampinato"
+    ],
+    "integrations": [],
+    "state": "active",
+    "source": "personal use",
+    "added": "2026-12-22",
+    "updated": "",
+    "tags": [
+      "tool",
+      "cli",
+      "free",
+      "open-source"
+    ],
+    "featured": false,
+    "id": "tools/prettier",
+    "path": "references/tools/prettier.md"
   },
   {
     "type": "Technology",

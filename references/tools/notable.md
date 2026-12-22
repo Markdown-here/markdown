@@ -8,13 +8,13 @@ url: https://notable.app/
 organizations:
   - 
 people:
-  - 
+  - fabio-spampinato
 integrations:
   - 
 state: active
 source: "c:\notes"
 added: 2026-11-29
-updated:
+updated: 2026-12-22
 tags:
   - tool
   - notes
@@ -37,6 +37,11 @@ Markdown notes app. Its editor is the same one VS Code uses, and notes can inclu
 ## References
 
 1. <https://notable.app/>
+2. <https://github.com/notable/notable>
+
+## People
+
+- [Fabio Spampinato](../people/fabio-spampinato.md) - maker
 
 ## Notes
 
