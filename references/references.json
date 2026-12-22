@@ -3731,6 +3731,34 @@
   },
   {
     "type": "Person",
+    "first_name": "Djonny Stevens",
+    "last_name": "Abenz",
+    "aliases": [
+      "Sen"
+    ],
+    "slug": "djonny-stevens-abenz",
+    "url": "https://sensen.dev/",
+    "image": "/media/people/djonny-stevens-abenz.jpg",
+    "linkedin_id": "djonnystevensabenz",
+    "mastodon": "https://hachyderm.io/@sensen",
+    "reddit_id": "user/sensensensensen",
+    "city": "Jakarta",
+    "country": "Indonesia",
+    "state": "active",
+    "source": "tools/drafting",
+    "added": "2026-12-22",
+    "updated": "",
+    "organizations": [],
+    "tags": [
+      "developer"
+    ],
+    "featured": false,
+    "id": "people/djonny-stevens-abenz",
+    "title": "Djonny Stevens Abenz",
+    "path": "references/people/djonny-stevens-abenz.md"
+  },
+  {
+    "type": "Person",
     "first_name": "Dmitry",
     "last_name": "Shachnev",
     "aliases": [],
@@ -12768,20 +12796,29 @@
     "title": "Drafting",
     "aliases": [],
     "url": "https://thedrafting.app/",
+    "email": "support@thedrafting.app",
+    "x_id": "thedraftingapp",
+    "discord": "https://discord.gg/9xVvHQGEvg",
+    "mastodon": "https://indieapps.space/@drafting",
+    "city": "Jakarta",
+    "country": "Indonesia",
     "organizations": [],
-    "people": [],
+    "people": [
+      "djonny-stevens-abenz"
+    ],
     "integrations": [
       "obsidian"
     ],
     "state": "active",
     "source": "https://www.noteapps.ca/",
     "added": "2026-11-29",
-    "updated": "",
+    "updated": "2026-12-22",
     "tags": [
       "tool",
       "notes",
       "editor",
-      "android"
+      "android",
+      "paid"
     ],
     "featured": false,
     "id": "tools/drafting",

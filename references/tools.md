@@ -77,7 +77,7 @@ Editors, converters, libraries, and services. 417 entries, last updated 2026-12-
 | [Docusaurus](tools/docusaurus.md) | App | active | `#static-site` `#cli` `#open-source` | <https://docusaurus.io/> |
 | [dodeca](tools/dodeca.md) | App | active | `#static-site` `#cli` `#macos` `#linux` `#free` `#open-source` | <https://dodeca.bearcove.eu/> |
 | [Downright](tools/downright.md) | App | active | `#editor` `#macos` `#free` `#open-source` | <https://downright.cc/> |
-| [Drafting](tools/drafting.md) | App | active | `#notes` `#editor` `#android` | <https://thedrafting.app/> |
+| [Drafting](tools/drafting.md) | App | active | `#notes` `#editor` `#android` `#paid` | <https://thedrafting.app/> |
 | [Drafts](tools/drafts.md) | App | active | `#notes` `#macos` `#ios` `#ipados` `#freemium` | <https://getdrafts.com/> |
 | [Dumbnote](tools/dumbnote.md) | App | active | `#notes` `#macos` `#windows` `#free` | <https://dumbnote.app> |
 | [EasyMark](tools/easymark.md) | Technology | stale | `#stale` `#library` `#parser` `#android` `#java` `#open-source` | <https://github.com/Shouheng88/EasyMark> |
