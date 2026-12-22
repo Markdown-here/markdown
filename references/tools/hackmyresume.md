@@ -15,7 +15,7 @@ integrations:
 state: stale
 source: resources/markdown-101-ramsl
 added: 2026-11-29
-updated: 2026-12-03
+updated: 2026-12-22
 tags:
   - tool
   - converter
@@ -25,6 +25,7 @@ tags:
   - linux
   - free
   - open-source
+  - stale
 ---
 
 # HackMyResume

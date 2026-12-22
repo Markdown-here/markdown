@@ -113,7 +113,7 @@ Editors, converters, libraries, and services. 416 entries, last updated 2026-12-
 | [Glyph](tools/glyph.md) | App | active | `#notes` `#editor` `#macos` `#paid` `#open-source` `#ai` | <https://glyphformac.com/> |
 | [GNU Emacs](tools/gnu-emacs.md) | App | active | `#editor` `#windows` `#macos` `#linux` `#android` `#free` `#open-source` | <https://www.gnu.org/software/emacs/> |
 | [Gramax](tools/gramax.md) | App | active | `#editor` `#windows` `#macos` `#linux` `#android` `#web` `#open-source` `#freemium` | <https://gram.ax/> |
-| [HackMyResume](tools/hackmyresume.md) | App | stale | `#converter` `#cli` `#windows` `#macos` `#linux` `#free` `#open-source` | <https://github.com/hacksalot/HackMyResume> |
+| [HackMyResume](tools/hackmyresume.md) | App | stale | `#converter` `#cli` `#windows` `#macos` `#linux` `#free` `#open-source` `#stale` | <https://github.com/hacksalot/HackMyResume> |
 | [hal_md](tools/hal-md.md) | Technology | active | `#library` `#notes` `#open-source` | <https://github.com/thephm/hal_md> |
 | [Haptic](tools/haptic.md) | App | active | `#notes` `#editor` `#macos` `#web` `#open-source` | <https://www.haptic.md/> |
 | [Header](tools/header.md) | App | active | `#editor` `#notes` `#macos` `#free` | <https://headernotes.com/> |

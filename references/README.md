@@ -73,7 +73,7 @@ Each template also keeps its HAL_md-specific fields (`organizations`, `people`, 
 - **Cost:** `free` `paid` `freemium` `open-source`
 - **Use:** `offline` (works without an internet connection)
 - **Status:** `eol` (end of life: its own site or repository says it's discontinued, archived, or no longer maintained). The site shows it in red, and lists tools with it under Graveyard at the bottom of the Tools page.
-  `stale` (no release, commit, or site update in 2 years or more, with no word that it's ended). Goes with `state: stale`. The site shows it in yellow. Use `eol` instead when the maker says it's over, not both.
+  `stale` (no release, commit, or site update in 2 years or more, with no word that it's ended). Goes with `state: stale`. The site shows it in yellow, and lists tools with it under Stale, just above Graveyard. Use `eol` instead when the maker says it's over, not both.
 
 ## Adding an entry
 
