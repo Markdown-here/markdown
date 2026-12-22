@@ -14,7 +14,7 @@ integrations:
 state: active
 source: https://md-handbook.com/blog/markdown-link-no-26/
 added: 2026-11-29
-updated: 2026-11-29
+updated: 2026-12-21
 tags:
   - tool
   - cli
@@ -25,7 +25,7 @@ tags:
 
 ## Summary
 
-Browse and read Markdown files in the terminal.
+A terminal-based Markdown viewer written in Rust. Renders Markdown files with syntax highlighting, styled formatting, and interactive navigation.
 
 ## Quotes
 
