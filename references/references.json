@@ -2873,6 +2873,32 @@
   },
   {
     "type": "Person",
+    "first_name": "Bjørn Erik",
+    "last_name": "Pedersen",
+    "aliases": [
+      "bep"
+    ],
+    "slug": "bjorn-erik-pedersen",
+    "url": "https://bep.is/en",
+    "email": "bjorn.erik.pedersen@gmail.com",
+    "image": "/media/people/bjorn-erik-pedersen.jpg",
+    "linkedin_id": "bjørn-erik-pedersen-b0024415",
+    "x_id": "bepsays",
+    "github_id": "bep",
+    "country": "Norway",
+    "state": "active",
+    "featured": false,
+    "source": "tools/hugo",
+    "added": "2026-12-22",
+    "updated": "",
+    "organizations": [],
+    "tags": [],
+    "id": "people/bjorn-erik-pedersen",
+    "title": "Bjørn Erik Pedersen",
+    "path": "references/people/bjorn-erik-pedersen.md"
+  },
+  {
+    "type": "Person",
     "first_name": "Björn",
     "last_name": "Michelsen",
     "aliases": [],
@@ -8053,6 +8079,33 @@
     "id": "people/stephane-sulikowski",
     "title": "Stéphane Sulikowski",
     "path": "references/people/stephane-sulikowski.md"
+  },
+  {
+    "type": "Person",
+    "first_name": "Steve",
+    "last_name": "Francia",
+    "aliases": [
+      "spf13"
+    ],
+    "slug": "steve-francia",
+    "url": "https://spf13.com",
+    "image": "/media/people/steve-francia.jpg",
+    "x_id": "spf13",
+    "bsky_id": "spf13.com",
+    "github_id": "spf13",
+    "city": "New York",
+    "province": "New York",
+    "country": "USA",
+    "state": "active",
+    "featured": false,
+    "source": "tools/hugo",
+    "added": "2026-12-22",
+    "updated": "",
+    "organizations": [],
+    "tags": [],
+    "id": "people/steve-francia",
+    "title": "Steve Francia",
+    "path": "references/people/steve-francia.md"
   },
   {
     "type": "Person",
@@ -14100,12 +14153,15 @@
     "aliases": [],
     "url": "https://gohugo.io/",
     "organizations": [],
-    "people": [],
+    "people": [
+      "bjorn-erik-pedersen",
+      "steve-francia"
+    ],
     "integrations": [],
     "state": "active",
     "source": "c:\notes",
     "added": "2026-11-29",
-    "updated": "",
+    "updated": "2026-12-22",
     "tags": [
       "tool",
       "static-site",

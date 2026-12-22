@@ -118,6 +118,7 @@ To add one, save it in its section's folder as `<slug>.svg`, `<slug>.png`, or `<
 | hermesmarkdown | <https://hermesmarkdown.com/apple-icon.png?apple-icon.0j3urgrjkk0jg.png> |
 | hexo | <https://hexo.io/icon/apple-touch-icon-152x152.png> |
 | hotdog-cms | <https://hotdogcms.org/favicon.svg> |
+| hugo |  |
 | hydephp |  |
 | hypermarkdown | <https://hypermarkdown.org/wiki/assets/favicon.svg> |
 | ia-writer | <https://static.ia.net/favicon-192.png> |
