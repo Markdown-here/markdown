@@ -7,7 +7,7 @@ aliases:
 slug: takuto-nakamura
 url: https://kyome.io
 email: kyomesuke@icloud.com
-image: https://avatars.githubusercontent.com/u/19896354?v=4
+image:
 github_id: Kyome22
 x_id: Kyomesuke
 qiita: https://qiita.com/Kyome
@@ -17,7 +17,7 @@ country: Japan
 state: active
 source: tools/lobster-js
 added: 2026-12-22
-updated:
+updated: 2026-12-22
 organizations:
   - 
 tags:
