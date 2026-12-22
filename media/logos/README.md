@@ -149,6 +149,7 @@ To add one, save it in its section's folder as `<slug>.svg`, `<slug>.png`, or `<
 | mdvedit |  |
 | memos | <https://usememos.com/brand/apple-touch-icon.png?v=celadon> |
 | merge2md |  |
+| micromark | <https://github.com/micromark.png> (micromark's GitHub organization) |
 | milkdown | <https://milkdown.dev/apple-touch-icon.png> |
 | mote | <https://www.getmote.md/icon.png> |
 | mweb | <https://www.mweb.im/asset/icon_192.png> |
