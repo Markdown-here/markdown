@@ -184,6 +184,7 @@ To add one, save it in its section's folder as `<slug>.svg`, `<slug>.png`, or `<
 | quarkdown | <https://quarkdown.com/apple-touch-icon.png> |
 | read-the-docs | <https://about.readthedocs.com/theme/img/apple-touch-icon.png> |
 | readdown | <https://heya.studio/readdown/icon.png> |
+| remark-unified | <https://github.com/remarkjs.png> |
 | rendermd | <https://www.rendermd.link/icon.png?icon.2qujp74ymy0r1.png> |
 | reproof |  |
 | reveal-js | <https://revealjs.com/images/favicon.svg> |
