@@ -7,7 +7,7 @@ aliases:
 slug: raul-bloch
 url: https://rblch.com/
 email: support@rblch.com
-image: https://avatars.githubusercontent.com/u/143491457?v=4
+image: 
 github_id: rblch
 city: Cologne
 country: Germany
