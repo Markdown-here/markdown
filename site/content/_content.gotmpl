@@ -153,6 +153,8 @@
            group of their own, and aren't repeated in the groups below */ -}}
       {{- $grouped := gt (len $groups) 1 -}}
       {{- if $grouped -}}{{- $groups = slice (dict "types" slice "title" "Featured" "featured" true) | append $groups -}}{{- end -}}
+      {{- /* Tools: apps and services that have ended (tag `eol`) close the page */ -}}
+      {{- if eq $folder "tools" -}}{{- $groups = $groups | append (dict "types" slice "title" "Graveyard" "eol" true) -}}{{- end -}}
       {{- /* Count and last updated date, from the same build output as the home page cards */ -}}
       {{- $stats := partial "ref-stats.html" $folder -}}
       {{- with $stats.count -}}
@@ -180,7 +182,10 @@
         {{- $g := . -}}
         {{- $cards := cond (default false $g.featured) $pinnedFeatured slice -}}
         {{- range $refs -}}
-          {{- if and (hasPrefix .id (printf "%s/" $folder)) (or (not $g.types) (in $g.types .type)) (or (not $g.best) (eq .best_for $g.best)) (or (not $grouped) (eq (default false .featured) (default false $g.featured))) (not (in $hide .state)) -}}
+          {{- /* On pages with groups, an entry goes in one only: Graveyard, else Featured, else its own */ -}}
+          {{- $eol := and (eq $folder "tools") (in (.tags | default slice) "eol") -}}
+          {{- $lead := and (not $eol) (default false .featured) -}}
+          {{- if and (hasPrefix .id (printf "%s/" $folder)) (or (not $g.types) (in $g.types .type)) (or (not $g.best) (eq .best_for $g.best)) (or (not $grouped) (and (eq $eol (default false $g.eol)) (eq $lead (default false $g.featured)))) (not (in $hide .state)) -}}
             {{- $e := . -}}
             {{- $entry := partial "parse.html" (resources.Get (printf "src/%s" $e.path)).Content -}}
             {{- $summary := partial "summary.html" $entry.body | replaceRE `\[([^\]]+)\]\([^)]*\)` "$1" | replaceRE "[`*]" "" -}}

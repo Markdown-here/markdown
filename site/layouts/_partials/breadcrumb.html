@@ -2,7 +2,8 @@
    tool reads Tools > Apps > Haptic. The type crumb links to that group on the
    section page (the Tools index groups its cards by type). A resource gets its
    `best_for` group instead, as the Resources index is grouped that way:
-   Resources > Historical context > Dive Into Markdown. */ -}}
+   Resources > Historical context > Dive Into Markdown. A tool tagged `eol` is in
+   the Graveyard group. */ -}}
 {{- $page := .page -}}
 {{- $enable := .enable -}}
 {{- $types := dict "App" "Apps" "Service" "Services" "Technology" "Technologies" "Book" "Books" "Article" "Articles" "Post" "Posts" "Video" "Videos" -}}
@@ -10,6 +11,7 @@
 {{- $source := $page.Params.source | default "" -}}
 {{- if and (hasPrefix $source "references/") $page.Params.docType -}}
   {{- with index $types $page.Params.docType -}}{{- $typeCrumb = . -}}{{- end -}}
+  {{- if and (eq $page.Section "tools") (in ($page.Params.tags | default slice) "eol") -}}{{- $typeCrumb = "Graveyard" -}}{{- end -}}
   {{- if eq $page.Section "resources" -}}
     {{- $best := dict "spec" "Canonical specs" "authoring" "Practical authoring" "history" "Historical context" "directory" "Directories and other links" -}}
     {{- $typeCrumb = index $best ($page.Params.best_for | default "") | default "" -}}
