@@ -127,6 +127,7 @@ To add one, save it in its section's folder as `<slug>.svg`, `<slug>.png`, or `<
 | kova | <https://kova.md/assets/apple-touch-icon.png> |
 | kuku |  |
 | leif |  |
+| lobster-js |  |
 | localeditor | <https://localeditor.app/assets/localeditor-icon-256.png> |
 | logseq | <https://asset.logseq.com/static/img/logo.png> |
 | lumen | <https://lumentodo.com/assets/app-icon.png> |
