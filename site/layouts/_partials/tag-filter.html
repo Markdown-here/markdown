@@ -1,0 +1,98 @@
+{{- /* Tag filter above the cards on the Tools, People, and Organizations lists.
+   Pick several tags: each one narrows the list to entries that have them all.
+   Tap a tag again to drop just that one. Tags that would leave nothing are
+   hidden, and the number on each tag is how many entries you'd see.
+   The script reads the tags already on the cards, so there is no second list
+   to keep up to date, and without JavaScript the page shows every card.
+   The picks go in the address (?tag=macos&tag=free), so a filtered list can be
+   shared, and Back from an entry returns to it. Styles in custom.css (.mdh-filter). */ -}}
+<div class="mdh-filter" role="group" aria-label="Filter by tag" hidden>
+  <div class="mdh-filter-tags"></div>
+  <p class="mdh-filter-status"><span aria-live="polite"></span> <button type="button" class="mdh-filter-clear" hidden>Clear all</button></p>
+</div>
+<script>
+(() => {
+  const bar = document.currentScript.previousElementSibling;
+  const box = bar.querySelector(".mdh-filter-tags");
+  const status = bar.querySelector("[aria-live]");
+  const clear = bar.querySelector(".mdh-filter-clear");
+  const SHOWN = 12; // tags before "more"
+  const start = () => {
+    const root = bar.parentElement;
+    const cards = [...root.querySelectorAll(".mdh-cards > .mdh-card")].map((el) => ({
+      el, tags: new Set([...el.querySelectorAll(".mdh-tag")].map((t) => t.textContent)),
+    }));
+    const totals = new Map();
+    cards.forEach((c) => c.tags.forEach((t) => totals.set(t, (totals.get(t) || 0) + 1)));
+    // Most used first. The order never changes, so tags don't jump around as you tap.
+    const tags = [...totals.keys()].sort((a, b) => totals.get(b) - totals.get(a) || a.localeCompare(b));
+    if (!tags.length) return;
+    const picked = new Set(new URLSearchParams(location.search).getAll("tag").filter((t) => totals.has(t)));
+    let open = false;
+
+    const chips = new Map(tags.map((t) => {
+      const b = document.createElement("button");
+      b.type = "button";
+      b.className = "mdh-filter-tag";
+      b.append(t, Object.assign(document.createElement("span"), { className: "mdh-filter-n" }));
+      b.addEventListener("click", () => { picked.has(t) ? picked.delete(t) : picked.add(t); update(true); });
+      box.append(b);
+      return [t, b];
+    }));
+    const more = document.createElement("button");
+    more.type = "button";
+    more.className = "mdh-filter-more";
+    more.addEventListener("click", () => { open = !open; update(); });
+    box.append(more);
+
+    const update = (save) => {
+      const counts = new Map();
+      let n = 0;
+      cards.forEach((c) => {
+        const show = [...picked].every((t) => c.tags.has(t));
+        c.el.classList.toggle("mdh-filtered", !show);
+        if (show) { n++; c.tags.forEach((t) => counts.set(t, (counts.get(t) || 0) + 1)); }
+      });
+      // A group with no cards left hides, along with its heading
+      root.querySelectorAll(".mdh-cards").forEach((g) => {
+        const empty = !g.querySelector(".mdh-card:not(.mdh-filtered)");
+        g.classList.toggle("mdh-filtered", empty);
+        const h = g.previousElementSibling;
+        if (!h || !h.matches("h2")) return;
+        h.classList.toggle("mdh-filtered", empty);
+        // ...and so does its link under "On this page"
+        const id = h.querySelector("[id]")?.id; // Hextra puts it on a span inside the heading
+        const link = id && document.querySelector(`.hextra-toc a[href="#${CSS.escape(id)}"]`);
+        if (link) link.parentElement.classList.toggle("mdh-filtered", empty);
+      });
+      let shown = 0, extra = 0;
+      tags.forEach((t) => {
+        const b = chips.get(t), on = picked.has(t), can = on || counts.has(t);
+        const tail = can && !on && shown >= SHOWN;
+        if (can) tail ? extra++ : shown++;
+        b.hidden = !can || (tail && !open);
+        b.setAttribute("aria-pressed", on);
+        b.lastChild.textContent = counts.get(t) || 0;
+      });
+      more.hidden = !extra;
+      more.textContent = open ? "Fewer tags" : `${extra} more`;
+      more.setAttribute("aria-expanded", open);
+      status.textContent = picked.size ? `Showing ${n} of ${cards.length}` : "Pick one or more tags to narrow the list.";
+      clear.hidden = !picked.size;
+      if (save) {
+        const q = new URLSearchParams([...picked].map((t) => ["tag", t])).toString();
+        history.replaceState(history.state, "", location.pathname + (q ? `?${q}` : "") + location.hash);
+      }
+    };
+    clear.addEventListener("click", () => { picked.clear(); update(true); chips.get(tags[0]).focus(); });
+    // Below the intro line, right above the first group of cards
+    const first = root.querySelector(".mdh-cards");
+    const heading = first.previousElementSibling;
+    (heading && heading.matches("h2") ? heading : first).before(bar);
+    bar.hidden = false;
+    update();
+  };
+  // The cards come after this script in the page
+  document.readyState === "loading" ? document.addEventListener("DOMContentLoaded", start) : start();
+})();
+</script>

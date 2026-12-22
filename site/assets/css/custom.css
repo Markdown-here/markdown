@@ -498,3 +498,21 @@ a[class~="hx:bg-primary-600"]:is(:hover, :focus-visible) { background-color: var
 .content .mdh-mini-name a::after { content: ""; position: absolute; inset: 0; border-radius: 0.6rem; }
 .mdh-mini-role { font-size: 0.875rem; line-height: 1.35; color: var(--mdh-muted); margin-top: 0.1rem; }
 .content .mdh-mini-role a { position: relative; z-index: 1; }
+
+/* Tag filter above the cards on Tools, People, and Organizations.
+   From layouts/_partials/tag-filter.html */
+.mdh-filter { margin: 1.25rem 0 1.5rem; }
+.mdh-filter[hidden], .mdh-filter [hidden], .content .mdh-filtered, .hextra-toc .mdh-filtered { display: none !important; }
+.mdh-filter-tags { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+.mdh-filter button { cursor: pointer; font-size: 0.9rem; line-height: 1.4; }
+.mdh-filter-tag, .mdh-filter-more { min-height: 2.25rem; padding: 0.3rem 0.8rem; border-radius: 999px; }
+.mdh-filter-tag { color: var(--mdh-ink); background: #08303f; border: 1px solid #367386; }
+.mdh-filter-n { margin-left: 0.4em; color: var(--mdh-muted); font-size: 0.85em; font-variant-numeric: tabular-nums; }
+.mdh-filter-tag[aria-pressed="true"] { color: var(--mdh-bg); background: var(--mdh-green); border-color: var(--mdh-green); font-weight: 700; }
+.mdh-filter-tag[aria-pressed="true"]::after { content: "×"; margin-left: 0.4em; }
+.mdh-filter-tag[aria-pressed="true"] .mdh-filter-n { display: none; }
+.mdh-filter-more, .mdh-filter-clear { color: var(--mdh-soft); text-decoration: underline; text-underline-offset: 0.2em; }
+.content .mdh-filter-status { margin: 0.75rem 0 0; min-height: 2.25rem; color: var(--mdh-muted); font-size: 0.9rem; }
+.mdh-filter-clear { margin-left: 0.5rem; padding: 0.35rem 0.25rem; }
+.mdh-filter button:focus-visible { outline: 2px solid var(--mdh-green); outline-offset: 2px; }
+@media (hover: hover) { .mdh-filter-tag:not([aria-pressed="true"]):hover { border-color: var(--mdh-green); } }

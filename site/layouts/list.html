@@ -19,6 +19,7 @@
             </div>
           {{ end }}
           {{ partial "custom/content-begin.html" . }}
+          {{- if in (slice "references/tools.md" "references/people.md" "references/organizations.md") .Params.source }}{{ partial "tag-filter.html" . }}{{ end }}
           {{ .Content }}
           {{ partial "custom/content-end.html" . }}
         </div>
