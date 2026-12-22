@@ -6,13 +6,13 @@ aliases:
   - 
 slug: dmitry-shachnev
 url: https://mitya57.me/
-image: https://avatars.githubusercontent.com/u/1381584?v=4
+image: /media/people/dmitry-shachnev.jpg
 github_id: mitya57
 telegram: https://t.me/mitya57
 state: active
 source: https://python-markdown.github.io/authors/
 added: 2026-12-22
-updated:
+updated: 2026-12-22
 organizations:
   - 
 tags:
