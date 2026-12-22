@@ -7,12 +7,12 @@ aliases:
 slug: scott-mcclaugherty
 url: https://github.com/gamefreak
 email: gamefreak4321@gmail.com
-image: https://avatars.githubusercontent.com/u/120919?v=4
+image:
 github_id: gamefreak
 state: active
 source: Bob
 added: 2026-12-11
-updated:
+updated: 2026-12-22
 organizations:
   - 
 tags:
