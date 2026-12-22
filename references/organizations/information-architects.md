@@ -11,6 +11,7 @@ mastodon: https://mastodon.online/@ia
 city: Zurich
 country: Switzerland
 state: active
+featured: yes
 source: https://www.noteapps.ca/
 added: 2026-11-29
 updated: 2026-12-20

@@ -319,6 +319,7 @@
     "aliases": [],
     "url": "https://commonmark.org/",
     "state": "active",
+    "featured": true,
     "source": "personal use",
     "added": "2026-11-22",
     "updated": "2026-12-13",
@@ -335,7 +336,6 @@
       "spec",
       "open-source"
     ],
-    "featured": false,
     "id": "organizations/commonmark",
     "path": "references/organizations/commonmark.md"
   },
@@ -624,6 +624,7 @@
     "twitch": "https://www.twitch.tv/github",
     "tiktok": "https://www.tiktok.com/@github",
     "state": "active",
+    "featured": true,
     "source": "personal use",
     "added": "2026-11-22",
     "updated": "2026-12-13",
@@ -636,7 +637,6 @@
       "martin-woodward"
     ],
     "tags": [],
-    "featured": false,
     "id": "organizations/github",
     "path": "references/organizations/github.md"
   },
@@ -817,6 +817,7 @@
     "city": "Zurich",
     "country": "Switzerland",
     "state": "active",
+    "featured": true,
     "source": "https://www.noteapps.ca/",
     "added": "2026-11-29",
     "updated": "2026-12-20",
@@ -824,7 +825,6 @@
       "oliver-reichenstein"
     ],
     "tags": [],
-    "featured": false,
     "id": "organizations/information-architects",
     "path": "references/organizations/information-architects.md"
   },
@@ -1018,6 +1018,7 @@
     "aliases": [],
     "url": "https://www.microsoft.com/",
     "state": "active",
+    "featured": true,
     "source": "personal use",
     "added": "2026-11-22",
     "updated": "2026-12-20",
@@ -1028,7 +1029,6 @@
       "adam-fourney"
     ],
     "tags": [],
-    "featured": false,
     "id": "organizations/microsoft",
     "path": "references/organizations/microsoft.md"
   },
@@ -8380,6 +8380,7 @@
     "title": "CommonMark Spec",
     "url": "https://spec.commonmark.org/",
     "state": "active",
+    "featured": true,
     "best_for": "spec",
     "source": "personal use",
     "added": "2026-11-22",
@@ -8395,7 +8396,6 @@
       "free",
       "open-source"
     ],
-    "featured": false,
     "id": "resources/commonmark-spec",
     "path": "references/resources/commonmark-spec.md"
   },
@@ -8475,6 +8475,7 @@
     "title": "Markdown (Daring Fireball)",
     "url": "https://daringfireball.net/projects/markdown/",
     "state": "active",
+    "featured": true,
     "best_for": "spec",
     "source": "personal use",
     "added": "2026-11-22",
@@ -8487,7 +8488,6 @@
       "spec",
       "free"
     ],
-    "featured": false,
     "id": "resources/daring-fireball-markdown",
     "path": "references/resources/daring-fireball-markdown.md"
   },
@@ -8613,6 +8613,7 @@
     "title": "GitHub Flavored Markdown Spec",
     "url": "https://github.github.com/gfm/",
     "state": "active",
+    "featured": true,
     "best_for": "spec",
     "source": "personal use",
     "added": "2026-11-22",
@@ -8625,7 +8626,6 @@
       "spec",
       "free"
     ],
-    "featured": false,
     "id": "resources/gfm-spec",
     "path": "references/resources/gfm-spec.md"
   },
@@ -9217,6 +9217,7 @@
     "title": "Markdown Guide",
     "url": "https://www.markdownguide.org/",
     "state": "active",
+    "featured": true,
     "best_for": "authoring",
     "source": "personal use",
     "added": "2026-11-22",
@@ -9230,7 +9231,6 @@
       "cheatsheet",
       "free"
     ],
-    "featured": false,
     "id": "resources/markdown-guide",
     "path": "references/resources/markdown-guide.md"
   },
@@ -9277,6 +9277,7 @@
       "microsoft"
     ],
     "state": "active",
+    "featured": true,
     "best_for": "history",
     "source": "https://www.noteapps.ca/",
     "added": "2026-11-29",
@@ -9285,7 +9286,6 @@
       "article",
       "microsoft"
     ],
-    "featured": false,
     "id": "resources/markdown-in-onedrive-and-sharepoint",
     "path": "references/resources/markdown-in-onedrive-and-sharepoint.md"
   },
@@ -16152,6 +16152,7 @@
     "aliases": [],
     "url": "https://mermaid.js.org/",
     "state": "active",
+    "featured": true,
     "source": "personal use",
     "added": "2026-11-22",
     "updated": "2026-11-24",
@@ -16165,7 +16166,6 @@
       "web",
       "open-source"
     ],
-    "featured": false,
     "id": "tools/mermaid",
     "path": "references/tools/mermaid.md"
   },
@@ -17709,6 +17709,7 @@
     "aliases": [],
     "url": "https://pandoc.org/",
     "state": "active",
+    "featured": true,
     "source": "personal use",
     "added": "2026-11-22",
     "updated": "2026-12-07",
@@ -17726,7 +17727,6 @@
       "linux",
       "open-source"
     ],
-    "featured": false,
     "id": "tools/pandoc",
     "path": "references/tools/pandoc.md"
   },
@@ -20268,6 +20268,7 @@
     ],
     "integrations": [],
     "state": "active",
+    "featured": true,
     "source": "c:\notes",
     "added": "2026-11-22",
     "updated": "2026-11-29",
@@ -20279,7 +20280,6 @@
       "linux",
       "paid"
     ],
-    "featured": false,
     "id": "tools/typora",
     "path": "references/tools/typora.md"
   },
@@ -20551,6 +20551,7 @@
     "tiktok": "https://www.tiktok.com/@vscode",
     "youtube_id": "code",
     "state": "active",
+    "featured": true,
     "source": "personal use",
     "added": "2026-11-22",
     "updated": "2026-12-06",
@@ -20568,7 +20569,6 @@
       "web",
       "free"
     ],
-    "featured": false,
     "id": "tools/vs-code",
     "path": "references/tools/vs-code.md"
   },

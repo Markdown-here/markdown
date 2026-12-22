@@ -15,6 +15,7 @@ youtube_id: github
 twitch: https://www.twitch.tv/github
 tiktok: https://www.tiktok.com/@github
 state: active
+featured: yes
 source: personal use
 added: 2026-11-22
 updated: 2026-12-13

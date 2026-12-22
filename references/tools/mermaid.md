@@ -6,6 +6,7 @@ aliases:
   - 
 url: https://mermaid.js.org/
 state: active
+featured: yes
 source: personal use
 added: 2026-11-22
 updated: 2026-11-24
