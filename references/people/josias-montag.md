@@ -6,6 +6,7 @@ aliases:
   - 
 slug: josias-montag
 url: https://www.lunaweb.de/
+image: /media/people/josias-montag.jpg
 linkedin_id: josiasmontag
 city: Munich
 country: Germany

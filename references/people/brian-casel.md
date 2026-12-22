@@ -6,6 +6,7 @@ aliases:
   - 
 slug: brian-casel
 url: https://briancasel.com/
+image: /media/people/brian-casel.jpg
 x_id: casjam
 youtube_id: briancasel
 state: active

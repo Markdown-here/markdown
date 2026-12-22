@@ -6,6 +6,7 @@ aliases:
   - 
 slug: renish-bhaskaran
 url: https://renish.me/
+image: /media/people/renish-bhaskaran.jpg
 github_id: renishb10
 linkedin_id: renishb
 instagram_id: renishb10

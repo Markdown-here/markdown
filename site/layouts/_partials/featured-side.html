@@ -46,7 +46,7 @@
       {{- range $i, $p := sort . "sort" }}
       {{- with $p }}
       <li{{ if ge $i $per }} hidden{{ end }}><a href="{{ .href }}">
-        {{- with .photo }}<img{{ if ne $section "people" }} class="mdh-side-logo{{ if in $icons (replaceRE `^/media/logos/(.*)\.\w+$` "$1" .) }} mdh-side-icon{{ end }}"{{ end }} src="{{ if hasPrefix . "/" }}{{ relURL (strings.TrimPrefix "/" .) }}{{ else }}{{ . }}{{ end }}" alt="" width="44" height="44" loading="lazy" referrerpolicy="no-referrer">{{ else }}<span class="mdh-side-nophoto{{ if ne $section "people" }} mdh-side-logo{{ end }}"></span>{{ end -}}
+        {{- with .photo }}{{ $isLogo := hasPrefix . "/media/logos/" }}<img{{ if $isLogo }} class="mdh-side-logo{{ if in $icons (replaceRE `^/media/logos/(.*)\.\w+$` "$1" .) }} mdh-side-icon{{ end }}"{{ end }} src="{{ if hasPrefix . "/" }}{{ relURL (strings.TrimPrefix "/" .) }}{{ else }}{{ . }}{{ end }}" alt="" width="44" height="{{ cond $isLogo 44 55 }}" loading="lazy" referrerpolicy="no-referrer">{{ else }}<span class="mdh-side-nophoto{{ if ne $section "people" }} mdh-side-logo{{ end }}"></span>{{ end -}}
         <span class="mdh-side-text"><span class="mdh-side-name">{{ .title }}</span>{{ with .desc }}<span class="mdh-side-desc">{{ . }}</span>{{ end }}</span></a></li>
       {{- end }}
       {{- end }}

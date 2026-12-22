@@ -55,8 +55,9 @@
             {{- $photo := cond $isPerson ($entry.image | default "") "" -}}
             {{- $logo := partialCached "logo-path.html" $entry.id $entry.id -}}
             {{- if $photo -}}
-              {{- $pic = printf `<img class="%s" src="%s" alt="" width="44" height="44" loading="lazy" referrerpolicy="no-referrer">` $class $photo -}}
+              {{- $pic = printf `<img class="%s" src="%s" alt="" width="44" height="55" loading="lazy" referrerpolicy="no-referrer">` $class $photo -}}
             {{- else if $logo -}}
+              {{- $class = "mdh-mini-pic" -}}
               {{- if in $icons $entry.id -}}{{- $class = printf "%s mdh-mini-icon" $class -}}{{- end -}}
               {{- $pic = printf `<img class="%s" src="%s" alt="" width="44" height="44" loading="lazy">` $class (relURL (strings.TrimPrefix "/" $logo)) -}}
             {{- else -}}

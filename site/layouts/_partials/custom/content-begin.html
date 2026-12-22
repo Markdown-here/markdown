@@ -106,10 +106,10 @@
   {{- if or $links $pic }}
   <div class="mdh-head-top">
     {{- with .Params.image }}
-    <img class="mdh-photo" src="{{ . }}" alt="{{ $.Title }}" width="96" height="96" loading="lazy" referrerpolicy="no-referrer">
+    <img class="mdh-photo" src="{{ . }}" alt="{{ $.Title }}" width="96" height="120" loading="lazy" referrerpolicy="no-referrer">
     {{- end }}
     {{- with $logo }}
-    <img class="mdh-logo{{ if eq $kind "people" }} mdh-logo-round{{ end }}{{ if $appIcon }} mdh-logo-icon{{ end }}" src="{{ relURL (strings.TrimPrefix "/" .) }}" alt="{{ $.Title }} logo" width="80" height="80" loading="lazy">
+    <img class="mdh-logo{{ if $appIcon }} mdh-logo-icon{{ end }}" src="{{ relURL (strings.TrimPrefix "/" .) }}" alt="{{ $.Title }} logo" width="80" height="80" loading="lazy">
     {{- end }}
     {{- /* The picture comes first so that on phones it floats right and the
          rows under it use the full width of the box */ -}}
