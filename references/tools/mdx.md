@@ -5,6 +5,9 @@ title: MDX
 aliases:
   - 
 url: https://mdxjs.com/
+github_id: mdx-js/mdx
+opencollective: https://opencollective.com/unified
+city: Amsterdam, Boise, and around the world
 organizations:
   - unified-collective
 people:
@@ -14,7 +17,7 @@ integrations:
 state: active
 source: tools/docusaurus
 added: 2026-11-29
-updated: 2026-12-05
+updated: 2026-12-22
 tags:
   - tool
   - library
@@ -38,6 +41,7 @@ Under the hood MDX is [remark](remark-unified.md) plus the `remark-mdx` plugin, 
 1. <https://mdxjs.com/>
 2. <https://github.com/mdx-js/mdx>
 3. <https://mdxjs.com/community/about/>
+4. <https://opencollective.com/unified>
 
 ## People
 

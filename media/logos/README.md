@@ -149,6 +149,7 @@ To add one, save it in its section's folder as `<slug>.svg`, `<slug>.png`, or `<
 | marp | <https://marp.app/apple-touch-icon-180x180.png> |
 | mdash |  |
 | mdvedit |  |
+| mdx |  |
 | memos | <https://usememos.com/brand/apple-touch-icon.png?v=celadon> |
 | merge2md |  |
 | micromark | <https://github.com/micromark.png> (micromark's GitHub organization) |

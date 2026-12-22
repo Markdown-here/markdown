@@ -31,10 +31,11 @@ SVG_ICONS = ["tools/gatsby"]
 # Round PNG icons whose soft shadow keeps the check below from spotting them
 ROUND_ICONS = ["tools/gnu-emacs"]
 
-# Wide marks with their own white background baked in, so the space above and
+# Wide marks with their own background baked in, so the space above and
 # below them stays see-through
 FILLED_MARKS = ["organizations/commonmark", "resources/commonmark-reference",
-                "resources/commonmark-spec", "resources/commonmark-tutorial"]
+                "resources/commonmark-spec", "resources/commonmark-tutorial",
+                "tools/mdx"]
 
 
 def is_app_icon(path):
