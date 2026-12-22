@@ -62,6 +62,7 @@
  "tools/ghostwriter",
  "tools/github-pages",
  "tools/gitwriter",
+ "tools/glyph",
  "tools/header",
  "tools/inkio",
  "tools/kept",

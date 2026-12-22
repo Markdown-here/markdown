@@ -106,6 +106,7 @@ To add one, save it in its section's folder as `<slug>.svg`, `<slug>.png`, or `<
 | gitjournal |  |
 | gitwriter |  |
 | glow |  |
+| glyph |  |
 | gramax |  |
 | header | <https://headernotes.com/assets/header-mark.png> |
 | hermesmarkdown | <https://hermesmarkdown.com/apple-icon.png?apple-icon.0j3urgrjkk0jg.png> |
