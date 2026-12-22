@@ -5,6 +5,7 @@ title: ghostwriter
 aliases:
   - 
 url: https://ghostwriter.kde.org/
+gitlab: https://invent.kde.org/office/ghostwriter
 organizations:
   - kde
 people:
@@ -14,7 +15,7 @@ integrations:
 state: active
 source: "c:\notes"
 added: 2026-11-22
-updated: 
+updated: 2026-12-21
 tags:
   - tool
   - editor

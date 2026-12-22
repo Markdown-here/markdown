@@ -6,7 +6,7 @@
 {{- $segs := slice -}}
 {{- range split (strings.Trim $u.Path "/") "/" }}{{ with . }}{{ $segs = $segs | append . }}{{ end }}{{ end -}}
 {{- $short := strings.TrimSuffix "/" (printf "%s%s" $host $u.Path) -}}
-{{- if and (or (eq $host "github.com") (eq $host "gitlab.com") (hasPrefix $host "gitlab.")) $segs -}}
+{{- if and (or (eq $host "github.com") (eq $host "gitlab.com") (eq $host "invent.kde.org") (hasPrefix $host "gitlab.")) $segs -}}
   {{- $short = delimit (first 2 $segs) "/" -}}
 {{- else if and (strings.HasSuffix $host "linkedin.com") (ge (len $segs) 2) -}}
   {{- $short = index $segs 1 -}}

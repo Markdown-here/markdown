@@ -101,6 +101,7 @@ To add one, save it in its section's folder as `<slug>.svg`, `<slug>.png`, or `<
 | futo-notes | <https://notes.futo.tech/screenshots/icon.svg> |
 | gatsby | <https://www.gatsbyjs.com/Gatsby-Monogram.svg> |
 | gitbook | <https://framerusercontent.com/images/RixubGcwFjRRIx4k36fKy7kV8Y.png> |
+| ghostwriter |  |
 | github-pages |  |
 | gitjournal |  |
 | gitwriter |  |

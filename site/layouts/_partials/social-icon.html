@@ -34,7 +34,7 @@
 {{- if eq $host "news.ycombinator.com" }}{{ $host = "hackernews" }}{{ end -}}
 {{- if eq $host "ko-fi.com" }}{{ $host = "kofi" }}{{ end -}}
 {{- if or (eq $host "slack.com") (strings.HasSuffix $host ".slack.com") }}{{ $host = "slack" }}{{ end -}}
-{{- if or (eq $host "gitlab.com") (hasPrefix $host "gitlab.") }}{{ $host = "gitlab" }}{{ end -}}
+{{- if or (in (slice "gitlab.com" "invent.kde.org") $host) (hasPrefix $host "gitlab.") }}{{ $host = "gitlab" }}{{ end -}}
 {{- with $kind }}{{ $host = . }}{{ end -}}
 {{- if in (slice "discord.gg" "discord.com") $host }}{{ $host = "discord.com" }}{{ end -}}
 {{- if strings.HasSuffix (lower $u.Path) ".vcf" }}{{ $host = "vcard" }}{{ end -}}
