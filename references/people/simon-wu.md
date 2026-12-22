@@ -21,7 +21,7 @@ updated:
 organizations:
   - university-of-waterloo
 tags:
-  - 
+  - developer
 ---
 
 # Simon Wu

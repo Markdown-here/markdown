@@ -23,7 +23,8 @@ updated:
 organizations:
   - unified-collective
 tags:
-  -
+  - developer
+  - maintainer
 ---
 
 # Richard Littauer

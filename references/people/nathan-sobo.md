@@ -16,7 +16,8 @@ updated:
 organizations:
   - zed-industries
 tags:
-  -
+  - founder
+  - developer
 ---
 
 # Nathan Sobo

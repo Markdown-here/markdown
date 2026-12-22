@@ -16,7 +16,8 @@ updated:
 organizations:
   - 
 tags:
-  - 
+  - developer
+  - writer
 ---
 
 # Ian Shen

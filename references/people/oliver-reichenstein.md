@@ -21,7 +21,8 @@ updated: 2026-12-22
 organizations:
   - information-architects
 tags:
-  - 
+  - founder
+  - designer
 ---
 
 # Oliver Reichenstein

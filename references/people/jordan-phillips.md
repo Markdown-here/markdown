@@ -15,7 +15,8 @@ updated: 2026-12-12
 organizations:
   - alloy
 tags:
-  - 
+  - founder
+  - developer
 ---
 
 # Jordan Phillips

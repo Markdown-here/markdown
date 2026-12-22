@@ -15,7 +15,8 @@ updated:
 organizations:
   - 
 tags:
-  - 
+  - founder
+  - developer
 ---
 
 # Conor White-Sullivan

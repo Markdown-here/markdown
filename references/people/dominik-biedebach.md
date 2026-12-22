@@ -20,7 +20,8 @@ updated:
 organizations:
   - ueberdosis
 tags:
-  - 
+  - developer
+  - maintainer
 ---
 
 # Dominik Biedebach

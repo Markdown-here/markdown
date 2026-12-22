@@ -10,267 +10,267 @@ People who created, shaped, or teach Markdown. 264 entries, last updated 2026-12
 
 | Name | Type | State | Tags | Link |
 |:---|:---|:---|:---|:---|
-| [Aaron Swartz](people/aaron-swartz.md) | Person | active | `#deceased` | <https://en.wikipedia.org/wiki/Aaron_Swartz> |
-| [Abdullah Atta](people/abdullah-atta.md) | Person | active |  | <https://github.com/thecodrr> |
-| [Abhishek Prakash](people/abhishek-prakash.md) | Person | active |  | <https://itsfoss.com/author/abhishek/> |
-| [Abner Lee](people/abner-lee.md) | Person | active |  | <https://github.com/abnerlee> |
-| [Adam Bard](people/adam-bard.md) | Person | active |  | <https://adambard.com/> |
-| [Adam Dullage](people/adam-dullage.md) | Person | active |  | <https://adam.dullage.com> |
-| [Adam Fourney](people/adam-fourney.md) | Person | active |  | <https://www.adamfourney.com/> |
-| [Adam Pavlisin](people/adam-pavlisin.md) | Person | active |  | <https://modeinspect.com/> |
-| [Adam Pritchard](people/adam-pritchard.md) | Person | active |  | <https://adam-p.ca/> |
-| [Aditya Ramesh](people/aditya-ramesh.md) | Person | active |  | <https://adeeteya.me> |
-| [Adrian Fathan](people/adrian-fathan.md) | Person | active |  | <https://masfana.github.io/> |
-| [Ahmet Bektes](people/ahmet-bektes.md) | Person | active |  |  |
-| [Alan Bouteiller](people/alan-bouteiller.md) | Person | active |  | <https://alanbouteiller.pm> |
-| [Alec Ames](people/alec-ames.md) | Person | active |  | <https://alecames.dev/> |
-| [Alex Titarenko](people/alex-titarenko.md) | Person | active |  | <https://alextitarenko.me/> |
-| [Alexandre Mutel](people/alexandre-mutel.md) | Person | active |  | <https://xoofx.github.io/> |
-| [Alexis Métaireau](people/alexis-metaireau.md) | Person | active |  | <https://notmyidea.org/> |
-| [Ammar Ahmed](people/ammar-ahmed.md) | Person | active |  | <https://github.com/ammarahm-ed> |
-| [Amos Wenger](people/amos-wenger.md) | Person | active |  | <https://fasterthanli.me/> |
-| [Ana Gelez](people/ana-gelez.md) | Person | active |  | <https://ana.gelez.xyz/> |
+| [Aaron Swartz](people/aaron-swartz.md) | Person | active | `#deceased` `#developer` | <https://en.wikipedia.org/wiki/Aaron_Swartz> |
+| [Abdullah Atta](people/abdullah-atta.md) | Person | active | `#developer` | <https://github.com/thecodrr> |
+| [Abhishek Prakash](people/abhishek-prakash.md) | Person | active | `#writer` | <https://itsfoss.com/author/abhishek/> |
+| [Abner Lee](people/abner-lee.md) | Person | active | `#founder` `#developer` | <https://github.com/abnerlee> |
+| [Adam Bard](people/adam-bard.md) | Person | active | `#developer` `#writer` | <https://adambard.com/> |
+| [Adam Dullage](people/adam-dullage.md) | Person | active | `#developer` | <https://adam.dullage.com> |
+| [Adam Fourney](people/adam-fourney.md) | Person | active | `#developer` `#researcher` | <https://www.adamfourney.com/> |
+| [Adam Pavlisin](people/adam-pavlisin.md) | Person | active | `#founder` `#developer` | <https://modeinspect.com/> |
+| [Adam Pritchard](people/adam-pritchard.md) | Person | active | `#developer` | <https://adam-p.ca/> |
+| [Aditya Ramesh](people/aditya-ramesh.md) | Person | active | `#developer` | <https://adeeteya.me> |
+| [Adrian Fathan](people/adrian-fathan.md) | Person | active | `#developer` | <https://masfana.github.io/> |
+| [Ahmet Bektes](people/ahmet-bektes.md) | Person | active | `#developer` `#designer` |  |
+| [Alan Bouteiller](people/alan-bouteiller.md) | Person | active | `#developer` | <https://alanbouteiller.pm> |
+| [Alec Ames](people/alec-ames.md) | Person | active | `#developer` | <https://alecames.dev/> |
+| [Alex Titarenko](people/alex-titarenko.md) | Person | active | `#developer` | <https://alextitarenko.me/> |
+| [Alexandre Mutel](people/alexandre-mutel.md) | Person | active | `#developer` `#maintainer` | <https://xoofx.github.io/> |
+| [Alexis Métaireau](people/alexis-metaireau.md) | Person | active | `#developer` | <https://notmyidea.org/> |
+| [Ammar Ahmed](people/ammar-ahmed.md) | Person | active | `#developer` | <https://github.com/ammarahm-ed> |
+| [Amos Wenger](people/amos-wenger.md) | Person | active | `#developer` `#writer` | <https://fasterthanli.me/> |
+| [Ana Gelez](people/ana-gelez.md) | Person | active | `#developer` | <https://ana.gelez.xyz/> |
 | [Anastasia Churazova](people/anastasia-churazova.md) | Person | active |  |  |
-| [André Wanlin](people/andre-wanlin.md) | Person | active |  |  |
-| [Anil Dash](people/anil-dash.md) | Person | active |  | <https://www.anildash.com/> |
-| [Anton Podviaznikov](people/anton-podviaznikov.md) | Person | active |  | <https://podviaznikov.com/> |
-| [Antone Heyward](people/antone-heyward.md) | Person | active |  | <https://productivematters.com/> |
-| [Antonio Scandurra](people/antonio-scandurra.md) | Person | active |  | <https://zed.dev/team> |
-| [Antonio Stoilkov](people/antonio-stoilkov.md) | Person | active |  | <https://astoilkov.com/> |
-| [Artem Yunusov](people/artem-yunusov.md) | Person | active |  |  |
-| [Arumugam Jeganathan](people/arumugam-jeganathan.md) | Person | active |  | <https://arumugam.net/> |
-| [Bakari Chavanu](people/bakari-chavanu.md) | Person | active |  | <https://kinetic-notes.com/> |
-| [Ben Balter](people/ben-balter.md) | Person | active |  | <https://ben.balter.com/> |
-| [Ben Lambert](people/ben-lambert.md) | Person | active |  |  |
-| [Benjamin Dumke-von der Ehe](people/benjamin-dumke-von-der-ehe.md) | Person | active |  | <https://balpha.de/> |
-| [Benny Kjær Nielsen](people/benny-kjaer-nielsen.md) | Person | active |  | <https://freron.com/about/> |
-| [Bill Farmer](people/bill-farmer.md) | Person | active |  | <https://billthefarmer.github.io/> |
-| [Bill Harding](people/bill-harding.md) | Person | active |  |  |
-| [Björn Michelsen](people/bjorn-michelsen.md) | Person | active |  |  |
-| [Blake Boone](people/blake-boone.md) | Person | active |  | <https://blakeboone.me/> |
-| [Bob German](people/bob-german.md) | Person | active |  | <https://bob1german.com/> |
-| [Braden Farmer](people/braden-farmer.md) | Person | active |  | <https://github.com/farmerbb> |
-| [Brent Simmons](people/brent-simmons.md) | Person | active |  | <https://inessential.com/> |
-| [Brett Terpstra](people/brett-terpstra.md) | Person | active |  | <https://brettterpstra.com/> |
-| [Brian Casel](people/brian-casel.md) | Person | active |  | <https://briancasel.com/> |
-| [Bruno Monteiro](people/bruno-monteiro.md) | Person | active |  | <https://workingbruno.com/> |
-| [Bryan Jenks](people/bryan-jenks.md) | Person | active |  | <https://www.bryanjenks.dev/> |
-| [Bryan Paget](people/bryan-paget.md) | Person | active |  | <https://bryanpaget.com/> |
-| [Carsten Dominik](people/carsten-dominik.md) | Person | active |  | <https://staff.fnwi.uva.nl/c.dominik/> |
-| [Cheikhna Diouf](people/chikhna-diouf.md) | Person | active |  | <https://www.cheikhnadiouf.com/> |
-| [Christian Tietze](people/christian-tietze.md) | Person | active |  | <https://christiantietze.de/> |
-| [Christian Visintin](people/christian-visintin.md) | Person | active |  | <https://veeso.dev/> |
-| [Christo Todorov](people/christo-todorov.md) | Person | active |  | <https://www.chroxify.com/> |
-| [Claude Bezeaud](people/claude-bezeaud.md) | Person | active |  |  |
-| [Conor White-Sullivan](people/conor-white-sullivan.md) | Person | active |  |  |
-| [Craig Lambie](people/craig-lambie.md) | Person | active |  | <https://craiglambie.com/> |
-| [Daniel Jalkut](people/daniel-jalkut.md) | Person | active |  | <https://bitsplitting.org/> |
-| [Daniele Ziaco](people/daniele-ziaco.md) | Person | active |  | <https://zetadevs.com/> |
-| [Darren Kim](people/darren-kim.md) | Person | active |  | <https://deckless.app/> |
-| [Dave Jarvis](people/dave-jarvis.md) | Person | active |  | <https://dave.autonoma.ca/> |
-| [Dave Pearson](people/dave-pearson.md) | Person | active |  | <https://davep.at/> |
-| [David Anson](people/david-anson.md) | Person | active |  | <https://dlaa.me/> |
-| [David Greenspan](people/david-greenspan.md) | Person | active |  | <https://github.com/dgreensp> |
-| [David Sparks](people/david-sparks.md) | Person | active |  | <https://www.macsparky.com/> |
-| [David Wolever](people/david-wolever.md) | Person | active |  | <https://github.com/wolever> |
-| [David Wong](people/david-wong.md) | Person | active |  | <https://www.davidwong.fr> |
-| [Denis Laca](people/denis-laca.md) | Person | active |  |  |
-| [Detlef Stern](people/detlef-stern.md) | Person | active |  | <https://t73f.de/> |
-| [Dmitry Shachnev](people/dmitry-shachnev.md) | Person | active |  | <https://mitya57.me/> |
-| [Dom Christie](people/dom-christie.md) | Person | active |  | <https://domchristie.co.uk/> |
-| [Dominik Biedebach](people/dominik-biedebach.md) | Person | active |  | <https://bdbch.com/> |
-| [Dougal Matthews](people/dougal-matthews.md) | Person | active |  | <http://dougalmatthews.com> |
-| [Dustin Curtis](people/dustin-curtis.md) | Person | active |  | <https://dcurt.is/> |
-| [Eddie Smith](people/eddie-smith.md) | Person | active |  | <http://www.practicallyefficient.com/> |
-| [Elian Doran](people/elian-doran.md) | Person | active |  |  |
-| [Emanuil Rusev](people/emanuil-rusev.md) | Person | active |  | <https://erusev.com/> |
-| [Emma De Silva](people/emma-de-silva.md) | Person | active |  | <https://emma.desilva.se/> |
-| [Eric Lu](people/eric-lu.md) | Person | active |  |  |
-| [Erica Xu](people/erica-xu.md) | Person | active |  | <https://ericaxu.com/> |
-| [Erik Michelson](people/erik-michelson.md) | Person | active |  | <https://erik.michelson.eu/> |
-| [Fabio Spampinato](people/fabio-spampinato.md) | Person | active |  | <https://fabiospampinato.com/> |
-| [Fabrizio Rinaldi](people/fabrizio-rinaldi.md) | Person | active |  | <https://fabrizio.so/> |
-| [Fisker Cheung](people/fisker-cheung.md) | Person | active |  | <https://fiskercheung.com/> |
-| [Fletcher Penney](people/fletcher-penney.md) | Person | active |  | <https://fletcherpenney.net/> |
-| [Gary Niemen](people/gary-niemen.md) | Person | active |  |  |
-| [George Browning](people/george-browning.md) | Person | active |  |  |
-| [Gerald Bauer](people/gerald-bauer.md) | Person | active |  | <https://mundimark.github.io/> |
-| [Giorgio Garofalo](people/giorgio-garofalo.md) | Person | active |  | <https://iamgio.eu/> |
-| [Giovanni Di Gregorio](people/giovanni-di-gregorio.md) | Person | active |  | <https://www.linkedin.com/in/giovannidigregorio> |
-| [Gokul](people/gokul.md) | Person | active |  | <https://gokuls.in/> |
-| [Gregor Santner](people/gregor-santner.md) | Person | active |  | <https://gsantner.net/> |
-| [Guillermo Villar](people/guillermo-villar.md) | Person | active |  | <https://www.gamosoft.com/> |
-| [GyeongTaek Kim](people/gyeongtaek-kim.md) | Person | active |  | <https://www.kuku.mom/> |
-| [hacksalot](people/hacksalot.md) | Person | active |  | <https://github.com/hacksalot> |
-| [Hans-Martin Ramsl](people/hans-martin-ramsl.md) | Person | active |  |  |
-| [Hasan Hasanli](people/hasan-hasanli.md) | Person | active |  | <https://bolm.app/> |
-| [Henry van den Broek](people/henry-van-den-broek.md) | Person | active |  | <https://www.henryvandenbroek.com/> |
-| [Hideaki Tanabe](people/hideaki-tanabe.md) | Person | active |  | <https://kaihatsubu.com/> |
-| [Ian Chen](people/ian-chen.md) | Person | active |  | <https://www.linkedin.com/in/ianchen83/> |
-| [Ian Shen](people/ian-shen.md) | Person | active |  | <https://github.com/2b3pro> |
-| [Iko](people/iko.md) | Person | active |  | <https://www.ateliereffe.com/> |
-| [Ina Tang](people/ina-tang.md) | Person | active |  | <https://i7t5.com> |
-| [Inje Lee](people/inje-lee.md) | Person | active |  | <https://www.soaple.io/> |
-| [Isaac Muse](people/isaac-muse.md) | Person | active |  | <https://github.com/facelessuser> |
-| [Iztok Stržinar](people/iztok-strzinar.md) | Person | active |  | <https://writemonkey.com/> |
-| [Jaap Karssenberg](people/jaap-karssenberg.md) | Person | active |  | <https://github.com/jaap-karssenberg> |
-| [Jason Blevins](people/jason-blevins.md) | Person | active |  | <https://jblevins.org/> |
-| [Jeff Atwood](people/jeff-atwood.md) | Person | active |  | <https://blog.codinghorror.com/> |
-| [Jeff Avery](people/jeff-avery.md) | Person | active |  | <https://cs.uwaterloo.ca/~j2avery/> |
-| [Jeff Porter](people/jeff-porter.md) | Person | active |  | <https://wordius.com/> |
-| [Jeremy Howard](people/jeremy-howard.md) | Person | active |  | <https://jeremy.fast.ai/> |
-| [Jesse Grosjean](people/jesse-grosjean.md) | Person | active |  | <https://www.hogbaysoftware.com/> |
-| [Joel](people/joelbqz.md) | Person | active |  | <https://github.com/joelbqz> |
-| [Johan Cutych](people/johan-cutych.md) | Person | active |  |  |
-| [John Gruber](people/john-gruber.md) | Person | active |  | <https://daringfireball.net/> |
-| [John Kreisher](people/john-kreisher.md) | Person | active |  | <https://jkrush.dev> |
-| [John MacFarlane](people/john-macfarlane.md) | Person | active |  | <https://johnmacfarlane.net/> |
-| [Jonathan Kienzle](people/jonathan-kienzle.md) | Person | active |  |  |
-| [Jordan Phillips](people/jordan-phillips.md) | Person | active |  |  |
-| [Jorge Pedroso](people/jorge-pedroso.md) | Person | active |  | <https://metaclassy.com/> |
-| [Josh Pigford](people/josh-pigford.md) | Person | active |  | <https://joshpigford.com/> |
-| [Joshua Brown](people/joshua-brown.md) | Person | active |  |  |
-| [Josias Montag](people/josias-montag.md) | Person | active |  | <https://www.lunaweb.de/> |
-| [Junichi Sato](people/junichi-sato.md) | Person | active |  | <https://shirokumamake.com/about> |
-| [Justin Mayer](people/justin-mayer.md) | Person | active |  | <https://justinmayer.com/> |
-| [Justin Pot](people/justin-pot.md) | Person | active |  | <https://justinpot.com/> |
-| [Karat Sidhu](people/karat-sidhu.md) | Person | active |  | <https://karat.rbind.io/> |
-| [Kat Bram](people/kat-bram.md) | Person | active |  |  |
+| [André Wanlin](people/andre-wanlin.md) | Person | active | `#developer` |  |
+| [Anil Dash](people/anil-dash.md) | Person | active | `#writer` | <https://www.anildash.com/> |
+| [Anton Podviaznikov](people/anton-podviaznikov.md) | Person | active | `#developer` | <https://podviaznikov.com/> |
+| [Antone Heyward](people/antone-heyward.md) | Person | active | `#founder` `#developer` `#writer` | <https://productivematters.com/> |
+| [Antonio Scandurra](people/antonio-scandurra.md) | Person | active | `#founder` `#developer` | <https://zed.dev/team> |
+| [Antonio Stoilkov](people/antonio-stoilkov.md) | Person | active | `#founder` `#developer` | <https://astoilkov.com/> |
+| [Artem Yunusov](people/artem-yunusov.md) | Person | active | `#developer` |  |
+| [Arumugam Jeganathan](people/arumugam-jeganathan.md) | Person | active | `#developer` | <https://arumugam.net/> |
+| [Bakari Chavanu](people/bakari-chavanu.md) | Person | active | `#founder` `#developer` `#writer` | <https://kinetic-notes.com/> |
+| [Ben Balter](people/ben-balter.md) | Person | active | `#developer` `#maintainer` | <https://ben.balter.com/> |
+| [Ben Lambert](people/ben-lambert.md) | Person | active | `#developer` `#maintainer` |  |
+| [Benjamin Dumke-von der Ehe](people/benjamin-dumke-von-der-ehe.md) | Person | active | `#developer` | <https://balpha.de/> |
+| [Benny Kjær Nielsen](people/benny-kjaer-nielsen.md) | Person | active | `#developer` | <https://freron.com/about/> |
+| [Bill Farmer](people/bill-farmer.md) | Person | active | `#developer` | <https://billthefarmer.github.io/> |
+| [Bill Harding](people/bill-harding.md) | Person | active | `#founder` `#developer` |  |
+| [Björn Michelsen](people/bjorn-michelsen.md) | Person | active | `#founder` |  |
+| [Blake Boone](people/blake-boone.md) | Person | active | `#developer` `#designer` | <https://blakeboone.me/> |
+| [Bob German](people/bob-german.md) | Person | active | `#developer` `#writer` | <https://bob1german.com/> |
+| [Braden Farmer](people/braden-farmer.md) | Person | active | `#developer` | <https://github.com/farmerbb> |
+| [Brent Simmons](people/brent-simmons.md) | Person | active | `#founder` `#developer` `#writer` | <https://inessential.com/> |
+| [Brett Terpstra](people/brett-terpstra.md) | Person | active | `#developer` `#writer` | <https://brettterpstra.com/> |
+| [Brian Casel](people/brian-casel.md) | Person | active | `#founder` `#developer` `#writer` | <https://briancasel.com/> |
+| [Bruno Monteiro](people/bruno-monteiro.md) | Person | active | `#developer` `#designer` | <https://workingbruno.com/> |
+| [Bryan Jenks](people/bryan-jenks.md) | Person | active | `#writer` | <https://www.bryanjenks.dev/> |
+| [Bryan Paget](people/bryan-paget.md) | Person | active | `#developer` | <https://bryanpaget.com/> |
+| [Carsten Dominik](people/carsten-dominik.md) | Person | active | `#developer` `#researcher` | <https://staff.fnwi.uva.nl/c.dominik/> |
+| [Cheikhna Diouf](people/chikhna-diouf.md) | Person | active | `#founder` `#developer` `#writer` | <https://www.cheikhnadiouf.com/> |
+| [Christian Tietze](people/christian-tietze.md) | Person | active | `#developer` `#writer` | <https://christiantietze.de/> |
+| [Christian Visintin](people/christian-visintin.md) | Person | active | `#developer` | <https://veeso.dev/> |
+| [Christo Todorov](people/christo-todorov.md) | Person | active | `#developer` `#designer` | <https://www.chroxify.com/> |
+| [Claude Bezeaud](people/claude-bezeaud.md) | Person | active | `#developer` `#writer` |  |
+| [Conor White-Sullivan](people/conor-white-sullivan.md) | Person | active | `#founder` `#developer` |  |
+| [Craig Lambie](people/craig-lambie.md) | Person | active | `#developer` | <https://craiglambie.com/> |
+| [Daniel Jalkut](people/daniel-jalkut.md) | Person | active | `#founder` `#developer` | <https://bitsplitting.org/> |
+| [Daniele Ziaco](people/daniele-ziaco.md) | Person | active | `#developer` | <https://zetadevs.com/> |
+| [Darren Kim](people/darren-kim.md) | Person | active | `#developer` | <https://deckless.app/> |
+| [Dave Jarvis](people/dave-jarvis.md) | Person | active | `#developer` `#writer` | <https://dave.autonoma.ca/> |
+| [Dave Pearson](people/dave-pearson.md) | Person | active | `#developer` | <https://davep.at/> |
+| [David Anson](people/david-anson.md) | Person | active | `#developer` | <https://dlaa.me/> |
+| [David Greenspan](people/david-greenspan.md) | Person | active | `#founder` `#developer` | <https://github.com/dgreensp> |
+| [David Sparks](people/david-sparks.md) | Person | active | `#writer` | <https://www.macsparky.com/> |
+| [David Wolever](people/david-wolever.md) | Person | active | `#developer` | <https://github.com/wolever> |
+| [David Wong](people/david-wong.md) | Person | active | `#founder` `#developer` `#writer` | <https://www.davidwong.fr> |
+| [Denis Laca](people/denis-laca.md) | Person | active | `#founder` `#developer` |  |
+| [Detlef Stern](people/detlef-stern.md) | Person | active | `#developer` `#researcher` | <https://t73f.de/> |
+| [Dmitry Shachnev](people/dmitry-shachnev.md) | Person | active | `#developer` `#maintainer` | <https://mitya57.me/> |
+| [Dom Christie](people/dom-christie.md) | Person | active | `#developer` `#designer` | <https://domchristie.co.uk/> |
+| [Dominik Biedebach](people/dominik-biedebach.md) | Person | active | `#developer` `#maintainer` | <https://bdbch.com/> |
+| [Dougal Matthews](people/dougal-matthews.md) | Person | active | `#developer` `#maintainer` | <http://dougalmatthews.com> |
+| [Dustin Curtis](people/dustin-curtis.md) | Person | active | `#founder` `#designer` | <https://dcurt.is/> |
+| [Eddie Smith](people/eddie-smith.md) | Person | active | `#writer` | <http://www.practicallyefficient.com/> |
+| [Elian Doran](people/elian-doran.md) | Person | active | `#developer` `#maintainer` |  |
+| [Emanuil Rusev](people/emanuil-rusev.md) | Person | active | `#founder` `#developer` | <https://erusev.com/> |
+| [Emma De Silva](people/emma-de-silva.md) | Person | active | `#founder` `#developer` | <https://emma.desilva.se/> |
+| [Eric Lu](people/eric-lu.md) | Person | active | `#developer` |  |
+| [Erica Xu](people/erica-xu.md) | Person | active | `#founder` | <https://ericaxu.com/> |
+| [Erik Michelson](people/erik-michelson.md) | Person | active | `#developer` `#maintainer` | <https://erik.michelson.eu/> |
+| [Fabio Spampinato](people/fabio-spampinato.md) | Person | active | `#developer` | <https://fabiospampinato.com/> |
+| [Fabrizio Rinaldi](people/fabrizio-rinaldi.md) | Person | active | `#founder` `#developer` `#designer` | <https://fabrizio.so/> |
+| [Fisker Cheung](people/fisker-cheung.md) | Person | active | `#developer` `#maintainer` | <https://fiskercheung.com/> |
+| [Fletcher Penney](people/fletcher-penney.md) | Person | active | `#developer` | <https://fletcherpenney.net/> |
+| [Gary Niemen](people/gary-niemen.md) | Person | active | `#writer` |  |
+| [George Browning](people/george-browning.md) | Person | active | `#founder` `#developer` |  |
+| [Gerald Bauer](people/gerald-bauer.md) | Person | active | `#developer` `#maintainer` | <https://mundimark.github.io/> |
+| [Giorgio Garofalo](people/giorgio-garofalo.md) | Person | active | `#developer` `#designer` | <https://iamgio.eu/> |
+| [Giovanni Di Gregorio](people/giovanni-di-gregorio.md) | Person | active | `#founder` `#developer` | <https://www.linkedin.com/in/giovannidigregorio> |
+| [Gokul](people/gokul.md) | Person | active | `#developer` | <https://gokuls.in/> |
+| [Gregor Santner](people/gregor-santner.md) | Person | active | `#developer` | <https://gsantner.net/> |
+| [Guillermo Villar](people/guillermo-villar.md) | Person | active | `#developer` | <https://www.gamosoft.com/> |
+| [GyeongTaek Kim](people/gyeongtaek-kim.md) | Person | active | `#founder` `#developer` | <https://www.kuku.mom/> |
+| [hacksalot](people/hacksalot.md) | Person | active | `#developer` | <https://github.com/hacksalot> |
+| [Hans-Martin Ramsl](people/hans-martin-ramsl.md) | Person | active | `#writer` |  |
+| [Hasan Hasanli](people/hasan-hasanli.md) | Person | active | `#developer` | <https://bolm.app/> |
+| [Henry van den Broek](people/henry-van-den-broek.md) | Person | active | `#developer` | <https://www.henryvandenbroek.com/> |
+| [Hideaki Tanabe](people/hideaki-tanabe.md) | Person | active | `#developer` | <https://kaihatsubu.com/> |
+| [Ian Chen](people/ian-chen.md) | Person | active | `#developer` | <https://www.linkedin.com/in/ianchen83/> |
+| [Ian Shen](people/ian-shen.md) | Person | active | `#developer` `#writer` | <https://github.com/2b3pro> |
+| [Iko](people/iko.md) | Person | active | `#developer` `#maintainer` `#designer` | <https://www.ateliereffe.com/> |
+| [Ina Tang](people/ina-tang.md) | Person | active | `#developer` | <https://i7t5.com> |
+| [Inje Lee](people/inje-lee.md) | Person | active | `#founder` `#developer` | <https://www.soaple.io/> |
+| [Isaac Muse](people/isaac-muse.md) | Person | active | `#developer` `#maintainer` | <https://github.com/facelessuser> |
+| [Iztok Stržinar](people/iztok-strzinar.md) | Person | active | `#developer` `#writer` | <https://writemonkey.com/> |
+| [Jaap Karssenberg](people/jaap-karssenberg.md) | Person | active | `#developer` `#maintainer` | <https://github.com/jaap-karssenberg> |
+| [Jason Blevins](people/jason-blevins.md) | Person | active | `#developer` `#writer` `#researcher` | <https://jblevins.org/> |
+| [Jeff Atwood](people/jeff-atwood.md) | Person | active | `#founder` `#developer` `#writer` `#maintainer` | <https://blog.codinghorror.com/> |
+| [Jeff Avery](people/jeff-avery.md) | Person | active | `#writer` `#researcher` | <https://cs.uwaterloo.ca/~j2avery/> |
+| [Jeff Porter](people/jeff-porter.md) | Person | active | `#writer` | <https://wordius.com/> |
+| [Jeremy Howard](people/jeremy-howard.md) | Person | active | `#founder` `#developer` `#researcher` | <https://jeremy.fast.ai/> |
+| [Jesse Grosjean](people/jesse-grosjean.md) | Person | active | `#founder` `#developer` | <https://www.hogbaysoftware.com/> |
+| [Joel](people/joelbqz.md) | Person | active | `#developer` `#designer` | <https://github.com/joelbqz> |
+| [Johan Cutych](people/johan-cutych.md) | Person | active | `#founder` |  |
+| [John Gruber](people/john-gruber.md) | Person | active | `#developer` `#writer` | <https://daringfireball.net/> |
+| [John Kreisher](people/john-kreisher.md) | Person | active | `#developer` | <https://jkrush.dev> |
+| [John MacFarlane](people/john-macfarlane.md) | Person | active | `#developer` `#researcher` | <https://johnmacfarlane.net/> |
+| [Jonathan Kienzle](people/jonathan-kienzle.md) | Person | active | `#founder` `#developer` |  |
+| [Jordan Phillips](people/jordan-phillips.md) | Person | active | `#founder` `#developer` |  |
+| [Jorge Pedroso](people/jorge-pedroso.md) | Person | active | `#founder` `#developer` | <https://metaclassy.com/> |
+| [Josh Pigford](people/josh-pigford.md) | Person | active | `#founder` `#developer` | <https://joshpigford.com/> |
+| [Joshua Brown](people/joshua-brown.md) | Person | active | `#founder` `#developer` |  |
+| [Josias Montag](people/josias-montag.md) | Person | active | `#founder` `#developer` | <https://www.lunaweb.de/> |
+| [Junichi Sato](people/junichi-sato.md) | Person | active | `#developer` | <https://shirokumamake.com/about> |
+| [Justin Mayer](people/justin-mayer.md) | Person | active | `#founder` `#developer` `#maintainer` | <https://justinmayer.com/> |
+| [Justin Pot](people/justin-pot.md) | Person | active | `#writer` | <https://justinpot.com/> |
+| [Karat Sidhu](people/karat-sidhu.md) | Person | active | `#developer` `#maintainer` `#researcher` | <https://karat.rbind.io/> |
+| [Kat Bram](people/kat-bram.md) | Person | active | `#founder` `#developer` |  |
 | [Katharina Linnenkugel](people/katharina-linnenkugel.md) | Person | active |  | <https://zensical.org/about/team/> |
-| [Kev Quirk](people/kev-quirk.md) | Person | active |  | <https://kevquirk.com/> |
-| [Kevin Hosey](people/kevin-hosey.md) | Person | active |  | <https://kevinhosey.com/> |
-| [Khaja Hussain](people/khaja-hussain.md) | Person | active |  |  |
-| [Khoa Pham](people/khoa-pham.md) | Person | active |  | <https://onmyway133.com/> |
-| [Kumar Ujjawal](people/kumar-ujjawal.md) | Person | active |  | <https://github.com/kumarUjjawal> |
-| [Kyle Cook](people/kyle-cook.md) | Person | active |  | <https://webdevsimplified.com/> |
-| [Kyle Mathews](people/kyle-mathews.md) | Person | active |  | <https://www.bricolage.io/> |
-| [Kārlis Gaņģis](people/karlis-gangis.md) | Person | active |  | <https://github.com/knagis> |
-| [Laeyoung Chang](people/laeyoung-chang.md) | Person | active |  | <https://laeyoung.com/> |
-| [Laurent Cozic](people/laurent-cozic.md) | Person | active |  | <https://github.com/laurent22> |
-| [Laurenz Mädje](people/laurenz-maedje.md) | Person | active |  | <https://laurmaedje.github.io/> |
-| [Lavneet Sharma](people/lavneet-sharma.md) | Person | active |  | <https://lavneet.com/about> |
+| [Kev Quirk](people/kev-quirk.md) | Person | active | `#developer` `#writer` | <https://kevquirk.com/> |
+| [Kevin Hosey](people/kevin-hosey.md) | Person | active | `#developer` | <https://kevinhosey.com/> |
+| [Khaja Hussain](people/khaja-hussain.md) | Person | active | `#developer` |  |
+| [Khoa Pham](people/khoa-pham.md) | Person | active | `#developer` `#writer` | <https://onmyway133.com/> |
+| [Kumar Ujjawal](people/kumar-ujjawal.md) | Person | active | `#developer` | <https://github.com/kumarUjjawal> |
+| [Kyle Cook](people/kyle-cook.md) | Person | active | `#founder` `#developer` `#writer` | <https://webdevsimplified.com/> |
+| [Kyle Mathews](people/kyle-mathews.md) | Person | active | `#founder` `#developer` | <https://www.bricolage.io/> |
+| [Kārlis Gaņģis](people/karlis-gangis.md) | Person | active | `#developer` | <https://github.com/knagis> |
+| [Laeyoung Chang](people/laeyoung-chang.md) | Person | active | `#developer` | <https://laeyoung.com/> |
+| [Laurent Cozic](people/laurent-cozic.md) | Person | active | `#developer` | <https://github.com/laurent22> |
+| [Laurenz Mädje](people/laurenz-maedje.md) | Person | active | `#founder` `#developer` | <https://laurmaedje.github.io/> |
+| [Lavneet Sharma](people/lavneet-sharma.md) | Person | active | `#founder` `#developer` | <https://lavneet.com/about> |
 | [Lee Mills](people/lee-mills.md) | Person | active |  |  |
-| [Luca Chen](people/luca-chen.md) | Person | active |  | <https://github.com/luca-chen198> |
-| [Luca Rossi](people/luca-rossi.md) | Person | active |  | <https://refactoring.fm/> |
-| [Manfred Stienstra](people/manfred-stienstra.md) | Person | active |  | <https://github.com/Manfred> |
-| [Manuel Genovés](people/manuel-genoves.md) | Person | active |  | <https://gitlab.gnome.org/somas> |
-| [Marc Torrelles](people/marc-torrelles.md) | Person | active |  | <https://marctorrelles.com/> |
-| [Marco Kammradt](people/marco-kammradt.md) | Person | active |  | <https://github.com/MaKammi> |
-| [Marco Luyckx](people/marco-luyckx.md) | Person | active |  | <https://marco.luyckx.dev/> |
-| [Marek Vybíral](people/marek-vybiral.md) | Person | active |  | <https://marekv.com/> |
-| [Mares Popa](people/mares-popa.md) | Person | active |  | <https://www.marespopa.com/> |
-| [Marijn Haverbeke](people/marijn-haverbeke.md) | Person | active |  | <https://marijnhaverbeke.nl/> |
-| [Markus Hofer](people/markus-hofer.md) | Person | active |  | <https://markus.hofer.rocks/> |
-| [Martin Donath](people/martin-donath.md) | Person | active |  | <https://github.com/squidfunk> |
-| [Martin Haug](people/martin-haug.md) | Person | active |  | <https://mha.ug/> |
-| [Martin Koutecký](people/martin-koutecky.md) | Person | active |  | <https://research.koutecky.name/> |
-| [Martin Stoeckli](people/martin-stoeckli.md) | Person | active |  | <https://www.martinstoeckli.ch/> |
-| [Martin Woodward](people/martin-woodward.md) | Person | active |  | <https://www.woodwardweb.com/> |
-| [Matias Fontanini](people/matias-fontanini.md) | Person | active |  | <https://github.com/mfontanini> |
-| [Matt Cone](people/matt-cone.md) | Person | active |  | <https://www.mattcone.com/> |
-| [Matt Gemmell](people/matt-gemmell.md) | Person | active |  | <https://mattgemmell.com/> |
-| [Matthew Guay](people/matthew-guay.md) | Person | active |  | <https://techinch.com/> |
-| [Mattias Linder](people/mattias-linder.md) | Person | active |  |  |
-| [Max Brunsfeld](people/max-brunsfeld.md) | Person | active |  | <https://zed.dev/team> |
-| [Mayuri Phad](people/mayuri-phad.md) | Person | active |  | <https://mayuri.tech/> |
-| [Meshal Almutairi](people/meshal-almutairi.md) | Person | active |  | <https://meshal.me/> |
-| [Michel Fortin](people/michel-fortin.md) | Person | active |  | <https://michelf.ca/> |
-| [Mihhail Lapushkin](people/mihhail-lapushkin.md) | Person | active |  | <https://mihhail.dev/> |
-| [Min Shen](people/min-shen.md) | Person | active |  |  |
-| [Minkyu Lee](people/minkyu-lee.md) | Person | active |  |  |
-| [Nagarjuna G.](people/nagarjuna-g.md) | Person | active |  | <https://www.gnowledge.org/team/nagarjuna-g.html> |
-| [Naoki Mori](people/naoki-mori.md) | Person | active |  | <https://m-naoki-m.com> |
-| [Nate Lee](people/nate-lee.md) | Person | active |  |  |
-| [Nathan Sobo](people/nathan-sobo.md) | Person | active |  | <https://zed.dev/team> |
-| [Neil Williams](people/neil-williams.md) | Person | active |  | <https://spladug.net/> |
-| [Nick Wellnhofer](people/nick-wellnhofer.md) | Person | active |  | <https://github.com/nwellnhof> |
-| [Nicolas Kick](people/nicolas-kick.md) | Person | active |  | <https://desairem.com/wordpress/about/> |
-| [Nicolas von Mallinckrodt](people/nicolas-von-mallinckrodt.md) | Person | active |  | <https://nicolas-py.github.io/portfolio-m/> |
-| [Nikita Prokopov](people/nikita-prokopov.md) | Person | active |  | <https://tonsky.me/> |
-| [Nitin Bartwal](people/nitin-bartwal.md) | Person | active |  | <https://www.mazzestudios.com/> |
-| [Ola Rubaj](people/ola-rubaj.md) | Person | active |  | <https://flowershow.app/people/olayway> |
-| [Oleh Prypin](people/oleh-prypin.md) | Person | active |  | <http://pryp.in/> |
-| [Oliver Reichenstein](people/oliver-reichenstein.md) | Person | active |  |  |
-| [Oskar Krämer](people/oskar-kraemer.md) | Person | active |  | <https://oskarkraemer.me/> |
-| [Patrick Lühne](people/patrick-luehne.md) | Person | active |  | <https://www.luehne.de/> |
-| [Patrik Oldsberg](people/patrik-oldsberg.md) | Person | active |  |  |
-| [Patrizio Bekerle](people/patrizio-bekerle.md) | Person | active |  | <https://bekerle.com/> |
-| [Paul Chiu](people/paul-chiu.md) | Person | active |  | <https://paulchiu.net/> |
-| [Paul Thurrott](people/paul-thurrott.md) | Person | active |  | <https://www.thurrott.com/> |
-| [Paweł Leks](people/pawel-leks.md) | Person | active |  |  |
-| [Pedro Thomaz](people/pedro-thomaz.md) | Person | active |  | <https://pedrothomaz.pt/> |
-| [Peter Bokor](people/peter-bokor.md) | Person | active |  | <https://www.devslovecoffee.com/> |
-| [Peter Conrad](people/peter-conrad.md) | Person | active |  | <https://peterconrad.com/> |
-| [Peter Mukhortov](people/peter-mukhortov.md) | Person | active |  | <https://www.mukhortov.com/> |
-| [Peter N. Lewis](people/peter-n-lewis.md) | Person | active |  | <https://www.stairways.com/main/history> |
-| [Peter Sydén](people/peter-syden.md) | Person | active |  | <https://producing.se/team/> |
-| [Philip Okugbe](people/philip-okugbe.md) | Person | active |  |  |
-| [Purocean](people/purocean.md) | Person | active |  | <https://blog-purocean.vercel.app> |
-| [Ran Luo](people/ran-luo.md) | Person | active |  | <https://www.jocs.me/> |
-| [Raul Bloch](people/raul-bloch.md) | Person | active |  | <https://rblch.com/> |
-| [Renish Bhaskaran](people/renish-bhaskaran.md) | Person | active |  | <https://renish.me/> |
-| [Rich Siegel](people/rich-siegel.md) | Person | active |  |  |
-| [Richard Littauer](people/richard-littauer.md) | Person | active |  | <https://burntfen.com/> |
-| [Rohit Sharma](people/rohit-sharma.md) | Person | active |  | <https://thedoc.eu.org/> |
-| [Rufus Pollock](people/rufus-pollock.md) | Person | active |  | <https://flowershow.app/people/rufuspollock> |
-| [Rui (Ender) Wang](people/ender-wang.md) | Person | active |  | <https://github.com/Ender-Wang> |
-| [Sahana A S](people/sahana-a-s.md) | Person | active |  | <https://cosmovexapps.com/> |
-| [Saita Shinya](people/saita-shinya.md) | Person | active |  | <https://shinya.dev/> |
-| [sanjith msk](people/sanjith-msk.md) | Person | active |  | <https://github.com/sanjithmsk> |
-| [Saqlain Razee](people/saqlain-razee.md) | Person | active |  | <https://saqlainabbas.me/> |
-| [Schuyler Erle](people/schuyler-erle.md) | Person | active |  | <https://en.wikipedia.org/wiki/Schuyler_Erle> |
-| [Scott Gilbertson](people/scott-gilbertson.md) | Person | active |  | <https://www.wired.com/author/scott-gilbertson/> |
-| [Scott McClaugherty](people/scott-mcclaugherty.md) | Person | active |  | <https://github.com/gamefreak> |
-| [Sebastian Schürmanns](people/sebastian-schuermanns.md) | Person | active |  | <https://trendschau.net/> |
-| [Shawn Olson](people/shawn-olson.md) | Person | active |  |  |
-| [Shida Li](people/shida-li.md) | Person | active |  | <https://obsidian.md/about> |
-| [Shu Ding](people/shu-ding.md) | Person | active |  | <https://shud.in/> |
-| [Simon Carstensen](people/simon-carstensen.md) | Person | active |  | <https://simonbc.com/> |
-| [Simon Wu](people/simon-wu.md) | Person | active |  | <https://www.simonwu.dev> |
-| [Sindre Sorhus](people/sindre-sorhus.md) | Person | active |  | <https://sindresorhus.com/> |
-| [Slavo Glinsky](people/slavo-glinsky.md) | Person | active |  | <https://www.slavoglinsky.com/> |
-| [Sri Venkateswaran](people/sri-venkateswaran.md) | Person | active |  | <https://github.com/srivenkateswaran6002> |
+| [Luca Chen](people/luca-chen.md) | Person | active | `#developer` | <https://github.com/luca-chen198> |
+| [Luca Rossi](people/luca-rossi.md) | Person | active | `#founder` `#developer` `#writer` | <https://refactoring.fm/> |
+| [Manfred Stienstra](people/manfred-stienstra.md) | Person | active | `#developer` | <https://github.com/Manfred> |
+| [Manuel Genovés](people/manuel-genoves.md) | Person | active | `#developer` `#maintainer` | <https://gitlab.gnome.org/somas> |
+| [Marc Torrelles](people/marc-torrelles.md) | Person | active | `#developer` | <https://marctorrelles.com/> |
+| [Marco Kammradt](people/marco-kammradt.md) | Person | active | `#developer` `#maintainer` | <https://github.com/MaKammi> |
+| [Marco Luyckx](people/marco-luyckx.md) | Person | active | `#developer` | <https://marco.luyckx.dev/> |
+| [Marek Vybíral](people/marek-vybiral.md) | Person | active | `#founder` `#developer` | <https://marekv.com/> |
+| [Mares Popa](people/mares-popa.md) | Person | active | `#developer` | <https://www.marespopa.com/> |
+| [Marijn Haverbeke](people/marijn-haverbeke.md) | Person | active | `#developer` `#writer` | <https://marijnhaverbeke.nl/> |
+| [Markus Hofer](people/markus-hofer.md) | Person | active | `#founder` `#developer` | <https://markus.hofer.rocks/> |
+| [Martin Donath](people/martin-donath.md) | Person | active | `#founder` `#developer` `#maintainer` | <https://github.com/squidfunk> |
+| [Martin Haug](people/martin-haug.md) | Person | active | `#founder` `#developer` | <https://mha.ug/> |
+| [Martin Koutecký](people/martin-koutecky.md) | Person | active | `#developer` `#researcher` | <https://research.koutecky.name/> |
+| [Martin Stoeckli](people/martin-stoeckli.md) | Person | active | `#developer` | <https://www.martinstoeckli.ch/> |
+| [Martin Woodward](people/martin-woodward.md) | Person | active | `#developer` | <https://www.woodwardweb.com/> |
+| [Matias Fontanini](people/matias-fontanini.md) | Person | active | `#developer` | <https://github.com/mfontanini> |
+| [Matt Cone](people/matt-cone.md) | Person | active | `#developer` `#writer` | <https://www.mattcone.com/> |
+| [Matt Gemmell](people/matt-gemmell.md) | Person | active | `#writer` | <https://mattgemmell.com/> |
+| [Matthew Guay](people/matthew-guay.md) | Person | active | `#founder` `#writer` | <https://techinch.com/> |
+| [Mattias Linder](people/mattias-linder.md) | Person | active | `#developer` |  |
+| [Max Brunsfeld](people/max-brunsfeld.md) | Person | active | `#founder` `#developer` | <https://zed.dev/team> |
+| [Mayuri Phad](people/mayuri-phad.md) | Person | active | `#developer` | <https://mayuri.tech/> |
+| [Meshal Almutairi](people/meshal-almutairi.md) | Person | active | `#developer` | <https://meshal.me/> |
+| [Michel Fortin](people/michel-fortin.md) | Person | active | `#developer` | <https://michelf.ca/> |
+| [Mihhail Lapushkin](people/mihhail-lapushkin.md) | Person | active | `#developer` | <https://mihhail.dev/> |
+| [Min Shen](people/min-shen.md) | Person | active | `#founder` `#developer` |  |
+| [Minkyu Lee](people/minkyu-lee.md) | Person | active | `#developer` |  |
+| [Nagarjuna G.](people/nagarjuna-g.md) | Person | active | `#founder` `#developer` `#maintainer` `#researcher` | <https://www.gnowledge.org/team/nagarjuna-g.html> |
+| [Naoki Mori](people/naoki-mori.md) | Person | active | `#developer` `#writer` | <https://m-naoki-m.com> |
+| [Nate Lee](people/nate-lee.md) | Person | active | `#founder` |  |
+| [Nathan Sobo](people/nathan-sobo.md) | Person | active | `#founder` `#developer` | <https://zed.dev/team> |
+| [Neil Williams](people/neil-williams.md) | Person | active | `#developer` `#maintainer` | <https://spladug.net/> |
+| [Nick Wellnhofer](people/nick-wellnhofer.md) | Person | active | `#developer` `#maintainer` | <https://github.com/nwellnhof> |
+| [Nicolas Kick](people/nicolas-kick.md) | Person | active | `#founder` `#developer` | <https://desairem.com/wordpress/about/> |
+| [Nicolas von Mallinckrodt](people/nicolas-von-mallinckrodt.md) | Person | active | `#developer` | <https://nicolas-py.github.io/portfolio-m/> |
+| [Nikita Prokopov](people/nikita-prokopov.md) | Person | active | `#developer` `#designer` | <https://tonsky.me/> |
+| [Nitin Bartwal](people/nitin-bartwal.md) | Person | active | `#developer` | <https://www.mazzestudios.com/> |
+| [Ola Rubaj](people/ola-rubaj.md) | Person | active | `#developer` | <https://flowershow.app/people/olayway> |
+| [Oleh Prypin](people/oleh-prypin.md) | Person | active | `#developer` `#maintainer` | <http://pryp.in/> |
+| [Oliver Reichenstein](people/oliver-reichenstein.md) | Person | active | `#founder` `#designer` |  |
+| [Oskar Krämer](people/oskar-kraemer.md) | Person | active | `#developer` | <https://oskarkraemer.me/> |
+| [Patrick Lühne](people/patrick-luehne.md) | Person | active | `#developer` | <https://www.luehne.de/> |
+| [Patrik Oldsberg](people/patrik-oldsberg.md) | Person | active | `#developer` `#maintainer` |  |
+| [Patrizio Bekerle](people/patrizio-bekerle.md) | Person | active | `#developer` | <https://bekerle.com/> |
+| [Paul Chiu](people/paul-chiu.md) | Person | active | `#developer` | <https://paulchiu.net/> |
+| [Paul Thurrott](people/paul-thurrott.md) | Person | active | `#developer` `#writer` | <https://www.thurrott.com/> |
+| [Paweł Leks](people/pawel-leks.md) | Person | active | `#founder` `#developer` |  |
+| [Pedro Thomaz](people/pedro-thomaz.md) | Person | active | `#founder` `#developer` | <https://pedrothomaz.pt/> |
+| [Peter Bokor](people/peter-bokor.md) | Person | active | `#developer` | <https://www.devslovecoffee.com/> |
+| [Peter Conrad](people/peter-conrad.md) | Person | active | `#writer` | <https://peterconrad.com/> |
+| [Peter Mukhortov](people/peter-mukhortov.md) | Person | active | `#developer` | <https://www.mukhortov.com/> |
+| [Peter N. Lewis](people/peter-n-lewis.md) | Person | active | `#founder` `#developer` | <https://www.stairways.com/main/history> |
+| [Peter Sydén](people/peter-syden.md) | Person | active | `#developer` | <https://producing.se/team/> |
+| [Philip Okugbe](people/philip-okugbe.md) | Person | active | `#founder` `#developer` |  |
+| [Purocean](people/purocean.md) | Person | active | `#developer` | <https://blog-purocean.vercel.app> |
+| [Ran Luo](people/ran-luo.md) | Person | active | `#developer` | <https://www.jocs.me/> |
+| [Raul Bloch](people/raul-bloch.md) | Person | active | `#developer` | <https://rblch.com/> |
+| [Renish Bhaskaran](people/renish-bhaskaran.md) | Person | active | `#founder` `#developer` | <https://renish.me/> |
+| [Rich Siegel](people/rich-siegel.md) | Person | active | `#founder` `#developer` |  |
+| [Richard Littauer](people/richard-littauer.md) | Person | active | `#developer` `#maintainer` | <https://burntfen.com/> |
+| [Rohit Sharma](people/rohit-sharma.md) | Person | active | `#developer` | <https://thedoc.eu.org/> |
+| [Rufus Pollock](people/rufus-pollock.md) | Person | active | `#founder` `#developer` | <https://flowershow.app/people/rufuspollock> |
+| [Rui (Ender) Wang](people/ender-wang.md) | Person | active | `#developer` | <https://github.com/Ender-Wang> |
+| [Sahana A S](people/sahana-a-s.md) | Person | active | `#developer` | <https://cosmovexapps.com/> |
+| [Saita Shinya](people/saita-shinya.md) | Person | active | `#developer` | <https://shinya.dev/> |
+| [sanjith msk](people/sanjith-msk.md) | Person | active | `#developer` | <https://github.com/sanjithmsk> |
+| [Saqlain Razee](people/saqlain-razee.md) | Person | active | `#founder` `#developer` | <https://saqlainabbas.me/> |
+| [Schuyler Erle](people/schuyler-erle.md) | Person | active | `#developer` `#writer` | <https://en.wikipedia.org/wiki/Schuyler_Erle> |
+| [Scott Gilbertson](people/scott-gilbertson.md) | Person | active | `#writer` | <https://www.wired.com/author/scott-gilbertson/> |
+| [Scott McClaugherty](people/scott-mcclaugherty.md) | Person | active | `#developer` | <https://github.com/gamefreak> |
+| [Sebastian Schürmanns](people/sebastian-schuermanns.md) | Person | active | `#developer` | <https://trendschau.net/> |
+| [Shawn Olson](people/shawn-olson.md) | Person | active | `#developer` |  |
+| [Shida Li](people/shida-li.md) | Person | active | `#founder` `#developer` | <https://obsidian.md/about> |
+| [Shu Ding](people/shu-ding.md) | Person | active | `#developer` | <https://shud.in/> |
+| [Simon Carstensen](people/simon-carstensen.md) | Person | active | `#founder` `#developer` | <https://simonbc.com/> |
+| [Simon Wu](people/simon-wu.md) | Person | active | `#developer` | <https://www.simonwu.dev> |
+| [Sindre Sorhus](people/sindre-sorhus.md) | Person | active | `#developer` | <https://sindresorhus.com/> |
+| [Slavo Glinsky](people/slavo-glinsky.md) | Person | active | `#founder` `#developer` `#designer` | <https://www.slavoglinsky.com/> |
+| [Sri Venkateswaran](people/sri-venkateswaran.md) | Person | active | `#developer` | <https://github.com/srivenkateswaran6002> |
 | [Stefan Ålund](people/stefan-alund.md) | Person | active |  |  |
-| [Steph Ango](people/steph-ango.md) | Person | active |  | <https://stephango.com/> |
-| [Stone](people/stone.md) | Person | active |  | <https://github.com/thephm> |
-| [Stuart Marshall](people/stuart-marshall.md) | Person | active |  | <https://shakingthehabitual.com/about.html> |
-| [Stéphane Goetz](people/stephane-goetz.md) | Person | active |  | <https://onigoetz.ch/> |
-| [Stéphane Sulikowski](people/stephane-sulikowski.md) | Person | active |  | <https://suliworld.com> |
-| [Sven Adlung](people/sven-adlung.md) | Person | active |  | <https://tiptap.dev/> |
-| [Takuto Nakamura](people/takuto-nakamura.md) | Person | active |  | <https://kyome.io> |
-| [Takuya Matsuyama](people/takuya-matsuyama.md) | Person | active |  | <https://www.craftz.dog/> |
-| [Tanay Pant](people/tanay-pant.md) | Person | active |  | <https://github.com/tanay1337> |
-| [Taylor Hadden](people/taylor-hadden.md) | Person | active |  | <https://everything-abridged.com/me> |
-| [The PHM](people/the-phm.md) | Person | active |  | <https://github.com/thephm> |
-| [Thomas Brouard](people/thomas-brouard.md) | Person | active |  | <https://brrd.fr/> |
-| [Thomas Leitner](people/thomas-leitner.md) | Person | active |  | <https://gettalong.org/> |
-| [Timothé Poznanski](people/timothe-poznanski.md) | Person | active |  |  |
-| [Timothée Mazzucotelli](people/timothee-mazzucotelli.md) | Person | active |  | <https://pawamoy.github.io/> |
-| [Titus Wormer](people/titus-wormer.md) | Person | active |  | <https://wooorm.com/> |
-| [Tobias Berg](people/tobias-berg.md) | Person | active |  | <https://tobiasberg.net/> |
-| [Tobias Schmitz](people/tobias-schmitz.md) | Person | active |  | <https://github.com/saecki> |
-| [Tom Christie](people/tom-christie.md) | Person | active |  | <https://github.com/tomchristie> |
-| [Tom Preston-Werner](people/tom-preston-werner.md) | Person | active |  | <https://tom.preston-werner.com/> |
-| [Tomasz Smieja](people/tomasz-smieja.md) | Person | active |  | <https://www.teze.app/> |
-| [Ultrabug](people/ultrabug.md) | Person | active |  | <https://www.ultrabug.fr> |
-| [Uttam Arinav](people/uttam-arinav.md) | Person | active |  | <https://uttamarinav.freedev.app> |
-| [V. Subhash](people/v-subhash.md) | Person | active |  | <http://www.vsubhash.in/> |
-| [Vicent Martí](people/vicent-marti.md) | Person | active |  | <https://strn.cat/> |
-| [Viriya Reungwai](people/viriya-reungwai.md) | Person | active |  | <https://www.producthunt.com/@viriya_reungwai> |
-| [Vishesh Handa](people/vishesh-handa.md) | Person | active |  | <https://vhanda.in/> |
-| [Vitaly Puzrin](people/vitaly-puzrin.md) | Person | active |  | <https://hackaday.io/projects/hacker/440909> |
-| [Vivek Maskara](people/vivek-maskara.md) | Person | active |  | <https://www.maskaravivek.com/> |
-| [Walid Mahfoudh](people/walid-mahfoudh.md) | Person | active |  | <https://github.com/wmahfoudh> |
-| [Waylan Limberg](people/waylan-limberg.md) | Person | active |  | <https://waylan.limberg.name/> |
-| [Will McGugan](people/will-mcgugan.md) | Person | active |  | <https://willmcgugan.github.io/> |
-| [William Dyer](people/william-dyer.md) | Person | active |  | <http://www.dyrobooks.com/> |
-| [Xander](people/xandaaaa.md) | Person | active |  | <https://github.com/xandaaaa> |
-| [Xavier Tobin](people/xavier-tobin.md) | Person | active |  |  |
-| [Yugene Lee](people/yugene-lee.md) | Person | active |  | <https://yugenelee.com/> |
-| [Yuki Tanaike](people/yuki-tanaike.md) | Person | active |  | <https://tanaike.jp/> |
-| [Yuri Karamian](people/yuri-karamian.md) | Person | active |  | <https://karamian.am/> |
-| [Yuri Takhteyev](people/yuri-takhteyev.md) | Person | active |  | <http://yto.io/> |
-| [Yǔ Huán](people/shouheng-wang.md) | Person | active |  | <https://ailecode.com/> |
-| [Zachary Schneirov](people/zachary-schneirov.md) | Person | active |  | <https://notational.net/> |
-| [zadam](people/zadam.md) | Person | active |  | <https://github.com/zadam> |
-| [Zef Hemel](people/zef-hemel.md) | Person | active |  | <https://zef.me/> |
+| [Steph Ango](people/steph-ango.md) | Person | active | `#founder` `#developer` | <https://stephango.com/> |
+| [Stone](people/stone.md) | Person | active | `#writer` | <https://github.com/thephm> |
+| [Stuart Marshall](people/stuart-marshall.md) | Person | active | `#developer` | <https://shakingthehabitual.com/about.html> |
+| [Stéphane Goetz](people/stephane-goetz.md) | Person | active | `#developer` `#maintainer` | <https://onigoetz.ch/> |
+| [Stéphane Sulikowski](people/stephane-sulikowski.md) | Person | active | `#developer` | <https://suliworld.com> |
+| [Sven Adlung](people/sven-adlung.md) | Person | active | `#founder` `#developer` | <https://tiptap.dev/> |
+| [Takuto Nakamura](people/takuto-nakamura.md) | Person | active | `#developer` | <https://kyome.io> |
+| [Takuya Matsuyama](people/takuya-matsuyama.md) | Person | active | `#developer` `#writer` | <https://www.craftz.dog/> |
+| [Tanay Pant](people/tanay-pant.md) | Person | active | `#developer` `#writer` | <https://github.com/tanay1337> |
+| [Taylor Hadden](people/taylor-hadden.md) | Person | active | `#developer` | <https://everything-abridged.com/me> |
+| [The PHM](people/the-phm.md) | Person | active | `#developer` | <https://github.com/thephm> |
+| [Thomas Brouard](people/thomas-brouard.md) | Person | active | `#developer` | <https://brrd.fr/> |
+| [Thomas Leitner](people/thomas-leitner.md) | Person | active | `#founder` `#developer` | <https://gettalong.org/> |
+| [Timothé Poznanski](people/timothe-poznanski.md) | Person | active | `#developer` |  |
+| [Timothée Mazzucotelli](people/timothee-mazzucotelli.md) | Person | active | `#developer` `#maintainer` | <https://pawamoy.github.io/> |
+| [Titus Wormer](people/titus-wormer.md) | Person | active | `#developer` `#maintainer` | <https://wooorm.com/> |
+| [Tobias Berg](people/tobias-berg.md) | Person | active | `#founder` `#developer` | <https://tobiasberg.net/> |
+| [Tobias Schmitz](people/tobias-schmitz.md) | Person | active | `#developer` | <https://github.com/saecki> |
+| [Tom Christie](people/tom-christie.md) | Person | active | `#developer` `#maintainer` | <https://github.com/tomchristie> |
+| [Tom Preston-Werner](people/tom-preston-werner.md) | Person | active | `#founder` `#developer` | <https://tom.preston-werner.com/> |
+| [Tomasz Smieja](people/tomasz-smieja.md) | Person | active | `#developer` | <https://www.teze.app/> |
+| [Ultrabug](people/ultrabug.md) | Person | active | `#developer` `#maintainer` | <https://www.ultrabug.fr> |
+| [Uttam Arinav](people/uttam-arinav.md) | Person | active | `#developer` | <https://uttamarinav.freedev.app> |
+| [V. Subhash](people/v-subhash.md) | Person | active | `#developer` `#writer` | <http://www.vsubhash.in/> |
+| [Vicent Martí](people/vicent-marti.md) | Person | active | `#developer` | <https://strn.cat/> |
+| [Viriya Reungwai](people/viriya-reungwai.md) | Person | active | `#developer` | <https://www.producthunt.com/@viriya_reungwai> |
+| [Vishesh Handa](people/vishesh-handa.md) | Person | active | `#developer` | <https://vhanda.in/> |
+| [Vitaly Puzrin](people/vitaly-puzrin.md) | Person | active | `#developer` `#maintainer` | <https://hackaday.io/projects/hacker/440909> |
+| [Vivek Maskara](people/vivek-maskara.md) | Person | active | `#developer` | <https://www.maskaravivek.com/> |
+| [Walid Mahfoudh](people/walid-mahfoudh.md) | Person | active | `#developer` | <https://github.com/wmahfoudh> |
+| [Waylan Limberg](people/waylan-limberg.md) | Person | active | `#developer` `#maintainer` | <https://waylan.limberg.name/> |
+| [Will McGugan](people/will-mcgugan.md) | Person | active | `#developer` | <https://willmcgugan.github.io/> |
+| [William Dyer](people/william-dyer.md) | Person | active | `#developer` `#writer` | <http://www.dyrobooks.com/> |
+| [Xander](people/xandaaaa.md) | Person | active | `#developer` | <https://github.com/xandaaaa> |
+| [Xavier Tobin](people/xavier-tobin.md) | Person | active | `#developer` |  |
+| [Yugene Lee](people/yugene-lee.md) | Person | active | `#founder` `#developer` | <https://yugenelee.com/> |
+| [Yuki Tanaike](people/yuki-tanaike.md) | Person | active | `#developer` | <https://tanaike.jp/> |
+| [Yuri Karamian](people/yuri-karamian.md) | Person | active | `#founder` `#developer` `#maintainer` | <https://karamian.am/> |
+| [Yuri Takhteyev](people/yuri-takhteyev.md) | Person | active | `#developer` | <http://yto.io/> |
+| [Yǔ Huán](people/shouheng-wang.md) | Person | active | `#developer` | <https://ailecode.com/> |
+| [Zachary Schneirov](people/zachary-schneirov.md) | Person | active | `#developer` `#maintainer` | <https://notational.net/> |
+| [zadam](people/zadam.md) | Person | active | `#developer` | <https://github.com/zadam> |
+| [Zef Hemel](people/zef-hemel.md) | Person | active | `#developer` | <https://zef.me/> |

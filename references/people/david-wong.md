@@ -21,7 +21,9 @@ updated:
 organizations:
   - 
 tags:
-  - 
+  - founder
+  - developer
+  - writer
 ---
 
 # David Wong

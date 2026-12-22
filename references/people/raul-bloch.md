@@ -18,7 +18,7 @@ updated:
 organizations:
   - 
 tags:
-  - 
+  - developer
 ---
 
 # Raul Bloch

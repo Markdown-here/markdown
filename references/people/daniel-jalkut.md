@@ -18,7 +18,8 @@ updated: 2026-12-06
 organizations:
   - red-sweater
 tags:
-  -
+  - founder
+  - developer
 ---
 
 # Daniel Jalkut

@@ -21,7 +21,8 @@ updated:
 organizations:
   - nurtured-bits
 tags:
-  - 
+  - founder
+  - developer
 ---
 
 # Tobias Berg

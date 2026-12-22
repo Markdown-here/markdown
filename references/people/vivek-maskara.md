@@ -24,7 +24,7 @@ updated:
 organizations:
   - mango-app-studio
 tags:
-  - 
+  - developer
 ---
 
 # Vivek Maskara

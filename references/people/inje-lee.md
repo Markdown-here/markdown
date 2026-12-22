@@ -20,7 +20,8 @@ updated:
 organizations:
   - hottest-lab
 tags:
-  - 
+  - founder
+  - developer
 ---
 
 # Inje Lee

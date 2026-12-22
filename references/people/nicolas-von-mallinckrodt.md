@@ -20,7 +20,7 @@ updated: 2026-12-19
 organizations:
   - werk-42
 tags:
-  - 
+  - developer
 ---
 
 # Nicolas von Mallinckrodt

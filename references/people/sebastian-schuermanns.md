@@ -21,7 +21,7 @@ updated:
 organizations:
   - trendschau-digital
 tags:
-  - 
+  - developer
 ---
 
 # Sebastian Schürmanns

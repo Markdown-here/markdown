@@ -20,7 +20,8 @@ updated:
 organizations:
   - ramarya
 tags:
-  - 
+  - founder
+  - developer
 ---
 
 # Lavneet Sharma

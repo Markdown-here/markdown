@@ -19,7 +19,8 @@ updated: 2026-12-12
 organizations:
   - 
 tags:
-  - 
+  - founder
+  - developer
 ---
 
 # Jonathan Kienzle

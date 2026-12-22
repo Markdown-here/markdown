@@ -18,7 +18,8 @@ updated: 2026-12-07
 organizations:
   - white-magic-software
 tags:
-  - 
+  - developer
+  - writer
 ---
 
 # Dave Jarvis

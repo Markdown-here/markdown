@@ -24,7 +24,7 @@ updated:
 organizations:
   - 
 tags:
-  - 
+  - developer
 ---
 
 # Daniele Ziaco

@@ -17,7 +17,9 @@ updated: 2026-12-06
 organizations:
   - 
 tags:
-  - 
+  - founder
+  - developer
+  - writer
 ---
 
 # Cheikhna Diouf

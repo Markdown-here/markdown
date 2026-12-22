@@ -18,7 +18,8 @@ updated:
 organizations:
   - desairem
 tags:
-  - 
+  - founder
+  - developer
 ---
 
 # Nicolas Kick

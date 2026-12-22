@@ -21,7 +21,10 @@ updated:
 organizations:
   - commonmark
 tags:
-  - 
+  - founder
+  - developer
+  - writer
+  - maintainer
 ---
 
 # Jeff Atwood

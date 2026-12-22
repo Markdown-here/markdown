@@ -20,7 +20,8 @@ source: organizations/university-of-waterloo
 added: 2026-12-21
 updated: 2026-12-22
 tags:
-  - 
+  - writer
+  - researcher
 ---
 
 # Jeff Avery

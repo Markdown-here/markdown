@@ -21,7 +21,10 @@ organizations:
   - gnowledge-lab
   - hbcse
 tags:
-  - 
+  - founder
+  - developer
+  - maintainer
+  - researcher
 ---
 
 # Nagarjuna G.

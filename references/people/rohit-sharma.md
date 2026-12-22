@@ -19,7 +19,7 @@ updated: 2026-12-09
 organizations:
   - 
 tags:
-  - 
+  - developer
 ---
 
 # Rohit Sharma

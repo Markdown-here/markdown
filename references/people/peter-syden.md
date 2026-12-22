@@ -16,7 +16,7 @@ updated: 2026-12-19
 organizations:
   - peter-producing
 tags:
-  -
+  - developer
 ---
 
 # Peter Sydén

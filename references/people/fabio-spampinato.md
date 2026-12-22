@@ -21,7 +21,7 @@ updated:
 organizations:
   - meta-platforms
 tags:
-  - 
+  - developer
 ---
 
 # Fabio Spampinato

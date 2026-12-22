@@ -20,7 +20,9 @@ updated: 2026-12-12
 organizations:
   - 
 tags:
-  - 
+  - founder
+  - developer
+  - writer
 ---
 
 # Bakari Chavanu

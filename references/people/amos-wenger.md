@@ -23,7 +23,8 @@ updated: 2026-12-19
 organizations:
   - bearcove
 tags:
-  - 
+  - developer
+  - writer
 ---
 
 # Amos Wenger

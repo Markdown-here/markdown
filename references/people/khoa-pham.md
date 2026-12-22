@@ -21,7 +21,8 @@ updated: 2026-12-18
 organizations:
   - indie-goodies
 tags:
-  - 
+  - developer
+  - writer
 ---
 
 # Khoa Pham

@@ -19,7 +19,9 @@ updated: 2026-12-20
 organizations:
   - tolaria-alliance
 tags:
-  - 
+  - founder
+  - developer
+  - writer
 ---
 
 # Luca Rossi

@@ -21,7 +21,8 @@ updated:
 organizations:
   - 
 tags:
-  - 
+  - founder
+  - writer
 ---
 
 # Matthew Guay

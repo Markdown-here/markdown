@@ -20,7 +20,8 @@ updated:
 organizations:
   - 
 tags:
-  - 
+  - founder
+  - developer
 ---
 
 # GyeongTaek Kim

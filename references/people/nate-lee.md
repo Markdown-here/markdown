@@ -17,7 +17,7 @@ updated:
 organizations:
   - 
 tags:
-  - 
+  - founder
 ---
 
 # Nate Lee

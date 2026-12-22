@@ -19,7 +19,9 @@ updated: 2026-12-19
 organizations:
   - arkhost
 tags:
-  -
+  - founder
+  - developer
+  - maintainer
 ---
 
 # Yuri Karamian

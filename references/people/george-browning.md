@@ -13,7 +13,8 @@ updated: 2026-12-21
 organizations:
   - zengobi
 tags:
-  - 
+  - founder
+  - developer
 ---
 
 # George Browning

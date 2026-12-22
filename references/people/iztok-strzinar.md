@@ -19,7 +19,8 @@ updated:
 organizations:
   - 
 tags:
-  - 
+  - developer
+  - writer
 ---
 
 # Iztok Stržinar

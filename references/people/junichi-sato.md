@@ -15,7 +15,7 @@ updated: 2026-12-18
 organizations:
   - shirokuma-make
 tags:
-  - 
+  - developer
 ---
 
 # Junichi Sato

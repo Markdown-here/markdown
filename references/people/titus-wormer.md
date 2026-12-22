@@ -18,7 +18,8 @@ updated: 2026-12-22
 organizations:
   - unified-collective
 tags:
-  -
+  - developer
+  - maintainer
 ---
 
 # Titus Wormer

@@ -15,7 +15,7 @@ updated: 2026-12-12
 organizations:
   - wired
 tags:
-  - 
+  - writer
 ---
 
 # Scott Gilbertson

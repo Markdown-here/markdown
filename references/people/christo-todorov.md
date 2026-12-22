@@ -19,7 +19,8 @@ updated:
 organizations:
   - 
 tags:
-  - 
+  - developer
+  - designer
 ---
 
 # Christo Todorov

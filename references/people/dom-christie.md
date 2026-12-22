@@ -18,7 +18,8 @@ updated:
 organizations:
   - 
 tags:
-  - 
+  - developer
+  - designer
 ---
 
 # Dom Christie

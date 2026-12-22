@@ -16,7 +16,9 @@ updated:
 organizations:
   - 
 tags:
-  - 
+  - founder
+  - developer
+  - writer
 ---
 
 # Antone Heyward

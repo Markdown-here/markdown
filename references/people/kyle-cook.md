@@ -16,7 +16,9 @@ updated: 2026-12-07
 organizations:
   - web-dev-simplified
 tags:
-  - 
+  - founder
+  - developer
+  - writer
 ---
 
 # Kyle Cook

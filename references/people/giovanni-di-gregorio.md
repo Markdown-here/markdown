@@ -20,7 +20,8 @@ updated: 2026-12-08
 organizations:
   - 
 tags:
-  - 
+  - founder
+  - developer
 ---
 
 # Giovanni Di Gregorio

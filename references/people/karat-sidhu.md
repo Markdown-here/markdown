@@ -17,7 +17,9 @@ updated: 2026-12-07
 organizations:
   - 
 tags:
-  - 
+  - developer
+  - maintainer
+  - researcher
 ---
 
 # Karat Sidhu

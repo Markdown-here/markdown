@@ -21,7 +21,8 @@ updated: 2026-12-11
 organizations:
   - 
 tags:
-  - 
+  - developer
+  - writer
 ---
 
 # Christian Tietze

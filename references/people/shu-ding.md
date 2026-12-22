@@ -19,7 +19,7 @@ updated:
 organizations:
   - 
 tags:
-  - 
+  - developer
 ---
 
 # Shu Ding

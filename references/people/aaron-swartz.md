@@ -18,6 +18,7 @@ organizations:
   - eff
 tags:
   - deceased
+  - developer
 ---
 
 # Aaron Swartz

@@ -23,7 +23,8 @@ updated:
 organizations:
   - 
 tags:
-  - 
+  - developer
+  - designer
 ---
 
 # Giorgio Garofalo

@@ -15,7 +15,7 @@ updated:
 organizations:
   - 
 tags:
-  - 
+  - developer
 ---
 
 # Manfred Stienstra

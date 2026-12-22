@@ -21,7 +21,8 @@ updated:
 organizations:
   - 
 tags:
-  - 
+  - developer
+  - maintainer
 ---
 
 # Stéphane Goetz

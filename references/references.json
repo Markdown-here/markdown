@@ -1885,7 +1885,8 @@
       "eff"
     ],
     "tags": [
-      "deceased"
+      "deceased",
+      "developer"
     ],
     "id": "people/aaron-swartz",
     "title": "Aaron Swartz",
@@ -1906,7 +1907,9 @@
     "added": "2026-11-29",
     "updated": "2026-12-06",
     "organizations": [],
-    "tags": [],
+    "tags": [
+      "developer"
+    ],
     "featured": false,
     "id": "people/abdullah-atta",
     "title": "Abdullah Atta",
@@ -1929,7 +1932,9 @@
     "organizations": [
       "its-foss"
     ],
-    "tags": [],
+    "tags": [
+      "writer"
+    ],
     "featured": false,
     "id": "people/abhishek-prakash",
     "title": "Abhishek Prakash",
@@ -1957,7 +1962,10 @@
     "organizations": [
       "appmakes"
     ],
-    "tags": [],
+    "tags": [
+      "founder",
+      "developer"
+    ],
     "id": "people/abner-lee",
     "title": "Abner Lee",
     "path": "references/people/abner-lee.md"
@@ -1981,7 +1989,10 @@
     "added": "2026-12-11",
     "updated": "",
     "organizations": [],
-    "tags": [],
+    "tags": [
+      "developer",
+      "writer"
+    ],
     "featured": false,
     "id": "people/adam-bard",
     "title": "Adam Bard",
@@ -2006,7 +2017,9 @@
     "added": "2026-12-11",
     "updated": "",
     "organizations": [],
-    "tags": [],
+    "tags": [
+      "developer"
+    ],
     "featured": false,
     "id": "people/adam-dullage",
     "title": "Adam Dullage",
@@ -2036,7 +2049,10 @@
       "microsoft",
       "university-of-waterloo"
     ],
-    "tags": [],
+    "tags": [
+      "developer",
+      "researcher"
+    ],
     "id": "people/adam-fourney",
     "title": "Adam Fourney",
     "path": "references/people/adam-fourney.md"
@@ -2058,7 +2074,10 @@
     "added": "2026-12-04",
     "updated": "2026-12-13",
     "organizations": [],
-    "tags": [],
+    "tags": [
+      "founder",
+      "developer"
+    ],
     "featured": false,
     "id": "people/adam-pavlisin",
     "title": "Adam Pavlisin",
@@ -2079,7 +2098,9 @@
     "added": "2026-11-29",
     "updated": "2026-12-06",
     "organizations": [],
-    "tags": [],
+    "tags": [
+      "developer"
+    ],
     "featured": false,
     "id": "people/adam-pritchard",
     "title": "Adam Pritchard",
@@ -2110,7 +2131,9 @@
     "added": "2026-12-08",
     "updated": "2026-12-13",
     "organizations": [],
-    "tags": [],
+    "tags": [
+      "developer"
+    ],
     "featured": false,
     "id": "people/aditya-ramesh",
     "title": "Aditya Ramesh",
@@ -2139,7 +2162,9 @@
     "added": "2026-12-21",
     "updated": "",
     "organizations": [],
-    "tags": [],
+    "tags": [
+      "developer"
+    ],
     "id": "people/adrian-fathan",
     "title": "Adrian Fathan",
     "path": "references/people/adrian-fathan.md"
@@ -2165,7 +2190,10 @@
     "added": "2026-12-08",
     "updated": "2026-12-19",
     "organizations": [],
-    "tags": [],
+    "tags": [
+      "developer",
+      "designer"
+    ],
     "featured": false,
     "id": "people/ahmet-bektes",
     "title": "Ahmet Bektes",
@@ -2195,7 +2223,9 @@
     "added": "2026-12-11",
     "updated": "",
     "organizations": [],
-    "tags": [],
+    "tags": [
+      "developer"
+    ],
     "featured": false,
     "id": "people/alan-bouteiller",
     "title": "Alan Bouteiller",
@@ -2224,7 +2254,9 @@
     "added": "2026-12-12",
     "updated": "",
     "organizations": [],
-    "tags": [],
+    "tags": [
+      "developer"
+    ],
     "featured": false,
     "id": "people/alec-ames",
     "title": "Alec Ames",
@@ -2253,7 +2285,9 @@
     "added": "2026-12-09",
     "updated": "",
     "organizations": [],
-    "tags": [],
+    "tags": [
+      "developer"
+    ],
     "id": "people/alex-titarenko",
     "title": "Alex Titarenko",
     "path": "references/people/alex-titarenko.md"
@@ -2275,7 +2309,10 @@
     "added": "2026-11-29",
     "updated": "2026-12-06",
     "organizations": [],
-    "tags": [],
+    "tags": [
+      "developer",
+      "maintainer"
+    ],
     "featured": false,
     "id": "people/alexandre-mutel",
     "title": "Alexandre Mutel",
@@ -2299,7 +2336,9 @@
     "added": "2026-12-18",
     "updated": "2026-12-19",
     "organizations": [],
-    "tags": [],
+    "tags": [
+      "developer"
+    ],
     "featured": false,
     "id": "people/alexis-metaireau",
     "title": "Alexis Métaireau",
@@ -2319,7 +2358,9 @@
     "added": "2026-11-29",
     "updated": "2026-12-06",
     "organizations": [],
-    "tags": [],
+    "tags": [
+      "developer"
+    ],
     "featured": false,
     "id": "people/ammar-ahmed",
     "title": "Ammar Ahmed",
@@ -2351,7 +2392,10 @@
     "organizations": [
       "bearcove"
     ],
-    "tags": [],
+    "tags": [
+      "developer",
+      "writer"
+    ],
     "featured": false,
     "id": "people/amos-wenger",
     "title": "Amos Wenger",
@@ -2375,7 +2419,9 @@
     "added": "2026-12-11",
     "updated": "",
     "organizations": [],
-    "tags": [],
+    "tags": [
+      "developer"
+    ],
     "featured": false,
     "id": "people/ana-gelez",
     "title": "Ana Gelez",
@@ -2424,7 +2470,9 @@
     "added": "2026-12-20",
     "updated": "",
     "organizations": [],
-    "tags": [],
+    "tags": [
+      "developer"
+    ],
     "featured": false,
     "id": "people/andre-wanlin",
     "title": "André Wanlin",
@@ -2442,7 +2490,9 @@
     "added": "2026-11-22",
     "updated": "2026-11-29",
     "organizations": [],
-    "tags": [],
+    "tags": [
+      "writer"
+    ],
     "featured": false,
     "id": "people/angela-alcorn",
     "title": "Angela Alcorn",
@@ -2471,7 +2521,9 @@
     "organizations": [
       "eff"
     ],
-    "tags": [],
+    "tags": [
+      "writer"
+    ],
     "id": "people/anil-dash",
     "title": "Anil Dash",
     "path": "references/people/anil-dash.md"
@@ -2498,7 +2550,9 @@
     "added": "2026-12-11",
     "updated": "",
     "organizations": [],
-    "tags": [],
+    "tags": [
+      "developer"
+    ],
     "featured": false,
     "id": "people/anton-podviaznikov",
     "title": "Anton Podviaznikov",
@@ -2519,7 +2573,11 @@
     "added": "2026-12-06",
     "updated": "",
     "organizations": [],
-    "tags": [],
+    "tags": [
+      "founder",
+      "developer",
+      "writer"
+    ],
     "featured": false,
     "id": "people/antone-heyward",
     "title": "Antone Heyward",
@@ -2543,7 +2601,10 @@
     "organizations": [
       "zed-industries"
     ],
-    "tags": [],
+    "tags": [
+      "founder",
+      "developer"
+    ],
     "featured": false,
     "id": "people/antonio-scandurra",
     "title": "Antonio Scandurra",
@@ -2566,7 +2627,10 @@
     "organizations": [
       "caret-io"
     ],
-    "tags": [],
+    "tags": [
+      "founder",
+      "developer"
+    ],
     "featured": false,
     "id": "people/antonio-stoilkov",
     "title": "Antonio Stoilkov",
@@ -2583,7 +2647,9 @@
     "added": "2026-12-22",
     "updated": "",
     "organizations": [],
-    "tags": [],
+    "tags": [
+      "developer"
+    ],
     "featured": false,
     "id": "people/artem-yunusov",
     "title": "Artem Yunusov",
@@ -2604,7 +2670,9 @@
     "added": "2026-11-29",
     "updated": "2026-12-19",
     "organizations": [],
-    "tags": [],
+    "tags": [
+      "developer"
+    ],
     "featured": false,
     "id": "people/arumugam-jeganathan",
     "title": "Arumugam Jeganathan",
@@ -2629,7 +2697,11 @@
     "added": "2026-11-22",
     "updated": "2026-12-12",
     "organizations": [],
-    "tags": [],
+    "tags": [
+      "founder",
+      "developer",
+      "writer"
+    ],
     "featured": false,
     "id": "people/bakari-chavanu",
     "title": "Bakari Chavanu",
@@ -2656,7 +2728,10 @@
     "added": "2026-11-22",
     "updated": "2026-12-19",
     "organizations": [],
-    "tags": [],
+    "tags": [
+      "developer",
+      "maintainer"
+    ],
     "id": "people/ben-balter",
     "title": "Ben Balter",
     "path": "references/people/ben-balter.md"
@@ -2679,7 +2754,10 @@
     "added": "2026-12-20",
     "updated": "",
     "organizations": [],
-    "tags": [],
+    "tags": [
+      "developer",
+      "maintainer"
+    ],
     "featured": false,
     "id": "people/ben-lambert",
     "title": "Ben Lambert",
@@ -2708,7 +2786,9 @@
     "organizations": [
       "commonmark"
     ],
-    "tags": [],
+    "tags": [
+      "developer"
+    ],
     "featured": false,
     "id": "people/benjamin-dumke-von-der-ehe",
     "title": "Benjamin Dumke-von der Ehe",
@@ -2733,7 +2813,9 @@
     "organizations": [
       "freron-software"
     ],
-    "tags": [],
+    "tags": [
+      "developer"
+    ],
     "featured": false,
     "id": "people/benny-kjaer-nielsen",
     "title": "Benny Kjær Nielsen",
@@ -2753,7 +2835,9 @@
     "added": "2026-11-29",
     "updated": "2026-12-06",
     "organizations": [],
-    "tags": [],
+    "tags": [
+      "developer"
+    ],
     "featured": false,
     "id": "people/bill-farmer",
     "title": "Bill Farmer",
@@ -2778,7 +2862,10 @@
     "organizations": [
       "alloy"
     ],
-    "tags": [],
+    "tags": [
+      "founder",
+      "developer"
+    ],
     "featured": false,
     "id": "people/bill-harding",
     "title": "Bill Harding",
@@ -2802,7 +2889,9 @@
     "added": "2026-12-09",
     "updated": "2026-12-12",
     "organizations": [],
-    "tags": [],
+    "tags": [
+      "founder"
+    ],
     "id": "people/bjorn-michelsen",
     "title": "Björn Michelsen",
     "path": "references/people/bjorn-michelsen.md"
@@ -2828,7 +2917,10 @@
     "added": "2026-12-03",
     "updated": "2026-12-19",
     "organizations": [],
-    "tags": [],
+    "tags": [
+      "developer",
+      "designer"
+    ],
     "featured": false,
     "id": "people/blake-boone",
     "title": "Blake Boone",
@@ -2850,7 +2942,10 @@
     "organizations": [
       "microsoft"
     ],
-    "tags": [],
+    "tags": [
+      "developer",
+      "writer"
+    ],
     "featured": false,
     "id": "people/bob-german",
     "title": "Bob German",
@@ -2870,7 +2965,9 @@
     "added": "2026-11-29",
     "updated": "2026-12-06",
     "organizations": [],
-    "tags": [],
+    "tags": [
+      "developer"
+    ],
     "featured": false,
     "id": "people/braden-farmer",
     "title": "Braden Farmer",
@@ -2894,7 +2991,11 @@
     "added": "2026-12-03",
     "updated": "2026-12-06",
     "organizations": [],
-    "tags": [],
+    "tags": [
+      "founder",
+      "developer",
+      "writer"
+    ],
     "featured": false,
     "id": "people/brent-simmons",
     "title": "Brent Simmons",
@@ -2917,7 +3018,10 @@
     "added": "2026-11-29",
     "updated": "2026-12-06",
     "organizations": [],
-    "tags": [],
+    "tags": [
+      "developer",
+      "writer"
+    ],
     "featured": false,
     "id": "people/brett-terpstra",
     "title": "Brett Terpstra",
@@ -2938,7 +3042,11 @@
     "added": "2026-12-20",
     "updated": "",
     "organizations": [],
-    "tags": [],
+    "tags": [
+      "founder",
+      "developer",
+      "writer"
+    ],
     "id": "people/brian-casel",
     "title": "Brian Casel",
     "path": "references/people/brian-casel.md"
@@ -2965,7 +3073,10 @@
     "added": "2026-12-04",
     "updated": "2026-12-22",
     "organizations": [],
-    "tags": [],
+    "tags": [
+      "developer",
+      "designer"
+    ],
     "featured": false,
     "id": "people/bruno-monteiro",
     "title": "Bruno Monteiro",
@@ -2999,7 +3110,9 @@
     "added": "2026-12-05",
     "updated": "2026-12-06",
     "organizations": [],
-    "tags": [],
+    "tags": [
+      "writer"
+    ],
     "featured": false,
     "id": "people/bryan-jenks",
     "title": "Bryan Jenks",
@@ -3029,7 +3142,9 @@
     "added": "2026-12-06",
     "updated": "2026-12-06",
     "organizations": [],
-    "tags": [],
+    "tags": [
+      "developer"
+    ],
     "featured": false,
     "id": "people/bryan-paget",
     "title": "Bryan Paget",
@@ -3051,7 +3166,10 @@
     "added": "2026-11-29",
     "updated": "2026-12-06",
     "organizations": [],
-    "tags": [],
+    "tags": [
+      "developer",
+      "researcher"
+    ],
     "featured": false,
     "id": "people/carsten-dominik",
     "title": "Carsten Dominik",
@@ -3075,7 +3193,11 @@
     "added": "2026-11-22",
     "updated": "2026-12-06",
     "organizations": [],
-    "tags": [],
+    "tags": [
+      "founder",
+      "developer",
+      "writer"
+    ],
     "featured": false,
     "id": "people/chikhna-diouf",
     "title": "Cheikhna Diouf",
@@ -3103,7 +3225,10 @@
     "added": "2026-12-11",
     "updated": "2026-12-11",
     "organizations": [],
-    "tags": [],
+    "tags": [
+      "developer",
+      "writer"
+    ],
     "featured": false,
     "id": "people/christian-tietze",
     "title": "Christian Tietze",
@@ -3130,7 +3255,9 @@
     "added": "2026-11-29",
     "updated": "2026-12-21",
     "organizations": [],
-    "tags": [],
+    "tags": [
+      "developer"
+    ],
     "featured": false,
     "id": "people/christian-visintin",
     "title": "Christian Visintin",
@@ -3156,7 +3283,10 @@
     "added": "2026-12-03",
     "updated": "",
     "organizations": [],
-    "tags": [],
+    "tags": [
+      "developer",
+      "designer"
+    ],
     "featured": false,
     "id": "people/christo-todorov",
     "title": "Christo Todorov",
@@ -3182,7 +3312,10 @@
     "added": "2026-12-19",
     "updated": "",
     "organizations": [],
-    "tags": [],
+    "tags": [
+      "developer",
+      "writer"
+    ],
     "featured": false,
     "id": "people/claude-bezeaud",
     "title": "Claude Bezeaud",
@@ -3204,7 +3337,10 @@
     "added": "2026-12-05",
     "updated": "",
     "organizations": [],
-    "tags": [],
+    "tags": [
+      "founder",
+      "developer"
+    ],
     "featured": false,
     "id": "people/conor-white-sullivan",
     "title": "Conor White-Sullivan",
@@ -3228,7 +3364,9 @@
     "added": "2026-12-06",
     "updated": "2026-12-06",
     "organizations": [],
-    "tags": [],
+    "tags": [
+      "developer"
+    ],
     "featured": false,
     "id": "people/craig-lambie",
     "title": "Craig Lambie",
@@ -3253,7 +3391,10 @@
     "organizations": [
       "red-sweater"
     ],
-    "tags": [],
+    "tags": [
+      "founder",
+      "developer"
+    ],
     "featured": false,
     "id": "people/daniel-jalkut",
     "title": "Daniel Jalkut",
@@ -3284,7 +3425,9 @@
     "added": "2026-12-09",
     "updated": "",
     "organizations": [],
-    "tags": [],
+    "tags": [
+      "developer"
+    ],
     "id": "people/daniele-ziaco",
     "title": "Daniele Ziaco",
     "path": "references/people/daniele-ziaco.md"
@@ -3303,7 +3446,9 @@
     "added": "2026-12-08",
     "updated": "",
     "organizations": [],
-    "tags": [],
+    "tags": [
+      "developer"
+    ],
     "featured": false,
     "id": "people/darren-kim",
     "title": "Darren Kim",
@@ -3330,7 +3475,10 @@
     "organizations": [
       "white-magic-software"
     ],
-    "tags": [],
+    "tags": [
+      "developer",
+      "writer"
+    ],
     "featured": false,
     "id": "people/dave-jarvis",
     "title": "Dave Jarvis",
@@ -3352,7 +3500,9 @@
     "added": "2026-11-29",
     "updated": "2026-12-06",
     "organizations": [],
-    "tags": [],
+    "tags": [
+      "developer"
+    ],
     "featured": false,
     "id": "people/dave-pearson",
     "title": "Dave Pearson",
@@ -3379,7 +3529,9 @@
     "organizations": [
       "microsoft"
     ],
-    "tags": [],
+    "tags": [
+      "developer"
+    ],
     "id": "people/david-anson",
     "title": "David Anson",
     "path": "references/people/david-anson.md"
@@ -3407,7 +3559,10 @@
     "organizations": [
       "commonmark"
     ],
-    "tags": [],
+    "tags": [
+      "founder",
+      "developer"
+    ],
     "featured": false,
     "id": "people/david-greenspan",
     "title": "David Greenspan",
@@ -3428,7 +3583,9 @@
     "added": "2026-11-22",
     "updated": "2026-11-30",
     "organizations": [],
-    "tags": [],
+    "tags": [
+      "writer"
+    ],
     "featured": false,
     "id": "people/david-sparks",
     "title": "David Sparks",
@@ -3452,7 +3609,9 @@
     "added": "2026-12-22",
     "updated": "",
     "organizations": [],
-    "tags": [],
+    "tags": [
+      "developer"
+    ],
     "featured": false,
     "id": "people/david-wolever",
     "title": "David Wolever",
@@ -3480,7 +3639,11 @@
     "added": "2026-12-21",
     "updated": "",
     "organizations": [],
-    "tags": [],
+    "tags": [
+      "founder",
+      "developer",
+      "writer"
+    ],
     "id": "people/david-wong",
     "title": "David Wong",
     "path": "references/people/david-wong.md"
@@ -3501,7 +3664,10 @@
     "added": "2026-12-04",
     "updated": "2026-12-19",
     "organizations": [],
-    "tags": [],
+    "tags": [
+      "founder",
+      "developer"
+    ],
     "featured": false,
     "id": "people/denis-laca",
     "title": "Denis Laca",
@@ -3528,7 +3694,10 @@
     "added": "2026-12-06",
     "updated": "2026-12-22",
     "organizations": [],
-    "tags": [],
+    "tags": [
+      "developer",
+      "researcher"
+    ],
     "featured": false,
     "id": "people/detlef-stern",
     "title": "Detlef Stern",
@@ -3549,7 +3718,10 @@
     "added": "2026-12-22",
     "updated": "2026-12-22",
     "organizations": [],
-    "tags": [],
+    "tags": [
+      "developer",
+      "maintainer"
+    ],
     "featured": false,
     "id": "people/dmitry-shachnev",
     "title": "Dmitry Shachnev",
@@ -3574,7 +3746,10 @@
     "added": "2026-12-11",
     "updated": "",
     "organizations": [],
-    "tags": [],
+    "tags": [
+      "developer",
+      "designer"
+    ],
     "featured": false,
     "id": "people/dom-christie",
     "title": "Dom Christie",
@@ -3603,7 +3778,10 @@
     "organizations": [
       "ueberdosis"
     ],
-    "tags": [],
+    "tags": [
+      "developer",
+      "maintainer"
+    ],
     "featured": false,
     "id": "people/dominik-biedebach",
     "title": "Dominik Biedebach",
@@ -3626,7 +3804,10 @@
     "added": "2026-11-29",
     "updated": "2026-12-06",
     "organizations": [],
-    "tags": [],
+    "tags": [
+      "developer",
+      "maintainer"
+    ],
     "featured": false,
     "id": "people/dougal-matthews",
     "title": "Dougal Matthews",
@@ -3647,7 +3828,10 @@
     "added": "2026-11-29",
     "updated": "2026-12-06",
     "organizations": [],
-    "tags": [],
+    "tags": [
+      "founder",
+      "designer"
+    ],
     "featured": false,
     "id": "people/dustin-curtis",
     "title": "Dustin Curtis",
@@ -3670,7 +3854,9 @@
     "added": "2026-11-22",
     "updated": "2026-12-06",
     "organizations": [],
-    "tags": [],
+    "tags": [
+      "writer"
+    ],
     "featured": false,
     "id": "people/eddie-smith",
     "title": "Eddie Smith",
@@ -3696,7 +3882,10 @@
     "added": "2026-12-11",
     "updated": "",
     "organizations": [],
-    "tags": [],
+    "tags": [
+      "developer",
+      "maintainer"
+    ],
     "featured": false,
     "id": "people/elian-doran",
     "title": "Elian Doran",
@@ -3720,7 +3909,10 @@
     "organizations": [
       "caret-io"
     ],
-    "tags": [],
+    "tags": [
+      "founder",
+      "developer"
+    ],
     "featured": false,
     "id": "people/emanuil-rusev",
     "title": "Emanuil Rusev",
@@ -3744,7 +3936,10 @@
     "added": "2026-12-22",
     "updated": "",
     "organizations": [],
-    "tags": [],
+    "tags": [
+      "founder",
+      "developer"
+    ],
     "featured": false,
     "id": "people/emma-de-silva",
     "title": "Emma De Silva",
@@ -3772,7 +3967,9 @@
     "added": "2026-12-14",
     "updated": "2026-12-14",
     "organizations": [],
-    "tags": [],
+    "tags": [
+      "developer"
+    ],
     "featured": false,
     "id": "people/ender-wang",
     "title": "Rui (Ender) Wang",
@@ -3796,7 +3993,9 @@
     "organizations": [
       "easy4u"
     ],
-    "tags": [],
+    "tags": [
+      "developer"
+    ],
     "featured": false,
     "id": "people/eric-lu",
     "title": "Eric Lu",
@@ -3819,7 +4018,9 @@
     "organizations": [
       "university-of-waterloo"
     ],
-    "tags": [],
+    "tags": [
+      "founder"
+    ],
     "featured": false,
     "id": "people/erica-xu",
     "title": "Erica Xu",
@@ -3844,7 +4045,10 @@
     "added": "2026-12-03",
     "updated": "2026-12-06",
     "organizations": [],
-    "tags": [],
+    "tags": [
+      "developer",
+      "maintainer"
+    ],
     "featured": false,
     "id": "people/erik-michelson",
     "title": "Erik Michelson",
@@ -3872,7 +4076,9 @@
     "organizations": [
       "meta-platforms"
     ],
-    "tags": [],
+    "tags": [
+      "developer"
+    ],
     "featured": false,
     "id": "people/fabio-spampinato",
     "title": "Fabio Spampinato",
@@ -3896,7 +4102,11 @@
     "added": "2026-12-02",
     "updated": "2026-12-06",
     "organizations": [],
-    "tags": [],
+    "tags": [
+      "founder",
+      "developer",
+      "designer"
+    ],
     "featured": false,
     "id": "people/fabrizio-rinaldi",
     "title": "Fabrizio Rinaldi",
@@ -3921,7 +4131,10 @@
     "added": "2026-12-22",
     "updated": "",
     "organizations": [],
-    "tags": [],
+    "tags": [
+      "developer",
+      "maintainer"
+    ],
     "featured": false,
     "id": "people/fisker-cheung",
     "title": "Fisker Cheung",
@@ -3945,7 +4158,9 @@
     "added": "2026-11-22",
     "updated": "2026-12-06",
     "organizations": [],
-    "tags": [],
+    "tags": [
+      "developer"
+    ],
     "id": "people/fletcher-penney",
     "title": "Fletcher Penney",
     "path": "references/people/fletcher-penney.md"
@@ -3968,7 +4183,9 @@
     "added": "2026-12-20",
     "updated": "",
     "organizations": [],
-    "tags": [],
+    "tags": [
+      "writer"
+    ],
     "featured": false,
     "id": "people/gary-niemen",
     "title": "Gary Niemen",
@@ -3988,7 +4205,10 @@
     "organizations": [
       "zengobi"
     ],
-    "tags": [],
+    "tags": [
+      "founder",
+      "developer"
+    ],
     "featured": false,
     "id": "people/george-browning",
     "title": "George Browning",
@@ -4013,7 +4233,10 @@
     "added": "2026-12-20",
     "updated": "",
     "organizations": [],
-    "tags": [],
+    "tags": [
+      "developer",
+      "maintainer"
+    ],
     "featured": false,
     "id": "people/gerald-bauer",
     "title": "Gerald Bauer",
@@ -4043,7 +4266,10 @@
     "added": "2026-12-11",
     "updated": "",
     "organizations": [],
-    "tags": [],
+    "tags": [
+      "developer",
+      "designer"
+    ],
     "featured": false,
     "id": "people/giorgio-garofalo",
     "title": "Giorgio Garofalo",
@@ -4068,7 +4294,10 @@
     "added": "2026-12-04",
     "updated": "2026-12-08",
     "organizations": [],
-    "tags": [],
+    "tags": [
+      "founder",
+      "developer"
+    ],
     "featured": false,
     "id": "people/giovanni-di-gregorio",
     "title": "Giovanni Di Gregorio",
@@ -4091,7 +4320,9 @@
     "added": "2026-11-29",
     "updated": "2026-12-06",
     "organizations": [],
-    "tags": [],
+    "tags": [
+      "developer"
+    ],
     "featured": false,
     "id": "people/gokul",
     "title": "Gokul",
@@ -4115,7 +4346,9 @@
     "added": "2026-11-29",
     "updated": "2026-12-07",
     "organizations": [],
-    "tags": [],
+    "tags": [
+      "developer"
+    ],
     "featured": false,
     "id": "people/gregor-santner",
     "title": "Gregor Santner",
@@ -4142,7 +4375,9 @@
     "added": "2026-12-11",
     "updated": "2026-12-11",
     "organizations": [],
-    "tags": [],
+    "tags": [
+      "developer"
+    ],
     "featured": false,
     "id": "people/guillermo-villar",
     "title": "Guillermo Villar",
@@ -4169,7 +4404,10 @@
     "added": "2026-12-12",
     "updated": "",
     "organizations": [],
-    "tags": [],
+    "tags": [
+      "founder",
+      "developer"
+    ],
     "featured": false,
     "id": "people/gyeongtaek-kim",
     "title": "GyeongTaek Kim",
@@ -4189,7 +4427,9 @@
     "added": "2026-12-03",
     "updated": "2026-12-06",
     "organizations": [],
-    "tags": [],
+    "tags": [
+      "developer"
+    ],
     "featured": false,
     "id": "people/hacksalot",
     "title": "hacksalot",
@@ -4208,7 +4448,9 @@
     "added": "2026-11-22",
     "updated": "2026-12-19",
     "organizations": [],
-    "tags": [],
+    "tags": [
+      "writer"
+    ],
     "featured": false,
     "id": "people/hans-martin-ramsl",
     "title": "Hans-Martin Ramsl",
@@ -4233,7 +4475,9 @@
     "added": "2026-12-11",
     "updated": "",
     "organizations": [],
-    "tags": [],
+    "tags": [
+      "developer"
+    ],
     "featured": false,
     "id": "people/hasan-hasanli",
     "title": "Hasan Hasanli",
@@ -4255,7 +4499,9 @@
     "added": "2026-12-04",
     "updated": "2026-12-22",
     "organizations": [],
-    "tags": [],
+    "tags": [
+      "developer"
+    ],
     "featured": false,
     "id": "people/henry-van-den-broek",
     "title": "Henry van den Broek",
@@ -4277,7 +4523,9 @@
     "added": "2026-12-10",
     "updated": "",
     "organizations": [],
-    "tags": [],
+    "tags": [
+      "developer"
+    ],
     "featured": false,
     "id": "people/hideaki-tanabe",
     "title": "Hideaki Tanabe",
@@ -4297,7 +4545,9 @@
     "added": "2026-11-29",
     "updated": "2026-12-06",
     "organizations": [],
-    "tags": [],
+    "tags": [
+      "developer"
+    ],
     "featured": false,
     "id": "people/ian-chen",
     "title": "Ian Chen",
@@ -4320,7 +4570,10 @@
     "added": "2026-12-21",
     "updated": "",
     "organizations": [],
-    "tags": [],
+    "tags": [
+      "developer",
+      "writer"
+    ],
     "id": "people/ian-shen",
     "title": "Ian Shen",
     "path": "references/people/ian-shen.md"
@@ -4345,7 +4598,11 @@
     "added": "2026-12-06",
     "updated": "2026-12-06",
     "organizations": [],
-    "tags": [],
+    "tags": [
+      "developer",
+      "maintainer",
+      "designer"
+    ],
     "featured": false,
     "id": "people/iko",
     "title": "Iko",
@@ -4373,7 +4630,9 @@
     "added": "2026-12-20",
     "updated": "",
     "organizations": [],
-    "tags": [],
+    "tags": [
+      "developer"
+    ],
     "featured": false,
     "id": "people/ina-tang",
     "title": "Ina Tang",
@@ -4402,7 +4661,10 @@
     "organizations": [
       "hottest-lab"
     ],
-    "tags": [],
+    "tags": [
+      "founder",
+      "developer"
+    ],
     "featured": false,
     "id": "people/inje-lee",
     "title": "Inje Lee",
@@ -4424,7 +4686,10 @@
     "added": "2026-12-22",
     "updated": "",
     "organizations": [],
-    "tags": [],
+    "tags": [
+      "developer",
+      "maintainer"
+    ],
     "featured": false,
     "id": "people/isaac-muse",
     "title": "Isaac Muse",
@@ -4450,7 +4715,10 @@
     "added": "2026-12-11",
     "updated": "",
     "organizations": [],
-    "tags": [],
+    "tags": [
+      "developer",
+      "writer"
+    ],
     "featured": false,
     "id": "people/iztok-strzinar",
     "title": "Iztok Stržinar",
@@ -4477,7 +4745,10 @@
     "added": "2026-12-06",
     "updated": "",
     "organizations": [],
-    "tags": [],
+    "tags": [
+      "developer",
+      "maintainer"
+    ],
     "featured": false,
     "id": "people/jaap-karssenberg",
     "title": "Jaap Karssenberg",
@@ -4499,7 +4770,11 @@
     "added": "2026-11-29",
     "updated": "2026-12-06",
     "organizations": [],
-    "tags": [],
+    "tags": [
+      "developer",
+      "writer",
+      "researcher"
+    ],
     "featured": false,
     "id": "people/jason-blevins",
     "title": "Jason Blevins",
@@ -4529,7 +4804,12 @@
     "organizations": [
       "commonmark"
     ],
-    "tags": [],
+    "tags": [
+      "founder",
+      "developer",
+      "writer",
+      "maintainer"
+    ],
     "featured": false,
     "id": "people/jeff-atwood",
     "title": "Jeff Atwood",
@@ -4558,7 +4838,10 @@
     "source": "organizations/university-of-waterloo",
     "added": "2026-12-21",
     "updated": "2026-12-22",
-    "tags": [],
+    "tags": [
+      "writer",
+      "researcher"
+    ],
     "id": "people/jeff-avery",
     "title": "Jeff Avery",
     "path": "references/people/jeff-avery.md"
@@ -4582,7 +4865,9 @@
     "added": "2026-11-29",
     "updated": "2026-12-06",
     "organizations": [],
-    "tags": [],
+    "tags": [
+      "writer"
+    ],
     "featured": false,
     "id": "people/jeff-porter",
     "title": "Jeff Porter",
@@ -4604,7 +4889,11 @@
     "organizations": [
       "answer-ai"
     ],
-    "tags": [],
+    "tags": [
+      "founder",
+      "developer",
+      "researcher"
+    ],
     "featured": false,
     "id": "people/jeremy-howard",
     "title": "Jeremy Howard",
@@ -4627,7 +4916,10 @@
     "added": "2026-11-29",
     "updated": "2026-12-06",
     "organizations": [],
-    "tags": [],
+    "tags": [
+      "founder",
+      "developer"
+    ],
     "featured": false,
     "id": "people/jesse-grosjean",
     "title": "Jesse Grosjean",
@@ -4650,7 +4942,10 @@
     "added": "2026-12-07",
     "updated": "",
     "organizations": [],
-    "tags": [],
+    "tags": [
+      "developer",
+      "designer"
+    ],
     "featured": false,
     "id": "people/joelbqz",
     "title": "Joel",
@@ -4677,7 +4972,9 @@
     "added": "2026-12-12",
     "updated": "",
     "organizations": [],
-    "tags": [],
+    "tags": [
+      "founder"
+    ],
     "featured": false,
     "id": "people/johan-cutych",
     "title": "Johan Cutych",
@@ -4699,7 +4996,10 @@
     "added": "2026-11-22",
     "updated": "2026-12-07",
     "organizations": [],
-    "tags": [],
+    "tags": [
+      "developer",
+      "writer"
+    ],
     "id": "people/john-gruber",
     "title": "John Gruber",
     "path": "references/people/john-gruber.md"
@@ -4726,7 +5026,9 @@
     "added": "2026-12-11",
     "updated": "",
     "organizations": [],
-    "tags": [],
+    "tags": [
+      "developer"
+    ],
     "featured": false,
     "id": "people/john-kreisher",
     "title": "John Kreisher",
@@ -4756,7 +5058,10 @@
     "organizations": [
       "commonmark"
     ],
-    "tags": [],
+    "tags": [
+      "developer",
+      "researcher"
+    ],
     "id": "people/john-macfarlane",
     "title": "John MacFarlane",
     "path": "references/people/john-macfarlane.md"
@@ -4779,7 +5084,10 @@
     "added": "2026-12-09",
     "updated": "2026-12-12",
     "organizations": [],
-    "tags": [],
+    "tags": [
+      "founder",
+      "developer"
+    ],
     "id": "people/jonathan-kienzle",
     "title": "Jonathan Kienzle",
     "path": "references/people/jonathan-kienzle.md"
@@ -4800,7 +5108,10 @@
     "organizations": [
       "alloy"
     ],
-    "tags": [],
+    "tags": [
+      "founder",
+      "developer"
+    ],
     "featured": false,
     "id": "people/jordan-phillips",
     "title": "Jordan Phillips",
@@ -4823,7 +5134,10 @@
     "organizations": [
       "metaclassy"
     ],
-    "tags": [],
+    "tags": [
+      "founder",
+      "developer"
+    ],
     "featured": false,
     "id": "people/jorge-pedroso",
     "title": "Jorge Pedroso",
@@ -4846,7 +5160,10 @@
     "added": "2026-12-02",
     "updated": "2026-12-06",
     "organizations": [],
-    "tags": [],
+    "tags": [
+      "founder",
+      "developer"
+    ],
     "featured": false,
     "id": "people/josh-pigford",
     "title": "Josh Pigford",
@@ -4871,7 +5188,10 @@
     "added": "2026-12-05",
     "updated": "2026-12-06",
     "organizations": [],
-    "tags": [],
+    "tags": [
+      "founder",
+      "developer"
+    ],
     "featured": false,
     "id": "people/joshua-brown",
     "title": "Joshua Brown",
@@ -4895,7 +5215,10 @@
     "organizations": [
       "lunaweb"
     ],
-    "tags": [],
+    "tags": [
+      "founder",
+      "developer"
+    ],
     "id": "people/josias-montag",
     "title": "Josias Montag",
     "path": "references/people/josias-montag.md"
@@ -4916,7 +5239,9 @@
     "organizations": [
       "shirokuma-make"
     ],
-    "tags": [],
+    "tags": [
+      "developer"
+    ],
     "featured": false,
     "id": "people/junichi-sato",
     "title": "Junichi Sato",
@@ -4938,7 +5263,11 @@
     "added": "2026-12-18",
     "updated": "2026-12-19",
     "organizations": [],
-    "tags": [],
+    "tags": [
+      "founder",
+      "developer",
+      "maintainer"
+    ],
     "featured": false,
     "id": "people/justin-mayer",
     "title": "Justin Mayer",
@@ -4959,7 +5288,9 @@
     "added": "2026-11-22",
     "updated": "2026-12-06",
     "organizations": [],
-    "tags": [],
+    "tags": [
+      "writer"
+    ],
     "featured": false,
     "id": "people/justin-pot",
     "title": "Justin Pot",
@@ -4983,7 +5314,11 @@
     "added": "2026-12-03",
     "updated": "2026-12-07",
     "organizations": [],
-    "tags": [],
+    "tags": [
+      "developer",
+      "maintainer",
+      "researcher"
+    ],
     "featured": false,
     "id": "people/karat-sidhu",
     "title": "Karat Sidhu",
@@ -5008,7 +5343,9 @@
     "added": "2026-12-13",
     "updated": "",
     "organizations": [],
-    "tags": [],
+    "tags": [
+      "developer"
+    ],
     "featured": false,
     "id": "people/karlis-gangis",
     "title": "Kārlis Gaņģis",
@@ -5029,7 +5366,10 @@
     "organizations": [
       "caret-io"
     ],
-    "tags": [],
+    "tags": [
+      "founder",
+      "developer"
+    ],
     "featured": false,
     "id": "people/kat-bram",
     "title": "Kat Bram",
@@ -5076,7 +5416,10 @@
     "added": "2026-11-29",
     "updated": "2026-12-06",
     "organizations": [],
-    "tags": [],
+    "tags": [
+      "developer",
+      "writer"
+    ],
     "featured": false,
     "id": "people/kev-quirk",
     "title": "Kev Quirk",
@@ -5103,7 +5446,9 @@
     "organizations": [
       "ueberdosis"
     ],
-    "tags": [],
+    "tags": [
+      "developer"
+    ],
     "featured": false,
     "id": "people/kevin-hosey",
     "title": "Kevin Hosey",
@@ -5127,7 +5472,9 @@
     "added": "2026-12-18",
     "updated": "",
     "organizations": [],
-    "tags": [],
+    "tags": [
+      "developer"
+    ],
     "id": "people/khaja-hussain",
     "title": "Khaja Hussain",
     "path": "references/people/khaja-hussain.md"
@@ -5156,7 +5503,10 @@
     "organizations": [
       "indie-goodies"
     ],
-    "tags": [],
+    "tags": [
+      "developer",
+      "writer"
+    ],
     "featured": false,
     "id": "people/khoa-pham",
     "title": "Khoa Pham",
@@ -5178,7 +5528,9 @@
     "added": "2026-11-29",
     "updated": "2026-12-06",
     "organizations": [],
-    "tags": [],
+    "tags": [
+      "developer"
+    ],
     "featured": false,
     "id": "people/kumar-ujjawal",
     "title": "Kumar Ujjawal",
@@ -5201,7 +5553,11 @@
     "organizations": [
       "web-dev-simplified"
     ],
-    "tags": [],
+    "tags": [
+      "founder",
+      "developer",
+      "writer"
+    ],
     "featured": false,
     "id": "people/kyle-cook",
     "title": "Kyle Cook",
@@ -5223,7 +5579,10 @@
     "added": "2026-12-05",
     "updated": "2026-12-11",
     "organizations": [],
-    "tags": [],
+    "tags": [
+      "founder",
+      "developer"
+    ],
     "featured": false,
     "id": "people/kyle-mathews",
     "title": "Kyle Mathews",
@@ -5247,7 +5606,9 @@
     "added": "2026-12-08",
     "updated": "",
     "organizations": [],
-    "tags": [],
+    "tags": [
+      "developer"
+    ],
     "featured": false,
     "id": "people/laeyoung-chang",
     "title": "Laeyoung Chang",
@@ -5268,7 +5629,9 @@
     "added": "2026-11-29",
     "updated": "2026-12-07",
     "organizations": [],
-    "tags": [],
+    "tags": [
+      "developer"
+    ],
     "featured": false,
     "id": "people/laurent-cozic",
     "title": "Laurent Cozic",
@@ -5295,7 +5658,10 @@
     "added": "2026-12-11",
     "updated": "",
     "organizations": [],
-    "tags": [],
+    "tags": [
+      "founder",
+      "developer"
+    ],
     "featured": false,
     "id": "people/laurenz-maedje",
     "title": "Laurenz Mädje",
@@ -5322,7 +5688,10 @@
     "organizations": [
       "ramarya"
     ],
-    "tags": [],
+    "tags": [
+      "founder",
+      "developer"
+    ],
     "id": "people/lavneet-sharma",
     "title": "Lavneet Sharma",
     "path": "references/people/lavneet-sharma.md"
@@ -5373,7 +5742,9 @@
     "organizations": [
       "werk-42"
     ],
-    "tags": [],
+    "tags": [
+      "developer"
+    ],
     "featured": false,
     "id": "people/luca-chen",
     "title": "Luca Chen",
@@ -5401,7 +5772,11 @@
     "organizations": [
       "tolaria-alliance"
     ],
-    "tags": [],
+    "tags": [
+      "founder",
+      "developer",
+      "writer"
+    ],
     "featured": false,
     "id": "people/luca-rossi",
     "title": "Luca Rossi",
@@ -5421,7 +5796,9 @@
     "added": "2026-12-22",
     "updated": "",
     "organizations": [],
-    "tags": [],
+    "tags": [
+      "developer"
+    ],
     "featured": false,
     "id": "people/manfred-stienstra",
     "title": "Manfred Stienstra",
@@ -5442,7 +5819,10 @@
     "added": "2026-11-29",
     "updated": "2026-12-08",
     "organizations": [],
-    "tags": [],
+    "tags": [
+      "developer",
+      "maintainer"
+    ],
     "featured": false,
     "id": "people/manuel-genoves",
     "title": "Manuel Genovés",
@@ -5468,7 +5848,9 @@
     "added": "2026-11-29",
     "updated": "2026-12-09",
     "organizations": [],
-    "tags": [],
+    "tags": [
+      "developer"
+    ],
     "featured": false,
     "id": "people/marc-torrelles",
     "title": "Marc Torrelles",
@@ -5492,7 +5874,10 @@
     "added": "2026-12-06",
     "updated": "2026-12-06",
     "organizations": [],
-    "tags": [],
+    "tags": [
+      "developer",
+      "maintainer"
+    ],
     "featured": false,
     "id": "people/marco-kammradt",
     "title": "Marco Kammradt",
@@ -5518,7 +5903,9 @@
     "added": "2026-12-03",
     "updated": "2026-12-06",
     "organizations": [],
-    "tags": [],
+    "tags": [
+      "developer"
+    ],
     "featured": false,
     "id": "people/marco-luyckx",
     "title": "Marco Luyckx",
@@ -5547,7 +5934,10 @@
     "added": "2026-12-12",
     "updated": "",
     "organizations": [],
-    "tags": [],
+    "tags": [
+      "founder",
+      "developer"
+    ],
     "featured": false,
     "id": "people/marek-vybiral",
     "title": "Marek Vybíral",
@@ -5571,7 +5961,9 @@
     "added": "2026-11-29",
     "updated": "2026-12-06",
     "organizations": [],
-    "tags": [],
+    "tags": [
+      "developer"
+    ],
     "featured": false,
     "id": "people/mares-popa",
     "title": "Mares Popa",
@@ -5595,7 +5987,10 @@
     "added": "2026-11-29",
     "updated": "2026-12-19",
     "organizations": [],
-    "tags": [],
+    "tags": [
+      "developer",
+      "writer"
+    ],
     "id": "people/marijn-haverbeke",
     "title": "Marijn Haverbeke",
     "path": "references/people/marijn-haverbeke.md"
@@ -5619,7 +6014,10 @@
     "organizations": [
       "bright-light"
     ],
-    "tags": [],
+    "tags": [
+      "founder",
+      "developer"
+    ],
     "featured": false,
     "id": "people/markus-hofer",
     "title": "Markus Hofer",
@@ -5646,7 +6044,11 @@
     "organizations": [
       "zensical-llc"
     ],
-    "tags": [],
+    "tags": [
+      "founder",
+      "developer",
+      "maintainer"
+    ],
     "featured": false,
     "id": "people/martin-donath",
     "title": "Martin Donath",
@@ -5675,7 +6077,10 @@
     "added": "2026-12-11",
     "updated": "",
     "organizations": [],
-    "tags": [],
+    "tags": [
+      "founder",
+      "developer"
+    ],
     "featured": false,
     "id": "people/martin-haug",
     "title": "Martin Haug",
@@ -5701,7 +6106,10 @@
     "added": "2026-12-11",
     "updated": "2026-12-19",
     "organizations": [],
-    "tags": [],
+    "tags": [
+      "developer",
+      "researcher"
+    ],
     "featured": false,
     "id": "people/martin-koutecky",
     "title": "Martin Koutecký",
@@ -5721,7 +6129,9 @@
     "added": "2026-11-29",
     "updated": "2026-12-06",
     "organizations": [],
-    "tags": [],
+    "tags": [
+      "developer"
+    ],
     "featured": false,
     "id": "people/martin-stoeckli",
     "title": "Martin Stoeckli",
@@ -5754,7 +6164,9 @@
       "github",
       "microsoft"
     ],
-    "tags": [],
+    "tags": [
+      "developer"
+    ],
     "featured": false,
     "id": "people/martin-woodward",
     "title": "Martin Woodward",
@@ -5780,7 +6192,9 @@
     "added": "2026-12-06",
     "updated": "2026-12-06",
     "organizations": [],
-    "tags": [],
+    "tags": [
+      "developer"
+    ],
     "featured": false,
     "id": "people/matias-fontanini",
     "title": "Matias Fontanini",
@@ -5804,7 +6218,10 @@
     "added": "2026-11-22",
     "updated": "2026-12-06",
     "organizations": [],
-    "tags": [],
+    "tags": [
+      "developer",
+      "writer"
+    ],
     "id": "people/matt-cone",
     "title": "Matt Cone",
     "path": "references/people/matt-cone.md"
@@ -5821,7 +6238,9 @@
     "added": "2026-11-22",
     "updated": "2026-11-24",
     "organizations": [],
-    "tags": [],
+    "tags": [
+      "writer"
+    ],
     "featured": false,
     "id": "people/matt-gemmell",
     "title": "Matt Gemmell",
@@ -5846,7 +6265,9 @@
     "added": "2026-12-04",
     "updated": "2026-12-21",
     "organizations": [],
-    "tags": [],
+    "tags": [
+      "developer"
+    ],
     "featured": false,
     "id": "people/matthaeus-szturc",
     "title": "Matthäus Szturc",
@@ -5872,7 +6293,10 @@
     "added": "2026-12-19",
     "updated": "",
     "organizations": [],
-    "tags": [],
+    "tags": [
+      "founder",
+      "writer"
+    ],
     "featured": false,
     "id": "people/matthew-guay",
     "title": "Matthew Guay",
@@ -5899,7 +6323,9 @@
     "organizations": [
       "rocketmade-productions"
     ],
-    "tags": [],
+    "tags": [
+      "developer"
+    ],
     "featured": false,
     "id": "people/mattias-linder",
     "title": "Mattias Linder",
@@ -5925,7 +6351,10 @@
     "organizations": [
       "zed-industries"
     ],
-    "tags": [],
+    "tags": [
+      "founder",
+      "developer"
+    ],
     "featured": false,
     "id": "people/max-brunsfeld",
     "title": "Max Brunsfeld",
@@ -5949,7 +6378,9 @@
     "added": "2026-12-03",
     "updated": "2026-12-06",
     "organizations": [],
-    "tags": [],
+    "tags": [
+      "developer"
+    ],
     "featured": false,
     "id": "people/mayuri-phad",
     "title": "Mayuri Phad",
@@ -5972,7 +6403,9 @@
     "added": "2026-11-29",
     "updated": "2026-12-06",
     "organizations": [],
-    "tags": [],
+    "tags": [
+      "developer"
+    ],
     "featured": false,
     "id": "people/meshal-almutairi",
     "title": "Meshal Almutairi",
@@ -5995,7 +6428,9 @@
     "added": "2026-11-29",
     "updated": "2026-12-06",
     "organizations": [],
-    "tags": [],
+    "tags": [
+      "developer"
+    ],
     "id": "people/michel-fortin",
     "title": "Michel Fortin",
     "path": "references/people/michel-fortin.md"
@@ -6018,7 +6453,9 @@
     "added": "2026-12-06",
     "updated": "2026-12-06",
     "organizations": [],
-    "tags": [],
+    "tags": [
+      "developer"
+    ],
     "featured": false,
     "id": "people/mihhail-lapushkin",
     "title": "Mihhail Lapushkin",
@@ -6041,7 +6478,10 @@
     "added": "2026-12-09",
     "updated": "",
     "organizations": [],
-    "tags": [],
+    "tags": [
+      "founder",
+      "developer"
+    ],
     "featured": false,
     "id": "people/min-shen",
     "title": "Min Shen",
@@ -6064,7 +6504,9 @@
     "added": "2026-12-12",
     "updated": "",
     "organizations": [],
-    "tags": [],
+    "tags": [
+      "developer"
+    ],
     "featured": false,
     "id": "people/minkyu-lee",
     "title": "Minkyu Lee",
@@ -6094,7 +6536,12 @@
       "gnowledge-lab",
       "hbcse"
     ],
-    "tags": [],
+    "tags": [
+      "founder",
+      "developer",
+      "maintainer",
+      "researcher"
+    ],
     "featured": false,
     "id": "people/nagarjuna-g",
     "title": "Nagarjuna G.",
@@ -6123,7 +6570,10 @@
     "added": "2026-12-18",
     "updated": "2026-12-19",
     "organizations": [],
-    "tags": [],
+    "tags": [
+      "developer",
+      "writer"
+    ],
     "featured": false,
     "id": "people/naoki-mori",
     "title": "Naoki Mori",
@@ -6145,7 +6595,9 @@
     "added": "2026-12-09",
     "updated": "",
     "organizations": [],
-    "tags": [],
+    "tags": [
+      "founder"
+    ],
     "featured": false,
     "id": "people/nate-lee",
     "title": "Nate Lee",
@@ -6168,7 +6620,10 @@
     "organizations": [
       "zed-industries"
     ],
-    "tags": [],
+    "tags": [
+      "founder",
+      "developer"
+    ],
     "featured": false,
     "id": "people/nathan-sobo",
     "title": "Nathan Sobo",
@@ -6196,7 +6651,10 @@
     "organizations": [
       "commonmark"
     ],
-    "tags": [],
+    "tags": [
+      "developer",
+      "maintainer"
+    ],
     "featured": false,
     "id": "people/neil-williams",
     "title": "Neil Williams",
@@ -6223,7 +6681,10 @@
     "added": "2026-12-13",
     "updated": "2026-12-19",
     "organizations": [],
-    "tags": [],
+    "tags": [
+      "developer",
+      "maintainer"
+    ],
     "featured": false,
     "id": "people/nick-wellnhofer",
     "title": "Nick Wellnhofer",
@@ -6250,7 +6711,10 @@
     "organizations": [
       "desairem"
     ],
-    "tags": [],
+    "tags": [
+      "founder",
+      "developer"
+    ],
     "featured": false,
     "id": "people/nicolas-kick",
     "title": "Nicolas Kick",
@@ -6279,7 +6743,9 @@
     "organizations": [
       "werk-42"
     ],
-    "tags": [],
+    "tags": [
+      "developer"
+    ],
     "featured": false,
     "id": "people/nicolas-von-mallinckrodt",
     "title": "Nicolas von Mallinckrodt",
@@ -6305,7 +6771,10 @@
     "added": "2026-12-05",
     "updated": "2026-12-06",
     "organizations": [],
-    "tags": [],
+    "tags": [
+      "developer",
+      "designer"
+    ],
     "featured": false,
     "id": "people/nikita-prokopov",
     "title": "Nikita Prokopov",
@@ -6334,7 +6803,9 @@
     "organizations": [
       "mazze-studios"
     ],
-    "tags": [],
+    "tags": [
+      "developer"
+    ],
     "id": "people/nitin-bartwal",
     "title": "Nitin Bartwal",
     "path": "references/people/nitin-bartwal.md"
@@ -6357,7 +6828,9 @@
     "added": "2026-12-06",
     "updated": "",
     "organizations": [],
-    "tags": [],
+    "tags": [
+      "developer"
+    ],
     "featured": false,
     "id": "people/ola-rubaj",
     "title": "Ola Rubaj",
@@ -6379,7 +6852,10 @@
     "added": "2026-11-29",
     "updated": "2026-12-19",
     "organizations": [],
-    "tags": [],
+    "tags": [
+      "developer",
+      "maintainer"
+    ],
     "featured": false,
     "id": "people/oleh-prypin",
     "title": "Oleh Prypin",
@@ -6407,7 +6883,10 @@
     "organizations": [
       "information-architects"
     ],
-    "tags": [],
+    "tags": [
+      "founder",
+      "designer"
+    ],
     "featured": false,
     "id": "people/oliver-reichenstein",
     "title": "Oliver Reichenstein",
@@ -6434,7 +6913,9 @@
     "added": "2026-12-06",
     "updated": "2026-12-06",
     "organizations": [],
-    "tags": [],
+    "tags": [
+      "developer"
+    ],
     "featured": false,
     "id": "people/oskar-kraemer",
     "title": "Oskar Krämer",
@@ -6454,7 +6935,9 @@
     "added": "2026-12-03",
     "updated": "2026-12-19",
     "organizations": [],
-    "tags": [],
+    "tags": [
+      "developer"
+    ],
     "featured": false,
     "id": "people/patrick-luehne",
     "title": "Patrick Lühne",
@@ -6476,7 +6959,10 @@
     "added": "2026-12-20",
     "updated": "",
     "organizations": [],
-    "tags": [],
+    "tags": [
+      "developer",
+      "maintainer"
+    ],
     "featured": false,
     "id": "people/patrik-oldsberg",
     "title": "Patrik Oldsberg",
@@ -6505,7 +6991,9 @@
     "added": "2026-11-29",
     "updated": "2026-12-06",
     "organizations": [],
-    "tags": [],
+    "tags": [
+      "developer"
+    ],
     "featured": false,
     "id": "people/patrizio-bekerle",
     "title": "Patrizio Bekerle",
@@ -6529,7 +7017,9 @@
     "added": "2026-12-06",
     "updated": "2026-12-06",
     "organizations": [],
-    "tags": [],
+    "tags": [
+      "developer"
+    ],
     "featured": false,
     "id": "people/paul-chiu",
     "title": "Paul Chiu",
@@ -6551,7 +7041,10 @@
     "added": "2026-12-20",
     "updated": "",
     "organizations": [],
-    "tags": [],
+    "tags": [
+      "developer",
+      "writer"
+    ],
     "featured": false,
     "id": "people/paul-thurrott",
     "title": "Paul Thurrott",
@@ -6577,7 +7070,10 @@
     "added": "2026-12-09",
     "updated": "",
     "organizations": [],
-    "tags": [],
+    "tags": [
+      "founder",
+      "developer"
+    ],
     "id": "people/pawel-leks",
     "title": "Paweł Leks",
     "path": "references/people/pawel-leks.md"
@@ -6599,7 +7095,10 @@
     "added": "2026-12-04",
     "updated": "2026-12-22",
     "organizations": [],
-    "tags": [],
+    "tags": [
+      "founder",
+      "developer"
+    ],
     "featured": false,
     "id": "people/pedro-thomaz",
     "title": "Pedro Thomaz",
@@ -6626,7 +7125,9 @@
     "added": "2026-12-04",
     "updated": "2026-12-06",
     "organizations": [],
-    "tags": [],
+    "tags": [
+      "developer"
+    ],
     "featured": false,
     "id": "people/peter-bokor",
     "title": "Peter Bokor",
@@ -6649,7 +7150,9 @@
     "added": "2026-11-22",
     "updated": "2026-12-21",
     "organizations": [],
-    "tags": [],
+    "tags": [
+      "writer"
+    ],
     "featured": false,
     "id": "people/peter-conrad",
     "title": "Peter Conrad",
@@ -6673,7 +7176,9 @@
     "added": "2026-12-04",
     "updated": "2026-12-06",
     "organizations": [],
-    "tags": [],
+    "tags": [
+      "developer"
+    ],
     "featured": false,
     "id": "people/peter-mukhortov",
     "title": "Peter Mukhortov",
@@ -6699,7 +7204,10 @@
     "organizations": [
       "stairways-software"
     ],
-    "tags": [],
+    "tags": [
+      "founder",
+      "developer"
+    ],
     "featured": false,
     "id": "people/peter-n-lewis",
     "title": "Peter N. Lewis",
@@ -6722,7 +7230,9 @@
     "organizations": [
       "peter-producing"
     ],
-    "tags": [],
+    "tags": [
+      "developer"
+    ],
     "featured": false,
     "id": "people/peter-syden",
     "title": "Peter Sydén",
@@ -6747,7 +7257,10 @@
     "added": "2026-12-11",
     "updated": "2026-12-12",
     "organizations": [],
-    "tags": [],
+    "tags": [
+      "founder",
+      "developer"
+    ],
     "featured": false,
     "id": "people/philip-okugbe",
     "title": "Philip Okugbe",
@@ -6772,7 +7285,9 @@
     "added": "2026-12-11",
     "updated": "",
     "organizations": [],
-    "tags": [],
+    "tags": [
+      "developer"
+    ],
     "featured": false,
     "id": "people/purocean",
     "title": "Purocean",
@@ -6798,7 +7313,9 @@
     "added": "2026-12-04",
     "updated": "2026-12-07",
     "organizations": [],
-    "tags": [],
+    "tags": [
+      "developer"
+    ],
     "featured": false,
     "id": "people/ran-luo",
     "title": "Ran Luo",
@@ -6821,7 +7338,9 @@
     "added": "2026-12-08",
     "updated": "",
     "organizations": [],
-    "tags": [],
+    "tags": [
+      "developer"
+    ],
     "featured": false,
     "id": "people/raul-bloch",
     "title": "Raul Bloch",
@@ -6845,7 +7364,10 @@
     "organizations": [
       "alpstack-technologies"
     ],
-    "tags": [],
+    "tags": [
+      "founder",
+      "developer"
+    ],
     "featured": false,
     "id": "people/renish-bhaskaran",
     "title": "Renish Bhaskaran",
@@ -6869,7 +7391,10 @@
     "organizations": [
       "bare-bones-software"
     ],
-    "tags": [],
+    "tags": [
+      "founder",
+      "developer"
+    ],
     "featured": false,
     "id": "people/rich-siegel",
     "title": "Rich Siegel",
@@ -6901,7 +7426,10 @@
     "organizations": [
       "unified-collective"
     ],
-    "tags": [],
+    "tags": [
+      "developer",
+      "maintainer"
+    ],
     "featured": false,
     "id": "people/richard-littauer",
     "title": "Richard Littauer",
@@ -6927,7 +7455,9 @@
     "added": "2026-12-06",
     "updated": "2026-12-09",
     "organizations": [],
-    "tags": [],
+    "tags": [
+      "developer"
+    ],
     "featured": false,
     "id": "people/rohit-sharma",
     "title": "Rohit Sharma",
@@ -6951,7 +7481,10 @@
     "organizations": [
       "datopian"
     ],
-    "tags": [],
+    "tags": [
+      "founder",
+      "developer"
+    ],
     "featured": false,
     "id": "people/rufus-pollock",
     "title": "Rufus Pollock",
@@ -6975,7 +7508,9 @@
     "organizations": [
       "cosmovex"
     ],
-    "tags": [],
+    "tags": [
+      "developer"
+    ],
     "featured": false,
     "id": "people/sahana-a-s",
     "title": "Sahana A S",
@@ -6996,7 +7531,9 @@
     "added": "2026-11-29",
     "updated": "2026-12-06",
     "organizations": [],
-    "tags": [],
+    "tags": [
+      "developer"
+    ],
     "featured": false,
     "id": "people/saita-shinya",
     "title": "Saita Shinya",
@@ -7019,7 +7556,9 @@
     "added": "2026-12-04",
     "updated": "2026-12-06",
     "organizations": [],
-    "tags": [],
+    "tags": [
+      "developer"
+    ],
     "featured": false,
     "id": "people/sanjith-msk",
     "title": "sanjith msk",
@@ -7046,7 +7585,10 @@
     "added": "2026-12-06",
     "updated": "2026-12-06",
     "organizations": [],
-    "tags": [],
+    "tags": [
+      "founder",
+      "developer"
+    ],
     "featured": false,
     "id": "people/saqlain-razee",
     "title": "Saqlain Razee",
@@ -7071,7 +7613,10 @@
     "added": "2026-12-07",
     "updated": "2026-12-07",
     "organizations": [],
-    "tags": [],
+    "tags": [
+      "developer",
+      "writer"
+    ],
     "featured": false,
     "id": "people/schuyler-erle",
     "title": "Schuyler Erle",
@@ -7093,7 +7638,9 @@
     "organizations": [
       "wired"
     ],
-    "tags": [],
+    "tags": [
+      "writer"
+    ],
     "featured": false,
     "id": "people/scott-gilbertson",
     "title": "Scott Gilbertson",
@@ -7114,7 +7661,9 @@
     "added": "2026-12-11",
     "updated": "2026-12-22",
     "organizations": [],
-    "tags": [],
+    "tags": [
+      "developer"
+    ],
     "featured": false,
     "id": "people/scott-mcclaugherty",
     "title": "Scott McClaugherty",
@@ -7144,7 +7693,9 @@
     "organizations": [
       "trendschau-digital"
     ],
-    "tags": [],
+    "tags": [
+      "developer"
+    ],
     "featured": false,
     "id": "people/sebastian-schuermanns",
     "title": "Sebastian Schürmanns",
@@ -7171,7 +7722,9 @@
     "added": "2026-12-03",
     "updated": "2026-12-19",
     "organizations": [],
-    "tags": [],
+    "tags": [
+      "developer"
+    ],
     "featured": false,
     "id": "people/shawn-olson",
     "title": "Shawn Olson",
@@ -7194,7 +7747,10 @@
     "organizations": [
       "university-of-waterloo"
     ],
-    "tags": [],
+    "tags": [
+      "founder",
+      "developer"
+    ],
     "featured": false,
     "id": "people/shida-li",
     "title": "Shida Li",
@@ -7220,7 +7776,9 @@
     "added": "2026-11-29",
     "updated": "2026-12-22",
     "organizations": [],
-    "tags": [],
+    "tags": [
+      "developer"
+    ],
     "featured": false,
     "id": "people/shouheng-wang",
     "title": "Yǔ Huán",
@@ -7244,7 +7802,9 @@
     "added": "2026-12-20",
     "updated": "",
     "organizations": [],
-    "tags": [],
+    "tags": [
+      "developer"
+    ],
     "featured": false,
     "id": "people/shu-ding",
     "title": "Shu Ding",
@@ -7268,7 +7828,10 @@
     "added": "2026-11-22",
     "updated": "2026-12-06",
     "organizations": [],
-    "tags": [],
+    "tags": [
+      "founder",
+      "developer"
+    ],
     "featured": false,
     "id": "people/simon-carstensen",
     "title": "Simon Carstensen",
@@ -7298,7 +7861,9 @@
     "organizations": [
       "university-of-waterloo"
     ],
-    "tags": [],
+    "tags": [
+      "developer"
+    ],
     "id": "people/simon-wu",
     "title": "Simon Wu",
     "path": "references/people/simon-wu.md"
@@ -7318,7 +7883,9 @@
     "added": "2026-11-29",
     "updated": "2026-12-06",
     "organizations": [],
-    "tags": [],
+    "tags": [
+      "developer"
+    ],
     "featured": false,
     "id": "people/sindre-sorhus",
     "title": "Sindre Sorhus",
@@ -7343,7 +7910,11 @@
     "added": "2026-12-04",
     "updated": "2026-12-13",
     "organizations": [],
-    "tags": [],
+    "tags": [
+      "founder",
+      "developer",
+      "designer"
+    ],
     "featured": false,
     "id": "people/slavo-glinsky",
     "title": "Slavo Glinsky",
@@ -7367,7 +7938,9 @@
     "added": "2026-12-03",
     "updated": "2026-12-19",
     "organizations": [],
-    "tags": [],
+    "tags": [
+      "developer"
+    ],
     "featured": false,
     "id": "people/sri-venkateswaran",
     "title": "Sri Venkateswaran",
@@ -7411,7 +7984,10 @@
     "added": "2026-11-29",
     "updated": "2026-12-13",
     "organizations": [],
-    "tags": [],
+    "tags": [
+      "founder",
+      "developer"
+    ],
     "featured": false,
     "id": "people/steph-ango",
     "title": "Steph Ango",
@@ -7439,7 +8015,10 @@
     "added": "2026-12-08",
     "updated": "",
     "organizations": [],
-    "tags": [],
+    "tags": [
+      "developer",
+      "maintainer"
+    ],
     "featured": false,
     "id": "people/stephane-goetz",
     "title": "Stéphane Goetz",
@@ -7467,7 +8046,9 @@
     "added": "2026-12-21",
     "updated": "",
     "organizations": [],
-    "tags": [],
+    "tags": [
+      "developer"
+    ],
     "featured": false,
     "id": "people/stephane-sulikowski",
     "title": "Stéphane Sulikowski",
@@ -7494,7 +8075,9 @@
     "added": "2026-11-29",
     "updated": "2026-12-13",
     "organizations": [],
-    "tags": [],
+    "tags": [
+      "writer"
+    ],
     "id": "people/stone",
     "title": "Stone",
     "path": "references/people/stone.md"
@@ -7520,7 +8103,9 @@
     "organizations": [
       "shaking-the-habitual"
     ],
-    "tags": [],
+    "tags": [
+      "developer"
+    ],
     "featured": false,
     "id": "people/stuart-marshall",
     "title": "Stuart Marshall",
@@ -7548,7 +8133,10 @@
     "organizations": [
       "ueberdosis"
     ],
-    "tags": [],
+    "tags": [
+      "founder",
+      "developer"
+    ],
     "featured": false,
     "id": "people/sven-adlung",
     "title": "Sven Adlung",
@@ -7576,7 +8164,9 @@
     "added": "2026-12-22",
     "updated": "2026-12-22",
     "organizations": [],
-    "tags": [],
+    "tags": [
+      "developer"
+    ],
     "featured": false,
     "id": "people/takuto-nakamura",
     "title": "Takuto Nakamura",
@@ -7600,7 +8190,10 @@
     "added": "2026-11-29",
     "updated": "2026-12-06",
     "organizations": [],
-    "tags": [],
+    "tags": [
+      "developer",
+      "writer"
+    ],
     "featured": false,
     "id": "people/takuya-matsuyama",
     "title": "Takuya Matsuyama",
@@ -7626,7 +8219,10 @@
     "added": "2026-12-11",
     "updated": "",
     "organizations": [],
-    "tags": [],
+    "tags": [
+      "developer",
+      "writer"
+    ],
     "featured": false,
     "id": "people/tanay-pant",
     "title": "Tanay Pant",
@@ -7648,7 +8244,9 @@
     "added": "2026-12-11",
     "updated": "",
     "organizations": [],
-    "tags": [],
+    "tags": [
+      "developer"
+    ],
     "featured": false,
     "id": "people/taylor-hadden",
     "title": "Taylor Hadden",
@@ -7669,7 +8267,9 @@
     "added": "2026-11-29",
     "updated": "2026-12-13",
     "organizations": [],
-    "tags": [],
+    "tags": [
+      "developer"
+    ],
     "featured": false,
     "id": "people/the-phm",
     "title": "The PHM",
@@ -7691,7 +8291,9 @@
     "added": "2026-11-29",
     "updated": "2026-12-06",
     "organizations": [],
-    "tags": [],
+    "tags": [
+      "developer"
+    ],
     "featured": false,
     "id": "people/thomas-brouard",
     "title": "Thomas Brouard",
@@ -7719,7 +8321,10 @@
     "added": "2026-12-22",
     "updated": "",
     "organizations": [],
-    "tags": [],
+    "tags": [
+      "founder",
+      "developer"
+    ],
     "featured": false,
     "id": "people/thomas-leitner",
     "title": "Thomas Leitner",
@@ -7745,7 +8350,9 @@
     "added": "2026-12-11",
     "updated": "",
     "organizations": [],
-    "tags": [],
+    "tags": [
+      "developer"
+    ],
     "featured": false,
     "id": "people/timothe-poznanski",
     "title": "Timothé Poznanski",
@@ -7774,7 +8381,10 @@
     "organizations": [
       "zensical-llc"
     ],
-    "tags": [],
+    "tags": [
+      "developer",
+      "maintainer"
+    ],
     "featured": false,
     "id": "people/timothee-mazzucotelli",
     "title": "Timothée Mazzucotelli",
@@ -7799,7 +8409,10 @@
     "organizations": [
       "unified-collective"
     ],
-    "tags": [],
+    "tags": [
+      "developer",
+      "maintainer"
+    ],
     "featured": false,
     "id": "people/titus-wormer",
     "title": "Titus Wormer",
@@ -7827,7 +8440,10 @@
     "organizations": [
       "nurtured-bits"
     ],
-    "tags": [],
+    "tags": [
+      "founder",
+      "developer"
+    ],
     "featured": false,
     "id": "people/tobias-berg",
     "title": "Tobias Berg",
@@ -7850,7 +8466,9 @@
     "added": "2026-12-11",
     "updated": "",
     "organizations": [],
-    "tags": [],
+    "tags": [
+      "developer"
+    ],
     "featured": false,
     "id": "people/tobias-schmitz",
     "title": "Tobias Schmitz",
@@ -7869,7 +8487,10 @@
     "added": "2026-11-29",
     "updated": "2026-12-19",
     "organizations": [],
-    "tags": [],
+    "tags": [
+      "developer",
+      "maintainer"
+    ],
     "featured": false,
     "id": "people/tom-christie",
     "title": "Tom Christie",
@@ -7894,7 +8515,10 @@
     "organizations": [
       "github"
     ],
-    "tags": [],
+    "tags": [
+      "founder",
+      "developer"
+    ],
     "featured": false,
     "id": "people/tom-preston-werner",
     "title": "Tom Preston-Werner",
@@ -7917,7 +8541,9 @@
     "organizations": [
       "teze"
     ],
-    "tags": [],
+    "tags": [
+      "developer"
+    ],
     "featured": false,
     "id": "people/tomasz-smieja",
     "title": "Tomasz Smieja",
@@ -7937,7 +8563,10 @@
     "added": "2026-11-29",
     "updated": "2026-12-06",
     "organizations": [],
-    "tags": [],
+    "tags": [
+      "developer",
+      "maintainer"
+    ],
     "featured": false,
     "id": "people/ultrabug",
     "title": "Ultrabug",
@@ -7960,7 +8589,9 @@
     "added": "2026-12-09",
     "updated": "",
     "organizations": [],
-    "tags": [],
+    "tags": [
+      "developer"
+    ],
     "id": "people/uttam-arinav",
     "title": "Uttam Arinav",
     "path": "references/people/uttam-arinav.md"
@@ -7978,7 +8609,10 @@
     "added": "2026-11-22",
     "updated": "2026-12-02",
     "organizations": [],
-    "tags": [],
+    "tags": [
+      "developer",
+      "writer"
+    ],
     "featured": false,
     "id": "people/v-subhash",
     "title": "V. Subhash",
@@ -8006,7 +8640,9 @@
       "commonmark",
       "github"
     ],
-    "tags": [],
+    "tags": [
+      "developer"
+    ],
     "featured": false,
     "id": "people/vicent-marti",
     "title": "Vicent Martí",
@@ -8032,7 +8668,9 @@
     "added": "2026-12-14",
     "updated": "",
     "organizations": [],
-    "tags": [],
+    "tags": [
+      "developer"
+    ],
     "featured": false,
     "id": "people/viriya-reungwai",
     "title": "Viriya Reungwai",
@@ -8055,7 +8693,9 @@
     "added": "2026-11-29",
     "updated": "2026-12-22",
     "organizations": [],
-    "tags": [],
+    "tags": [
+      "developer"
+    ],
     "featured": false,
     "id": "people/vishesh-handa",
     "title": "Vishesh Handa",
@@ -8082,7 +8722,10 @@
     "added": "2026-12-06",
     "updated": "2026-12-06",
     "organizations": [],
-    "tags": [],
+    "tags": [
+      "developer",
+      "maintainer"
+    ],
     "featured": false,
     "id": "people/vitaly-puzrin",
     "title": "Vitaly Puzrin",
@@ -8115,7 +8758,9 @@
     "organizations": [
       "mango-app-studio"
     ],
-    "tags": [],
+    "tags": [
+      "developer"
+    ],
     "id": "people/vivek-maskara",
     "title": "Vivek Maskara",
     "path": "references/people/vivek-maskara.md"
@@ -8137,7 +8782,9 @@
     "added": "2026-12-07",
     "updated": "2026-12-11",
     "organizations": [],
-    "tags": [],
+    "tags": [
+      "developer"
+    ],
     "featured": false,
     "id": "people/walid-mahfoudh",
     "title": "Walid Mahfoudh",
@@ -8157,7 +8804,10 @@
     "added": "2026-11-29",
     "updated": "2026-12-22",
     "organizations": [],
-    "tags": [],
+    "tags": [
+      "developer",
+      "maintainer"
+    ],
     "featured": false,
     "id": "people/waylan-limberg",
     "title": "Waylan Limberg",
@@ -8180,7 +8830,9 @@
     "added": "2026-12-04",
     "updated": "2026-12-06",
     "organizations": [],
-    "tags": [],
+    "tags": [
+      "developer"
+    ],
     "featured": false,
     "id": "people/will-mcgugan",
     "title": "Will McGugan",
@@ -8201,7 +8853,10 @@
     "added": "2026-11-22",
     "updated": "2026-12-06",
     "organizations": [],
-    "tags": [],
+    "tags": [
+      "developer",
+      "writer"
+    ],
     "featured": false,
     "id": "people/william-dyer",
     "title": "William Dyer",
@@ -8227,7 +8882,9 @@
     "organizations": [
       "werk-42"
     ],
-    "tags": [],
+    "tags": [
+      "developer"
+    ],
     "featured": false,
     "id": "people/xandaaaa",
     "title": "Xander",
@@ -8248,7 +8905,9 @@
     "added": "2026-11-29",
     "updated": "2026-12-21",
     "organizations": [],
-    "tags": [],
+    "tags": [
+      "developer"
+    ],
     "featured": false,
     "id": "people/xavier-tobin",
     "title": "Xavier Tobin",
@@ -8272,7 +8931,10 @@
     "organizations": [
       "zantific"
     ],
-    "tags": [],
+    "tags": [
+      "founder",
+      "developer"
+    ],
     "featured": false,
     "id": "people/yugene-lee",
     "title": "Yugene Lee",
@@ -8300,7 +8962,9 @@
     "added": "2026-12-09",
     "updated": "",
     "organizations": [],
-    "tags": [],
+    "tags": [
+      "developer"
+    ],
     "id": "people/yuki-tanaike",
     "title": "Yuki Tanaike",
     "path": "references/people/yuki-tanaike.md"
@@ -8327,7 +8991,11 @@
     "organizations": [
       "arkhost"
     ],
-    "tags": [],
+    "tags": [
+      "founder",
+      "developer",
+      "maintainer"
+    ],
     "featured": false,
     "id": "people/yuri-karamian",
     "title": "Yuri Karamian",
@@ -8351,7 +9019,9 @@
     "added": "2026-12-22",
     "updated": "",
     "organizations": [],
-    "tags": [],
+    "tags": [
+      "developer"
+    ],
     "featured": false,
     "id": "people/yuri-takhteyev",
     "title": "Yuri Takhteyev",
@@ -8374,7 +9044,10 @@
     "added": "2026-12-06",
     "updated": "2026-12-22",
     "organizations": [],
-    "tags": [],
+    "tags": [
+      "developer",
+      "maintainer"
+    ],
     "featured": false,
     "id": "people/zachary-schneirov",
     "title": "Zachary Schneirov",
@@ -8394,7 +9067,9 @@
     "added": "2026-12-11",
     "updated": "2026-12-22",
     "organizations": [],
-    "tags": [],
+    "tags": [
+      "developer"
+    ],
     "featured": false,
     "id": "people/zadam",
     "title": "zadam",
@@ -8421,7 +9096,9 @@
     "added": "2026-11-29",
     "updated": "2026-12-19",
     "organizations": [],
-    "tags": [],
+    "tags": [
+      "developer"
+    ],
     "featured": false,
     "id": "people/zef-hemel",
     "title": "Zef Hemel",

@@ -15,7 +15,8 @@ updated: 2026-12-19
 organizations:
   - datopian
 tags:
-  - 
+  - founder
+  - developer
 ---
 
 # Rufus Pollock

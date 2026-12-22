@@ -18,7 +18,9 @@ updated: 2026-12-19
 organizations:
   - zensical-llc
 tags:
-  -
+  - founder
+  - developer
+  - maintainer
 ---
 
 # Martin Donath

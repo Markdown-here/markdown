@@ -19,7 +19,8 @@ updated: 2026-12-19
 organizations:
   - 
 tags:
-  -
+  - developer
+  - writer
 ---
 
 # Marijn Haverbeke

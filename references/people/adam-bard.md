@@ -20,7 +20,8 @@ updated:
 organizations:
   - 
 tags:
-  - 
+  - developer
+  - writer
 ---
 
 # Adam Bard

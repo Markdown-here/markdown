@@ -16,7 +16,8 @@ updated: 2026-12-06
 organizations:
   - github
 tags:
-  - 
+  - founder
+  - developer
 ---
 
 # Tom Preston-Werner

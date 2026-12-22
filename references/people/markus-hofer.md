@@ -18,7 +18,8 @@ updated: 2026-12-06
 organizations:
   - bright-light
 tags:
-  -
+  - founder
+  - developer
 ---
 
 # Markus Hofer

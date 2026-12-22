@@ -22,7 +22,8 @@ updated:
 organizations:
   - 
 tags:
-  - 
+  - founder
+  - developer
 ---
 
 # Martin Haug

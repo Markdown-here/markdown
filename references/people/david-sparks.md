@@ -16,7 +16,7 @@ updated: 2026-11-30
 organizations:
   - 
 tags:
-  - 
+  - writer
 ---
 
 # David Sparks

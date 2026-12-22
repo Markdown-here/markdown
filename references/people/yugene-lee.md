@@ -17,7 +17,8 @@ updated: 2026-12-08
 organizations:
   - zantific
 tags:
-  -
+  - founder
+  - developer
 ---
 
 # Yugene Lee

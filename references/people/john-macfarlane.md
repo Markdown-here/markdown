@@ -23,7 +23,8 @@ updated: 2026-12-13
 organizations:
   - commonmark
 tags:
-  - 
+  - developer
+  - researcher
 ---
 
 # John MacFarlane

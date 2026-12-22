@@ -20,7 +20,8 @@ updated: 2026-12-19
 organizations:
   - commonmark
 tags:
-  - 
+  - founder
+  - developer
 ---
 
 # David Greenspan

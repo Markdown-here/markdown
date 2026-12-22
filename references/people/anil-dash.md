@@ -22,7 +22,7 @@ updated: 2026-12-13
 organizations:
   - eff
 tags:
-  -
+  - writer
 ---
 
 # Anil Dash

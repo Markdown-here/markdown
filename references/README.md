@@ -70,6 +70,7 @@ Each template also keeps its HAL_md-specific fields (`organizations`, `people`, 
 - **Platform:** `windows` `macos` `linux` `ios` `ipados` `android` `web` `cli`
 - **Kind (tools):** `tool` (always) `editor` `viewer` (reads Markdown, no editing) `notes` `converter` `linter` `renderer` `static-site` `diagram` `slides` `library` (code you build into your own app) `parser` (reads Markdown so other code can render or change it; usually goes with `library`)
 - **Resource type:** `spec` `guide` `course` (a set of lessons you work through, not a single video or article; also listed on the [Courses](https://markdown.here/courses/) page) `tutorial` `cheatsheet` `video` `book` `article` `ai` `service` (a hosted site you use, like JotBird)
+- **People:** `founder` (started a company or organization) `developer` (builds software) `writer` (writes, teaches, or makes videos, beyond a personal blog on the side) `maintainer` (keeps a project running, their own or one they took over, or is on its core team) `researcher` (works in research or at a university) `designer`. Use every one that the entry backs up, and leave `tags` empty when none fits.
 - **Cost:** `free` `paid` `freemium` `open-source`
 - **Use:** `offline` (works without an internet connection)
 - **Status:** `eol` (end of life: its own site or repository says it's discontinued, archived, or no longer maintained). The site shows it in red, and lists tools with it under Graveyard at the bottom of the Tools page.

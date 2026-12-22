@@ -18,7 +18,8 @@ updated:
 organizations:
   - 
 tags:
-  - 
+  - founder
+  - developer
 ---
 
 # Min Shen

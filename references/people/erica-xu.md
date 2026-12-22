@@ -14,7 +14,7 @@ updated: 2026-12-20
 organizations:
   - university-of-waterloo
 tags:
-  -
+  - founder
 ---
 
 # Erica Xu

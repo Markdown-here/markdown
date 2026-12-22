@@ -21,7 +21,8 @@ updated:
 organizations:
   - 
 tags:
-  - 
+  - founder
+  - developer
 ---
 
 # Thomas Leitner

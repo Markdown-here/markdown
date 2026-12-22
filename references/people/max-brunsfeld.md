@@ -19,7 +19,8 @@ updated: 2026-12-06
 organizations:
   - zed-industries
 tags:
-  -
+  - founder
+  - developer
 ---
 
 # Max Brunsfeld

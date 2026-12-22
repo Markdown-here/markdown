@@ -20,7 +20,7 @@ updated:
 organizations:
   - mazze-studios
 tags:
-  - 
+  - developer
 ---
 
 # Nitin Bartwal

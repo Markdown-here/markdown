@@ -16,7 +16,8 @@ updated: 2026-12-06
 organizations:
   - metaclassy
 tags:
-  - 
+  - founder
+  - developer
 ---
 
 # Jorge Pedroso

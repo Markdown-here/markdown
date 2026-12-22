@@ -17,7 +17,8 @@ updated:
 organizations:
   - 
 tags:
-  - 
+  - developer
+  - writer
 ---
 
 # Paul Thurrott

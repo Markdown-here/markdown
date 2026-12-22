@@ -17,7 +17,8 @@ updated:
 organizations:
   - lunaweb
 tags:
-  - 
+  - founder
+  - developer
 ---
 
 # Josias Montag

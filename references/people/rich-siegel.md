@@ -17,7 +17,8 @@ updated: 2026-12-06
 organizations:
   - bare-bones-software
 tags:
-  -
+  - founder
+  - developer
 ---
 
 # Rich Siegel

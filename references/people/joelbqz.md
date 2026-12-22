@@ -16,7 +16,8 @@ updated:
 organizations:
   - 
 tags:
-  - 
+  - developer
+  - designer
 ---
 
 # Joel

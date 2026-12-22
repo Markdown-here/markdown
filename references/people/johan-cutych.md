@@ -22,7 +22,7 @@ updated:
 organizations:
   - 
 tags:
-  - 
+  - founder
 ---
 
 # Johan Cutych

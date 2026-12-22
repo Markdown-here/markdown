@@ -21,7 +21,8 @@ updated: 2026-12-18
 organizations:
   - appmakes
 tags:
-  - 
+  - founder
+  - developer
 ---
 
 # Abner Lee

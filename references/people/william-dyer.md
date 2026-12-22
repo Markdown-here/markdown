@@ -14,7 +14,8 @@ updated: 2026-12-06
 organizations:
   - 
 tags:
-  - 
+  - developer
+  - writer
 ---
 
 # William Dyer

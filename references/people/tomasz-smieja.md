@@ -16,7 +16,7 @@ updated:
 organizations:
   - teze
 tags:
-  - 
+  - developer
 ---
 
 # Tomasz Smieja

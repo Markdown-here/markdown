@@ -15,7 +15,8 @@ updated: 2026-12-19
 organizations:
   - microsoft
 tags:
-  - 
+  - developer
+  - writer
 ---
 
 # Bob German

@@ -20,7 +20,7 @@ updated:
 organizations:
   - 
 tags:
-  -
+  - developer
 ---
 
 # Hasan Hasanli

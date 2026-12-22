@@ -14,7 +14,8 @@ updated: 2026-12-02
 organizations:
   - 
 tags:
-  - 
+  - developer
+  - writer
 ---
 
 # V. Subhash

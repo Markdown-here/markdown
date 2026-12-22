@@ -22,7 +22,7 @@ updated: 2026-12-13
 organizations:
   - 
 tags:
-  - 
+  - writer
 ---
 
 # Stone

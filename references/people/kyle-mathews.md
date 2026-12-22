@@ -15,7 +15,8 @@ updated: 2026-12-11
 organizations:
   - 
 tags:
-  - 
+  - founder
+  - developer
 ---
 
 # Kyle Mathews

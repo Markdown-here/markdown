@@ -21,7 +21,8 @@ organizations:
   - microsoft
   - university-of-waterloo
 tags:
-  - 
+  - developer
+  - researcher
 ---
 
 # Adam Fourney

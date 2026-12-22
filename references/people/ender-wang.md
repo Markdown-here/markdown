@@ -21,7 +21,7 @@ updated: 2026-12-14
 organizations:
   - 
 tags:
-  - 
+  - developer
 ---
 
 # Rui (Ender) Wang

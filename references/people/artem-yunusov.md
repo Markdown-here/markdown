@@ -12,7 +12,7 @@ updated:
 organizations:
   - 
 tags:
-  - 
+  - developer
 ---
 
 # Artem Yunusov

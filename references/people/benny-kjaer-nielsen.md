@@ -18,7 +18,7 @@ updated:
 organizations:
   - freron-software
 tags:
-  -
+  - developer
 ---
 
 # Benny Kjær Nielsen

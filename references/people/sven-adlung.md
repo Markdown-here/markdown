@@ -19,7 +19,8 @@ updated:
 organizations:
   - ueberdosis
 tags:
-  - 
+  - founder
+  - developer
 ---
 
 # Sven Adlung

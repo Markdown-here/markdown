@@ -19,7 +19,7 @@ organizations:
   - commonmark
   - github
 tags:
-  - 
+  - developer
 ---
 
 # Vicent Martí

@@ -16,7 +16,8 @@ updated: 2026-12-13
 organizations:
   - 
 tags:
-  - 
+  - founder
+  - developer
 ---
 
 # Adam Pavlisin

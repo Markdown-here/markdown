@@ -20,7 +20,8 @@ updated:
 organizations:
   - zensical-llc
 tags:
-  - 
+  - developer
+  - maintainer
 ---
 
 # Timothée Mazzucotelli

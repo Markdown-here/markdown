@@ -18,7 +18,7 @@ updated: 2026-12-06
 organizations:
   - shaking-the-habitual
 tags:
-  - 
+  - developer
 ---
 
 # Stuart Marshall

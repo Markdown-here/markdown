@@ -18,7 +18,8 @@ updated: 2026-12-22
 organizations:
   - 
 tags:
-  - 
+  - founder
+  - developer
 ---
 
 # Pedro Thomaz
