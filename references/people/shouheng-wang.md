@@ -7,7 +7,7 @@ aliases:
   - wyuhuan
 slug: shouheng-wang
 url: https://ailecode.com/
-image: https://avatars.githubusercontent.com/u/15926470?v=4
+image:
 github_id: Shouheng88
 x_id: _wyuhuan
 email: shouheng2022@gmail.com
@@ -15,7 +15,7 @@ medium: https://wyuhuan.medium.com
 state: active
 source: https://www.noteapps.ca/
 added: 2026-11-29
-updated: 2026-12-14
+updated: 2026-12-22
 organizations:
   - 
 tags:
