@@ -53,6 +53,7 @@ People who created, shaped, or teach Markdown. 263 entries, last updated 2026-12
 | [Brent Simmons](people/brent-simmons.md) | Person | active |  | <https://inessential.com/> |
 | [Brett Terpstra](people/brett-terpstra.md) | Person | active |  | <https://brettterpstra.com/> |
 | [Brian Casel](people/brian-casel.md) | Person | active |  | <https://briancasel.com/> |
+| [Bruno Monteiro](people/bruno-monteiro.md) | Person | active |  | <https://workingbruno.com/> |
 | [Bryan Jenks](people/bryan-jenks.md) | Person | active |  | <https://www.bryanjenks.dev/> |
 | [Bryan Paget](people/bryan-paget.md) | Person | active |  | <https://bryanpaget.com/> |
 | [Carsten Dominik](people/carsten-dominik.md) | Person | active |  | <https://staff.fnwi.uva.nl/c.dominik/> |
@@ -74,6 +75,7 @@ People who created, shaped, or teach Markdown. 263 entries, last updated 2026-12
 | [David Wolever](people/david-wolever.md) | Person | active |  | <https://github.com/wolever> |
 | [David Wong](people/david-wong.md) | Person | active |  | <https://www.davidwong.fr> |
 | [Denis Laca](people/denis-laca.md) | Person | active |  |  |
+| [Detlef Stern](people/detlef-stern.md) | Person | active |  | <https://t73f.de/> |
 | [Dmitry Shachnev](people/dmitry-shachnev.md) | Person | active |  | <https://mitya57.me/> |
 | [Dom Christie](people/dom-christie.md) | Person | active |  | <https://domchristie.co.uk/> |
 | [Dominik Biedebach](people/dominik-biedebach.md) | Person | active |  | <https://bdbch.com/> |
@@ -89,7 +91,6 @@ People who created, shaped, or teach Markdown. 263 entries, last updated 2026-12
 | [Fabrizio Rinaldi](people/fabrizio-rinaldi.md) | Person | active |  | <https://fabrizio.so/> |
 | [Fisker Cheung](people/fisker-cheung.md) | Person | active |  | <https://fiskercheung.com/> |
 | [Fletcher Penney](people/fletcher-penney.md) | Person | active |  | <https://fletcherpenney.net/> |
-| [Founder & CTO, amplified creations](people/pedro-thomaz.md) | Person | active |  | <https://pedrothomaz.pt/> |
 | [Gary Niemen](people/gary-niemen.md) | Person | active |  |  |
 | [George Browning](people/george-browning.md) | Person | active |  |  |
 | [Gerald Bauer](people/gerald-bauer.md) | Person | active |  | <https://mundimark.github.io/> |
@@ -102,6 +103,7 @@ People who created, shaped, or teach Markdown. 263 entries, last updated 2026-12
 | [hacksalot](people/hacksalot.md) | Person | active |  | <https://github.com/hacksalot> |
 | [Hans-Martin Ramsl](people/hans-martin-ramsl.md) | Person | active |  |  |
 | [Hasan Hasanli](people/hasan-hasanli.md) | Person | active |  | <https://bolm.app/> |
+| [Henry van den Broek](people/henry-van-den-broek.md) | Person | active |  | <https://www.henryvandenbroek.com/> |
 | [Hideaki Tanabe](people/hideaki-tanabe.md) | Person | active |  | <https://kaihatsubu.com/> |
 | [Ian Chen](people/ian-chen.md) | Person | active |  | <https://www.linkedin.com/in/ianchen83/> |
 | [Ian Shen](people/ian-shen.md) | Person | active |  | <https://github.com/2b3pro> |
@@ -195,13 +197,13 @@ People who created, shaped, or teach Markdown. 263 entries, last updated 2026-12
 | [Paul Chiu](people/paul-chiu.md) | Person | active |  | <https://paulchiu.net/> |
 | [Paul Thurrott](people/paul-thurrott.md) | Person | active |  | <https://www.thurrott.com/> |
 | [Paweł Leks](people/pawel-leks.md) | Person | active |  |  |
+| [Pedro Thomaz](people/pedro-thomaz.md) | Person | active |  | <https://pedrothomaz.pt/> |
 | [Peter Bokor](people/peter-bokor.md) | Person | active |  | <https://www.devslovecoffee.com/> |
 | [Peter Conrad](people/peter-conrad.md) | Person | active |  | <https://peterconrad.com/> |
 | [Peter Mukhortov](people/peter-mukhortov.md) | Person | active |  | <https://www.mukhortov.com/> |
 | [Peter N. Lewis](people/peter-n-lewis.md) | Person | active |  | <https://www.stairways.com/main/history> |
 | [Peter Sydén](people/peter-syden.md) | Person | active |  | <https://producing.se/team/> |
 | [Philip Okugbe](people/philip-okugbe.md) | Person | active |  |  |
-| [Professor, Hochschule Heilbronn](people/detlef-stern.md) | Person | active |  | <https://t73f.de/> |
 | [Purocean](people/purocean.md) | Person | active |  | <https://blog-purocean.vercel.app> |
 | [Ran Luo](people/ran-luo.md) | Person | active |  | <https://www.jocs.me/> |
 | [Raul Bloch](people/raul-bloch.md) | Person | active |  | <https://rblch.com/> |
@@ -226,7 +228,6 @@ People who created, shaped, or teach Markdown. 263 entries, last updated 2026-12
 | [Simon Wu](people/simon-wu.md) | Person | active |  | <https://www.simonwu.dev> |
 | [Sindre Sorhus](people/sindre-sorhus.md) | Person | active |  | <https://sindresorhus.com/> |
 | [Slavo Glinsky](people/slavo-glinsky.md) | Person | active |  | <https://www.slavoglinsky.com/> |
-| [Software engineer](people/henry-van-den-broek.md) | Person | active |  | <https://www.henryvandenbroek.com/> |
 | [Sri Venkateswaran](people/sri-venkateswaran.md) | Person | active |  | <https://github.com/srivenkateswaran6002> |
 | [Stefan Ålund](people/stefan-alund.md) | Person | active |  |  |
 | [Steph Ango](people/steph-ango.md) | Person | active |  | <https://stephango.com/> |
@@ -252,7 +253,6 @@ People who created, shaped, or teach Markdown. 263 entries, last updated 2026-12
 | [Tomasz Smieja](people/tomasz-smieja.md) | Person | active |  | <https://www.teze.app/> |
 | [Ultrabug](people/ultrabug.md) | Person | active |  | <https://www.ultrabug.fr> |
 | [Uttam Arinav](people/uttam-arinav.md) | Person | active |  | <https://uttamarinav.freedev.app> |
-| [UX designer](people/bruno-monteiro.md) | Person | active |  | <https://workingbruno.com/> |
 | [V. Subhash](people/v-subhash.md) | Person | active |  | <http://www.vsubhash.in/> |
 | [Vicent Martí](people/vicent-marti.md) | Person | active |  | <https://strn.cat/> |
 | [Viriya Reungwai](people/viriya-reungwai.md) | Person | active |  | <https://www.producthunt.com/@viriya_reungwai> |

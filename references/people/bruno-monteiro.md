@@ -5,7 +5,6 @@ last_name: Monteiro
 aliases:
   - workingbruno
 slug: bruno-monteiro
-title: UX designer
 url: https://workingbruno.com/
 image: https://avatars.githubusercontent.com/u/4186030?v=4
 email: workingbruno@proton.me
@@ -18,7 +17,7 @@ country: Portugal
 state: active
 source: tools/khi
 added: 2026-12-04
-updated: 2026-12-06
+updated: 2026-12-22
 organizations:
   - 
 tags:

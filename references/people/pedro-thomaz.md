@@ -5,7 +5,6 @@ last_name: Thomaz
 aliases:
   - 
 slug: pedro-thomaz
-title: Founder & CTO, amplified creations
 url: https://pedrothomaz.pt/
 image: https://pedrothomaz.pt/assets/img/pedro-thomaz-portrait-night-1120.webp
 email: ola@pedrothomaz.pt
@@ -15,7 +14,7 @@ country: Portugal
 state: active
 source: tools/coffee
 added: 2026-12-04
-updated: 2026-12-06
+updated: 2026-12-22
 organizations:
   - 
 tags:

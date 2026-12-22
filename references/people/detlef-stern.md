@@ -5,7 +5,6 @@ last_name: Stern
 aliases:
   - t73fde
 slug: detlef-stern
-title: Professor, Hochschule Heilbronn
 url: https://t73f.de/
 image: https://avatars.githubusercontent.com/u/830929?v=4
 github_id: t73fde
@@ -17,7 +16,7 @@ country: Germany
 state: active
 source: tools/zettelstore
 added: 2026-12-06
-updated: 2026-12-19
+updated: 2026-12-22
 organizations:
   - 
 tags:

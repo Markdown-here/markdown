@@ -2951,7 +2951,6 @@
       "workingbruno"
     ],
     "slug": "bruno-monteiro",
-    "title": "UX designer",
     "url": "https://workingbruno.com/",
     "image": "https://avatars.githubusercontent.com/u/4186030?v=4",
     "email": "workingbruno@proton.me",
@@ -2964,11 +2963,12 @@
     "state": "active",
     "source": "tools/khi",
     "added": "2026-12-04",
-    "updated": "2026-12-06",
+    "updated": "2026-12-22",
     "organizations": [],
     "tags": [],
     "featured": false,
     "id": "people/bruno-monteiro",
+    "title": "Bruno Monteiro",
     "path": "references/people/bruno-monteiro.md"
   },
   {
@@ -3515,7 +3515,6 @@
       "t73fde"
     ],
     "slug": "detlef-stern",
-    "title": "Professor, Hochschule Heilbronn",
     "url": "https://t73f.de/",
     "image": "https://avatars.githubusercontent.com/u/830929?v=4",
     "github_id": "t73fde",
@@ -3527,11 +3526,12 @@
     "state": "active",
     "source": "tools/zettelstore",
     "added": "2026-12-06",
-    "updated": "2026-12-19",
+    "updated": "2026-12-22",
     "organizations": [],
     "tags": [],
     "featured": false,
     "id": "people/detlef-stern",
+    "title": "Detlef Stern",
     "path": "references/people/detlef-stern.md"
   },
   {
@@ -4223,18 +4223,18 @@
       "hbroek"
     ],
     "slug": "henry-van-den-broek",
-    "title": "Software engineer",
     "url": "https://www.henryvandenbroek.com/",
     "image": "https://avatars.githubusercontent.com/u/17624088?v=4",
     "github_id": "hbroek",
     "state": "active",
     "source": "tools/wako",
     "added": "2026-12-04",
-    "updated": "2026-12-06",
+    "updated": "2026-12-22",
     "organizations": [],
     "tags": [],
     "featured": false,
     "id": "people/henry-van-den-broek",
+    "title": "Henry van den Broek",
     "path": "references/people/henry-van-den-broek.md"
   },
   {
@@ -6563,7 +6563,6 @@
     "last_name": "Thomaz",
     "aliases": [],
     "slug": "pedro-thomaz",
-    "title": "Founder & CTO, amplified creations",
     "url": "https://pedrothomaz.pt/",
     "image": "https://pedrothomaz.pt/assets/img/pedro-thomaz-portrait-night-1120.webp",
     "email": "ola@pedrothomaz.pt",
@@ -6573,11 +6572,12 @@
     "state": "active",
     "source": "tools/coffee",
     "added": "2026-12-04",
-    "updated": "2026-12-06",
+    "updated": "2026-12-22",
     "organizations": [],
     "tags": [],
     "featured": false,
     "id": "people/pedro-thomaz",
+    "title": "Pedro Thomaz",
     "path": "references/people/pedro-thomaz.md"
   },
   {

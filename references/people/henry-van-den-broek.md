@@ -5,14 +5,13 @@ last_name: van den Broek
 aliases:
   - hbroek
 slug: henry-van-den-broek
-title: Software engineer
 url: https://www.henryvandenbroek.com/
 image: https://avatars.githubusercontent.com/u/17624088?v=4
 github_id: hbroek
 state: active
 source: tools/wako
 added: 2026-12-04
-updated: 2026-12-06
+updated: 2026-12-22
 organizations:
   - 
 tags:
