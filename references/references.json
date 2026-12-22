@@ -1,6 +1,27 @@
 [
   {
     "type": "Organization",
+    "slug": "4worlds-dev",
+    "title": "4WORLDS.DEV",
+    "aliases": [
+      "4worlds Studio"
+    ],
+    "url": "https://4worlds.dev",
+    "github_id": "4worlds4w-svg",
+    "x_id": "accursed_share_",
+    "email": "studio@4worlds.dev",
+    "people": [],
+    "state": "active",
+    "source": "tools/inkwell",
+    "added": "2026-12-22",
+    "updated": "",
+    "tags": [],
+    "featured": false,
+    "id": "organizations/4worlds-dev",
+    "path": "references/organizations/4worlds-dev.md"
+  },
+  {
+    "type": "Organization",
     "slug": "agile-tortoise",
     "title": "Agile Tortoise",
     "aliases": [],
@@ -14380,9 +14401,15 @@
     "type": "App",
     "slug": "inkwell",
     "title": "Inkwell",
-    "aliases": [],
+    "aliases": [
+      "Inkwell Editor"
+    ],
     "url": "https://inkwell.4worlds.dev/",
-    "organizations": [],
+    "github_id": "4worlds4w-svg/inkwell",
+    "email": "studio@4worlds.dev",
+    "organizations": [
+      "4worlds-dev"
+    ],
     "people": [],
     "integrations": [],
     "state": "active",
@@ -14395,7 +14422,8 @@
       "windows",
       "macos",
       "linux",
-      "freemium"
+      "freemium",
+      "offline"
     ],
     "featured": false,
     "id": "tools/inkwell",

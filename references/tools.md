@@ -134,7 +134,7 @@ Editors, converters, libraries, and services. 417 entries, last updated 2026-12-
 | [iA Writer](tools/ia-writer.md) | App | active | `#editor` `#windows` `#macos` `#ios` `#android` `#linux` `#paid` `#offline` | <https://ia.net/writer> |
 | [Inkdrop](tools/inkdrop.md) | App | active | `#notes` `#windows` `#macos` `#linux` `#ios` `#android` `#paid` | <https://www.inkdrop.app/> |
 | [Inkio](tools/inkio.md) | App | active | `#notes` `#macos` `#free` | <https://apps.apple.com/us/app/id6453291713> |
-| [Inkwell](tools/inkwell.md) | App | active | `#editor` `#windows` `#macos` `#linux` `#freemium` | <https://inkwell.4worlds.dev/> |
+| [Inkwell](tools/inkwell.md) | App | active | `#editor` `#windows` `#macos` `#linux` `#freemium` `#offline` | <https://inkwell.4worlds.dev/> |
 | [Interactive Markdown Editor](tools/interactive-markdown-editor-wds.md) | App | active | `#editor` `#web` `#free` | <https://blog.webdevsimplified.com/2023-06/markdown-crash-course/#interactive-markdown-editor> |
 | [Jekyll](tools/jekyll.md) | App | active | `#static-site` `#cli` `#open-source` | <https://jekyllrb.com/> |
 | [Joplin](tools/joplin.md) | App | active | `#notes` `#editor` `#windows` `#macos` `#linux` `#ios` `#android` `#open-source` `#offline` | <https://joplinapp.org/> |
