@@ -499,7 +499,7 @@ a[class~="hx:bg-primary-600"]:is(:hover, :focus-visible) { background-color: var
 .mdh-mini-role { font-size: 0.875rem; line-height: 1.35; color: var(--mdh-muted); margin-top: 0.1rem; }
 .content .mdh-mini-role a { position: relative; z-index: 1; }
 
-/* Tag filter above the cards on Tools, People, and Organizations.
+/* Tag filter above the cards on Tools, People, Organizations, and tag pages.
    From layouts/_partials/tag-filter.html */
 .mdh-filter { margin: 1.25rem 0 1.5rem; }
 .mdh-filter[hidden], .mdh-filter [hidden], .content .mdh-filtered, .hextra-toc .mdh-filtered { display: none !important; }

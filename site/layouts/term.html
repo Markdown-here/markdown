@@ -23,6 +23,7 @@
           {{- end -}}
           {{- $related := slice -}}
           {{- range $t, $n := $counts }}{{ $related = $related | append (dict "tag" $t "n" $n) }}{{ end -}}
+          {{ partial "tag-filter.html" . }}
           <div class="mdh-tag-layout">
           <div class="mdh-cards">
             {{- range sort .Pages "Title" }}

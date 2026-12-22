@@ -1,4 +1,5 @@
-{{- /* Tag filter above the cards on the Tools, People, and Organizations lists.
+{{- /* Tag filter above the cards on the Tools, People, and Organizations lists,
+   and on tag pages like /tags/android/ with more than a few entries.
    Pick several tags: each one narrows the list to entries that have them all.
    Tap a tag again to drop just that one. Tags that would leave nothing are
    hidden, and the number on each tag is how many entries you'd see.
@@ -17,6 +18,7 @@
   const status = bar.querySelector("[aria-live]");
   const clear = bar.querySelector(".mdh-filter-clear");
   const SHOWN = 12; // tags before "more"
+  const FEW = 6; // with fewer cards than this, no filter
   const start = () => {
     const root = bar.parentElement;
     const cards = [...root.querySelectorAll(".mdh-cards > .mdh-card")].map((el) => ({
@@ -24,10 +26,11 @@
     }));
     const totals = new Map();
     cards.forEach((c) => c.tags.forEach((t) => totals.set(t, (totals.get(t) || 0) + 1)));
-    // Most used first. The order never changes, so tags don't jump around as you tap.
-    const tags = [...totals.keys()].sort((a, b) => totals.get(b) - totals.get(a) || a.localeCompare(b));
+    if (cards.length < FEW) return;
+    // Most used first, without tags that every card has (on a tag page, its own tag). The order never changes, so tags don't jump around as you tap.
+    const tags = [...totals.keys()].filter((t) => totals.get(t) < cards.length).sort((a, b) => totals.get(b) - totals.get(a) || a.localeCompare(b));
     if (!tags.length) return;
-    const picked = new Set(new URLSearchParams(location.search).getAll("tag").filter((t) => totals.has(t)));
+    const picked = new Set(new URLSearchParams(location.search).getAll("tag").filter((t) => tags.includes(t)));
     let open = false;
 
     const chips = new Map(tags.map((t) => {
@@ -86,9 +89,10 @@
     };
     clear.addEventListener("click", () => { picked.clear(); update(true); chips.get(tags[0]).focus(); });
     // Below the intro line, right above the first group of cards
-    const first = root.querySelector(".mdh-cards");
-    const heading = first.previousElementSibling;
-    (heading && heading.matches("h2") ? heading : first).before(bar);
+    // (on tag pages it's already in place)
+    const first = root.querySelector(":scope > .mdh-cards");
+    const heading = first && first.previousElementSibling;
+    if (first) (heading && heading.matches("h2") ? heading : first).before(bar);
     bar.hidden = false;
     update();
   };
