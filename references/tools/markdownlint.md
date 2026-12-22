@@ -8,7 +8,7 @@ url: https://github.com/DavidAnson/markdownlint
 state: active
 source: personal use
 added: 2026-11-22
-updated: 2026-11-24
+updated: 2026-12-22
 organizations:
   - 
 people:
@@ -28,6 +28,12 @@ tags:
 ## Summary
 
 Style and consistency checker for Markdown files; also available as a [VS Code](vs-code.md) extension.
+
+## Quotes
+
+> markdownlint uses the [micromark](micromark.md) parser and honors the [CommonMark](../resources/commonmark-spec.md) specification for Markdown. It additionally supports popular [GitHub Flavored Markdown (GFM)](../resources/gfm-spec.md) syntax like autolinks and tables as well as directives, footnotes, and math syntax - all implemented by micromark extensions. (Note that inline directives are not supported to avoid confusion due to over-matching.)
+>
+> From [1]
 
 ## References
 

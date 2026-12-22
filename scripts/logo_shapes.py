@@ -35,7 +35,7 @@ ROUND_ICONS = ["tools/gnu-emacs"]
 # below them stays see-through
 FILLED_MARKS = ["organizations/commonmark", "resources/commonmark-reference",
                 "resources/commonmark-spec", "resources/commonmark-tutorial",
-                "tools/mdx"]
+                "tools/markdownlint", "tools/mdx"]
 
 
 def is_app_icon(path):
