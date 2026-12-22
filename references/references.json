@@ -8186,6 +8186,7 @@
       "macos",
       "ios"
     ],
+    "featured": false,
     "id": "resources/a-book-called-markdown",
     "path": "references/resources/a-book-called-markdown.md"
   },
@@ -8208,6 +8209,7 @@
       "ios",
       "free"
     ],
+    "featured": false,
     "id": "resources/apple-notes-markdown-appleinsider",
     "path": "references/resources/apple-notes-markdown-appleinsider.md"
   },
@@ -8230,6 +8232,7 @@
       "article",
       "free"
     ],
+    "featured": false,
     "id": "resources/apple-notes-markdown-export-gruber",
     "path": "references/resources/apple-notes-markdown-export-gruber.md"
   },
@@ -8248,6 +8251,7 @@
     "tags": [
       "format"
     ],
+    "featured": false,
     "id": "resources/asciidoc",
     "path": "references/resources/asciidoc.md"
   },
@@ -8269,6 +8273,7 @@
       "guide",
       "free"
     ],
+    "featured": false,
     "id": "resources/awesome-markdown-editors",
     "path": "references/resources/awesome-markdown-editors.md"
   },
@@ -8289,6 +8294,7 @@
       "article",
       "free"
     ],
+    "featured": false,
     "id": "resources/backstage-techdocs-documentation-culture",
     "path": "references/resources/backstage-techdocs-documentation-culture.md"
   },
@@ -8312,6 +8318,7 @@
       "article",
       "linux"
     ],
+    "featured": false,
     "id": "resources/best-markdown-editors-linux-itsfoss",
     "path": "references/resources/best-markdown-editors-linux-itsfoss.md"
   },
@@ -8340,6 +8347,7 @@
     "tags": [
       "book"
     ],
+    "featured": false,
     "id": "resources/commonmark-ready-reference",
     "path": "references/resources/commonmark-ready-reference.md"
   },
@@ -8362,6 +8370,7 @@
       "beginner",
       "free"
     ],
+    "featured": false,
     "id": "resources/commonmark-reference",
     "path": "references/resources/commonmark-reference.md"
   },
@@ -8386,6 +8395,7 @@
       "free",
       "open-source"
     ],
+    "featured": false,
     "id": "resources/commonmark-spec",
     "path": "references/resources/commonmark-spec.md"
   },
@@ -8409,6 +8419,7 @@
       "beginner",
       "free"
     ],
+    "featured": false,
     "id": "resources/commonmark-tutorial",
     "path": "references/resources/commonmark-tutorial.md"
   },
@@ -8435,6 +8446,7 @@
       "commonmark",
       "free"
     ],
+    "featured": false,
     "id": "resources/commonmark-vs-gfm-formatarc",
     "path": "references/resources/commonmark-vs-gfm-formatarc.md"
   },
@@ -8453,6 +8465,7 @@
     "added": "2026-12-05",
     "updated": "",
     "tags": [],
+    "featured": false,
     "id": "resources/custom-css-mermaid-flow-charts-jenks",
     "path": "references/resources/custom-css-mermaid-flow-charts-jenks.md"
   },
@@ -8474,6 +8487,7 @@
       "spec",
       "free"
     ],
+    "featured": false,
     "id": "resources/daring-fireball-markdown",
     "path": "references/resources/daring-fireball-markdown.md"
   },
@@ -8496,6 +8510,7 @@
       "article",
       "history"
     ],
+    "featured": false,
     "id": "resources/dive-into-markdown",
     "path": "references/resources/dive-into-markdown.md"
   },
@@ -8520,6 +8535,7 @@
       "history",
       "free"
     ],
+    "featured": false,
     "id": "resources/epic-story-of-markdown-vergecast",
     "path": "references/resources/epic-story-of-markdown-vergecast.md"
   },
@@ -8541,6 +8557,7 @@
       "beginner",
       "free"
     ],
+    "featured": false,
     "id": "resources/flywrite-markdown-glossary",
     "path": "references/resources/flywrite-markdown-glossary.md"
   },
@@ -8560,6 +8577,7 @@
       "guide",
       "free"
     ],
+    "featured": false,
     "id": "resources/fossil-markdown-overview",
     "path": "references/resources/fossil-markdown-overview.md"
   },
@@ -8585,6 +8603,7 @@
       "beginner",
       "cheatsheet"
     ],
+    "featured": false,
     "id": "resources/getting-started-with-markdown",
     "path": "references/resources/getting-started-with-markdown.md"
   },
@@ -8606,6 +8625,7 @@
       "spec",
       "free"
     ],
+    "featured": false,
     "id": "resources/gfm-spec",
     "path": "references/resources/gfm-spec.md"
   },
@@ -8627,6 +8647,7 @@
       "guide",
       "free"
     ],
+    "featured": false,
     "id": "resources/github-basic-writing-syntax",
     "path": "references/resources/github-basic-writing-syntax.md"
   },
@@ -8649,6 +8670,7 @@
       "tutorial",
       "beginner"
     ],
+    "featured": false,
     "id": "resources/github-for-beginners-markdown",
     "path": "references/resources/github-for-beginners-markdown.md"
   },
@@ -8670,6 +8692,7 @@
       "article",
       "history"
     ],
+    "featured": false,
     "id": "resources/how-markdown-took-over-the-world",
     "path": "references/resources/how-markdown-took-over-the-world.md"
   },
@@ -8694,6 +8717,7 @@
       "article",
       "beginner"
     ],
+    "featured": false,
     "id": "resources/how-to-use-markdown",
     "path": "references/resources/how-to-use-markdown.md"
   },
@@ -8717,6 +8741,7 @@
       "ios",
       "free"
     ],
+    "featured": false,
     "id": "resources/import-markdown-into-apple-notes-video",
     "path": "references/resources/import-markdown-into-apple-notes-video.md"
   },
@@ -8739,6 +8764,7 @@
       "article",
       "history"
     ],
+    "featured": false,
     "id": "resources/introducing-markdown",
     "path": "references/resources/introducing-markdown.md"
   },
@@ -8761,6 +8787,7 @@
       "web",
       "freemium"
     ],
+    "featured": false,
     "id": "resources/jotbird",
     "path": "references/resources/jotbird.md"
   },
@@ -8784,6 +8811,7 @@
       "beginner",
       "free"
     ],
+    "featured": false,
     "id": "resources/learn-markdown-in-y-minutes",
     "path": "references/resources/learn-markdown-in-y-minutes.md"
   },
@@ -8807,6 +8835,7 @@
       "microsoft",
       "free"
     ],
+    "featured": false,
     "id": "resources/learn-markdown-reference",
     "path": "references/resources/learn-markdown-reference.md"
   },
@@ -8834,6 +8863,7 @@
     "tags": [
       "book"
     ],
+    "featured": false,
     "id": "resources/learning-markdown",
     "path": "references/resources/learning-markdown.md"
   },
@@ -8860,6 +8890,7 @@
       "ai",
       "free"
     ],
+    "featured": false,
     "id": "resources/llms-txt",
     "path": "references/resources/llms-txt.md"
   },
@@ -8889,6 +8920,7 @@
       "macos",
       "ios"
     ],
+    "featured": false,
     "id": "resources/macsparky-markdown-field-guide",
     "path": "references/resources/macsparky-markdown-field-guide.md"
   },
@@ -8911,6 +8943,7 @@
       "article",
       "history"
     ],
+    "featured": false,
     "id": "resources/marcia-marcia-markdown",
     "path": "references/resources/marcia-marcia-markdown.md"
   },
@@ -8933,6 +8966,7 @@
       "article",
       "history"
     ],
+    "featured": false,
     "id": "resources/markdown-1-0",
     "path": "references/resources/markdown-1-0.md"
   },
@@ -8959,6 +8993,7 @@
     "tags": [
       "book"
     ],
+    "featured": false,
     "id": "resources/markdown-101-ramsl",
     "path": "references/resources/markdown-101-ramsl.md"
   },
@@ -8982,6 +9017,7 @@
       "style-guide",
       "microsoft"
     ],
+    "featured": false,
     "id": "resources/markdown-best-practices-microsoft",
     "path": "references/resources/markdown-best-practices-microsoft.md"
   },
@@ -9004,6 +9040,7 @@
     "tags": [
       "cheatsheet"
     ],
+    "featured": false,
     "id": "resources/markdown-cheat-sheet-wds",
     "path": "references/resources/markdown-cheat-sheet-wds.md"
   },
@@ -9023,6 +9060,7 @@
       "article",
       "free"
     ],
+    "featured": false,
     "id": "resources/markdown-considered-harmful",
     "path": "references/resources/markdown-considered-harmful.md"
   },
@@ -9045,6 +9083,7 @@
       "beginner",
       "free"
     ],
+    "featured": false,
     "id": "resources/markdown-course",
     "path": "references/resources/markdown-course.md"
   },
@@ -9067,6 +9106,7 @@
       "tutorial",
       "free"
     ],
+    "featured": false,
     "id": "resources/markdown-crash-course-jenks",
     "path": "references/resources/markdown-crash-course-jenks.md"
   },
@@ -9092,6 +9132,7 @@
       "tutorial",
       "free"
     ],
+    "featured": false,
     "id": "resources/markdown-crash-course-wds",
     "path": "references/resources/markdown-crash-course-wds.md"
   },
@@ -9117,6 +9158,7 @@
       "tutorial",
       "free"
     ],
+    "featured": false,
     "id": "resources/markdown-crash-course-wds-video",
     "path": "references/resources/markdown-crash-course-wds-video.md"
   },
@@ -9138,6 +9180,7 @@
       "style-guide",
       "free"
     ],
+    "featured": false,
     "id": "resources/markdown-documentation-best-practices-ibm",
     "path": "references/resources/markdown-documentation-best-practices-ibm.md"
   },
@@ -9164,6 +9207,7 @@
     "tags": [
       "book"
     ],
+    "featured": false,
     "id": "resources/markdown-dreams",
     "path": "references/resources/markdown-dreams.md"
   },
@@ -9186,6 +9230,7 @@
       "cheatsheet",
       "free"
     ],
+    "featured": false,
     "id": "resources/markdown-guide",
     "path": "references/resources/markdown-guide.md"
   },
@@ -9216,6 +9261,7 @@
       "ai",
       "free"
     ],
+    "featured": false,
     "id": "resources/markdown-heaven",
     "path": "references/resources/markdown-heaven.md"
   },
@@ -9239,6 +9285,7 @@
       "article",
       "microsoft"
     ],
+    "featured": false,
     "id": "resources/markdown-in-onedrive-and-sharepoint",
     "path": "references/resources/markdown-in-onedrive-and-sharepoint.md"
   },
@@ -9261,6 +9308,7 @@
       "article",
       "history"
     ],
+    "featured": false,
     "id": "resources/markdown-licensing",
     "path": "references/resources/markdown-licensing.md"
   },
@@ -9285,6 +9333,7 @@
       "beginner",
       "free"
     ],
+    "featured": false,
     "id": "resources/markdown-manual-zapier",
     "path": "references/resources/markdown-manual-zapier.md"
   },
@@ -9305,6 +9354,7 @@
     "tags": [
       "free"
     ],
+    "featured": false,
     "id": "resources/markdown-mark",
     "path": "references/resources/markdown-mark.md"
   },
@@ -9327,6 +9377,7 @@
       "book",
       "paid"
     ],
+    "featured": false,
     "id": "resources/markdown-mode-book",
     "path": "references/resources/markdown-mode-book.md"
   },
@@ -9348,6 +9399,7 @@
       "cheatsheet",
       "yaml"
     ],
+    "featured": false,
     "id": "resources/markdown-yaml-cheat-sheet",
     "path": "references/resources/markdown-yaml-cheat-sheet.md"
   },
@@ -9376,6 +9428,7 @@
       "guide",
       "free"
     ],
+    "featured": false,
     "id": "resources/markdownlist",
     "path": "references/resources/markdownlist.md"
   },
@@ -9396,6 +9449,7 @@
       "article",
       "slides"
     ],
+    "featured": false,
     "id": "resources/marp-vs-revealjs-classmethod",
     "path": "references/resources/marp-vs-revealjs-classmethod.md"
   },
@@ -9421,6 +9475,7 @@
       "cheatsheet",
       "free"
     ],
+    "featured": false,
     "id": "resources/md-handbook",
     "path": "references/resources/md-handbook.md"
   },
@@ -9441,6 +9496,7 @@
       "ai",
       "free"
     ],
+    "featured": false,
     "id": "resources/open-knowledge-format",
     "path": "references/resources/open-knowledge-format.md"
   },
@@ -9462,6 +9518,7 @@
       "android",
       "how-to"
     ],
+    "featured": false,
     "id": "resources/opening-md-files-on-android",
     "path": "references/resources/opening-md-files-on-android.md"
   },
@@ -9482,6 +9539,7 @@
     "tags": [
       "format"
     ],
+    "featured": false,
     "id": "resources/org-mode",
     "path": "references/resources/org-mode.md"
   },
@@ -9503,6 +9561,7 @@
       "video",
       "microsoft"
     ],
+    "featured": false,
     "id": "resources/power-automate-markdown-to-html",
     "path": "references/resources/power-automate-markdown-to-html.md"
   },
@@ -9529,6 +9588,7 @@
     "tags": [
       "book"
     ],
+    "featured": false,
     "id": "resources/professional-markdown",
     "path": "references/resources/professional-markdown.md"
   },
@@ -9548,6 +9608,7 @@
       "guide",
       "free"
     ],
+    "featured": false,
     "id": "resources/quarto-markdown-basics",
     "path": "references/resources/quarto-markdown-basics.md"
   },
@@ -9566,6 +9627,7 @@
     "tags": [
       "community"
     ],
+    "featured": false,
     "id": "resources/r-markdown",
     "path": "references/resources/r-markdown.md"
   },
@@ -9589,6 +9651,7 @@
       "free",
       "open-source"
     ],
+    "featured": false,
     "id": "resources/roam-markdown-cheatsheet",
     "path": "references/resources/roam-markdown-cheatsheet.md"
   },
@@ -9609,6 +9672,7 @@
       "article",
       "free"
     ],
+    "featured": false,
     "id": "resources/say-yes-to-markdown-no-to-ms-word",
     "path": "references/resources/say-yes-to-markdown-no-to-ms-word.md"
   },
@@ -9630,6 +9694,7 @@
       "slides",
       "guide"
     ],
+    "featured": false,
     "id": "resources/slidev-vs-marp-vs-revealjs",
     "path": "references/resources/slidev-vs-marp-vs-revealjs.md"
   },
@@ -9650,6 +9715,7 @@
     "tags": [
       "format"
     ],
+    "featured": false,
     "id": "resources/textile",
     "path": "references/resources/textile.md"
   },
@@ -9673,6 +9739,7 @@
     "tags": [
       "article"
     ],
+    "featured": false,
     "id": "resources/the-eternal-truth-of-markdown",
     "path": "references/resources/the-eternal-truth-of-markdown.md"
   },
@@ -9699,6 +9766,7 @@
     "tags": [
       "book"
     ],
+    "featured": false,
     "id": "resources/the-markdown-guide-book",
     "path": "references/resources/the-markdown-guide-book.md"
   },
@@ -9723,6 +9791,7 @@
       "tutorial",
       "beginner"
     ],
+    "featured": false,
     "id": "resources/tiny-markdown-course",
     "path": "references/resources/tiny-markdown-course.md"
   },
@@ -9744,6 +9813,7 @@
     "tags": [
       "article"
     ],
+    "featured": false,
     "id": "resources/unordered-lists-in-markdown",
     "path": "references/resources/unordered-lists-in-markdown.md"
   },
@@ -9770,6 +9840,7 @@
     "tags": [
       "book"
     ],
+    "featured": false,
     "id": "resources/using-markdown",
     "path": "references/resources/using-markdown.md"
   },
@@ -9792,6 +9863,7 @@
       "beginner",
       "free"
     ],
+    "featured": false,
     "id": "resources/what-is-markdown-markdownpaper",
     "path": "references/resources/what-is-markdown-markdownpaper.md"
   },
@@ -9814,6 +9886,7 @@
       "article",
       "beginner"
     ],
+    "featured": false,
     "id": "resources/what-is-markdown-vivaldi",
     "path": "references/resources/what-is-markdown-vivaldi.md"
   },
@@ -9836,6 +9909,7 @@
       "article",
       "microsoft"
     ],
+    "featured": false,
     "id": "resources/whats-up-with-markdown",
     "path": "references/resources/whats-up-with-markdown.md"
   },
@@ -9862,6 +9936,7 @@
     "tags": [
       "book"
     ],
+    "featured": false,
     "id": "resources/writing-in-markdown",
     "path": "references/resources/writing-in-markdown.md"
   },
@@ -9881,6 +9956,7 @@
       "spec",
       "yaml"
     ],
+    "featured": false,
     "id": "resources/yaml",
     "path": "references/resources/yaml.md"
   },

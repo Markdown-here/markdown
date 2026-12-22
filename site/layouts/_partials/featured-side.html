@@ -1,13 +1,18 @@
-{{- /* The right-hand column on the People list page: the featured people
-   (`featured: yes` in references.json) as small cards: photo, name, and tagline, in place of the
-   empty table of contents, ranked by `featured_order:` (people without one
+{{- /* The right-hand column on the People and Organizations list pages. Takes the
+   section name, "people" or "organizations". Shows the featured entries
+   (`featured: yes` in references.json) as small cards: photo or logo, name, and tagline, in place of the
+   empty table of contents, ranked by `featured_order:` (entries without one
    come after, by name). It shows 7 at a time; the < > buttons beside the
    heading page through the rest. < hides on the first page, > on the last. Uses Hextra's toc column classes so it sits in the
    same place and hides on narrow screens. Styles in custom.css (.mdh-side). */ -}}
 {{- $hide := site.Params.hideStates | default slice -}}
-{{- $people := slice -}}
+{{- $section := . -}}
+{{- $note := dict
+  "people" "The people who created Markdown and wrote its specs, plus makers and teachers whose tools and guides many people use."
+  "organizations" "The groups behind Markdown's specs and the tools many people use." -}}
+{{- $entries := slice -}}
 {{- range resources.Get "src/references/references.json" | transform.Unmarshal -}}
-  {{- if and .featured (hasPrefix .id "people/") (not (in $hide .state)) -}}
+  {{- if and .featured (hasPrefix .id (printf "%s/" $section)) (not (in $hide .state)) -}}
     {{- $photo := .image | default (partial "logo-path.html" .id) -}}
     {{- /* A few words: `tagline:`, or else the first sentence of the Bio */ -}}
     {{- $entry := partial "parse.html" (resources.Get (printf "src/%s" .path)).Content -}}
@@ -18,28 +23,28 @@
     {{- with $entry.fm.tagline -}}{{- $desc = . -}}{{- end -}}
     {{- /* Sort key: the order number, zero-padded, else "z" and the name */ -}}
     {{- $key := cond (gt (int ($entry.fm.featured_order | default 0)) 0) (printf "%04d" (int $entry.fm.featured_order)) (printf "z%s" (lower .title)) -}}
-    {{- $people = $people | append (dict "sort" $key "title" .title "href" (relURL (printf "%s/" .id)) "photo" $photo "desc" $desc) -}}
+    {{- $entries = $entries | append (dict "sort" $key "title" .title "href" (relURL (printf "%s/" .id)) "photo" $photo "desc" $desc) -}}
   {{- end -}}
 {{- end -}}
-<nav class="hextra-toc hx:order-last hx:hidden hx:w-64 hx:shrink-0 hx:xl:block hx:print:hidden hx:px-4" aria-label="Featured people">
-  {{- with $people }}
+<nav class="hextra-toc hx:order-last hx:hidden hx:w-64 hx:shrink-0 hx:xl:block hx:print:hidden hx:px-4" aria-label="Featured {{ $section }}">
+  {{- with $entries }}
   <div class="mdh-side hextra-scrollbar hx:sticky hx:top-[var(--hextra-navbar-height)] hx:overflow-y-auto hx:pt-6 hx:pb-8 hx:text-sm hx:max-h-[calc(100vh-var(--hextra-navbar-height))]">
     {{- $per := 7 }}
     <div class="mdh-side-head">
-      <p class="mdh-side-title">Featured people</p>
+      <p class="mdh-side-title">Featured {{ $section }}</p>
       {{- if gt (len .) $per }}
       <span class="mdh-side-pager">
-        <button type="button" data-step="-1" aria-label="Previous featured people" hidden><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg></button>
-        <button type="button" data-step="1" aria-label="Next featured people"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button>
+        <button type="button" data-step="-1" aria-label="Previous featured {{ $section }}" hidden><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg></button>
+        <button type="button" data-step="1" aria-label="Next featured {{ $section }}"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button>
       </span>
       {{- end }}
     </div>
-    <p class="mdh-side-note">The people who created Markdown and wrote its specs, plus makers and teachers whose tools and guides many people use.</p>
+    <p class="mdh-side-note">{{ index $note $section }}</p>
     <ul data-per="{{ $per }}">
       {{- range $i, $p := sort . "sort" }}
       {{- with $p }}
       <li{{ if ge $i $per }} hidden{{ end }}><a href="{{ .href }}">
-        {{- with .photo }}<img src="{{ if hasPrefix . "/" }}{{ relURL (strings.TrimPrefix "/" .) }}{{ else }}{{ . }}{{ end }}" alt="" width="44" height="44" loading="lazy" referrerpolicy="no-referrer">{{ else }}<span class="mdh-side-nophoto"></span>{{ end -}}
+        {{- with .photo }}<img{{ if ne $section "people" }} class="mdh-side-logo"{{ end }} src="{{ if hasPrefix . "/" }}{{ relURL (strings.TrimPrefix "/" .) }}{{ else }}{{ . }}{{ end }}" alt="" width="44" height="44" loading="lazy" referrerpolicy="no-referrer">{{ else }}<span class="mdh-side-nophoto{{ if ne $section "people" }} mdh-side-logo{{ end }}"></span>{{ end -}}
         <span class="mdh-side-text"><span class="mdh-side-name">{{ .title }}</span>{{ with .desc }}<span class="mdh-side-desc">{{ . }}</span>{{ end }}</span></a></li>
       {{- end }}
       {{- end }}

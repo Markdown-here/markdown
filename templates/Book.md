@@ -14,6 +14,7 @@ format:
 read: 
 rating: 
 state: draft
+featured: no
 best_for: 
 source: 
 added: 

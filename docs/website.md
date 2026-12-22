@@ -103,7 +103,7 @@ Under `pages` in `hugo.yaml`, keyed by the file's repo path:
 - `title` replaces the `# heading`. The exercises need this, because their heading is the meeting's name.
 - `after: exercise` puts the page right after the `exercise` lesson. `order` sorts pages that follow the same lesson.
 - `weight` sets a place directly: lessons are 10, 20, 30, and so on, so `100000` means last. In a reference section, `weight: 1` puts a page first.
-- `list: resources` with a `summary` pins a page to the top of that reference list, the way "What works where" is.
+- `list: resources` with a `summary` pins a page to the top of that reference list, the way "What works where" is. Add `featured: true` to give it a green star and put it first in the Featured group.
 
 ### Add a course
 

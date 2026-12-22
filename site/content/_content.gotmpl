@@ -149,6 +149,10 @@
              short list of links instead of cards. */ -}}
         {{- $groups = slice (dict "types" slice "best" "spec" "title" "Canonical specs") (dict "types" slice "best" "authoring" "title" "Practical authoring") (dict "types" slice "best" "history" "title" "Historical context") (dict "types" slice "best" "directory" "title" "Directories and other links" "links" true) -}}
       {{- end -}}
+      {{- /* Pages with groups: the featured entries (`featured: yes`) come first, in a
+           group of their own, and aren't repeated in the groups below */ -}}
+      {{- $grouped := gt (len $groups) 1 -}}
+      {{- if $grouped -}}{{- $groups = slice (dict "types" slice "title" "Featured" "featured" true) | append $groups -}}{{- end -}}
       {{- /* Count and last updated date, from the same build output as the home page cards */ -}}
       {{- $stats := partial "ref-stats.html" $folder -}}
       {{- with $stats.count -}}
@@ -157,19 +161,26 @@
       {{- $out := slice $intro -}}
       {{- /* Pinned pages: our own, so they carry the markdown.here M↓ */ -}}
       {{- $pinned := slice -}}
+      {{- $pinnedFeatured := slice -}}
       {{- range $key, $page := site.Params.pages -}}
         {{- if eq $page.list $folder -}}
           {{- $p := partial "site-path.html" $key -}}
           {{- $desc := $page.summary | default "" | replaceRE `\[([^\]]+)\]\([^)]*\)` "$1" -}}
-          {{- $pinned = $pinned | append (partial "card.html" (dict "href" (relURL (printf "%s/" $p.path)) "title" $page.title "desc" $desc "tags" slice "logo" "/media/logos/site/markdown-here.svg")) -}}
+          {{- $card := partial "card.html" (dict "href" (relURL (printf "%s/" $p.path)) "title" $page.title "desc" $desc "tags" slice "logo" "/media/logos/site/markdown-here.svg" "featured" $page.featured) -}}
+          {{- /* With `featured: true`, a pinned page leads the Featured group instead */ -}}
+          {{- if and $grouped $page.featured -}}
+            {{- $pinnedFeatured = $pinnedFeatured | append (dict "sort" (printf "0 %s" (lower $page.title)) "card" $card) -}}
+          {{- else -}}
+            {{- $pinned = $pinned | append $card -}}
+          {{- end -}}
         {{- end -}}
       {{- end -}}
       {{- with $pinned }}{{ $out = $out | append "" (printf `<div class="mdh-cards">%s</div>` (delimit . "")) }}{{ end -}}
       {{- range $groups -}}
         {{- $g := . -}}
-        {{- $cards := slice -}}
+        {{- $cards := cond (default false $g.featured) $pinnedFeatured slice -}}
         {{- range $refs -}}
-          {{- if and (hasPrefix .id (printf "%s/" $folder)) (or (not $g.types) (in $g.types .type)) (or (not $g.best) (eq .best_for $g.best)) (not (in $hide .state)) -}}
+          {{- if and (hasPrefix .id (printf "%s/" $folder)) (or (not $g.types) (in $g.types .type)) (or (not $g.best) (eq .best_for $g.best)) (or (not $grouped) (eq (default false .featured) (default false $g.featured))) (not (in $hide .state)) -}}
             {{- $e := . -}}
             {{- $entry := partial "parse.html" (resources.Get (printf "src/%s" $e.path)).Content -}}
             {{- $summary := partial "summary.html" $entry.body | replaceRE `\[([^\]]+)\]\([^)]*\)` "$1" | replaceRE "[`*]" "" -}}
@@ -180,8 +191,8 @@
             {{- /* `card:` in an entry's frontmatter replaces the first-sentence card text */ -}}
             {{- with $entry.fm.card -}}{{- $summary = . -}}{{- end -}}
             {{- $card := partial "card.html" (dict "href" (relURL (printf "%s/" $e.id)) "title" $e.title "desc" $summary "tags" ($e.tags | default slice) "logo" (partial "logo-path.html" $e.id) "photo" (cond (hasPrefix $e.id "people/") ($e.image | default "") "") "featured" $e.featured) -}}
-            {{- /* People: featured first, then the rest, each alphabetical */ -}}
-            {{- $first := cond (and (eq $folder "people") (eq (printf "%v" $e.featured) "true")) "0" "1" -}}
+            {{- /* Featured first, then the rest, each alphabetical */ -}}
+            {{- $first := cond (eq (printf "%v" $e.featured) "true") "0" "1" -}}
             {{- if $g.links -}}{{- $card = printf `<li><a href="%s">%s</a></li>` (relURL (printf "%s/" $e.id)) (htmlEscape $e.title) -}}{{- end -}}
             {{- $cards = $cards | append (dict "sort" (printf "%s %s" $first (lower $e.title)) "card" $card) -}}
           {{- end -}}

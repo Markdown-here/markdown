@@ -28,7 +28,9 @@ SECTIONS = {
 # Types that often have no single canonical URL.
 URL_OPTIONAL = {"Person", "Book"}
 # `featured: yes` highlights an entry on the site. Default no.
-FEATURED_SECTIONS = {"people", "organizations", "tools"}
+FEATURED_SECTIONS = {"people", "organizations", "tools", "resources"}
+# Sections whose page lists featured entries in the right column, ranked by `featured_order`.
+ORDERED_SECTIONS = {"people", "organizations"}
 # `best_for` sorts resources into the groups on the Resources page. `directory`
 # entries (lists of tools, communities, related formats) go in a short footnote.
 BEST_FOR = {
@@ -118,11 +120,11 @@ def collect():
                 errors.append(f"{where}: featured must be yes or no")
             elif featured is True and folder not in FEATURED_SECTIONS:
                 errors.append(f"{where}: featured is only for {', '.join(sorted(FEATURED_SECTIONS))}")
-            # `featured_order` ranks featured people in the People page's right column.
+            # `featured_order` ranks featured entries in the People and Organizations pages' right column.
             order = e.get("featured_order", "")
-            if order != "" and (folder != "people" or featured is not True or isinstance(order, bool)
+            if order != "" and (folder not in ORDERED_SECTIONS or featured is not True or isinstance(order, bool)
                                 or not isinstance(order, int) or order < 1):
-                errors.append(f"{where}: featured_order must be a whole number from 1, on featured people only")
+                errors.append(f"{where}: featured_order must be a whole number from 1, on featured people and organizations only")
             if folder in FEATURED_SECTIONS:
                 e["featured"] = featured is True
             else:
