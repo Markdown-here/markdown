@@ -177,6 +177,18 @@
           {{- end -}}
         {{- end -}}
       {{- end -}}
+      {{- /* Resources: our own featured courses are in the Featured group, right after
+           the pinned pages (the space in their sort key comes before 0). Their title,
+           `card` text, and `featured_order` come from each course's _index.md */ -}}
+      {{- if eq $folder "resources" -}}
+        {{- range site.Params.courses -}}
+          {{- $fm := (partial "parse.html" (os.ReadFile (printf "site/content/%s/_index.md" .path))).fm -}}
+          {{- if $fm.featured -}}
+            {{- $card := partial "card.html" (dict "href" (relURL (printf "%s/" .path)) "title" $fm.title "desc" $fm.card "tags" slice "logo" "/media/logos/site/markdown-here.svg" "featured" true) -}}
+            {{- $pinnedFeatured = $pinnedFeatured | append (dict "sort" (printf "00 %04d" (int $fm.featured_order)) "card" $card) -}}
+          {{- end -}}
+        {{- end -}}
+      {{- end -}}
       {{- with $pinned }}{{ $out = $out | append "" (printf `<div class="mdh-cards">%s</div>` (delimit . "")) }}{{ end -}}
       {{- range $groups -}}
         {{- $g := . -}}
