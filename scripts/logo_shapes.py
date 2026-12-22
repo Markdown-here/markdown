@@ -25,6 +25,9 @@ ROOT = Path(__file__).resolve().parent.parent
 LOGOS = ROOT / "media" / "logos"
 OUT = LOGOS / "icons.json"
 
+# Pillow can't read SVGs, so list the ones that are full app icons by hand
+SVG_ICONS = ["tools/gatsby"]
+
 
 def is_app_icon(path):
     with Image.open(path) as im:
@@ -53,7 +56,8 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--check", action="store_true")
     args = ap.parse_args()
-    ids = sorted(f"{p.parent.name}/{p.stem}" for p in LOGOS.glob("*/*.png") if is_app_icon(p))
+    ids = [f"{p.parent.name}/{p.stem}" for p in LOGOS.glob("*/*.png") if is_app_icon(p)]
+    ids = sorted(ids + SVG_ICONS)
     text = json.dumps(ids, indent=1) + "\n"
     if args.check:
         if not OUT.exists() or OUT.read_text(encoding="utf-8") != text:

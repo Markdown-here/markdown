@@ -13,7 +13,7 @@ The icons on the site's cards: tools, resources, people, and organizations. Each
 
 To add one, save it in its section's folder as `<slug>.svg`, `<slug>.png`, or `<slug>.jpg` and note the source below.
 
-- **Background:** logos sit on a white tile so dark marks stay readable. A full app icon (rounded or round, with see-through corners) skips the tile. After adding or replacing a PNG, run `python scripts/logo_shapes.py` to update the list of those icons in `icons.json`. A white logo on a see-through background needs a dark background of its own (the site's `#001e2b`), or it disappears on the tile.
+- **Background:** logos sit on a white tile so dark marks stay readable. A full app icon (rounded or round, with see-through corners) skips the tile. After adding or replacing a PNG, run `python scripts/logo_shapes.py` to update the list of those icons in `icons.json`. For an SVG app icon, add it to `SVG_ICONS` in that script first. A white logo on a see-through background needs a dark background of its own (the site's `#001e2b`), or it disappears on the tile.
 - **Our own pages:** pages pinned to a list, like What works where, show the markdown.here M↓ from `site/markdown-here.svg`.
 
 ## Sources
@@ -99,6 +99,7 @@ To add one, save it in its section's folder as `<slug>.svg`, `<slug>.png`, or `<
 | fountain | <https://fountain.io/wp-content/uploads/2023/05/fountain-sign-164.png> |
 | fsnotes |  |
 | futo-notes | <https://notes.futo.tech/screenshots/icon.svg> |
+| gatsby | <https://www.gatsbyjs.com/Gatsby-Monogram.svg> |
 | gitbook | <https://framerusercontent.com/images/RixubGcwFjRRIx4k36fKy7kV8Y.png> |
 | github-pages |  |
 | gitwriter |  |
