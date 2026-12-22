@@ -17,6 +17,7 @@ added: 2026-11-22
 updated: 2026-11-24
 tags:
   - tool
+  - cli
   - flavor
   - converter
   - open-source

@@ -22,6 +22,7 @@ added: 2026-11-29
 updated: 2026-12-06
 tags:
   - tool
+  - cli
   - static-site
   - web
   - freemium

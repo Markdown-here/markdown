@@ -17,6 +17,7 @@ added: 2026-11-22
 updated: 2026-12-06
 tags:
   - tool
+  - cli
   - library
   - javascript
   - open-source

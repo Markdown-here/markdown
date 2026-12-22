@@ -17,6 +17,7 @@ added: 2026-11-29
 updated: 2026-12-05
 tags:
   - tool
+  - cli
   - library
   - converter
   - open-source

@@ -17,6 +17,7 @@ added: 2026-11-22
 updated: 
 tags:
   - tool
+  - cli
   - converter
   - python
   - open-source
