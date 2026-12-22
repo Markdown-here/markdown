@@ -25,7 +25,7 @@ The slides and handouts are also available as PDF and PowerPoint on the [Release
 |---|---|
 | [Resources](references/resources.md) | Books, specs, guides, articles, and videos |
 | [Tools](references/tools.md) | Editors, converters, libraries, and services |
-| [People](references/people.md) | The people who created, shaped, or teach Markdown |
+| [People](references/people.md) | People who shape, teach, or build for Markdown |
 | [Organizations](references/organizations.md) | Spec bodies, app developers, companies, and organizations |
 
 ## Markdown at work

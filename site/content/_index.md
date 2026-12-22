@@ -25,7 +25,7 @@ description: Learn Markdown and find everything else worth knowing about it.
   {{< hextra/feature-card title="Cheat sheet" link="courses/markdown-101/cheatsheet/" subtitle="One page with the syntax you'll use every day." >}}
   {{< home-card title="Resources" link="resources/" folder="resources" subtitle="Books, specs, guides, articles, and videos." >}}
   {{< home-card title="Tools" link="tools/" folder="tools" subtitle="Editors, converters, libraries, and services." >}}
-  {{< home-card title="People" link="people/" folder="people" subtitle="The people who created, shaped, or teach Markdown." >}}
+  {{< home-card title="People" link="people/" folder="people" subtitle="People who shape, teach, or build for Markdown." >}}
   {{< home-card title="Organizations" link="organizations/" folder="organizations" subtitle="Spec bodies, app developers, companies, and organizations." >}}
 {{< /hextra/feature-grid >}}
 
