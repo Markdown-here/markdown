@@ -296,6 +296,7 @@ To add one, save it in its section's folder as `<slug>.svg`, `<slug>.png`, or `<
 | org-mode | <https://orgmode.org/resources/img/favicons/apple-touch-icon.png> |
 | power-automate-markdown-to-html | <https://github.com/microsoft.png> (Microsoft's GitHub organization) |
 | professional-markdown |  |
+| prosemirror |  |
 | quarto-markdown-basics | <https://github.com/quarto-dev/quarto-web/blob/main/assets/images/favicon.png> |
 | r-markdown |  |
 | roam-markdown-cheatsheet |  |
