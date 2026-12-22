@@ -112,6 +112,7 @@ To add one, save it in its section's folder as `<slug>.svg`, `<slug>.png`, or `<
 | gnu-emacs |  |
 | gramax |  |
 | header | <https://headernotes.com/assets/header-mark.png> |
+| hedgedoc |  |
 | helixnotes |  |
 | hermesmarkdown | <https://hermesmarkdown.com/apple-icon.png?apple-icon.0j3urgrjkk0jg.png> |
 | hexo | <https://hexo.io/icon/apple-touch-icon-152x152.png> |

@@ -28,8 +28,9 @@ OUT = LOGOS / "icons.json"
 # Pillow can't read SVGs, so list the ones that are full app icons by hand
 SVG_ICONS = ["tools/gatsby"]
 
-# Round PNG icons whose soft shadow keeps the check below from spotting them
-ROUND_ICONS = ["tools/gnu-emacs"]
+# Round PNG icons whose soft shadow or spiky edge keeps the check below from
+# spotting them
+ROUND_ICONS = ["tools/gnu-emacs", "tools/hedgedoc"]
 
 # Wide marks with their own background baked in, so the space above and
 # below them stays see-through
