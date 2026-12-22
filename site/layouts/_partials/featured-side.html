@@ -26,6 +26,8 @@
     {{- $entries = $entries | append (dict "sort" $key "title" .title "href" (relURL (printf "%s/" .id)) "photo" $photo "desc" $desc) -}}
   {{- end -}}
 {{- end -}}
+{{- /* Logos with their own background: no white tile */ -}}
+{{- $icons := resources.Get "logos/icons.json" | transform.Unmarshal -}}
 <nav class="hextra-toc hx:order-last hx:hidden hx:w-64 hx:shrink-0 hx:xl:block hx:print:hidden hx:px-4" aria-label="Featured {{ $section }}">
   {{- with $entries }}
   <div class="mdh-side hextra-scrollbar hx:sticky hx:top-[var(--hextra-navbar-height)] hx:overflow-y-auto hx:pt-6 hx:pb-8 hx:text-sm hx:max-h-[calc(100vh-var(--hextra-navbar-height))]">
@@ -44,7 +46,7 @@
       {{- range $i, $p := sort . "sort" }}
       {{- with $p }}
       <li{{ if ge $i $per }} hidden{{ end }}><a href="{{ .href }}">
-        {{- with .photo }}<img{{ if ne $section "people" }} class="mdh-side-logo"{{ end }} src="{{ if hasPrefix . "/" }}{{ relURL (strings.TrimPrefix "/" .) }}{{ else }}{{ . }}{{ end }}" alt="" width="44" height="44" loading="lazy" referrerpolicy="no-referrer">{{ else }}<span class="mdh-side-nophoto{{ if ne $section "people" }} mdh-side-logo{{ end }}"></span>{{ end -}}
+        {{- with .photo }}<img{{ if ne $section "people" }} class="mdh-side-logo{{ if in $icons (replaceRE `^/media/logos/(.*)\.\w+$` "$1" .) }} mdh-side-icon{{ end }}"{{ end }} src="{{ if hasPrefix . "/" }}{{ relURL (strings.TrimPrefix "/" .) }}{{ else }}{{ . }}{{ end }}" alt="" width="44" height="44" loading="lazy" referrerpolicy="no-referrer">{{ else }}<span class="mdh-side-nophoto{{ if ne $section "people" }} mdh-side-logo{{ end }}"></span>{{ end -}}
         <span class="mdh-side-text"><span class="mdh-side-name">{{ .title }}</span>{{ with .desc }}<span class="mdh-side-desc">{{ . }}</span>{{ end }}</span></a></li>
       {{- end }}
       {{- end }}

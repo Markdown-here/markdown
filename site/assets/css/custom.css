@@ -438,6 +438,7 @@ a[class~="hx:bg-primary-600"]:is(:hover, :focus-visible) { background-color: var
 .mdh-side a:hover { border-color: var(--mdh-green); }
 .mdh-side img, .mdh-side-nophoto { width: 44px; height: 44px; border-radius: 50%; object-fit: cover; flex-shrink: 0; background: var(--mdh-line); }
 .mdh-side .mdh-side-logo { border-radius: 0.5rem; object-fit: contain; background: #fff; }
+.mdh-side .mdh-side-icon { background: none; }
 .mdh-side .mdh-side-nophoto.mdh-side-logo { background: var(--mdh-line); }
 .mdh-side-text { display: flex; flex-direction: column; min-width: 0; }
 .mdh-side-name { font-size: 1.05rem; font-weight: 700; line-height: 1.25; }

@@ -1,6 +1,7 @@
 [
  "organizations/appmakes",
  "organizations/bearcove",
+ "organizations/commonmark",
  "organizations/eco-mobile",
  "organizations/fundacja-reborn",
  "organizations/github",
@@ -10,6 +11,9 @@
  "people/abhishek-prakash",
  "people/david-sparks",
  "resources/best-markdown-editors-linux-itsfoss",
+ "resources/commonmark-reference",
+ "resources/commonmark-spec",
+ "resources/commonmark-tutorial",
  "resources/commonmark-vs-gfm-formatarc",
  "resources/getting-started-with-markdown",
  "resources/gfm-spec",
