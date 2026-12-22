@@ -458,7 +458,7 @@ a[class~="hx:bg-primary-600"]:is(:hover, :focus-visible) { background-color: var
   font-variant-numeric: tabular-nums;
 }
 
-/* Totals and last updated date (ref-stats.html): quiet, after the list intro and under the home cards */
+/* Totals and last updated date (ref-stats.html): quiet, under the home cards */
 .mdh-stats { color: var(--mdh-muted); font-variant-numeric: tabular-nums; }
 .mdh-home-stats { margin-top: 1.5rem; font-size: 0.875rem; }
 

@@ -155,11 +155,6 @@
       {{- if $grouped -}}{{- $groups = slice (dict "types" slice "title" "Featured" "featured" true) | append $groups -}}{{- end -}}
       {{- /* Tools: unmaintained ones (tag `stale`), then ones that have ended (tag `eol`), close the page */ -}}
       {{- if eq $folder "tools" -}}{{- $groups = $groups | append (dict "types" slice "title" "Stale" "stale" true) (dict "types" slice "title" "Graveyard" "eol" true) -}}{{- end -}}
-      {{- /* Count and last updated date, from the same build output as the home page cards */ -}}
-      {{- $stats := partial "ref-stats.html" $folder -}}
-      {{- with $stats.count -}}
-        {{- $intro = printf `%s <span class="mdh-stats">%s %s. Last updated %s.</span>` $intro (lang.FormatNumber 0 .) (cond (eq . 1) "entry" "entries") (partial "ref-updated.html" $stats.updated) -}}
-      {{- end -}}
       {{- $out := slice $intro -}}
       {{- /* Pinned pages: our own, so they carry the markdown.here M↓ */ -}}
       {{- $pinned := slice -}}
