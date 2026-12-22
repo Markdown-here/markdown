@@ -7674,6 +7674,34 @@
   },
   {
     "type": "Person",
+    "first_name": "Thomas",
+    "last_name": "Leitner",
+    "aliases": [
+      "gettalong"
+    ],
+    "slug": "thomas-leitner",
+    "url": "https://gettalong.org/",
+    "email": "t_leitner@gmx.at",
+    "image": "https://avatars.githubusercontent.com/u/4104?v=4",
+    "github_id": "gettalong",
+    "x_id": "_gettalong",
+    "patreon": "https://www.patreon.com/gettalong",
+    "city": "Vienna",
+    "province": "",
+    "country": "Austria",
+    "state": "active",
+    "source": "tools/kramdown",
+    "added": "2026-12-22",
+    "updated": "",
+    "organizations": [],
+    "tags": [],
+    "featured": false,
+    "id": "people/thomas-leitner",
+    "title": "Thomas Leitner",
+    "path": "references/people/thomas-leitner.md"
+  },
+  {
+    "type": "Person",
     "first_name": "Timothé",
     "last_name": "Poznanski",
     "aliases": [
@@ -13976,12 +14004,14 @@
     "aliases": [],
     "url": "https://kramdown.gettalong.org/",
     "organizations": [],
-    "people": [],
+    "people": [
+      "thomas-leitner"
+    ],
     "integrations": [],
     "state": "active",
     "source": "c:\notes",
     "added": "2026-11-29",
-    "updated": "2026-12-05",
+    "updated": "2026-12-22",
     "tags": [
       "tool",
       "cli",
