@@ -192,7 +192,7 @@
             {{- with $entry.fm.card -}}{{- $summary = . -}}{{- end -}}
             {{- $card := partial "card.html" (dict "href" (relURL (printf "%s/" $e.id)) "title" $e.title "desc" $summary "tags" ($e.tags | default slice) "logo" (partial "logo-path.html" $e.id) "photo" (cond (hasPrefix $e.id "people/") ($e.image | default "") "") "featured" $e.featured) -}}
             {{- /* Featured first, then the rest, each alphabetical */ -}}
-            {{- $first := cond (eq (printf "%v" $e.featured) "true") "0" "1" -}}
+            {{- $first := cond (eq (printf "%v" $e.featured) "true") "1" "2" -}}
             {{- if $g.links -}}{{- $card = printf `<li><a href="%s">%s</a></li>` (relURL (printf "%s/" $e.id)) (htmlEscape $e.title) -}}{{- end -}}
             {{- $cards = $cards | append (dict "sort" (printf "%s %s" $first (lower $e.title)) "card" $card) -}}
           {{- end -}}
