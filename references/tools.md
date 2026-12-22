@@ -44,7 +44,7 @@ Editors, converters, libraries, and services. 415 entries, last updated 2026-12-
 | [Byword](tools/byword.md) | App | active | `#editor` `#macos` `#ios` `#ipados` | <https://www.bywordapp.com/> |
 | [Caliu](tools/caliu.md) | App | active | `#notes` `#macos` `#ios` `#ipados` `#android` `#web` | <https://caliuapp.com/> |
 | [Caret](tools/caret.md) | App | active | `#editor` `#windows` `#macos` `#linux` `#paid` | <https://caret.io/> |
-| [Cheaters](tools/cheaters.md) | App | active | `#macos` `#open-source` | <https://brettterpstra.com/projects/cheaters/> |
+| [Cheaters](tools/cheaters.md) | App | active | `#cheatsheet` `#macos` `#open-source` | <https://brettterpstra.com/projects/cheaters/> |
 | [Cirrus](tools/cirrus.md) | App | active | `#notes` `#macos` `#freemium` | <https://trycirrus.app/> |
 | [cl-cmark](tools/cl-cmark.md) | Technology | draft | `#library` `#parser` `#lisp` `#open-source` | <https://github.com/hiphish/cl-cmark> |
 | [Clearly](tools/clearly.md) | App | active | `#editor` `#macos` `#ios` `#free` `#open-source` | <https://clearly.md/> |

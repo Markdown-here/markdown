@@ -17,6 +17,7 @@ added: 2026-11-29
 updated: 
 tags:
   - tool
+  - cheatsheet
   - macos
   - open-source
 ---
