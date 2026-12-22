@@ -67,6 +67,7 @@
  "tools/github-pages",
  "tools/gitwriter",
  "tools/glyph",
+ "tools/gnu-emacs",
  "tools/header",
  "tools/inkio",
  "tools/kept",

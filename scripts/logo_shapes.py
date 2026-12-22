@@ -28,6 +28,9 @@ OUT = LOGOS / "icons.json"
 # Pillow can't read SVGs, so list the ones that are full app icons by hand
 SVG_ICONS = ["tools/gatsby"]
 
+# Round PNG icons whose soft shadow keeps the check below from spotting them
+ROUND_ICONS = ["tools/gnu-emacs"]
+
 # Wide marks with their own white background baked in, so the space above and
 # below them stays see-through
 FILLED_MARKS = ["organizations/commonmark", "resources/commonmark-reference",
@@ -62,7 +65,7 @@ def main():
     ap.add_argument("--check", action="store_true")
     args = ap.parse_args()
     ids = [f"{p.parent.name}/{p.stem}" for p in LOGOS.glob("*/*.png") if is_app_icon(p)]
-    ids = sorted(ids + SVG_ICONS + FILLED_MARKS)
+    ids = sorted(ids + SVG_ICONS + ROUND_ICONS + FILLED_MARKS)
     text = json.dumps(ids, indent=1) + "\n"
     if args.check:
         if not OUT.exists() or OUT.read_text(encoding="utf-8") != text:
