@@ -27,7 +27,7 @@ tags:
 
 ## Summary
 
-Ruby library for safe Markdown processing. Written by [Vicent Martí](../people/vicent-marti.md) on top of the C parser [Sundown](https://github.com/vmg/sundown), maintained by [Robin Dupret](https://github.com/robin850) and [Matt Rogers](https://github.com/mattr-). MIT licensed.
+Ruby library for safe Markdown processing. Written by [Vicent Martí](../people/vicent-marti.md) on top of the C parser [Sundown](sundown.md), maintained by [Robin Dupret](https://github.com/robin850) and [Matt Rogers](https://github.com/mattr-). MIT licensed.
 
 ## Quotes
 

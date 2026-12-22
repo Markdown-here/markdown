@@ -1,0 +1,51 @@
+---
+type: Technology
+slug: sundown
+title: Sundown
+aliases:
+  - 
+url: https://github.com/vmg/sundown
+organizations:
+  - 
+people:
+  - vicent-marti
+integrations:
+  - 
+state: stale
+source: tools/redcarpet
+added: 2026-12-21
+updated:
+tags:
+  - tool
+  - library
+  - parser
+  - cli
+  - open-source
+---
+
+# Sundown
+
+## Summary
+
+Markdown parser written in C, with no dependencies. [Vicent Martí](../people/vicent-marti.md) based it on Natacha Porté's Upskirt library, and [GitHub](../organizations/github.md) used it to render its Markdown. It adds optional extensions such as tables, fenced code blocks, autolinks, and strikethrough. The parser is separate from the renderer, so you can write your own output format. [1]
+
+[Redcarpet](redcarpet.md) wraps it for Ruby, and there are bindings for Python, Node.js, Go, Haskell, PHP, and .NET. [1] Reddit forked it as [Snudown](https://github.com/reddit/snudown). [2]
+
+## Quotes
+
+> Standards compliant, fast, secure markdown processing library in C
+>
+> From [1]
+
+## References
+
+1. <https://github.com/vmg/sundown>
+2. <https://github.com/reddit/snudown>
+
+## People
+
+- [Vicent Martí](../people/vicent-marti.md) - creator
+
+## Notes
+
+-

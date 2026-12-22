@@ -18,7 +18,7 @@ state: active
 featured: yes
 source: personal use
 added: 2026-11-22
-updated: 2026-12-13
+updated: 2026-12-21
 organizations:
   - microsoft
 people:
@@ -49,7 +49,7 @@ Maintains [GitHub Flavored Markdown](../resources/gfm-spec.md), likely the most 
 ## People
 
 - [Tom Preston-Werner](../people/tom-preston-werner.md) - co-founder
-- [Vicent Martí](../people/vicent-marti.md) - engineer, 2010 to 2020; wrote Sundown and Redcarpet
+- [Vicent Martí](../people/vicent-marti.md) - engineer, 2010 to 2020; wrote [Sundown](../tools/sundown.md) and [Redcarpet](../tools/redcarpet.md)
 - [Martin Woodward](../people/martin-woodward.md) - former VP of Developer Relations
 
 ## Organizations

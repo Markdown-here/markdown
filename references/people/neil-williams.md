@@ -15,7 +15,7 @@ country: USA
 state: active
 source: Bob
 added: 2026-12-13
-updated:
+updated: 2026-12-21
 organizations:
   - commonmark
 tags:
@@ -26,7 +26,7 @@ tags:
 
 ## Bio
 
-Software engineer, known as spladug, who led the infrastructure team at Reddit. [1] He maintained Snudown, Reddit's Markdown parser and a fork of [Vicent Martí](vicent-marti.md)'s Sundown, and cut its releases from 2012 to 2015. [2] [SnuOwnd](../tools/snuownd.md) ports Snudown to JavaScript. He represented Reddit in the group that started [CommonMark](../organizations/commonmark.md) in 2014. [3]
+Software engineer, known as spladug, who led the infrastructure team at Reddit. [1] He maintained Snudown, Reddit's Markdown parser and a fork of [Vicent Martí](vicent-marti.md)'s [Sundown](../tools/sundown.md), and cut its releases from 2012 to 2015. [2] [SnuOwnd](../tools/snuownd.md) ports Snudown to JavaScript. He represented Reddit in the group that started [CommonMark](../organizations/commonmark.md) in 2014. [3]
 
 ## References
 

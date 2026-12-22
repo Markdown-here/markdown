@@ -14,7 +14,7 @@ country: Spain
 state: active
 source: Bob
 added: 2026-12-13
-updated: 2026-12-20
+updated: 2026-12-21
 organizations:
   - commonmark
   - github
@@ -26,7 +26,7 @@ tags:
 
 ## Bio
 
-Systems engineer, known as vmg, who worked at [GitHub](../organizations/github.md) from 2010 to 2020 and then at PlanetScale. [1] At GitHub he built Sundown, a fast Markdown parser in C based on Natacha Porté's Upskirt, which GitHub used to render Markdown, and the Ruby library [Redcarpet](../tools/redcarpet.md) on top of it. [2] [3] He also wrote the first version of Snudown, Reddit's fork of Sundown. [4] He represented GitHub in the group that started [CommonMark](../organizations/commonmark.md) in 2014. [5] He optimized the C implementation of [cmark](../tools/cmark.md), making it ten times faster. [9] As a systems engineer at GitHub, he led the effort to formalize the [GitHub Flavored Markdown](../resources/gfm-spec.md) spec on top of CommonMark, helped build cmark-gfm, GitHub's extended fork of cmark, and oversaw the 2017 rollout that moved all Markdown rendering in GitHub repositories, comments and wikis to it. He wrote GitHub's announcement of the spec. [6] [10]
+Systems engineer, known as vmg, who worked at [GitHub](../organizations/github.md) from 2010 to 2020 and then at PlanetScale. [1] At GitHub he built [Sundown](../tools/sundown.md), a fast Markdown parser in C based on Natacha Porté's Upskirt, which GitHub used to render Markdown, and the Ruby library [Redcarpet](../tools/redcarpet.md) on top of it. [2] [3] He also wrote the first version of Snudown, Reddit's fork of Sundown. [4] He represented GitHub in the group that started [CommonMark](../organizations/commonmark.md) in 2014. [5] He optimized the C implementation of [cmark](../tools/cmark.md), making it ten times faster. [9] As a systems engineer at GitHub, he led the effort to formalize the [GitHub Flavored Markdown](../resources/gfm-spec.md) spec on top of CommonMark, helped build cmark-gfm, GitHub's extended fork of cmark, and oversaw the 2017 rollout that moved all Markdown rendering in GitHub repositories, comments and wikis to it. He wrote GitHub's announcement of the spec. [6] [10]
 
 ## References
 
@@ -44,7 +44,7 @@ Systems engineer, known as vmg, who worked at [GitHub](../organizations/github.m
 ## Products
 
 - [Redcarpet](../tools/redcarpet.md) - Technology, creator
-- [Sundown](https://github.com/vmg/sundown) - Technology, based on Upskirt
+- [Sundown](../tools/sundown.md) - Technology, based on Upskirt
 - [Snudown](https://github.com/reddit/snudown) - Technology, first version
 - [cmark](../tools/cmark.md) - Technology, performance work
 - [cmark-gfm](https://github.com/github/cmark-gfm) - Technology, GitHub's fork of cmark
