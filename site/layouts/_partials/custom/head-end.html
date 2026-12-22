@@ -16,6 +16,9 @@
    name in the left-hand list. Hextra builds the sidebar, so this marks its
    links by address. Styles in custom.css (.mdh-featured). */ -}}
 {{- $featured := slice -}}
+{{- with site.GetPage "/courses" -}}
+  {{- range where .Sections "Params.featured" true }}{{ $featured = $featured | append (printf `.hextra-sidebar-container a[href$="%s"] > span::after` .RelPermalink) }}{{ end -}}
+{{- end -}}
 {{- range resources.Get "src/references/references.json" | transform.Unmarshal -}}
   {{- if .featured }}{{ $featured = $featured | append (printf `.hextra-sidebar-container a[href$="/%s/"] > span::after` .id) }}{{ end -}}
 {{- end -}}

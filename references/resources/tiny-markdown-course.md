@@ -9,11 +9,13 @@ organizations:
   - 
 date: 2023-01-18
 state: active
+card: A five-day email course. You sign up with your email address to get the lessons.
 best_for: authoring
 source: Bob
 added: 2026-12-19
 updated: 
 tags:
+  - course
   - tutorial
   - beginner
 ---

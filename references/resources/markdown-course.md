@@ -14,6 +14,7 @@ people:
 organizations:
   - 
 tags:
+  - course
   - tutorial
   - beginner
   - free

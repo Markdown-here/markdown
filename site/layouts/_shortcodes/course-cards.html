@@ -1,0 +1,18 @@
+{{- /*
+  Cards on the Courses page.
+
+  {{< course-cards "featured" >}}  our own courses with `featured: true` in their
+                                   _index.md, ranked by `featured_order`
+  {{< course-cards "outside" >}}   published resources tagged `course`, by title
+*/ -}}
+<div class="mdh-cards">
+{{- if eq (.Get 0) "featured" -}}
+  {{- range sort (where (site.GetPage "/courses").Sections "Params.featured" true) "Params.featured_order" -}}
+    {{- partial "card.html" (dict "href" .RelPermalink "title" .Title "desc" .Params.card "tags" slice "logo" "/media/logos/site/markdown-here.svg" "featured" true) | safeHTML -}}
+  {{- end -}}
+{{- else -}}
+  {{- range sort (where (site.GetPage "/resources").RegularPages "Params.tags" "intersect" (slice "course")) "Title" -}}
+    {{- partial "page-card.html" . | safeHTML -}}
+  {{- end -}}
+{{- end -}}
+</div>

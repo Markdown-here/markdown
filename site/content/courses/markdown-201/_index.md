@@ -2,6 +2,9 @@
 type: Readme
 title: Markdown 201
 weight: 3
+featured: true
+featured_order: 2
+card: Frontmatter, callouts, tables, footnotes, comments, wikilinks, and diagrams. After Markdown 101.
 downloads:
   - { file: markdown-201.pdf, label: "Slides (PDF)" }
   - { file: markdown-201.pptx, label: "Slides (PowerPoint)" }

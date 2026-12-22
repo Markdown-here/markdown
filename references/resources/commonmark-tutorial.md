@@ -13,6 +13,7 @@ source: "c:\notes"
 added: 2026-11-29
 updated:
 tags:
+  - course
   - tutorial
   - beginner
   - free

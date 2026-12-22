@@ -36,7 +36,8 @@ You never edit web pages and you never commit them. The workflow builds them fre
 | `/courses/markdown-101/cheatsheet/` | [`cheatsheet.md`](../course/markdown-101/cheatsheet.md) |
 | `/courses/markdown-101-microsoft/…` | The same, from the Microsoft edition's deck, slides, cheat sheet, and Teams recap exercise |
 | `/tools/`, `/resources/`, `/people/`, `/organizations/` | Cards built from [`references.json`](../references/references.json): the cached logo from [`media/logos/`](../media/logos/README.md) if there is one, the name, the first sentence of the summary, and the tags. Tools and resources are grouped by type. Under the intro: the number of published entries and the last updated date (the newest `added` or `updated`) |
-| `/tags/`, `/courses/` | Cards too: one per tag with its count, one per course |
+| `/tags/` | Cards too: one per tag with its count |
+| `/courses/` | Our own courses first, under Featured (`featured: true`, `featured_order`, and the `card` text in each course's `_index.md`), then the [resources](../references/README.md#tag-vocabulary) tagged `course` |
 | `/tools/pandoc/` and the other entries | Each entry file in `references/`. In its People, Organizations, and Products sections, a bullet that starts with a link to another entry becomes a small card with the picture, name, and role ([`link-cards.html`](../site/layouts/_partials/link-cards.html)). Outside links stay bullets. Write plain bullets in the source |
 | `/resources/what-works-where/` | [`markdown-support.md`](../microsoft-atlassian/markdown-support.md), pinned to the top of the Resources list |
 | `/wip/` | [`markdown-history.md`](../history/markdown-history.md): work in progress, in the menu as History |
@@ -109,7 +110,7 @@ Under `pages` in `hugo.yaml`, keyed by the file's repo path:
 1. Make its deck, as for the slides.
 2. Add it under `courses` in `hugo.yaml`, like `- { deck: course/markdown-201/deck.yml, path: courses/markdown-201 }`.
 3. Copy `site/content/courses/markdown-101/` to `site/content/courses/markdown-201/` and change the intro text, the downloads, and the first lesson's link.
-4. Add a row to the table in `site/content/courses/_index.md`.
+4. In that new `_index.md`, set `featured: true`, `featured_order` (its place on the Courses page), and `card` (its text there).
 5. To add its cheat sheet or exercises, add lines under `sources` in `hugo.yaml`, the way Markdown 101's are.
 
 ### Add another file or folder to the site
