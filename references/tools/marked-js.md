@@ -8,13 +8,13 @@ url: https://marked.js.org/
 organizations:
   - 
 people:
-  - 
+  - christopher-jeffrey
 integrations:
   - 
 state: active
 source: resources/whats-up-with-markdown
 added: 2026-11-29
-updated:
+updated: 2026-12-23
 tags:
   - tool
   - library
@@ -36,6 +36,10 @@ Fast Markdown compiler for JavaScript that runs in the browser, on a server, or 
 ## References
 
 1. <https://marked.js.org/>
+
+## People
+
+- [Christopher Jeffrey](../people/christopher-jeffrey.md) - original author
 
 ## Notes
 

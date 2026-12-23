@@ -3515,6 +3515,31 @@
   },
   {
     "type": "Person",
+    "first_name": "Christopher",
+    "last_name": "Jeffrey",
+    "aliases": [
+      "chjj"
+    ],
+    "slug": "christopher-jeffrey",
+    "url": "https://github.com/chjj",
+    "image": "/media/people/christopher-jeffrey.jpg",
+    "github_id": "chjj",
+    "x_id": "_chjj",
+    "state": "active",
+    "featured": false,
+    "source": "tools/marked-js",
+    "added": "2026-12-23",
+    "updated": "",
+    "organizations": [],
+    "tags": [
+      "developer"
+    ],
+    "id": "people/christopher-jeffrey",
+    "title": "Christopher Jeffrey",
+    "path": "references/people/christopher-jeffrey.md"
+  },
+  {
+    "type": "Person",
     "first_name": "Claude",
     "last_name": "Bezeaud",
     "aliases": [
@@ -16481,12 +16506,14 @@
     ],
     "url": "https://marked.js.org/",
     "organizations": [],
-    "people": [],
+    "people": [
+      "christopher-jeffrey"
+    ],
     "integrations": [],
     "state": "active",
     "source": "resources/whats-up-with-markdown",
     "added": "2026-11-29",
-    "updated": "",
+    "updated": "2026-12-23",
     "tags": [
       "tool",
       "library",
