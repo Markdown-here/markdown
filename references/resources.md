@@ -53,7 +53,7 @@ Books, specs, guides, articles, and videos about Markdown. 76 entries, last upda
 | [Markdown in the Flywrite glossary](resources/flywrite-markdown-glossary.md) | Article | active | `#article` `#beginner` `#free` | <https://flywrite.app/glossary/markdown> |
 | [Markdown Overview](resources/fossil-markdown-overview.md) | Resource | active | `#guide` `#free` | <https://fossil-scm.org/home/doc/trunk/src/markdown.md> |
 | [My Custom CSS & Mermaid Flow Charts](resources/custom-css-mermaid-flow-charts-jenks.md) | Resource | active | `#css` | <https://bryanjenkstech.ck.page/d4ec0713d5> |
-| [Opening .md files on Android](resources/opening-md-files-on-android.md) | Post | active | `#article` `#android` `#how-to` | <https://www.mixplorer.com/> |
+| [Opening .md files on Android](resources/opening-md-files-on-android.md) | Post | active | `#article` `#android` | <https://www.mixplorer.com/> |
 | [Professional Markdown](resources/professional-markdown.md) | Book | active | `#book` | <https://www.amazon.ca/dp/1661669638> |
 | [Quarto Markdown Basics](resources/quarto-markdown-basics.md) | Resource | active | `#guide` `#free` | <https://quarto.org/docs/authoring/markdown-basics.html> |
 | [Roam Markdown Cheatsheet](resources/roam-markdown-cheatsheet.md) | Resource | active | `#cheatsheet` `#ai` `#free` `#open-source` | <https://github.com/2b3pro/roam-research-mcp/blob/main/Roam_Markdown_Cheatsheet.md> |

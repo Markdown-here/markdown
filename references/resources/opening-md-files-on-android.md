@@ -16,7 +16,6 @@ updated:
 tags:
   - article
   - android
-  - how-to
 ---
 
 # Opening .md files on Android

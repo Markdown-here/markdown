@@ -19,7 +19,6 @@ updated: 2026-12-23
 tags:
   - tool
   - editor
-  - react
   - typescript
   - rust
   - windows

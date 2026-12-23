@@ -20,7 +20,6 @@ tags:
   - tool
   - library
   - parser
-  - lisp
   - open-source
 ---
 

@@ -14,7 +14,7 @@ People who shape, teach, or build for Markdown. 279 entries, last updated 2026-1
 | [Abdullah Atta](people/abdullah-atta.md) | Person | active | `#developer` | <https://github.com/thecodrr> |
 | [Abhishek Prakash](people/abhishek-prakash.md) | Person | active | `#writer` | <https://itsfoss.com/author/abhishek/> |
 | [Abner Lee](people/abner-lee.md) | Person | active | `#founder` `#developer` | <https://github.com/abnerlee> |
-| [Adam Bard](people/adam-bard.md) | Person | active | `#developer` `#writer` `#clojure` `#python` `#javascript` | <https://adambard.com/> |
+| [Adam Bard](people/adam-bard.md) | Person | active | `#developer` `#writer` `#python` `#javascript` | <https://adambard.com/> |
 | [Adam Dullage](people/adam-dullage.md) | Person | active | `#developer` | <https://adam.dullage.com> |
 | [Adam Fourney](people/adam-fourney.md) | Person | active | `#developer` `#researcher` | <https://www.adamfourney.com/> |
 | [Adam Pavlisin](people/adam-pavlisin.md) | Person | active | `#founder` `#developer` | <https://modeinspect.com/> |

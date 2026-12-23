@@ -590,8 +590,7 @@
       "aaron-swartz"
     ],
     "tags": [
-      "nonprofit",
-      "digital-rights"
+      "nonprofit"
     ],
     "featured": false,
     "id": "organizations/eff",
@@ -2258,7 +2257,6 @@
     "tags": [
       "developer",
       "writer",
-      "clojure",
       "python",
       "javascript"
     ],
@@ -11168,8 +11166,7 @@
     "updated": "",
     "tags": [
       "article",
-      "android",
-      "how-to"
+      "android"
     ],
     "featured": false,
     "id": "resources/opening-md-files-on-android",
@@ -12634,7 +12631,6 @@
       "tool",
       "library",
       "parser",
-      "lisp",
       "open-source"
     ],
     "featured": false,
@@ -16146,7 +16142,6 @@
     "tags": [
       "tool",
       "editor",
-      "react",
       "typescript",
       "rust",
       "windows",
@@ -16288,7 +16283,6 @@
       "tool",
       "library",
       "parser",
-      "dotnet",
       "open-source",
       "microsoft"
     ],
@@ -16313,7 +16307,6 @@
     "updated": "2026-11-24",
     "tags": [
       "tool",
-      "framework",
       "docs",
       "typescript",
       "open-source"
@@ -17830,7 +17823,6 @@
     "updated": "2026-12-21",
     "tags": [
       "tool",
-      "viewer",
       "macos",
       "linux",
       "cli",
@@ -18319,7 +18311,6 @@
     "tags": [
       "tool",
       "cli",
-      "flavor",
       "converter",
       "open-source"
     ],

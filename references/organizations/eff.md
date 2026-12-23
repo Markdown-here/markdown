@@ -14,7 +14,6 @@ people:
   - aaron-swartz
 tags:
   - nonprofit
-  - digital-rights
 ---
 
 # Electronic Frontier Foundation

@@ -34,7 +34,7 @@ Spec bodies, app developers, companies, and organizations that shape Markdown. 8
 | [E-Group Labs](organizations/egroup-labs.md) | Organization | active | `#company` `#open-source` | <https://github.com/egroup-labs> |
 | [Easy4U](organizations/easy4u.md) | Organization | active | `#company` `#android` | <https://play.google.com/store/apps/details?id=co.easy4u.writer> |
 | [Eco Mobile](organizations/eco-mobile.md) | Organization | active | `#company` `#android` | <https://www.ecomobile.vn/> |
-| [Electronic Frontier Foundation](organizations/eff.md) | Organization | active | `#nonprofit` `#digital-rights` | <https://www.eff.org/> |
+| [Electronic Frontier Foundation](organizations/eff.md) | Organization | active | `#nonprofit` | <https://www.eff.org/> |
 | [Floof Logic](organizations/floof-logic.md) | Organization | active | `#indie` | <https://flooflogic.com/> |
 | [Freron Software](organizations/freron-software.md) | Organization | active | `#company` `#macos` | <https://freron.com/> |
 | [Fundacja Reborn](organizations/fundacja-reborn.md) | Organization | active | `#nonprofit` `#open-source` | <https://reborn.org.pl/> |

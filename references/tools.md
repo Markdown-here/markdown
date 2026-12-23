@@ -46,7 +46,7 @@ Editors, converters, libraries, and services. 417 entries, last updated 2026-12-
 | [Caret](tools/caret.md) | App | stale | `#stale` `#editor` `#windows` `#macos` `#linux` `#paid` | <https://caret.io/> |
 | [Cheaters](tools/cheaters.md) | App | active | `#cheatsheet` `#macos` `#open-source` | <https://brettterpstra.com/projects/cheaters/> |
 | [Cirrus](tools/cirrus.md) | App | active | `#notes` `#macos` `#freemium` | <https://trycirrus.app/> |
-| [cl-cmark](tools/cl-cmark.md) | Technology | stale | `#stale` `#library` `#parser` `#lisp` `#open-source` | <https://github.com/hiphish/cl-cmark> |
+| [cl-cmark](tools/cl-cmark.md) | Technology | stale | `#stale` `#library` `#parser` `#open-source` | <https://github.com/hiphish/cl-cmark> |
 | [Clearly](tools/clearly.md) | App | active | `#editor` `#macos` `#ios` `#swift` `#free` `#open-source` | <https://clearly.md/> |
 | [CloudConvert](tools/cloudconvert.md) | Service | active | `#converter` `#web` `#freemium` | <https://cloudconvert.com/md-converter> |
 | [cmark](tools/cmark.md) | Technology | active | `#library` `#parser` `#cli` `#open-source` | <https://github.com/commonmark/cmark> |
@@ -174,13 +174,13 @@ Editors, converters, libraries, and services. 417 entries, last updated 2026-12-
 | [Mardo](tools/mardo.md) | App | active | `#renderer` `#editor` `#macos` `#freemium` `#ai` | <https://mardo.app/> |
 | [Margin](tools/margin.md) | App | active | `#notes` `#macos` | <https://gomargin.app/> |
 | [Mark My Words](tools/mark-my-words.md) | App | stale | `#stale` `#editor` `#linux` `#open-source` | <https://github.com/voldyman/MarkMyWords> |
-| [Mark Us Down](tools/mark-us-down.md) | App | active | `#editor` `#react` `#typescript` `#rust` `#windows` `#macos` `#linux` `#free` `#open-source` | <https://mark-us-down.brightlight.rocks/> |
+| [Mark Us Down](tools/mark-us-down.md) | App | active | `#editor` `#typescript` `#rust` `#windows` `#macos` `#linux` `#free` `#open-source` | <https://mark-us-down.brightlight.rocks/> |
 | [Marka](tools/marka.md) | App | active | `#editor` `#windows` `#macos` `#linux` `#free` `#open-source` | <https://marka.webcms.lu/> |
 | [marka.md](tools/marka-md.md) | App | active | `#editor` `#windows` `#macos` `#linux` `#free` `#typescript` `#open-source` | <https://markamd.vercel.app/> |
 | [MarkDEditor](tools/markdeditor.md) | Technology | stale | `#stale` `#editor` `#library` `#android` `#open-source` | <https://github.com/bxute/MarkDEditor> |
 | [Markdific](tools/markdific.md) | App | active | `#editor` `#macos` `#windows` `#linux` `#web` `#freemium` | <https://markdific.com/> |
-| [Markdig](tools/markdig.md) | Technology | active | `#library` `#parser` `#dotnet` `#open-source` `#microsoft` | <https://github.com/xoofx/markdig> |
-| [Markdoc](tools/markdoc.md) | Technology | active | `#framework` `#docs` `#typescript` `#open-source` | <https://markdoc.io/> |
+| [Markdig](tools/markdig.md) | Technology | active | `#library` `#parser` `#open-source` `#microsoft` | <https://github.com/xoofx/markdig> |
+| [Markdoc](tools/markdoc.md) | Technology | active | `#docs` `#typescript` `#open-source` | <https://markdoc.io/> |
 | [Markdown Editor & MD Viewer](tools/mdvedit.md) | App | active | `#editor` `#android` `#ios` `#ipados` `#ai` `#freemium` | <https://cosmovexapps.com/apps/mdvedit> |
 | [Markdown Here](tools/markdown-here.md) | App | active | `#converter` `#web` `#free` `#open-source` | <https://github.com/adam-p/markdown-here> |
 | [Markdown Lipsum](tools/markdown-lipsum.md) | Service | active | `#web` `#free` | <https://brettterpstra.com/md-lipsum/> |
@@ -238,7 +238,7 @@ Editors, converters, libraries, and services. 417 entries, last updated 2026-12-
 | [mdedit.ai](tools/mdedit-ai.md) | App | active | `#editor` `#web` `#macos` `#windows` `#linux` `#ios` `#ipados` `#android` `#cli` `#ai` `#offline` `#freemium` | <https://mdedit.ai/> |
 | [mdNote](tools/mdnote.md) | App | stale | `#stale` `#editor` `#windows` `#android` | <https://alekseychan.github.io/mdNote/> |
 | [mdp](tools/mdp.md) | App | active | `#slides` `#cli` `#linux` `#macos` `#open-source` | <https://github.com/visit1985/mdp> |
-| [mdterm](tools/mdterm.md) | App | active | `#viewer` `#macos` `#linux` `#cli` `#open-source` | <https://github.com/bahdotsh/mdterm> |
+| [mdterm](tools/mdterm.md) | App | active | `#macos` `#linux` `#cli` `#open-source` | <https://github.com/bahdotsh/mdterm> |
 | [MDX](tools/mdx.md) | Technology | active | `#library` `#open-source` | <https://mdxjs.com/> |
 | [Memos](tools/memos.md) | App | active | `#notes` `#web` `#free` `#open-source` | <https://usememos.com/> |
 | [merge2md](tools/merge2md.md) | App | active | `#converter` `#web` `#free` | <https://ms-soft.jp/en/tools/merge2md/> |
@@ -256,7 +256,7 @@ Editors, converters, libraries, and services. 417 entries, last updated 2026-12-
 | [Monoleaf](tools/monoleaf.md) | App | active | `#editor` `#windows` `#typescript` `#open-source` | <https://github.com/vibingbiochemist/Monoleaf> |
 | [Mote](tools/mote.md) | App | active | `#notes` `#macos` `#paid` | <https://www.getmote.md/> |
 | [Mud](tools/mud.md) | App | active | `#macos` `#swift` `#open-source` | <https://github.com/joseph/mud> |
-| [MultiMarkdown](tools/multimarkdown.md) | Technology | active | `#cli` `#flavor` `#converter` `#open-source` | <https://fletcherpenney.net/multimarkdown/> |
+| [MultiMarkdown](tools/multimarkdown.md) | Technology | active | `#cli` `#converter` `#open-source` | <https://fletcherpenney.net/multimarkdown/> |
 | [MultiMarkdown Composer](tools/multimarkdown-composer.md) | App | stale | `#stale` `#editor` `#macos` `#ios` | <https://multimarkdown.com/> |
 | [MWeb](tools/mweb.md) | App | active | `#editor` `#notes` `#macos` `#ios` `#paid` | <https://www.mweb.im/> |
 | [Neon Vision Editor](tools/neon-vision-editor.md) | App | active | `#editor` `#macos` `#ios` `#ipados` `#swift` `#open-source` | <https://github.com/h3pdesign/Neon-Vision-Editor> |
