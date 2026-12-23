@@ -69,7 +69,7 @@ Each template also keeps its HAL_md-specific fields (`organizations`, `people`, 
 
 Tag pages on the site show these in groups. When you add a new tag here, add it to `GROUPS` in [tag-filter.html](../site/layouts/_partials/tag-filter.html) too, or it shows under Topic.
 
-- **Platform:** `windows` `macos` `linux` `ios` `ipados` `android` `web` `cli`
+- **Platform:** `windows` `macos` `linux` `ios` `ipados` `android` `chromeos` `web` `cli`
 - **Kind (tools):** `tool` (always) `editor` `notes` `converter` `linter` `renderer` `static-site` `diagram` `slides` `library` (code you build into your own app) `parser` (reads Markdown so other code can render or change it; usually goes with `library`)
 - **Resource type:** `spec` `guide` `course` (a set of lessons you work through, not a single video or article; also listed on the [Courses](https://markdown.here/courses/) page) `tutorial` `cheatsheet` `video` `book` `article` `ai` `service` (a hosted site you use, like JotBird)
 - **People:** `founder` (started a company or organization) `developer` (builds software) `writer` (writes, teaches, or makes videos, beyond a personal blog on the side) `maintainer` (keeps a project running, their own or one they took over, or is on its core team) `researcher` (works in research or at a university) `designer`. Use every one that the entry backs up, and leave `tags` empty when none fits.

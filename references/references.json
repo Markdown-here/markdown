@@ -5056,6 +5056,29 @@
   },
   {
     "type": "Person",
+    "first_name": "Hust",
+    "last_name": "Gock",
+    "aliases": [],
+    "slug": "hust-gock",
+    "url": "",
+    "email": "hustgock@gmail.com",
+    "image": "/media/people/hust-gock.jpg",
+    "x_id": "gock2",
+    "state": "active",
+    "featured": false,
+    "source": "tools/marxico",
+    "added": "2026-12-23",
+    "updated": "",
+    "organizations": [],
+    "tags": [
+      "developer"
+    ],
+    "id": "people/hust-gock",
+    "title": "Hust Gock",
+    "path": "references/people/hust-gock.md"
+  },
+  {
+    "type": "Person",
     "first_name": "Ian",
     "last_name": "Chen",
     "aliases": [],
@@ -17574,6 +17597,34 @@
     "featured": false,
     "id": "tools/marsedit",
     "path": "references/tools/marsedit.md"
+  },
+  {
+    "type": "App",
+    "slug": "marxico",
+    "title": "Marxico",
+    "aliases": [],
+    "url": "https://marxi.co",
+    "email": "hustgock@gmail.com",
+    "organizations": [],
+    "people": [
+      "hust-gock"
+    ],
+    "integrations": [],
+    "state": "stale",
+    "source": "https://marxi.co",
+    "added": "2026-12-23",
+    "updated": "",
+    "tags": [
+      "stale",
+      "tool",
+      "editor",
+      "web",
+      "chromeos",
+      "paid"
+    ],
+    "featured": false,
+    "id": "tools/marxico",
+    "path": "references/tools/marxico.md"
   },
   {
     "type": "App",
