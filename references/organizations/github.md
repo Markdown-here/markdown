@@ -26,7 +26,7 @@ people:
   - vicent-marti
   - martin-woodward
 tags:
-  - 
+  - company
 ---
 
 # GitHub

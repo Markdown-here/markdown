@@ -13,7 +13,7 @@ updated:
 people:
   - luca-rossi
 tags:
-  - 
+  - open-source
 ---
 
 # Tolaria Alliance

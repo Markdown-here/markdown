@@ -19,7 +19,7 @@ people:
   - simon-wu
   - jeff-avery
 tags:
-  - 
+  - education
 ---
 
 # University of Waterloo

@@ -12,6 +12,7 @@ updated:
 people:
   - 
 tags:
+  - community
   - open-source
   - linux
 ---

@@ -12,7 +12,9 @@ updated: 2026-12-05
 people:
   - 
 tags:
-  - 
+  - company
+  - macos
+  - ios
 ---
 
 # Apple

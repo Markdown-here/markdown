@@ -12,7 +12,7 @@ updated:
 people:
   - sebastian-schuermanns
 tags:
-  - 
+  - company
 ---
 
 # Trendschau Digital

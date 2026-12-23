@@ -17,6 +17,7 @@ updated: 2026-12-06
 people:
   - rufus-pollock
 tags:
+  - company
   - open-source
 ---
 

@@ -14,7 +14,9 @@ updated:
 people:
   - 
 tags:
-  - 
+  - indie
+  - macos
+  - ios
 ---
 
 # IdeaPunch

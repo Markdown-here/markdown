@@ -15,6 +15,7 @@ people:
   - titus-wormer
   - richard-littauer
 tags:
+  - community
   - open-source
 ---
 

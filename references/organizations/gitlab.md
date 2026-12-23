@@ -13,7 +13,7 @@ updated:
 people:
   - 
 tags:
-  - 
+  - company
 ---
 
 # GitLab

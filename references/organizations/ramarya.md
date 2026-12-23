@@ -17,7 +17,7 @@ updated:
 people:
   - lavneet-sharma
 tags:
-  - 
+  - company
 ---
 
 # Ramarya Technologies

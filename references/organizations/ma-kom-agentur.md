@@ -16,6 +16,7 @@ updated:
 people:
   - 
 tags:
+  - company
   - macos
 ---
 

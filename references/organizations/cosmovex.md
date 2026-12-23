@@ -14,7 +14,9 @@ source: tools/mdvedit
 added: 2026-12-08
 updated: 
 tags:
-  - 
+  - indie
+  - ios
+  - android
 ---
 
 # CosmoVex

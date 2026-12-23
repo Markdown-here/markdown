@@ -20,7 +20,8 @@ people:
   - dominik-biedebach
   - kevin-hosey
 tags:
-  - 
+  - company
+  - open-source
 ---
 
 # ueberdosis

@@ -17,7 +17,9 @@ updated: 2026-12-03
 people:
   - jorge-pedroso
 tags:
-  - 
+  - indie
+  - macos
+  - ios
 ---
 
 # Metaclassy

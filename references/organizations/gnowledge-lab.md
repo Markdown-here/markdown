@@ -14,7 +14,8 @@ updated:
 people:
   - nagarjuna-g
 tags:
-  - 
+  - education
+  - open-source
 ---
 
 # Gnowledge Lab

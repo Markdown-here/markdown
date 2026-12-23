@@ -18,7 +18,7 @@ source: tools/yay
 added: 2026-12-11
 updated: 
 tags:
-  - 
+  - indie
 ---
 
 # COMQUAS

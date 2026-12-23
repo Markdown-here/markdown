@@ -15,7 +15,7 @@ updated:
 people:
   - 
 tags:
-  - 
+  - company
 ---
 
 # NotePlan

@@ -17,7 +17,9 @@ updated:
 people:
   - abhishek-prakash
 tags:
+  - publisher
   - linux
+  - open-source
 ---
 
 # It's FOSS

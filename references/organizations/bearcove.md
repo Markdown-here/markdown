@@ -15,6 +15,7 @@ updated:
 people:
   - amos-wenger
 tags:
+  - company
   - open-source
 ---
 

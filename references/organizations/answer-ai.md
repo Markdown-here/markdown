@@ -13,6 +13,7 @@ updated:
 people:
   - jeremy-howard
 tags:
+  - company
   - ai
 ---
 

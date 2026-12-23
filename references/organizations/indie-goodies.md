@@ -19,7 +19,9 @@ updated: 2026-12-18
 people:
   - khoa-pham
 tags:
+  - indie
   - macos
+  - ios
 ---
 
 # Indie Goodies

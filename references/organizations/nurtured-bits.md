@@ -15,7 +15,7 @@ updated:
 people:
   - tobias-berg
 tags:
-  - 
+  - company
 ---
 
 # Nurtured Bits

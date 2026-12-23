@@ -19,6 +19,7 @@ people:
   - benjamin-dumke-von-der-ehe
   - jeff-atwood
 tags:
+  - community
   - spec
   - open-source
 ---

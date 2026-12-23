@@ -17,6 +17,7 @@ updated: 2026-12-07
 people:
   - peter-syden
 tags:
+  - indie
   - macos
   - ios
 ---

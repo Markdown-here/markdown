@@ -17,7 +17,7 @@ people:
   - emanuil-rusev
   - kat-bram
 tags:
-  - 
+  - indie
 ---
 
 # Caret.io

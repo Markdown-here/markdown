@@ -18,7 +18,7 @@ updated: 2026-12-20
 people:
   - oliver-reichenstein
 tags:
-  - 
+  - indie
 ---
 
 # Information Architects

@@ -12,7 +12,7 @@ updated: 2026-12-11
 people:
   - kyle-mathews
 tags:
-  - 
+  - company
 ---
 
 # Netlify

@@ -16,7 +16,7 @@ updated: 2026-12-11
 people:
   - yuri-karamian
 tags:
-  - 
+  - company
 ---
 
 # ArkHost

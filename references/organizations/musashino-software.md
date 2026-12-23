@@ -15,7 +15,7 @@ updated:
 people:
   - 
 tags:
-  - 
+  - indie
 ---
 
 # Musashino Software

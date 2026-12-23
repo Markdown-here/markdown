@@ -16,7 +16,8 @@ source: tools/markdown-reader-and-editor
 added: 2026-12-09
 updated: 
 tags:
-  - 
+  - indie
+  - android
 ---
 
 # MobiWay Technology

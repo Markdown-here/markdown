@@ -19,7 +19,8 @@ source: https://www.youtube.com/watch?v=_PPWWRV6gbA
 added: 2026-12-05
 updated: 
 tags:
-  - 
+  - education
+  - publisher
 ---
 
 # Web Dev Simplified

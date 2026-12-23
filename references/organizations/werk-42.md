@@ -20,6 +20,7 @@ people:
   - luca-chen
   - xandaaaa
 tags:
+  - indie
   - macos
 ---
 

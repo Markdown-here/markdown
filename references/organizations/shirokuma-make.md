@@ -17,7 +17,7 @@ updated: 2026-12-18
 people:
   - junichi-sato
 tags:
-  - 
+  - indie
 ---
 
 # Shirokuma MAKE

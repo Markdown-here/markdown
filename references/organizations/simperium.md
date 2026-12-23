@@ -17,7 +17,7 @@ organizations:
 people:
   - 
 tags:
-  - 
+  - company
 ---
 
 # Simperium

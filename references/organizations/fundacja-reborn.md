@@ -17,7 +17,8 @@ updated: 2026-12-11
 people:
   - 
 tags:
-  - 
+  - nonprofit
+  - open-source
 ---
 
 # Fundacja Reborn

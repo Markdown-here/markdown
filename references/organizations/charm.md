@@ -18,6 +18,7 @@ updated:
 people:
   - 
 tags:
+  - company
   - open-source
 ---
 

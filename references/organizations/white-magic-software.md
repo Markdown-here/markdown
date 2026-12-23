@@ -17,7 +17,7 @@ updated: 2026-12-07
 people:
   - dave-jarvis
 tags:
-  - 
+  - indie
 ---
 
 # White Magic Software

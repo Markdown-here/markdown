@@ -18,7 +18,8 @@ updated:
 people:
   - 
 tags:
-  - 
+  - company
+  - open-source
 ---
 
 # Meta Platforms

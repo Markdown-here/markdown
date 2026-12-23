@@ -15,7 +15,9 @@ updated: 2026-12-05
 people:
   - 
 tags:
-  - 
+  - indie
+  - macos
+  - ios
 ---
 
 # Shiny Frog

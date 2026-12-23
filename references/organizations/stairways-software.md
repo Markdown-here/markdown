@@ -19,6 +19,7 @@ updated:
 people:
   - peter-n-lewis
 tags:
+  - indie
   - macos
 ---
 

@@ -16,7 +16,7 @@ updated:
 people:
   - 
 tags:
-  - 
+  - company
 ---
 
 # Automattic

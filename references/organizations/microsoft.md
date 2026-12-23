@@ -16,7 +16,7 @@ people:
   - martin-woodward
   - adam-fourney
 tags:
-  - 
+  - company
 ---
 
 # Microsoft

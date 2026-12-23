@@ -17,6 +17,7 @@ updated: 2026-12-03
 people:
   - daniel-jalkut
 tags:
+  - indie
   - macos
 ---
 

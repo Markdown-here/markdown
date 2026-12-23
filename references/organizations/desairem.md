@@ -16,7 +16,9 @@ source: tools/ufocus
 added: 2026-12-07
 updated: 
 tags:
-  - 
+  - indie
+  - macos
+  - ios
 ---
 
 # Desairem

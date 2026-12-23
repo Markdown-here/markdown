@@ -17,7 +17,8 @@ updated:
 people:
   - nitin-bartwal
 tags:
-  - 
+  - indie
+  - android
 ---
 
 # Mazze Studios

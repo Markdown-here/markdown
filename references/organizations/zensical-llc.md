@@ -19,6 +19,7 @@ people:
   - timothee-mazzucotelli
   - katharina-linnenkugel
 tags:
+  - company
   - open-source
 ---
 

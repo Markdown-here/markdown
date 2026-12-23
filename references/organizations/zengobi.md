@@ -23,7 +23,8 @@ updated: 2026-12-05
 people:
   - george-browning
 tags:
-  - 
+  - indie
+  - macos
 ---
 
 # Zengobi

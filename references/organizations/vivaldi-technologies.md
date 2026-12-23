@@ -22,7 +22,7 @@ updated: 2026-11-30
 people:
   - 
 tags:
-  - 
+  - company
 ---
 
 # Vivaldi Technologies

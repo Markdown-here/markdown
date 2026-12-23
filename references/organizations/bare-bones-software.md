@@ -16,6 +16,7 @@ updated: 2026-12-05
 people:
   - rich-siegel
 tags:
+  - indie
   - macos
 ---
 

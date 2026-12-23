@@ -12,7 +12,7 @@ updated:
 people:
   - 
 tags:
-  - 
+  - indie
 ---
 
 # Xavi Group

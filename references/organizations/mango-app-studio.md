@@ -13,7 +13,7 @@ source: Bob
 added: 2026-12-12
 updated: 
 tags:
-  - 
+  - company
 ---
 
 # Mango App Studio

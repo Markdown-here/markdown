@@ -17,7 +17,8 @@ source: tools/writez
 added: 2026-12-09
 updated: 
 tags:
-  - 
+  - company
+  - android
 ---
 
 # Eco Mobile

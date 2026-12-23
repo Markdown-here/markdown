@@ -14,7 +14,7 @@ updated:
 people:
   - 
 tags:
-  - 
+  - company
 ---
 
 # Notion

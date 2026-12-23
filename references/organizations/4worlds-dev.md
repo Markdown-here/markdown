@@ -15,7 +15,7 @@ source: tools/inkwell
 added: 2026-12-22
 updated: 
 tags:
-  - 
+  - indie
 ---
 
 # 4WORLDS.DEV

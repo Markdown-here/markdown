@@ -16,7 +16,7 @@ updated: 2026-12-06
 people:
   - yugene-lee
 tags:
-  - 
+  - company
 ---
 
 # Zantific

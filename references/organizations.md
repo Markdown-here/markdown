@@ -10,85 +10,85 @@ Spec bodies, app developers, companies, and organizations that shape Markdown. 8
 
 | Name | Type | State | Tags | Link |
 |:---|:---|:---|:---|:---|
-| [4WORLDS.DEV](organizations/4worlds-dev.md) | Organization | active |  | <https://4worlds.dev> |
-| [Agile Tortoise](organizations/agile-tortoise.md) | Organization | active |  | <https://agiletortoise.com> |
-| [Alloy](organizations/alloy.md) | Organization | active |  | <https://alloy.dev/> |
-| [Alpstack Technologies](organizations/alpstack-technologies.md) | Organization | active |  | <https://alpstack.com/> |
-| [Answer.AI](organizations/answer-ai.md) | Organization | active | `#ai` | <https://www.answer.ai/> |
-| [Apple](organizations/apple.md) | Organization | active |  | <https://www.apple.com/> |
-| [appmakes](organizations/appmakes.md) | Organization | active |  | <https://appmakes.io/> |
-| [ArkHost](organizations/arkhost.md) | Organization | active |  | <https://arkhost.com/> |
-| [Automattic](organizations/automattic.md) | Organization | active |  | <https://automattic.com/about/> |
-| [Badkom](organizations/badkom.md) | Organization | active |  | <https://www.badkom.com/> |
-| [Bare Bones Software](organizations/bare-bones-software.md) | Organization | active | `#macos` | <https://www.barebones.com/> |
-| [Bearcove](organizations/bearcove.md) | Organization | active | `#open-source` | <https://bearcove.eu/> |
-| [Bright Light](organizations/bright-light.md) | Organization | active |  | <https://brightlight.rocks/> |
-| [Caret.io](organizations/caret-io.md) | Organization | active |  | <https://caret.io/> |
-| [Charm](organizations/charm.md) | Organization | active | `#open-source` | <https://charm.land/> |
-| [CommonMark](organizations/commonmark.md) | Organization | active | `#spec` `#open-source` | <https://commonmark.org/> |
-| [COMQUAS](organizations/comquas.md) | Organization | active |  | <https://www.comquas.com/> |
-| [CosmoVex](organizations/cosmovex.md) | Organization | active |  | <https://cosmovexapps.com/> |
-| [Datopian](organizations/datopian.md) | Organization | active | `#open-source` | <https://www.datopian.com/> |
-| [Desairem](organizations/desairem.md) | Organization | active |  | <https://desairem.com/wordpress/> |
-| [DEVONtechnologies](organizations/devontechnologies.md) | Organization | active |  | <https://www.devontechnologies.com/> |
-| [E-Group Labs](organizations/egroup-labs.md) | Organization | active | `#open-source` | <https://github.com/egroup-labs> |
-| [Easy4U](organizations/easy4u.md) | Organization | active |  | <https://play.google.com/store/apps/details?id=co.easy4u.writer> |
-| [Eco Mobile](organizations/eco-mobile.md) | Organization | active |  | <https://www.ecomobile.vn/> |
+| [4WORLDS.DEV](organizations/4worlds-dev.md) | Organization | active | `#indie` | <https://4worlds.dev> |
+| [Agile Tortoise](organizations/agile-tortoise.md) | Organization | active | `#company` `#macos` `#ios` | <https://agiletortoise.com> |
+| [Alloy](organizations/alloy.md) | Organization | active | `#indie` | <https://alloy.dev/> |
+| [Alpstack Technologies](organizations/alpstack-technologies.md) | Organization | active | `#indie` | <https://alpstack.com/> |
+| [Answer.AI](organizations/answer-ai.md) | Organization | active | `#company` `#ai` | <https://www.answer.ai/> |
+| [Apple](organizations/apple.md) | Organization | active | `#company` `#macos` `#ios` | <https://www.apple.com/> |
+| [appmakes](organizations/appmakes.md) | Organization | active | `#indie` | <https://appmakes.io/> |
+| [ArkHost](organizations/arkhost.md) | Organization | active | `#company` | <https://arkhost.com/> |
+| [Automattic](organizations/automattic.md) | Organization | active | `#company` | <https://automattic.com/about/> |
+| [Badkom](organizations/badkom.md) | Organization | active | `#indie` `#macos` `#ios` | <https://www.badkom.com/> |
+| [Bare Bones Software](organizations/bare-bones-software.md) | Organization | active | `#indie` `#macos` | <https://www.barebones.com/> |
+| [Bearcove](organizations/bearcove.md) | Organization | active | `#company` `#open-source` | <https://bearcove.eu/> |
+| [Bright Light](organizations/bright-light.md) | Organization | active | `#indie` `#open-source` | <https://brightlight.rocks/> |
+| [Caret.io](organizations/caret-io.md) | Organization | active | `#indie` | <https://caret.io/> |
+| [Charm](organizations/charm.md) | Organization | active | `#company` `#open-source` | <https://charm.land/> |
+| [CommonMark](organizations/commonmark.md) | Organization | active | `#community` `#spec` `#open-source` | <https://commonmark.org/> |
+| [COMQUAS](organizations/comquas.md) | Organization | active | `#indie` | <https://www.comquas.com/> |
+| [CosmoVex](organizations/cosmovex.md) | Organization | active | `#indie` `#ios` `#android` | <https://cosmovexapps.com/> |
+| [Datopian](organizations/datopian.md) | Organization | active | `#company` `#open-source` | <https://www.datopian.com/> |
+| [Desairem](organizations/desairem.md) | Organization | active | `#indie` `#macos` `#ios` | <https://desairem.com/wordpress/> |
+| [DEVONtechnologies](organizations/devontechnologies.md) | Organization | active | `#indie` `#macos` `#ios` | <https://www.devontechnologies.com/> |
+| [E-Group Labs](organizations/egroup-labs.md) | Organization | active | `#company` `#open-source` | <https://github.com/egroup-labs> |
+| [Easy4U](organizations/easy4u.md) | Organization | active | `#company` `#android` | <https://play.google.com/store/apps/details?id=co.easy4u.writer> |
+| [Eco Mobile](organizations/eco-mobile.md) | Organization | active | `#company` `#android` | <https://www.ecomobile.vn/> |
 | [Electronic Frontier Foundation](organizations/eff.md) | Organization | active | `#nonprofit` `#digital-rights` | <https://www.eff.org/> |
-| [Floof Logic](organizations/floof-logic.md) | Organization | active |  | <https://flooflogic.com/> |
-| [Freron Software](organizations/freron-software.md) | Organization | active |  | <https://freron.com/> |
-| [Fundacja Reborn](organizations/fundacja-reborn.md) | Organization | active |  | <https://reborn.org.pl/> |
-| [GitHub](organizations/github.md) | Organization | active |  | <https://github.com/> |
-| [GitLab](organizations/gitlab.md) | Organization | active |  | <https://about.gitlab.com/> |
-| [Gnowledge Lab](organizations/gnowledge-lab.md) | Organization | active |  | <https://www.gnowledge.org/> |
-| [Homi Bhabha Centre for Science Education](organizations/hbcse.md) | Organization | active |  | <https://www.hbcse.tifr.res.in/> |
-| [Hottest Lab](organizations/hottest-lab.md) | Organization | active |  | <https://www.hottestlab.com/> |
-| [Hyperact](organizations/hyperact.md) | Organization | active |  | <https://usecomposer.md/> |
-| [IdeaPunch](organizations/ideapunch.md) | Organization | active |  | <https://ideapunch.com/> |
-| [Indie Goodies](organizations/indie-goodies.md) | Organization | active | `#macos` | <https://indiegoodies.com/> |
-| [Information Architects](organizations/information-architects.md) | Organization | active |  | <https://ia.net/> |
-| [It's FOSS](organizations/its-foss.md) | Organization | active | `#linux` | <https://itsfoss.com/> |
-| [KDE](organizations/kde.md) | Organization | active | `#open-source` `#linux` | <https://kde.org/> |
-| [Lunaweb](organizations/lunaweb.md) | Organization | active |  | <https://www.lunaweb.de/> |
-| [ma-kom agentur](organizations/ma-kom-agentur.md) | Organization | active | `#macos` | <https://www.ma-kom.de/> |
-| [Mango App Studio](organizations/mango-app-studio.md) | Organization | active |  | <https://mangoappstudio.com> |
-| [Mazze Studios](organizations/mazze-studios.md) | Organization | active |  | <https://www.mazzestudios.com/> |
-| [Meta Platforms](organizations/meta-platforms.md) | Organization | active |  | <https://opensource.fb.com/> |
-| [Metaclassy](organizations/metaclassy.md) | Organization | active |  | <https://metaclassy.com/> |
-| [Microsoft](organizations/microsoft.md) | Organization | active |  | <https://www.microsoft.com/> |
-| [MobiWay Technology](organizations/mobiway-technology.md) | Organization | active |  | <https://mobiway-asia.com/> |
-| [Morrowfield Labs](organizations/morrowfield-labs.md) | Organization | active |  | <https://morrowfieldlabs.com/> |
-| [Musashino Software](organizations/musashino-software.md) | Organization | active |  | <https://ms-soft.jp/> |
-| [Netlify](organizations/netlify.md) | Organization | active |  | <https://www.netlify.com/> |
-| [Nextcloud](organizations/nextcloud.md) | Organization | active |  | <https://nextcloud.com/> |
-| [NotePlan](organizations/noteplan.md) | Organization | active |  | <https://noteplan.co/> |
-| [Notion](organizations/notion.md) | Organization | active |  | <https://www.notion.com/> |
-| [Nurtured Bits](organizations/nurtured-bits.md) | Organization | active |  | <https://nurturedbits.com/> |
-| [Peter Producing](organizations/peter-producing.md) | Organization | active | `#macos` `#ios` | <https://producing.se/> |
-| [Ramarya Technologies](organizations/ramarya.md) | Organization | active |  | <https://ramarya.com/> |
-| [Red Sweater](organizations/red-sweater.md) | Organization | active | `#macos` | <https://redsweater.com/> |
-| [RocketMade Productions](organizations/rocketmade-productions.md) | Organization | active |  | <https://markdownheaven.com/> |
-| [Shaking the Habitual](organizations/shaking-the-habitual.md) | Organization | active |  | <https://shakingthehabitual.com/> |
-| [Shiny Frog](organizations/shiny-frog.md) | Organization | active |  | <https://shinyfrog.net/> |
-| [Shirokuma MAKE](organizations/shirokuma-make.md) | Organization | active |  | <https://shirokumamake.com/> |
-| [Simperium](organizations/simperium.md) | Organization | active |  | <https://simperium.com/> |
-| [Stairways Software](organizations/stairways-software.md) | Organization | active | `#macos` | <https://www.stairways.com/> |
-| [Streetwriters](organizations/streetwriters.md) | Organization | active |  | <https://streetwriters.co/> |
-| [Stripe](organizations/stripe.md) | Organization | active |  | <https://stripe.com/> |
-| [TeZe](organizations/teze.md) | Organization | active |  | <https://www.teze.app/> |
-| [Tolaria Alliance](organizations/tolaria-alliance.md) | Organization | active |  | <https://refactoring.fm/p/introducing-the-tolaria-alliance> |
-| [Trendschau Digital](organizations/trendschau-digital.md) | Organization | active |  | <https://trendschau.net/trendschau-digital> |
-| [Two App Studio](organizations/two-app-studio.md) | Organization | active |  | <https://2appstudio.com/> |
-| [ueberdosis](organizations/ueberdosis.md) | Organization | active |  | <https://tiptap.dev/> |
-| [unified collective](organizations/unified-collective.md) | Organization | active | `#open-source` | <https://unifiedjs.com/> |
-| [University of Waterloo](organizations/university-of-waterloo.md) | Organization | active |  | <https://uwaterloo.ca/> |
-| [Vivaldi Technologies](organizations/vivaldi-technologies.md) | Organization | active |  | <https://vivaldi.com/> |
-| [Web Dev Simplified](organizations/web-dev-simplified.md) | Organization | active |  | <https://webdevsimplified.com/> |
-| [Werk 42](organizations/werk-42.md) | Organization | active | `#macos` | <https://www.werk-42.eu/> |
-| [White Magic Software](organizations/white-magic-software.md) | Organization | active |  | <https://whitemagicsoftware.com/> |
-| [Wired](organizations/wired.md) | Organization | active |  | <https://www.wired.com/> |
-| [Xavi Group](organizations/xavi-group.md) | Organization | active |  | <https://xavigroup.io/> |
-| [Zantific](organizations/zantific.md) | Organization | active |  | <https://zantific.com/> |
-| [Zed Industries](organizations/zed-industries.md) | Organization | active |  | <https://zed.dev/> |
-| [Zengobi](organizations/zengobi.md) | Organization | active |  | <https://www.zengobi.com/> |
-| [Zensical LLC](organizations/zensical-llc.md) | Organization | active | `#open-source` | <https://zensical.org/> |
+| [Floof Logic](organizations/floof-logic.md) | Organization | active | `#indie` | <https://flooflogic.com/> |
+| [Freron Software](organizations/freron-software.md) | Organization | active | `#company` `#macos` | <https://freron.com/> |
+| [Fundacja Reborn](organizations/fundacja-reborn.md) | Organization | active | `#nonprofit` `#open-source` | <https://reborn.org.pl/> |
+| [GitHub](organizations/github.md) | Organization | active | `#company` | <https://github.com/> |
+| [GitLab](organizations/gitlab.md) | Organization | active | `#company` | <https://about.gitlab.com/> |
+| [Gnowledge Lab](organizations/gnowledge-lab.md) | Organization | active | `#education` `#open-source` | <https://www.gnowledge.org/> |
+| [Homi Bhabha Centre for Science Education](organizations/hbcse.md) | Organization | active | `#education` | <https://www.hbcse.tifr.res.in/> |
+| [Hottest Lab](organizations/hottest-lab.md) | Organization | active | `#indie` `#ios` `#android` | <https://www.hottestlab.com/> |
+| [Hyperact](organizations/hyperact.md) | Organization | active | `#company` `#ai` | <https://usecomposer.md/> |
+| [IdeaPunch](organizations/ideapunch.md) | Organization | active | `#indie` `#macos` `#ios` | <https://ideapunch.com/> |
+| [Indie Goodies](organizations/indie-goodies.md) | Organization | active | `#indie` `#macos` `#ios` | <https://indiegoodies.com/> |
+| [Information Architects](organizations/information-architects.md) | Organization | active | `#indie` | <https://ia.net/> |
+| [It's FOSS](organizations/its-foss.md) | Organization | active | `#publisher` `#linux` `#open-source` | <https://itsfoss.com/> |
+| [KDE](organizations/kde.md) | Organization | active | `#community` `#open-source` `#linux` | <https://kde.org/> |
+| [Lunaweb](organizations/lunaweb.md) | Organization | active | `#indie` | <https://www.lunaweb.de/> |
+| [ma-kom agentur](organizations/ma-kom-agentur.md) | Organization | active | `#company` `#macos` | <https://www.ma-kom.de/> |
+| [Mango App Studio](organizations/mango-app-studio.md) | Organization | active | `#company` | <https://mangoappstudio.com> |
+| [Mazze Studios](organizations/mazze-studios.md) | Organization | active | `#indie` `#android` | <https://www.mazzestudios.com/> |
+| [Meta Platforms](organizations/meta-platforms.md) | Organization | active | `#company` `#open-source` | <https://opensource.fb.com/> |
+| [Metaclassy](organizations/metaclassy.md) | Organization | active | `#indie` `#macos` `#ios` | <https://metaclassy.com/> |
+| [Microsoft](organizations/microsoft.md) | Organization | active | `#company` | <https://www.microsoft.com/> |
+| [MobiWay Technology](organizations/mobiway-technology.md) | Organization | active | `#indie` `#android` | <https://mobiway-asia.com/> |
+| [Morrowfield Labs](organizations/morrowfield-labs.md) | Organization | active | `#indie` | <https://morrowfieldlabs.com/> |
+| [Musashino Software](organizations/musashino-software.md) | Organization | active | `#indie` | <https://ms-soft.jp/> |
+| [Netlify](organizations/netlify.md) | Organization | active | `#company` | <https://www.netlify.com/> |
+| [Nextcloud](organizations/nextcloud.md) | Organization | active | `#company` `#open-source` | <https://nextcloud.com/> |
+| [NotePlan](organizations/noteplan.md) | Organization | active | `#company` | <https://noteplan.co/> |
+| [Notion](organizations/notion.md) | Organization | active | `#company` | <https://www.notion.com/> |
+| [Nurtured Bits](organizations/nurtured-bits.md) | Organization | active | `#company` | <https://nurturedbits.com/> |
+| [Peter Producing](organizations/peter-producing.md) | Organization | active | `#indie` `#macos` `#ios` | <https://producing.se/> |
+| [Ramarya Technologies](organizations/ramarya.md) | Organization | active | `#company` | <https://ramarya.com/> |
+| [Red Sweater](organizations/red-sweater.md) | Organization | active | `#indie` `#macos` | <https://redsweater.com/> |
+| [RocketMade Productions](organizations/rocketmade-productions.md) | Organization | active | `#indie` | <https://markdownheaven.com/> |
+| [Shaking the Habitual](organizations/shaking-the-habitual.md) | Organization | active | `#indie` `#macos` `#ios` | <https://shakingthehabitual.com/> |
+| [Shiny Frog](organizations/shiny-frog.md) | Organization | active | `#indie` `#macos` `#ios` | <https://shinyfrog.net/> |
+| [Shirokuma MAKE](organizations/shirokuma-make.md) | Organization | active | `#indie` | <https://shirokumamake.com/> |
+| [Simperium](organizations/simperium.md) | Organization | active | `#company` | <https://simperium.com/> |
+| [Stairways Software](organizations/stairways-software.md) | Organization | active | `#indie` `#macos` | <https://www.stairways.com/> |
+| [Streetwriters](organizations/streetwriters.md) | Organization | active | `#indie` `#open-source` | <https://streetwriters.co/> |
+| [Stripe](organizations/stripe.md) | Organization | active | `#company` | <https://stripe.com/> |
+| [TeZe](organizations/teze.md) | Organization | active | `#indie` `#macos` | <https://www.teze.app/> |
+| [Tolaria Alliance](organizations/tolaria-alliance.md) | Organization | active | `#open-source` | <https://refactoring.fm/p/introducing-the-tolaria-alliance> |
+| [Trendschau Digital](organizations/trendschau-digital.md) | Organization | active | `#company` | <https://trendschau.net/trendschau-digital> |
+| [Two App Studio](organizations/two-app-studio.md) | Organization | active | `#indie` `#android` | <https://2appstudio.com/> |
+| [ueberdosis](organizations/ueberdosis.md) | Organization | active | `#company` `#open-source` | <https://tiptap.dev/> |
+| [unified collective](organizations/unified-collective.md) | Organization | active | `#community` `#open-source` | <https://unifiedjs.com/> |
+| [University of Waterloo](organizations/university-of-waterloo.md) | Organization | active | `#education` | <https://uwaterloo.ca/> |
+| [Vivaldi Technologies](organizations/vivaldi-technologies.md) | Organization | active | `#company` | <https://vivaldi.com/> |
+| [Web Dev Simplified](organizations/web-dev-simplified.md) | Organization | active | `#education` `#publisher` | <https://webdevsimplified.com/> |
+| [Werk 42](organizations/werk-42.md) | Organization | active | `#indie` `#macos` | <https://www.werk-42.eu/> |
+| [White Magic Software](organizations/white-magic-software.md) | Organization | active | `#indie` | <https://whitemagicsoftware.com/> |
+| [Wired](organizations/wired.md) | Organization | active | `#publisher` | <https://www.wired.com/> |
+| [Xavi Group](organizations/xavi-group.md) | Organization | active | `#indie` | <https://xavigroup.io/> |
+| [Zantific](organizations/zantific.md) | Organization | active | `#company` | <https://zantific.com/> |
+| [Zed Industries](organizations/zed-industries.md) | Organization | active | `#company` `#open-source` | <https://zed.dev/> |
+| [Zengobi](organizations/zengobi.md) | Organization | active | `#indie` `#macos` | <https://www.zengobi.com/> |
+| [Zensical LLC](organizations/zensical-llc.md) | Organization | active | `#company` `#open-source` | <https://zensical.org/> |

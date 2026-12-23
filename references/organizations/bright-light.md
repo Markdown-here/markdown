@@ -18,7 +18,8 @@ updated: 2026-12-12
 people:
   - markus-hofer
 tags:
-  - 
+  - indie
+  - open-source
 ---
 
 # Bright Light

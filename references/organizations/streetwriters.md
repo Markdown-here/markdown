@@ -19,7 +19,8 @@ people:
   - abdullah-atta
   - ammar-ahmed
 tags:
-  - 
+  - indie
+  - open-source
 ---
 
 # Streetwriters

@@ -20,7 +20,9 @@ source: tools/markslides
 added: 2026-12-08
 updated: 
 tags:
-  - 
+  - indie
+  - ios
+  - android
 ---
 
 # Hottest Lab

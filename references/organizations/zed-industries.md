@@ -20,7 +20,8 @@ people:
   - antonio-scandurra
   - max-brunsfeld
 tags:
-  - 
+  - company
+  - open-source
 ---
 
 # Zed Industries

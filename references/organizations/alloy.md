@@ -17,7 +17,7 @@ people:
   - bill-harding
   - jordan-phillips
 tags:
-  - 
+  - indie
 ---
 
 # Alloy
