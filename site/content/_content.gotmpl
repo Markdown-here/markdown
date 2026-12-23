@@ -340,7 +340,8 @@
     {{- $tags := slice -}}
     {{- range $fm.tags -}}{{- with . -}}{{- $tags = $tags | append . -}}{{- end -}}{{- end -}}
 
-    {{- $params := merge $fm (dict "source" $repoPath "docType" $docType "tags" $tags "downloads" ($extra.downloads | default slice)) -}}
+    {{- $params := merge $fm (dict "source" $repoPath "docType" $docType "tags" $tags "downloads" ($extra.downloads | default slice)
+      "featured" (or (in (slice "true" "yes") (printf "%v" $fm.featured)) (default false $extra.featured))) -}}
     {{- with $description -}}
       {{- /* description: plain text for search engines; summary: with site links, for tag pages */ -}}
       {{- $params = merge $params (dict

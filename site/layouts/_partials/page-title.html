@@ -1,0 +1,12 @@
+{{- /* The page title for the <h1>, with a green star after it when the page is
+   featured (`featured: yes` on an entry, `featured: true` on a course or in
+   params.pages). Takes the page. The star shares a no-wrap span with the last
+   word, so it never drops to a line of its own. Styles in custom.css (.mdh-featured). */ -}}
+{{- if eq (printf "%v" .Params.featured) "true" -}}
+  {{- $words := split .Title " " -}}
+  {{- $last := index $words (sub (len $words) 1) -}}
+  {{- strings.TrimSuffix $last .Title -}}
+  <span style="white-space: nowrap">{{ $last }}<span class="mdh-featured" role="img" aria-label="Featured" title="Featured"></span></span>
+{{- else -}}
+  {{- .Title -}}
+{{- end -}}
