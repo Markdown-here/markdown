@@ -9971,7 +9971,9 @@
     "source": "people/bryan-jenks",
     "added": "2026-12-05",
     "updated": "",
-    "tags": [],
+    "tags": [
+      "css"
+    ],
     "featured": false,
     "id": "resources/custom-css-mermaid-flow-charts-jenks",
     "path": "references/resources/custom-css-mermaid-flow-charts-jenks.md"
@@ -19664,6 +19666,7 @@
     "tags": [
       "tool",
       "converter",
+      "css",
       "web",
       "free",
       "open-source"

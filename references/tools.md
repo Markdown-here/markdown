@@ -309,7 +309,7 @@ Editors, converters, libraries, and services. 416 entries, last updated 2026-12-
 | [Pellet](tools/pellet.md) | App | active | `#notes` `#editor` `#macos` `#windows` `#linux` `#ios` `#android` `#paid` | <https://getpellet.app/> |
 | [PHP Markdown](tools/php-markdown.md) | Technology | active | `#library` `#parser` `#converter` `#open-source` | <https://michelf.ca/projects/php-markdown/> |
 | [PilcrowMD](tools/pilcrowmd.md) | App | active | `#editor` `#android` `#macos` `#open-source` `#free` | <https://pilcrowmd.com> |
-| [Pixel and Paper](tools/pixel-and-paper.md) | App | active | `#converter` `#web` `#free` `#open-source` | <https://pixelppr.com/> |
+| [Pixel and Paper](tools/pixel-and-paper.md) | App | active | `#converter` `#css` `#web` `#free` `#open-source` | <https://pixelppr.com/> |
 | [Plainva](tools/plainva.md) | App | active | `#notes` `#windows` `#macos` `#linux` `#android` `#ios` `#typescript` `#open-source` | <https://plainva.com/> |
 | [PocketMark](tools/pocketmark.md) | App | active | `#editor` `#notes` `#android` `#freemium` | <https://zetadevs.com/PocketMarkPage.html> |
 | [Poe](tools/poe.md) | Service | active | `#editor` `#web` `#free` `#typescript` `#open-source` | <https://poemd.dev/> |

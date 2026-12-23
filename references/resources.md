@@ -51,7 +51,7 @@ Books, specs, guides, articles, and videos about Markdown. 75 entries, last upda
 | [Markdown Guide](resources/markdown-guide.md) | Resource | active | `#guide` `#cheatsheet` `#free` | <https://www.markdownguide.org/> |
 | [Markdown Heaven](resources/markdown-heaven.md) | Resource | active | `#guide` `#ai` `#free` | <https://markdownheaven.com/> |
 | [Markdown Overview](resources/fossil-markdown-overview.md) | Resource | active | `#guide` `#free` | <https://fossil-scm.org/home/doc/trunk/src/markdown.md> |
-| [My Custom CSS & Mermaid Flow Charts](resources/custom-css-mermaid-flow-charts-jenks.md) | Resource | active |  | <https://bryanjenkstech.ck.page/d4ec0713d5> |
+| [My Custom CSS & Mermaid Flow Charts](resources/custom-css-mermaid-flow-charts-jenks.md) | Resource | active | `#css` | <https://bryanjenkstech.ck.page/d4ec0713d5> |
 | [Opening .md files on Android](resources/opening-md-files-on-android.md) | Post | active | `#article` `#android` `#how-to` | <https://www.mixplorer.com/> |
 | [Professional Markdown](resources/professional-markdown.md) | Book | active | `#book` | <https://www.amazon.ca/dp/1661669638> |
 | [Quarto Markdown Basics](resources/quarto-markdown-basics.md) | Resource | active | `#guide` `#free` | <https://quarto.org/docs/authoring/markdown-basics.html> |
