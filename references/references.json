@@ -10185,6 +10185,27 @@
   },
   {
     "type": "Article",
+    "slug": "history-of-markdown-converter",
+    "title": "History of Markdown",
+    "url": "https://www.convertermarkdown.com/en/history",
+    "people": [],
+    "organizations": [],
+    "state": "active",
+    "best_for": "history",
+    "source": "https://www.convertermarkdown.com/fr/history",
+    "added": "2026-12-23",
+    "updated": "",
+    "tags": [
+      "article",
+      "history",
+      "free"
+    ],
+    "featured": false,
+    "id": "resources/history-of-markdown-converter",
+    "path": "references/resources/history-of-markdown-converter.md"
+  },
+  {
+    "type": "Article",
     "slug": "how-markdown-took-over-the-world",
     "title": "How Markdown Took Over the World",
     "url": "https://www.anildash.com/2026/01/09/how-markdown-took-over-the-world/",

@@ -16,8 +16,7 @@ width: full
 Plain-text email had no bold or italics, so people wrapped words in asterisks and underscores, started lists with dashes, and quoted replies with `>`. Gruber told [Matthew Guay](../references/people/matthew-guay.md) that `*this*` and `_this_` were "extremely common" in 1990s email. Markdown made those habits a format. [18]
 
 - In 2002 [Aaron Swartz](../references/people/aaron-swartz.md) wrote atx: a blank line started a paragraph, hashes made headings, underscores made italics, and asterisks made bold. It had no way to write links yet. [18] [19]
-- Also in 2002, Dean Allen released [Textile](../references/resources/textile.md), which aimed for correct typography in HTML. Basecamp used it for formatting. [18]
-- Gruber kept asking Allen to change Textile's syntax. Allen told him to put his ideas in his own format, and Gruber and Swartz worked through Markdown's syntax together. [18]
+- In 2002 Dean Allen released [Textile](../references/resources/textile.md), which aimed for correct typography in HTML. Basecamp used it for formatting. Gruber kept asking Allen to change Textile's syntax. Allen told him to put his ideas in his own format, and Gruber and Swartz worked through Markdown's syntax together. [18]
 
 ### 2004: Markdown
 
@@ -27,12 +26,15 @@ Plain-text email had no bold or italics, so people wrapped words in asterisks an
 
 The syntax page didn't settle every case, so people who wrote new parsers checked what Markdown.pl did. Markdown.pl had bugs, and the parsers drifted apart. A document could render one way on [GitHub](../references/organizations/github.md) and another way in [Pandoc](../references/tools/pandoc.md), and nobody would notice, because nothing in Markdown is a syntax error. [2]
 
-- [Michel Fortin](../references/people/michel-fortin.md) ported Markdown.pl to PHP as [PHP Markdown](../references/tools/php-markdown.md) in 2004, and added PHP Markdown Extra. [3]
-- [Fletcher Penney](../references/people/fletcher-penney.md) started [MultiMarkdown](../references/tools/multimarkdown.md) in 2005 as a change to Markdown.pl. [4]
-- [John MacFarlane](../references/people/john-macfarlane.md) released [Pandoc](../references/tools/pandoc.md) 0.1 in August 2006. [5]
-- [Vicent Martí](../references/people/vicent-marti.md) built [Sundown](../references/tools/sundown.md) at [GitHub](../references/organizations/github.md) from Natacha Porté's Upskirt parser, and wrapped it for Ruby as [Redcarpet](../references/tools/redcarpet.md) 2.0 in 2011. [6] [7]
-- Reddit forked [Sundown](../references/tools/sundown.md) as Snudown. [Vicent Martí](../references/people/vicent-marti.md) wrote its first version, and [Neil Williams](../references/people/neil-williams.md) maintained it. [8]
+- In 2004 [Michel Fortin](../references/people/michel-fortin.md) ported Markdown.pl to PHP as [PHP Markdown](../references/tools/php-markdown.md), and later added PHP Markdown Extra. [3]
+- In 2005 [Fletcher Penney](../references/people/fletcher-penney.md) started [MultiMarkdown](../references/tools/multimarkdown.md) as a change to Markdown.pl. [4]
+- In August 2006 [John MacFarlane](../references/people/john-macfarlane.md) released [Pandoc](../references/tools/pandoc.md) 0.1. [5]
+- In March 2008 [GitHub](../references/organizations/github.md) started rendering README files written in Markdown or [Textile](../references/resources/textile.md). [20]
+- In April 2009 [GitHub](../references/organizations/github.md) moved every comment and message on the site to its own dialect, [GitHub Flavored Markdown](../references/resources/gfm-spec.md). [21]
+- In 2011 [Vicent Martí](../references/people/vicent-marti.md) built [Sundown](../references/tools/sundown.md) at [GitHub](../references/organizations/github.md) from Natacha Porté's Upskirt parser, and wrapped it for Ruby as [Redcarpet](../references/tools/redcarpet.md) 2.0. [6] [7]
+- In October 2011 Reddit put Snudown, its fork of [Sundown](../references/tools/sundown.md), on GitHub. [Vicent Martí](../references/people/vicent-marti.md) wrote its first version, and [Neil Williams](../references/people/neil-williams.md) maintained it. [8]
 - In October 2012 [Jeff Atwood](../references/people/jeff-atwood.md)'s essay "The Future of Markdown" warned that sites were "accidentally fragmenting Markdown while popularizing it" and called for a shared spec. [17]
+- In January 2013 [GitHub](../references/organizations/github.md) added task lists, `- [ ]` and `- [x]`, to [GitHub Flavored Markdown](../references/resources/gfm-spec.md). [22]
 
 By 2014 there were dozens of implementations, and no test suite to judge them by. [Babelmark](../references/tools/babelmark.md) compares their output side by side. [2]
 
@@ -53,13 +55,24 @@ The 2014 group came from companies running Markdown at large scale and from peop
 
 ### The spec and its reference code
 
-- The [CommonMark spec](../references/resources/commonmark-spec.md) comes with two reference implementations: [cmark](../references/tools/cmark.md) in C and commonmark.js in JavaScript. [2] commonmark.js was first published to npm in November 2014. [11]
-- The current spec is version 0.31.2, dated 28 January 2024. [12]
+The [CommonMark spec](../references/resources/commonmark-spec.md) comes with two reference implementations: [cmark](../references/tools/cmark.md) in C and commonmark.js in JavaScript. [2]
+
+- In November 2014 commonmark.js was first published to npm. [11]
+- In January 2024 the current version of the spec, 0.31.2, came out. [12]
+
+### 2016: an official media type
+
+In March 2016 the IETF published two documents by Sean Leonard. RFC 7763 registered `text/markdown`, the label that tells software a file or message is Markdown. It has an optional `variant` parameter to say which dialect the author meant. [23] RFC 7764 registered names for eight dialects, including [MultiMarkdown](../references/tools/multimarkdown.md), [GitHub Flavored Markdown](../references/resources/gfm-spec.md), [Pandoc](../references/tools/pandoc.md), [CommonMark](../references/organizations/commonmark.md) and PHP Markdown Extra. [24]
 
 ### Adoption
 
-- In March 2017 [GitHub](../references/organizations/github.md) published a formal spec for [GitHub Flavored Markdown](../references/resources/gfm-spec.md): [CommonMark](../references/organizations/commonmark.md) plus [GitHub](../references/organizations/github.md)'s extensions, with a C implementation based on [cmark](../references/tools/cmark.md). [Vicent Martí](../references/people/vicent-marti.md) wrote the announcement. [13]
-- commonmark.org lists Discourse, [GitHub](../references/organizations/github.md), [GitLab](../references/organizations/gitlab.md), Reddit, Qt, Stack Overflow / Stack Exchange and Swift as adopters. [2]
+In March 2017 [GitHub](../references/organizations/github.md) published a formal spec for [GitHub Flavored Markdown](../references/resources/gfm-spec.md): [CommonMark](../references/organizations/commonmark.md) plus [GitHub](../references/organizations/github.md)'s extensions, with a C implementation based on [cmark](../references/tools/cmark.md). [Vicent Martí](../references/people/vicent-marti.md) wrote the announcement. [13]
+
+commonmark.org lists Discourse, [GitHub](../references/organizations/github.md), [GitLab](../references/organizations/gitlab.md), Reddit, Qt, Stack Overflow / Stack Exchange and Swift as adopters. [2]
+
+### 2018: MDX
+
+[MDX](../references/tools/mdx.md) put JSX components inside Markdown, so a page can mix text with interactive parts like charts. It was announced at the ZEIT Day conference in 2018, and version 1 followed in April 2019. John Otander wrote most of the code for the first alpha and version 1. [25] [26]
 
 ### Today
 
@@ -102,3 +115,11 @@ Not all of these follow CommonMark. Each one supports its own dialect.
 17. [The Future of Markdown](https://blog.codinghorror.com/the-future-of-markdown/) - Article, Coding Horror, 2012-10-25
 18. [The story behind Markdown](https://techinch.com/blog/markdown-history) - Post by [Matthew Guay](../references/people/matthew-guay.md), Techinch, 2026-03-27 (first published on the Capiche blog, 2020-10-22)
 19. [atx, the true structured text format](http://www.aaronsw.com/2002/atx/intro) - Aaron Swartz, 2002
+20. [Markdown'd, Textile'd Readmes](https://github.blog/news-insights/the-library/markdown-d-textile-d-readmes/) - Post, GitHub Blog, 2008-03-10
+21. [GFM Everywhere!](https://github.blog/news-insights/the-library/gfm-everywhere/) - Post by [Tom Preston-Werner](../references/people/tom-preston-werner.md), GitHub Blog, 2009-04-20
+22. [Task Lists in GFM: Issues/Pulls, Comments](https://github.blog/news-insights/product-news/task-lists-in-gfm-issues-pulls-comments/) - Post, GitHub Blog, 2013-01-09
+23. [RFC 7763: The text/markdown Media Type](https://www.rfc-editor.org/rfc/rfc7763) - Sean Leonard, IETF, March 2016
+24. [RFC 7764: Guidance on Markdown](https://www.rfc-editor.org/rfc/rfc7764) - Sean Leonard, IETF, March 2016
+25. [MDX v1](https://mdxjs.com/blog/v1/) - Post by John Otander, MDX, 2019-04-11
+26. [About MDX](https://mdxjs.com/community/about/)
+27. [History of Markdown](../references/resources/history-of-markdown-converter.md) - Article, Markdown Converter
