@@ -141,7 +141,7 @@ To add one, save it in its section's folder as `<slug>.svg`, `<slug>.png`, or `<
 | lumen | <https://lumentodo.com/assets/app-icon.png> |
 | lumina | <https://www.luminaeditor.com/apple-icon.png> |
 | lydie | <https://lydie.co/apple-touch-icon.png> |
-| macdown | <https://macdown.app/assets/images/logo-160.png> |
+| macdown |  |
 | macmd-viewer | <https://macmdviewer.com/apple-icon.png?apple-icon.1k_o43dvpxi3y.png> |
 | margin | <https://gomargin.app/icon.png> |
 | marka | <https://marka.webcms.lu/icon.png> |
