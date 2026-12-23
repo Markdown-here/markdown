@@ -130,6 +130,7 @@ To add one, save it in its section's folder as `<slug>.svg`, `<slug>.png`, or `<
 | kanwas |  |
 | keenwrite | <https://keenwrite.com/images/logo/title.svg> |
 | kept | <https://kept.work/static/logo.png> |
+| khi |  |
 | kolada | <https://kolada.app/logo.svg> |
 | kosshi | <https://kosshi.app/apple-touch-icon.png> |
 | kova | <https://kova.md/assets/apple-touch-icon.png> |
