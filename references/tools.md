@@ -135,7 +135,7 @@ Editors, converters, libraries, and services. 416 entries, last updated 2026-12-
 | [Inkio](tools/inkio.md) | App | active | `#notes` `#macos` `#free` | <https://apps.apple.com/us/app/id6453291713> |
 | [Inkwell](tools/inkwell.md) | App | active | `#editor` `#windows` `#macos` `#linux` `#freemium` `#offline` | <https://inkwell.4worlds.dev/> |
 | [Interactive Markdown Editor](tools/interactive-markdown-editor-wds.md) | App | active | `#editor` `#web` `#free` | <https://blog.webdevsimplified.com/2023-06/markdown-crash-course/#interactive-markdown-editor> |
-| [Jekyll](tools/jekyll.md) | App | active | `#static-site` `#cli` `#open-source` | <https://jekyllrb.com/> |
+| [Jekyll](tools/jekyll.md) | App | active | `#static-site` `#cli` `#ruby` `#open-source` | <https://jekyllrb.com/> |
 | [Joplin](tools/joplin.md) | App | active | `#notes` `#editor` `#windows` `#macos` `#linux` `#ios` `#android` `#open-source` `#offline` | <https://joplinapp.org/> |
 | [JotterPad](tools/jotterpad.md) | App | active | `#editor` `#web` `#android` `#freemium` | <https://jotterpad.app/> |
 | [Jottit](tools/jottit.md) | Service | broken | `#web` `#history` | <https://jottit.com/> |
@@ -148,7 +148,7 @@ Editors, converters, libraries, and services. 416 entries, last updated 2026-12-
 | [Kolada](tools/kolada.md) | App | active | `#notes` `#windows` `#macos` `#linux` `#ios` | <https://kolada.app/> |
 | [Kosshi](tools/kosshi.md) | App | active | `#notes` `#macos` `#ios` `#ipados` `#paid` `#offline` | <https://kosshi.app/> |
 | [Kova](tools/kova.md) | App | active | `#slides` `#windows` `#macos` `#linux` `#free` `#open-source` | <https://kova.md/> |
-| [kramdown](tools/kramdown.md) | Technology | active | `#cli` `#library` `#parser` `#converter` `#open-source` | <https://kramdown.gettalong.org/> |
+| [kramdown](tools/kramdown.md) | Technology | active | `#cli` `#library` `#parser` `#converter` `#ruby` `#open-source` | <https://kramdown.gettalong.org/> |
 | [Kuku](tools/kuku.md) | App | active | `#editor` `#notes` `#macos` `#open-source` `#freemium` `#ai` | <https://www.kuku.mom/> |
 | [Landslide](tools/landslide.md) | App | stale | `#stale` `#slides` `#cli` `#open-source` | <https://github.com/adamzap/landslide> |
 | [Leaf Note](tools/leaf-note.md) | App | active | `#notes` `#android` | <https://play.google.com/store/apps/details?id=me.shouheng.leafnote> |
@@ -329,7 +329,7 @@ Editors, converters, libraries, and services. 416 entries, last updated 2026-12-
 | [re/notes](tools/renotes.md) | App | active | `#notes` `#editor` `#web` `#android` `#ios` `#ipados` `#macos` `#free` `#open-source` `#offline` | <https://reapps.eu/notes> |
 | [Read the Docs](tools/read-the-docs.md) | Service | active | `#static-site` `#web` `#freemium` | <https://about.readthedocs.com/> |
 | [Readdown](tools/readdown.md) | App | active | `#macos` | <https://heya.studio/readdown/> |
-| [Redcarpet](tools/redcarpet.md) | Technology | active | `#cli` `#library` `#parser` `#open-source` | <https://github.com/vmg/redcarpet> |
+| [Redcarpet](tools/redcarpet.md) | Technology | active | `#cli` `#library` `#parser` `#ruby` `#open-source` | <https://github.com/vmg/redcarpet> |
 | [remark (slideshow)](tools/remark.md) | Technology | stale | `#stale` `#slides` `#library` `#web` `#free` `#open-source` | <https://remarkjs.com/> |
 | [remark (unified)](tools/remark-unified.md) | Technology | active | `#library` `#parser` `#cli` `#open-source` | <https://github.com/remarkjs/remark> |
 | [Remarkable](tools/remarkable.md) | App | stale | `#stale` `#editor` `#linux` `#windows` `#open-source` | <https://remarkableapp.github.io/> |
@@ -407,7 +407,7 @@ Editors, converters, libraries, and services. 416 entries, last updated 2026-12-
 | [VuePress](tools/vuepress.md) | App | active | `#static-site` `#cli` `#open-source` | <https://vuepress.vuejs.org/> |
 | [wako](tools/wako.md) | App | active | `#notes` `#web` `#linux` `#free` `#open-source` `#ai` | <https://wako.henryvandenbroek.com/> |
 | [Wander](tools/wander.md) | App | active | `#editor` `#macos` `#ios` | <https://wander.md/> |
-| [webgen](tools/webgen.md) | App | stale | `#stale` `#static-site` `#cli` `#open-source` | <https://webgen.gettalong.org/> |
+| [webgen](tools/webgen.md) | App | stale | `#stale` `#static-site` `#cli` `#ruby` `#open-source` | <https://webgen.gettalong.org/> |
 | [Word to Markdown](tools/word-to-markdown.md) | App | active | `#converter` `#web` `#cli` `#library` `#free` `#open-source` | <https://word2md.com/> |
 | [WordMark](tools/wordmark.md) | App | stale | `#stale` `#editor` `#linux` | <https://github.com/wordmark/wordmark> |
 | [Wrangle](tools/wrangle.md) | App | active | `#editor` `#macos` `#ai` `#free` `#open-source` | <https://www.wrangleapp.dev/> |

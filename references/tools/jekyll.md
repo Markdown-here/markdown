@@ -16,11 +16,12 @@ integrations:
 state: active
 source: resources/the-markdown-guide-book
 added: 2026-11-29
-updated: 2026-12-05
+updated: 2026-12-22
 tags:
   - tool
   - static-site
   - cli
+  - ruby
   - open-source
 ---
 

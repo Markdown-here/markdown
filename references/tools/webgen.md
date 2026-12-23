@@ -15,12 +15,13 @@ integrations:
 state: stale
 source: Bob
 added: 2026-12-22
-updated: 
+updated: 2026-12-22
 tags:
   - stale
   - tool
   - static-site
   - cli
+  - ruby
   - open-source
 ---
 

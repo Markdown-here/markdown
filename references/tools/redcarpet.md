@@ -14,12 +14,13 @@ integrations:
 state: active
 source: "c:\notes"
 added: 2026-11-29
-updated: 2026-12-21
+updated: 2026-12-22
 tags:
   - tool
   - cli
   - library
   - parser
+  - ruby
   - open-source
 ---
 
