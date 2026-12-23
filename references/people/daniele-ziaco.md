@@ -8,7 +8,7 @@ aliases:
 slug: daniele-ziaco
 url: https://zetadevs.com/
 email: devszeta@gmail.com
-image: https://avatars.githubusercontent.com/u/105796952?v=4
+image: /media/people/daniele-ziaco.jpg
 linkedin_id: danieleziaco
 github_id: ErZicky
 gitlab: https://gitlab.gnome.org/ErZicky
@@ -20,7 +20,7 @@ state: active
 featured: no
 source: tools/pocketmark
 added: 2026-12-09
-updated: 
+updated: 2026-12-23
 organizations:
   - 
 tags:
