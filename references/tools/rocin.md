@@ -10,18 +10,20 @@ mastodon: https://mastodon.social/@Ganymede_lab
 organizations:
   - 
 people:
-  - 
+  - kevin-kennedy
 integrations:
   - 
 state: active
 source: https://md-handbook.com/blog/markdown-link-no-74/
 added: 2026-12-04
-updated:
+updated: 2026-12-23
 tags:
   - tool
   - editor
   - notes
   - cli
+  - python
+  - yaml
   - macos
   - linux
   - free
@@ -38,9 +40,9 @@ Keyboard-only terminal writing app for novels, notes, and worldbuilding. Every c
 
 ## Quotes
 
-> Write long-form prose at terminal speed.
+> A terminal writing app for novels, notes, and worldbuilding. Organize chapters beside your draft, keep character and lore research within reach, and own every word as portable plain-text Markdown files.
 >
-> From the [Rocin website](https://ganymede-lab.github.io/rocin/) [1]
+> From [1]
 
 ## References
 
@@ -50,9 +52,12 @@ Keyboard-only terminal writing app for novels, notes, and worldbuilding. Every c
 4. [Changelog](https://github.com/Ganymede-Lab/rocin/blob/main/CHANGELOG.md)
 5. [Mastodon](https://mastodon.social/@Ganymede_lab)
 
+## People
+
+- [Kevin Kennedy](../people/kevin-kennedy.md) - creator
+
 ## Notes
 
 - MIT license. Needs Python 3.11 or later on macOS or Linux. [1]
 - Install with Homebrew: `brew install ganymede-lab/tap/rocin`, or with pipx from the GitHub repo. [2]
-- Published under the Ganymede-Lab GitHub account. Neither the site nor the repo names a person, so no People entry. [1] [2]
 - Try it with the built-in Don Quixote demo: `rocin --demo`. [1]

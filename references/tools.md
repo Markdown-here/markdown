@@ -340,7 +340,7 @@ Editors, converters, libraries, and services. 417 entries, last updated 2026-12-
 | [reveal.js](tools/reveal-js.md) | Technology | watch | `#slides` `#library` `#web` `#free` `#open-source` | <https://revealjs.com/> |
 | [Rich Markdown Diff](tools/rich-markdown-diff.md) | App | active | `#renderer` `#free` `#typescript` | <https://marketplace.visualstudio.com/items?itemName=phine-apps.rich-markdown-diff> |
 | [Roam Research](tools/roam-research.md) | App | active | `#notes` `#web` `#macos` `#windows` `#linux` `#ios` `#android` `#paid` | <https://roamresearch.com/> |
-| [Rocin](tools/rocin.md) | App | active | `#editor` `#notes` `#cli` `#macos` `#linux` `#free` `#open-source` | <https://ganymede-lab.github.io/rocin/> |
+| [Rocin](tools/rocin.md) | App | active | `#editor` `#notes` `#cli` `#python` `#yaml` `#macos` `#linux` `#free` `#open-source` | <https://ganymede-lab.github.io/rocin/> |
 | [Ruslin](tools/ruslin.md) | App | stale | `#eol` `#notes` `#android` `#open-source` | <https://github.com/ruslin-note/ruslin-android> |
 | [Sarala](tools/sarala.md) | App | active | `#editor` `#windows` `#macos` `#linux` `#free` `#typescript` `#open-source` | <https://sarala.solancer.com/> |
 | [Scratch](tools/scratch.md) | App | active | `#notes` `#macos` `#windows` `#linux` `#offline` `#typescript` `#open-source` | <https://github.com/erictli/scratch> |
