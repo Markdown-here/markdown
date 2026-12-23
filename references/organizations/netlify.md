@@ -5,10 +5,10 @@ title: Netlify
 aliases:
   - 
 url: https://www.netlify.com/
-state: active
+state: retired
 source: tools/gatsby
 added: 2026-12-05
-updated: 2026-12-11
+updated: 2026-12-22
 people:
   - kyle-mathews
 tags:

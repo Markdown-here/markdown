@@ -12,10 +12,10 @@ people:
 integrations:
   - remark-unified
   - mdx
-state: active
+state: retired
 source: https://www.gatsbyjs.com/
 added: 2026-12-05
-updated: 
+updated: 2026-12-22
 tags:
   - tool
   - static-site

@@ -1234,10 +1234,10 @@
     "title": "Netlify",
     "aliases": [],
     "url": "https://www.netlify.com/",
-    "state": "active",
+    "state": "retired",
     "source": "tools/gatsby",
     "added": "2026-12-05",
-    "updated": "2026-12-11",
+    "updated": "2026-12-22",
     "people": [
       "kyle-mathews"
     ],
@@ -5837,10 +5837,10 @@
     "url": "https://www.bricolage.io/",
     "image": "https://avatars.githubusercontent.com/u/71047?v=4",
     "github_id": "KyleAMathews",
-    "state": "active",
+    "state": "retired",
     "source": "tools/gatsby",
     "added": "2026-12-05",
-    "updated": "2026-12-11",
+    "updated": "2026-12-22",
     "organizations": [],
     "tags": [
       "founder",
@@ -13664,10 +13664,10 @@
       "remark-unified",
       "mdx"
     ],
-    "state": "active",
+    "state": "retired",
     "source": "https://www.gatsbyjs.com/",
     "added": "2026-12-05",
-    "updated": "",
+    "updated": "2026-12-22",
     "tags": [
       "tool",
       "static-site",

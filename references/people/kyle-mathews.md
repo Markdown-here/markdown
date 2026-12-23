@@ -8,10 +8,10 @@ slug: kyle-mathews
 url: https://www.bricolage.io/
 image: https://avatars.githubusercontent.com/u/71047?v=4
 github_id: KyleAMathews
-state: active
+state: retired
 source: tools/gatsby
 added: 2026-12-05
-updated: 2026-12-11
+updated: 2026-12-22
 organizations:
   - 
 tags:

@@ -34,7 +34,7 @@ tags:
 
 ## Summary
 
-Mobile-first notes app that stores Markdown notes, with optional YAML headers, in a Git repository you choose. Works with [GitHub](../organizations/github.md), [GitLab](../organizations/gitlab.md), Gitea, or your own Git server. Notes sit in folders, stay available offline, and need no GitJournal account. It can also manage [Hugo](hugo.md), [Jekyll](jekyll.md), and [Gatsby](gatsby.md) sites. [1] [4]
+Mobile-first notes app that stores Markdown notes, with optional YAML headers, in a Git repository you choose. Works with [GitHub](../organizations/github.md), [GitLab](../organizations/gitlab.md), Gitea, or your own Git server. Notes sit in folders, stay available offline, and need no GitJournal account. It can also manage [Hugo](hugo.md), [Jekyll](jekyll.md), and Gatsby sites. [1] [4]
 
 The basic app is free on Android and a paid download on iPhone and iPad. Pro features are pay what you want, above a minimum. [6]
 
