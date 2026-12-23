@@ -8585,6 +8585,33 @@
   },
   {
     "type": "Person",
+    "first_name": "Tim",
+    "last_name": "Abell",
+    "aliases": [],
+    "slug": "tim-abell",
+    "url": "https://0x5.uk/",
+    "image": "/media/people/tim-abell.jpg",
+    "github_id": "timabell",
+    "linkedin_id": "timabell",
+    "mastodon": "https://mastodon.social/@tim_abell",
+    "city": "Tadley",
+    "country": "United Kingdom",
+    "state": "active",
+    "featured": false,
+    "source": "tools/markdown-neuraxis",
+    "added": "2026-12-23",
+    "updated": "",
+    "organizations": [],
+    "tags": [
+      "developer",
+      "rust"
+    ],
+    "id": "people/tim-abell",
+    "title": "Tim Abell",
+    "path": "references/people/tim-abell.md"
+  },
+  {
+    "type": "Person",
     "first_name": "Timothé",
     "last_name": "Poznanski",
     "aliases": [
@@ -15972,16 +15999,19 @@
     "aliases": [],
     "url": "https://github.com/timabell/markdown-neuraxis",
     "organizations": [],
-    "people": [],
+    "people": [
+      "tim-abell"
+    ],
     "integrations": [],
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-35/",
     "added": "2026-11-29",
-    "updated": "",
+    "updated": "2026-12-23",
     "tags": [
       "tool",
       "cli",
       "notes",
+      "rust",
       "open-source"
     ],
     "featured": false,

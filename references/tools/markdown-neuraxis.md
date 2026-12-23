@@ -8,17 +8,18 @@ url: https://github.com/timabell/markdown-neuraxis
 organizations:
   - 
 people:
-  - 
+  - tim-abell
 integrations:
   - 
 state: active
 source: https://md-handbook.com/blog/markdown-link-no-35/
 added: 2026-11-29
-updated: 
+updated: 2026-12-23
 tags:
   - tool
   - cli
   - notes
+  - rust
   - open-source
 ---
 
@@ -35,6 +36,10 @@ Personal knowledge system built on plain-text Markdown.
 ## References
 
 1. <https://github.com/timabell/markdown-neuraxis>
+
+## People
+
+- [Tim Abell](../people/tim-abell.md) - creator
 
 ## Notes
 
