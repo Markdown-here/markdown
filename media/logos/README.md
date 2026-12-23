@@ -246,6 +246,7 @@ To add one, save it in its section's folder as `<slug>.svg`, `<slug>.png`, or `<
 | word-to-markdown | <https://word2md.com/apple-touch-icon.png> |
 | wrangle | <https://www.wrangleapp.dev/images/wrangle-logo-13.png> |
 | writeroom | <https://www.hogbaysoftware.com/apple-touch-icon.png> |
+| writez |  |
 | yay | <https://yay.myanmars.app/logo-1024x1024@1x.png> |
 | yiana-writer | <https://yiana.dev/icon_512x512.png> |
 | zennotes | <https://zennotes.org/apple-touch-icon.png?v=2> |
