@@ -14,7 +14,7 @@ Editors, converters, libraries, and services. 416 entries, last updated 2026-12-
 | [Abyss](tools/abyss.md) | App | active | `#editor` `#macos` `#ios` `#ipados` `#free` | <https://abyss.md/> |
 | [acreom](tools/acreom.md) | App | stale | `#stale` `#notes` | <https://acreom.com/> |
 | [AFFiNE](tools/affine.md) | App | active | `#notes` `#windows` `#macos` `#linux` `#ios` `#android` `#web` `#freemium` `#open-source` | <https://affine.pro/> |
-| [Amplenote](tools/amplenote.md) | App | active | `#notes` `#freemium` | <https://www.amplenote.com/> |
+| [Amplenote](tools/amplenote.md) | App | active | `#notes` `#ios` `#ipados` `#android` `#freemium` | <https://www.amplenote.com/> |
 | [An Otter Wiki](tools/otterwiki.md) | App | active | `#web` `#open-source` | <https://otterwiki.com/> |
 | [AnnexEdit](tools/annexedit.md) | App | active | `#editor` `#macos` `#paid` | <https://annexedit.com/> |
 | [ANQL](tools/anql.md) | App | active | `#editor` `#notes` `#macos` `#windows` `#linux` `#free` `#open-source` | <https://github.com/anqlproject/anql> |

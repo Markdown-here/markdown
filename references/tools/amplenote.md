@@ -17,10 +17,13 @@ integrations:
 state: active
 source: https://www.noteapps.ca/
 added: 2026-11-29
-updated: 2026-11-29
+updated: 2026-12-22
 tags:
   - tool
   - notes
+  - ios
+  - ipados
+  - android
   - freemium
 ---
 
@@ -40,8 +43,9 @@ Notes, tasks, and a daily journal in one app, with imports from Markdown, Everno
 2. [Amplenote review on NoteApps.ca](https://www.noteapps.ca/amplenote/)
 3. <https://www.reddit.com/r/Amplenote>
 4. [Google Play](https://play.google.com/store/apps/details?id=com.amplenote&gl=US)
-5. [Discord](https://discord.com/invite/nAj4wp4sJm)
-6. <https://alloy.dev/>
+5. [App Store](https://apps.apple.com/us/app/amplenote/id1436769674)
+6. [Discord](https://discord.com/invite/nAj4wp4sJm)
+7. <https://alloy.dev/>
 
 ## People
 
