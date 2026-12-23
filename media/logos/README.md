@@ -22,6 +22,7 @@ To add one, save it in its section's folder as `<slug>.svg`, `<slug>.png`, or `<
 
 | Slug | Source |
 |---|---|
+| abricotine | <https://avatars.githubusercontent.com/u/7335302?v=4> |
 | abyss | <https://abyss.md/apple-touch-icon.png> |
 | acreom |  |
 | affine |  |
