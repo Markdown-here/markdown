@@ -548,3 +548,19 @@ a[class~="hx:bg-primary-600"]:is(:hover, :focus-visible) { background-color: var
 .mdh-filter-side .mdh-filter-tag { min-height: 2rem; padding-block: 0.2rem; padding-inline: 0.45rem; font-size: 0.8rem; white-space: nowrap; }
 .mdh-filter-side .mdh-filter-n { display: none; }
 @media (hover: hover) { .mdh-filter-side .mdh-filter-tag:not([aria-pressed="true"]):hover { color: var(--mdh-green); } }
+
+/* Timeline: a line from top to bottom, with a dot, a date, and what happened for
+   each event. Made from <!-- timeline --> in the Markdown, by _content.gotmpl */
+.mdh-timeline { --mdh-dot: 0.875rem; --mdh-gap: 2rem; --mdh-when: 6.5rem; position: relative; margin-top: 1.5rem; padding-left: var(--mdh-gap); }
+.mdh-timeline::before { content: ""; position: absolute; top: 0.5rem; bottom: 0; left: calc(var(--mdh-dot) / 2 - 1px); width: 2px; background: #367386; }
+.content .mdh-timeline ul:has(> li > .mdh-when) { list-style: none; margin: 1.5rem 0; padding: 0; }
+.content .mdh-timeline li:has(> .mdh-when), .content .mdh-timeline li:has(> p > .mdh-when) { position: relative; list-style: none; margin: 0 0 1.25rem; padding-left: var(--mdh-when); }
+.content .mdh-timeline ul:has(> li > p > .mdh-when) { list-style: none; margin: 1.5rem 0; padding: 0; }
+.mdh-when { position: absolute; left: 0; top: 0; color: var(--mdh-green); font-weight: 700; white-space: nowrap; }
+.mdh-when::before { content: ""; position: absolute; top: 0.45em; left: calc(-1 * var(--mdh-gap)); width: var(--mdh-dot); height: var(--mdh-dot); border: 2px solid var(--mdh-green); border-radius: 50%; background: var(--mdh-bg); }
+.content .mdh-timeline li > p:first-child:has(> .mdh-when) { margin-top: 0; }
+/* On phones the date sits above the text */
+@media (max-width: 640px) {
+  .mdh-timeline { --mdh-gap: 1.625rem; --mdh-when: 0rem; }
+  .mdh-when { position: relative; display: block; }
+}

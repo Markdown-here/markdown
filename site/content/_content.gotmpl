@@ -127,6 +127,17 @@
       {{- $content = printf "Copy this into your editor, or [download the file](%s/raw/%s/%s).\n\n<div class=\"mdh-exercise\">\n\n`````markdown\n%s\n`````\n\n</div>\n\n<details>\n<summary>See how it renders</summary>\n\n%s\n\n</details>\n" $repo $branch $repoPath $raw $raw -}}
     {{- end -}}
 
+    {{- /* Timelines: what sits between <!-- timeline --> and <!-- /timeline --> gets
+         a line down its left side. A bullet that starts with a bold date and colon,
+         like "- **Mar 2008:** ...", is an event: a dot on the line, the date, then
+         the text. Styled by .mdh-timeline in custom.css. */ -}}
+    {{- range findRE `(?ms)^<!-- timeline -->$.*?^<!-- /timeline -->$` $content -}}
+      {{- $block := . | replaceRE `(?m)^- \*\*([^*\n]*\d{4}):\*\* +` `- <span class="mdh-when">$1</span> ` -}}
+      {{- $block = replace $block "<!-- timeline -->" `<div class="mdh-timeline">` -}}
+      {{- $block = replace $block "<!-- /timeline -->" "</div>" -}}
+      {{- $content = replace $content . $block 1 -}}
+    {{- end -}}
+
     {{- /* Reference lists: a table built from references.json */ -}}
     {{- /* Reference lists (Tools, Resources, People, Organizations): cards built from
          references.json, each with its cached logo (media/logos/<section>/<slug>.*),
