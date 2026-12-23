@@ -90,6 +90,7 @@ People who shape, teach, or build for Markdown. 274 entries, last updated 2026-1
 | [Elian Doran](people/elian-doran.md) | Person | active | `#developer` `#maintainer` |  |
 | [Emanuil Rusev](people/emanuil-rusev.md) | Person | active | `#founder` `#developer` | <https://erusev.com/> |
 | [Emma De Silva](people/emma-de-silva.md) | Person | active | `#founder` `#developer` | <https://emma.desilva.se/> |
+| [Eric Li](people/eric-li.md) | Person | active | `#developer` `#typescript` | <https://www.ericli.io/> |
 | [Eric Lu](people/eric-lu.md) | Person | active | `#developer` |  |
 | [Erica Xu](people/erica-xu.md) | Person | active | `#founder` | <https://ericaxu.com/> |
 | [Erik Michelson](people/erik-michelson.md) | Person | active | `#developer` `#maintainer` | <https://erik.michelson.eu/> |

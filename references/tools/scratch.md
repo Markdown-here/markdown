@@ -8,7 +8,7 @@ url: https://github.com/erictli/scratch
 organizations:
   - 
 people:
-  - 
+  - eric-li
 integrations:
   - 
 state: active
@@ -38,6 +38,10 @@ Minimal, offline-first Markdown notes.
 ## References
 
 1. <https://github.com/erictli/scratch>
+
+## People
+
+- [Eric Li](../people/eric-li.md) - creator
 
 ## Notes
 

@@ -4360,6 +4360,35 @@
   {
     "type": "Person",
     "first_name": "Eric",
+    "last_name": "Li",
+    "aliases": [],
+    "slug": "eric-li",
+    "url": "https://www.ericli.io/",
+    "email": "hi@ericli.io",
+    "image": "/media/people/eric-li.jpg",
+    "github_id": "erictli",
+    "x_id": "erictli",
+    "linkedin_id": "erictli",
+    "city": "Brooklyn",
+    "province": "New York",
+    "country": "United States",
+    "state": "active",
+    "featured": false,
+    "source": "tools/scratch",
+    "added": "2026-12-23",
+    "updated": "",
+    "organizations": [],
+    "tags": [
+      "developer",
+      "typescript"
+    ],
+    "id": "people/eric-li",
+    "title": "Eric Li",
+    "path": "references/people/eric-li.md"
+  },
+  {
+    "type": "Person",
+    "first_name": "Eric",
     "last_name": "Lu",
     "aliases": [],
     "slug": "eric-lu",
@@ -20548,7 +20577,9 @@
     "aliases": [],
     "url": "https://github.com/erictli/scratch",
     "organizations": [],
-    "people": [],
+    "people": [
+      "eric-li"
+    ],
     "integrations": [],
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-37/",
