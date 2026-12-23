@@ -8,7 +8,7 @@
 <div class="mdh-cards">
 {{- if eq (.Get 0) "featured" -}}
   {{- range sort (where (site.GetPage "/courses").Sections "Params.featured" true) "Params.featured_order" -}}
-    {{- partial "card.html" (dict "href" .RelPermalink "title" .Title "desc" .Params.card "tags" slice "logo" "/media/logos/site/markdown-here.svg" "featured" true) | safeHTML -}}
+    {{- partial "card.html" (dict "href" .RelPermalink "title" .Title "desc" .Params.card "tags" (.Params.tags | default slice) "logo" "/media/logos/site/markdown-here.svg" "featured" true) | safeHTML -}}
   {{- end -}}
 {{- else -}}
   {{- range sort (where (site.GetPage "/resources").RegularPages "Params.tags" "intersect" (slice "course")) "Title" -}}

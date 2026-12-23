@@ -1,9 +1,10 @@
 {{- /* The card for a reference entry's page, with the first sentence of its
    summary (or its `card:` text). Used on tag pages and the Courses page.
+   Our own courses get the markdown.here logo.
    Takes the page. Returns HTML. */ -}}
 {{- $desc := .Params.description | default "" -}}
 {{- $desc = $desc | replaceRE `\b(Prof|Dr|Mr|Mrs|Ms|St|Jr|Sr|vs|Inc|Ltd|e\.g|i\.e|[A-Z])\.` "$1\x00" -}}
 {{- with findRESubmatch `^(.+?[.!?])(\s|$)` $desc 1 }}{{ $desc = index (index . 0) 1 }}{{ end -}}
 {{- $desc = replace $desc "\x00" "." -}}
 {{- with .Params.card }}{{ $desc = . }}{{ end -}}
-{{- return partial "card.html" (dict "href" .RelPermalink "title" .Title "desc" $desc "tags" (.Params.tags | default slice) "logo" (partial "logo-path.html" (printf "%s/%s" .Section (.Params.slug | default ""))) "photo" (cond (eq .Section "people") (.Params.image | default "") "") "featured" (in (slice "true" "yes") (printf "%v" .Params.featured))) -}}
+{{- return partial "card.html" (dict "href" .RelPermalink "title" .Title "desc" $desc "tags" (.Params.tags | default slice) "logo" (cond (eq .Section "courses") "/media/logos/site/markdown-here.svg" (partial "logo-path.html" (printf "%s/%s" .Section (.Params.slug | default "")))) "photo" (cond (eq .Section "people") (.Params.image | default "") "") "featured" (in (slice "true" "yes") (printf "%v" .Params.featured))) -}}

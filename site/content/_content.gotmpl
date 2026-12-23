@@ -190,7 +190,7 @@
         {{- range site.Params.courses -}}
           {{- $fm := (partial "parse.html" (os.ReadFile (printf "site/content/%s/_index.md" .path))).fm -}}
           {{- if $fm.featured -}}
-            {{- $card := partial "card.html" (dict "href" (relURL (printf "%s/" .path)) "title" $fm.title "desc" $fm.card "tags" slice "logo" "/media/logos/site/markdown-here.svg" "featured" true) -}}
+            {{- $card := partial "card.html" (dict "href" (relURL (printf "%s/" .path)) "title" $fm.title "desc" $fm.card "tags" ($fm.tags | default slice) "logo" "/media/logos/site/markdown-here.svg" "featured" true) -}}
             {{- $pinnedFeatured = $pinnedFeatured | append (dict "sort" (printf "00 %04d" (int $fm.featured_order)) "card" $card) -}}
           {{- end -}}
         {{- end -}}

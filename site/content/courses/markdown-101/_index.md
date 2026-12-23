@@ -5,6 +5,8 @@ weight: 1
 featured: true
 featured_order: 1
 card: A 30-minute, hands-on course. Works with any editor.
+tags:
+  - beginner
 downloads:
   - { file: markdown-101.pdf, label: "Slides (PDF)" }
   - { file: markdown-101.pptx, label: "Slides (PowerPoint)" }
