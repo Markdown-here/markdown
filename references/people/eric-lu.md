@@ -6,7 +6,7 @@ aliases:
   - 
 slug: eric-lu
 url: 
-image: https://avatars.githubusercontent.com/u/6970526?v=4
+image:
 github_id: easy4u
 city: Beijing
 country: China
