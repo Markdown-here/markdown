@@ -33,8 +33,9 @@
 /* A person's photo, from the image field: a URL on their own site. Photos of
    people are tall rectangles (4:5) everywhere; logos are square. */
 .content .mdh-head .mdh-photo { flex: none; width: 96px; height: 120px; object-fit: cover; border-radius: 0.6rem; margin: 0 0 0 auto; }
-/* Links on the left, the entry's logo at the top right */
-.mdh-head-top { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: start; gap: 0.75rem 1.5rem; }
+/* Links on the left, the entry's logo at the top right. The second row takes
+   the picture's leftover height, so the two rows of links stay together */
+.mdh-head-top { display: grid; grid-template-columns: minmax(0, 1fr) auto; grid-template-rows: auto 1fr; align-items: start; gap: 0.35rem 1.5rem; }
 .mdh-head-top .mdh-links { grid-column: 1; }
 .mdh-head-top .mdh-photo, .mdh-head-top .mdh-logo { grid-column: 2; grid-row: 1 / span 2; }
 /* On phones: one link per row, the picture floats right, and rows below it
