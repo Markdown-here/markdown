@@ -20,6 +20,7 @@ tags:
   - tool
   - converter
   - web
+  - freemium
 ---
 
 # typen.ink

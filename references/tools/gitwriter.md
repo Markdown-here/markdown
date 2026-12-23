@@ -21,6 +21,7 @@ tags:
   - ios
   - android
   - macos
+  - freemium
 ---
 
 # GitWriter

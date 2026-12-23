@@ -21,6 +21,7 @@ tags:
   - editor
   - macos
   - ios
+  - freemium
 ---
 
 # MultiMarkdown Composer

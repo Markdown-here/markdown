@@ -21,6 +21,7 @@ tags:
   - macos
   - ios
   - ipados
+  - freemium
 ---
 
 # Soot

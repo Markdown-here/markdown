@@ -30,6 +30,7 @@ tags:
   - ios
   - android
   - web
+  - freemium
   - typescript
   - open-source
 ---

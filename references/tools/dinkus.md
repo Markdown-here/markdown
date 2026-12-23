@@ -19,6 +19,7 @@ tags:
   - tool
   - editor
   - macos
+  - paid
 ---
 
 # Dinkus

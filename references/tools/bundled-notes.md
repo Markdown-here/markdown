@@ -22,6 +22,7 @@ tags:
   - notes
   - android
   - web
+  - freemium
 ---
 
 # Bundled Notes

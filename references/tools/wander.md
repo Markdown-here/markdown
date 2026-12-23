@@ -20,6 +20,7 @@ tags:
   - editor
   - macos
   - ios
+  - freemium
 ---
 
 # Wander

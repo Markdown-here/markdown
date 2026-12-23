@@ -18,6 +18,7 @@ updated:
 tags:
   - tool
   - web
+  - paid
 ---
 
 # Autype

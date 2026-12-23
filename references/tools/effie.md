@@ -25,6 +25,7 @@ tags:
   - ios
   - ipados
   - android
+  - paid
 ---
 
 # Effie

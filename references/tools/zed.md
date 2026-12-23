@@ -23,6 +23,7 @@ tags:
   - windows
   - macos
   - linux
+  - freemium
   - open-source
 ---
 

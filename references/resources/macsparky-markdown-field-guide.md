@@ -23,6 +23,7 @@ tags:
   - book
   - macos
   - ios
+  - paid
 ---
 
 # The MacSparky Markdown Field Guide

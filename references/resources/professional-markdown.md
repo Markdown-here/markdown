@@ -20,6 +20,7 @@ added: 2026-11-22
 updated: 
 tags:
   - book
+  - paid
 ---
 
 # Professional Markdown

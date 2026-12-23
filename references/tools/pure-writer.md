@@ -21,6 +21,7 @@ tags:
   - android
   - ios
   - ipados
+  - freemium
 ---
 
 # Pure Writer

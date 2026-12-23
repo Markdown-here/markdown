@@ -18,6 +18,7 @@ updated:
 tags:
   - tool
   - notes
+  - freemium
   - typescript
 ---
 

@@ -31,6 +31,7 @@ tags:
   - linux
   - ios
   - android
+  - freemium
   - typescript
   - open-source
   - offline

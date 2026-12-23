@@ -12,7 +12,7 @@ Books, specs, guides, articles, and videos about Markdown. 76 entries, last upda
 
 | Name | Type | State | Tags | Link |
 |:---|:---|:---|:---|:---|
-| [CommonMark Ready Reference](resources/commonmark-ready-reference.md) | Book | active | `#book` | <http://www.vsubhash.in/commonmark.html> |
+| [CommonMark Ready Reference](resources/commonmark-ready-reference.md) | Book | active | `#book` `#paid` | <http://www.vsubhash.in/commonmark.html> |
 | [CommonMark Spec](resources/commonmark-spec.md) | Resource | active | `#spec` `#free` `#open-source` | <https://spec.commonmark.org/> |
 | [CommonMark vs GitHub Flavored Markdown (GFM): Differences and Examples](resources/commonmark-vs-gfm-formatarc.md) | Article | active | `#article` `#commonmark` `#free` | <https://formatarc.com/en/blog/commonmark-vs-gfm/> |
 | [GitHub Flavored Markdown Spec](resources/gfm-spec.md) | Resource | active | `#spec` `#free` | <https://github.github.com/gfm/> |
@@ -47,28 +47,28 @@ Books, specs, guides, articles, and videos about Markdown. 76 entries, last upda
 | [Markdown Course](resources/markdown-course.md) | Resource | active | `#course` `#tutorial` `#beginner` `#free` | <https://markdowncourse.com/> |
 | [Markdown Crash Course](resources/markdown-crash-course-wds.md) | Article | active | `#article` `#tutorial` `#free` | <https://blog.webdevsimplified.com/2023-06/markdown-crash-course/> |
 | [Markdown Documentation: Best Practices for Documentation](resources/markdown-documentation-best-practices-ibm.md) | Article | active | `#article` `#style-guide` `#free` | <https://community.ibm.com/community/user/blogs/hiren-dave/2025/05/27/markdown-documentation-best-practices-for-document> |
-| [Markdown Dreams](resources/markdown-dreams.md) | Book | active | `#book` | <https://books.google.ca/books/about/Markdown_Dreams.html?id=IZUKzgEACAAJ> |
+| [Markdown Dreams](resources/markdown-dreams.md) | Book | active | `#book` `#paid` | <https://books.google.ca/books/about/Markdown_Dreams.html?id=IZUKzgEACAAJ> |
 | [Markdown Guide](resources/markdown-guide.md) | Resource | active | `#guide` `#cheatsheet` `#free` | <https://www.markdownguide.org/> |
 | [Markdown Heaven](resources/markdown-heaven.md) | Resource | active | `#guide` `#ai` `#free` | <https://markdownheaven.com/> |
 | [Markdown in the Flywrite glossary](resources/flywrite-markdown-glossary.md) | Article | active | `#article` `#beginner` `#free` | <https://flywrite.app/glossary/markdown> |
 | [Markdown Overview](resources/fossil-markdown-overview.md) | Resource | active | `#guide` `#free` | <https://fossil-scm.org/home/doc/trunk/src/markdown.md> |
 | [My Custom CSS & Mermaid Flow Charts](resources/custom-css-mermaid-flow-charts-jenks.md) | Resource | active | `#css` | <https://bryanjenkstech.ck.page/d4ec0713d5> |
 | [Opening .md files on Android](resources/opening-md-files-on-android.md) | Post | active | `#article` `#android` | <https://www.mixplorer.com/> |
-| [Professional Markdown](resources/professional-markdown.md) | Book | active | `#book` | <https://www.amazon.ca/dp/1661669638> |
+| [Professional Markdown](resources/professional-markdown.md) | Book | active | `#book` `#paid` | <https://www.amazon.ca/dp/1661669638> |
 | [Quarto Markdown Basics](resources/quarto-markdown-basics.md) | Resource | active | `#guide` `#free` | <https://quarto.org/docs/authoring/markdown-basics.html> |
 | [Roam Markdown Cheatsheet](resources/roam-markdown-cheatsheet.md) | Resource | active | `#cheatsheet` `#ai` `#free` `#open-source` | <https://github.com/2b3pro/roam-research-mcp/blob/main/Roam_Markdown_Cheatsheet.md> |
 | [Say yes to Markdown, no to MS Word](resources/say-yes-to-markdown-no-to-ms-word.md) | Article | active | `#article` `#free` | <https://drodil.medium.com/say-yes-to-markdown-no-to-ms-word-be4692e7a8cd> |
 | [Slidev vs Marp vs reveal.js: code-first presentations (2026)](resources/slidev-vs-marp-vs-revealjs.md) | Article | draft | `#article` `#slides` `#guide` | <https://www.pkgpulse.com/guides/slidev-vs-marp-vs-revealjs-code-first-presentations-2026> |
-| [The MacSparky Markdown Field Guide](resources/macsparky-markdown-field-guide.md) | Book | active | `#book` `#macos` `#ios` | <https://www.macsparky.com/markdown/> |
-| [The Markdown Guide](resources/the-markdown-guide-book.md) | Book | active | `#book` |  |
+| [The MacSparky Markdown Field Guide](resources/macsparky-markdown-field-guide.md) | Book | active | `#book` `#macos` `#ios` `#paid` | <https://www.macsparky.com/markdown/> |
+| [The Markdown Guide](resources/the-markdown-guide-book.md) | Book | active | `#book` `#paid` |  |
 | [The Markdown Handbook](resources/md-handbook.md) | Resource | active | `#guide` `#cheatsheet` `#free` | <https://md-handbook.com/> |
 | [The Only Markdown Crash Course You Will Ever Need](resources/markdown-crash-course-wds-video.md) | Video | active | `#video` `#tutorial` `#free` | <https://www.youtube.com/watch?v=_PPWWRV6gbA> |
 | [The Tiny Markdown Course](resources/tiny-markdown-course.md) | Resource | active | `#course` `#tutorial` `#beginner` | <https://reproof.app/blog/learn-markdown> |
-| [Using Markdown](resources/using-markdown.md) | Book | active | `#book` | <https://www.goodreads.com/book/show/39741949-using-markdown> |
+| [Using Markdown](resources/using-markdown.md) | Book | active | `#book` `#paid` | <https://www.goodreads.com/book/show/39741949-using-markdown> |
 | [What Is Markdown and Why Should You Care](resources/what-is-markdown-vivaldi.md) | Article | active | `#article` `#beginner` | <https://vivaldi.com/blog/markdown-in-vivaldi-notes/> |
 | [What is Markdown?](resources/what-is-markdown-markdownpaper.md) | Resource | active | `#guide` `#beginner` `#free` | <https://markdownpaper.app/guides/what-is-markdown/> |
 | [Write faster: Your manual to Markdown, the web's simplest plain-text syntax](resources/markdown-manual-zapier.md) | Article | active | `#article` `#guide` `#beginner` `#free` | <https://zapier.com/blog/beginner-ultimate-guide-markdown/> |
-| [Writing in Markdown](resources/writing-in-markdown.md) | Book | active | `#book` | <https://mattgemmell.gumroad.com/l/writing-in-markdown> |
+| [Writing in Markdown](resources/writing-in-markdown.md) | Book | active | `#book` `#paid` | <https://mattgemmell.gumroad.com/l/writing-in-markdown> |
 
 ## Historical context
 

@@ -24,6 +24,7 @@ tags:
   - macos
   - ios
   - ipados
+  - paid
 ---
 
 # Cyberwriter

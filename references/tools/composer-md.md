@@ -20,6 +20,7 @@ tags:
   - tool
   - editor
   - web
+  - freemium
   - ai
 ---
 

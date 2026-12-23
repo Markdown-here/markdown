@@ -22,6 +22,7 @@ tags:
   - macos
   - ios
   - ipados
+  - freemium
 ---
 
 # MarkSchrift

@@ -25,6 +25,7 @@ tags:
   - macos
   - ios
   - ipados
+  - paid
 ---
 
 # Byword
