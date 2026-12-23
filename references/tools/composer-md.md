@@ -5,6 +5,7 @@ title: Composer
 aliases:
   - 
 url: https://usecomposer.md/
+email: support@usecomposer.md
 organizations:
   - hyperact
 people:
@@ -14,7 +15,7 @@ integrations:
 state: active
 source: https://md-handbook.com/blog/markdown-link-no-59/
 added: 2026-11-29
-updated: 2026-12-02
+updated: 2026-12-22
 tags:
   - tool
   - editor
