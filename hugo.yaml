@@ -54,7 +54,7 @@ menu:
     - { name: Tools, pageRef: /tools, weight: 3 }
     - { name: People, pageRef: /people, weight: 4 }
     - { name: Organizations, pageRef: /organizations, weight: 5 }
-    - { name: History, pageRef: /wip, weight: 6 }
+    - { name: History, pageRef: /history, weight: 6 }
     - { name: Search, weight: 7, params: { type: search } }
     # The site is always dark. To bring the switch back, uncomment this and set theme.default to system.
     # - { name: Light or dark, weight: 9, params: { type: theme-toggle } }
@@ -99,7 +99,7 @@ params:
     - { from: references/organizations/, to: organizations/ }
     - { from: microsoft-atlassian/markdown-support.md, to: resources/what-works-where.md }
     # Markdown history, in the menu as History
-    - { from: history/markdown-history.md, to: wip/README.md }
+    - { from: history/markdown-history.md, to: history/README.md }
 
   # Reference entries in these states aren't published
   hideStates: [draft, broken, retired]

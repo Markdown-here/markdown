@@ -40,7 +40,7 @@ You never edit web pages and you never commit them. The workflow builds them fre
 | `/courses/` | Our own courses first, under Featured (`featured: true`, `featured_order`, and the `card` text in each course's `_index.md`, which also puts them under Featured on Resources), then the [resources](../references/README.md#tag-vocabulary) tagged `course` |
 | `/tools/pandoc/` and the other entries | Each entry file in `references/`. In its People, Organizations, and Products sections, a bullet that starts with a link to another entry becomes a small card with the picture, name, and role ([`link-cards.html`](../site/layouts/_partials/link-cards.html)). Outside links stay bullets. Write plain bullets in the source |
 | `/resources/what-works-where/` | [`markdown-support.md`](../microsoft-atlassian/markdown-support.md), pinned to the top of the Resources list |
-| `/wip/` | [`markdown-history.md`](../history/markdown-history.md): in the menu as History |
+| `/history/` | [`markdown-history.md`](../history/markdown-history.md): in the menu as History. The old address, `/wip/`, forwards here (`site/static/wip/index.html`) |
 | `/` | The home page in [`site/content/_index.md`](../site/content/_index.md). Its card counts and total come from the published entries ([`ref-stats.html`](../site/layouts/_partials/ref-stats.html)) |
 
 **Not on the site:** the course plans (`course/markdown-101/README.md`, `editions/microsoft.md`), `extending.md`, `docs/`, `RELEASING.md`, `references/README.md`, `inbox.md`, `templates/`, and the rest of `microsoft-atlassian/`. Links to them from the site open them on GitHub.
