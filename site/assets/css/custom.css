@@ -41,9 +41,17 @@
   .content .mdh-head .mdh-head-top .mdh-photo, .content .mdh-head .mdh-head-top .mdh-logo { float: right; margin: 0 0 0.35rem 1.5rem; }
   /* Takes back the space under the last row of tags or the picture */
   .mdh-head-top:has(.mdh-tags) { margin-bottom: -0.4rem; }
-  .content .mdh-head-top .mdh-links + .mdh-links { margin-top: 0.35rem; }
+  /* Rows of links come out about the same length, instead of a full row and a
+     leftover link. Balancing needs inline links (not flex) and, beside a floated
+     picture, a block of its own (flow-root) */
+  .content .mdh-head .mdh-head-top .mdh-links { display: flow-root; text-wrap: balance; margin-bottom: -0.35rem; }
+  /* The space between links sits to the left of each one. The box starts that
+     much further left, so the first link still lines up with the tags */
+  .mdh-head-top { margin-left: -1.25rem; }
+  .content .mdh-head-top .mdh-links > * { margin: 0 0 0.35rem 1.25rem; vertical-align: top; }
+  .content .mdh-head .mdh-head-top .mdh-links + .mdh-links { margin-top: 0.35rem; }
   /* Inline, not flex, so the rows of tags can wrap around the picture */
-  .content .mdh-head .mdh-head-top .mdh-tags { display: block; line-height: 0; }
+  .content .mdh-head .mdh-head-top .mdh-tags { display: block; line-height: 0; padding-left: 1.25rem; }
   .content .mdh-head-top .mdh-links + .mdh-tags { margin-top: 0.95rem; }
   .content .mdh-head-top .mdh-tag { margin: 0.1rem 0.35rem 0.25rem 0; vertical-align: top; }
 }
