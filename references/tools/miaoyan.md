@@ -21,6 +21,7 @@ tags:
   - macos
   - ios
   - ipados
+  - swift
   - open-source
 ---
 

@@ -11551,11 +11551,12 @@
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-61/",
     "added": "2026-11-29",
-    "updated": "2026-12-04",
+    "updated": "2026-12-23",
     "tags": [
       "tool",
       "editor",
       "macos",
+      "swift",
       "paid"
     ],
     "featured": false,
@@ -12418,12 +12419,13 @@
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-28/",
     "added": "2026-11-29",
-    "updated": "2026-12-02",
+    "updated": "2026-12-23",
     "tags": [
       "tool",
       "editor",
       "macos",
       "ios",
+      "swift",
       "free",
       "open-source"
     ],
@@ -12538,7 +12540,7 @@
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-74/",
     "added": "2026-12-04",
-    "updated": "2026-12-11",
+    "updated": "2026-12-23",
     "tags": [
       "tool",
       "editor",
@@ -12548,6 +12550,7 @@
       "ipados",
       "windows",
       "web",
+      "swift",
       "paid",
       "ai"
     ],
@@ -13196,6 +13199,7 @@
       "tool",
       "editor",
       "macos",
+      "swift",
       "free",
       "open-source"
     ],
@@ -13341,11 +13345,12 @@
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-18/",
     "added": "2026-11-29",
-    "updated": "2026-12-14",
+    "updated": "2026-12-23",
     "tags": [
       "tool",
       "notes",
       "macos",
+      "swift",
       "open-source",
       "free"
     ],
@@ -13441,11 +13446,12 @@
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-52/",
     "added": "2026-11-29",
-    "updated": "2026-12-20",
+    "updated": "2026-12-23",
     "tags": [
       "tool",
       "editor",
       "macos",
+      "swift",
       "free",
       "open-source"
     ],
@@ -13820,6 +13826,7 @@
       "notes",
       "macos",
       "ios",
+      "swift",
       "open-source"
     ],
     "featured": false,
@@ -16769,6 +16776,7 @@
       "tool",
       "editor",
       "macos",
+      "swift",
       "free",
       "open-source"
     ],
@@ -17759,6 +17767,7 @@
       "macos",
       "ios",
       "ipados",
+      "swift",
       "open-source"
     ],
     "featured": false,
@@ -17997,6 +18006,7 @@
     "tags": [
       "tool",
       "macos",
+      "swift",
       "open-source"
     ],
     "featured": false,
@@ -18099,6 +18109,7 @@
       "macos",
       "ios",
       "ipados",
+      "swift",
       "open-source"
     ],
     "featured": false,
@@ -18428,11 +18439,12 @@
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-48/",
     "added": "2026-11-29",
-    "updated": "2026-12-06",
+    "updated": "2026-12-23",
     "tags": [
       "tool",
       "notes",
       "macos",
+      "swift",
       "free",
       "open-source"
     ],
@@ -21281,12 +21293,13 @@
     "state": "active",
     "source": "tools/edgemark",
     "added": "2026-12-14",
-    "updated": "2026-12-14",
+    "updated": "2026-12-23",
     "tags": [
       "tool",
       "library",
       "editor",
       "macos",
+      "swift",
       "open-source",
       "free"
     ],
@@ -22436,11 +22449,12 @@
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-26/",
     "added": "2026-11-29",
-    "updated": "2026-12-11",
+    "updated": "2026-12-23",
     "tags": [
       "tool",
       "editor",
       "macos",
+      "swift",
       "ai",
       "free",
       "open-source"

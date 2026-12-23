@@ -14,12 +14,13 @@ integrations:
 state: active
 source: https://md-handbook.com/blog/markdown-link-no-28/
 added: 2026-11-29
-updated: 2026-12-02
+updated: 2026-12-23
 tags:
   - tool
   - editor
   - macos
   - ios
+  - swift
   - free
   - open-source
 ---

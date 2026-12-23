@@ -18,12 +18,13 @@ integrations:
 state: active
 source: tools/edgemark
 added: 2026-12-14
-updated: 2026-12-14
+updated: 2026-12-23
 tags:
   - tool
   - library
   - editor
   - macos
+  - swift
   - open-source
   - free
 ---

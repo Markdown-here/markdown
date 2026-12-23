@@ -17,11 +17,12 @@ integrations:
 state: active
 source: https://md-handbook.com/blog/markdown-link-no-61/
 added: 2026-11-29
-updated: 2026-12-04
+updated: 2026-12-23
 tags:
   - tool
   - editor
   - macos
+  - swift
   - paid
 ---
 
