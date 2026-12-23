@@ -2828,6 +2828,29 @@
   {
     "type": "Person",
     "first_name": "Artem",
+    "last_name": "Barinov",
+    "aliases": [],
+    "slug": "artem-barinov",
+    "url": "https://www.sensologica.com/",
+    "image": "/media/people/artem-barinov.jpg",
+    "city": "Paris",
+    "country": "France",
+    "state": "active",
+    "featured": false,
+    "source": "tools/zettlr",
+    "added": "2026-12-23",
+    "updated": "",
+    "organizations": [],
+    "tags": [
+      "designer"
+    ],
+    "id": "people/artem-barinov",
+    "title": "Artem Barinov",
+    "path": "references/people/artem-barinov.md"
+  },
+  {
+    "type": "Person",
+    "first_name": "Artem",
     "last_name": "Yunusov",
     "aliases": [],
     "slug": "artem-yunusov",
@@ -4760,6 +4783,37 @@
   },
   {
     "type": "Person",
+    "first_name": "Hendrik",
+    "last_name": "Erz",
+    "aliases": [
+      "nathanlesage"
+    ],
+    "slug": "hendrik-erz",
+    "url": "https://www.hendrik-erz.de/",
+    "image": "/media/people/hendrik-erz.jpg",
+    "github_id": "nathanlesage",
+    "linkedin_id": "hendrik-erz",
+    "bsky_id": "hendrik-erz.de",
+    "mastodon": "https://scholar.social/@hendrikerz",
+    "orcid": "https://orcid.org/0000-0003-0775-5919",
+    "country": "Sweden",
+    "state": "active",
+    "featured": false,
+    "source": "tools/zettlr",
+    "added": "2026-12-23",
+    "updated": "",
+    "organizations": [],
+    "tags": [
+      "founder",
+      "maintainer",
+      "researcher"
+    ],
+    "id": "people/hendrik-erz",
+    "title": "Hendrik Erz",
+    "path": "references/people/hendrik-erz.md"
+  },
+  {
+    "type": "Person",
     "first_name": "Henry",
     "last_name": "van den Broek",
     "aliases": [
@@ -5815,6 +5869,35 @@
     "id": "people/khoa-pham",
     "title": "Khoa Pham",
     "path": "references/people/khoa-pham.md"
+  },
+  {
+    "type": "Person",
+    "first_name": "Kirthihan",
+    "last_name": "Yasotharan",
+    "aliases": [
+      "kyaso"
+    ],
+    "slug": "kirthihan-yasotharan",
+    "url": "https://bitsandvolts.org/",
+    "email": "contact@bitsandvolts.org",
+    "image": "/media/people/kirthihan-yasotharan.jpg",
+    "github_id": "kyaso",
+    "x_id": "kyaso5",
+    "country": "Germany",
+    "state": "active",
+    "featured": false,
+    "source": "tools/zettlr",
+    "added": "2026-12-23",
+    "updated": "",
+    "organizations": [],
+    "tags": [
+      "developer",
+      "python",
+      "typescript"
+    ],
+    "id": "people/kirthihan-yasotharan",
+    "title": "Kirthihan Yasotharan",
+    "path": "references/people/kirthihan-yasotharan.md"
   },
   {
     "type": "Person",
@@ -22676,13 +22759,22 @@
     "title": "Zettlr",
     "aliases": [],
     "url": "https://zettlr.com/",
+    "github_id": "Zettlr/Zettlr",
+    "bsky_id": "zettlr.com",
+    "reddit_id": "r/zettlr",
+    "mastodon": "https://fosstodon.org/@zettlr",
+    "discord": "https://discord.com/invite/PcfS3DM9Xj",
     "organizations": [],
-    "people": [],
+    "people": [
+      "hendrik-erz",
+      "artem-barinov",
+      "kirthihan-yasotharan"
+    ],
     "integrations": [],
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-42/",
     "added": "2026-11-29",
-    "updated": "",
+    "updated": "2026-12-23",
     "tags": [
       "tool",
       "editor",
