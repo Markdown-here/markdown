@@ -349,7 +349,7 @@ Editors, converters, libraries, and services. 416 entries, last updated 2026-12-
 | [Shoin](tools/shoin.md) | App | active | `#editor` `#cli` `#open-source` | <https://github.com/nol00p/Shoin> |
 | [Sidenotes](tools/sidenotes.md) | App | active | `#notes` `#macos` `#paid` | <https://www.apptorium.com/sidenotes> |
 | [signal_jsonl_md](tools/signal-jsonl-md.md) | App | active | `#converter` `#cli` `#python` `#open-source` | <https://github.com/thephm/signal_jsonl_md> |
-| [SilentNotes](tools/silentnotes.md) | App | active | `#notes` `#windows` `#android` `#free` `#open-source` | <https://www.martinstoeckli.ch/silentnotes/> |
+| [SilentNotes](tools/silentnotes.md) | App | active | `#notes` `#windows` `#android` `#free` `#open-source` | <https://www.martinstoeckli.ch/silentnotes/silentnotes.html> |
 | [SilverBullet](tools/silverbullet.md) | App | active | `#notes` `#web` `#typescript` `#open-source` | <https://silverbullet.md/> |
 | [Simple Markdown](tools/simple-markdown.md) | App | active | `#editor` `#android` `#free` `#open-source` | <https://play.google.com/store/apps/details?id=com.wbrawner.simplemarkdown> |
 | [Simple Markdown Editor](tools/simple-markdown-editor-mazze.md) | App | active | `#editor` `#notes` `#android` `#free` | <https://www.mazzestudios.com/apps/simple-markdown-editor/> |

@@ -120,6 +120,7 @@
  "tools/readdown",
  "tools/sarala",
  "tools/sidenotes",
+ "tools/silentnotes",
  "tools/silverbullet",
  "tools/simple-markdown",
  "tools/simple-markdown-editor",

@@ -171,7 +171,7 @@ People who shape, teach, or build for Markdown. 274 entries, last updated 2026-1
 | [Martin Donath](people/martin-donath.md) | Person | active | `#founder` `#developer` `#maintainer` | <https://github.com/squidfunk> |
 | [Martin Haug](people/martin-haug.md) | Person | active | `#founder` `#developer` | <https://mha.ug/> |
 | [Martin Koutecký](people/martin-koutecky.md) | Person | active | `#developer` `#researcher` | <https://research.koutecky.name/> |
-| [Martin Stoeckli](people/martin-stoeckli.md) | Person | active | `#developer` | <https://www.martinstoeckli.ch/> |
+| [Martin Stoeckli](people/martin-stoeckli.md) | Person | active | `#developer` | <https://www.martinstoeckli.ch/misc/aboutme.html> |
 | [Martin Woodward](people/martin-woodward.md) | Person | active | `#developer` | <https://www.woodwardweb.com/> |
 | [Matias Fontanini](people/matias-fontanini.md) | Person | active | `#developer` | <https://github.com/mfontanini> |
 | [Matt Cone](people/matt-cone.md) | Person | active | `#developer` `#writer` | <https://www.mattcone.com/> |

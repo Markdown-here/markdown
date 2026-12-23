@@ -6567,13 +6567,16 @@
     "last_name": "Stoeckli",
     "aliases": [],
     "slug": "martin-stoeckli",
-    "url": "https://www.martinstoeckli.ch/",
-    "image": "https://avatars.githubusercontent.com/u/7747113?v=4",
+    "url": "https://www.martinstoeckli.ch/misc/aboutme.html",
+    "image": "/media/people/martin-stoeckli.jpg",
     "github_id": "martinstoeckli",
+    "email": "martinstoeckli@posteo.ch",
+    "city": "Oberburg",
+    "country": "Switzerland",
     "state": "active",
     "source": "https://www.noteapps.ca/",
     "added": "2026-11-29",
-    "updated": "2026-12-06",
+    "updated": "2026-12-23",
     "organizations": [],
     "tags": [
       "developer"
@@ -20715,7 +20718,8 @@
     "slug": "silentnotes",
     "title": "SilentNotes",
     "aliases": [],
-    "url": "https://www.martinstoeckli.ch/silentnotes/",
+    "url": "https://www.martinstoeckli.ch/silentnotes/silentnotes.html",
+    "github_id": "martinstoeckli/SilentNotes",
     "organizations": [],
     "people": [
       "martin-stoeckli"
@@ -20724,7 +20728,7 @@
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-9/",
     "added": "2026-11-29",
-    "updated": "2026-11-29",
+    "updated": "2026-12-23",
     "tags": [
       "tool",
       "notes",

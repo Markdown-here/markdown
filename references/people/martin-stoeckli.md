@@ -5,13 +5,16 @@ last_name: Stoeckli
 aliases:
   -
 slug: martin-stoeckli
-url: https://www.martinstoeckli.ch/
-image: https://avatars.githubusercontent.com/u/7747113?v=4
+url: https://www.martinstoeckli.ch/misc/aboutme.html
+image: /media/people/martin-stoeckli.jpg
 github_id: martinstoeckli
+email: martinstoeckli@posteo.ch
+city: Oberburg
+country: Switzerland
 state: active
 source: https://www.noteapps.ca/
 added: 2026-11-29
-updated: 2026-12-06
+updated: 2026-12-23
 organizations:
   - 
 tags:
@@ -22,15 +25,16 @@ tags:
 
 ## Bio
 
-> Developer in Switzerland who made [SilentNotes](../tools/silentnotes.md). [1]
+Software developer in Oberburg, Switzerland, who made [SilentNotes](../tools/silentnotes.md). Writes GIS (geographic information system) applications for a living, and free tools as a hobby. [1]
 
 ## References
 
-1. <https://github.com/martinstoeckli>
+1. [About me](https://www.martinstoeckli.ch/misc/aboutme.html)
+2. <https://github.com/martinstoeckli>
 
 ## Products
 
-- [SilentNotes](../tools/silentnotes.md) - encrypted notes app
+- [SilentNotes](../tools/silentnotes.md) - App
 
 ## Positions
 
