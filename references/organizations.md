@@ -55,7 +55,7 @@ Spec bodies, app developers, companies, and organizations that shape Markdown. 8
 | [Mazze Studios](organizations/mazze-studios.md) | Organization | active | `#indie` `#android` | <https://www.mazzestudios.com/> |
 | [Meta Platforms](organizations/meta-platforms.md) | Organization | active | `#company` `#open-source` | <https://opensource.fb.com/> |
 | [Metaclassy](organizations/metaclassy.md) | Organization | active | `#indie` `#macos` `#ios` | <https://metaclassy.com/> |
-| [Microsoft](organizations/microsoft.md) | Organization | active | `#company` | <https://www.microsoft.com/> |
+| [Microsoft](organizations/microsoft.md) | Organization | active | `#company` `#windows` | <https://www.microsoft.com/> |
 | [MobiWay Technology](organizations/mobiway-technology.md) | Organization | active | `#indie` `#android` | <https://mobiway-asia.com/> |
 | [Morrowfield Labs](organizations/morrowfield-labs.md) | Organization | active | `#indie` | <https://morrowfieldlabs.com/> |
 | [Musashino Software](organizations/musashino-software.md) | Organization | active | `#indie` | <https://ms-soft.jp/> |
