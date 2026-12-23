@@ -42,7 +42,7 @@ Books, specs, guides, articles, and videos about Markdown. 76 entries, last upda
 | [Learning Markdown](resources/learning-markdown.md) | Book | active | `#book` |  |
 | [Markdown & YAML Cheat Sheet](resources/markdown-yaml-cheat-sheet.md) | Article | active | `#article` `#cheatsheet` `#yaml` | <https://learn-the-web.algonquindesign.ca/topics/markdown-yaml-cheat-sheet/> |
 | [Markdown 101](resources/markdown-101-ramsl.md) | Book | active | `#book` |  |
-| [Markdown best practices (PowerShell docs)](resources/markdown-best-practices-microsoft.md) | Article | active | `#article` `#style-guide` `#microsoft` | <https://learn.microsoft.com/en-us/powershell/scripting/community/contributing/general-markdown> |
+| [Markdown best practices](resources/markdown-best-practices-microsoft.md) | Article | active | `#article` `#style-guide` `#microsoft` | <https://learn.microsoft.com/en-us/powershell/scripting/community/contributing/general-markdown> |
 | [Markdown Cheat Sheet](resources/markdown-cheat-sheet-wds.md) | Resource | active | `#cheatsheet` | <https://webdevsimplified.com/markdown-cheat-sheet.html> |
 | [Markdown Course](resources/markdown-course.md) | Resource | active | `#course` `#tutorial` `#beginner` `#free` | <https://markdowncourse.com/> |
 | [Markdown Crash Course](resources/markdown-crash-course-wds.md) | Article | active | `#article` `#tutorial` `#free` | <https://blog.webdevsimplified.com/2023-06/markdown-crash-course/> |

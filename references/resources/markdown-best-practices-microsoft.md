@@ -1,7 +1,7 @@
 ---
 type: Article
 slug: markdown-best-practices-microsoft
-title: Markdown best practices (PowerShell docs)
+title: Markdown best practices
 url: https://learn.microsoft.com/en-us/powershell/scripting/community/contributing/general-markdown
 people:
   - 
@@ -19,7 +19,7 @@ tags:
   - microsoft
 ---
 
-# Markdown best practices (PowerShell docs)
+# Markdown best practices
 
 ## Summary
 

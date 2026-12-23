@@ -115,6 +115,6 @@ These points became the [Microsoft edition](../course/markdown-101/editions/micr
 ## Useful references
 
 - [What's Up With Markdown](../references/resources/whats-up-with-markdown.md): where Markdown already works across Microsoft 365 (Teams, SharePoint Markdown web part, Adaptive Cards, Power Automate)
-- [Markdown best practices (PowerShell docs)](../references/resources/markdown-best-practices-microsoft.md): Microsoft's own Markdown style guide, enforced with markdownlint. A ready-made house style
+- [Markdown best practices](../references/resources/markdown-best-practices-microsoft.md): Microsoft's own Markdown style guide, enforced with markdownlint. A ready-made house style
 - [MarkItDown](../references/tools/markitdown.md): Microsoft's Office-to-Markdown converter, handy for migrating Word and Confluence exports
 - [PowerToys File Explorer add-ons](../references/tools/powertoys-file-explorer.md): preview `.md` files in Windows

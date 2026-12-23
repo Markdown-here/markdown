@@ -31,7 +31,7 @@ Maker of [Visual Studio Code](../tools/vs-code.md), one of the most popular Mark
 1. <https://www.microsoft.com/>
 2. [Learn Markdown reference](../resources/learn-markdown-reference.md) - Resource
 3. [Markdown 101: Microsoft edition](https://markdown.here/courses/markdown-101-microsoft/) - Course
-4. [Markdown best practices (PowerShell docs)](../resources/markdown-best-practices-microsoft.md) - Article
+4. [Markdown best practices](../resources/markdown-best-practices-microsoft.md) - Article
 
 ## Products
 
