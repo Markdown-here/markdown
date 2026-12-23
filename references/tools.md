@@ -364,7 +364,7 @@ Editors, converters, libraries, and services. 416 entries, last updated 2026-12-
 | [SoloMD](tools/solomd.md) | App | active | `#editor` `#windows` `#macos` `#linux` `#ios` `#android` `#free` | <https://solomd.app/> |
 | [Soot](tools/soot.md) | App | active | `#notes` `#macos` `#ios` `#ipados` | <https://sootsync.com/> |
 | [StackEdit](tools/stackedit.md) | App | stale | `#stale` `#editor` `#web` `#free` | <https://stackedit.io/> |
-| [Standard Notes](tools/standard-notes.md) | App | active | `#notes` `#web` `#freemium` `#typescript` | <https://standardnotes.com/> |
+| [Standard Notes](tools/standard-notes.md) | App | active | `#notes` `#ios` `#android` `#macos` `#linux` `#web` `#freemium` `#typescript` | <https://standardnotes.com/> |
 | [SteelNote](tools/steelnote.md) | App | active | `#notes` `#ios` `#ipados` `#macos` `#paid` | <https://steelnoteapp.com> |
 | [SubEthaEdit](tools/subethaedit.md) | App | active | `#editor` `#macos` `#free` `#open-source` | <https://subethaedit.net/> |
 | [Sublime Text](tools/sublime-text.md) | App | active | `#editor` `#windows` `#macos` `#linux` `#paid` | <https://www.sublimetext.com/> |

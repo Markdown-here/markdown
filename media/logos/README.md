@@ -216,6 +216,7 @@ To add one, save it in its section's folder as `<slug>.svg`, `<slug>.png`, or `<
 | smolpad | <https://www.smolpad.com/assets/apple-touch-icon.png> |
 | solomd | <https://solomd.app/favicon.svg?v=4.11.4> |
 | soot | <https://sootsync.com/apple-touch-icon.png> |
+| standard-notes |  |
 | steelnote |  |
 | sublime-text | <https://www.sublimetext.com/images/icon.png> |
 | supernotes | <https://supernotes.app/icons/icon-512x512.png?v=550124671f228f529f9a4ac5da88675b> |
