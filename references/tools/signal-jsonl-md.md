@@ -29,7 +29,7 @@ tags:
 
 ## Summary
 
-Converts a Signal Android chat export (`main.jsonl` plus its media files) into one Markdown file per conversation per day, for an Obsidian vault. Matches contacts to your people by phone number, then by Signal ID, and can add unknown groups to your config as it goes.
+Converts a [Signal Android](https://signal.org/download/android/) chat export (`main.jsonl` plus its media files) into one Markdown file per conversation per day, for an Obsidian vault. Matches contacts to your people by phone number, then by Signal ID, and can add unknown groups to your config as it goes.
 
 ## Quotes
 
