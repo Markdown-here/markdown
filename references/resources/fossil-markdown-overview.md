@@ -21,9 +21,9 @@ tags:
 
 ## Summary
 
-The Markdown that Fossil, the version control system, understands. It walks through paragraphs, headings, links, emphasis, lists, quotes, code blocks, tables, footnotes, and the HTML that's allowed. [1]
+The Markdown that [Fossil](https://fossil-scm.org/), the version control system, understands. It walks through paragraphs, headings, links, emphasis, lists, quotes, code blocks, tables, footnotes, and the HTML that's allowed. [1]
 
-The last part covers what only Fossil does: links to wiki pages, check-ins and tickets, interwiki links, and Pikchr diagrams drawn from fenced code blocks. [1]
+The last part covers what only [Fossil](https://fossil-scm.org/) does: links to wiki pages, check-ins and tickets, interwiki links, and Pikchr diagrams drawn from fenced code blocks. [1]
 
 ## References
 
