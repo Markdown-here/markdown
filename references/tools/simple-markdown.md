@@ -5,7 +5,6 @@ title: Simple Markdown
 aliases:
   - 
 url: https://play.google.com/store/apps/details?id=com.wbrawner.simplemarkdown
-github_id: wbrawner/SimpleMarkdown
 playstore_rating: 3.7
 organizations:
   - 
@@ -40,7 +39,7 @@ Open source Android app for writing and editing Markdown files, then sending the
 ## References
 
 1. <https://play.google.com/store/apps/details?id=com.wbrawner.simplemarkdown>
-2. <https://github.com/wbrawner/SimpleMarkdown>
+2. [Codeberg](https://codeberg.org/wbrawner/SimpleMarkdown)
 
 ## People
 

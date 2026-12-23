@@ -42,7 +42,7 @@ Makes [Simple Markdown](../tools/simple-markdown.md), an open source Markdown ed
 ## References
 
 1. <https://wbrawner.com>
-2. <https://github.com/wbrawner/SimpleMarkdown>
+2. [Simple Markdown on Codeberg](https://codeberg.org/wbrawner/SimpleMarkdown)
 3. <https://git.wbrawner.com/wbrawner>
 4. <https://github.com/wbrawner>
 5. [LinkedIn](https://www.linkedin.com/in/william-b-188a4076/)
