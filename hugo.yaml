@@ -98,7 +98,7 @@ params:
     - { from: references/people/, to: people/ }
     - { from: references/organizations/, to: organizations/ }
     - { from: microsoft-atlassian/markdown-support.md, to: resources/what-works-where.md }
-    # Work in progress: Markdown history, in the menu as History
+    # Markdown history, in the menu as History
     - { from: history/markdown-history.md, to: wip/README.md }
 
   # Reference entries in these states aren't published
