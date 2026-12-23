@@ -18,7 +18,7 @@ featured_order: 7
 tagline: NoteApps.ca
 source: personal use
 added: 2026-11-29
-updated: 2026-12-13
+updated: 2026-12-23
 organizations:
   - 
 tags:
@@ -51,4 +51,4 @@ tags:
 
 ## Notes
 
--
+- [Obsidian](../tools/obsidian.md) user
