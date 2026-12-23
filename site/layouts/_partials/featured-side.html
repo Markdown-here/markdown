@@ -8,7 +8,7 @@
 {{- $hide := site.Params.hideStates | default slice -}}
 {{- $section := . -}}
 {{- $note := dict
-  "people" "The people who created Markdown and wrote its specs, plus makers and teachers whose tools and guides many people use."
+  "people" "The people I want to highlight"
   "organizations" "The groups behind Markdown's specs and the tools many people use." -}}
 {{- $entries := slice -}}
 {{- range resources.Get "src/references/references.json" | transform.Unmarshal -}}

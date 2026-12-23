@@ -221,6 +221,11 @@
 .dark .hextra-nav-container nav > a[class~="hx:text-sm"]:is(:hover, :focus-visible),
 .dark .hextra-nav-container nav > a[class~="hx:font-medium"] { color: #00ed64; }
 
+/* Left-hand list: names turn green on hover and keyboard focus, like the navbar.
+   The selector has to outrank Hextra's own white hover color. */
+.hextra-sidebar-container .hextra-sidebar-item > a:is(:hover, :focus-visible) { color: #00684a; }
+.dark .hextra-sidebar-container .hextra-sidebar-item > a:is(:hover, :focus-visible) { color: #00ed64; }
+
 /* ---------- Home page cards ----------
    Titles near-white, descriptions a step dimmer. On hover or focus the title
    and border turn green. Only colors change, so nothing moves. */
