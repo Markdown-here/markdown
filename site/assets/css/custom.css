@@ -95,6 +95,10 @@
 /* Home page: Hextra leaves a tall gap above the headline */
 .mdh-hero { margin-top: -1.5rem; }
 @media (max-width: 767px) { .mdh-hero { margin-top: -1rem; } }
+/* Home page: one centered column, so wide screens don't leave the right side
+   empty. Text inside the cards stays left-aligned. */
+div:has(> .mdh-hero) { align-items: center; max-width: 48rem; margin-inline: auto; text-align: center; }
+.mdh-home-card { text-align: start; }
 
 /* Table headers line up with their column. Browsers center them by default;
    a column marked :---: in Markdown still centers (it gets a style attribute). */
@@ -433,8 +437,8 @@ a[class~="hx:bg-primary-600"]:is(:hover, :focus-visible) { background-color: var
 .mdh-side-desc { font-size: 0.78rem; line-height: 1.3; color: var(--mdh-muted); margin-top: 0.1rem; }
 
 /* Home page cards: the number of entries, large, on the right */
-.mdh-home-card-body { display: flex; align-items: center; gap: 1rem; }
-.mdh-home-card-text { flex: 1 1 auto; min-width: 0; }
+.mdh-home-card-body { display: flex; align-items: center; gap: 1rem; height: 100%; }
+.mdh-home-card-text { flex: 1 1 auto; min-width: 0; align-self: flex-start; }
 .mdh-home-card .mdh-count {
   flex: none;
   font-family: var(--mdh-display);
