@@ -33,19 +33,28 @@
 /* A person's photo, from the image field: a URL on their own site. Photos of
    people are tall rectangles (4:5) everywhere; logos are square. */
 .content .mdh-head .mdh-photo { flex: none; width: 96px; height: 120px; object-fit: cover; border-radius: 0.6rem; margin: 0 0 0 auto; }
-/* Links on the left, the entry's logo at the top right. The second row takes
-   the picture's leftover height, so the two rows of links stay together */
-.mdh-head-top { display: grid; grid-template-columns: minmax(0, 1fr) auto; grid-template-rows: auto 1fr; align-items: start; gap: 0.35rem 1.5rem; }
-.mdh-head-top .mdh-links { grid-column: 1; }
-.mdh-head-top .mdh-photo, .mdh-head-top .mdh-logo { grid-column: 2; grid-row: 1 / span 2; }
+/* The picture floats at the top right */
+.mdh-head-top::after { content: ""; display: block; clear: both; }
+/* Links and tags fill the room beside the picture, and tags that don't fit
+   there continue below it at the full width of the box */
+@media (min-width: 640.02px) {
+  .content .mdh-head .mdh-head-top .mdh-photo, .content .mdh-head .mdh-head-top .mdh-logo { float: right; margin: 0 0 0.35rem 1.5rem; }
+  /* Takes back the space under the last row of tags or the picture */
+  .mdh-head-top:has(.mdh-tags) { margin-bottom: -0.4rem; }
+  .content .mdh-head-top .mdh-links + .mdh-links { margin-top: 0.35rem; }
+  /* Inline, not flex, so the rows of tags can wrap around the picture */
+  .content .mdh-head .mdh-head-top .mdh-tags { display: block; line-height: 0; }
+  .content .mdh-head-top .mdh-links + .mdh-tags { margin-top: 0.95rem; }
+  .content .mdh-head-top .mdh-tag { margin: 0.1rem 0.35rem 0.25rem 0; vertical-align: top; }
+}
 /* On phones: one link per row, the picture floats right, and rows below it
    use the full width of the box */
 @media (max-width: 640px) {
-  .mdh-head-top { display: block; }
-  .mdh-head-top::after { content: ""; display: block; clear: both; }
   /* .mdh-head in the selector so this beats the logo's margin rule further down */
   .content .mdh-head .mdh-head-top .mdh-photo, .content .mdh-head .mdh-head-top .mdh-logo { float: right; margin: 0 0 0.75rem 1.25rem; }
   .mdh-head-top .mdh-links { display: block; }
+  /* Tags stay below the picture */
+  .content .mdh-head .mdh-head-top .mdh-tags { clear: both; padding-top: 0.75rem; }
   /* break-word (not the box's anywhere) keeps each link's narrowest width at its
      full text, so a link too long for the room beside the picture moves below it
      instead of wrapping mid-word */

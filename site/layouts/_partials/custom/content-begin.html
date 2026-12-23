@@ -134,10 +134,14 @@
     {{- with $wide }}
     <p class="mdh-links mdh-links-wide">{{ delimit . "" | safeHTML }}</p>
     {{- end }}
+    {{- /* With a photo or logo, the tags sit beside it, under the links */ -}}
+    {{- if and $pic $tags }}
+    <p class="mdh-tags">{{ delimit $tags "" | safeHTML }}</p>
+    {{- end }}
   </div>
   {{- end }}
-  {{- with $tags }}
-  <p class="mdh-tags">{{ delimit . "" | safeHTML }}</p>
+  {{- if and $tags (not $pic) }}
+  <p class="mdh-tags">{{ delimit $tags "" | safeHTML }}</p>
   {{- end }}
   {{- with $unlinked }}
   <p>{{ delimit . "<br>" | safeHTML }}</p>
