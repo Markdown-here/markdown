@@ -21,6 +21,7 @@ tags:
   - macos
   - windows
   - linux
+  - offline
   - typescript
   - open-source
 ---
