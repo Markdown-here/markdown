@@ -196,6 +196,7 @@ To add one, save it in its section's folder as `<slug>.svg`, `<slug>.png`, or `<
 | pelican | <https://github.com/getpelican/pelican/blob/main/docs/_static/pelican-logo.svg> |
 | pellet | <https://getpellet.app/favicon.svg> |
 | php-markdown |  |
+| pocketmark |  |
 | poe | <https://poemd.dev/apple-touch-icon.png> |
 | python-markdown |  |
 | qownnotes | <https://www.qownnotes.org/favicon.png> |
