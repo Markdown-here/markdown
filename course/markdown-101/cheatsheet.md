@@ -5,6 +5,8 @@ footer: "Markdown 101 [markdown.here](https://markdown.here/courses/markdown-101
 theme: markdown101-print
 size: a4-portrait
 class: cheatsheet
+tags:
+  - beginner
 ---
 
 # Markdown cheat sheet
