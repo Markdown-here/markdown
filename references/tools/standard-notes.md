@@ -27,6 +27,7 @@ tags:
   - ios
   - android
   - macos
+  - windows
   - linux
   - web
   - freemium
