@@ -105,7 +105,7 @@ Editors, converters, libraries, and services. 416 entries, last updated 2026-12-
 | [ghostwriter](tools/ghostwriter.md) | App | active | `#editor` `#windows` `#linux` `#open-source` | <https://ghostwriter.kde.org/> |
 | [GitBook](tools/gitbook.md) | Service | active | `#static-site` `#web` `#freemium` | <https://www.gitbook.com/> |
 | [GitHub Pages](tools/github-pages.md) | Service | active | `#static-site` `#web` `#free` | <https://pages.github.com/> |
-| [github-markdown-css](tools/github-markdown-css.md) | Technology | active | `#library` `#open-source` | <https://github.com/sindresorhus/github-markdown-css> |
+| [github-markdown-css](tools/github-markdown-css.md) | Technology | active | `#library` `#css` `#open-source` | <https://github.com/sindresorhus/github-markdown-css> |
 | [GitJournal](tools/gitjournal.md) | App | active | `#notes` `#android` `#ios` `#ipados` `#freemium` `#offline` `#open-source` | <https://gitjournal.io/> |
 | [GitWriter](tools/gitwriter.md) | App | active | `#editor` `#ios` `#android` `#macos` | <https://gitwriter.io/> |
 | [Glow](tools/glow.md) | App | active | `#renderer` `#cli` `#macos` `#linux` `#windows` `#android` `#free` `#open-source` | <https://github.com/charmbracelet/glow> |
