@@ -181,6 +181,7 @@ To add one, save it in its section's folder as `<slug>.svg`, `<slug>.png`, or `<
 | merge2md |  |
 | mermaid | <https://mermaid.js.org/favicon.svg> |
 | micromark | <https://github.com/micromark.png> (micromark's GitHub organization) |
+| miaoyan | <https://github.com/tw93/MiaoYan/blob/main/Resources/app.icon/Assets/43.png> |
 | milkdown | <https://milkdown.dev/apple-touch-icon.png> |
 | mote | <https://www.getmote.md/icon.png> |
 | mweb | <https://www.mweb.im/asset/icon_192.png> |
