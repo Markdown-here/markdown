@@ -1,7 +1,7 @@
 ---
 type: Technology
 slug: marked-js
-title: Marked (JavaScript)
+title: Marked
 aliases:
   - marked.js
 url: https://marked.js.org/
@@ -20,10 +20,11 @@ tags:
   - library
   - parser
   - cli
+  - javascript
   - open-source
 ---
 
-# Marked (JavaScript)
+# Marked
 
 ## Summary
 

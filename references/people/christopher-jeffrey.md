@@ -34,7 +34,7 @@ Software developer and the original author of [Marked](../tools/marked-js.md), a
 
 ## Products
 
-- [Marked (JavaScript)](../tools/marked-js.md) - Technology, original author
+- [Marked](../tools/marked-js.md) - Technology, original author
 
 ## Positions
 

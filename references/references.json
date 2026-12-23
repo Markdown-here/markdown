@@ -16500,7 +16500,7 @@
   {
     "type": "Technology",
     "slug": "marked-js",
-    "title": "Marked (JavaScript)",
+    "title": "Marked",
     "aliases": [
       "marked.js"
     ],
@@ -16519,6 +16519,7 @@
       "library",
       "parser",
       "cli",
+      "javascript",
       "open-source"
     ],
     "featured": false,
@@ -16722,7 +16723,7 @@
   {
     "type": "App",
     "slug": "marknote-android",
-    "title": "MarkNote (Android)",
+    "title": "MarkNote",
     "aliases": [],
     "url": "https://github.com/Shouheng88/MarkNote",
     "organizations": [],

@@ -204,8 +204,8 @@ Editors, converters, libraries, and services. 416 entries, last updated 2026-12-
 | [MarkdownPad](tools/markdownpad.md) | App | stale | `#stale` `#editor` `#windows` `#freemium` | <http://markdownpad.com/> |
 | [MarkdownPaper](tools/markdownpaper.md) | App | active | `#renderer` `#converter` `#web` `#macos` `#windows` `#cli` `#freemium` `#offline` | <https://markdownpaper.app/> |
 | [MarkdownViewer](tools/markdownviewer.md) | App | active | `#editor` `#converter` `#linter` `#web` `#free` | <https://markdownviewer.ca/> |
+| [Marked](tools/marked-js.md) | Technology | active | `#library` `#parser` `#cli` `#javascript` `#open-source` | <https://marked.js.org/> |
 | [Marked](tools/marked.md) | App | active | `#macos` `#paid` | <https://markedapp.com/> |
-| [Marked (JavaScript)](tools/marked-js.md) | Technology | active | `#library` `#parser` `#cli` `#open-source` | <https://marked.js.org/> |
 | [Marked QL](tools/marked-ql.md) | App | active | `#renderer` `#macos` `#paid` | <https://markedapp.com/ql/> |
 | [Marked Share](tools/marked-share.md) | Service | active | `#web` `#freemium` | <https://share.markedapp.com/> |
 | [MarkEdit](tools/markedit.md) | App | active | `#editor` `#macos` `#free` `#open-source` | <https://github.com/MarkEdit-app/MarkEdit> |
@@ -213,8 +213,8 @@ Editors, converters, libraries, and services. 416 entries, last updated 2026-12-
 | [Markjason](tools/markjason.md) | App | active | `#editor` `#macos` | <https://markjason.sh/> |
 | [Markln](tools/markln.md) | App | active | `#editor` `#cli` | <https://cp737.net/blog/markln-markdown-editor-for-the-terminal> |
 | [MarkMello](tools/markmello.md) | App | active | `#open-source` | <https://github.com/dartdavros/MarkMello> |
+| [MarkNote](tools/marknote-android.md) | App | stale | `#stale` `#notes` `#android` `#open-source` | <https://github.com/Shouheng88/MarkNote> |
 | [Marknote](tools/marknote.md) | App | active | `#notes` `#linux` `#open-source` | <https://apps.kde.org/marknote/> |
-| [MarkNote (Android)](tools/marknote-android.md) | App | stale | `#stale` `#notes` `#android` `#open-source` | <https://github.com/Shouheng88/MarkNote> |
 | [Markor](tools/markor.md) | App | active | `#editor` `#notes` `#android` `#open-source` `#offline` | <https://github.com/gsantner/markor> |
 | [Markoun](tools/markoun.md) | App | active | `#editor` `#web` `#open-source` | <https://github.com/tropical-algae/markoun> |
 | [Markpad](tools/markpad.md) | App | active | `#editor` `#typescript` `#open-source` `#windows` `#macos` `#linux` | <https://markpad.dev/> |

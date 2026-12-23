@@ -1,7 +1,7 @@
 ---
 type: App
 slug: marknote-android
-title: MarkNote (Android)
+title: MarkNote
 aliases:
   - 
 url: https://github.com/Shouheng88/MarkNote
@@ -23,7 +23,7 @@ tags:
   - open-source
 ---
 
-# MarkNote (Android)
+# MarkNote
 
 ## Summary
 
@@ -36,7 +36,7 @@ Open source Markdown notes app for Android with a Material Design interface. Fro
 ## References
 
 1. <https://github.com/Shouheng88/MarkNote>
-2. [MarkNote (Android) review on NoteApps.ca](https://www.noteapps.ca/marknote/)
+2. [MarkNote review on NoteApps.ca](https://www.noteapps.ca/marknote/)
 
 ## People
 
