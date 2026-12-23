@@ -15,7 +15,7 @@ integrations:
 state: active
 source: https://md-handbook.com/blog/markdown-link-no-23/
 added: 2026-11-29
-updated: 2026-12-04
+updated: 2026-12-23
 tags:
   - tool
   - editor
@@ -33,11 +33,9 @@ tags:
 
 A desktop Markdown editor that renders as you type, so you edit the formatted text instead of switching to a preview pane. Made by [Ran Luo](../people/ran-luo.md) (Jocs) and contributors.
 
-It follows CommonMark and GitHub Flavored Markdown, with partial support for Pandoc Markdown. It handles math with KaTeX, front matter, emoji, and Mermaid diagrams. There is a source code mode, a typewriter mode, and a focus mode, plus several light and dark themes. You can paste images straight from the clipboard and export to HTML or PDF.
+It follows [CommonMark](../organizations/commonmark.md) and [GitHub Flavored Markdown](../resources/gfm-spec.md), with partial support for [Pandoc](pandoc.md) Markdown. It handles math with KaTeX, front matter, emoji, and Mermaid diagrams. There is a source code mode, a typewriter mode, and a focus mode, plus several light and dark themes. You can paste images straight from the clipboard and export to HTML or PDF.
 
 Runs on Windows 10 and 11, macOS 13 or later, and Linux. Install with `brew install --cask mark-text`, `winget install marktext`, or `choco install marktext`, or download a build from the releases page. The macOS builds are unsigned. Free and open source under the MIT license, built with Electron.
-
-Still in active development: version 0.24.0 is the latest release, and 0.25.0 is underway.
 
 ## Quotes
 
