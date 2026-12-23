@@ -5,6 +5,7 @@ title: Shirokuma MAKE
 aliases:
   - 
 url: https://shirokumamake.com/
+email: contact@shirokumamake.com
 x_id: shirokumamake
 bsky_id: shirokumamake.com
 youtube_id: shirokumamake
@@ -13,7 +14,7 @@ country: Japan
 state: active
 source: tools/kosshi
 added: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-22
 people:
   - junichi-sato
 tags:
