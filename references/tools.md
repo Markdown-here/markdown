@@ -201,7 +201,7 @@ Editors, converters, libraries, and services. 417 entries, last updated 2026-12-
 | [MarkdownDB](tools/markdowndb.md) | Technology | active | `#library` `#cli` `#open-source` `#free` `#javascript` `#typescript` | <https://markdowndb.com/> |
 | [markdownlint](tools/markdownlint.md) | App | active | `#linter` `#cli` `#library` `#open-source` | <https://github.com/DavidAnson/markdownlint> |
 | [markdownlint](tools/mdl.md) | App | active | `#linter` `#cli` `#ruby` `#open-source` | <https://github.com/markdownlint/markdownlint> |
-| [MarkdownMate](tools/markdownmate.md) | App | active | `#editor` `#notes` `#macos` `#linux` `#free` | <https://markdownmate.homielab.com/> |
+| [MarkdownMate](tools/markdownmate.md) | App | active | `#editor` `#notes` `#macos` `#linux` `#free` `#offline` `#swift` `#rust` | <https://markdownmate.homielab.com/> |
 | [MarkdownPad](tools/markdownpad.md) | App | stale | `#stale` `#editor` `#windows` `#freemium` | <http://markdownpad.com/> |
 | [MarkdownPaper](tools/markdownpaper.md) | App | active | `#editor` `#renderer` `#converter` `#web` `#macos` `#windows` `#cli` `#freemium` `#offline` | <https://markdownpaper.app/> |
 | [MarkdownViewer](tools/markdownviewer.md) | App | active | `#editor` `#converter` `#linter` `#web` `#free` | <https://markdownviewer.ca/> |

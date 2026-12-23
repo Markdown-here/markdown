@@ -805,6 +805,29 @@
   },
   {
     "type": "Organization",
+    "slug": "homielab",
+    "title": "HomieLab",
+    "aliases": [],
+    "url": "https://homielab.com/en",
+    "email": "contact@homielab.com",
+    "github_id": "homielab",
+    "linkedin_id": "homielab",
+    "kofi": "https://ko-fi.com/homielab",
+    "country": "Vietnam",
+    "state": "active",
+    "source": "tools/markdownmate",
+    "added": "2026-12-23",
+    "updated": "",
+    "people": [],
+    "tags": [
+      "indie"
+    ],
+    "featured": false,
+    "id": "organizations/homielab",
+    "path": "references/organizations/homielab.md"
+  },
+  {
+    "type": "Organization",
     "slug": "hottest-lab",
     "title": "Hottest Lab",
     "aliases": [
@@ -16724,20 +16747,27 @@
     "title": "MarkdownMate",
     "aliases": [],
     "url": "https://markdownmate.homielab.com/",
-    "organizations": [],
+    "github_id": "homielab/markdownmate-linux",
+    "kofi": "https://ko-fi.com/homielab",
+    "organizations": [
+      "homielab"
+    ],
     "people": [],
     "integrations": [],
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-38/",
     "added": "2026-11-29",
-    "updated": "",
+    "updated": "2026-12-23",
     "tags": [
       "tool",
       "editor",
       "notes",
       "macos",
       "linux",
-      "free"
+      "free",
+      "offline",
+      "swift",
+      "rust"
     ],
     "featured": false,
     "id": "tools/markdownmate",

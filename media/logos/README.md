@@ -414,6 +414,7 @@ To add one, save it in its section's folder as `<slug>.svg`, `<slug>.png`, or `<
 | github |  |
 | gitlab | <https://about.gitlab.com/images/ico/favicon-192x192.png> |
 | hbcse | |
+| homielab | <https://github.com/homielab.png> |
 | hottest-lab |  |
 | ideapunch |  |
 | indie-goodies |  |
