@@ -1630,6 +1630,36 @@
   },
   {
     "type": "Organization",
+    "slug": "the-coding-monkeys",
+    "title": "The Coding Monkeys",
+    "aliases": [
+      "TheCodingMonkeys",
+      "TheCodingMonkeys GmbH"
+    ],
+    "url": "https://codingmonkeys.de/",
+    "email": "monkeys@codingmonkeys.de",
+    "linkedin_id": "thecodingmonkeys",
+    "mastodon": "https://mastodon.world/@codingmonkeys",
+    "city": "Munich",
+    "country": "Germany",
+    "state": "active",
+    "source": "tools/subethaedit",
+    "added": "2026-12-23",
+    "updated": "",
+    "people": [
+      "dominik-wagner"
+    ],
+    "tags": [
+      "indie",
+      "macos",
+      "ios"
+    ],
+    "featured": false,
+    "id": "organizations/the-coding-monkeys",
+    "path": "references/organizations/the-coding-monkeys.md"
+  },
+  {
+    "type": "Organization",
     "slug": "tolaria-alliance",
     "title": "Tolaria Alliance",
     "aliases": [],
@@ -4084,6 +4114,36 @@
     "id": "people/dominik-biedebach",
     "title": "Dominik Biedebach",
     "path": "references/people/dominik-biedebach.md"
+  },
+  {
+    "type": "Person",
+    "first_name": "Dominik",
+    "last_name": "Wagner",
+    "aliases": [
+      "monkeydom"
+    ],
+    "slug": "dominik-wagner",
+    "url": "https://rant.monkeydom.de/",
+    "image": "https://avatars.githubusercontent.com/u/5106?v=4",
+    "mastodon": "https://mastodon.social/@monkeydom",
+    "github_id": "monkeydom",
+    "country": "Germany",
+    "state": "active",
+    "source": "tools/subethaedit",
+    "added": "2026-12-23",
+    "updated": "",
+    "organizations": [
+      "the-coding-monkeys"
+    ],
+    "tags": [
+      "founder",
+      "developer",
+      "maintainer"
+    ],
+    "featured": false,
+    "id": "people/dominik-wagner",
+    "title": "Dominik Wagner",
+    "path": "references/people/dominik-wagner.md"
   },
   {
     "type": "Person",
@@ -21070,15 +21130,24 @@
     "type": "App",
     "slug": "subethaedit",
     "title": "SubEthaEdit",
-    "aliases": [],
+    "aliases": [
+      "Hydra"
+    ],
     "url": "https://subethaedit.net/",
-    "organizations": [],
-    "people": [],
+    "email": "subethaedit-bugs@lone.monkey.productions",
+    "github_id": "subethaedit/SubEthaEdit",
+    "x_id": "SubEthaEdit",
+    "organizations": [
+      "the-coding-monkeys"
+    ],
+    "people": [
+      "dominik-wagner"
+    ],
     "integrations": [],
     "state": "active",
     "source": "resources/marcia-marcia-markdown",
     "added": "2026-11-29",
-    "updated": "",
+    "updated": "2026-12-23",
     "tags": [
       "tool",
       "editor",
