@@ -6,6 +6,7 @@ aliases:
   - 
 slug: brett-terpstra
 url: https://brettterpstra.com/
+email: me@brettterpstra.com
 image: https://media.hachyderm.io/accounts/avatars/113/912/529/968/235/267/original/aca8a3b39158fada.jpeg
 github_id: ttscoff
 linkedin_id: brettterpstra
@@ -14,7 +15,7 @@ pixelfed: https://pixelfed.social/ttscoff
 state: active
 source: https://md-handbook.com/
 added: 2026-11-29
-updated: 2026-12-06
+updated: 2026-12-23
 organizations:
   - 
 tags:
