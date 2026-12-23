@@ -221,6 +221,7 @@ To add one, save it in its section's folder as `<slug>.svg`, `<slug>.png`, or `<
 | supernotes | <https://supernotes.app/icons/icon-512x512.png?v=550124671f228f529f9a4ac5da88675b> |
 | swift-markdown-engine | <https://github.com/werk-42/swift-markdown-engine/blob/main/media/logo.png> |
 | tablacognita | <https://www.tablacognita.com/favicon.svg> |
+| taio |  |
 | tangent-notes | <https://www.tangentnotes.com/favicon.svg> |
 | tape | <https://tape.a2n.dev/favicons/apple-touch-icon.png> |
 | telescopo | <https://www.telescopo.app/images/apple-touch-icon.png> |
