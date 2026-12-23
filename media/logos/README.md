@@ -197,6 +197,7 @@ To add one, save it in its section's folder as `<slug>.svg`, `<slug>.png`, or `<
 | notesme | <https://notesme.cloud/logo.svg> |
 | notesnook |  |
 | notion |  |
+| nuclino |  |
 | nvultra | <https://nvultra.com/favicon/apple-icon-180x180.png?ckcachebust=327F396DADDF7E5951B1F9033DD237DC> |
 | obsidian | <https://obsidian.md/apple-touch-icon.png> |
 | octarine | <https://octarine.app/img/meta/apple-touch-icon.png> |
