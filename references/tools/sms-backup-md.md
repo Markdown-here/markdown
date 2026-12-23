@@ -28,7 +28,7 @@ tags:
 
 ## Summary
 
-Converts the XML file from the Android app SMS Backup & Restore into Markdown files, and saves the attachments next to them. Apache 2.0 licensed.
+Converts the XML file from the Android app [SMS Backup & Restore](https://play.google.com/store/apps/details?id=com.riteshsahu.SMSBackupRestore) into Markdown files, and saves the attachments next to them. Apache 2.0 licensed.
 
 ## Quotes
 
