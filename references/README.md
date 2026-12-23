@@ -67,6 +67,8 @@ Each template also keeps its HAL_md-specific fields (`organizations`, `people`, 
 
 ## Tag vocabulary
 
+Tag pages on the site show these in groups. When you add a new tag here, add it to `GROUPS` in [tag-filter.html](../site/layouts/_partials/tag-filter.html) too, or it shows under Topic.
+
 - **Platform:** `windows` `macos` `linux` `ios` `ipados` `android` `web` `cli`
 - **Kind (tools):** `tool` (always) `editor` `viewer` (reads Markdown, no editing) `notes` `converter` `linter` `renderer` `static-site` `diagram` `slides` `library` (code you build into your own app) `parser` (reads Markdown so other code can render or change it; usually goes with `library`)
 - **Resource type:** `spec` `guide` `course` (a set of lessons you work through, not a single video or article; also listed on the [Courses](https://markdown.here/courses/) page) `tutorial` `cheatsheet` `video` `book` `article` `ai` `service` (a hosted site you use, like JotBird)

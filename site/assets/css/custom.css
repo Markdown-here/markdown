@@ -527,3 +527,16 @@ a[class~="hx:bg-primary-600"]:is(:hover, :focus-visible) { background-color: var
 .mdh-filter-clear { margin-left: 0.5rem; padding: 0.35rem 0.25rem; }
 .mdh-filter button:focus-visible { outline: 2px solid var(--mdh-green); outline-offset: 2px; }
 @media (hover: hover) { .mdh-filter-tag:not([aria-pressed="true"]):hover { border-color: var(--mdh-green); } }
+/* In the left panel of a tag page on wide screens: groups of tags, each as
+   wide as its text, as many per row as fit, without counts */
+/* A little wider than Hextra's panel, into the empty gap before the cards, so more tags fit on a row */
+.hextra-sidebar-container:has(.mdh-filter-side) { width: 17.5rem; margin-inline: var(--mdh-shift, 0px) calc(-1.5rem - var(--mdh-shift, 0px)); }
+.mdh-filter-side { margin: 0.5rem -0.5rem 1rem 0; }
+.mdh-filter-side .mdh-filter-status { margin: 0 0 0.5rem; color: var(--mdh-muted); font-size: 0.9rem; line-height: 2.25rem; min-height: 2.25rem; }
+.mdh-filter-side .mdh-filter-tags { display: block; }
+.mdh-filter-group { display: flex; flex-wrap: wrap; gap: 0.375rem; margin-bottom: 1.125rem; }
+.mdh-filter-group:not(:has(.mdh-filter-tag:not([hidden]))) { display: none; }
+.mdh-filter-label { flex-basis: 100%; color: #fff; font-size: 0.9rem; font-weight: 700; line-height: 1.4; }
+.mdh-filter-side .mdh-filter-tag { min-height: 2rem; padding-block: 0.2rem; padding-inline: 0.45rem; font-size: 0.8rem; white-space: nowrap; }
+.mdh-filter-side .mdh-filter-n { display: none; }
+@media (hover: hover) { .mdh-filter-side .mdh-filter-tag:not([aria-pressed="true"]):hover { color: var(--mdh-green); } }
