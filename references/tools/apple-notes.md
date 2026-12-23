@@ -57,4 +57,4 @@ The notes app built into Mac, iPhone, and iPad, made by [Apple](../organizations
 
 - Import is for iCloud notes and notes stored on the Mac. On the Mac, imported notes land in an Imported Notes folder. [1] [2]
 - Apple's Mac guide for macOS Tahoe 26 covers import and export only. Copy as Markdown and pasting Markdown first appear in the macOS 27 Golden Gate guide. [2]
-- How-tos: [How to import and export Markdown with Apple Notes in iOS 26](../resources/apple-notes-markdown-appleinsider.md) - Article, [How To Import Markdown Into Apple Notes](../resources/import-markdown-into-apple-notes-video.md) - Video.
+- How-tos: [How to import and export Markdown with Apple Notes in iOS 26](../resources/apple-notes-markdown-appleinsider.md) - Article, [Import Markdown Into Apple Notes](../resources/import-markdown-into-apple-notes-video.md) - Video.

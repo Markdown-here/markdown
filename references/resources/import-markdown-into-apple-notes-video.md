@@ -1,7 +1,7 @@
 ---
 type: Video
 slug: import-markdown-into-apple-notes-video
-title: How To Import Markdown Into Apple Notes (Markdown In Apple Notes)
+title: Import Markdown Into Apple Notes
 url: https://www.youtube.com/watch?v=wVzHvrqzpFI
 people:
   - 
@@ -21,7 +21,7 @@ tags:
   - free
 ---
 
-# How To Import Markdown Into Apple Notes (Markdown In Apple Notes)
+# Import Markdown Into Apple Notes
 
 ## Summary
 

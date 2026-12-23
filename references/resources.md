@@ -35,8 +35,8 @@ Books, specs, guides, articles, and videos about Markdown. 76 entries, last upda
 | [GitHub for Beginners: Getting Started with Markdown](resources/github-for-beginners-markdown.md) | Article | active | `#article` `#tutorial` `#beginner` | <https://github.blog/developer-skills/github/github-for-beginners-getting-started-with-markdown/> |
 | [Guide to Markdown Mode for Emacs](resources/markdown-mode-book.md) | Book | active | `#book` `#paid` | <https://leanpub.com/markdown-mode> |
 | [How to import and export Markdown with Apple Notes in iOS 26](resources/apple-notes-markdown-appleinsider.md) | Article | active | `#article` `#tutorial` `#ios` `#free` | <https://appleinsider.com/inside/ios-26/tips/how-to-import-and-export-markdown-with-apple-notes-in-ios-26> |
-| [How To Import Markdown Into Apple Notes (Markdown In Apple Notes)](resources/import-markdown-into-apple-notes-video.md) | Video | active | `#video` `#tutorial` `#macos` `#ios` `#free` | <https://www.youtube.com/watch?v=wVzHvrqzpFI> |
 | [How to Use Markdown](resources/how-to-use-markdown.md) | Article | active | `#article` `#beginner` | <https://www.wired.com/story/how-to-use-markdown/> |
+| [Import Markdown Into Apple Notes](resources/import-markdown-into-apple-notes-video.md) | Video | active | `#video` `#tutorial` `#macos` `#ios` `#free` | <https://www.youtube.com/watch?v=wVzHvrqzpFI> |
 | [Learn Markdown in Y Minutes](resources/learn-markdown-in-y-minutes.md) | Resource | active | `#tutorial` `#cheatsheet` `#beginner` `#free` | <https://learnxinyminutes.com/markdown> |
 | [Learn Markdown reference](resources/learn-markdown-reference.md) | Resource | active | `#guide` `#style-guide` `#microsoft` `#free` | <https://learn.microsoft.com/en-us/contribute/content/markdown-reference> |
 | [Learning Markdown](resources/learning-markdown.md) | Book | active | `#book` |  |
