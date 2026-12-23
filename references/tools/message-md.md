@@ -44,4 +44,3 @@ Python library that holds messages and converts them to Markdown, with the suppo
 ## Notes
 
 - Used by [signal_jsonl_md](signal-jsonl-md.md), [linkedin_md](linkedin-md.md), and [sms_backup_md](sms-backup-md.md).
-- By default it only converts messages from today. Use `-b 1970-01-01` to convert everything.
