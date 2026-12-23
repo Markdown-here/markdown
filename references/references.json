@@ -13972,11 +13972,12 @@
     "state": "active",
     "source": "personal use",
     "added": "2026-11-29",
-    "updated": "",
+    "updated": "2026-12-22",
     "tags": [
       "tool",
       "library",
       "notes",
+      "python",
       "open-source"
     ],
     "featured": false,
@@ -15175,11 +15176,12 @@
     "state": "active",
     "source": "personal use",
     "added": "2026-11-29",
-    "updated": "",
+    "updated": "2026-12-22",
     "tags": [
       "tool",
       "converter",
       "cli",
+      "python",
       "open-source"
     ],
     "featured": false,
@@ -17421,11 +17423,12 @@
     "state": "active",
     "source": "personal use",
     "added": "2026-11-29",
-    "updated": "",
+    "updated": "2026-12-22",
     "tags": [
       "tool",
       "library",
       "converter",
+      "python",
       "open-source"
     ],
     "featured": false,
@@ -20327,11 +20330,12 @@
     "state": "active",
     "source": "personal use",
     "added": "2026-11-29",
-    "updated": "",
+    "updated": "2026-12-22",
     "tags": [
       "tool",
       "converter",
       "cli",
+      "python",
       "open-source"
     ],
     "featured": false,
@@ -20638,12 +20642,13 @@
     "state": "active",
     "source": "personal use",
     "added": "2026-11-29",
-    "updated": "",
+    "updated": "2026-12-22",
     "tags": [
       "tool",
       "converter",
       "cli",
       "android",
+      "python",
       "open-source"
     ],
     "featured": false,

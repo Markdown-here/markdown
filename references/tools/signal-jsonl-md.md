@@ -16,11 +16,12 @@ integrations:
 state: active
 source: personal use
 added: 2026-11-29
-updated:
+updated: 2026-12-22
 tags:
   - tool
   - converter
   - cli
+  - python
   - open-source
 ---
 

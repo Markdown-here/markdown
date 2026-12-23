@@ -113,7 +113,7 @@ Editors, converters, libraries, and services. 416 entries, last updated 2026-12-
 | [GNU Emacs](tools/gnu-emacs.md) | App | active | `#editor` `#windows` `#macos` `#linux` `#android` `#free` `#open-source` | <https://www.gnu.org/software/emacs/> |
 | [Gramax](tools/gramax.md) | App | active | `#editor` `#windows` `#macos` `#linux` `#android` `#web` `#open-source` `#freemium` | <https://gram.ax/> |
 | [HackMyResume](tools/hackmyresume.md) | App | stale | `#stale` `#converter` `#cli` `#windows` `#macos` `#linux` `#free` `#open-source` | <https://github.com/hacksalot/HackMyResume> |
-| [hal_md](tools/hal-md.md) | Technology | active | `#library` `#notes` `#open-source` | <https://github.com/thephm/hal_md> |
+| [hal_md](tools/hal-md.md) | Technology | active | `#library` `#notes` `#python` `#open-source` | <https://github.com/thephm/hal_md> |
 | [Haptic](tools/haptic.md) | App | active | `#notes` `#editor` `#macos` `#web` `#open-source` | <https://www.haptic.md/> |
 | [Header](tools/header.md) | App | active | `#editor` `#notes` `#macos` `#free` | <https://headernotes.com/> |
 | [Heck Yes Markdown](tools/heck-yes-markdown.md) | Service | active | `#converter` `#web` `#free` | <https://heckyesmarkdown.com/> |
@@ -155,7 +155,7 @@ Editors, converters, libraries, and services. 416 entries, last updated 2026-12-
 | [Leanpub](tools/leanpub.md) | Service | active | `#web` `#freemium` | <https://leanpub.com/> |
 | [Leif](tools/leif.md) | App | active | `#notes` `#editor` `#macos` `#ios` `#ipados` `#paid` | <https://leif.md/> |
 | [Lemonize](tools/lemonize.md) | App | active | `#notes` `#macos` `#ios` `#ipados` `#freemium` | <https://www.getlemonize.com> |
-| [linkedin_md](tools/linkedin-md.md) | App | active | `#converter` `#cli` `#open-source` | <https://github.com/thephm/linkedin_md> |
+| [linkedin_md](tools/linkedin-md.md) | App | active | `#converter` `#cli` `#python` `#open-source` | <https://github.com/thephm/linkedin_md> |
 | [Lobster.js](tools/lobster-js.md) | Technology | active | `#library` `#parser` `#web` `#open-source` | <https://hacknock.github.io/lobsterjs/> |
 | [LocalEditor](tools/localeditor.md) | App | active | `#notes` `#macos` | <https://localeditor.app/> |
 | [Logseq](tools/logseq.md) | App | active | `#notes` `#windows` `#macos` `#linux` `#ios` `#android` `#open-source` `#offline` | <https://logseq.com/> |
@@ -242,7 +242,7 @@ Editors, converters, libraries, and services. 416 entries, last updated 2026-12-
 | [Memos](tools/memos.md) | App | active | `#notes` `#web` `#free` `#open-source` | <https://usememos.com/> |
 | [merge2md](tools/merge2md.md) | App | active | `#converter` `#web` `#free` | <https://ms-soft.jp/en/tools/merge2md/> |
 | [Mermaid](tools/mermaid.md) | App | active | `#diagram` `#renderer` `#web` `#open-source` | <https://mermaid.js.org/> |
-| [message_md](tools/message-md.md) | Technology | active | `#library` `#converter` `#open-source` | <https://github.com/thephm/message_md> |
+| [message_md](tools/message-md.md) | Technology | active | `#library` `#converter` `#python` `#open-source` | <https://github.com/thephm/message_md> |
 | [Metn](tools/metn.md) | App | active | `#editor` `#notes` `#macos` `#freemium` `#offline` | <https://metn.app/> |
 | [MiaoYan](tools/miaoyan.md) | App | active | `#notes` `#macos` `#ios` `#ipados` `#open-source` | <https://github.com/tw93/MiaoYan> |
 | [micromark](tools/micromark.md) | Technology | active | `#library` `#parser` `#open-source` | <https://github.com/micromark/micromark> |
@@ -348,7 +348,7 @@ Editors, converters, libraries, and services. 416 entries, last updated 2026-12-
 | [Seychl](tools/seychl.md) | App | active | `#notes` | <https://www.seychl.app/> |
 | [Shoin](tools/shoin.md) | App | active | `#editor` `#cli` `#open-source` | <https://github.com/nol00p/Shoin> |
 | [Sidenotes](tools/sidenotes.md) | App | active | `#notes` `#macos` `#paid` | <https://www.apptorium.com/sidenotes> |
-| [signal_jsonl_md](tools/signal-jsonl-md.md) | App | active | `#converter` `#cli` `#open-source` | <https://github.com/thephm/signal_jsonl_md> |
+| [signal_jsonl_md](tools/signal-jsonl-md.md) | App | active | `#converter` `#cli` `#python` `#open-source` | <https://github.com/thephm/signal_jsonl_md> |
 | [SilentNotes](tools/silentnotes.md) | App | active | `#notes` `#windows` `#android` `#free` `#open-source` | <https://www.martinstoeckli.ch/silentnotes/> |
 | [SilverBullet](tools/silverbullet.md) | App | active | `#notes` `#web` `#open-source` | <https://silverbullet.md/> |
 | [Simple Markdown](tools/simple-markdown.md) | App | active | `#editor` `#android` `#free` `#open-source` | <https://play.google.com/store/apps/details?id=com.wbrawner.simplemarkdown> |
@@ -359,7 +359,7 @@ Editors, converters, libraries, and services. 416 entries, last updated 2026-12-
 | [Skein](tools/skein.md) | App | active | `#notes` `#macos` `#ios` `#free` | <https://www.skeinnotes.app/> |
 | [Slidev](tools/slidev.md) | App | draft | `#cli` `#slides` `#web` `#open-source` | <https://sli.dev/> |
 | [Smolpad](tools/smolpad.md) | App | active | `#notes` `#macos` `#ios` `#ipados` | <https://www.smolpad.com/> |
-| [sms_backup_md](tools/sms-backup-md.md) | App | active | `#converter` `#cli` `#android` `#open-source` | <https://github.com/thephm/sms_backup_md> |
+| [sms_backup_md](tools/sms-backup-md.md) | App | active | `#converter` `#cli` `#android` `#python` `#open-source` | <https://github.com/thephm/sms_backup_md> |
 | [SnuOwnd](tools/snuownd.md) | Technology | stale | `#stale` `#library` `#parser` `#javascript` `#open-source` | <https://github.com/gamefreak/snuownd> |
 | [SoloMD](tools/solomd.md) | App | active | `#editor` `#windows` `#macos` `#linux` `#ios` `#android` `#free` | <https://solomd.app/> |
 | [Soot](tools/soot.md) | App | active | `#notes` `#macos` `#ios` `#ipados` | <https://sootsync.com/> |
