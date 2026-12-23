@@ -5571,6 +5571,27 @@
   {
     "type": "Person",
     "first_name": "Jonathan",
+    "last_name": "Barnes",
+    "aliases": [],
+    "slug": "jonathan-barnes",
+    "url": "https://www.jonbarnes.dev/",
+    "country": "United States",
+    "state": "active",
+    "featured": false,
+    "source": "tools/md-studio",
+    "added": "2026-12-23",
+    "updated": "",
+    "organizations": [],
+    "tags": [
+      "developer"
+    ],
+    "id": "people/jonathan-barnes",
+    "title": "Jonathan Barnes",
+    "path": "references/people/jonathan-barnes.md"
+  },
+  {
+    "type": "Person",
+    "first_name": "Jonathan",
     "last_name": "Kienzle",
     "aliases": [],
     "slug": "jonathan-kienzle",
@@ -17579,12 +17600,14 @@
     "aliases": [],
     "url": "https://releases.jonbarnes.dev/md-studio/",
     "organizations": [],
-    "people": [],
+    "people": [
+      "jonathan-barnes"
+    ],
     "integrations": [],
     "state": "active",
     "source": "c:\notes",
     "added": "2026-11-29",
-    "updated": "",
+    "updated": "2026-12-23",
     "tags": [
       "tool",
       "editor",

@@ -167,6 +167,7 @@ To add one, save it in its section's folder as `<slug>.svg`, `<slug>.png`, or `<
 | markview |  |
 | marp | <https://marp.app/apple-touch-icon-180x180.png> |
 | masscode | <https://github.com/massCodeIO/massCode/blob/main/.github/assets/logo.png> |
+| md-studio |  |
 | mdash |  |
 | mdedit-ai |  |
 | mdvedit |  |
