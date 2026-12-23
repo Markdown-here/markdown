@@ -213,6 +213,7 @@ To add one, save it in its section's folder as `<slug>.svg`, `<slug>.png`, or `<
 | reveal-js | <https://revealjs.com/images/favicon.svg> |
 | sarala | <https://sarala.solancer.com/assets/icon-180.png> |
 | scrivener | <https://www.literatureandlatte.com/wp-content/uploads/2023/05/favicon.svg> |
+| shoin |  |
 | sidenotes | <https://www.apptorium.com/public/products/sidenotes/icon-700.png> |
 | silentnotes | <https://github.com/martinstoeckli/SilentNotes/blob/HEAD/fastlane/metadata/android/en-US/images/icon.png> |
 | silverbullet | <https://silverbullet.md/apple-touch-icon.png> |

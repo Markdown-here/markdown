@@ -346,7 +346,7 @@ Editors, converters, libraries, and services. 416 entries, last updated 2026-12-
 | [Scrivener](tools/scrivener.md) | App | active | `#editor` `#windows` `#macos` `#ios` `#paid` | <https://www.literatureandlatte.com/scrivener/overview> |
 | [SearchLink](tools/searchlink.md) | App | active | `#macos` `#cli` `#free` `#open-source` | <https://brettterpstra.com/projects/searchlink/> |
 | [Seychl](tools/seychl.md) | App | active | `#notes` | <https://www.seychl.app/> |
-| [Shoin](tools/shoin.md) | App | active | `#editor` `#cli` `#open-source` | <https://github.com/nol00p/Shoin> |
+| [Shoin](tools/shoin.md) | App | active | `#editor` `#cli` `#rust` `#open-source` | <https://github.com/nol00p/Shoin> |
 | [Sidenotes](tools/sidenotes.md) | App | active | `#notes` `#macos` `#paid` | <https://www.apptorium.com/sidenotes> |
 | [signal_jsonl_md](tools/signal-jsonl-md.md) | App | active | `#converter` `#cli` `#python` `#open-source` | <https://github.com/thephm/signal_jsonl_md> |
 | [SilentNotes](tools/silentnotes.md) | App | active | `#notes` `#windows` `#android` `#free` `#open-source` | <https://www.martinstoeckli.ch/silentnotes/silentnotes.html> |
