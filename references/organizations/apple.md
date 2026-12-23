@@ -8,13 +8,14 @@ url: https://www.apple.com/
 state: active
 source: tools/apple-notes
 added: 2026-12-05
-updated: 2026-12-05
+updated: 2026-12-22
 people:
   - 
 tags:
   - company
   - macos
   - ios
+  - ipados
 ---
 
 # Apple

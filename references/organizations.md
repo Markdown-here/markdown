@@ -15,7 +15,7 @@ Spec bodies, app developers, companies, and organizations that shape Markdown. 8
 | [Alloy](organizations/alloy.md) | Organization | active | `#indie` | <https://alloy.dev/> |
 | [Alpstack Technologies](organizations/alpstack-technologies.md) | Organization | active | `#indie` | <https://alpstack.com/> |
 | [Answer.AI](organizations/answer-ai.md) | Organization | active | `#company` `#ai` | <https://www.answer.ai/> |
-| [Apple](organizations/apple.md) | Organization | active | `#company` `#macos` `#ios` | <https://www.apple.com/> |
+| [Apple](organizations/apple.md) | Organization | active | `#company` `#macos` `#ios` `#ipados` | <https://www.apple.com/> |
 | [appmakes](organizations/appmakes.md) | Organization | active | `#indie` | <https://appmakes.io/> |
 | [ArkHost](organizations/arkhost.md) | Organization | active | `#company` | <https://arkhost.com/> |
 | [Automattic](organizations/automattic.md) | Organization | active | `#company` | <https://automattic.com/about/> |
