@@ -19,6 +19,7 @@ tags:
   - tool
   - editor
   - ai
+  - typescript
 ---
 
 # OpenKnowledge

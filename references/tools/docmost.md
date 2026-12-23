@@ -23,6 +23,7 @@ tags:
   - notes
   - web
   - freemium
+  - typescript
   - open-source
 ---
 

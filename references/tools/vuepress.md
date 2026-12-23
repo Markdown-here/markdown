@@ -19,6 +19,7 @@ tags:
   - tool
   - static-site
   - cli
+  - typescript
   - open-source
 ---
 

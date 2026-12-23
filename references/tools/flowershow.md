@@ -26,6 +26,7 @@ tags:
   - static-site
   - web
   - freemium
+  - typescript
   - open-source
 ---
 

@@ -26,6 +26,7 @@ tags:
   - editor
   - slides
   - web
+  - typescript
   - open-source
 ---
 

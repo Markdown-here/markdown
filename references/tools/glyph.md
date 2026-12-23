@@ -23,6 +23,7 @@ tags:
   - editor
   - macos
   - paid
+  - typescript
   - open-source
   - ai
 ---

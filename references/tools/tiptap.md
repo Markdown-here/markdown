@@ -28,6 +28,7 @@ tags:
   - tool
   - library
   - editor
+  - typescript
   - open-source
   - freemium
 ---

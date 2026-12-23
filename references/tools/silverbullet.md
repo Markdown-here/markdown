@@ -19,6 +19,7 @@ tags:
   - tool
   - notes
   - web
+  - typescript
   - open-source
 ---
 

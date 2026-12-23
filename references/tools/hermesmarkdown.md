@@ -26,6 +26,7 @@ tags:
   - web
   - free
   - ai
+  - typescript
 ---
 
 # HermesMarkdown

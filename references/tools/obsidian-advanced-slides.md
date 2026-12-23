@@ -19,6 +19,7 @@ updated: 2026-12-21
 tags:
   - tool
   - slides
+  - typescript
   - open-source
 ---
 

@@ -25,6 +25,7 @@ updated:
 tags:
   - tool
   - web
+  - typescript
   - open-source
   - free
 ---

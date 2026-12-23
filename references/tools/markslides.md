@@ -26,6 +26,7 @@ tags:
   - slides
   - web
   - freemium
+  - typescript
 ---
 
 # MarkSlides

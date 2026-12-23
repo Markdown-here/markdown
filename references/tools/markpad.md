@@ -19,6 +19,7 @@ updated: 2026-12-12
 tags:
   - tool
   - editor
+  - typescript
   - open-source
   - windows
   - macos

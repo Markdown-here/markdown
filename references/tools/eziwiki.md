@@ -18,6 +18,7 @@ updated:
 tags:
   - tool
   - static-site
+  - typescript
   - open-source
 ---
 

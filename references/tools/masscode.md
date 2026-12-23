@@ -21,6 +21,7 @@ tags:
   - macos
   - linux
   - free
+  - typescript
   - open-source
 ---
 

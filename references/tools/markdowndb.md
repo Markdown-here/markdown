@@ -24,6 +24,7 @@ tags:
   - open-source
   - free
   - javascript
+  - typescript
 ---
 
 # MarkdownDB

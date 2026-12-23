@@ -20,6 +20,7 @@ tags:
   - editor
   - web
   - free
+  - typescript
   - open-source
 ---
 

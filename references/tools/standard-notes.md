@@ -20,6 +20,7 @@ tags:
   - notes
   - web
   - freemium
+  - typescript
 ---
 
 # Standard Notes

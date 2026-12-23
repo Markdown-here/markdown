@@ -22,6 +22,7 @@ tags:
   - cli
   - ai
   - free
+  - typescript
   - open-source
 ---
 

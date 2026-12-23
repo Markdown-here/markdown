@@ -21,6 +21,7 @@ tags:
   - web
   - cli
   - free
+  - typescript
   - open-source
 ---
 

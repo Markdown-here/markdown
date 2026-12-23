@@ -27,6 +27,7 @@ tags:
   - linux
   - android
   - web
+  - typescript
   - open-source
   - freemium
 ---

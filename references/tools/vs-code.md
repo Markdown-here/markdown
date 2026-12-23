@@ -32,6 +32,7 @@ tags:
   - linux
   - web
   - free
+  - typescript
 ---
 
 # Visual Studio Code

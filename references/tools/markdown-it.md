@@ -21,6 +21,7 @@ tags:
   - library
   - parser
   - javascript
+  - typescript
   - open-source
 ---
 
