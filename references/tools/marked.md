@@ -6,6 +6,8 @@ aliases:
   - Marked 3
   - Marked 2
 url: https://markedapp.com/
+x_id: markedapp
+mastodon: https://indieapps.space/@marked
 organizations:
   - 
 people:
@@ -15,7 +17,7 @@ integrations:
 state: active
 source: https://md-handbook.com/blog/markdown-link-no-68/
 added: 2026-11-29
-updated: 2026-12-04
+updated: 2026-12-23
 tags:
   - tool
   - macos
@@ -40,6 +42,8 @@ Needs macOS 11 or later. Subscription or a one-time unlock, from the site, the M
 
 1. <https://markedapp.com/>
 2. <https://brettterpstra.com/2026/12/01/bretts-favorites-2026/>
+3. <https://x.com/markedapp>
+4. <https://indieapps.space/@marked>
 
 ## People
 

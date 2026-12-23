@@ -154,6 +154,7 @@ To add one, save it in its section's folder as `<slug>.svg`, `<slug>.png`, or `<
 | markdownpaper | <https://markdownpaper.app/icon-180.png> |
 | markdownviewer | <https://markdownviewer.ca/apple-icon.png> |
 | markjason | <https://markjason.sh/favicon.svg> |
+| marked |  |
 | markor |  |
 | markpad | <https://markpad.sftwr.dev/icon.png> |
 | markup-editor | <https://storage.ghost.io/c/2f/c4/2fc40fad-901f-42f0-af44-0b89a10cdbe0/content/images/size/w256h256/2026/10/favicon-padded-512.png> |
