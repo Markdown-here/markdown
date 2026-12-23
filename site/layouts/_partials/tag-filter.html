@@ -1,5 +1,7 @@
 {{- /* Tag filter above the cards on the Tools, People, and Organizations lists,
-   and on tag pages like /tags/android/ with more than a few entries.
+   and on tag pages like /tags/android/. There the page's own tag starts out picked:
+   dropping it goes to the page of the next picked tag, or to all tags if it was the only one.
+   A tag page with only a few entries shows just its own tag.
    Pick several tags: each one narrows the list to entries that have them all.
    Tap a tag again to drop just that one. Tags that would leave nothing are
    hidden, and the number on each tag is how many entries you'd see.
@@ -9,7 +11,7 @@
    in groups like Platform and Cost, without the numbers, and scrolls on its own. The lists keep their A-Z index there.
    The picks go in the address (?tag=macos&tag=free), so a filtered list can be
    shared, and Back from an entry returns to it. Styles in custom.css (.mdh-filter). */ -}}
-<div class="mdh-filter" role="group" aria-label="Filter by tag"{{ if eq .Kind "term" }} data-side{{ end }} hidden>
+<div class="mdh-filter" role="group" aria-label="Filter by tag"{{ if eq .Kind "term" }} data-side data-own="{{ .Title }}" data-all="{{ .Parent.RelPermalink }}"{{ end }} hidden>
   <div class="mdh-filter-tags"></div>
   <p class="mdh-filter-status"><span aria-live="polite"></span> <button type="button" class="mdh-filter-clear" hidden>Clear all</button></p>
 </div>
@@ -22,7 +24,7 @@
   const SHOWN = 12; // tags before "more", plus any that fit on the same lines
   const wide = matchMedia("(min-width: 80rem)"); // when Hextra shows the left panel
   const panel = "side" in bar.dataset && document.querySelector(".hextra-sidebar-container > .hextra-scrollbar");
-  const FEW = 6; // with fewer cards than this, no filter
+  const FEW = 6; // with fewer cards than this, no tags to pick
   // Groups in the left panel, in this order. A tag that isn't listed goes under Topic.
   // Keep in step with "Tag vocabulary" in references/README.md
   const GROUPS = {
@@ -44,11 +46,20 @@
     }));
     const totals = new Map();
     cards.forEach((c) => c.tags.forEach((t) => totals.set(t, (totals.get(t) || 0) + 1)));
-    if (cards.length < FEW) return;
-    // Most used first, without tags that every card has (on a tag page, its own tag). The order never changes, so tags don't jump around as you tap.
-    const tags = [...totals.keys()].filter((t) => totals.get(t) < cards.length).sort((a, b) => totals.get(b) - totals.get(a) || a.localeCompare(b));
+    const own = bar.dataset.own; // on a tag page, its own tag
+    const asked = new URLSearchParams(location.search).getAll("tag").filter((t) => t !== own && totals.has(t));
+    const few = cards.length < FEW;
+    // Most used first, without tags that every card has, unless they're picked. The order never changes, so tags don't jump around as you tap.
+    const tags = [...totals.keys()].filter((t) => t !== own && (asked.includes(t) || (!few && totals.get(t) < cards.length))).sort((a, b) => totals.get(b) - totals.get(a) || a.localeCompare(b));
+    if (own) tags.unshift(own);
     if (!tags.length) return;
-    const picked = new Set(new URLSearchParams(location.search).getAll("tag").filter((t) => tags.includes(t)));
+    const picked = new Set(asked);
+    // Every card here has the page's own tag, so dropping it means going to another page
+    const leave = () => {
+      const [next, ...rest] = picked;
+      const q = new URLSearchParams(rest.map((t) => ["tag", t])).toString();
+      location.assign(bar.dataset.all + (next ? `${encodeURIComponent(next)}/` : "") + (q ? `?${q}` : ""));
+    };
     let open = false;
 
     const chips = new Map(tags.map((t) => {
@@ -56,7 +67,7 @@
       b.type = "button";
       b.className = "mdh-filter-tag";
       b.append(t, Object.assign(document.createElement("span"), { className: "mdh-filter-n" }));
-      b.addEventListener("click", () => { picked.has(t) ? picked.delete(t) : picked.add(t); update(true); });
+      b.addEventListener("click", () => { if (t === own) return leave(); picked.has(t) ? picked.delete(t) : picked.add(t); update(true); });
       box.append(b);
       return [t, b];
     }));
@@ -113,7 +124,7 @@
       let shown = 0;
       const tail = [];
       tags.forEach((t) => {
-        const b = chips.get(t), on = picked.has(t), can = on || counts.has(t);
+        const b = chips.get(t), on = t === own || picked.has(t), can = on || counts.has(t);
         const late = can && !on && shown >= SHOWN && !bar.classList.contains("mdh-filter-side");
         if (can) late ? tail.push(b) : shown++;
         b.hidden = !can || late;
@@ -121,6 +132,7 @@
         b.lastChild.textContent = counts.get(t) || 0;
       });
       fit(tail);
+      clear.parentElement.hidden = few && !picked.size;
       status.textContent = picked.size ? `Showing ${n} of ${cards.length}` : bar.classList.contains("mdh-filter-side") ? "Pick one or more tags" : "Pick one or more tags to narrow the list.";
       clear.hidden = !picked.size;
       if (save) {
@@ -128,7 +140,7 @@
         history.replaceState(history.state, "", location.pathname + (q ? `?${q}` : "") + location.hash);
       }
     };
-    clear.addEventListener("click", () => { picked.clear(); update(true); chips.get(tags[0]).focus(); });
+    clear.addEventListener("click", () => { picked.clear(); if (own) return leave(); update(true); chips.get(tags[0]).focus(); });
     // Below the intro line, right above the first group of cards
     // (on tag pages it's already in place)
     const first = root.querySelector(":scope > .mdh-cards");
