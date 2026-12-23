@@ -1654,6 +1654,7 @@
       "Trendschau"
     ],
     "url": "https://trendschau.net/trendschau-digital",
+    "github_id": "trendschau",
     "state": "active",
     "source": "tools/typemill",
     "added": "2026-12-11",

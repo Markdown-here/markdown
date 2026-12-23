@@ -5,6 +5,7 @@ title: Trendschau Digital
 aliases:
   - Trendschau
 url: https://trendschau.net/trendschau-digital
+github_id: trendschau
 state: active
 source: tools/typemill
 added: 2026-12-11
@@ -31,6 +32,7 @@ German business run by [Sebastian Schürmanns](../people/sebastian-schuermanns.m
 
 1. <https://trendschau.net/trendschau-digital>
 2. <https://trendschau.net/>
+3. <https://github.com/trendschau>
 
 ## Products
 
