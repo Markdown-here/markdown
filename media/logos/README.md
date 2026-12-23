@@ -181,6 +181,7 @@ To add one, save it in its section's folder as `<slug>.svg`, `<slug>.png`, or `<
 | notepad-plus-plus | <https://notepad-plus-plus.org/apple-touch-icon.png> |
 | notepadmd | <https://notepadmd.com/images/NotepadMDIconSmall.p939xj2ajt.png> |
 | noteplan | |
+| noteshub |  |
 | notesme | <https://notesme.cloud/logo.svg> |
 | notion |  |
 | nvultra | <https://nvultra.com/favicon/apple-icon-180x180.png?ckcachebust=327F396DADDF7E5951B1F9033DD237DC> |
