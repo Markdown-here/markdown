@@ -33,7 +33,7 @@ Product Delivery Manager at itris, a recruitment CRM, and a hobbyist developer. 
 >
 > From [2]
 
-> Today I work with a group of very talented people to create the best recruitment CRM on the market, itris. As Product Delivery Manager I oversee the delivery of itris from design through to release. Much of my day is focused on prioritising the roadmap and removing blockers for our design, development, and testing teams.
+> Today I work with a group of very talented people to create the best recruitment CRM on the market, itris.
 >
 > From [3]
 
