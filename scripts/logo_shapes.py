@@ -30,7 +30,8 @@ SVG_ICONS = ["tools/mermaid"]
 
 # PNG icons that need no tile but whose soft shadow, spiky edge, or open shape
 # keeps the check below from spotting them
-ROUND_ICONS = ["tools/gnu-emacs", "tools/hedgedoc", "tools/upnote"]
+ROUND_ICONS = ["tools/gnu-emacs", "tools/hedgedoc", "tools/inkdrop",
+               "tools/upnote"]
 
 # Wide marks with their own background baked in, so the space above and
 # below them stays see-through
