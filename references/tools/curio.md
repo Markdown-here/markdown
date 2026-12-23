@@ -5,6 +5,7 @@ title: Curio
 aliases:
   - 
 url: https://www.zengobi.com/curio/
+youtube_id: zengobi
 organizations:
   - zengobi
 people:
@@ -14,7 +15,7 @@ integrations:
 state: active
 source: https://brettterpstra.com/2026/12/01/bretts-favorites-2026/
 added: 2026-12-04
-updated: 2026-12-05
+updated: 2026-12-23
 tags:
   - tool
   - notes
@@ -40,6 +41,7 @@ Free for up to 5 idea spaces. Paid tiers are a one-time license or an App Store 
 2. [Company](https://www.zengobi.com/company/), Zengobi
 3. [Curio a Cognitive Tool for Researchers and Creatives](https://hookproductivity.com/blog/2020/08/curio-a-cognitive-tool-for-researchers-and-creatives/), Luc Beaudoin, Hook Productivity, 2020 - Article
 4. [Systematic #34: Brainstorming With George Browning](https://brettterpstra.com/2013/03/05/systematic-number-34-brainstorming-with-george-browning/), [Brett Terpstra](../people/brett-terpstra.md), 2013 - Podcast
+5. <https://www.youtube.com/@zengobi>
 
 ## People
 
