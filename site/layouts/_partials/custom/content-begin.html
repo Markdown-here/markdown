@@ -94,9 +94,10 @@
     {{- $text := cond (or $rating (eq . ($.Params.url | default ""))) (strings.TrimPrefix "www." (lower (urls.Parse .).Host)) (partial "short-url.html" .) -}}
     {{- /* Mastodon handles and any link text over 20 characters (a long email or
          LinkedIn id) are too long for the room beside the photo or logo on a phone,
-         so they start below it (class mdh-link-long) */ -}}
+         so they start below it (class mdh-link-long). Text of 15 to 20 characters
+         gets slightly smaller type there (class mdh-link-snug) */ -}}
     {{- $long := or (eq . ($.Params.mastodon | default "")) (gt (strings.RuneCount $text) 20) -}}
-    {{- $link := printf `<a href="%s"%s target="_blank" rel="noopener">%s<span class="mdh-link-text">%s</span></a>` . (cond $long ` class="mdh-link-long"` "") (partial "social-icon.html" (dict "url" . "any" true "kind" (cond (eq . ($.Params.mastodon | default "")) "mastodon" (cond (eq . ($.Params.pixelfed | default "")) "pixelfed" (cond (eq . ($.Params.fluxer | default "")) "fluxer" ""))))) $text -}}
+    {{- $link := printf `<a href="%s"%s target="_blank" rel="noopener">%s<span class="mdh-link-text">%s</span></a>` . (cond $long ` class="mdh-link-long"` (cond (ge (strings.RuneCount $text) 15) ` class="mdh-link-snug"` "")) (partial "social-icon.html" (dict "url" . "any" true "kind" (cond (eq . ($.Params.mastodon | default "")) "mastodon" (cond (eq . ($.Params.pixelfed | default "")) "pixelfed" (cond (eq . ($.Params.fluxer | default "")) "fluxer" ""))))) $text -}}
     {{- with $rating }}{{ $link = printf `<span class="mdh-link-rated">%s<span aria-label="rated %s out of 5">%s</span></span>` $link (strings.TrimSuffix "*" .) . }}{{ end -}}
     {{- /* The entry's own site, store links with a rating, email and long links get their own full-width row
          under the photo or logo (see below) */ -}}
