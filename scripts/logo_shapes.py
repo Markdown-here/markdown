@@ -26,7 +26,7 @@ LOGOS = ROOT / "media" / "logos"
 OUT = LOGOS / "icons.json"
 
 # Pillow can't read SVGs, so list the ones that are full app icons by hand
-SVG_ICONS = ["tools/gatsby", "tools/mermaid"]
+SVG_ICONS = ["tools/mermaid"]
 
 # Round PNG icons whose soft shadow or spiky edge keeps the check below from
 # spotting them
