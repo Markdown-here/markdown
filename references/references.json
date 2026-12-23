@@ -619,6 +619,29 @@
   },
   {
     "type": "Organization",
+    "slug": "faberon-technology",
+    "title": "Faberon Technology",
+    "aliases": [
+      "Faberon"
+    ],
+    "url": "https://faberon.io/",
+    "x_id": "HiTw93",
+    "state": "active",
+    "source": "tools/miaoyan",
+    "added": "2026-12-23",
+    "updated": "",
+    "people": [
+      "tang-wei"
+    ],
+    "tags": [
+      "indie"
+    ],
+    "featured": false,
+    "id": "organizations/faberon-technology",
+    "path": "references/organizations/faberon-technology.md"
+  },
+  {
+    "type": "Organization",
     "slug": "floof-logic",
     "title": "Floof Logic",
     "aliases": [
@@ -8909,6 +8932,33 @@
     "id": "people/tanay-pant",
     "title": "Tanay Pant",
     "path": "references/people/tanay-pant.md"
+  },
+  {
+    "type": "Person",
+    "first_name": "Tang",
+    "last_name": "Wei",
+    "aliases": [
+      "Tw93"
+    ],
+    "slug": "tang-wei",
+    "url": "https://tw93.fun/",
+    "image": "https://avatars.githubusercontent.com/u/8736212?v=4",
+    "github_id": "tw93",
+    "x_id": "HiTw93",
+    "state": "active",
+    "featured": false,
+    "source": "tools/miaoyan",
+    "added": "2026-12-23",
+    "updated": "",
+    "organizations": [
+      "faberon-technology"
+    ],
+    "tags": [
+      "developer"
+    ],
+    "id": "people/tang-wei",
+    "title": "Tang Wei",
+    "path": "references/people/tang-wei.md"
   },
   {
     "type": "Person",
@@ -18140,9 +18190,14 @@
     "slug": "miaoyan",
     "title": "MiaoYan",
     "aliases": [],
-    "url": "https://github.com/tw93/MiaoYan",
-    "organizations": [],
-    "people": [],
+    "url": "https://miaoyan.app/",
+    "github_id": "tw93/MiaoYan",
+    "organizations": [
+      "faberon-technology"
+    ],
+    "people": [
+      "tang-wei"
+    ],
     "integrations": [],
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-6/",

@@ -4,11 +4,12 @@ slug: miaoyan
 title: MiaoYan
 aliases:
   - 
-url: https://github.com/tw93/MiaoYan
+url: https://miaoyan.app/
+github_id: tw93/MiaoYan
 organizations:
-  - 
+  - faberon-technology
 people:
-  - 
+  - tang-wei
 integrations:
   - 
 state: active
@@ -37,8 +38,18 @@ Light, native Markdown notebook for Mac, iPhone, and iPad.
 
 ## References
 
-1. <https://github.com/tw93/MiaoYan>
-2. [App Store](https://apps.apple.com/us/app/miaoyan-markdown-notes-editor/id6759252269)
+1. <https://miaoyan.app/>
+2. <https://github.com/tw93/MiaoYan>
+3. [App Store](https://apps.apple.com/us/app/miaoyan-markdown-notes-editor/id6759252269)
+4. [Introduction to MiaoYan Markdown Editor](https://tw93.fun/en/2022-06-13/a-good-markdown) - Jun 13, 2022
+
+## People
+
+- [Tang Wei](../people/tang-wei.md) - creator
+
+## Organizations
+
+- [Faberon Technology](../organizations/faberon-technology.md) - maker
 
 ## Notes
 

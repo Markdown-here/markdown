@@ -246,7 +246,7 @@ Editors, converters, libraries, and services. 418 entries, last updated 2026-12-
 | [Mermaid](tools/mermaid.md) | App | active | `#diagram` `#renderer` `#web` `#typescript` `#open-source` | <https://mermaid.js.org/> |
 | [message_md](tools/message-md.md) | Technology | active | `#library` `#converter` `#python` `#open-source` | <https://github.com/thephm/message_md> |
 | [Metn](tools/metn.md) | App | active | `#editor` `#notes` `#macos` `#freemium` `#offline` | <https://metn.app/> |
-| [MiaoYan](tools/miaoyan.md) | App | active | `#notes` `#macos` `#ios` `#ipados` `#swift` `#open-source` | <https://github.com/tw93/MiaoYan> |
+| [MiaoYan](tools/miaoyan.md) | App | active | `#notes` `#macos` `#ios` `#ipados` `#swift` `#open-source` | <https://miaoyan.app/> |
 | [micromark](tools/micromark.md) | Technology | active | `#library` `#parser` `#open-source` | <https://github.com/micromark/micromark> |
 | [Milkdown](tools/milkdown.md) | Technology | active | `#library` `#editor` `#typescript` `#open-source` | <https://milkdown.dev/> |
 | [MinerU](tools/mineru.md) | App | draft | `#cli` `#converter` `#open-source` `#ai` | <https://github.com/opendatalab/MinerU> |

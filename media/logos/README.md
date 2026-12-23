@@ -419,6 +419,7 @@ To add one, save it in its section's folder as `<slug>.svg`, `<slug>.png`, or `<
 | eco-mobile |  |
 | egroup-labs |  |
 | eff | |
+| faberon-technology |  |
 | floof-logic |  |
 | freron-software |  |
 | fundacja-reborn |  |
