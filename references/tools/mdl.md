@@ -14,11 +14,12 @@ integrations:
 state: active
 source: tools/markdownlint
 added: 2026-11-29
-updated:
+updated: 2026-12-22
 tags:
   - tool
   - linter
   - cli
+  - ruby
   - open-source
 ---
 
