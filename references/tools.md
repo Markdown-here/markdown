@@ -277,7 +277,7 @@ Editors, converters, libraries, and services. 416 entries, last updated 2026-12-
 | [NoteDiscovery](tools/notediscovery.md) | App | active | `#notes` `#web` `#free` `#open-source` `#ai` | <https://www.notediscovery.com/> |
 | [Notelane](tools/notelane.md) | App | active | `#notes` `#ios` `#ipados` `#free` | <https://notelane.app/> |
 | [Notemall](tools/notemall.md) | App | active | `#notes` `#macos` `#freemium` | <https://indiegoodies.com/notemall> |
-| [Notenik](tools/notenik.md) | App | active | `#notes` `#macos` `#free` | <https://notenik.app/> |
+| [Notenik](tools/notenik.md) | App | active | `#notes` `#macos` `#swift` `#open-source` `#free` | <https://notenik.app/> |
 | [Notepad (Braden Farmer)](tools/notepad-farmerbb.md) | App | active | `#notes` `#android` `#open-source` | <https://github.com/farmerbb/Notepad> |
 | [Notepad++](tools/notepad-plus-plus.md) | App | active | `#editor` `#windows` `#free` `#open-source` | <https://notepad-plus-plus.org/> |
 | [NotepadMD](tools/notepadmd.md) | App | active | `#editor` `#windows` `#freemium` | <https://notepadmd.com/> |

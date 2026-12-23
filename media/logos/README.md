@@ -178,6 +178,7 @@ To add one, save it in its section's folder as `<slug>.svg`, `<slug>.png`, or `<
 | notebooks | <https://www.notebooksapp.com/apple-touch-icon.png> |
 | notelane | <https://notelane.app/assets/images/apple-touch-icon.png?v=0f4753f7> |
 | notemall | <https://github.com/IndieGoodies/Notemall/blob/main/icon.png> |
+| notenik |  |
 | notepad-plus-plus | <https://notepad-plus-plus.org/apple-touch-icon.png> |
 | notepadmd | <https://notepadmd.com/images/NotepadMDIconSmall.p939xj2ajt.png> |
 | noteplan | |
