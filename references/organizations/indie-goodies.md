@@ -9,13 +9,11 @@ email: support@indiegoodies.com
 github_id: IndieGoodies
 x_id: IndieGoodies
 youtube_id: indiegoodies
-instagram_id: indie.goodies
 reddit_id: r/indiegoodies
-tiktok: https://www.tiktok.com/@indiegoodies
 state: active
 source: tools/notemall
 added: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-22
 people:
   - khoa-pham
 tags:

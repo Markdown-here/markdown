@@ -390,6 +390,7 @@ To add one, save it in its section's folder as `<slug>.svg`, `<slug>.png`, or `<
 | hbcse | |
 | hottest-lab |  |
 | ideapunch |  |
+| indie-goodies |  |
 | information-architects |  |
 | its-foss | <https://github.com/itsfoss.png> |
 | kde |  |
