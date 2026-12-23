@@ -16,12 +16,15 @@ country: Canada
 state: active
 source: resources/learn-markdown-in-y-minutes
 added: 2026-12-11
-updated: 
+updated: 2026-12-23
 organizations:
   - 
 tags:
   - developer
   - writer
+  - clojure
+  - python
+  - javascript
 ---
 
 # Adam Bard
