@@ -174,7 +174,7 @@ Editors, converters, libraries, and services. 417 entries, last updated 2026-12-
 | [Mardo](tools/mardo.md) | App | active | `#renderer` `#editor` `#macos` `#freemium` `#ai` | <https://mardo.app/> |
 | [Margin](tools/margin.md) | App | active | `#notes` `#macos` | <https://gomargin.app/> |
 | [Mark My Words](tools/mark-my-words.md) | App | stale | `#stale` `#editor` `#linux` `#open-source` | <https://github.com/voldyman/MarkMyWords> |
-| [Mark Us Down](tools/mark-us-down.md) | App | active | `#editor` `#windows` `#macos` `#linux` `#free` `#open-source` | <https://mark-us-down.brightlight.rocks/> |
+| [Mark Us Down](tools/mark-us-down.md) | App | active | `#editor` `#react` `#typescript` `#rust` `#windows` `#macos` `#linux` `#free` `#open-source` | <https://mark-us-down.brightlight.rocks/> |
 | [Marka](tools/marka.md) | App | active | `#editor` `#windows` `#macos` `#linux` `#free` `#open-source` | <https://marka.webcms.lu/> |
 | [marka.md](tools/marka-md.md) | App | active | `#editor` `#windows` `#macos` `#linux` `#free` `#typescript` `#open-source` | <https://markamd.vercel.app/> |
 | [MarkDEditor](tools/markdeditor.md) | Technology | stale | `#stale` `#editor` `#library` `#android` `#open-source` | <https://github.com/bxute/MarkDEditor> |

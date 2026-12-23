@@ -6516,7 +6516,7 @@
     "state": "active",
     "source": "tools/mark-us-down",
     "added": "2026-11-29",
-    "updated": "2026-12-06",
+    "updated": "2026-12-23",
     "organizations": [
       "bright-light"
     ],
@@ -16059,6 +16059,7 @@
       "Mark-us-Down"
     ],
     "url": "https://mark-us-down.brightlight.rocks/",
+    "github_id": "col000r/Mark-us-Down",
     "organizations": [
       "bright-light"
     ],
@@ -16069,10 +16070,13 @@
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-25/",
     "added": "2026-11-29",
-    "updated": "2026-11-29",
+    "updated": "2026-12-23",
     "tags": [
       "tool",
       "editor",
+      "react",
+      "typescript",
+      "rust",
       "windows",
       "macos",
       "linux",

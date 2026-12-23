@@ -14,7 +14,7 @@ telegram: https://t.me/projectmarkus
 state: active
 source: tools/mark-us-down
 added: 2026-11-29
-updated: 2026-12-06
+updated: 2026-12-23
 organizations:
   - bright-light
 tags:
@@ -30,8 +30,6 @@ tags:
 
 ## Quotes
 
-> I am a highly adaptable problem-solver. I'm quick at picking up new technologies and my varied skill-set helps me develop solutions for any kind of challenge. I've made it my mission to develop processes and tools that remove friction and make sure that everyone on my team can work at the speed of thought!
->
 > Across 20 years in the games industry I have shipped a triple-A MMO, released acclaimed indie games, co-founded a VR training company, built a VR modular synth and played a pioneering role in Mixed Reality games and experiences.
 
 Markus Hofer, on [LinkedIn](https://www.linkedin.com/in/markushofer/). [7]

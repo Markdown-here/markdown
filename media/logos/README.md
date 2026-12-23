@@ -146,6 +146,7 @@ To add one, save it in its section's folder as `<slug>.svg`, `<slug>.png`, or `<
 | macdown |  |
 | macmd-viewer | <https://macmdviewer.com/apple-icon.png?apple-icon.1k_o43dvpxi3y.png> |
 | margin | <https://gomargin.app/icon.png> |
+| mark-us-down |  |
 | marka | <https://marka.webcms.lu/icon.png> |
 | marka-md | <https://markamd.vercel.app/mascot/logo.png> |
 | markdific |  |

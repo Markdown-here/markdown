@@ -5,6 +5,7 @@ title: Mark Us Down
 aliases:
   - Mark-us-Down
 url: https://mark-us-down.brightlight.rocks/
+github_id: col000r/Mark-us-Down
 organizations:
   - bright-light
 people:
@@ -14,10 +15,13 @@ integrations:
 state: active
 source: https://md-handbook.com/blog/markdown-link-no-25/
 added: 2026-11-29
-updated: 2026-11-29
+updated: 2026-12-23
 tags:
   - tool
   - editor
+  - react
+  - typescript
+  - rust
   - windows
   - macos
   - linux
@@ -29,11 +33,15 @@ tags:
 
 ## Summary
 
-Small, fast Markdown editor with the source and a live preview side by side, scrolling together. Uses the Monaco editor for syntax highlighting and runs as a native Tauri app, not Electron. Has a reading mode that hides the editor. Free and MIT licensed, for macOS and Windows, with Linux still in progress. Made by [Markus Hofer](../people/markus-hofer.md) at [Bright Light](../organizations/bright-light.md).
+Small, fast Markdown editor with the source and a live preview side by side, scrolling together. Uses the Monaco editor for syntax highlighting and runs as a native Tauri app, not Electron. Has a reading mode that hides the editor. Free and MIT licensed, for macOS and Windows, with Linux still in progress.
 
 ## Quotes
 
-> 
+> Mark-us-Down was built for me. I wanted a simple Markdown Editor - now I have it.
+>
+> It's open source and available for free. Contributions are welcome. If you find it useful - cool.
+>
+> From [1]
 
 ## References
 
