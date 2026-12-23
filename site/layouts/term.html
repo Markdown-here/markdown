@@ -10,8 +10,14 @@
         <div class="content">
           <h1>{{ .Title }}</h1>
           {{ partial "tag-filter.html" . }}
+          {{- /* Featured entries first, then the rest, each alphabetical. The filter only hides
+             cards, so featured ones stay on top when more tags are picked */ -}}
+          {{- $featured := slice }}{{ $rest := slice }}
+          {{- range sort .Pages "Title" }}
+            {{- if in (slice "true" "yes") (printf "%v" .Params.featured) }}{{ $featured = $featured | append . }}{{ else }}{{ $rest = $rest | append . }}{{ end }}
+          {{- end }}
           <div class="mdh-cards">
-            {{- range sort .Pages "Title" }}
+            {{- range $featured | append $rest }}
             {{ partial "page-card.html" . | safeHTML }}
             {{- end }}
           </div>
