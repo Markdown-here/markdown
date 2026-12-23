@@ -5,6 +5,7 @@ title: Markln
 aliases:
   - 
 url: https://cp737.net/blog/markln-markdown-editor-for-the-terminal
+github_id: xqtr/markln
 organizations:
   - 
 people:
@@ -35,6 +36,7 @@ Markdown editor for the terminal.
 ## References
 
 1. <https://cp737.net/blog/markln-markdown-editor-for-the-terminal>
+2. <https://github.com/xqtr/markln>
 
 ## Notes
 
