@@ -236,6 +236,7 @@ To add one, save it in its section's folder as `<slug>.svg`, `<slug>.png`, or `<
 | typst | <https://typst.app/assets/apple-touch-icon.png> |
 | ufocus |  |
 | ulysses | <https://ulysses.app/assets/images/favicon/apple-touch-icon.png?v1> |
+| upnote |  |
 | vb-notes |  |
 | voiden | <https://voiden.md/icon-192.png> |
 | vs-code | <https://code.visualstudio.com/assets/apple-touch-icon.png> |
