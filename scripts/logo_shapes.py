@@ -32,7 +32,7 @@ SVG_ICONS = ["tools/mermaid", "tools/pellet"]
 # keeps the check below from spotting them
 ROUND_ICONS = ["tools/gnu-emacs", "tools/hedgedoc", "tools/inkdrop",
                "tools/markview", "tools/md-studio", "tools/nuclino",
-               "tools/simplenote", "tools/upnote"]
+               "tools/simplenote", "tools/tagspaces", "tools/upnote"]
 
 # Wide marks with their own background baked in, so the space above and
 # below them stays see-through
