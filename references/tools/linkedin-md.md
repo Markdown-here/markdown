@@ -28,7 +28,7 @@ tags:
 
 ## Summary
 
-Converts the CSV files from a LinkedIn data export into Markdown files. A second script reads your LinkedIn connections export and updates each person's Markdown profile with their current position. Needs Python 3 and PyYAML. MIT licensed.
+Converts the CSV files from a [LinkedIn data export](https://www.linkedin.com/help/linkedin/answer/a1339364/downloading-your-account-data) into Markdown files. A second script reads your LinkedIn connections export and updates each person's Markdown profile with their current position. Needs Python 3 and PyYAML. MIT licensed.
 
 ## Quotes
 
