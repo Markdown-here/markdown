@@ -229,7 +229,7 @@ Editors, converters, libraries, and services. 417 entries, last updated 2026-12-
 | [Markwon](tools/markwon.md) | Technology | stale | `#stale` `#library` `#android` `#open-source` | <https://github.com/noties/Markwon> |
 | [Marp](tools/marp.md) | App | active | `#slides` `#editor` `#converter` `#windows` `#macos` `#linux` `#cli` `#free` `#typescript` `#open-source` | <https://marp.app/> |
 | [MarsEdit](tools/marsedit.md) | App | active | `#editor` `#macos` `#paid` | <https://redsweater.com/marsedit/> |
-| [massCode](tools/masscode.md) | App | active | `#windows` `#macos` `#linux` `#free` `#typescript` `#open-source` | <https://masscode.io/> |
+| [massCode](tools/masscode.md) | App | active | `#notes` `#windows` `#macos` `#linux` `#ios` `#ipados` `#free` `#typescript` `#open-source` | <https://masscode.io/> |
 | [Material for MkDocs](tools/material-for-mkdocs.md) | App | active | `#static-site` `#open-source` | <https://squidfunk.github.io/mkdocs-material/> |
 | [MD Studio](tools/md-studio.md) | App | active | `#editor` `#windows` `#macos` `#linux` `#free` | <https://releases.jonbarnes.dev/md-studio/> |
 | [md/utils](tools/markdownutils.md) | Service | active | `#web` `#free` | <https://markdownutils.com/> |
