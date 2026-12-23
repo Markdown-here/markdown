@@ -102,6 +102,7 @@
  "tools/markor",
  "tools/markpad",
  "tools/marktext",
+ "tools/markview",
  "tools/mdash",
  "tools/mdedit-ai",
  "tools/mdvedit",
