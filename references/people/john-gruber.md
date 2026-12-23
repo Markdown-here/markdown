@@ -13,7 +13,7 @@ featured_order: 1
 tagline: Creator of Markdown
 source: personal use
 added: 2026-11-22
-updated: 2026-12-07
+updated: 2026-12-23
 organizations:
   - 
 tags:
@@ -39,6 +39,7 @@ tags:
 4. [John Gruber Shows His Work On Markdown](https://www.thecramped.com/john-gruber-shows-his-work-on-markdown/) - Article, by Patrick Rhone, The Cramped, 2016-03-27
 5. [The History of Markdown: From 2004 to 2025 — How Plain Text Won](https://markdown.co.in/blog/history-of-markdown.html) - Article, markdown.co.in, 2025-09-08
 6. [John Gruber And Jeff Atwood Explain Why Markdown Is Still Growing Up](https://www.fastcompany.com/3015487/john-gruber-and-jeff-atwood-explain-why-markdown-is-still-growing-up) - Article, by Tyler Hayes, Fast Company, 2013-08-08
+7. [John Gruber](https://en.wikipedia.org/wiki/John_Gruber) - Wikipedia
 
 ## Products
 
