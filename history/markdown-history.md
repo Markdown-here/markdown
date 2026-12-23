@@ -22,8 +22,8 @@ Plain-text email had no bold or italics, so people wrapped words in asterisks an
 
 ### 2004: Markdown
 
-- **Mar 2004:** [John Gruber](../references/people/john-gruber.md) released Markdown on 15 Mar, with [Aaron Swartz](../references/people/aaron-swartz.md) as his collaborator. It came as a [syntax description](../references/resources/daring-fireball-markdown.md) plus a Perl script, Markdown.pl, that turned Markdown into HTML. [1] [2]
-- **Dec 2004:** Markdown.pl got its last update, on 17 Dec. [2]
+- **Mar 2004:** [John Gruber](../references/people/john-gruber.md) released Markdown on March 15, with [Aaron Swartz](../references/people/aaron-swartz.md) as his collaborator. It came as a [syntax description](../references/resources/daring-fireball-markdown.md) plus a Perl script, Markdown.pl, that turned Markdown into HTML. [1] [2]
+- **Dec 2004:** Markdown.pl got its last update on December 17. [2]
 
 ### 2004 to 2013: everyone writes their own
 
@@ -34,7 +34,7 @@ The syntax page didn't settle every case, so people who wrote new parsers checke
 - **Aug 2006:** [John MacFarlane](../references/people/john-macfarlane.md) released [Pandoc](../references/tools/pandoc.md) 0.1. [5]
 - **Mar 2008:** [GitHub](../references/organizations/github.md) started rendering README files written in Markdown or [Textile](../references/resources/textile.md). [20]
 - **Apr 2009:** [GitHub](../references/organizations/github.md) moved every comment and message on the site to its own dialect, [GitHub Flavored Markdown](../references/resources/gfm-spec.md). [21]
-- **2011:** [Vicent Martí](../references/people/vicent-marti.md) built [Sundown](../references/tools/sundown.md) at [GitHub](../references/organizations/github.md) from Natacha Porté's Upskirt parser, and wrapped it for Ruby as [Redcarpet](../references/tools/redcarpet.md) 2.0. [6] [7]
+- **2011:** [Vicent Martí](../references/people/vicent-marti.md) built [Sundown](../references/tools/sundown.md) at [GitHub](../references/organizations/github.md) from [Upskirt](../references/tools/libsoldout.md), a parser by [Natasha Kerensikova](../references/people/natasha-kerensikova.md), and wrapped it for Ruby as [Redcarpet](../references/tools/redcarpet.md) 2.0. [6] [7]
 - **Oct 2011:** Reddit put Snudown, its fork of [Sundown](../references/tools/sundown.md), on GitHub. [Vicent Martí](../references/people/vicent-marti.md) wrote its first version, and [Neil Williams](../references/people/neil-williams.md) maintained it. [8]
 - **Oct 2012:** [Jeff Atwood](../references/people/jeff-atwood.md)'s essay [The Future of Markdown](https://blog.codinghorror.com/the-future-of-markdown/) warned that sites were "accidentally fragmenting Markdown while popularizing it" and called for a shared spec. [17]
 - **Jan 2013:** [GitHub](../references/organizations/github.md) added task lists, `- [ ]` and `- [x]`, to [GitHub Flavored Markdown](../references/resources/gfm-spec.md). [22]
@@ -45,9 +45,9 @@ By 2014 there were dozens of implementations, and no test suite to judge them by
 
 [David Greenspan](../references/people/david-greenspan.md) of Meteor proposed that Stack Exchange, [GitHub](../references/organizations/github.md), Meteor, Reddit and other busy sites write a Markdown spec together. [9]
 
-- **Sep 2014:** On 3 Sep [Jeff Atwood](../references/people/jeff-atwood.md) announced the result, a spec and test suite called Standard Markdown, mostly written by [John MacFarlane](../references/people/john-macfarlane.md). [9]
+- **Sep 2014:** On September 3 [Jeff Atwood](../references/people/jeff-atwood.md) announced the result, a spec and test suite called Standard Markdown, mostly written by [John MacFarlane](../references/people/john-macfarlane.md). [9]
 
-  [Gruber](../references/people/john-gruber.md) objected to the name and asked for a new one, an apology, and the standardmarkdown.com domain shut down. The next day, 4 Sep, Atwood apologized and renamed it Common Markdown. When Gruber said no form of "Markdown" in the name was acceptable, it became **[CommonMark](../references/organizations/commonmark.md)**. [10]
+  [Gruber](../references/people/john-gruber.md) objected to the name and asked for a new one, an apology, and the standardmarkdown.com domain shut down. The next day, September 4, Atwood apologized and renamed it Common Markdown. When Gruber said no form of "Markdown" in the name was acceptable, it became **[CommonMark](../references/organizations/commonmark.md)**. [10]
 
 The 2014 group came from companies running Markdown at large scale and from people who had written parsers: [2]
 
@@ -99,7 +99,7 @@ Not all of these follow CommonMark. Each one supports its own dialect.
 | [PHP Markdown](../references/tools/php-markdown.md) | [Michel Fortin](../references/people/michel-fortin.md) | PHP | 2004 [3] | Markdown, Markdown Extra | Tables, footnotes, special attributes | Version 2.0.0, Sep 2022 [14] |
 | [MultiMarkdown](../references/tools/multimarkdown.md) | [Fletcher Penney](../references/people/fletcher-penney.md) | Perl, then C from version 3 | 2005 [4] | [MultiMarkdown](../references/tools/multimarkdown.md) | Tables, footnotes, citations, metadata | Version 6 updated in 2025, version 7 in progress [4] |
 | [Pandoc](../references/tools/pandoc.md) | [John MacFarlane](../references/people/john-macfarlane.md) | Haskell | Aug 2006 [5] | [Pandoc](../references/tools/pandoc.md) Markdown, [CommonMark](../references/organizations/commonmark.md), GFM and more | Converts to and from dozens of formats | Version 3.14, Nov 2026 [5] |
-| [Sundown](../references/tools/sundown.md) | [Vicent Martí](../references/people/vicent-marti.md), from Natacha Porté's Upskirt | C | 2011, not checked yet | Markdown with extensions | Fenced code, tables, autolinks, strikethrough | Last commit Nov 2012 [6] |
+| [Sundown](../references/tools/sundown.md) | [Vicent Martí](../references/people/vicent-marti.md), from [Natasha Kerensikova](../references/people/natasha-kerensikova.md)'s [Upskirt](../references/tools/libsoldout.md) | C | 2011, not checked yet | Markdown with extensions | Fenced code, tables, autolinks, strikethrough | Last commit Nov 2012 [6] |
 | [Redcarpet](../references/tools/redcarpet.md) | [Vicent Martí](../references/people/vicent-marti.md); maintained by Robin Dupret and Matt Rogers | Ruby over C | Gem 1.0, Mar 2011; 2.0 on Sundown, Dec 2011 [15] | Markdown with extensions | Sundown's extensions | Version 3.6.1, Feb 2025 [15] |
 | Snudown | Reddit; first version by [Vicent Martí](../references/people/vicent-marti.md), maintained by [Neil Williams](../references/people/neil-williams.md) | C, for Python | Not checked yet | Reddit's Markdown | Subreddit and user links | Last commit May 2025 [8] |
 | [cmark](../references/tools/cmark.md) | [John MacFarlane](../references/people/john-macfarlane.md), [CommonMark](../references/organizations/commonmark.md) | C | Not checked yet | [CommonMark](../references/organizations/commonmark.md) | None | Version 0.31.2 [16] |

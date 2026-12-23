@@ -7063,6 +7063,30 @@
   },
   {
     "type": "Person",
+    "first_name": "Natasha",
+    "last_name": "Kerensikova",
+    "aliases": [
+      "Natacha Porté",
+      "faelys"
+    ],
+    "slug": "natasha-kerensikova",
+    "url": "https://fossil.instinctive.eu/",
+    "github_id": "faelys",
+    "state": "active",
+    "source": "Bob",
+    "added": "2026-12-23",
+    "updated": "",
+    "organizations": [],
+    "tags": [
+      "developer"
+    ],
+    "featured": false,
+    "id": "people/natasha-kerensikova",
+    "title": "Natasha Kerensikova",
+    "path": "references/people/natasha-kerensikova.md"
+  },
+  {
+    "type": "Person",
     "first_name": "Nate",
     "last_name": "Lee",
     "aliases": [],
@@ -9172,7 +9196,7 @@
     "state": "active",
     "source": "Bob",
     "added": "2026-12-13",
-    "updated": "2026-12-21",
+    "updated": "2026-12-23",
     "organizations": [
       "commonmark",
       "github"
@@ -15532,6 +15556,36 @@
     "path": "references/tools/lemonize.md"
   },
   {
+    "type": "Technology",
+    "slug": "libsoldout",
+    "title": "libsoldout",
+    "aliases": [
+      "Upskirt",
+      "libupskirt"
+    ],
+    "url": "https://fossil.instinctive.eu/libsoldout/index",
+    "github_id": "faelys/libsoldout",
+    "organizations": [],
+    "people": [
+      "natasha-kerensikova"
+    ],
+    "integrations": [],
+    "state": "stale",
+    "source": "tools/sundown",
+    "added": "2026-12-23",
+    "updated": "",
+    "tags": [
+      "stale",
+      "tool",
+      "library",
+      "parser",
+      "open-source"
+    ],
+    "featured": false,
+    "id": "tools/libsoldout",
+    "path": "references/tools/libsoldout.md"
+  },
+  {
     "type": "App",
     "slug": "linkedin-md",
     "title": "linkedin_md",
@@ -21337,7 +21391,7 @@
     "state": "stale",
     "source": "tools/redcarpet",
     "added": "2026-12-21",
-    "updated": "2026-12-22",
+    "updated": "2026-12-23",
     "tags": [
       "stale",
       "tool",

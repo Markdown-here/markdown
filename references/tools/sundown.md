@@ -14,7 +14,7 @@ integrations:
 state: stale
 source: tools/redcarpet
 added: 2026-12-21
-updated: 2026-12-22
+updated: 2026-12-23
 tags:
   - stale
   - tool
@@ -28,7 +28,7 @@ tags:
 
 ## Summary
 
-Markdown parser written in C, with no dependencies. [Vicent Martí](../people/vicent-marti.md) based it on Natacha Porté's Upskirt library, and [GitHub](../organizations/github.md) used it to render its Markdown. It adds optional extensions such as tables, fenced code blocks, autolinks, and strikethrough. The parser is separate from the renderer, so you can write your own output format. [1]
+Markdown parser written in C, with no dependencies. [Vicent Martí](../people/vicent-marti.md) based it on [Natasha Kerensikova](../people/natasha-kerensikova.md)'s Upskirt library, now called [libsoldout](libsoldout.md), and [GitHub](../organizations/github.md) used it to render its Markdown. It adds optional extensions such as tables, fenced code blocks, autolinks, and strikethrough. The parser is separate from the renderer, so you can write your own output format. [1]
 
 [Redcarpet](redcarpet.md) wraps it for Ruby, and there are bindings for Python, Node.js, Go, Haskell, PHP, and .NET. [1] Reddit forked it as [Snudown](https://github.com/reddit/snudown). [2]
 

@@ -562,5 +562,5 @@ a[class~="hx:bg-primary-600"]:is(:hover, :focus-visible) { background-color: var
 /* On phones the date sits above the text */
 @media (max-width: 640px) {
   .mdh-timeline { --mdh-gap: 1.625rem; --mdh-when: 0rem; }
-  .mdh-when { position: relative; display: block; }
+  .mdh-when { position: relative; display: block; margin-bottom: 0.4rem; }
 }
