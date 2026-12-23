@@ -212,6 +212,7 @@ To add one, save it in its section's folder as `<slug>.svg`, `<slug>.png`, or `<
 | reproof |  |
 | reveal-js | <https://revealjs.com/images/favicon.svg> |
 | sarala | <https://sarala.solancer.com/assets/icon-180.png> |
+| scratch |  |
 | scrivener | <https://www.literatureandlatte.com/wp-content/uploads/2023/05/favicon.svg> |
 | shoin |  |
 | sidenotes | <https://www.apptorium.com/public/products/sidenotes/icon-700.png> |

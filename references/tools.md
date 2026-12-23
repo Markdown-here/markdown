@@ -342,7 +342,7 @@ Editors, converters, libraries, and services. 416 entries, last updated 2026-12-
 | [Rocin](tools/rocin.md) | App | active | `#editor` `#notes` `#cli` `#macos` `#linux` `#free` `#open-source` | <https://ganymede-lab.github.io/rocin/> |
 | [Ruslin](tools/ruslin.md) | App | stale | `#eol` `#notes` `#android` `#open-source` | <https://github.com/ruslin-note/ruslin-android> |
 | [Sarala](tools/sarala.md) | App | active | `#editor` `#windows` `#macos` `#linux` `#free` `#typescript` `#open-source` | <https://sarala.solancer.com/> |
-| [Scratch](tools/scratch.md) | App | active | `#notes` `#typescript` `#open-source` | <https://github.com/erictli/scratch> |
+| [Scratch](tools/scratch.md) | App | active | `#notes` `#macos` `#windows` `#linux` `#typescript` `#open-source` | <https://github.com/erictli/scratch> |
 | [Scrivener](tools/scrivener.md) | App | active | `#editor` `#windows` `#macos` `#ios` `#paid` | <https://www.literatureandlatte.com/scrivener/overview> |
 | [SearchLink](tools/searchlink.md) | App | active | `#macos` `#cli` `#free` `#open-source` | <https://brettterpstra.com/projects/searchlink/> |
 | [Seychl](tools/seychl.md) | App | active | `#notes` | <https://www.seychl.app/> |

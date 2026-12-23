@@ -14,10 +14,13 @@ integrations:
 state: active
 source: https://md-handbook.com/blog/markdown-link-no-37/
 added: 2026-11-29
-updated: 
+updated: 2026-12-23
 tags:
   - tool
   - notes
+  - macos
+  - windows
+  - linux
   - typescript
   - open-source
 ---
