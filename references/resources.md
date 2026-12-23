@@ -17,7 +17,7 @@ Books, specs, guides, articles, and videos about Markdown. 76 entries, last upda
 | [CommonMark vs GitHub Flavored Markdown (GFM): Differences and Examples](resources/commonmark-vs-gfm-formatarc.md) | Article | active | `#article` `#commonmark` `#free` | <https://formatarc.com/en/blog/commonmark-vs-gfm/> |
 | [GitHub Flavored Markdown Spec](resources/gfm-spec.md) | Resource | active | `#spec` `#free` | <https://github.github.com/gfm/> |
 | [llms.txt](resources/llms-txt.md) | Resource | watch | `#spec` `#ai` `#free` | <https://llmstxt.org/> |
-| [Markdown (Daring Fireball)](resources/daring-fireball-markdown.md) | Resource | active | `#spec` `#free` | <https://daringfireball.net/projects/markdown/> |
+| [Markdown by John Gruber](resources/daring-fireball-markdown.md) | Resource | active | `#spec` `#free` | <https://daringfireball.net/projects/markdown/> |
 | [Open Knowledge Format (OKF)](resources/open-knowledge-format.md) | Resource | watch | `#spec` `#ai` `#free` | <https://github.com/open-knowledge-format/open-knowledge-format> |
 | [YAML](resources/yaml.md) | Technology | active | `#spec` `#yaml` | <https://yaml.org/> |
 
@@ -50,6 +50,7 @@ Books, specs, guides, articles, and videos about Markdown. 76 entries, last upda
 | [Markdown Dreams](resources/markdown-dreams.md) | Book | active | `#book` | <https://books.google.ca/books/about/Markdown_Dreams.html?id=IZUKzgEACAAJ> |
 | [Markdown Guide](resources/markdown-guide.md) | Resource | active | `#guide` `#cheatsheet` `#free` | <https://www.markdownguide.org/> |
 | [Markdown Heaven](resources/markdown-heaven.md) | Resource | active | `#guide` `#ai` `#free` | <https://markdownheaven.com/> |
+| [Markdown in the Flywrite glossary](resources/flywrite-markdown-glossary.md) | Article | active | `#article` `#beginner` `#free` | <https://flywrite.app/glossary/markdown> |
 | [Markdown Overview](resources/fossil-markdown-overview.md) | Resource | active | `#guide` `#free` | <https://fossil-scm.org/home/doc/trunk/src/markdown.md> |
 | [My Custom CSS & Mermaid Flow Charts](resources/custom-css-mermaid-flow-charts-jenks.md) | Resource | active | `#css` | <https://bryanjenkstech.ck.page/d4ec0713d5> |
 | [Opening .md files on Android](resources/opening-md-files-on-android.md) | Post | active | `#article` `#android` `#how-to` | <https://www.mixplorer.com/> |
@@ -66,7 +67,6 @@ Books, specs, guides, articles, and videos about Markdown. 76 entries, last upda
 | [Using Markdown](resources/using-markdown.md) | Book | active | `#book` | <https://www.goodreads.com/book/show/39741949-using-markdown> |
 | [What Is Markdown and Why Should You Care](resources/what-is-markdown-vivaldi.md) | Article | active | `#article` `#beginner` | <https://vivaldi.com/blog/markdown-in-vivaldi-notes/> |
 | [What is Markdown?](resources/what-is-markdown-markdownpaper.md) | Resource | active | `#guide` `#beginner` `#free` | <https://markdownpaper.app/guides/what-is-markdown/> |
-| [What is Markdown? (Flywrite glossary)](resources/flywrite-markdown-glossary.md) | Article | active | `#article` `#beginner` `#free` | <https://flywrite.app/glossary/markdown> |
 | [Write faster: Your manual to Markdown, the web's simplest plain-text syntax](resources/markdown-manual-zapier.md) | Article | active | `#article` `#guide` `#beginner` `#free` | <https://zapier.com/blog/beginner-ultimate-guide-markdown/> |
 | [Writing in Markdown](resources/writing-in-markdown.md) | Book | active | `#book` | <https://mattgemmell.gumroad.com/l/writing-in-markdown> |
 

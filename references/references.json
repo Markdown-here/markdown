@@ -10005,7 +10005,7 @@
   {
     "type": "Resource",
     "slug": "daring-fireball-markdown",
-    "title": "Markdown (Daring Fireball)",
+    "title": "Markdown by John Gruber",
     "url": "https://daringfireball.net/projects/markdown/",
     "state": "active",
     "featured": true,
@@ -10075,7 +10075,7 @@
   {
     "type": "Article",
     "slug": "flywrite-markdown-glossary",
-    "title": "What is Markdown? (Flywrite glossary)",
+    "title": "Markdown in the Flywrite glossary",
     "url": "https://flywrite.app/glossary/markdown",
     "people": [],
     "organizations": [],

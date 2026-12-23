@@ -1,7 +1,7 @@
 ---
 type: Resource
 slug: daring-fireball-markdown
-title: Markdown (Daring Fireball)
+title: Markdown by John Gruber
 url: https://daringfireball.net/projects/markdown/
 state: active
 featured: yes
@@ -18,7 +18,7 @@ tags:
   - free
 ---
 
-# Markdown (Daring Fireball)
+# Markdown by John Gruber
 
 ## Summary
 

@@ -1,7 +1,7 @@
 ---
 type: Article
 slug: flywrite-markdown-glossary
-title: What is Markdown? (Flywrite glossary)
+title: Markdown in the Flywrite glossary
 url: https://flywrite.app/glossary/markdown
 people:
   - 
@@ -19,7 +19,7 @@ tags:
   - free
 ---
 
-# What is Markdown? (Flywrite glossary)
+# Markdown in the Flywrite glossary
 
 ## Summary
 
