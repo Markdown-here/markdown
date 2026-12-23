@@ -17,7 +17,7 @@
   const box = bar.querySelector(".mdh-filter-tags");
   const status = bar.querySelector("[aria-live]");
   const clear = bar.querySelector(".mdh-filter-clear");
-  const SHOWN = 12; // tags before "more"
+  const SHOWN = 12; // tags before "more", plus any that fit on the same lines
   const FEW = 6; // with fewer cards than this, no filter
   const start = () => {
     const root = bar.parentElement;
@@ -48,6 +48,30 @@
     more.addEventListener("click", () => { open = !open; update(); });
     box.append(more);
 
+    // Collapse the least used tags behind "N more", but first fill the space
+    // that's already there: a link never takes room its tags would fit in
+    const fit = (tail) => {
+      const label = (n) => { more.hidden = !n; more.textContent = `${n} more`; };
+      label(tail.length);
+      const height = box.offsetHeight;
+      const fits = (n) => {
+        tail.forEach((b, i) => { b.hidden = i >= n; });
+        label(tail.length - n);
+        return box.offsetHeight <= height;
+      };
+      let n = tail.length;
+      if (!fits(n)) {
+        n = 0;
+        while (fits(n + 1)) n++;
+        fits(n);
+      }
+      if (open && n < tail.length) {
+        tail.forEach((b) => { b.hidden = false; });
+        more.textContent = "Fewer tags";
+      }
+      more.setAttribute("aria-expanded", open);
+    };
+
     const update = (save) => {
       const counts = new Map();
       let n = 0;
@@ -68,18 +92,17 @@
         const link = id && document.querySelector(`.hextra-toc a[href="#${CSS.escape(id)}"]`);
         if (link) link.parentElement.classList.toggle("mdh-filtered", empty);
       });
-      let shown = 0, extra = 0;
+      let shown = 0;
+      const tail = [];
       tags.forEach((t) => {
         const b = chips.get(t), on = picked.has(t), can = on || counts.has(t);
-        const tail = can && !on && shown >= SHOWN;
-        if (can) tail ? extra++ : shown++;
-        b.hidden = !can || (tail && !open);
+        const late = can && !on && shown >= SHOWN;
+        if (can) late ? tail.push(b) : shown++;
+        b.hidden = !can || late;
         b.setAttribute("aria-pressed", on);
         b.lastChild.textContent = counts.get(t) || 0;
       });
-      more.hidden = !extra;
-      more.textContent = open ? "Fewer tags" : `${extra} more`;
-      more.setAttribute("aria-expanded", open);
+      fit(tail);
       status.textContent = picked.size ? `Showing ${n} of ${cards.length}` : "Pick one or more tags to narrow the list.";
       clear.hidden = !picked.size;
       if (save) {
@@ -95,6 +118,10 @@
     if (first) (heading && heading.matches("h2") ? heading : first).before(bar);
     bar.hidden = false;
     update();
+    // What fits changes with the width of the page and when the web font arrives
+    let width = box.offsetWidth;
+    addEventListener("resize", () => { if (box.offsetWidth !== width) { width = box.offsetWidth; update(); } });
+    document.fonts?.ready.then(() => update());
   };
   // The cards come after this script in the page
   document.readyState === "loading" ? document.addEventListener("DOMContentLoaded", start) : start();
