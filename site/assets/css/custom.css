@@ -247,6 +247,14 @@ div:has(> .mdh-hero) { align-items: center; max-width: 48rem; margin-inline: aut
 .hextra-sidebar-container .hextra-sidebar-item > a:is(:hover, :focus-visible) { color: #00684a; }
 .dark .hextra-sidebar-container .hextra-sidebar-item > a:is(:hover, :focus-visible) { color: #00ed64; }
 
+/* "On this page" list and "Scroll to top": the same green on hover and keyboard
+   focus. !important because Hextra uses it on the current section's color. The
+   featured cards share this column and have their own hover, so they are left out. */
+.hextra-toc a:not(.mdh-side a):is(:hover, :focus-visible),
+.hextra-toc #backToTop:is(:hover, :focus-visible) { color: #00684a !important; }
+.dark .hextra-toc a:not(.mdh-side a):is(:hover, :focus-visible),
+.dark .hextra-toc #backToTop:is(:hover, :focus-visible) { color: #00ed64 !important; }
+
 /* ---------- Home page cards ----------
    Titles near-white, descriptions a step dimmer. On hover or focus the title
    and border turn green. Only colors change, so nothing moves. */
