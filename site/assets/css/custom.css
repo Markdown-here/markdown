@@ -54,6 +54,10 @@
   .content .mdh-head .mdh-head-top .mdh-tags { display: block; line-height: 0; padding-left: 1.25rem; }
   .content .mdh-head-top .mdh-links + .mdh-tags { margin-top: 0.95rem; }
   .content .mdh-head-top .mdh-tag { margin: 0.1rem 0.35rem 0.25rem 0; vertical-align: top; }
+  /* Two links beside a photo: one per row, and more space above the tags, so
+     links and tags together are about as tall as the photo */
+  .content .mdh-head-two .mdh-links > * { display: flex; width: fit-content; }
+  .content .mdh-head-two .mdh-links + .mdh-tags { margin-top: 1.6rem; }
 }
 /* On phones: one link per row, the picture floats right, and rows below it
    use the full width of the box */

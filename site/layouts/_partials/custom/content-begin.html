@@ -120,7 +120,9 @@
   {{- /* Without a photo or logo, all links share one row, as before */ -}}
   {{- if not $pic }}{{ $links = $all }}{{ $wide = slice }}{{ end -}}
   {{- if or $links $pic }}
-  <div class="mdh-head-top">
+  {{- /* Two links beside a photo get a row each, with the tags lower down, so the
+       text fills the height of the photo */}}
+  <div class="mdh-head-top{{ if and .Params.image (eq (len $all) 2) }} mdh-head-two{{ end }}">
     {{- with .Params.image }}
     <img class="mdh-photo" src="{{ . }}" alt="{{ $.Title }}" width="96" height="120" loading="lazy" referrerpolicy="no-referrer">
     {{- end }}
