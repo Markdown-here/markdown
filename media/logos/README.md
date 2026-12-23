@@ -233,6 +233,7 @@ To add one, save it in its section's folder as `<slug>.svg`, `<slug>.png`, or `<
 | simple-markdown |  |
 | simple-markdown-editor |  |
 | simple-markdown-editor-mazze | <https://www.mazzestudios.com/_astro/simple-markdown-editor.B_RzKfqd_NyTfv.webp> |
+| simplenote |  |
 | siyuan |  |
 | skein | <https://www.skeinnotes.app/apple-touch-icon.png> |
 | slidev | <https://sli.dev/favicon.png> |
