@@ -19,7 +19,7 @@ integrations:
 state: active
 source: "c:\notes"
 added: 2026-11-29
-updated: 2026-12-09
+updated: 2026-12-23
 tags:
   - tool
   - notes
@@ -48,6 +48,7 @@ Free notes app from [Automattic](../organizations/automattic.md) that syncs acro
 2. [Simplenote review on NoteApps.ca](https://www.noteapps.ca/simplenote/)
 3. <https://simperium.com/>
 4. <https://www.reddit.com/r/Simplenote>
+5. [Google Play](https://play.google.com/store/apps/details?id=com.automattic.simplenote)
 
 ## Organizations
 

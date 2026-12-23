@@ -9,9 +9,9 @@
 {{- end -}}
 
 {{- /* Reference entries: one box under the title with the links (the entry's own
-   site, then for people and organizations their profiles), the tags, and the
-   facts (app store ratings). Each link is a green icon and a short
-   name. The type is in the breadcrumb (see _partials/breadcrumb.html). */ -}}
+   site, then for people and organizations their profiles) and the tags. An app
+   store rating sits to the right of its store link. Each link is a green icon
+   and a short name. The type is in the breadcrumb (see _partials/breadcrumb.html). */ -}}
 {{- $source := .Params.source | default "" -}}
 {{- if and (hasPrefix $source "references/") (ne (path.Base $source) "README.md") (strings.Contains (strings.TrimPrefix "references/" $source) "/") -}}
   {{- $kind := path.Base (path.Dir $source) -}}
@@ -23,6 +23,25 @@
   {{- /* Links: the entry's own url, then github_id, linkedin_id, x_id, instagram_id */ -}}
   {{- $urls := slice -}}
   {{- with .Params.url }}{{ $urls = $urls | append . }}{{ end -}}
+  {{- /* App store ratings go beside the store link: the entry's own url, or else the
+       first link to that store on the page, which then joins the box. With no
+       store link at all, the rating keeps a line of its own, with the store's name */ -}}
+  {{- $ratings := dict -}}
+  {{- $unlinked := slice -}}
+  {{- range slice
+      (dict "name" "App Store" "rating" .Params.appstore_rating "re" `https://apps\.apple\.com/[^\s)>\]]+`)
+      (dict "name" "Play Store" "rating" .Params.playstore_rating "re" `https://play\.google\.com/store/apps/details\?[^\s)>\]]+`) -}}
+    {{- $store := . -}}
+    {{- with .rating -}}
+      {{- $text := printf "%.1f*" (float .) -}}
+      {{- with findRE $store.re (printf "%s\n%s" ($.Params.url | default "") $.RawContent) 1 -}}
+        {{- $ratings = merge $ratings (dict (index . 0) $text) -}}
+        {{- $urls = $urls | append (index . 0) -}}
+      {{- else -}}
+        {{- $unlinked = $unlinked | append (printf "%s: %s" $store.name $text) -}}
+      {{- end -}}
+    {{- end -}}
+  {{- end -}}
   {{- with .Params.github_id }}{{ $urls = $urls | append (printf "https://github.com/%s" (string .)) }}{{ end -}}
   {{- /* linkedin_id is a handle (in/ for people, company/ otherwise) or a path such as showcase/vs-code */ -}}
   {{- with .Params.linkedin_id }}{{ $li := string . }}{{ if not (strings.Contains $li "/") }}{{ $li = printf "%s/%s" (cond (eq $.Params.docType "Person") "in" "company") $li }}{{ end }}{{ $urls = $urls | append (printf "https://www.linkedin.com/%s" $li) }}{{ end -}}
@@ -71,23 +90,19 @@
   {{- $all := slice -}}
   {{- /* The entry's own site shows just its domain; the link keeps the full URL */ -}}
   {{- range $urls }}
-    {{- $text := cond (eq . ($.Params.url | default "")) (strings.TrimPrefix "www." (lower (urls.Parse .).Host)) (partial "short-url.html" .) -}}
+    {{- $rating := index $ratings . | default "" -}}
+    {{- $text := cond (or $rating (eq . ($.Params.url | default ""))) (strings.TrimPrefix "www." (lower (urls.Parse .).Host)) (partial "short-url.html" .) -}}
     {{- /* Mastodon handles and any link text over 20 characters (a long email or
          LinkedIn id) are too long for the room beside the photo or logo on a phone,
          so they start below it (class mdh-link-long) */ -}}
     {{- $long := or (eq . ($.Params.mastodon | default "")) (gt (strings.RuneCount $text) 20) -}}
     {{- $link := printf `<a href="%s"%s target="_blank" rel="noopener">%s<span class="mdh-link-text">%s</span></a>` . (cond $long ` class="mdh-link-long"` "") (partial "social-icon.html" (dict "url" . "any" true "kind" (cond (eq . ($.Params.mastodon | default "")) "mastodon" (cond (eq . ($.Params.pixelfed | default "")) "pixelfed" (cond (eq . ($.Params.fluxer | default "")) "fluxer" ""))))) $text -}}
-    {{- /* The entry's own site, email and long links get their own full-width row
+    {{- with $rating }}{{ $link = printf `<span class="mdh-link-rated">%s<span aria-label="rated %s out of 5">%s</span></span>` $link (strings.TrimSuffix "*" .) . }}{{ end -}}
+    {{- /* The entry's own site, store links with a rating, email and long links get their own full-width row
          under the photo or logo (see below) */ -}}
-    {{- if or $long (eq . ($.Params.url | default "")) (hasPrefix . "mailto:") }}{{ $wide = $wide | append $link }}{{ else }}{{ $links = $links | append $link }}{{ end -}}
+    {{- if or $long $rating (eq . ($.Params.url | default "")) (hasPrefix . "mailto:") }}{{ $wide = $wide | append $link }}{{ else }}{{ $links = $links | append $link }}{{ end -}}
     {{- $all = $all | append $link -}}
   {{- end -}}
-
-  {{- /* Facts. People, organizations, and products are in the page's own ## People,
-       ## Organizations, and ## Products sections, with their roles */ -}}
-  {{- $rows := slice -}}
-  {{- with .Params.appstore_rating }}{{ $rows = $rows | append (printf `<dt>App Store rating</dt><dd>%.1f out of 5</dd>` (float .)) }}{{ end -}}
-  {{- with .Params.playstore_rating }}{{ $rows = $rows | append (printf `<dd class="mdh-fact-line">Play Store: %v*</dd>` .) }}{{ end -}}
 
   {{- /* The cached logo (media/logos/<kind>/<slug>.*), shown at the top right
        beside the links. A person's photo (image) takes its place, in the same spot. */ -}}
@@ -98,7 +113,7 @@
   {{- $appIcon := false -}}
   {{- with resources.Get "logos/icons.json" }}{{ $appIcon = in (. | transform.Unmarshal) $logoId }}{{ end -}}
 
-  {{- if or $tags $links $rows .Params.image $logo }}
+  {{- if or $tags $links $unlinked .Params.image $logo }}
 <div class="mdh-head">
   {{- $pic := or $logo .Params.image -}}
   {{- /* Without a photo or logo, all links share one row, as before */ -}}
@@ -124,8 +139,8 @@
   {{- with $tags }}
   <p class="mdh-tags">{{ delimit . "" | safeHTML }}</p>
   {{- end }}
-  {{- with $rows }}
-  <dl class="mdh-facts">{{ delimit . "" | safeHTML }}</dl>
+  {{- with $unlinked }}
+  <p>{{ delimit . "<br>" | safeHTML }}</p>
   {{- end }}
 </div>
   {{- end }}
