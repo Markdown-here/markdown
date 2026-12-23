@@ -6,11 +6,12 @@ aliases:
   - silver
 slug: erica-xu
 url: https://ericaxu.com/
+email: iam@ericaxu.com
 image: https://obsidian.md/images/team/silver.jpg
 state: active
 source: https://www.noteapps.ca/
 added: 2026-11-29
-updated: 2026-12-20
+updated: 2026-12-23
 organizations:
   - university-of-waterloo
 tags:
@@ -22,8 +23,6 @@ tags:
 ## Bio
 
 > "Erica started Obsidian in 2020 to build the perfect note-taking app™ for her notes." (from [Obsidian's About page](https://obsidian.md/about)) [1]
-
-Co-founder and COO of [Obsidian](../tools/obsidian.md). Goes by @silver. [1]
 
 ## References
 
@@ -48,4 +47,5 @@ Co-founder and COO of [Obsidian](../tools/obsidian.md). Goes by @silver. [1]
 
 ## Notes
 
+- Goes by @silver.
 - Partner of [Shida Li](shida-li.md).
