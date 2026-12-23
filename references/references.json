@@ -1969,6 +1969,30 @@
   },
   {
     "type": "Organization",
+    "slug": "yunnan-liandi-technology",
+    "title": "Yunnan Liandi Technology",
+    "aliases": [
+      "Yunnan Liandi Technology Co., Ltd.",
+      "云南链滴科技有限公司"
+    ],
+    "url": "https://play.google.com/store/apps/developer?id=Yunnan+Liandi+Technology+Co.,+Ltd.",
+    "city": "Kunming",
+    "province": "Yunnan",
+    "country": "China",
+    "state": "active",
+    "featured": false,
+    "source": "Bob",
+    "added": "2026-12-23",
+    "updated": "",
+    "people": [],
+    "tags": [
+      "company"
+    ],
+    "id": "organizations/yunnan-liandi-technology",
+    "path": "references/organizations/yunnan-liandi-technology.md"
+  },
+  {
+    "type": "Organization",
     "slug": "zantific",
     "title": "Zantific",
     "aliases": [
@@ -20840,13 +20864,15 @@
     "url": "https://b3log.org/siyuan/en/",
     "github_id": "siyuan-note/siyuan",
     "x_id": "b3logos",
-    "organizations": [],
+    "organizations": [
+      "yunnan-liandi-technology"
+    ],
     "people": [],
     "integrations": [],
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-40/",
     "added": "2026-11-29",
-    "updated": "2026-12-07",
+    "updated": "2026-12-23",
     "tags": [
       "tool",
       "notes",

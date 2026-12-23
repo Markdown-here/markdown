@@ -8,7 +8,7 @@ url: https://b3log.org/siyuan/en/
 github_id: siyuan-note/siyuan
 x_id: b3logos
 organizations:
-  - 
+  - yunnan-liandi-technology
 people:
   - 
 integrations:
@@ -16,7 +16,7 @@ integrations:
 state: active
 source: https://md-handbook.com/blog/markdown-link-no-40/
 added: 2026-11-29
-updated: 2026-12-07
+updated: 2026-12-23
 tags:
   - tool
   - notes
@@ -43,6 +43,10 @@ Most features are free, even for commercial use. A one-time PRO purchase adds sy
 >
 > From [1]
 
+> SiYuan is a privacy-first personal knowledge management system, support fine-grained block-level reference and Markdown WYSIWYG.
+>
+> From [6]
+
 ## References
 
 1. <https://b3log.org/siyuan/en/>
@@ -50,3 +54,8 @@ Most features are free, even for commercial use. A one-time PRO purchase adds sy
 3. <https://x.com/b3logos>
 4. [Pricing](https://b3log.org/siyuan/en/pricing.html)
 5. [LiuYun](https://liuyun.io/) - SiYuan's English discussion forum
+6. [Google Play](https://play.google.com/store/apps/details?id=org.b3log.siyuan)
+
+## Organizations
+
+- [Yunnan Liandi Technology](../organizations/yunnan-liandi-technology.md) - maker
