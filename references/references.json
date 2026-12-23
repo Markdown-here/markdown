@@ -60,7 +60,7 @@
     "state": "active",
     "source": "tools/amplenote",
     "added": "2026-11-29",
-    "updated": "",
+    "updated": "2026-12-22",
     "people": [
       "bill-harding",
       "jordan-phillips"
@@ -3052,7 +3052,7 @@
     "state": "active",
     "source": "https://alloy.dev/",
     "added": "2026-11-29",
-    "updated": "2026-12-12",
+    "updated": "2026-12-22",
     "organizations": [
       "alloy"
     ],

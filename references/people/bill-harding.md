@@ -14,7 +14,7 @@ country: United States
 state: active
 source: https://alloy.dev/
 added: 2026-11-29
-updated: 2026-12-12
+updated: 2026-12-22
 organizations:
   - alloy
 tags:
@@ -26,7 +26,7 @@ tags:
 
 ## Bio
 
-Programmer, founder and CEO of [Alloy](../organizations/alloy.md), which makes [Amplenote](../tools/amplenote.md). He has programmed since 1992, when he was a kid in rural Washington, and cares most about measurement and personal productivity. [1]
+Programmer, co-founder and CEO of [Alloy](../organizations/alloy.md), which makes [Amplenote](../tools/amplenote.md). He has programmed since 1992, when he was a kid in rural Washington, and cares most about measurement and personal productivity. [1]
 
 ## Quotes
 
@@ -45,7 +45,7 @@ Programmer, founder and CEO of [Alloy](../organizations/alloy.md), which makes [
 
 ## Positions
 
-- CEO and founder, [Alloy](../organizations/alloy.md)
+- CEO and co-founder, [Alloy](../organizations/alloy.md)
 
 ## People
 
@@ -53,7 +53,7 @@ Programmer, founder and CEO of [Alloy](../organizations/alloy.md), which makes [
 
 ## Organizations
 
-- [Alloy](../organizations/alloy.md) - founder
+- [Alloy](../organizations/alloy.md) - co-founder
 
 ## Notes
 

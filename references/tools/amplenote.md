@@ -49,7 +49,7 @@ Notes, tasks, and a daily journal in one app, with imports from Markdown, Everno
 
 ## People
 
-- [Bill Harding](../people/bill-harding.md) - founder
+- [Bill Harding](../people/bill-harding.md) - co-founder
 - [Jordan Phillips](../people/jordan-phillips.md) - co-founder
 
 ## Organizations

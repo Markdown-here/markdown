@@ -12,7 +12,7 @@ country: USA
 state: active
 source: tools/amplenote
 added: 2026-11-29
-updated:
+updated: 2026-12-22
 people:
   - bill-harding
   - jordan-phillips
@@ -37,7 +37,7 @@ Small, self-funded developer team in the Pacific Northwest, mostly from Seattle,
 
 ## People
 
-- [Bill Harding](../people/bill-harding.md) - founder, CEO
+- [Bill Harding](../people/bill-harding.md) - co-founder, CEO
 - [Jordan Phillips](../people/jordan-phillips.md) - co-founder, CTO
 
 ## Notes
