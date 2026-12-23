@@ -210,6 +210,7 @@ To add one, save it in its section's folder as `<slug>.svg`, `<slug>.png`, or `<
 | scrivener | <https://www.literatureandlatte.com/wp-content/uploads/2023/05/favicon.svg> |
 | sidenotes | <https://www.apptorium.com/public/products/sidenotes/icon-700.png> |
 | silverbullet | <https://silverbullet.md/apple-touch-icon.png> |
+| simple-markdown-editor |  |
 | simple-markdown-editor-mazze | <https://www.mazzestudios.com/_astro/simple-markdown-editor.B_RzKfqd_NyTfv.webp> |
 | skein | <https://www.skeinnotes.app/apple-touch-icon.png> |
 | slidev | <https://sli.dev/favicon.png> |
