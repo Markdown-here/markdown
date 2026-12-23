@@ -9343,6 +9343,36 @@
   {
     "type": "Person",
     "first_name": "William",
+    "last_name": "Brawner",
+    "aliases": [
+      "wbrawner"
+    ],
+    "slug": "william-brawner",
+    "url": "https://wbrawner.com",
+    "image": "/media/people/william-brawner.jpg",
+    "github_id": "wbrawner",
+    "linkedin_id": "william-b-188a4076",
+    "mastodon": "https://social.brawner.cloud/@wbrawner",
+    "city": "Colorado Springs",
+    "province": "Colorado",
+    "country": "United States",
+    "state": "active",
+    "featured": false,
+    "source": "tools/simple-markdown",
+    "added": "2026-12-23",
+    "updated": "",
+    "organizations": [],
+    "tags": [
+      "developer",
+      "maintainer"
+    ],
+    "id": "people/william-brawner",
+    "title": "William Brawner",
+    "path": "references/people/william-brawner.md"
+  },
+  {
+    "type": "Person",
+    "first_name": "William",
     "last_name": "Dyer",
     "aliases": [
       "Bill Dyer"
@@ -20742,12 +20772,14 @@
     "github_id": "wbrawner/SimpleMarkdown",
     "playstore_rating": 3.7,
     "organizations": [],
-    "people": [],
+    "people": [
+      "william-brawner"
+    ],
     "integrations": [],
     "state": "active",
     "source": "https://play.google.com/store/apps/details?id=com.wbrawner.simplemarkdown",
     "added": "2026-12-08",
-    "updated": "2026-12-08",
+    "updated": "2026-12-23",
     "tags": [
       "tool",
       "editor",

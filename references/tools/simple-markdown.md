@@ -10,13 +10,13 @@ playstore_rating: 3.7
 organizations:
   - 
 people:
-  - 
+  - william-brawner
 integrations:
   - 
 state: active
 source: https://play.google.com/store/apps/details?id=com.wbrawner.simplemarkdown
 added: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-23
 tags:
   - tool
   - editor
@@ -44,7 +44,7 @@ Open source Android app for writing and editing Markdown files, then sending the
 
 ## People
 
-- William P. Brawner - maker
+- [William Brawner](../people/william-brawner.md) - maker
 
 ## Notes
 
