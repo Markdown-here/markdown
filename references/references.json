@@ -2830,10 +2830,15 @@
     "last_name": "Yunusov",
     "aliases": [],
     "slug": "artem-yunusov",
+    "image": "/media/people/artem-yunusov.jpg",
+    "linkedin_id": "artem-yunusov-577ab311",
+    "city": "Sydney",
+    "province": "New South Wales",
+    "country": "Australia",
     "state": "active",
     "source": "https://python-markdown.github.io/authors/",
     "added": "2026-12-22",
-    "updated": "",
+    "updated": "2026-12-22",
     "organizations": [],
     "tags": [
       "developer"
