@@ -211,7 +211,7 @@ Editors, converters, libraries, and services. 416 entries, last updated 2026-12-
 | [MarkEdit](tools/markedit.md) | App | active | `#editor` `#macos` `#free` `#open-source` | <https://github.com/MarkEdit-app/MarkEdit> |
 | [MarkItDown](tools/markitdown.md) | App | active | `#converter` `#cli` `#library` `#python` `#open-source` `#microsoft` `#ai` | <https://github.com/microsoft/markitdown> |
 | [Markjason](tools/markjason.md) | App | active | `#editor` `#macos` | <https://markjason.sh/> |
-| [Markln](tools/markln.md) | App | active | `#editor` `#cli` | <https://cp737.net/blog/markln-markdown-editor-for-the-terminal> |
+| [Markln](tools/markln.md) | App | active | `#editor` `#cli` `#python` | <https://cp737.net/blog/markln-markdown-editor-for-the-terminal> |
 | [MarkMello](tools/markmello.md) | App | active | `#open-source` | <https://github.com/dartdavros/MarkMello> |
 | [MarkNote](tools/marknote-android.md) | App | stale | `#stale` `#notes` `#android` `#open-source` | <https://github.com/Shouheng88/MarkNote> |
 | [Marknote](tools/marknote.md) | App | active | `#notes` `#linux` `#open-source` | <https://apps.kde.org/marknote/> |
