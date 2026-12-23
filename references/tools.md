@@ -199,7 +199,7 @@ Editors, converters, libraries, and services. 416 entries, last updated 2026-12-
 | [markdown-to-pdf (GitHub Action)](tools/markdown-to-pdf.md) | Technology | active | `#converter` `#open-source` | <https://bryanpaget.com/markdown-to-pdf/> |
 | [MarkdownDB](tools/markdowndb.md) | Technology | active | `#library` `#cli` `#open-source` `#free` `#javascript` `#typescript` | <https://markdowndb.com/> |
 | [markdownlint](tools/markdownlint.md) | App | active | `#linter` `#cli` `#library` `#open-source` | <https://github.com/DavidAnson/markdownlint> |
-| [markdownlint (Ruby)](tools/mdl.md) | App | active | `#linter` `#cli` `#ruby` `#open-source` | <https://github.com/markdownlint/markdownlint> |
+| [markdownlint](tools/mdl.md) | App | active | `#linter` `#cli` `#ruby` `#open-source` | <https://github.com/markdownlint/markdownlint> |
 | [MarkdownMate](tools/markdownmate.md) | App | active | `#editor` `#notes` `#macos` `#linux` `#free` | <https://markdownmate.homielab.com/> |
 | [MarkdownPad](tools/markdownpad.md) | App | stale | `#stale` `#editor` `#windows` `#freemium` | <http://markdownpad.com/> |
 | [MarkdownPaper](tools/markdownpaper.md) | App | active | `#renderer` `#converter` `#web` `#macos` `#windows` `#cli` `#freemium` `#offline` | <https://markdownpaper.app/> |

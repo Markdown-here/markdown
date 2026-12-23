@@ -17265,7 +17265,7 @@
   {
     "type": "App",
     "slug": "mdl",
-    "title": "markdownlint (Ruby)",
+    "title": "markdownlint",
     "aliases": [
       "mdl"
     ],

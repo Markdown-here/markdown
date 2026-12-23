@@ -39,4 +39,4 @@ The articles are written by contributors on GitHub and licensed CC BY-SA 3.0. [2
 
 ## Notes
 
-- Points to [markdownlint (Ruby)](../tools/mdl.md) for checking Markdown style, and to [John Gruber](../people/john-gruber.md)'s [syntax page](daring-fireball-markdown.md) and [GitHub's writing guide](github-basic-writing-syntax.md) for more. [1]
+- Points to [markdownlint](../tools/mdl.md) for checking Markdown style, and to [John Gruber](../people/john-gruber.md)'s [syntax page](daring-fireball-markdown.md) and [GitHub's writing guide](github-basic-writing-syntax.md) for more. [1]

@@ -1,7 +1,7 @@
 ---
 type: App
 slug: mdl
-title: markdownlint (Ruby)
+title: markdownlint
 aliases:
   - mdl
 url: https://github.com/markdownlint/markdownlint
@@ -23,7 +23,7 @@ tags:
   - open-source
 ---
 
-# markdownlint (Ruby)
+# markdownlint
 
 ## Summary
 
