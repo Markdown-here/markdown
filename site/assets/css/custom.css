@@ -487,6 +487,9 @@ a[class~="hx:bg-primary-600"]:is(:hover, :focus-visible) { background-color: var
 .mdh-filter-tags { display: flex; flex-wrap: wrap; gap: 0.5rem; }
 .mdh-filter button { cursor: pointer; font-size: 0.9rem; line-height: 1.4; }
 .mdh-filter-tag, .mdh-filter-more { min-height: 2.25rem; padding: 0.3rem 0.7rem; border-radius: 0.4rem; }
+/* On /tags/ the same tags are links */
+.content a.mdh-filter-tag { display: inline-block; font-size: 0.9rem; line-height: calc(1.65rem - 2px); color: var(--mdh-ink); text-decoration: none; }
+.content a.mdh-filter-tag:focus-visible { outline: 2px solid var(--mdh-green); outline-offset: 2px; }
 .mdh-filter-tag { color: var(--mdh-ink); background: #08303f; border: 1px solid #367386; }
 .mdh-filter-n { margin-left: 0.4em; color: var(--mdh-muted); font-size: 0.85em; font-variant-numeric: tabular-nums; }
 .mdh-filter-tag[aria-pressed="true"] { color: var(--mdh-bg); background: var(--mdh-green); border-color: var(--mdh-green); font-weight: 700; }
