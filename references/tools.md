@@ -202,7 +202,7 @@ Editors, converters, libraries, and services. 416 entries, last updated 2026-12-
 | [markdownlint](tools/mdl.md) | App | active | `#linter` `#cli` `#ruby` `#open-source` | <https://github.com/markdownlint/markdownlint> |
 | [MarkdownMate](tools/markdownmate.md) | App | active | `#editor` `#notes` `#macos` `#linux` `#free` | <https://markdownmate.homielab.com/> |
 | [MarkdownPad](tools/markdownpad.md) | App | stale | `#stale` `#editor` `#windows` `#freemium` | <http://markdownpad.com/> |
-| [MarkdownPaper](tools/markdownpaper.md) | App | active | `#renderer` `#converter` `#web` `#macos` `#windows` `#cli` `#freemium` `#offline` | <https://markdownpaper.app/> |
+| [MarkdownPaper](tools/markdownpaper.md) | App | active | `#editor` `#renderer` `#converter` `#web` `#macos` `#windows` `#cli` `#freemium` `#offline` | <https://markdownpaper.app/> |
 | [MarkdownViewer](tools/markdownviewer.md) | App | active | `#editor` `#converter` `#linter` `#web` `#free` | <https://markdownviewer.ca/> |
 | [Marked](tools/marked-js.md) | Technology | active | `#library` `#parser` `#cli` `#javascript` `#open-source` | <https://marked.js.org/> |
 | [Marked](tools/marked.md) | App | active | `#macos` `#paid` | <https://markedapp.com/> |
