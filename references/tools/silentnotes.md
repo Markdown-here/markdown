@@ -53,5 +53,4 @@ It also has to-do lists, tags, full-text search, and a password-protected safe f
 
 ## Notes
 
-- Reviewed on [NoteApps.ca](noteapps.md). Read the [SilentNotes review](https://www.noteapps.ca/silentnotes/) for its encrypted, Markdown-friendly notes and its sync options.
-
+-

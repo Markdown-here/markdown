@@ -57,5 +57,4 @@ End-to-end encrypted notes app with Markdown and rich-text editors, plus extras 
 
 ## Notes
 
-- Reviewed on [NoteApps.ca](noteapps.md). Read the [Standard Notes review](https://www.noteapps.ca/standard-notes/) for what the free plan gives you and which editors need an upgrade.
-
+-

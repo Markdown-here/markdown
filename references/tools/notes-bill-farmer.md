@@ -43,5 +43,4 @@ Free, open source Android notebook for notes or a journal, with Markdown and its
 
 ## Notes
 
-- Reviewed on [NoteApps.ca](noteapps.md). Read the [Notes by Bill Farmer review](https://www.noteapps.ca/notes-by-bill-farmer/) for a fast, local-first app that even runs on old Android versions.
-
+-

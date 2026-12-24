@@ -67,5 +67,4 @@ Open source note-taking and to-do app using Markdown, with sync to OneDrive, Dro
 
 ## Notes
 
-- Reviewed on [NoteApps.ca](noteapps.md). Read the [Joplin review](https://www.noteapps.ca/joplin/) for how the Android app handles Markdown, images, and its many sync options.
-
+-

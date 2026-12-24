@@ -41,5 +41,4 @@ Fast writing app and plain-text editor with Markdown, history, cloud backups, an
 
 ## Notes
 
-- Reviewed on [NoteApps.ca](noteapps.md). Read the [PureWriter review](https://www.noteapps.ca/purewriter/) for its Markdown input and output, and its backups to WebDAV and other clouds.
-
+-

@@ -49,5 +49,4 @@ Notes, lists, and projects in colour-coded bundles, with Markdown formatting and
 
 ## Notes
 
-- Reviewed on [NoteApps.ca](noteapps.md). Read the [Bundled Notes review](https://www.noteapps.ca/bundled-notes/) for its Kanban boards, reminders, and sync between devices.
-
+-

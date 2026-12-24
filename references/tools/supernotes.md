@@ -39,5 +39,4 @@ Collaborative notecards written in Markdown, with LaTeX and images.
 
 ## Notes
 
-- Reviewed on [NoteApps.ca](noteapps.md). Read the [Supernotes review](https://www.noteapps.ca/supernotes/) for its card-based notes, built-in Markdown cheat sheet, and apps on every platform.
-
+-

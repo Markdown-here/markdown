@@ -44,5 +44,4 @@ WYSIWYG editor for writers and screenwriters that works with Markdown, [Fountain
 
 ## Notes
 
-- Reviewed on [NoteApps.ca](noteapps.md). Read the [JotterPad review](https://www.noteapps.ca/jotterpad/) for its WYSIWYG Markdown editing, version history, and publishing to Ghost or WordPress.
-
+-

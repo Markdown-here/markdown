@@ -54,5 +54,4 @@ Quick-capture notes app for Android that writes Markdown, popular with people wh
 
 ## Notes
 
-- Reviewed on [NoteApps.ca](noteapps.md). Read the [Drafting review](https://www.noteapps.ca/drafting/) for how it shows Markdown while you type and its custom toolbar.
-
+-

@@ -57,4 +57,4 @@ Notes app with a rich-text editor, Markdown support, note links, and export to t
 
 ## Notes
 
-- Reviewed on [NoteApps.ca](noteapps.md). Read the [UpNote review](https://www.noteapps.ca/upnote-v3-0-2-scores-7-10/) for its image handling, sync, and what it is missing.
+-

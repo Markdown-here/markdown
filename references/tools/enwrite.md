@@ -39,5 +39,4 @@ Android notes app with Markdown formatting. Formerly called Unreal Notepad.
 
 ## Notes
 
-- Reviewed on [NoteApps.ca](noteapps.md). Read the [Unreal Notepad review](https://www.noteapps.ca/unreal-notepad/), from when it still had its old name.
-
+-

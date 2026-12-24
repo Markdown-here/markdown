@@ -44,5 +44,4 @@ Open source (GPL-3.0) Android notes app with Markdown and task lists, forked fro
 
 ## Notes
 
-- Reviewed on [NoteApps.ca](noteapps.md). Read the [Quillpad review](https://www.noteapps.ca/quillpad/) for how the fork carries Quillnote on, including Nextcloud sync.
-
+-

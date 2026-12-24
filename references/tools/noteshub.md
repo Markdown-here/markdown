@@ -61,4 +61,4 @@ Markdown note-taking app by [Alex Titarenko](../people/alex-titarenko.md) for An
 
 ## Notes
 
-- Reviewed on [NoteApps.ca](noteapps.md). Read the [NotesHub review](https://www.noteapps.ca/noteshub/) for how it combines speed, note links, Kanban boards, and GitHub sync.
+-

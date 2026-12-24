@@ -44,4 +44,4 @@ Self-hosted Markdown knowledge base that runs in the browser as an installable w
 
 ## Notes
 
-- Reviewed on [NoteApps.ca](noteapps.md): read the [SilverBullet review](https://www.noteapps.ca/silverbullet/) for how it does as a free, open source, WYSIWYG notes app that syncs across devices.
+-

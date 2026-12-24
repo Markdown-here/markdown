@@ -61,5 +61,4 @@ Minimal writing app focused on distraction-free writing in Markdown.
 
 ## Notes
 
-- Reviewed on [NoteApps.ca](noteapps.md). Read the [iA Writer review](https://www.noteapps.ca/iawriter/) for how the Android version does as a fast, clean Markdown editor.
-
+-

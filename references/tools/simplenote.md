@@ -58,5 +58,3 @@ Free notes app from [Automattic](../organizations/automattic.md) that syncs acro
 ## Notes
 
 - [Notational Velocity](notational-velocity.md) could sync with it.
-- Reviewed on [NoteApps.ca](noteapps.md). Read the [Simplenote review](https://www.noteapps.ca/simplenote/) for how its sync, note links, and revision history hold up.
-

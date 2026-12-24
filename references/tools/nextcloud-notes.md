@@ -44,5 +44,4 @@ Distraction-free notes app for Nextcloud that supports Markdown formatting. Note
 
 ## Notes
 
-- Reviewed on [NoteApps.ca](noteapps.md). Read the [Nextcloud Notes review](https://www.noteapps.ca/nextcloud-notes-v3-2-5-scores-7-out-of-10/) for how the Android app works with a Nextcloud server.
-
+-

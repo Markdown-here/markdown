@@ -64,4 +64,4 @@ Shared workspace for team docs, wikis, and projects, with list, board, table, an
 
 ## Notes
 
-- Reviewed on [NoteApps.ca](noteapps.md). Read the [Nuclino review](https://www.noteapps.ca/nuclino/) for its version history, comments on selected text, and Markdown import and export.
+-

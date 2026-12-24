@@ -54,5 +54,4 @@ The basic app is free on Android and a paid download on iPhone and iPad. Pro fea
 
 ## Notes
 
-- Reviewed on [NoteApps.ca](noteapps.md). Read the [GitJournal review](https://www.noteapps.ca/gitjournal/) for its journal mode, note links, and Git sync.
-
+-

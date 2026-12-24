@@ -39,5 +39,4 @@ Open source (GPL-3.0) Android notes app for Markdown and math, with plain-text s
 
 ## Notes
 
-- Reviewed on [NoteApps.ca](noteapps.md). Read the [neutriNote review](https://www.noteapps.ca/neutrinote/) for its export options and extras like location.
-
+-

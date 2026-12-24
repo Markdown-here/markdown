@@ -40,5 +40,4 @@ Simple open source (GPL-3.0) Android notes app that syncs with a self-hosted [Jo
 
 ## Notes
 
-- Reviewed on [NoteApps.ca](noteapps.md). Read the [Ruslin review](https://www.noteapps.ca/ruslin/) for how it did as a fast, basic Markdown editor.
-
+- The GitHub repository was archived by the owner on Jul 1, 2025.

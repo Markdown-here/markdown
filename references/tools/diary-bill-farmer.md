@@ -43,5 +43,4 @@ Free, open source Android diary with Markdown, including tables and other extens
 
 ## Notes
 
-- Reviewed on [NoteApps.ca](noteapps.md). Read the [Diary by Bill Farmer review](https://www.noteapps.ca/diary/) for why a plain-looking app can still be a strong pick.
-
+-

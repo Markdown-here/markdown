@@ -42,5 +42,4 @@ Android Markdown notes and knowledge-base app with end-to-end encryption and syn
 
 ## Notes
 
-- Reviewed on [NoteApps.ca](noteapps.md). Read the [Leaf Note review](https://www.noteapps.ca/leaf-note/) for how its WebDAV sync worked in practice.
-
+-

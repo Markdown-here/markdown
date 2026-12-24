@@ -39,6 +39,7 @@ Local-first notes app built on a folder of plain `.md` files, with links, graph 
 
 1. [Obsidian.md](https://obsidian.md/)
 2. [Obsidian for Android review (2025) on NoteApps.ca](https://www.noteapps.ca/obsidian-for-android-review-2025/)
+3. [Obsidian review (2021) on NoteApps.ca](https://www.noteapps.ca/obsidian-v1-0-5-scores-7-10/)
 
 ## People
 
@@ -48,5 +49,4 @@ Local-first notes app built on a folder of plain `.md` files, with links, graph 
 
 ## Notes
 
-- Reviewed twice on [NoteApps.ca](noteapps.md): the [2025 Android review](https://www.noteapps.ca/obsidian-for-android-review-2025/) revisits the [first review from 2021](https://www.noteapps.ca/obsidian-v1-0-5-scores-7-10/) to see how far the app and its plugin community have come.
-
+-

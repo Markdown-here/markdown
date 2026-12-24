@@ -44,5 +44,4 @@ Privacy-first, open source outliner and knowledge base that stores pages as Mark
 
 ## Notes
 
-- Reviewed on [NoteApps.ca](noteapps.md). Read the [Logseq review](https://www.noteapps.ca/logseq/) for a first look at the outliner on Android.
-
+-

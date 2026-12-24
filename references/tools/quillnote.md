@@ -40,6 +40,4 @@ Open source (GPL-3.0) Android notes app with Markdown, task lists, and experimen
 
 ## Notes
 
-- Reviewed on [NoteApps.ca](noteapps.md). Read the [Quillnote review](https://www.noteapps.ca/quillnote/) for what it offered before it stopped.
 - Its old site, `qosp.org`, no longer loads.
-

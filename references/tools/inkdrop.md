@@ -49,5 +49,4 @@ Markdown notes app for developers, with encrypted sync across platforms.
 
 ## Notes
 
-- Reviewed on [NoteApps.ca](noteapps.md). Read the [Inkdrop review](https://www.noteapps.ca/inkdrop/) for its take on GitHub Flavored Markdown, end-to-end encryption, and the plugin ecosystem on Android.
-
+-

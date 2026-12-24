@@ -63,5 +63,4 @@ Private, end-to-end encrypted, open source notes app with Markdown shortcuts.
 
 ## Notes
 
-- Reviewed on [NoteApps.ca](noteapps.md). Read the [Notesnook review](https://www.noteapps.ca/notesnook/) for how the privacy-first app compares on Android, including its Markdown export.
-
+-

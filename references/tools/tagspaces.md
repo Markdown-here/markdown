@@ -52,5 +52,4 @@ Free, open source (AGPL) file organizer that tags files and folders and lets you
 
 ## Notes
 
-- Reviewed on [NoteApps.ca](noteapps.md). Read the [TagSpaces review](https://www.noteapps.ca/tagspaces/) for why it works better as a file manager with Markdown editing than as a notes app.
-
+-

@@ -44,5 +44,4 @@ Open source Markdown notes app for Android with a Material Design interface. Fro
 
 ## Notes
 
-- Reviewed on [NoteApps.ca](noteapps.md). Read the [MarkNote review](https://www.noteapps.ca/marknote/) for how much it does for free.
-
+-

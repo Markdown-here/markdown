@@ -50,5 +50,4 @@ Minimalist writing app for notes, outlines, and mind maps that uses Markdown syn
 
 ## Notes
 
-- Reviewed on [NoteApps.ca](noteapps.md). Read the [Effie review](https://www.noteapps.ca/effie/) for its mind maps, fonts, and where its Markdown differs from the usual syntax.
-
+-

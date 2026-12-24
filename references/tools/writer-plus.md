@@ -49,5 +49,4 @@ Android writing app for quick ideas, saved as plain-text files, with Markdown, f
 
 ## Notes
 
-- Reviewed on [NoteApps.ca](noteapps.md). Read the [WriterPlus review](https://www.noteapps.ca/writerplus/) for why it stays on the home screen as a quick Markdown editor.
-
+-

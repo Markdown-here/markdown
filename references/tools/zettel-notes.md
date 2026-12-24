@@ -59,5 +59,4 @@ Free, with no ads. [1] [3]
 
 ## Notes
 
-- Reviewed on [NoteApps.ca](noteapps.md). Read the [Zettel Notes review](https://www.noteapps.ca/zettel-notes/) for its templates, snippets, themes, and Zettelkasten approach.
 - Also on Rohit Sharma's own [F-Droid repository](https://thedoc.eu.org/fdroid/repo/). [2]

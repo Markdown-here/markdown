@@ -45,5 +45,4 @@ Lightweight open source text editor for Android that handles Markdown, todo.txt,
 
 ## Notes
 
-- Reviewed on [NoteApps.ca](noteapps.md). Read the [Markor review](https://www.noteapps.ca/markor/), titled "Markor, just use it", for why a local, ad-free Android editor earned that headline.
-
+-
