@@ -55,7 +55,3 @@ Built with Tauri, Rust, React, and TypeScript. Free and open source under the Ap
 ## People
 
 - [Saqlain Razee](../people/saqlain-razee.md) - creator
-
-## Notes
-
-- Downloads for Windows (`.msi`, `.exe`), macOS (`.dmg`, Apple silicon and Intel), Linux (`.AppImage`, `.deb`, `.rpm`), and Android (`.apk`, arm64). The builds aren't code-signed, so Windows SmartScreen and macOS Gatekeeper warn on first launch. [1]
