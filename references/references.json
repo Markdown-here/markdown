@@ -5956,6 +5956,32 @@
   },
   {
     "type": "Person",
+    "first_name": "Justin",
+    "last_name": "Stach",
+    "aliases": [],
+    "slug": "justin-stach",
+    "url": "https://justin.stach.uk/",
+    "image": "/media/people/justin-stach.jpg",
+    "email": "hello@stach.ltd",
+    "linkedin_id": "justinstach",
+    "city": "London",
+    "province": "England",
+    "country": "United Kingdom",
+    "state": "active",
+    "source": "tools/markset",
+    "added": "2026-12-24",
+    "updated": "",
+    "organizations": [],
+    "tags": [
+      "developer"
+    ],
+    "featured": false,
+    "id": "people/justin-stach",
+    "title": "Justin Stach",
+    "path": "references/people/justin-stach.md"
+  },
+  {
+    "type": "Person",
     "first_name": "Karat",
     "last_name": "Sidhu",
     "aliases": [
@@ -17536,15 +17562,19 @@
     "aliases": [],
     "url": "https://www.markset.app/",
     "organizations": [],
-    "people": [],
+    "people": [
+      "justin-stach"
+    ],
     "integrations": [],
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-25/",
     "added": "2026-11-29",
-    "updated": "",
+    "updated": "2026-12-24",
     "tags": [
       "tool",
-      "macos"
+      "renderer",
+      "macos",
+      "free"
     ],
     "featured": false,
     "id": "tools/markset",

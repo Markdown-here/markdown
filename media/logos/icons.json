@@ -112,6 +112,7 @@
  "tools/markor",
  "tools/markpad",
  "tools/markschrift",
+ "tools/markset",
  "tools/marktext",
  "tools/markview",
  "tools/marsedit",

@@ -220,7 +220,7 @@ Editors, converters, libraries, and services. 420 entries, last updated 2026-12-
 | [Markoun](tools/markoun.md) | App | active | `#editor` `#web` `#open-source` | <https://github.com/tropical-algae/markoun> |
 | [Markpad](tools/markpad.md) | App | active | `#editor` `#typescript` `#open-source` `#windows` `#macos` `#linux` | <https://markpad.dev/> |
 | [MarkSchrift](tools/markschrift.md) | App | active | `#editor` `#notes` `#macos` `#ios` `#ipados` `#web` `#freemium` | <https://markschrift.com/> |
-| [Markset](tools/markset.md) | App | active | `#macos` | <https://www.markset.app/> |
+| [Markset](tools/markset.md) | App | active | `#renderer` `#macos` `#free` | <https://www.markset.app/> |
 | [MarkSlides](tools/markslides.md) | Service | active | `#eol` `#slides` `#web` `#freemium` `#typescript` | <https://www.markslides.ai/> |
 | [MarkText](tools/marktext.md) | App | active | `#editor` `#windows` `#macos` `#linux` `#free` `#typescript` `#open-source` | <https://marktext.me/> |
 | [MarkupEditor](tools/markup-editor.md) | App | active | `#editor` | <https://www.markupeditor.app/> |
