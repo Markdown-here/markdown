@@ -16896,12 +16896,14 @@
     "aliases": [],
     "url": "https://github.com/timabell/vscode-markdown-outliner",
     "organizations": [],
-    "people": [],
+    "people": [
+      "tim-abell"
+    ],
     "integrations": [],
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-22/",
     "added": "2026-11-29",
-    "updated": "",
+    "updated": "2026-12-24",
     "tags": [
       "tool",
       "open-source"

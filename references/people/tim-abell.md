@@ -27,7 +27,7 @@ tags:
 
 ## Bio
 
-Software developer in Tadley, United Kingdom, who makes [Markdown Neuraxis](../tools/markdown-neuraxis.md). [1] [2]
+Software developer in Tadley, United Kingdom, who makes [Markdown Neuraxis](../tools/markdown-neuraxis.md) and [Markdown Outliner](../tools/markdown-outliner.md). [1] [2]
 
 > I've been building and delivering software of all shapes and sizes in teams of all shapes and sizes for clients of all shapes and sizes for 25 years. I've built products start to finish.
 >
@@ -46,6 +46,7 @@ Software developer in Tadley, United Kingdom, who makes [Markdown Neuraxis](../t
 ## Products
 
 - [Markdown Neuraxis](../tools/markdown-neuraxis.md) - App
+- [Markdown Outliner](../tools/markdown-outliner.md) - App
 
 ## Positions
 
