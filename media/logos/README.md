@@ -145,6 +145,7 @@ To add one, save it in its section's folder as `<slug>.svg`, `<slug>.png`, or `<
 | lumina | <https://www.luminaeditor.com/apple-icon.png> |
 | lydie | <https://lydie.co/apple-touch-icon.png> |
 | macdown |  |
+| macdown-3000 |  |
 | macmd-viewer | <https://macmdviewer.com/apple-icon.png?apple-icon.1k_o43dvpxi3y.png> |
 | margin | <https://gomargin.app/icon.png> |
 | mark-us-down |  |
