@@ -4,7 +4,6 @@ slug: gfm-spec
 title: GitHub Flavored Markdown Spec
 url: https://github.github.com/gfm/
 state: active
-featured: yes
 best_for: spec
 source: personal use
 added: 2026-11-22

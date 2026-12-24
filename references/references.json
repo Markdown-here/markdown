@@ -10399,7 +10399,6 @@
     "title": "CommonMark Spec",
     "url": "https://spec.commonmark.org/",
     "state": "active",
-    "featured": true,
     "best_for": "spec",
     "source": "personal use",
     "added": "2026-11-22",
@@ -10415,6 +10414,7 @@
       "free",
       "open-source"
     ],
+    "featured": false,
     "id": "resources/commonmark-spec",
     "path": "references/resources/commonmark-spec.md"
   },
@@ -10495,7 +10495,6 @@
     "title": "Markdown by John Gruber",
     "url": "https://daringfireball.net/projects/markdown/",
     "state": "active",
-    "featured": true,
     "best_for": "spec",
     "source": "personal use",
     "added": "2026-11-22",
@@ -10508,6 +10507,7 @@
       "spec",
       "free"
     ],
+    "featured": false,
     "id": "resources/daring-fireball-markdown",
     "path": "references/resources/daring-fireball-markdown.md"
   },
@@ -10631,7 +10631,6 @@
     "title": "GitHub Flavored Markdown Spec",
     "url": "https://github.github.com/gfm/",
     "state": "active",
-    "featured": true,
     "best_for": "spec",
     "source": "personal use",
     "added": "2026-11-22",
@@ -10644,6 +10643,7 @@
       "spec",
       "free"
     ],
+    "featured": false,
     "id": "resources/gfm-spec",
     "path": "references/resources/gfm-spec.md"
   },

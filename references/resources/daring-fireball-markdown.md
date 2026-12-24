@@ -4,7 +4,6 @@ slug: daring-fireball-markdown
 title: Markdown by John Gruber
 url: https://daringfireball.net/projects/markdown/
 state: active
-featured: yes
 best_for: spec
 source: personal use
 added: 2026-11-22
