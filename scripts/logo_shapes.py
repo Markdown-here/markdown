@@ -36,23 +36,18 @@ SVG_ICONS = ["tools/kolada", "tools/markjason", "tools/markset",
 ROUND_ICONS = ["organizations/agile-tortoise", "organizations/freron-software",
                "organizations/rfrmd-word-labs",
                "organizations/white-magic-software", "tools/acreom",
-               "tools/affine", "tools/binderus", "tools/blackbear",
-               "tools/drafting", "tools/fsnotes", "tools/gnu-emacs",
+               "tools/binderus", "tools/drafting", "tools/gnu-emacs",
                "tools/haptic", "tools/hedgedoc", "tools/inkdrop",
                "tools/mailmate", "tools/markview", "tools/marsedit",
                "tools/masscode", "tools/md-studio", "tools/miaoyan",
-               "tools/notenik", "tools/nuclino", "tools/paperling",
-               "tools/quarto", "tools/scratch", "tools/simplenote",
-               "tools/siyuan", "tools/tagspaces", "tools/tolaria",
-               "tools/upnote", "tools/vs-code"]
+               "tools/nuclino", "tools/paperling", "tools/quarto",
+               "tools/simplenote", "tools/tagspaces", "tools/upnote",
+               "tools/vs-code"]
 
 # Wide marks with their own background baked in, so the space above and
 # below them stays see-through
-FILLED_MARKS = ["organizations/commonmark", "organizations/wired",
-                "resources/commonmark-reference", "resources/commonmark-spec",
-                "resources/commonmark-tutorial",
-                "resources/how-to-use-markdown",
-                "resources/the-eternal-truth-of-markdown",
+FILLED_MARKS = ["organizations/commonmark", "resources/commonmark-reference",
+                "resources/commonmark-spec", "resources/commonmark-tutorial",
                 "tools/markdownlint", "tools/mdx"]
 
 
