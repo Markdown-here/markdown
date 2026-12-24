@@ -14,7 +14,7 @@ integrations:
 state: active
 source: https://brettterpstra.com/2026/12/01/bretts-favorites-2026/
 added: 2026-12-04
-updated: 2026-12-05
+updated: 2026-12-24
 tags:
   - tool
   - editor
@@ -33,13 +33,16 @@ Free for basic use. Pro is a monthly or yearly subscription, or a one-time purch
 
 ## Quotes
 
-> 
+> A macOS outliner for layered thinking. Local files.
+>
+> From [1]
 
 ## References
 
 1. <https://apps.shakingthehabitual.com/traverse/>
 2. <https://brettterpstra.com/2026/11/23/blogging-with-traverse-and-marked/>
 3. <https://shakingthehabitual.com/>
+4. [App Store](https://apps.apple.com/us/app/traverse-outliner/id6796760668?mt=12)
 
 ## Organizations
 
