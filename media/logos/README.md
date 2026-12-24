@@ -227,6 +227,7 @@ To add one, save it in its section's folder as `<slug>.svg`, `<slug>.png`, or `<
 | python-markdown |  |
 | qownnotes | <https://www.qownnotes.org/favicon.png> |
 | quarkdown | <https://quarkdown.com/apple-touch-icon.png> |
+| quarto |  |
 | read-the-docs | <https://about.readthedocs.com/theme/img/apple-touch-icon.png> |
 | readdown | <https://heya.studio/readdown/icon.png> |
 | remark-unified | <https://github.com/remarkjs.png> |

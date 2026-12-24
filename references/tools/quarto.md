@@ -18,7 +18,7 @@ integrations:
 state: watch
 source: https://quarto.org/docs/presentations/revealjs/
 added: 2026-11-22
-updated: 2026-12-11
+updated: 2026-12-23
 tags:
   - tool
   - slides
