@@ -45,6 +45,7 @@ Notes, databases, tasks, and calendars in one app, all stored as Markdown files 
 1. <https://plainva.com/>
 2. <https://github.com/plainva/plainva>
 3. [Legal notice](https://plainva.com/imprint/)
+4. [Review: Plainva](https://md-handbook.com/blog/review-plainva/)
 
 ## People
 
