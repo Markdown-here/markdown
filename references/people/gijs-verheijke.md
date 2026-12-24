@@ -20,7 +20,6 @@ organizations:
   - 
 tags:
   - developer
-  - typescript
 ---
 
 # Gijs Verheijke

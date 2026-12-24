@@ -14,7 +14,7 @@ People who shape, teach, or build for Markdown. 290 entries, last updated 2026-1
 | [Abdullah Atta](people/abdullah-atta.md) | Person | active | `#developer` | <https://github.com/thecodrr> |
 | [Abhishek Prakash](people/abhishek-prakash.md) | Person | active | `#writer` | <https://itsfoss.com/author/abhishek/> |
 | [Abner Lee](people/abner-lee.md) | Person | active | `#founder` `#developer` | <https://github.com/abnerlee> |
-| [Adam Bard](people/adam-bard.md) | Person | active | `#developer` `#writer` `#python` | <https://adambard.com/> |
+| [Adam Bard](people/adam-bard.md) | Person | active | `#developer` `#writer` | <https://adambard.com/> |
 | [Adam Dullage](people/adam-dullage.md) | Person | active | `#developer` | <https://adam.dullage.com> |
 | [Adam Fourney](people/adam-fourney.md) | Person | active | `#developer` `#researcher` | <https://www.adamfourney.com/> |
 | [Adam Pavlisin](people/adam-pavlisin.md) | Person | active | `#founder` `#developer` | <https://modeinspect.com/> |
@@ -34,7 +34,7 @@ People who shape, teach, or build for Markdown. 290 entries, last updated 2026-1
 | [André Wanlin](people/andre-wanlin.md) | Person | active | `#developer` |  |
 | [Anil Dash](people/anil-dash.md) | Person | active | `#writer` | <https://www.anildash.com/> |
 | [Anton Podviaznikov](people/anton-podviaznikov.md) | Person | active | `#developer` | <https://podviaznikov.com/> |
-| [Anton Reshetov](people/anton-reshetov.md) | Person | active | `#developer` `#typescript` | <https://antonreshetov.com/> |
+| [Anton Reshetov](people/anton-reshetov.md) | Person | active | `#developer` | <https://antonreshetov.com/> |
 | [Antone Heyward](people/antone-heyward.md) | Person | active | `#founder` `#developer` `#writer` | <https://productivematters.com/> |
 | [Antonio Scandurra](people/antonio-scandurra.md) | Person | active | `#founder` `#developer` | <https://zed.dev/team> |
 | [Antonio Stoilkov](people/antonio-stoilkov.md) | Person | active | `#founder` `#developer` | <https://astoilkov.com/> |
@@ -92,7 +92,7 @@ People who shape, teach, or build for Markdown. 290 entries, last updated 2026-1
 | [Elian Doran](people/elian-doran.md) | Person | active | `#developer` `#maintainer` |  |
 | [Emanuil Rusev](people/emanuil-rusev.md) | Person | active | `#founder` `#developer` | <https://erusev.com/> |
 | [Emma De Silva](people/emma-de-silva.md) | Person | active | `#founder` `#developer` | <https://emma.desilva.se/> |
-| [Eric Li](people/eric-li.md) | Person | active | `#developer` `#typescript` | <https://www.ericli.io/> |
+| [Eric Li](people/eric-li.md) | Person | active | `#developer` | <https://www.ericli.io/> |
 | [Eric Lu](people/eric-lu.md) | Person | active | `#developer` |  |
 | [Erica Xu](people/erica-xu.md) | Person | active | `#founder` | <https://ericaxu.com/> |
 | [Erik Michelson](people/erik-michelson.md) | Person | active | `#developer` `#maintainer` | <https://erik.michelson.eu/> |
@@ -103,7 +103,7 @@ People who shape, teach, or build for Markdown. 290 entries, last updated 2026-1
 | [Gary Niemen](people/gary-niemen.md) | Person | active | `#writer` |  |
 | [George Browning](people/george-browning.md) | Person | active | `#founder` `#developer` |  |
 | [Gerald Bauer](people/gerald-bauer.md) | Person | active | `#developer` `#maintainer` | <https://mundimark.github.io/> |
-| [Gijs Verheijke](people/gijs-verheijke.md) | Person | active | `#developer` `#typescript` | <https://www.gijsverheijke.com/> |
+| [Gijs Verheijke](people/gijs-verheijke.md) | Person | active | `#developer` | <https://www.gijsverheijke.com/> |
 | [Giorgio Garofalo](people/giorgio-garofalo.md) | Person | active | `#developer` `#designer` | <https://iamgio.eu/> |
 | [Giovanni Di Gregorio](people/giovanni-di-gregorio.md) | Person | active | `#founder` `#developer` | <https://www.linkedin.com/in/giovannidigregorio> |
 | [Gokul](people/gokul.md) | Person | active | `#developer` | <https://gokuls.in/> |
@@ -155,10 +155,10 @@ People who shape, teach, or build for Markdown. 290 entries, last updated 2026-1
 | [Katharina Linnenkugel](people/katharina-linnenkugel.md) | Person | active |  | <https://zensical.org/about/team/> |
 | [Kev Quirk](people/kev-quirk.md) | Person | active | `#developer` `#writer` | <https://kevquirk.com/> |
 | [Kevin Hosey](people/kevin-hosey.md) | Person | active | `#developer` | <https://kevinhosey.com/> |
-| [Kevin Kennedy](people/kevin-kennedy.md) | Person | active | `#developer` `#python` `#open-source` | <https://github.com/Ganymede-Lab> |
+| [Kevin Kennedy](people/kevin-kennedy.md) | Person | active | `#developer` | <https://github.com/Ganymede-Lab> |
 | [Khaja Hussain](people/khaja-hussain.md) | Person | active | `#developer` |  |
 | [Khoa Pham](people/khoa-pham.md) | Person | active | `#developer` `#writer` | <https://onmyway133.com/> |
-| [Kirthihan Yasotharan](people/kirthihan-yasotharan.md) | Person | active | `#developer` `#python` `#typescript` | <https://bitsandvolts.org/> |
+| [Kirthihan Yasotharan](people/kirthihan-yasotharan.md) | Person | active | `#developer` | <https://bitsandvolts.org/> |
 | [Kumar Ujjawal](people/kumar-ujjawal.md) | Person | active | `#developer` | <https://github.com/kumarUjjawal> |
 | [Kyle Cook](people/kyle-cook.md) | Person | active | `#founder` `#developer` `#writer` | <https://webdevsimplified.com/> |
 | [Kārlis Gaņģis](people/karlis-gangis.md) | Person | active | `#developer` | <https://github.com/knagis> |

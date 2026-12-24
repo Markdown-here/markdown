@@ -18,8 +18,6 @@ organizations:
   - 
 tags:
   - developer
-  - python
-  - open-source
 ---
 
 # Kevin Kennedy

@@ -2297,8 +2297,7 @@
     "organizations": [],
     "tags": [
       "developer",
-      "writer",
-      "python"
+      "writer"
     ],
     "featured": false,
     "id": "people/adam-bard",
@@ -2883,11 +2882,10 @@
     "featured": false,
     "source": "tools/masscode",
     "added": "2026-12-23",
-    "updated": "",
+    "updated": "2026-12-24",
     "organizations": [],
     "tags": [
-      "developer",
-      "typescript"
+      "developer"
     ],
     "id": "people/anton-reshetov",
     "title": "Anton Reshetov",
@@ -4493,11 +4491,10 @@
     "featured": false,
     "source": "tools/scratch",
     "added": "2026-12-23",
-    "updated": "",
+    "updated": "2026-12-24",
     "organizations": [],
     "tags": [
-      "developer",
-      "typescript"
+      "developer"
     ],
     "id": "people/eric-li",
     "title": "Eric Li",
@@ -4790,8 +4787,7 @@
     "updated": "2026-12-24",
     "organizations": [],
     "tags": [
-      "developer",
-      "typescript"
+      "developer"
     ],
     "id": "people/gijs-verheijke",
     "title": "Gijs Verheijke",
@@ -6207,9 +6203,7 @@
     "updated": "2026-12-24",
     "organizations": [],
     "tags": [
-      "developer",
-      "python",
-      "open-source"
+      "developer"
     ],
     "id": "people/kevin-kennedy",
     "title": "Kevin Kennedy",
@@ -6291,12 +6285,10 @@
     "featured": false,
     "source": "tools/zettlr",
     "added": "2026-12-23",
-    "updated": "",
+    "updated": "2026-12-24",
     "organizations": [],
     "tags": [
-      "developer",
-      "python",
-      "typescript"
+      "developer"
     ],
     "id": "people/kirthihan-yasotharan",
     "title": "Kirthihan Yasotharan",

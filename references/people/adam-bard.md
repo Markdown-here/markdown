@@ -22,7 +22,6 @@ organizations:
 tags:
   - developer
   - writer
-  - python
 ---
 
 # Adam Bard
