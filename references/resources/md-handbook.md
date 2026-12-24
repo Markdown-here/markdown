@@ -48,4 +48,4 @@ An independent site about Markdown: how to write it, which apps and site generat
 
 ## Notes
 
-- Written by [Jeff Porter](../people/jeff-porter.md). The site is built with Zola and its source is on [GitHub](https://github.com/Wordius/zola-mdhb).
+- Written by [Jeff Porter](../people/jeff-porter.md). The site is built with [Zola](../tools/zola.md) and its source is on [GitHub](https://github.com/Wordius/zola-mdhb).

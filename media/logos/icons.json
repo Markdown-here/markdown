@@ -176,5 +176,6 @@
  "tools/yay",
  "tools/yiana-writer",
  "tools/zennotes",
- "tools/zettlr"
+ "tools/zettlr",
+ "tools/zola"
 ]

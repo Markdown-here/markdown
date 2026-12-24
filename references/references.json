@@ -9465,6 +9465,35 @@
   },
   {
     "type": "Person",
+    "first_name": "Vincent",
+    "last_name": "Prouillet",
+    "aliases": [
+      "Keats"
+    ],
+    "slug": "vincent-prouillet",
+    "url": "https://www.vincentprouillet.com/",
+    "image": "/media/people/vincent-prouillet.jpg",
+    "email": "hello@vincentprouillet.com",
+    "github_id": "Keats",
+    "x_id": "20100Prouillet",
+    "linkedin_id": "vincentprouillet",
+    "country": "France",
+    "state": "active",
+    "source": "tools/zola",
+    "added": "2026-12-24",
+    "updated": "",
+    "organizations": [],
+    "tags": [
+      "developer",
+      "maintainer"
+    ],
+    "featured": false,
+    "id": "people/vincent-prouillet",
+    "title": "Vincent Prouillet",
+    "path": "references/people/vincent-prouillet.md"
+  },
+  {
+    "type": "Person",
     "first_name": "Viriya",
     "last_name": "Reungwai",
     "aliases": [
@@ -23457,5 +23486,38 @@
     "featured": false,
     "id": "tools/zim",
     "path": "references/tools/zim.md"
+  },
+  {
+    "type": "App",
+    "slug": "zola",
+    "title": "Zola",
+    "aliases": [
+      "Gutenberg"
+    ],
+    "url": "https://www.getzola.org/",
+    "github_id": "getzola/zola",
+    "organizations": [],
+    "people": [
+      "vincent-prouillet"
+    ],
+    "integrations": [],
+    "state": "active",
+    "source": "https://www.getzola.org/",
+    "added": "2026-12-24",
+    "updated": "",
+    "tags": [
+      "tool",
+      "static-site",
+      "cli",
+      "rust",
+      "windows",
+      "macos",
+      "linux",
+      "free",
+      "open-source"
+    ],
+    "featured": false,
+    "id": "tools/zola",
+    "path": "references/tools/zola.md"
   }
 ]
