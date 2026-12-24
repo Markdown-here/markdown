@@ -28,7 +28,7 @@ OUT = LOGOS / "icons.json"
 # Pillow can't read SVGs, so list the ones that are full app icons by hand
 SVG_ICONS = ["tools/markjason", "tools/markset", "tools/mermaid",
              "tools/pellet", "tools/solomd", "tools/tine",
-             "tools/trilium-notes"]
+             "tools/trilium-notes", "tools/vscodium"]
 
 # PNG icons that need no tile but whose soft shadow, spiky edge, or open shape
 # keeps the check below from spotting them

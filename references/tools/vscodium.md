@@ -15,7 +15,7 @@ integrations:
 state: active
 source: https://md-handbook.com/markdown-editors/
 added: 2026-12-07
-updated: 
+updated: 2026-12-23
 tags:
   - tool
   - editor
@@ -36,6 +36,7 @@ Community builds of [Visual Studio Code](vs-code.md) from its open source code, 
 
 1. <https://vscodium.com/>
 2. [Releases](https://github.com/VSCodium/vscodium/releases)
+3. [Website source](https://github.com/VSCodium/vscodium.github.io)
 
 ## Notes
 

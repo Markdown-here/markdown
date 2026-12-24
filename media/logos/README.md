@@ -292,6 +292,7 @@ To add one, save it in its section's folder as `<slug>.svg`, `<slug>.png`, or `<
 | verso-writer |  |
 | voiden | <https://voiden.md/icon-192.png> |
 | vs-code | <https://code.visualstudio.com/assets/apple-touch-icon.png> |
+| vscodium | <https://github.com/VSCodium/vscodium/blob/master/icons/stable/codium_cnl.svg> |
 | vuepress | <https://vuepress.vuejs.org/images/icons/apple-touch-icon.png> |
 | wander | <https://wander.md/apple-touch-icon.png> |
 | webgen | <https://github.com/gettalong/webgen/blob/master/misc/logo.svg> |
