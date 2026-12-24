@@ -453,6 +453,7 @@ To add one, save it in its section's folder as `<slug>.svg`, `<slug>.png`, or `<
 | peter-producing |  |
 | ramarya |  |
 | red-sweater |  |
+| rfrmd-word-labs |  |
 | rocketmade-productions |  |
 | shaking-the-habitual | |
 | shiny-frog |  |
