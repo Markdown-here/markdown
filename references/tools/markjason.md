@@ -8,7 +8,7 @@ url: https://markjason.sh/
 organizations:
   - 
 people:
-  - 
+  - gijs-verheijke
 integrations:
   - 
 state: active
@@ -35,6 +35,10 @@ Fast native Mac editor for Markdown, JSON, and other text files.
 
 1. <https://markjason.sh/>
 2. <https://github.com/gijsverheijke/markjason-landing>
+
+## People
+
+- [Gijs Verheijke](../people/gijs-verheijke.md) - creator
 
 ## Notes
 

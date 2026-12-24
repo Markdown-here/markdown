@@ -4759,6 +4759,33 @@
   },
   {
     "type": "Person",
+    "first_name": "Gijs",
+    "last_name": "Verheijke",
+    "aliases": [],
+    "slug": "gijs-verheijke",
+    "url": "https://www.gijsverheijke.com/",
+    "image": "/media/people/gijs-verheijke.jpg",
+    "linkedin_id": "gverheijke",
+    "x_id": "gijsverheijke",
+    "github_id": "gijsverheijke",
+    "country": "Singapore",
+    "state": "active",
+    "featured": false,
+    "source": "tools/markjason",
+    "added": "2026-12-24",
+    "updated": "",
+    "organizations": [],
+    "tags": [
+      "developer",
+      "swift",
+      "typescript"
+    ],
+    "id": "people/gijs-verheijke",
+    "title": "Gijs Verheijke",
+    "path": "references/people/gijs-verheijke.md"
+  },
+  {
+    "type": "Person",
     "first_name": "Giorgio",
     "last_name": "Garofalo",
     "aliases": [
@@ -17246,7 +17273,9 @@
     "aliases": [],
     "url": "https://markjason.sh/",
     "organizations": [],
-    "people": [],
+    "people": [
+      "gijs-verheijke"
+    ],
     "integrations": [],
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-11/",
