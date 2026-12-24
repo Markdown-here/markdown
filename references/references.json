@@ -6479,6 +6479,34 @@
   },
   {
     "type": "Person",
+    "first_name": "Lovre",
+    "last_name": "Crncevic",
+    "aliases": [
+      "Lovre Crnčević"
+    ],
+    "slug": "lovre-crncevic",
+    "url": "https://lovre.crncevic.org",
+    "email": "lovre@crncevic.org",
+    "image": "/media/people/lovre-crncevic.jpg",
+    "github_id": "crnc3vic",
+    "city": "Frankfurt",
+    "country": "Germany",
+    "state": "active",
+    "source": "tools/editorio",
+    "card": "Software engineer in Frankfurt who created Editorio, a Markdown and code editor for the Mac.",
+    "added": "2026-12-24",
+    "updated": "",
+    "organizations": [],
+    "tags": [
+      "developer"
+    ],
+    "featured": false,
+    "id": "people/lovre-crncevic",
+    "title": "Lovre Crncevic",
+    "path": "references/people/lovre-crncevic.md"
+  },
+  {
+    "type": "Person",
     "first_name": "Luca",
     "last_name": "Chen",
     "aliases": [
@@ -13948,6 +13976,34 @@
     "featured": false,
     "id": "tools/editorial",
     "path": "references/tools/editorial.md"
+  },
+  {
+    "type": "App",
+    "slug": "editorio",
+    "title": "Editorio",
+    "aliases": [],
+    "url": "https://editorio.crncevic.org",
+    "github_id": "crnc3vic/editorio",
+    "email": "lovre@crncevic.org",
+    "organizations": [],
+    "people": [
+      "lovre-crncevic"
+    ],
+    "integrations": [],
+    "state": "active",
+    "added": "2026-12-24",
+    "updated": "",
+    "tags": [
+      "tool",
+      "editor",
+      "macos",
+      "swift",
+      "free",
+      "open-source"
+    ],
+    "featured": false,
+    "id": "tools/editorio",
+    "path": "references/tools/editorio.md"
   },
   {
     "type": "App",

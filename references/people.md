@@ -167,6 +167,7 @@ People who shape, teach, or build for Markdown. 290 entries, last updated 2026-1
 | [Laurenz Mädje](people/laurenz-maedje.md) | Person | active | `#founder` `#developer` | <https://laurmaedje.github.io/> |
 | [Lavneet Sharma](people/lavneet-sharma.md) | Person | active | `#founder` `#developer` | <https://lavneet.com/about> |
 | [Lee Mills](people/lee-mills.md) | Person | active |  |  |
+| [Lovre Crncevic](people/lovre-crncevic.md) | Person | active | `#developer` | <https://lovre.crncevic.org> |
 | [Luca Chen](people/luca-chen.md) | Person | active | `#developer` | <https://github.com/luca-chen198> |
 | [Luca Rossi](people/luca-rossi.md) | Person | active | `#founder` `#developer` `#writer` | <https://refactoring.fm/> |
 | [Manfred Stienstra](people/manfred-stienstra.md) | Person | active | `#developer` | <https://github.com/Manfred> |

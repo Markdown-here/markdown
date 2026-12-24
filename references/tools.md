@@ -84,6 +84,7 @@ Editors, converters, libraries, and services. 421 entries, last updated 2026-12-
 | [EdgeMark](tools/edgemark.md) | App | active | `#notes` `#macos` `#swift` `#open-source` `#free` | <https://github.com/Ender-Wang/EdgeMark> |
 | [Editor.md](tools/editor-md.md) | Technology | stale | `#stale` `#editor` `#library` `#web` `#open-source` | <https://pandao.github.io/editor.md/en.html> |
 | [Editorial](tools/editorial.md) | App | stale | `#stale` `#editor` `#ios` `#ipados` `#paid` | <https://www.omz-software.com/editorial/> |
+| [Editorio](tools/editorio.md) | App | active | `#editor` `#macos` `#swift` `#free` `#open-source` | <https://editorio.crncevic.org> |
 | [editxr](tools/editxr.md) | App | active | `#editor` `#cli` | <https://editxr.org/> |
 | [Edmund](tools/edmund.md) | App | active | `#editor` `#macos` `#swift` `#free` `#open-source` | <https://edmund.md/> |
 | [Effie](tools/effie.md) | App | active | `#editor` `#notes` `#macos` `#windows` `#ios` `#ipados` `#android` `#paid` | <https://www.effie.pro/> |

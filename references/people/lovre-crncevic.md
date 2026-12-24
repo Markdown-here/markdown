@@ -1,0 +1,54 @@
+---
+type: Person
+first_name: Lovre
+last_name: Crncevic
+aliases:
+  - Lovre Crnčević
+slug: lovre-crncevic
+url: https://lovre.crncevic.org
+email: lovre@crncevic.org
+image: /media/people/lovre-crncevic.jpg
+github_id: crnc3vic
+city: Frankfurt
+country: Germany
+state: active
+source: tools/editorio
+card: Software engineer in Frankfurt who created Editorio, a Markdown and code editor for the Mac.
+added: 2026-12-24
+updated: 
+organizations:
+  - 
+tags:
+  - developer
+---
+
+# Lovre Crncevic
+
+## Bio
+
+> I'm Lovre, a software engineer in Frankfurt am Main. I build Mac apps, MCP servers and backends, and I run them on AWS, Google Cloud, Azure or my own servers.
+>
+> From [1]
+
+Created [Editorio](../tools/editorio.md), a Markdown and code editor for the Mac. [1]
+
+## References
+
+1. <https://lovre.crncevic.org>
+2. <https://github.com/crnc3vic>
+
+## Products
+
+- [Editorio](../tools/editorio.md) - App
+
+## Positions
+
+- Creator, [Editorio](../tools/editorio.md) [1]
+
+## People
+
+- 
+
+## Notes
+
+-
