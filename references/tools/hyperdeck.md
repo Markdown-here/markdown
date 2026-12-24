@@ -5,6 +5,7 @@ title: Hyperdeck
 aliases:
   - 
 url: https://hyperdeck.io/
+email: info@hyperdeck.io
 organizations:
   - 
 people:
@@ -14,7 +15,7 @@ integrations:
 state: active
 source: tools/deckless
 added: 2026-11-29
-updated: 2026-12-11
+updated: 2026-12-24
 tags:
   - tool
   - slides
