@@ -13,7 +13,7 @@ state: active
 featured: no
 source: tools/zettlr
 added: 2026-12-23
-updated: 
+updated: 2026-12-24
 organizations:
   - 
 tags:
@@ -38,6 +38,11 @@ Product designer in Paris, France, who works on [Zettlr](../tools/zettlr.md), a 
 ## Positions
 
 - Product designer, [Zettlr](../tools/zettlr.md) [1]
+
+## People
+
+- [Hendrik Erz](hendrik-erz.md) - Zettlr founder and project lead
+- [Kirthihan Yasotharan](kirthihan-yasotharan.md) - Zettlr developer
 
 ## Notes
 

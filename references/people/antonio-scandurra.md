@@ -13,7 +13,7 @@ github_id: as-cii
 state: active
 source: personal use
 added: 2026-11-29
-updated: 2026-12-06
+updated: 2026-12-24
 organizations:
   - zed-industries
 tags:
@@ -44,7 +44,8 @@ tags:
 
 ## People
 
--
+- [Nathan Sobo](nathan-sobo.md) - Zed co-founder and CEO
+- [Max Brunsfeld](max-brunsfeld.md) - Zed co-founder
 
 ## Notes
 

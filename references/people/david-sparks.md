@@ -12,7 +12,7 @@ youtube_id: gomacsparky
 state: active
 source: "c:\notes"
 added: 2026-11-22
-updated: 2026-11-30
+updated: 2026-12-24
 organizations:
   - 
 tags:
@@ -41,7 +41,7 @@ tags:
 
 ## People
 
-- 
+- [Eddie Smith](eddie-smith.md) - co-author of the Markdown Field Guide
 
 ## Notes
 

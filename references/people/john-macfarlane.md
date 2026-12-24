@@ -19,7 +19,7 @@ featured_order: 4
 tagline: Pandoc, CommonMark
 source: personal use
 added: 2026-11-22
-updated: 2026-12-13
+updated: 2026-12-24
 organizations:
   - commonmark
 tags:
@@ -56,6 +56,8 @@ tags:
 
 - [David Greenspan](david-greenspan.md), [Vicent Martí](vicent-marti.md), [Neil Williams](neil-williams.md), [Benjamin Dumke-von der Ehe](benjamin-dumke-von-der-ehe.md) - CommonMark, 2014
 - [Martin Woodward](martin-woodward.md), [Jeff Atwood](jeff-atwood.md) - CommonMark group today
+- [Kārlis Gaņģis](karlis-gangis.md) - cmark author
+- [Nick Wellnhofer](nick-wellnhofer.md) - cmark author
 
 ## Organizations
 

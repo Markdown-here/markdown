@@ -15,7 +15,7 @@ country: USA
 state: active
 source: personal use
 added: 2026-11-29
-updated: 2026-12-06
+updated: 2026-12-24
 organizations:
   - zed-industries
 tags:
@@ -46,7 +46,8 @@ tags:
 
 ## People
 
--
+- [Nathan Sobo](nathan-sobo.md) - Zed co-founder and CEO
+- [Antonio Scandurra](antonio-scandurra.md) - Zed co-founder
 
 ## Notes
 

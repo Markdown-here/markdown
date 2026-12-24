@@ -15,7 +15,7 @@ featured_order: 5
 tagline: MultiMarkdown
 source: "c:\notes"
 added: 2026-11-22
-updated: 2026-12-06
+updated: 2026-12-24
 organizations:
   - 
 tags:
@@ -46,7 +46,7 @@ tags:
 
 ## People
 
-- 
+- [Brett Terpstra](brett-terpstra.md) - nvUltra co-creator
 
 ## Notes
 

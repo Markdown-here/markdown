@@ -11,7 +11,7 @@ github_id: jordoh
 state: active
 source: https://alloy.dev/
 added: 2026-11-29
-updated: 2026-12-12
+updated: 2026-12-24
 organizations:
   - alloy
 tags:
@@ -48,7 +48,7 @@ Programmer, co-founder and CTO of [Alloy](../organizations/alloy.md), which make
 
 ## People
 
-- 
+- [Bill Harding](bill-harding.md) - Alloy co-founder and CEO
 
 ## Organizations
 

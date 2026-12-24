@@ -10,7 +10,7 @@ image: https://caret.io/team-square/k-fb.jpg
 state: active
 source: https://caret.io/about
 added: 2026-11-29
-updated: 2026-12-06
+updated: 2026-12-24
 organizations:
   - caret-io
 tags:
@@ -38,7 +38,8 @@ tags:
 
 ## People
 
-- 
+- [Antonio Stoilkov](antonio-stoilkov.md) - co-founder of Caret.io
+- [Emanuil Rusev](emanuil-rusev.md) - co-founder of Caret.io
 
 ## Organizations
 

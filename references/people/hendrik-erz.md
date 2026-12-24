@@ -17,7 +17,7 @@ state: active
 featured: no
 source: tools/zettlr
 added: 2026-12-23
-updated: 
+updated: 2026-12-24
 organizations:
   - 
 tags:
@@ -55,6 +55,11 @@ Started [Zettlr](../tools/zettlr.md), a Markdown editor for academic writing, in
 
 - Project lead and maintainer, [Zettlr](../tools/zettlr.md), 2017 to present [1] [2]
 - Postdoctoral researcher, GESIS – Leibniz Institute for the Social Sciences and Center for Advanced Internet Studies (CAIS) [2]
+
+## People
+
+- [Artem Barinov](artem-barinov.md) - Zettlr product designer
+- [Kirthihan Yasotharan](kirthihan-yasotharan.md) - Zettlr developer
 
 ## Notes
 

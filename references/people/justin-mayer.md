@@ -13,7 +13,7 @@ mastodon: https://ramble.space/@justin
 state: active
 source: tools/pelican
 added: 2026-12-18
-updated: 2026-12-19
+updated: 2026-12-24
 organizations:
   - 
 tags:
@@ -46,7 +46,7 @@ Investor, SaaS founder, and open source maintainer who leads [Pelican](../tools/
 
 ## People
 
-- 
+- [Alexis Métaireau](alexis-metaireau.md) - Pelican creator
 
 ## Notes
 

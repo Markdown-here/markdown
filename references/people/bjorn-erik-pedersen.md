@@ -16,7 +16,7 @@ state: active
 featured: no
 source: tools/hugo
 added: 2026-12-22
-updated:
+updated: 2026-12-24
 organizations:
   - 
 tags:
@@ -53,7 +53,7 @@ Software developer and saxophonist from Norway who has led development of [Hugo]
 
 ## People
 
-- 
+- [Steve Francia](steve-francia.md) - Hugo creator
 
 ## Notes
 

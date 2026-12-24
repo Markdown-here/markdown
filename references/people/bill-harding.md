@@ -14,7 +14,7 @@ country: United States
 state: active
 source: https://alloy.dev/
 added: 2026-11-29
-updated: 2026-12-22
+updated: 2026-12-24
 organizations:
   - alloy
 tags:
@@ -49,7 +49,7 @@ Programmer, co-founder and CEO of [Alloy](../organizations/alloy.md), which make
 
 ## People
 
-- 
+- [Jordan Phillips](jordan-phillips.md) - Alloy co-founder and CTO
 
 ## Organizations
 

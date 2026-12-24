@@ -11,7 +11,7 @@ github_id: Rugvip
 state: active
 source: tools/backstage
 added: 2026-12-20
-updated:
+updated: 2026-12-24
 organizations:
   - 
 tags:
@@ -51,7 +51,7 @@ tags:
 
 ## People
 
-- 
+- [Ben Lambert](ben-lambert.md) - Backstage core maintainer
 
 ## Notes
 

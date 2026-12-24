@@ -13,7 +13,7 @@ country: Sweden
 state: active
 source: tools/backstage
 added: 2026-12-20
-updated:
+updated: 2026-12-24
 organizations:
   - 
 tags:
@@ -47,7 +47,7 @@ tags:
 
 ## People
 
-- 
+- [Patrik Oldsberg](patrik-oldsberg.md) - Backstage core maintainer
 
 ## Notes
 

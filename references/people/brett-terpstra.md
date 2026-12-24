@@ -15,7 +15,7 @@ pixelfed: https://pixelfed.social/ttscoff
 state: active
 source: https://md-handbook.com/
 added: 2026-11-29
-updated: 2026-12-23
+updated: 2026-12-24
 organizations:
   - 
 tags:
@@ -60,6 +60,7 @@ tags:
 ## People
 
 - [George Browning](george-browning.md) - guest on Systematic #34, 2013
+- [Fletcher Penney](fletcher-penney.md) - nvUltra co-creator
 
 ## Notes
 

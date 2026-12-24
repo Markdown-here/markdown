@@ -10,7 +10,7 @@ url: https://fossil.instinctive.eu/
 github_id: faelys
 state: active
 added: 2026-12-23
-updated:
+updated: 2026-12-24
 organizations:
   - 
 tags:
@@ -35,3 +35,7 @@ Wrote Upskirt, a small Markdown parser in C, in 2009 and later renamed it [libso
 ## Products
 
 - [libsoldout](../tools/libsoldout.md) - Technology, creator
+
+## People
+
+- [Vicent Martí](vicent-marti.md) - built Sundown from Upskirt [4]

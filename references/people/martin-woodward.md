@@ -19,7 +19,7 @@ city: Randalstown
 country: UK
 state: active
 added: 2026-12-13
-updated:
+updated: 2026-12-24
 organizations:
   - commonmark
   - github
@@ -56,6 +56,7 @@ Leads developer relations at [Microsoft](../organizations/microsoft.md) for GitH
 ## People
 
 - [John MacFarlane](john-macfarlane.md) - CommonMark group today
+- [Jeff Atwood](jeff-atwood.md) - CommonMark group today
 
 ## Organizations
 

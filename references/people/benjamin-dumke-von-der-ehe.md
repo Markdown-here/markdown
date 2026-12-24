@@ -15,7 +15,7 @@ city: Berlin
 country: Germany
 state: active
 added: 2026-12-13
-updated:
+updated: 2026-12-24
 organizations:
   - commonmark
 tags:
@@ -48,6 +48,7 @@ Software developer in Berlin, known online as balpha. [1] He worked at Stack Ove
 ## People
 
 - [John MacFarlane](john-macfarlane.md), [Vicent Martí](vicent-marti.md), [David Greenspan](david-greenspan.md), [Neil Williams](neil-williams.md) - CommonMark, 2014
+- [Jeff Atwood](jeff-atwood.md) - CommonMark, 2014
 
 ## Organizations
 

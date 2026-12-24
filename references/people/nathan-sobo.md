@@ -12,7 +12,7 @@ x_id: nathansobo
 state: active
 source: personal use
 added: 2026-11-29
-updated:
+updated: 2026-12-24
 organizations:
   - zed-industries
 tags:
@@ -42,7 +42,8 @@ tags:
 
 ## People
 
--
+- [Antonio Scandurra](antonio-scandurra.md) - Zed co-founder
+- [Max Brunsfeld](max-brunsfeld.md) - Zed co-founder
 
 ## Notes
 

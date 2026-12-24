@@ -2211,7 +2211,7 @@
     "state": "active",
     "source": "https://www.noteapps.ca/",
     "added": "2026-11-29",
-    "updated": "2026-12-06",
+    "updated": "2026-12-24",
     "organizations": [],
     "tags": [
       "developer"
@@ -2639,7 +2639,7 @@
     "state": "active",
     "source": "tools/pelican",
     "added": "2026-12-18",
-    "updated": "2026-12-19",
+    "updated": "2026-12-24",
     "organizations": [],
     "tags": [
       "developer"
@@ -2661,7 +2661,7 @@
     "state": "active",
     "source": "https://www.noteapps.ca/",
     "added": "2026-11-29",
-    "updated": "2026-12-06",
+    "updated": "2026-12-24",
     "organizations": [],
     "tags": [
       "developer"
@@ -2929,7 +2929,7 @@
     "state": "active",
     "source": "personal use",
     "added": "2026-11-29",
-    "updated": "2026-12-06",
+    "updated": "2026-12-24",
     "organizations": [
       "zed-industries"
     ],
@@ -2955,7 +2955,7 @@
     "state": "active",
     "source": "https://caret.io/about",
     "added": "2026-11-29",
-    "updated": "2026-12-06",
+    "updated": "2026-12-24",
     "organizations": [
       "caret-io"
     ],
@@ -2982,7 +2982,7 @@
     "featured": false,
     "source": "tools/zettlr",
     "added": "2026-12-23",
-    "updated": "",
+    "updated": "2026-12-24",
     "organizations": [],
     "tags": [
       "designer"
@@ -3112,7 +3112,7 @@
     "state": "active",
     "source": "tools/backstage",
     "added": "2026-12-20",
-    "updated": "",
+    "updated": "2026-12-24",
     "organizations": [],
     "tags": [
       "developer",
@@ -3169,7 +3169,7 @@
     "country": "Germany",
     "state": "active",
     "added": "2026-12-13",
-    "updated": "",
+    "updated": "2026-12-24",
     "organizations": [
       "commonmark"
     ],
@@ -3245,7 +3245,7 @@
     "state": "active",
     "source": "https://alloy.dev/",
     "added": "2026-11-29",
-    "updated": "2026-12-22",
+    "updated": "2026-12-24",
     "organizations": [
       "alloy"
     ],
@@ -3277,7 +3277,7 @@
     "featured": false,
     "source": "tools/hugo",
     "added": "2026-12-22",
-    "updated": "",
+    "updated": "2026-12-24",
     "organizations": [],
     "tags": [],
     "id": "people/bjorn-erik-pedersen",
@@ -3430,7 +3430,7 @@
     "state": "active",
     "source": "https://md-handbook.com/",
     "added": "2026-11-29",
-    "updated": "2026-12-23",
+    "updated": "2026-12-24",
     "organizations": [],
     "tags": [
       "developer",
@@ -3996,7 +3996,7 @@
     "featured_order": 9,
     "tagline": "CommonMark",
     "added": "2026-12-13",
-    "updated": "2026-12-19",
+    "updated": "2026-12-24",
     "organizations": [
       "commonmark"
     ],
@@ -4021,7 +4021,7 @@
     "state": "active",
     "source": "c:\notes",
     "added": "2026-11-22",
-    "updated": "2026-11-30",
+    "updated": "2026-12-24",
     "organizations": [],
     "tags": [
       "writer"
@@ -4432,7 +4432,7 @@
     "state": "active",
     "source": "https://caret.io/about",
     "added": "2026-11-29",
-    "updated": "2026-12-06",
+    "updated": "2026-12-24",
     "organizations": [
       "caret-io"
     ],
@@ -4712,7 +4712,7 @@
     "tagline": "MultiMarkdown",
     "source": "c:\notes",
     "added": "2026-11-22",
-    "updated": "2026-12-06",
+    "updated": "2026-12-24",
     "organizations": [],
     "tags": [
       "developer"
@@ -5084,7 +5084,7 @@
     "featured": false,
     "source": "tools/zettlr",
     "added": "2026-12-23",
-    "updated": "",
+    "updated": "2026-12-24",
     "organizations": [],
     "tags": [
       "founder",
@@ -5495,7 +5495,7 @@
     "featured_order": 3,
     "tagline": "Stack Overflow, CommonMark",
     "added": "2026-12-13",
-    "updated": "",
+    "updated": "2026-12-24",
     "organizations": [
       "commonmark"
     ],
@@ -5747,7 +5747,7 @@
     "tagline": "Pandoc, CommonMark",
     "source": "personal use",
     "added": "2026-11-22",
-    "updated": "2026-12-13",
+    "updated": "2026-12-24",
     "organizations": [
       "commonmark"
     ],
@@ -5818,7 +5818,7 @@
     "state": "active",
     "source": "https://alloy.dev/",
     "added": "2026-11-29",
-    "updated": "2026-12-12",
+    "updated": "2026-12-24",
     "organizations": [
       "alloy"
     ],
@@ -6000,7 +6000,7 @@
     "state": "active",
     "source": "tools/pelican",
     "added": "2026-12-18",
-    "updated": "2026-12-19",
+    "updated": "2026-12-24",
     "organizations": [],
     "tags": [
       "founder",
@@ -6126,7 +6126,7 @@
     "state": "active",
     "source": "https://caret.io/about",
     "added": "2026-11-29",
-    "updated": "2026-12-06",
+    "updated": "2026-12-24",
     "organizations": [
       "caret-io"
     ],
@@ -6555,7 +6555,7 @@
     "state": "active",
     "source": "tools/nodes",
     "added": "2026-12-14",
-    "updated": "",
+    "updated": "2026-12-24",
     "organizations": [
       "werk-42"
     ],
@@ -6976,7 +6976,7 @@
     "country": "UK",
     "state": "active",
     "added": "2026-12-13",
-    "updated": "",
+    "updated": "2026-12-24",
     "organizations": [
       "commonmark",
       "github",
@@ -7164,7 +7164,7 @@
     "state": "active",
     "source": "personal use",
     "added": "2026-11-29",
-    "updated": "2026-12-06",
+    "updated": "2026-12-24",
     "organizations": [
       "zed-industries"
     ],
@@ -7243,7 +7243,7 @@
     "tagline": "PHP Markdown",
     "source": "resources/daring-fireball-markdown",
     "added": "2026-11-29",
-    "updated": "2026-12-06",
+    "updated": "2026-12-24",
     "organizations": [],
     "tags": [
       "developer"
@@ -7409,7 +7409,7 @@
     "github_id": "faelys",
     "state": "active",
     "added": "2026-12-23",
-    "updated": "",
+    "updated": "2026-12-24",
     "organizations": [],
     "tags": [
       "developer"
@@ -7456,7 +7456,7 @@
     "state": "active",
     "source": "personal use",
     "added": "2026-11-29",
-    "updated": "",
+    "updated": "2026-12-24",
     "organizations": [
       "zed-industries"
     ],
@@ -7486,7 +7486,7 @@
     "country": "USA",
     "state": "active",
     "added": "2026-12-13",
-    "updated": "2026-12-21",
+    "updated": "2026-12-24",
     "organizations": [
       "commonmark"
     ],
@@ -7577,7 +7577,7 @@
     "state": "active",
     "source": "tools/nodes",
     "added": "2026-12-14",
-    "updated": "2026-12-19",
+    "updated": "2026-12-24",
     "organizations": [
       "werk-42"
     ],
@@ -7849,7 +7849,7 @@
     "state": "active",
     "source": "tools/backstage",
     "added": "2026-12-20",
-    "updated": "",
+    "updated": "2026-12-24",
     "organizations": [],
     "tags": [
       "developer",
@@ -8992,7 +8992,7 @@
     "featured": false,
     "source": "tools/hugo",
     "added": "2026-12-22",
-    "updated": "",
+    "updated": "2026-12-24",
     "organizations": [],
     "tags": [],
     "id": "people/steve-francia",
@@ -9634,7 +9634,7 @@
     "featured_order": 8,
     "tagline": "Sundown, Redcarpet",
     "added": "2026-12-13",
-    "updated": "2026-12-23",
+    "updated": "2026-12-24",
     "organizations": [
       "commonmark",
       "github"
@@ -9935,7 +9935,7 @@
     "state": "active",
     "source": "tools/nodes",
     "added": "2026-12-14",
-    "updated": "2026-12-22",
+    "updated": "2026-12-24",
     "organizations": [
       "werk-42"
     ],

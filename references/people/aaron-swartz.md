@@ -44,6 +44,7 @@ tags:
 ## People
 
 - [John Gruber](john-gruber.md) - creator of Markdown
+- [Simon Carstensen](simon-carstensen.md) - co-founder of Infogami, co-creator of Jottit
 
 ## Organizations
 

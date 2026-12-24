@@ -15,7 +15,7 @@ country: Germany
 state: active
 source: tools/nodes
 added: 2026-12-14
-updated:
+updated: 2026-12-24
 organizations:
   - werk-42
 tags:
@@ -44,7 +44,8 @@ Part of the [Werk 42](../organizations/werk-42.md) team in Munich that makes [No
 
 ## People
 
--
+- [Nicolas von Mallinckrodt](nicolas-von-mallinckrodt.md) - Nodes maker
+- [Xander](xandaaaa.md) - Nodes maker
 
 ## Notes
 

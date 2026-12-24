@@ -14,7 +14,7 @@ province: California
 country: USA
 state: active
 added: 2026-12-13
-updated: 2026-12-21
+updated: 2026-12-24
 organizations:
   - commonmark
 tags:
@@ -46,6 +46,7 @@ Software engineer, known as spladug, who led the infrastructure team at Reddit. 
 ## People
 
 - [John MacFarlane](john-macfarlane.md), [Vicent Martí](vicent-marti.md), [David Greenspan](david-greenspan.md), [Benjamin Dumke-von der Ehe](benjamin-dumke-von-der-ehe.md) - CommonMark, 2014
+- [Jeff Atwood](jeff-atwood.md) - CommonMark, 2014
 
 ## Organizations
 

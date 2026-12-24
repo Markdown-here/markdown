@@ -14,7 +14,7 @@ featured_order: 6
 tagline: PHP Markdown
 source: resources/daring-fireball-markdown
 added: 2026-11-29
-updated: 2026-12-06
+updated: 2026-12-24
 organizations:
   - 
 tags:
@@ -42,7 +42,7 @@ tags:
 
 ## People
 
--
+- [John Gruber](john-gruber.md) - creator of Markdown
 
 ## Notes
 

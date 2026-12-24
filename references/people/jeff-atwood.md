@@ -19,7 +19,7 @@ featured: yes
 featured_order: 3
 tagline: Stack Overflow, CommonMark
 added: 2026-12-13
-updated:
+updated: 2026-12-24
 organizations:
   - commonmark
 tags:
@@ -71,6 +71,7 @@ In 2012 his essay "The Future of Markdown" warned that sites were "accidentally 
 - [John MacFarlane](john-macfarlane.md) - CommonMark, 2014 and today
 - [Martin Woodward](martin-woodward.md) - CommonMark today
 - [David Greenspan](david-greenspan.md), [Vicent Martí](vicent-marti.md), [Neil Williams](neil-williams.md), [Benjamin Dumke-von der Ehe](benjamin-dumke-von-der-ehe.md) - CommonMark, 2014
+- [John Gruber](john-gruber.md) - creator of Markdown; objected to the name Standard Markdown, 2014 [6]
 
 ## Organizations
 

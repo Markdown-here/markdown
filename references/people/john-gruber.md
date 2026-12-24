@@ -55,6 +55,8 @@ tags:
 ## People
 
 - [Aaron Swartz](aaron-swartz.md) - Markdown's first beta tester [3]
+- [Jeff Atwood](jeff-atwood.md) - CommonMark, 2014; Gruber objected to its first name, Standard Markdown
+- [Michel Fortin](michel-fortin.md) - ported Markdown to PHP
 
 ## Notes
 

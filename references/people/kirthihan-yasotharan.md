@@ -44,6 +44,11 @@ Developer in Germany who works on [Zettlr](../tools/zettlr.md), a Markdown edito
 
 - Developer, [Zettlr](../tools/zettlr.md) [1]
 
+## People
+
+- [Hendrik Erz](hendrik-erz.md) - Zettlr founder and project lead
+- [Artem Barinov](artem-barinov.md) - Zettlr product designer
+
 ## Notes
 
 - 

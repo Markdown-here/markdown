@@ -13,7 +13,7 @@ country: Switzerland
 state: active
 source: tools/nodes
 added: 2026-12-14
-updated: 2026-12-22
+updated: 2026-12-24
 organizations:
   - werk-42
 tags:
@@ -42,7 +42,8 @@ Part of the [Werk 42](../organizations/werk-42.md) team that makes [Nodes](../to
 
 ## People
 
--
+- [Nicolas von Mallinckrodt](nicolas-von-mallinckrodt.md) - Nodes maker
+- [Luca Chen](luca-chen.md) - Nodes maker
 
 ## Notes
 

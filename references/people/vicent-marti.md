@@ -16,7 +16,7 @@ featured: yes
 featured_order: 8
 tagline: Sundown, Redcarpet
 added: 2026-12-13
-updated: 2026-12-23
+updated: 2026-12-24
 organizations:
   - commonmark
   - github
@@ -59,6 +59,10 @@ Systems engineer, known as vmg, who worked at [GitHub](../organizations/github.m
 ## People
 
 - [John MacFarlane](john-macfarlane.md), [David Greenspan](david-greenspan.md), [Neil Williams](neil-williams.md), [Benjamin Dumke-von der Ehe](benjamin-dumke-von-der-ehe.md) - CommonMark, 2014
+- [Natasha Kerensikova](natasha-kerensikova.md) - wrote Upskirt, which Sundown is built from
+- [Jeff Atwood](jeff-atwood.md) - CommonMark, 2014
+- [Kārlis Gaņģis](karlis-gangis.md) - cmark author
+- [Nick Wellnhofer](nick-wellnhofer.md) - cmark author
 
 ## Organizations
 

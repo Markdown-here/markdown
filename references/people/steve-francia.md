@@ -17,7 +17,7 @@ state: active
 featured: no
 source: tools/hugo
 added: 2026-12-22
-updated:
+updated: 2026-12-24
 organizations:
   - 
 tags:
@@ -54,7 +54,7 @@ Open source developer who created [Hugo](../tools/hugo.md) in 2013, along with t
 
 ## People
 
-- 
+- [Bjørn Erik Pedersen](bjorn-erik-pedersen.md) - Hugo lead developer
 
 ## Notes
 

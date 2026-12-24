@@ -16,7 +16,7 @@ country: Germany
 state: active
 source: tools/nodes
 added: 2026-12-14
-updated: 2026-12-19
+updated: 2026-12-24
 organizations:
   - werk-42
 tags:
@@ -48,7 +48,8 @@ Runs [Werk 42](../organizations/werk-42.md) in Munich and is the developer of [N
 
 ## People
 
--
+- [Luca Chen](luca-chen.md) - Nodes maker
+- [Xander](xandaaaa.md) - Nodes maker
 
 ## Notes
 

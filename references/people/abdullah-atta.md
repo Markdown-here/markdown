@@ -12,7 +12,7 @@ x_id: thecodrr
 state: active
 source: https://www.noteapps.ca/
 added: 2026-11-29
-updated: 2026-12-06
+updated: 2026-12-24
 organizations:
   - 
 tags:
@@ -39,7 +39,7 @@ tags:
 
 ## People
 
--
+- [Ammar Ahmed](ammar-ahmed.md) - Notesnook developer
 
 ## Notes
 

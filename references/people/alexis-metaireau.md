@@ -15,7 +15,7 @@ country: France
 state: active
 source: tools/pelican
 added: 2026-12-18
-updated: 2026-12-19
+updated: 2026-12-24
 organizations:
   - 
 tags:
@@ -46,7 +46,7 @@ French developer who created [Pelican](../tools/pelican.md) in 2010 and worked o
 
 ## People
 
-- 
+- [Justin Mayer](justin-mayer.md) - Pelican lead maintainer
 
 ## Notes
 

@@ -18,7 +18,7 @@ featured: yes
 featured_order: 9
 tagline: CommonMark
 added: 2026-12-13
-updated: 2026-12-19
+updated: 2026-12-24
 organizations:
   - commonmark
 tags:
@@ -62,6 +62,9 @@ CommonMark co-founder. Before CommonMark, he co-founded AppJet, which created th
 ## People
 
 - [John MacFarlane](john-macfarlane.md), [Vicent Martí](vicent-marti.md), [Neil Williams](neil-williams.md), [Benjamin Dumke-von der Ehe](benjamin-dumke-von-der-ehe.md) - CommonMark, 2014
+- [Jeff Atwood](jeff-atwood.md) - CommonMark, 2014
+- [Kārlis Gaņģis](karlis-gangis.md) - cmark author
+- [Nick Wellnhofer](nick-wellnhofer.md) - cmark author
 
 ## Organizations
 
