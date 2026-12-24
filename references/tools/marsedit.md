@@ -43,6 +43,7 @@ Mac app for writing, previewing, and publishing blog posts to WordPress, Tumblr,
 4. [Interview With Daniel Jalkut from Red Sweater Software](https://www.macstories.net/stories/red-sweater-daniel-interview/), Federico Viticci, MacStories - Interview
 5. [Episode 5: Brent Simmons](https://bitsplitting.org/podcast/episode-5-brent-simmons/), Bitsplitting, 2013 - Podcast
 6. [MarsEdit blogging software changes hands](https://www.macworld.com/article/183644/marsedit-2.html), Peter Cohen, Macworld, 2007-02-21 - Article
+7. [App Store](https://apps.apple.com/us/app/marsedit-5-blog-editor/id6444836021)
 
 ## People
 
