@@ -9,7 +9,7 @@ email: info@hyperdeck.io
 organizations:
   - 
 people:
-  - 
+  - ben-terhechte
 integrations:
   - 
 state: active
@@ -35,6 +35,10 @@ Presentation app for the Mac: type slides in Markdown, then style and animate th
 ## References
 
 1. <https://hyperdeck.io/>
+
+## People
+
+- [Ben Terhechte](../people/ben-terhechte.md) - maker
 
 ## Notes
 

@@ -3088,6 +3088,34 @@
   },
   {
     "type": "Person",
+    "first_name": "Ben",
+    "last_name": "Terhechte",
+    "aliases": [],
+    "slug": "ben-terhechte",
+    "url": "https://ben.terhech.de/",
+    "email": "terhechte@gmail.com",
+    "image": "/media/people/ben-terhechte.jpg",
+    "github_id": "terhechte",
+    "linkedin_id": "benediktterhechte",
+    "x_id": "terhechte",
+    "mastodon": "https://mastodon.social/@terhechte",
+    "city": "Hamburg",
+    "country": "Germany",
+    "state": "active",
+    "featured": false,
+    "source": "tools/hyperdeck",
+    "added": "2026-12-24",
+    "updated": "",
+    "organizations": [],
+    "tags": [
+      "developer"
+    ],
+    "id": "people/ben-terhechte",
+    "title": "Ben Terhechte",
+    "path": "references/people/ben-terhechte.md"
+  },
+  {
+    "type": "Person",
     "first_name": "Benjamin",
     "last_name": "Dumke-von der Ehe",
     "aliases": [
@@ -14916,7 +14944,9 @@
     "url": "https://hyperdeck.io/",
     "email": "info@hyperdeck.io",
     "organizations": [],
-    "people": [],
+    "people": [
+      "ben-terhechte"
+    ],
     "integrations": [],
     "state": "active",
     "source": "tools/deckless",
