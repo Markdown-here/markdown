@@ -97,6 +97,7 @@
   {{- $urls = $uniq -}}
   {{- $links := slice -}}
   {{- $wide := slice -}}
+  {{- $phoneFirst := "" -}}
   {{- $all := slice -}}
   {{- /* The entry's own site shows just its domain; the link keeps the full URL */ -}}
   {{- range $urls }}
@@ -113,6 +114,13 @@
          under the photo or logo (see below) */ -}}
     {{- if or $long $rating (eq . $appStore) (eq . ($.Params.url | default "")) (hasPrefix . "mailto:") }}{{ $wide = $wide | append $link }}{{ else }}{{ $links = $links | append $link }}{{ end -}}
     {{- $all = $all | append $link -}}
+    {{- /* On phones a long website address starts below the logo. The store link would
+         follow it down and leave an empty space, so it gets a phone-only copy beside
+         the logo, and this one shows on wider screens only */ -}}
+    {{- if and $appStore (eq . $appStore) (ne . ($.Params.url | default "")) (gt (strings.RuneCount (strings.TrimPrefix "www." (urls.Parse ($.Params.url | default "")).Host)) 20) -}}
+      {{- $phoneFirst = $link -}}
+      {{- $wide = $wide | first (sub (len $wide) 1) | append (printf `<span class="mdh-desktop-only">%s</span>` $link) -}}
+    {{- end -}}
   {{- end -}}
 
   {{- /* The cached logo (media/logos/<kind>/<slug>.*), shown at the top right
@@ -141,6 +149,9 @@
     {{- end }}
     {{- /* The picture comes first so that on phones it floats right and the
          rows under it use the full width of the box */ -}}
+    {{- with $phoneFirst }}
+    <p class="mdh-links mdh-phone-only">{{ . | safeHTML }}</p>
+    {{- end }}
     {{- with $links }}
     <p class="mdh-links">{{ delimit . "" | safeHTML }}</p>
     {{- end }}
