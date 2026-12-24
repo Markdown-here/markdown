@@ -290,6 +290,7 @@ To add one, save it in its section's folder as `<slug>.svg`, `<slug>.png`, or `<
 | ufocus |  |
 | ulysses | <https://ulysses.app/assets/images/favicon/apple-touch-icon.png?v1> |
 | upnote |  |
+| valutorio | <https://valutorio.com/img/icon-480.png> |
 | vb-notes |  |
 | verso-writer |  |
 | voiden | <https://voiden.md/icon-192.png> |

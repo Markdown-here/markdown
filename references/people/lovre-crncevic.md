@@ -13,7 +13,7 @@ city: Frankfurt
 country: Germany
 state: active
 source: tools/editorio
-card: Software engineer in Frankfurt who created Editorio, a Markdown and code editor for the Mac.
+card: Software engineer in Frankfurt who created the Markdown apps Editorio and Valutorio.
 added: 2026-12-24
 updated: 
 organizations:
@@ -30,7 +30,7 @@ tags:
 >
 > From [1]
 
-Created [Editorio](../tools/editorio.md), a Markdown and code editor for the Mac. [1]
+Created [Editorio](../tools/editorio.md), a Markdown and code editor for the Mac, and [Valutorio](../tools/valutorio.md), a Markdown knowledge base for Mac and iPhone. [1]
 
 ## References
 
@@ -40,10 +40,12 @@ Created [Editorio](../tools/editorio.md), a Markdown and code editor for the Mac
 ## Products
 
 - [Editorio](../tools/editorio.md) - App
+- [Valutorio](../tools/valutorio.md) - App
 
 ## Positions
 
 - Creator, [Editorio](../tools/editorio.md) [1]
+- Creator, [Valutorio](../tools/valutorio.md) [1]
 
 ## People
 

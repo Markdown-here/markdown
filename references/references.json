@@ -6493,7 +6493,7 @@
     "country": "Germany",
     "state": "active",
     "source": "tools/editorio",
-    "card": "Software engineer in Frankfurt who created Editorio, a Markdown and code editor for the Mac.",
+    "card": "Software engineer in Frankfurt who created the Markdown apps Editorio and Valutorio.",
     "added": "2026-12-24",
     "updated": "",
     "organizations": [],
@@ -22893,6 +22893,35 @@
     "featured": false,
     "id": "tools/upnote",
     "path": "references/tools/upnote.md"
+  },
+  {
+    "type": "App",
+    "slug": "valutorio",
+    "title": "Valutorio",
+    "aliases": [],
+    "url": "https://valutorio.com/",
+    "organizations": [],
+    "people": [
+      "lovre-crncevic"
+    ],
+    "integrations": [],
+    "state": "active",
+    "source": "people/lovre-crncevic",
+    "added": "2026-12-24",
+    "updated": "",
+    "tags": [
+      "tool",
+      "notes",
+      "editor",
+      "macos",
+      "ios",
+      "swift",
+      "rust",
+      "freemium"
+    ],
+    "featured": false,
+    "id": "tools/valutorio",
+    "path": "references/tools/valutorio.md"
   },
   {
     "type": "App",
