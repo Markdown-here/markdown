@@ -38,7 +38,7 @@ Notes, databases, tasks, and calendars in one app, all stored as Markdown files 
 
 Open source (AGPL-3.0) for Windows, macOS, and Linux. The Android and iOS apps are in beta. [1] [2]
 
-Made in Germany by [Marco Kammradt](../people/marco-kammradt.md). [3]
+Made in Germany.
 
 ## Quotes
 
