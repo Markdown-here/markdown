@@ -221,6 +221,7 @@ To add one, save it in its section's folder as `<slug>.svg`, `<slug>.png`, or `<
 | pellet | <https://getpellet.app/favicon.svg> |
 | php-markdown |  |
 | pilcrowmd |  |
+| plainva |  |
 | pocketmark |  |
 | poe | <https://poemd.dev/apple-touch-icon.png> |
 | python-markdown |  |

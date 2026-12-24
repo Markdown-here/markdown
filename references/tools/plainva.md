@@ -17,7 +17,7 @@ integrations:
 state: active
 source: "c:\notes"
 added: 2026-11-29
-updated: 2026-12-06
+updated: 2026-12-23
 tags:
   - tool
   - notes
