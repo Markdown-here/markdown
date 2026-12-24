@@ -27,7 +27,7 @@ tags:
 
 ## Summary
 
-[Ahmet Bektes](../people/ahmet-bektes.md)'s free Mac editor for one Markdown file at a time. The live preview keeps the `##` and `**` markers on the page in a lighter ink and hides them once the cursor moves away, so there is no second pane. It has a read-only folder panel, light and dark themes, GFM tables, callouts, Apple's Writing Tools, and export to HTML and PDF. No telemetry or accounts. A fork of omawrite. Needs macOS 26 or later on Apple silicon. [1] [2]
+[Ahmet Bektes](../people/ahmet-bektes.md)'s free Mac editor for one Markdown file at a time. The live preview keeps the `##` and `**` markers on the page in a lighter ink and hides them once the cursor moves away, so there is no second pane. It has a read-only folder panel, light and dark themes, GFM tables, callouts, Apple's Writing Tools, and export to HTML and PDF. No telemetry or accounts. A fork of omawrite. [1] [2]
 
 ## Quotes
 

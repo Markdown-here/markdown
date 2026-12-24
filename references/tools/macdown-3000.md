@@ -27,7 +27,7 @@ tags:
 
 ## Summary
 
-[Schuyler Erle](../people/schuyler-erle.md)'s continuation of [MacDown](macdown.md), kept up to date for current macOS on Apple silicon and Intel Macs. Live preview as you type, GitHub Flavored Markdown, and export to HTML or PDF. Free under the MIT License. [1] [2]
+[Schuyler Erle](../people/schuyler-erle.md)'s continuation of [MacDown](macdown.md), kept up to date for current Macs. Live preview as you type, GitHub Flavored Markdown, and export to HTML or PDF. Free under the MIT License. [1] [2]
 
 Donations pay for the Apple developer license, and anything beyond the upkeep goes to the Signal Foundation. [1]
 

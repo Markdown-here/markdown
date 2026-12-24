@@ -58,4 +58,4 @@ Reading is free. Editing, export, themes, and presentation mode come with a one-
 
 ## Notes
 
-- Needs macOS 11 or later (Apple silicon or Intel), or Windows 10 (1809) or 11, where it's also in the Microsoft Store. Linux builds come as `.deb`, `.rpm`, and AppImage for x64 and ARM. [1]
+- The Windows version is also in the Microsoft Store. Linux builds come as `.deb`, `.rpm`, and AppImage. [1]

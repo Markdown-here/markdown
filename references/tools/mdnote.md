@@ -27,7 +27,7 @@ tags:
 
 ## Summary
 
-WYSIWYG Markdown editor for Android and Windows 10, with view and edit modes. Files stay on your device.
+WYSIWYG Markdown editor for Android and Windows, with view and edit modes. Files stay on your device.
 
 ## Quotes
 
@@ -36,7 +36,3 @@ WYSIWYG Markdown editor for Android and Windows 10, with view and edit modes. Fi
 ## References
 
 1. <https://alekseychan.github.io/mdNote/>
-
-## Notes
-
-- It targets Android 4 and later.

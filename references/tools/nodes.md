@@ -32,7 +32,7 @@ tags:
 
 Markdown writing app for the Mac where every note is a node. You link notes with `[[double brackets]]`, tag them, and search them on your own machine, then see them as a graph, a timeline, or grouped by tag. Notes are plain files in a folder, with no account or cloud sync. The editor is [swift-markdown-engine](swift-markdown-engine.md), which [Werk 42](../organizations/werk-42.md) made for Nodes and released as open source. [1] [2] [3]
 
-Free to try on the Mac App Store, with a one-time unlock. Needs macOS 14. [2]
+Free to try on the Mac App Store, with a one-time unlock. [2]
 
 ## Quotes
 

@@ -29,7 +29,7 @@ tags:
 
 ## Summary
 
-[Tanay Pant](../people/tanay-pant.md)'s offline-first Markdown notes app for the desktop. Besides notes, it has a task dashboard with deadlines, a knowledge graph, flashcards, interactive diagrams, encrypted private notes, and version history kept in Git. Builds are for Apple silicon Macs and Arch Linux. [1]
+[Tanay Pant](../people/tanay-pant.md)'s offline-first Markdown notes app for the desktop. Besides notes, it has a task dashboard with deadlines, a knowledge graph, flashcards, interactive diagrams, encrypted private notes, and version history kept in Git. Builds are for macOS and Arch Linux. [1]
 
 ## Quotes
 

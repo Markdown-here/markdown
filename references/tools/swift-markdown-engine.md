@@ -33,7 +33,7 @@ tags:
 
 ## Summary
 
-Swift package that gives a Mac app a native Markdown editor that styles text as you type. It is the editor inside [Nodes](nodes.md), and [EdgeMark](edgemark.md) is built on it too. It handles wiki links, image embeds, GFM tables, task lists, LaTeX, and code blocks with syntax highlighting, and you can add your own syntax. Made by [Werk 42](../organizations/werk-42.md). Apache 2.0 license, needs macOS 14. [1] [2]
+Swift package that gives a Mac app a native Markdown editor that styles text as you type. It is the editor inside [Nodes](nodes.md), and [EdgeMark](edgemark.md) is built on it too. It handles wiki links, image embeds, GFM tables, task lists, LaTeX, and code blocks with syntax highlighting, and you can add your own syntax. Made by [Werk 42](../organizations/werk-42.md). Apache 2.0 license. [1] [2]
 
 ## Quotes
 

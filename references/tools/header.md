@@ -33,7 +33,7 @@ A Mac app for notes, meetings, and research that works on a plain folder of Mark
 
 You can edit in rich or raw Markdown, keep notes in a local folder, iCloud Drive, Dropbox, or an Obsidian vault, and link notes with backlinks, a graph, and a canvas. It also records and transcribes meetings on the Mac, captures quick notes, keeps history, and exports to PDF, HTML, Word, PowerPoint, and more. AI features are optional and use your own provider key, Ollama, or Apple Intelligence. [1]
 
-Made by [Morrowfield Labs](../organizations/morrowfield-labs.md). Needs macOS 14.4 or later, on Apple silicon or Intel. Free during the public beta, with pricing to come for the full version. In TestFlight and the App Store it's called HeaderNotes. [1]
+Made by [Morrowfield Labs](../organizations/morrowfield-labs.md). Free during the public beta, with pricing to come for the full version. In TestFlight and the App Store it's called HeaderNotes. [1]
 
 ## Quotes
 

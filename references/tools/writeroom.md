@@ -28,7 +28,7 @@ tags:
 
 Full-screen, distraction-free writing app for the Mac. It uses Markdown that formats as you type, with headings, lists, tables, footnotes, folding, [Mermaid](mermaid.md) diagrams, and typeset math. Focus and typewriter modes, a split editor, and themes. Exports to Word, rich text, and HTML, and can be automated with AppleScript, Shortcuts, or the command line. Made by [Jesse Grosjean](../people/jesse-grosjean.md).
 
-Free trial, then paid. Needs macOS 15.6 or later.
+Free trial, then paid.
 
 ## Quotes
 

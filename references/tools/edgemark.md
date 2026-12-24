@@ -29,7 +29,7 @@ tags:
 
 ## Summary
 
-Mac Markdown notes in a panel that slides in from the screen edge, made by [Ender Wang](../people/ender-wang.md) as an open-source take on SideNotes. Notes are plain `.md` files on disk, so any editor or sync service can use them. The editor is native, built on [swift-markdown-engine](swift-markdown-engine.md), the same engine inside [Nodes](nodes.md). It has wiki links, task lists, tables, LaTeX, inline images, slash commands, and color tags. Needs macOS 15.7. [1]
+Mac Markdown notes in a panel that slides in from the screen edge, made by [Ender Wang](../people/ender-wang.md) as an open-source take on SideNotes. Notes are plain `.md` files on disk, so any editor or sync service can use them. The editor is native, built on [swift-markdown-engine](swift-markdown-engine.md), the same engine inside [Nodes](nodes.md). It has wiki links, task lists, tables, LaTeX, inline images, slash commands, and color tags. [1]
 
 ## Quotes
 

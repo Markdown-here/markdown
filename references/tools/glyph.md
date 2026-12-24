@@ -32,7 +32,7 @@ tags:
 
 ## Summary
 
-[Karat Sidhu](../people/karat-sidhu.md)'s local-first Markdown notes app for Apple Silicon Macs. Notes stay as plain `.md` files in folders you pick, with no account and no server. You get a WYSIWYG editor or a raw source mode with optional Vim keys, wikilinks, tasks, table views over notes, a link graph, Excalidraw drawings, and optional Git sync. The AI features are off unless you set them up: chat with your notes through OpenAI, Anthropic, Gemini, OpenRouter, Ollama, or any OpenAI-compatible endpoint, or run coding agents like Claude Code from inside the app. Built with Tauri, Rust, and React. [1] [2]
+[Karat Sidhu](../people/karat-sidhu.md)'s local-first Markdown notes app for the Mac. Notes stay as plain `.md` files in folders you pick, with no account and no server. You get a WYSIWYG editor or a raw source mode with optional Vim keys, wikilinks, tasks, table views over notes, a link graph, Excalidraw drawings, and optional Git sync. The AI features are off unless you set them up: chat with your notes through OpenAI, Anthropic, Gemini, OpenRouter, Ollama, or any OpenAI-compatible endpoint, or run coding agents like Claude Code from inside the app. Built with Tauri, Rust, and React. [1] [2]
 
 Official builds cost a one-time fee after a 7-day trial, sold through Gumroad. The source is AGPL-3.0, so you can build it yourself for free. [1] [2]
 

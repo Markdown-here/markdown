@@ -36,7 +36,7 @@ Native outliner for Mac, iPhone, and iPad. Notes, drafts, and tasks live in one 
 
 The outline is stored on your devices and syncs through your own iCloud account, with no Kosshi account. Dated tags sync with Apple Reminders or Calendar. Tested on outlines of over 100,000 rows. [1] [3]
 
-7-day free trial, then US$24.99 once for Mac, iPhone, and iPad. Needs macOS 14 or iOS and iPadOS 17. [3] [4]
+7-day free trial, then US$24.99 once for Mac, iPhone, and iPad. [3] [4]
 
 ## Quotes
 

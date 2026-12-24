@@ -28,7 +28,7 @@ tags:
 
 ## Summary
 
-WYSIWYG Markdown editor that Paul Thurrott vibe-coded with Google Antigravity alongside *The Markdown Book*. It formats blocks as you type and handles task lists, tables, code blocks, and LaTeX math, with Focus and Typewriter modes and export to HTML or PDF. Installers for Windows and Mac (Apple silicon) are on GitHub, and the Android version can be side-loaded. [1] [2] [3]
+WYSIWYG Markdown editor that Paul Thurrott vibe-coded with Google Antigravity alongside *The Markdown Book*. It formats blocks as you type and handles task lists, tables, code blocks, and LaTeX math, with Focus and Typewriter modes and export to HTML or PDF. Installers for Windows and Mac are on GitHub, and the Android version can be side-loaded. [1] [2] [3]
 
 ## Quotes
 

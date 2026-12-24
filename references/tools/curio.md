@@ -29,7 +29,7 @@ tags:
 
 A freeform notebook for the Mac: idea spaces that mix text, mind maps, lists, tables, Kanban boards, and annotated PDFs. Text figures can be Markdown, with tables, checklists, callouts, LaTeX, and [Mermaid](mermaid.md) diagrams, and it imports and exports Markdown. It can also keep text in sync with Markdown files on disk. Pro adds a command-line tool and an MCP server. Made by [Zengobi](../organizations/zengobi.md), founded by [George Browning](../people/george-browning.md), who began building it in 2002. The first version came out in 2004. [2]
 
-Free for up to 5 idea spaces. Paid tiers are a one-time license or an App Store subscription. Needs macOS 15 or later.
+Free for up to 5 idea spaces. Paid tiers are a one-time license or an App Store subscription.
 
 ## Quotes
 

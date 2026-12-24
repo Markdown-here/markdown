@@ -34,7 +34,7 @@ Desktop Markdown editor laid out like a word processor. A Word-style ribbon form
 
 The AI assistant is off until you turn it on in Settings. It then looks for local engines like Ollama and LM Studio on your machine, or you point it at any OpenAI-compatible endpoint. Without one of those, there are no AI features. The app sends no telemetry and has no cloud service. [1] [2]
 
-Free to download and use, for Windows (Microsoft Store, `.msi`, or zip), macOS on Apple silicon (`.dmg` or `.app`), and Linux (tarball or Flatpak). The site names no license and links no source code, only a GitHub repo for release downloads, so it isn't tagged open source. Version 1.1.0 at the time of writing. Built with Go, Wails 3, and Svelte 5. [1] [2] [3]
+Free to download and use, for Windows (Microsoft Store, `.msi`, or zip), macOS (`.dmg` or `.app`), and Linux (tarball or Flatpak). The site names no license and links no source code, only a GitHub repo for release downloads, so it isn't tagged open source. Version 1.1.0 at the time of writing. Built with Go, Wails 3, and Svelte 5. [1] [2] [3]
 
 ## Quotes
 
@@ -61,4 +61,3 @@ Free to download and use, for Windows (Microsoft Store, `.msi`, or zip), macOS o
 ## Notes
 
 - No company or people are named. The site credits the "Antalogy Team" and gives `info@antalogy.com` as the contact. [1] [2]
-- The macOS builds are Apple silicon only. No Intel build is listed. [1]

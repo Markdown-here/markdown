@@ -30,7 +30,7 @@ tags:
 
 ## Summary
 
-Static site generator written in Rust that rebuilds only what a change touches. Dev mode serves exactly what production gets: cache-busted URLs, minified HTML, subsetted fonts, and optimized images. Pages are Markdown with TOML frontmatter in folder-based sections, much like [Zola](zola.md), with Jinja-like templates. It has built-in syntax highlighting, Mermaid and Pikchr diagrams, ASCII art to SVG, and Vite support. The `ddc` command runs on macOS (Apple Silicon) and Linux. [1] [2]
+Static site generator written in Rust that rebuilds only what a change touches. Dev mode serves exactly what production gets: cache-busted URLs, minified HTML, subsetted fonts, and optimized images. Pages are Markdown with TOML frontmatter in folder-based sections, much like [Zola](zola.md), with Jinja-like templates. It has built-in syntax highlighting, Mermaid and Pikchr diagrams, ASCII art to SVG, and Vite support. The `ddc` command runs on macOS and Linux. [1] [2]
 
 ## Quotes
 

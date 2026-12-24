@@ -28,7 +28,7 @@ tags:
 
 Distraction-free WYSIWYG Markdown studio for Mac. Edit the formatted page, or switch to a highlighted source view. Documents stay plain `.md` files on disk, front matter included. It has a table editor, images, code highlighting, and typewriter and focus modes. Works offline with no account. Made by [Will McGugan](../people/will-mcgugan.md).
 
-Needs an Apple silicon Mac with macOS 12 or later. Sold on the Mac App Store.
+Sold on the Mac App Store.
 
 ## Quotes
 

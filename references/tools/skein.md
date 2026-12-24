@@ -32,7 +32,7 @@ Native Mac notes app on a plain folder of `.md` files, with wikilinks, tags, and
 
 Skein has no AI of its own. Instead, [skein-skills](https://github.com/teze-ltd/skein-skills) lets coding agents and AI apps such as Claude Code, Codex, and Cursor work in a vault without breaking links: renaming a note rewrites every link to it. [3]
 
-Free, with optional donations. Needs macOS 14. A free iPhone app opens the same folder for capture and search. [1] [2]
+Free, with optional donations. A free iPhone app opens the same folder for capture and search. [1] [2]
 
 ## Quotes
 

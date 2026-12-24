@@ -26,7 +26,7 @@ tags:
 
 ## Summary
 
-Minimal, native Mac app for reading, editing, and browsing Markdown files. Free while in beta. Needs macOS Tahoe 26. Made by [Fabrizio Rinaldi](../people/fabrizio-rinaldi.md) as a side project. [1] [2]
+Minimal, native Mac app for reading, editing, and browsing Markdown files. Free while in beta. Made by [Fabrizio Rinaldi](../people/fabrizio-rinaldi.md) as a side project. [1] [2]
 
 ## Quotes
 

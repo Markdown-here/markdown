@@ -31,7 +31,7 @@ tags:
 
 A document database for the Mac that holds files of any kind, with tags, smart groups, OCR, an AI assistant, and scripting. You can write notes in it as Markdown, plain text, or rich text. DEVONthink To Go brings databases to iPhone and iPad. Made by [DEVONtechnologies](../organizations/devontechnologies.md).
 
-One-time licenses in Standard, Pro, and Server editions, with a free trial. Needs macOS Ventura or later.
+One-time licenses in Standard, Pro, and Server editions, with a free trial.
 
 ## Quotes
 

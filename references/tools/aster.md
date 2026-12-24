@@ -32,7 +32,7 @@ Markdown editor for the Mac, written in Rust by [Kumar Ujjawal](../people/kumar-
 
 Markdown renders inline as you type, with headings, emphasis, code, lists, and links styled in the editor itself rather than in a separate preview. It parses CommonMark plus the GitHub extensions: tables, footnotes, strikethrough, and task lists. A sidebar outline lists the headings, and clicking one jumps to it. There's also in-editor find, local images, and adjustable font size. [1] [2]
 
-Free and open source under the MIT license. Version 0.1.0 at the time of writing, with downloads for Apple silicon and Intel Macs. The app isn't notarized yet, so the first launch needs right-click and Open. [1] [2]
+Free and open source under the MIT license. Version 0.1.0 at the time of writing, with downloads for the Mac. The app isn't notarized yet, so the first launch needs right-click and Open. [1] [2]
 
 ## Quotes
 

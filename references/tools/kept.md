@@ -34,7 +34,7 @@ Archives your AI chats as plain Markdown files with full-text search.
 
 A Chromium browser extension pulls your conversations from ChatGPT, Claude, Gemini, Grok, and Kimi and hands them to a desktop app on your machine. The app writes one Markdown file per chat into `~/.kept/vault/`, which you can open as an Obsidian vault or in any editor. It adds local search, topic and graph views, and an MCP server so coding agents can read and search the archive. No account and no cloud sync. [1] [2]
 
-Desktop app for Windows, macOS (Apple Silicon), and Linux. The extension isn't in the Chrome Web Store yet, so you load it in developer mode. Free, MIT licensed. [1] [2]
+Desktop app for Windows, macOS, and Linux. The extension isn't in the Chrome Web Store yet, so you load it in developer mode. Free, MIT licensed. [1] [2]
 
 ## Quotes
 

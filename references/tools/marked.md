@@ -32,7 +32,7 @@ Mac app for live Markdown preview, proofreading, and export. Write in any editor
 
 Marked 3 is the current version. It adds CommonMark, GFM, and [kramdown](kramdown.md) processors alongside [MultiMarkdown](multimarkdown.md), Word export with tracked changes and comments, Word and PDF import to Markdown, [Mermaid](mermaid.md) diagrams, math, callouts, [CriticMarkup](criticmarkup.md), wiki links with backlinks, a folder review mode, and a style manager. It also previews [Scrivener](scrivener.md) projects and embedded outlines and mind maps.
 
-Needs macOS 11 or later. Subscription or a one-time unlock, from the site, the Mac App Store, or Setapp, with a free trial.
+Subscription or a one-time unlock, from the site, the Mac App Store, or Setapp, with a free trial.
 
 ## Quotes
 

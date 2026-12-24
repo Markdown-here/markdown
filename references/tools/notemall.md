@@ -31,7 +31,7 @@ Native Mac notes app on a folder of plain `.md` files with standard frontmatter,
 
 An assistant answers questions about your notes with Apple Intelligence on the Mac, and a local MCP server lets Claude and other assistants read them. Writing is off until you allow it. [1]
 
-Free, with a one-time Pro upgrade that adds the assistant, MCP, unlimited vaults, and automatic updates. Needs macOS 26. [1]
+Free, with a one-time Pro upgrade that adds the assistant, MCP, unlimited vaults, and automatic updates. [1]
 
 ## Quotes
 

@@ -27,7 +27,7 @@ tags:
 
 ## Summary
 
-Mac automation app. Macros triggered by hotkeys or typed strings can wrap a selection in Markdown, insert links, or run a whole workflow. Version 11 needs macOS 10.13 High Sierra or later. It's a one-time purchase of US$36 with a free trial. Made by [Stairways Software](../organizations/stairways-software.md) in Perth, Australia, which bought it from its original author, Michael Kamprath, in 2004. [1] [2]
+Mac automation app. Macros triggered by hotkeys or typed strings can wrap a selection in Markdown, insert links, or run a whole workflow. It's a one-time purchase of US$36 with a free trial. Made by [Stairways Software](../organizations/stairways-software.md) in Perth, Australia, which bought it from its original author, Michael Kamprath, in 2004. [1] [2]
 
 ## Quotes
 

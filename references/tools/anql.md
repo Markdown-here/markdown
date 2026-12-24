@@ -38,7 +38,7 @@ Desktop document editor for notes that need numbers. You write in plain text wit
 
 Documents live in a local SQLite database and work offline, with full-text search across all of them. You can open and save Markdown, or the app's own `.anql` format, a ZIP of the document JSON plus its embedded files. [1]
 
-Free and open source under the MIT license, for macOS (Apple silicon and Intel), Windows, and Linux. Built with Tauri, React, and the Lexical editor. Version 0.5.0 at the time of writing, still in active development. [1] [2]
+Free and open source under the MIT license, for macOS, Windows, and Linux. Built with Tauri, React, and the Lexical editor. Version 0.5.0 at the time of writing, still in active development. [1] [2]
 
 ## Quotes
 

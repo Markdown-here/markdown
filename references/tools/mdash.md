@@ -29,7 +29,7 @@ tags:
 
 Mac app that turns Markdown into PDFs laid out for paper. Page breaks never split a line or strand a heading, tables fit the page width, long code lines wrap, and links stay clickable, with a table of contents in the PDF sidebar. The preview shows the real pages as you type. It's aimed at answers pasted from AI chatbots as much as at your own `.md` files, and it can also export to Word. [1] [3]
 
-Free to download, then unlocked with a one-time purchase ($19.99 US) or a yearly plan ($14.99 US) that starts with a 7-day free trial. Needs macOS 15 or later, on Apple silicon or Intel. [1] [3]
+Free to download, then unlocked with a one-time purchase ($19.99 US) or a yearly plan ($14.99 US) that starts with a 7-day free trial. [1] [3]
 
 ## Quotes
 

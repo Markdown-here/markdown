@@ -61,5 +61,5 @@ Free on all platforms, with no subscription, in-app purchases, account, or track
 
 ## Notes
 
-- Mac version needs macOS 15 or later on Apple silicon. iPhone and iPad need iOS or iPadOS 18. A notarized Mac download is also on the site. [1]
+- A notarized Mac download is also on the site. [1]
 - The site says only "made by an independent developer in Finland". Peter Mukhortov lists Abyss as his project on his site and GitHub profile. [4] [7] [8]

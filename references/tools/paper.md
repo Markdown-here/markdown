@@ -57,5 +57,5 @@ Free to download. The Pro features are about looks rather than function, have no
 
 ## Notes
 
-- The Mac app needs macOS 12 or later. iPhone and iPad need their own Pro purchase. [3]
+- iPhone and iPad need their own Pro purchase. [3]
 - The app's About window says "Crafted in Tallinn." [1] [2]

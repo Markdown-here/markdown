@@ -53,6 +53,5 @@ It only reads from the Kobo, and keeps highlights even after they are deleted fr
 ## Notes
 
 - Free, MIT license. Not affiliated with Rakuten Kobo. [1] [2]
-- Needs a Mac with Apple silicon and macOS 13.3 or later. [2]
 - The Kobo's own export leaves out books you added yourself. Khi reads every highlight on the device. [1]
 - Built with Rust, TypeScript, and Svelte. [2]

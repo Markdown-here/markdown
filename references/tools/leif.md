@@ -33,7 +33,7 @@ tags:
 
 Native notes app for Mac, iPhone, and iPad that keeps your notes as plain `.md` files in a folder you pick. Put the folder in iCloud Drive and the notes sync across your devices. Notes tagged with a tag you choose show up on Apple Watch. It has wiki links, backlinks, a link map, daily notes, and pinned notes, and opens an Obsidian vault as it is. No plugins, no account. [1]
 
-Free while in public beta on TestFlight, for macOS, iOS, and iPadOS 26.2 or later. After the beta you pay once, with no subscription. [1]
+Free while in public beta on TestFlight, for macOS, iOS, and iPadOS. After the beta you pay once, with no subscription. [1]
 
 ## Quotes
 
