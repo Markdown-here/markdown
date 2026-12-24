@@ -14,6 +14,9 @@ city: Santa Cruz
 province: California
 country: USA
 state: active
+featured: yes
+featured_order: 9
+tagline: CommonMark
 added: 2026-12-13
 updated: 2026-12-19
 organizations:

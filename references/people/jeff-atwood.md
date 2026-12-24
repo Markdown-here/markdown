@@ -15,6 +15,9 @@ city: Alameda
 province: California
 country: USA
 state: active
+featured: yes
+featured_order: 3
+tagline: Stack Overflow, CommonMark
 added: 2026-12-13
 updated:
 organizations:

@@ -12,7 +12,7 @@ mastodon: https://mastodon.social/@DavidAnson
 bsky_id: davidanson.bsky.social
 state: active
 featured: yes
-featured_order: 8
+featured_order: 12
 tagline: markdownlint
 source: tools/markdownlint
 added: 2026-11-29

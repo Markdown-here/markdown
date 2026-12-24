@@ -12,6 +12,9 @@ github_id: vmg
 city: Madrid
 country: Spain
 state: active
+featured: yes
+featured_order: 8
+tagline: Sundown, Redcarpet
 added: 2026-12-13
 updated: 2026-12-23
 organizations:

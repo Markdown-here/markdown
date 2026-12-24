@@ -10,8 +10,7 @@ image: https://avatars.githubusercontent.com/u/40424?v=4
 linkedin_id: matthewcone
 github_id: mattcone
 state: active
-featured: yes
-featured_order: 6
+featured: no
 tagline: Markdown Guide
 source: "c:\notes"
 added: 2026-11-22
