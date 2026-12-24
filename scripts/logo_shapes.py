@@ -34,9 +34,10 @@ SVG_ICONS = ["tools/markjason", "tools/mermaid", "tools/pellet",
 ROUND_ICONS = ["organizations/freron-software",
                "organizations/rfrmd-word-labs", "tools/gnu-emacs",
                "tools/hedgedoc", "tools/inkdrop", "tools/mailmate",
-               "tools/markview", "tools/md-studio", "tools/miaoyan",
-               "tools/nuclino", "tools/paperling", "tools/quarto",
-               "tools/simplenote", "tools/tagspaces", "tools/upnote"]
+               "tools/markview", "tools/marsedit", "tools/md-studio",
+               "tools/miaoyan", "tools/nuclino", "tools/paperling",
+               "tools/quarto", "tools/simplenote", "tools/tagspaces",
+               "tools/upnote"]
 
 # Wide marks with their own background baked in, so the space above and
 # below them stays see-through
