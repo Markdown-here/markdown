@@ -15,7 +15,7 @@ integrations:
 state: active
 source: https://md-handbook.com/markdown-editors/
 added: 2026-12-07
-updated: 2026-12-11
+updated: 2026-12-23
 tags:
   - tool
   - editor
@@ -23,6 +23,7 @@ tags:
   - macos
   - linux
   - free
+  - rust
   - open-source
 ---
 

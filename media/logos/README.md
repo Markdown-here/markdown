@@ -209,6 +209,7 @@ To add one, save it in its section's folder as `<slug>.svg`, `<slug>.png`, or `<
 | octarine | <https://octarine.app/img/meta/apple-touch-icon.png> |
 | openknowledge | <https://openknowledge.ai/marketing-assets/ok-logo.png> |
 | openmarkdown | <https://openmarkdown.dev/assets/apple-touch-icon.png> |
+| oryx |  |
 | otterwiki | <https://otterwiki.com/static/img/otterhead-up-180.png> |
 | outl | <https://outl.app/apple-touch-icon.png> |
 | pandoc | <https://pandoc.org/pandoc-icon.svg?v=20261007184000> |

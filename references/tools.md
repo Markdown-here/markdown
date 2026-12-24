@@ -298,7 +298,7 @@ Editors, converters, libraries, and services. 418 entries, last updated 2026-12-
 | [Octarine](tools/octarine.md) | App | active | `#notes` `#macos` `#paid` | <https://octarine.app/> |
 | [OpenKnowledge](tools/openknowledge.md) | App | active | `#editor` `#ai` `#typescript` | <https://openknowledge.ai/> |
 | [OpenMarkdown](tools/openmarkdown.md) | App | active | `#editor` `#ai` | <https://openmarkdown.dev/> |
-| [Oryx](tools/oryx.md) | App | active | `#editor` `#windows` `#macos` `#linux` `#free` `#open-source` | <https://github.com/wmahfoudh/oryx> |
+| [Oryx](tools/oryx.md) | App | active | `#editor` `#windows` `#macos` `#linux` `#free` `#rust` `#open-source` | <https://github.com/wmahfoudh/oryx> |
 | [Otterly](tools/otterly.md) | App | active | `#notes` `#typescript` `#open-source` | <https://github.com/ajkdrag/otterly> |
 | [outl](tools/outl.md) | App | active | `#cli` `#notes` `#open-source` | <https://outl.app/> |
 | [Pandoc](tools/pandoc.md) | App | active | `#converter` `#cli` `#windows` `#macos` `#linux` `#open-source` | <https://pandoc.org/> |
