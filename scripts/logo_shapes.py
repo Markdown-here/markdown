@@ -32,7 +32,8 @@ SVG_ICONS = ["tools/markjason", "tools/markset", "tools/mermaid",
 
 # PNG icons that need no tile but whose soft shadow, spiky edge, or open shape
 # keeps the check below from spotting them
-ROUND_ICONS = ["organizations/freron-software",
+ROUND_ICONS = ["organizations/agile-tortoise",
+               "organizations/freron-software",
                "organizations/rfrmd-word-labs", "tools/gnu-emacs",
                "tools/hedgedoc", "tools/inkdrop", "tools/mailmate",
                "tools/markview", "tools/marsedit", "tools/md-studio",
