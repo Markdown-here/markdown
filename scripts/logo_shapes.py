@@ -26,28 +26,25 @@ LOGOS = ROOT / "media" / "logos"
 OUT = LOGOS / "icons.json"
 
 # Pillow can't read SVGs, so list the ones that are full app icons by hand
-SVG_ICONS = ["tools/futo-notes", "tools/kolada", "tools/markjason",
-             "tools/markset", "tools/mermaid", "tools/nodes", "tools/pellet",
-             "tools/solomd", "tools/tangent-notes", "tools/tine",
-             "tools/trilium-notes", "tools/vscodium"]
+SVG_ICONS = ["tools/kolada", "tools/markjason", "tools/markset",
+             "tools/mermaid", "tools/nodes", "tools/pellet", "tools/solomd",
+             "tools/tangent-notes", "tools/tine", "tools/trilium-notes",
+             "tools/vscodium"]
 
 # PNG icons that need no tile but whose soft shadow, spiky edge, or open shape
 # keeps the check below from spotting them
 ROUND_ICONS = ["organizations/agile-tortoise", "organizations/freron-software",
                "organizations/rfrmd-word-labs",
-               "organizations/white-magic-software",
-               "resources/markdown-in-onedrive-and-sharepoint", "tools/affine",
-               "tools/binderus", "tools/blackbear", "tools/coffee",
-               "tools/drafting", "tools/effie", "tools/fsnotes",
-               "tools/gnu-emacs", "tools/haptic", "tools/hedgedoc",
-               "tools/inkdrop", "tools/kuku", "tools/mailmate",
-               "tools/markdownmate", "tools/markschrift", "tools/markview",
-               "tools/marsedit", "tools/masscode", "tools/md-studio",
-               "tools/miaoyan", "tools/noteapps", "tools/notenik",
-               "tools/nuclino", "tools/paperling", "tools/quarto",
-               "tools/scratch", "tools/simplenote", "tools/siyuan",
-               "tools/tagspaces", "tools/tolaria", "tools/upnote",
-               "tools/vs-code"]
+               "organizations/white-magic-software", "tools/acreom",
+               "tools/affine", "tools/binderus", "tools/blackbear",
+               "tools/drafting", "tools/fsnotes", "tools/gnu-emacs",
+               "tools/haptic", "tools/hedgedoc", "tools/inkdrop",
+               "tools/mailmate", "tools/markview", "tools/marsedit",
+               "tools/masscode", "tools/md-studio", "tools/miaoyan",
+               "tools/notenik", "tools/nuclino", "tools/paperling",
+               "tools/quarto", "tools/scratch", "tools/simplenote",
+               "tools/siyuan", "tools/tagspaces", "tools/tolaria",
+               "tools/upnote", "tools/vs-code"]
 
 # Wide marks with their own background baked in, so the space above and
 # below them stays see-through
