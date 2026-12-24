@@ -6,7 +6,8 @@
   A bullet becomes a card when it starts with a link to a published entry:
     - [Pandoc](../tools/pandoc.md) - App
   Two or more names on one bullet, "[A](a.md), [B](b.md) - role", get a card
-  each with the same role. Everything else (outside links, names without an
+  each with the same role. Citation numbers like [3] are left off the role: they
+  stay in the source and in the page's text. Everything else (outside links, names without an
   entry) stays a bullet, below the cards. Text before the first bullet stays
   above them.
 
@@ -38,7 +39,8 @@
       {{- $made := slice -}}
       {{- $names := 0 -}}
       {{- with findRESubmatch $bullet $line 1 -}}
-        {{- $role := index (index . 0) 2 -}}
+        {{- /* No citation numbers on cards: they can't be clicked there */ -}}
+        {{- $role := index (index . 0) 2 | replaceRE `(?:\s*\[\d+\])+([\s.,;)]|$)` "${1}" | strings.TrimSpace -}}
         {{- range findRESubmatch `\[([^\]]+)\]\(([^)\s]+)\)` (index (index . 0) 1) -1 -}}
           {{- $names = add $names 1 -}}
           {{- $name := index . 1 -}}
