@@ -7603,6 +7603,36 @@
   },
   {
     "type": "Person",
+    "first_name": "Nizar",
+    "last_name": "Ismail",
+    "aliases": [
+      "doctorniz"
+    ],
+    "slug": "nizar-ismail",
+    "url": "",
+    "image": "/media/people/nizar-ismail.jpg",
+    "email": "niz.ismail@gmail.com",
+    "github_id": "doctorniz",
+    "linkedin_id": "nizar-ismail-35767034",
+    "city": "Brisbane",
+    "province": "Queensland",
+    "country": "Australia",
+    "state": "active",
+    "source": "tools/mentis",
+    "added": "2026-12-24",
+    "updated": "",
+    "organizations": [],
+    "tags": [
+      "founder",
+      "developer"
+    ],
+    "featured": false,
+    "id": "people/nizar-ismail",
+    "title": "Nizar Ismail",
+    "path": "references/people/nizar-ismail.md"
+  },
+  {
+    "type": "Person",
     "first_name": "Ola",
     "last_name": "Rubaj",
     "aliases": [
@@ -18254,6 +18284,41 @@
     "featured": false,
     "id": "tools/memos",
     "path": "references/tools/memos.md"
+  },
+  {
+    "type": "App",
+    "slug": "mentis",
+    "title": "Mentis",
+    "aliases": [],
+    "url": "https://mentis.ink/",
+    "github_id": "doctorniz/mentis",
+    "organizations": [],
+    "people": [
+      "nizar-ismail"
+    ],
+    "integrations": [],
+    "state": "active",
+    "source": "https://mentis.ink/",
+    "added": "2026-12-24",
+    "updated": "",
+    "tags": [
+      "tool",
+      "editor",
+      "notes",
+      "typescript",
+      "web",
+      "windows",
+      "macos",
+      "linux",
+      "android",
+      "ios",
+      "ipados",
+      "offline",
+      "free"
+    ],
+    "featured": false,
+    "id": "tools/mentis",
+    "path": "references/tools/mentis.md"
   },
   {
     "type": "App",

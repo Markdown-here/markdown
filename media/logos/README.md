@@ -184,6 +184,7 @@ To add one, save it in its section's folder as `<slug>.svg`, `<slug>.png`, or `<
 | mdx |  |
 | memos | <https://usememos.com/brand/apple-touch-icon.png?v=celadon> |
 | merge2md |  |
+| mentis |  |
 | mermaid | <https://mermaid.js.org/favicon.svg> |
 | metn |  |
 | micromark | <https://github.com/micromark.png> (micromark's GitHub organization) |
