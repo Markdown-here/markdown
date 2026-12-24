@@ -30,8 +30,6 @@ tags:
 
 Static site generator written in Ruby that combines templates with content in Markdown, Textile, RDoc, or plain HTML. It builds menus and breadcrumb trails for you, and only regenerates the pages that changed. [1] [2] Markdown goes through [kramdown](kramdown.md) by default. [2]
 
-The last release was 1.7.3, in January 2024. [3]
-
 ## Quotes
 
 > A free, fast, powerful and extensible static website generator. Create a (or re-use an existing) website template, add a bunch of content files (in plain HTML or any markup language), throw in some assets and let webgen do the rest!

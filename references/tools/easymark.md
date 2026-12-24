@@ -45,4 +45,4 @@ Markdown parser, editor, and WebView-based viewer for Android apps, with MathJax
 
 ## Notes
 
-- Last updated around 2020; Apache-2.0 license.
+-

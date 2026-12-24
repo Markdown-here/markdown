@@ -31,7 +31,7 @@ tags:
 
 Small Markdown parser written in C, first called Upskirt (libupskirt). It only parses: your own code, called a renderer, decides what to output, so it can produce any format. Example renderers for HTML and XHTML come with it. [1]
 
-[Sundown](sundown.md), the parser [GitHub](../organizations/github.md) used for its Markdown, started from this code. [Hoedown](https://github.com/hoedown/hoedown) is a later revival of Sundown. The last release is 1.4, from June 2016. [1]
+[Sundown](sundown.md), the parser [GitHub](../organizations/github.md) used for its Markdown, started from this code. [Hoedown](https://github.com/hoedown/hoedown) is a later revival of Sundown. [1]
 
 ## References
 

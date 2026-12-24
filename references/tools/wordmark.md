@@ -26,7 +26,7 @@ tags:
 
 ## Summary
 
-Markdown editor shipped as Linux .deb and .rpm packages. Its GitHub repository holds only releases and issues; the last release was 3.1.2 in June 2022.
+Markdown editor shipped as Linux .deb and .rpm packages. Its GitHub repository holds only releases and issues.
 
 ## Quotes
 

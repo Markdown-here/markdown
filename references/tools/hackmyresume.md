@@ -51,4 +51,4 @@ Command-line résumé builder from [hacksalot](../people/hacksalot.md). Keep you
 
 ## Notes
 
-- Dormant. The last commit on both `master` and `dev` is from February 14, 2018. The latest npm release is 1.9.0-beta (February 2018).
+-

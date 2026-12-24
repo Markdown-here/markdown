@@ -30,7 +30,7 @@ tags:
 
 ## Summary
 
-Markdown word processor for Mac and Windows that hides the markup behind styles and buttons. It uses [Pandoc](pandoc.md) to export HTML, PDF, ePub, Word, and slides, and can publish to GitHub Pages. The last release, 1.5, came out in March 2018. Its maker, Text Software Limited, was dissolved in September 2018. [1] [2] [3] [4]
+Markdown word processor for Mac and Windows that hides the markup behind styles and buttons. It uses [Pandoc](pandoc.md) to export HTML, PDF, ePub, Word, and slides, and can publish to GitHub Pages. Its maker, Text Software Limited, was dissolved in September 2018. [1] [2] [3] [4]
 
 ## References
 
