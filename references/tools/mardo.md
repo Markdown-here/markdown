@@ -55,6 +55,6 @@ It follows changes live when another app saves the file, so you can watch a codi
 ## Notes
 
 - Price on 2026-12-04: the viewer is free. Mardo Pro is $29.99 USD once for Mardo 1.x, with a 14-day trial counted in days of active use. [3]
-- Needs macOS 14 or later, on Apple silicon or Intel. No account. [1]
+- No account required. [1]
 - Install with Homebrew: `brew install --cask flooflogic/tap/mardo`. Also on npm as `mardo`. [1] [2]
 - The GitHub repo holds the package, support, and issue tracker. The app's source is private. [2]
