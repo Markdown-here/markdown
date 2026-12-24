@@ -147,6 +147,7 @@ To add one, save it in its section's folder as `<slug>.svg`, `<slug>.png`, or `<
 | macdown |  |
 | macdown-3000 |  |
 | macmd-viewer | <https://macmdviewer.com/apple-icon.png?apple-icon.1k_o43dvpxi3y.png> |
+| mailmate |  |
 | margin | <https://gomargin.app/icon.png> |
 | mark-us-down |  |
 | marka | <https://marka.webcms.lu/icon.png> |

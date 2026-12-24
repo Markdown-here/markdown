@@ -5,6 +5,10 @@ title: MailMate
 aliases:
   - 
 url: https://freron.com/
+x_id: mailmateapp
+bsky_id: mailmate-app.com
+city: Copenhagen
+country: Denmark
 organizations:
   - freron-software
 people:
@@ -14,7 +18,7 @@ integrations:
 state: active
 source: https://brettterpstra.com/2026/12/01/bretts-favorites-2026/
 added: 2026-12-04
-updated: 2026-12-11
+updated: 2026-12-24
 tags:
   - tool
   - macos
@@ -37,6 +41,8 @@ A subscription after a 14-day trial. When the subscription stops, it falls back 
 
 1. <https://freron.com/>
 2. <https://freron.com/pricing/>
+3. <https://x.com/mailmateapp>
+4. <https://bsky.app/profile/mailmate-app.com>
 
 ## People
 

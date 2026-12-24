@@ -30,7 +30,8 @@ SVG_ICONS = ["tools/mermaid", "tools/pellet", "tools/trilium-notes"]
 
 # PNG icons that need no tile but whose soft shadow, spiky edge, or open shape
 # keeps the check below from spotting them
-ROUND_ICONS = ["tools/gnu-emacs", "tools/hedgedoc", "tools/inkdrop",
+ROUND_ICONS = ["organizations/freron-software", "tools/gnu-emacs",
+               "tools/hedgedoc", "tools/inkdrop", "tools/mailmate",
                "tools/markview", "tools/md-studio", "tools/nuclino",
                "tools/simplenote", "tools/tagspaces", "tools/upnote"]
 
