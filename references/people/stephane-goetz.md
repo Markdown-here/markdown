@@ -15,7 +15,6 @@ x_id: onigoetz
 city: Lausanne
 country: Switzerland
 state: active
-source: Bob
 added: 2026-12-08
 updated: 
 organizations:

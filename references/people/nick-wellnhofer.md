@@ -14,7 +14,6 @@ github_id: nwellnhof
 city: Munich
 country: Germany
 state: active
-source: Bob
 added: 2026-12-13
 updated: 2026-12-19
 organizations:

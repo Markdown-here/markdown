@@ -18,7 +18,6 @@ province: Ontario
 country: Canada
 state: active
 featured: no
-source: Bob
 added: 2026-12-11
 updated:
 organizations:

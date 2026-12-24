@@ -14,7 +14,6 @@ people:
 integrations:
   - 
 state: active
-source: Bob
 added: 2026-12-08
 updated: 
 tags:

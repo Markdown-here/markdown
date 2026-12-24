@@ -9,7 +9,6 @@ slug: natasha-kerensikova
 url: https://fossil.instinctive.eu/
 github_id: faelys
 state: active
-source: Bob
 added: 2026-12-23
 updated:
 organizations:

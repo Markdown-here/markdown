@@ -9,7 +9,6 @@ organizations:
   - microsoft
 state: active
 best_for: authoring
-source: Bob
 added: 2026-12-10
 updated:
 tags:

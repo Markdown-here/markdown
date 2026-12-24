@@ -16,7 +16,7 @@ country: Pakistan
 state: active
 source: tools/paperling
 added: 2026-12-06
-updated: 2026-12-06
+updated: 2026-12-23
 organizations:
   - 
 tags:
@@ -28,9 +28,9 @@ tags:
 
 ## Bio
 
-> Full-stack and AI engineer from Skardu, now in Islamabad, who builds desktop, mobile, and web apps, mostly in Rust and Tauri. He made [Paperling](../tools/paperling.md), a no-setup Markdown reader and editor, along with a Windows screen recorder, an MCP server for NetLogo, and a set of small single-purpose utilities. He is co-founder and CTO of VIYLSA, which builds walkable 360° venue tours with an AI guide, and is studying for a BS in Artificial Intelligence at NUTECH. [1] [2]
+> Full-stack and AI engineer from Skardu, now in Islamabad, who builds desktop, mobile, and web apps, mostly in Rust and Tauri. He made [Paperling](../tools/paperling.md), a no-setup Markdown reader and editor, along with a Windows screen recorder, an MCP server for NetLogo, and a set of small single-purpose utilities. [1] [2]
 
-> "I'm Saqlain Abbas. I'm studying Artificial Intelligence at NUTECH, Islamabad. I enjoy working with computers and creating helpful websites and tools. Some of my projects include a virtual tour of my university, a chatbot that answers questions, and a website for helping during emergencies." (his own bio, as Bob supplied it)
+> "I'm Saqlain Abbas. I'm studying Artificial Intelligence at NUTECH, Islamabad. I enjoy working with computers and creating helpful websites and tools."
 
 ## References
 

@@ -11,7 +11,6 @@ organizations:
 date: 2026-05-13
 state: active
 best_for: spec
-source: Bob
 added: 2026-12-18
 updated: 
 tags:

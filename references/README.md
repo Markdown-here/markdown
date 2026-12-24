@@ -36,7 +36,7 @@ Everything is also exported to [`references.json`](references.json) for AI agent
 | `title` | yes* | Display name (*people use `first_name` + `last_name`) |
 | `url` | yes* | Canonical link (*optional for `Person` and `Book`) |
 | `state` | yes | See states below |
-| `source` | yes | Where it came from: `personal use`, `c:\notes`, a slug like `people/john-gruber`, or a URL |
+| `source` | no | Where it came from: `personal use`, `c:\notes`, a slug like `people/john-gruber`, or a URL. Leave it out if none of those fit |
 | `added` | yes | `YYYY-MM-DD` |
 | `updated` | no | `YYYY-MM-DD` of the last meaningful change |
 | `tags` | no | List, without `#`. Obsidian shows them as `#tags` |

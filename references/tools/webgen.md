@@ -13,7 +13,6 @@ people:
 integrations:
   - kramdown
 state: stale
-source: Bob
 added: 2026-12-22
 updated: 2026-12-22
 tags:

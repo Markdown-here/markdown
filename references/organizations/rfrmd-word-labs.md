@@ -8,7 +8,6 @@ url: https://rfrmdwordlabs.com/
 province: Texas
 country: USA
 state: active
-source: Bob
 added: 2026-12-24
 updated: 
 people:

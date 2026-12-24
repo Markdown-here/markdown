@@ -15,7 +15,6 @@ city: Alameda
 province: California
 country: USA
 state: active
-source: Bob
 added: 2026-12-13
 updated:
 organizations:

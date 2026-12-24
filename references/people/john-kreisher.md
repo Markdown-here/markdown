@@ -15,7 +15,6 @@ city: Asheville
 province: North Carolina
 country: United States
 state: active
-source: Bob
 added: 2026-12-11
 updated:
 organizations:

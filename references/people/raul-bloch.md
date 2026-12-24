@@ -12,7 +12,6 @@ github_id: rblch
 city: Cologne
 country: Germany
 state: active
-source: Bob
 added: 2026-12-08
 updated: 
 organizations:

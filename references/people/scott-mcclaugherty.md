@@ -10,7 +10,6 @@ email: gamefreak4321@gmail.com
 image:
 github_id: gamefreak
 state: active
-source: Bob
 added: 2026-12-11
 updated: 2026-12-22
 organizations:

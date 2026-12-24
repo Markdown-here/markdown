@@ -1091,7 +1091,6 @@
       "vivek-maskara"
     ],
     "state": "active",
-    "source": "Bob",
     "added": "2026-12-12",
     "updated": "",
     "tags": [
@@ -1113,7 +1112,6 @@
     "country": "India",
     "state": "active",
     "featured": false,
-    "source": "Bob",
     "added": "2026-12-09",
     "updated": "",
     "people": [
@@ -1457,7 +1455,6 @@
     "province": "Texas",
     "country": "USA",
     "state": "active",
-    "source": "Bob",
     "added": "2026-12-24",
     "updated": "",
     "people": [],
@@ -2048,7 +2045,6 @@
     "country": "China",
     "state": "active",
     "featured": false,
-    "source": "Bob",
     "added": "2026-12-23",
     "updated": "",
     "people": [],
@@ -3176,7 +3172,6 @@
     "city": "Berlin",
     "country": "Germany",
     "state": "active",
-    "source": "Bob",
     "added": "2026-12-13",
     "updated": "",
     "organizations": [
@@ -3891,7 +3886,6 @@
     "email": "darren@deckless.app",
     "image": "https://deckless.app/images/darren-head.png",
     "state": "active",
-    "source": "Bob",
     "added": "2026-12-08",
     "updated": "",
     "organizations": [],
@@ -4002,7 +3996,6 @@
     "province": "California",
     "country": "USA",
     "state": "active",
-    "source": "Bob",
     "added": "2026-12-13",
     "updated": "2026-12-19",
     "organizations": [
@@ -5357,7 +5350,6 @@
     "city": "Ljubljana",
     "country": "Slovenia",
     "state": "active",
-    "source": "Bob",
     "added": "2026-12-11",
     "updated": "",
     "organizations": [],
@@ -5444,7 +5436,6 @@
     "province": "California",
     "country": "USA",
     "state": "active",
-    "source": "Bob",
     "added": "2026-12-13",
     "updated": "",
     "organizations": [
@@ -5668,7 +5659,6 @@
     "province": "North Carolina",
     "country": "United States",
     "state": "active",
-    "source": "Bob",
     "added": "2026-12-11",
     "updated": "",
     "organizations": [],
@@ -6007,7 +5997,6 @@
     "city": "Rīga",
     "country": "Latvia",
     "state": "active",
-    "source": "Bob",
     "added": "2026-12-13",
     "updated": "",
     "organizations": [],
@@ -6858,7 +6847,6 @@
     "city": "Randalstown",
     "country": "UK",
     "state": "active",
-    "source": "Bob",
     "added": "2026-12-13",
     "updated": "",
     "organizations": [
@@ -7293,7 +7281,6 @@
     "url": "https://fossil.instinctive.eu/",
     "github_id": "faelys",
     "state": "active",
-    "source": "Bob",
     "added": "2026-12-23",
     "updated": "",
     "organizations": [],
@@ -7371,7 +7358,6 @@
     "province": "California",
     "country": "USA",
     "state": "active",
-    "source": "Bob",
     "added": "2026-12-13",
     "updated": "2026-12-21",
     "organizations": [
@@ -7403,7 +7389,6 @@
     "city": "Munich",
     "country": "Germany",
     "state": "active",
-    "source": "Bob",
     "added": "2026-12-13",
     "updated": "2026-12-19",
     "organizations": [],
@@ -7523,7 +7508,6 @@
     "country": "India",
     "state": "active",
     "featured": false,
-    "source": "Bob",
     "added": "2026-12-09",
     "updated": "",
     "organizations": [
@@ -8060,7 +8044,6 @@
     "city": "Cologne",
     "country": "Germany",
     "state": "active",
-    "source": "Bob",
     "added": "2026-12-08",
     "updated": "",
     "organizations": [],
@@ -8310,7 +8293,7 @@
     "state": "active",
     "source": "tools/paperling",
     "added": "2026-12-06",
-    "updated": "2026-12-06",
+    "updated": "2026-12-23",
     "organizations": [],
     "tags": [
       "founder",
@@ -8384,7 +8367,6 @@
     "image": "",
     "github_id": "gamefreak",
     "state": "active",
-    "source": "Bob",
     "added": "2026-12-11",
     "updated": "2026-12-22",
     "organizations": [],
@@ -8738,7 +8720,6 @@
     "city": "Lausanne",
     "country": "Switzerland",
     "state": "active",
-    "source": "Bob",
     "added": "2026-12-08",
     "updated": "",
     "organizations": [],
@@ -9393,7 +9374,6 @@
     "country": "India",
     "state": "active",
     "featured": false,
-    "source": "Bob",
     "added": "2026-12-09",
     "updated": "",
     "organizations": [],
@@ -9441,7 +9421,6 @@
     "city": "Madrid",
     "country": "Spain",
     "state": "active",
-    "source": "Bob",
     "added": "2026-12-13",
     "updated": "2026-12-23",
     "organizations": [
@@ -9560,7 +9539,6 @@
     "country": "Canada",
     "state": "active",
     "featured": false,
-    "source": "Bob",
     "added": "2026-12-11",
     "updated": "",
     "organizations": [
@@ -10239,7 +10217,6 @@
     "date": "2026-05-13",
     "state": "active",
     "best_for": "spec",
-    "source": "Bob",
     "added": "2026-12-18",
     "updated": "",
     "tags": [
@@ -10352,7 +10329,6 @@
     "date": "2026-11-19",
     "state": "active",
     "best_for": "authoring",
-    "source": "Bob",
     "added": "2026-12-20",
     "updated": "",
     "tags": [
@@ -10373,7 +10349,6 @@
     "organizations": [],
     "state": "active",
     "best_for": "authoring",
-    "source": "Bob",
     "added": "2026-12-06",
     "updated": "",
     "tags": [
@@ -10626,7 +10601,6 @@
     "organizations": [],
     "state": "active",
     "best_for": "authoring",
-    "source": "Bob",
     "added": "2026-12-11",
     "updated": "2026-12-11",
     "tags": [
@@ -10650,7 +10624,6 @@
     ],
     "state": "active",
     "best_for": "authoring",
-    "source": "Bob",
     "added": "2026-12-10",
     "updated": "",
     "tags": [
@@ -10997,7 +10970,6 @@
     "date": "2025-05-27",
     "state": "active",
     "best_for": "authoring",
-    "source": "Bob",
     "added": "2026-12-11",
     "updated": "",
     "tags": [
@@ -11247,7 +11219,6 @@
     ],
     "state": "active",
     "best_for": "directory",
-    "source": "Bob",
     "added": "2026-12-11",
     "updated": "",
     "tags": [
@@ -11610,7 +11581,6 @@
     "state": "active",
     "card": "A five-day email course. You sign up with your email address to get the lessons.",
     "best_for": "authoring",
-    "source": "Bob",
     "added": "2026-12-19",
     "updated": "",
     "tags": [
@@ -12867,7 +12837,6 @@
     "integrations": [],
     "state": "active",
     "featured": false,
-    "source": "Bob",
     "added": "2026-12-20",
     "updated": "",
     "tags": [
@@ -13524,7 +13493,6 @@
     ],
     "integrations": [],
     "state": "active",
-    "source": "Bob",
     "added": "2026-12-11",
     "updated": "",
     "tags": [
@@ -14042,7 +14010,6 @@
     ],
     "integrations": [],
     "state": "active",
-    "source": "Bob",
     "added": "2026-12-11",
     "updated": "",
     "tags": [
@@ -14140,7 +14107,6 @@
     ],
     "integrations": [],
     "state": "active",
-    "source": "Bob",
     "added": "2026-12-20",
     "updated": "",
     "tags": [
@@ -14190,7 +14156,6 @@
     ],
     "integrations": [],
     "state": "active",
-    "source": "Bob",
     "added": "2026-12-18",
     "updated": "",
     "tags": [
@@ -14479,7 +14444,6 @@
     "people": [],
     "integrations": [],
     "state": "active",
-    "source": "Bob",
     "added": "2026-12-11",
     "updated": "",
     "tags": [
@@ -14575,7 +14539,6 @@
     "people": [],
     "integrations": [],
     "state": "active",
-    "source": "Bob",
     "added": "2026-12-20",
     "updated": "2026-12-20",
     "tags": [
@@ -15425,7 +15388,6 @@
     ],
     "integrations": [],
     "state": "active",
-    "source": "Bob",
     "added": "2026-12-07",
     "updated": "2026-12-07",
     "tags": [
@@ -15541,7 +15503,6 @@
     ],
     "integrations": [],
     "state": "active",
-    "source": "Bob",
     "added": "2026-12-08",
     "updated": "",
     "tags": [
@@ -16086,7 +16047,6 @@
     ],
     "integrations": [],
     "state": "active",
-    "source": "Bob",
     "added": "2026-12-07",
     "updated": "2026-12-07",
     "tags": [
@@ -16653,7 +16613,6 @@
     "people": [],
     "integrations": [],
     "state": "active",
-    "source": "Bob",
     "added": "2026-12-08",
     "updated": "",
     "tags": [
@@ -16751,7 +16710,6 @@
     "people": [],
     "integrations": [],
     "state": "active",
-    "source": "Bob",
     "added": "2026-12-11",
     "updated": "",
     "tags": [
@@ -16779,7 +16737,6 @@
     "people": [],
     "integrations": [],
     "state": "active",
-    "source": "Bob",
     "added": "2026-12-09",
     "updated": "",
     "tags": [
@@ -16810,7 +16767,6 @@
     "integrations": [],
     "state": "active",
     "featured": false,
-    "source": "Bob",
     "added": "2026-12-09",
     "updated": "",
     "tags": [
@@ -17058,7 +17014,6 @@
     "integrations": [],
     "state": "active",
     "featured": false,
-    "source": "Bob",
     "added": "2026-12-11",
     "updated": "",
     "tags": [
@@ -17106,7 +17061,6 @@
     "integrations": [],
     "state": "active",
     "featured": false,
-    "source": "Bob",
     "added": "2026-12-18",
     "updated": "",
     "tags": [
@@ -17890,7 +17844,6 @@
     "people": [],
     "integrations": [],
     "state": "active",
-    "source": "Bob",
     "added": "2026-12-07",
     "updated": "2026-12-07",
     "tags": [
@@ -17945,7 +17898,6 @@
     ],
     "integrations": [],
     "state": "active",
-    "source": "Bob",
     "added": "2026-12-11",
     "updated": "",
     "tags": [
@@ -18086,7 +18038,6 @@
     ],
     "integrations": [],
     "state": "active",
-    "source": "Bob",
     "added": "2026-12-08",
     "updated": "",
     "tags": [
@@ -19937,7 +19888,6 @@
     "people": [],
     "integrations": [],
     "state": "active",
-    "source": "Bob",
     "added": "2026-12-11",
     "updated": "",
     "tags": [
@@ -20061,7 +20011,6 @@
     "integrations": [],
     "state": "active",
     "featured": false,
-    "source": "Bob",
     "added": "2026-12-09",
     "updated": "",
     "tags": [
@@ -20156,7 +20105,6 @@
     "integrations": [],
     "state": "active",
     "featured": false,
-    "source": "Bob",
     "added": "2026-12-09",
     "updated": "",
     "tags": [
@@ -20239,7 +20187,6 @@
     ],
     "integrations": [],
     "state": "active",
-    "source": "Bob",
     "added": "2026-12-11",
     "updated": "",
     "tags": [
@@ -20763,7 +20710,6 @@
     "people": [],
     "integrations": [],
     "state": "active",
-    "source": "Bob",
     "added": "2026-12-10",
     "updated": "",
     "tags": [
@@ -20803,7 +20749,6 @@
     "integrations": [],
     "state": "active",
     "featured": false,
-    "source": "Bob",
     "added": "2026-12-19",
     "updated": "",
     "tags": [
@@ -21323,7 +21268,6 @@
     "integrations": [],
     "state": "active",
     "featured": false,
-    "source": "Bob",
     "added": "2026-12-09",
     "updated": "",
     "tags": [
@@ -21525,7 +21469,6 @@
     ],
     "integrations": [],
     "state": "stale",
-    "source": "Bob",
     "added": "2026-12-11",
     "updated": "2026-12-22",
     "tags": [
@@ -22399,7 +22342,6 @@
     "integrations": [],
     "state": "active",
     "featured": false,
-    "source": "Bob",
     "added": "2026-12-09",
     "updated": "",
     "tags": [
@@ -22672,7 +22614,6 @@
     "integrations": [],
     "state": "active",
     "featured": false,
-    "source": "Bob",
     "added": "2026-12-19",
     "updated": "",
     "tags": [
@@ -22914,7 +22855,6 @@
       "kramdown"
     ],
     "state": "stale",
-    "source": "Bob",
     "added": "2026-12-22",
     "updated": "2026-12-22",
     "tags": [
@@ -23147,7 +23087,6 @@
     "integrations": [],
     "state": "active",
     "featured": false,
-    "source": "Bob",
     "added": "2026-12-09",
     "updated": "",
     "tags": [

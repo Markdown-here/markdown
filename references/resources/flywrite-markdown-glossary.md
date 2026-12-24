@@ -10,7 +10,6 @@ organizations:
 date: 2026-11-19
 state: active
 best_for: authoring
-source: Bob
 added: 2026-12-20
 updated: 
 tags:

@@ -9,7 +9,6 @@ organizations:
   - 
 state: active
 best_for: authoring
-source: Bob
 added: 2026-12-06
 updated: 
 tags:

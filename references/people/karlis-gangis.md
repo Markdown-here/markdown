@@ -12,7 +12,6 @@ github_id: knagis
 city: Rīga
 country: Latvia
 state: active
-source: Bob
 added: 2026-12-13
 updated:
 organizations:

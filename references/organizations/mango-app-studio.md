@@ -9,7 +9,6 @@ github_id: mangoappstudio
 people:
   - vivek-maskara
 state: active
-source: Bob
 added: 2026-12-12
 updated: 
 tags:

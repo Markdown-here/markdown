@@ -13,7 +13,6 @@ integrations:
   - 
 state: active
 featured: no
-source: Bob
 added: 2026-12-18
 updated: 
 tags:

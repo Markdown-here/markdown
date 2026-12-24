@@ -9,7 +9,6 @@ url: https://deckless.app/
 email: darren@deckless.app
 image: https://deckless.app/images/darren-head.png
 state: active
-source: Bob
 added: 2026-12-08
 updated: 
 organizations:

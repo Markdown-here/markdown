@@ -13,7 +13,6 @@ email: master@pomarancha.com
 city: Ljubljana
 country: Slovenia
 state: active
-source: Bob
 added: 2026-12-11
 updated:
 organizations:

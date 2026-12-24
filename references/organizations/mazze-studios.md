@@ -11,7 +11,6 @@ province: Uttarakhand
 country: India
 state: active
 featured: no
-source: Bob
 added: 2026-12-09
 updated: 
 people:
