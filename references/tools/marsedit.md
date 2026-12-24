@@ -5,6 +5,7 @@ title: MarsEdit
 aliases:
   - 
 url: https://redsweater.com/marsedit/
+x_id: marsedit
 facebook_id: marsedit
 organizations:
   - red-sweater
@@ -16,7 +17,7 @@ integrations:
 state: active
 source: resources/markdown-licensing
 added: 2026-11-29
-updated: 2026-12-24
+updated: 2026-12-23
 tags:
   - tool
   - editor
