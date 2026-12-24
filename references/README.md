@@ -49,7 +49,7 @@ Everything is also exported to [`references.json`](references.json) for AI agent
 | `card` | no | Plain text for the entry's card on list and tag pages, in place of the first sentence of its Summary or Bio. Use it when that first sentence alone says too little |
 | `tagline` | no | People and organizations. A few words for a featured entry's card in the right-hand column of its list page, like `Pandoc, CommonMark`. Without it, the card shows the first sentence of the Bio or Summary |
 | `featured_order` | no | Featured people and organizations only. Their place in the right-hand column of the list page: `1` comes first. The column shows 7 at a time, and its arrow buttons page through the rest. Entries without one come after, by name |
-| `appstore_rating` | no | Tools only. The Apple App Store star rating out of 5, like `4.0`. Shown in the box as "4.0*", to the right of the App Store link |
+| `appstore_rating` | no | Tools only. The Apple App Store star rating out of 5, like `4.0`. Shown in the box as "4.0*", to the right of the App Store link. A tool's first App Store link shows in the box even without a rating |
 | `playstore_rating` | no | Tools only. The Google Play star rating out of 5, like `3.7`. Shown in the box as "3.7*", to the right of the Play Store link. For either store, the link is `url` or the first link to that store on the page; with no link, the box shows "Play Store: 3.7*" |
 
 Each template also keeps its HAL_md-specific fields (`organizations`, `people`, `integrations`, `skills`, and so on) and body sections (`## Summary`, `## Bio`, `## References`, `## Positions`, and so on).
