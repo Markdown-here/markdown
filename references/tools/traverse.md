@@ -27,7 +27,7 @@ tags:
 
 ## Summary
 
-An OPML outliner for the Mac, with an iPhone companion. Write in Markdown or Fountain, switch between column, outline, and writer views, and export to Markdown, OPML, PDF, or CSV. An optional per-node type (heading, paragraph, quote, list) shapes the Markdown it exports. Files live in iCloud Drive. Made by [Stuart Marshall](../people/stuart-marshall.md) at [Shaking the Habitual](../organizations/shaking-the-habitual.md).
+An OPML outliner for the Mac, with an iPhone companion. Write in Markdown or Fountain, switch between column, outline, and writer views, and export to Markdown, OPML, PDF, or CSV. An optional per-node type (heading, paragraph, quote, list) shapes the Markdown it exports. Files are saved in a folder you choose. Made by [Stuart Marshall](../people/stuart-marshall.md) at [Shaking the Habitual](../organizations/shaking-the-habitual.md).
 
 Free for basic use. Pro is a monthly or yearly subscription, or a one-time purchase.
 
