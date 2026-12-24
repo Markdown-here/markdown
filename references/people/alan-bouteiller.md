@@ -34,7 +34,7 @@ Product engineer and full-stack developer in Angers, France. Maker of [Tape](../
 
 ## Quotes
 
-> Made it this far? Let's talk I build useful products and reliable systems. Over the years I've worked across startups, SMEs and demanding environments where autonomy, pragmatism and execution matter. I enjoy coding, simplifying complexity and making things better. Outside work: open source, Linux, typography and sports. Always happy to connect.
+> I build useful products and reliable systems. Over the years I've worked across startups, SMEs and demanding environments where autonomy, pragmatism and execution matter. I enjoy coding, simplifying complexity and making things better. Outside work: open source, Linux, typography and sports.
 >
 > From [4]
 
