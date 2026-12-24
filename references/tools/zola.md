@@ -57,4 +57,4 @@ It follows the [CommonMark](../resources/commonmark-spec.md) spec and adds footn
 
 ## Notes
 
--
+- Used by [Jeff Porter](../people/jeff-porter.md) for his [blog](https://www.wordius.com/)
