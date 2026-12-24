@@ -14,7 +14,7 @@ country: USA
 state: active
 source: tools/marsedit
 added: 2026-11-29
-updated: 2026-12-06
+updated: 2026-12-24
 organizations:
   - red-sweater
 tags:
@@ -44,8 +44,8 @@ tags:
 
 ## Positions
 
-- Founder and lead developer, [Red Sweater](../organizations/red-sweater.md)
 - Senior system software engineer, Apple, 1996 to 2002
+- Founder and lead developer, [Red Sweater](../organizations/red-sweater.md)
 
 ## People
 

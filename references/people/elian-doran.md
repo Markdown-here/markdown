@@ -15,7 +15,7 @@ country: Romania
 state: active
 source: tools/trilium-notes
 added: 2026-12-11
-updated: 2026-12-23
+updated: 2026-12-24
 organizations:
   - 
 tags:
@@ -53,8 +53,8 @@ Software developer in Sibiu, Romania. Main developer of [Trilium Notes](../tools
 
 ## Positions
 
-- Co-founder, Esevo, 2019-05 to present [3]
 - Software Developer, MicroEJ, 2018 to 2025
+- Co-founder, Esevo, 2019-05 to present [3]
 
 ## People
 

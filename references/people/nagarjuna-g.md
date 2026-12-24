@@ -49,8 +49,8 @@ Principal investigator of the [Gnowledge Lab](../organizations/gnowledge-lab.md)
 
 ## Positions
 
-- Principal Investigator, [Gnowledge Lab](../organizations/gnowledge-lab.md) [1]
 - Former Professor, [HBCSE](../organizations/hbcse.md), TIFR [1]
+- Principal Investigator, [Gnowledge Lab](../organizations/gnowledge-lab.md) [1]
 - Visiting Faculty, IISER Pune [1]
 
 ## People

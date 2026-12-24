@@ -45,9 +45,9 @@ Created [Nextra](../tools/nextra.md) with [Shu Ding](shu-ding.md) in 2020, when 
 
 ## Positions
 
-- Webmaster, Linear, 2022 to 2026 [3]
 - Software Engineer, Vercel, 2019 to 2022 [3]
 - Original developer, [Nextra](../tools/nextra.md), 2020 [1]
+- Webmaster, Linear, 2022 to 2026 [3]
 
 ## People
 

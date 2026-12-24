@@ -43,9 +43,9 @@ Open-source developer who joined the [Nextra](../tools/nextra.md) core team in 2
 
 ## Positions
 
-- Maintainer, [OpenKnowledge](../tools/openknowledge.md), Inkeep [3]
-- Maintainer, [Nextra](../tools/nextra.md), 2022 [1]
 - Developer, [The Guild](https://the-guild.dev) [2]
+- Maintainer, [Nextra](../tools/nextra.md), 2022 [1]
+- Maintainer, [OpenKnowledge](../tools/openknowledge.md), Inkeep [3]
 
 ## People
 

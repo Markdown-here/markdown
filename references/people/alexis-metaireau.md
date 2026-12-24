@@ -41,8 +41,8 @@ French developer who created [Pelican](../tools/pelican.md) in 2010 and worked o
 
 ## Positions
 
-- Independent developer, since 2023
 - Developer, Services team, Mozilla, 2011 to 2016
+- Independent developer, since 2023
 
 ## People
 

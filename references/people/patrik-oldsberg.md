@@ -45,9 +45,9 @@ tags:
 
 ## Positions
 
+- Ericsson Research, before Spotify [3]
 - Senior Software Engineer, Spotify, since 2019-04 [3]
 - Core maintainer, [Backstage](../tools/backstage.md) [3]
-- Ericsson Research, before Spotify [3]
 
 ## People
 

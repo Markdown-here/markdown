@@ -15,7 +15,7 @@ country: Italy
 state: active
 source: tools/tolaria
 added: 2026-12-11
-updated: 2026-12-20
+updated: 2026-12-24
 organizations:
   - tolaria-alliance
 tags:
@@ -64,9 +64,9 @@ Founder and author of Refactoring, a weekly newsletter about software engineerin
 
 ## Positions
 
-- Founder and author, Refactoring [2] [3]
-- Head of Engineering, Translated, 2020 to 2021 [7]
 - Co-founder and CTO, Wanderio, 2013 to 2020 [7]
+- Head of Engineering, Translated, 2020 to 2021 [7]
+- Founder and author, Refactoring [2] [3]
 
 ## Organizations
 

@@ -47,8 +47,8 @@ tags:
 
 ## Positions
 
-- Senior Technical Writer, Volvo Cars [2]
 - [Backstage](../tools/backstage.md) team, Spotify, 2018-01 to 2023-04 [1]
+- Senior Technical Writer, Volvo Cars [2]
 
 ## People
 

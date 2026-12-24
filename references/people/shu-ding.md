@@ -44,9 +44,9 @@ Engineer at Vercel who created [Nextra](../tools/nextra.md) in 2020 and led its 
 
 ## Positions
 
-- Creator, [Nextra](../tools/nextra.md), 2020
-- Engineer, Vercel, 2018
 - Software engineer, [Microsoft](../organizations/microsoft.md), 2017
+- Engineer, Vercel, 2018
+- Creator, [Nextra](../tools/nextra.md), 2020
 
 ## People
 

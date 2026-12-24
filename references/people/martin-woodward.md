@@ -48,9 +48,9 @@ Leads developer relations at [Microsoft](../organizations/microsoft.md) for GitH
 
 ## Positions
 
-- Developer relations lead, [Microsoft](../organizations/microsoft.md) [1]
-- Vice President of Developer Relations, [GitHub](../organizations/github.md) (former) [1] [2]
 - Executive Director, .NET Foundation (former) [1]
+- Vice President of Developer Relations, [GitHub](../organizations/github.md) (former) [1] [2]
+- Developer relations lead, [Microsoft](../organizations/microsoft.md) [1]
 - Board member, [OpenUK](https://openuk.uk/) [1]
 
 ## People

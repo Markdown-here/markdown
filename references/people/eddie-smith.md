@@ -14,7 +14,7 @@ country: USA
 state: active
 source: "c:\notes"
 added: 2026-11-22
-updated: 2026-12-06
+updated: 2026-12-24
 organizations:
   - 
 tags:
@@ -47,8 +47,8 @@ Eddie Smith, About page on Practically Efficient.
 
 ## Positions
 
-- Director, The Infinite Actuary [2]
 - Past chair, Technology Section, Society of Actuaries [2]
+- Director, The Infinite Actuary [2]
 
 ## People
 

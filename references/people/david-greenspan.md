@@ -54,10 +54,10 @@ CommonMark co-founder. Before CommonMark, he co-founded AppJet, which created th
 
 ## Positions
 
-- CommonMark Co-Founder [6]
 - Co-founder, AppJet
 - Co-founder, Etherpad, 2008 [1]
 - Founding engineer, Meteor / Apollo GraphQL [2]
+- CommonMark Co-Founder [6]
 
 ## People
 

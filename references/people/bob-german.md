@@ -11,7 +11,7 @@ image: https://bob1german.com/wp-content/uploads/2015/02/bob-german-3.jpg
 state: active
 source: "c:\notes"
 added: 2026-11-22
-updated: 2026-12-19
+updated: 2026-12-24
 organizations:
   - microsoft
 tags:
@@ -38,8 +38,8 @@ Author of *[What's Up With Markdown](../resources/whats-up-with-markdown.md)*.
 
 ## Positions
 
+- Former Principal Architect, BlueMetal
 - Partner Technology Architect, [Microsoft](../organizations/microsoft.md)
-- Earlier: Principal Architect at BlueMetal
 
 ## People
 

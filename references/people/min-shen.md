@@ -14,7 +14,7 @@ country: China
 state: active
 source: tools/effie
 added: 2026-12-09
-updated: 
+updated: 2026-12-24
 organizations:
   - 
 tags:
@@ -42,8 +42,8 @@ Min is based in Shanghai. He started building the desktop version of the app in 
 
 ## Positions
 
-- Co-founder and CTO, [Effie](../tools/effie.md), from 2020
 - Founder, Sunisoft, from 2018
+- Co-founder and CTO, [Effie](../tools/effie.md), from 2020
 
 ## People
 

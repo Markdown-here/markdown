@@ -15,7 +15,7 @@ state: active
 featured: no
 source: tools/pilcrowmd
 added: 2026-12-09
-updated: 
+updated: 2026-12-24
 organizations:
   - 
 tags:
@@ -46,9 +46,9 @@ Maker of [PilcrowMD](../tools/pilcrowmd.md), a Markdown reader and editor for An
 
 ## Positions
 
-- Managing Partner, Pracuj Ventures
 - Co-founder, Grupa Pracuj
 - Former CEO, emplo
+- Managing Partner, Pracuj Ventures
 
 ## People
 
