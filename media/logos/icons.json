@@ -138,6 +138,7 @@
  "tools/openmarkdown",
  "tools/oryx",
  "tools/paper",
+ "tools/paperling",
  "tools/pellet",
  "tools/pocketmark",
  "tools/python-markdown",

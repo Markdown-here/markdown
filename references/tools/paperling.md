@@ -5,6 +5,7 @@ title: Paperling
 aliases:
   - MarkLite
 url: https://razee4315.github.io/Paperling/
+github_id: Razee4315/Paperling
 email: saqlainrazee@gmail.com
 organizations:
   - 
@@ -15,7 +16,7 @@ integrations:
 state: active
 source: https://md-handbook.com/blog/markdown-link-no-12/
 added: 2026-11-29
-updated: 2026-12-06
+updated: 2026-12-23
 tags:
   - tool
   - editor
@@ -25,6 +26,7 @@ tags:
   - android
   - free
   - typescript
+  - rust
   - open-source
 ---
 

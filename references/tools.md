@@ -303,7 +303,7 @@ Editors, converters, libraries, and services. 418 entries, last updated 2026-12-
 | [outl](tools/outl.md) | App | active | `#cli` `#notes` `#open-source` | <https://outl.app/> |
 | [Pandoc](tools/pandoc.md) | App | active | `#converter` `#cli` `#windows` `#macos` `#linux` `#open-source` | <https://pandoc.org/> |
 | [Paper](tools/paper.md) | App | active | `#editor` `#macos` `#ios` `#ipados` `#freemium` | <https://paper.pro/> |
-| [Paperling](tools/paperling.md) | App | active | `#editor` `#windows` `#macos` `#linux` `#android` `#free` `#typescript` `#open-source` | <https://razee4315.github.io/Paperling/> |
+| [Paperling](tools/paperling.md) | App | active | `#editor` `#windows` `#macos` `#linux` `#android` `#free` `#typescript` `#rust` `#open-source` | <https://razee4315.github.io/Paperling/> |
 | [Parsedown](tools/parsedown.md) | Technology | active | `#library` `#parser` `#converter` | <https://parsedown.org/> |
 | [Paste as Markdown](tools/paste-as-markdown.md) | App | active | `#converter` `#linux` `#free` `#open-source` | <https://github.com/cclambie/libre-office-paste-markdown> |
 | [pdf.markdown](tools/pdf-markdown.md) | Service | active | `#converter` `#web` `#freemium` | <https://pdfmarkdown.app/> |
