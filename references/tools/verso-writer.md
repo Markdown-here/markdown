@@ -14,13 +14,14 @@ integrations:
 state: active
 source: https://brettterpstra.com/2026/12/01/bretts-favorites-2026/
 added: 2026-12-04
-updated: 2026-12-11
+updated: 2026-12-23
 tags:
   - tool
   - editor
   - macos
   - ios
   - ipados
+  - swift
   - paid
 ---
 
@@ -28,7 +29,7 @@ tags:
 
 ## Summary
 
-A word processor for Mac and iPad that edits both `.docx` and `.md` files. Write in Markdown and save as Word, or export a Word document to Markdown. [Mermaid](mermaid.md) diagrams and LaTeX math render live. It also has track changes, comments, citations, footnotes, a table of contents, regex find and replace, and document compare. Made by [Tomasz Smieja](../people/tomasz-smieja.md) at [TeZe](../organizations/teze.md).
+A word processor for Mac and iPad that edits both `.docx` and `.md` files. Write in Markdown and save as Word, or export a Word document to Markdown. [Mermaid](mermaid.md) diagrams and LaTeX math render live. It also has track changes, comments, citations, footnotes, a table of contents, regex find and replace, and document compare.
 
 One-time purchase covering Mac and iPad, after a 14-day trial.
 
@@ -39,6 +40,7 @@ One-time purchase covering Mac and iPad, after a 14-day trial.
 ## References
 
 1. <https://www.versowriter.app/>
+2. [App Store](https://apps.apple.com/us/app/verso-writer/id6761337268)
 
 ## People
 

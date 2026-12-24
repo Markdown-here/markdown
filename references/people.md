@@ -273,7 +273,7 @@ People who shape, teach, or build for Markdown. 289 entries, last updated 2026-1
 | [Tobias Schmitz](people/tobias-schmitz.md) | Person | active | `#developer` | <https://github.com/saecki> |
 | [Tom Christie](people/tom-christie.md) | Person | active | `#developer` `#maintainer` | <https://github.com/tomchristie> |
 | [Tom Preston-Werner](people/tom-preston-werner.md) | Person | active | `#founder` `#developer` | <https://tom.preston-werner.com/> |
-| [Tomasz Smieja](people/tomasz-smieja.md) | Person | active | `#developer` | <https://www.teze.app/> |
+| [Tomasz Smieja](people/tomasz-smieja.md) | Person | active | `#developer` `#swift` | <https://www.teze.app/> |
 | [Ultrabug](people/ultrabug.md) | Person | active | `#developer` `#maintainer` | <https://www.ultrabug.fr> |
 | [Uttam Arinav](people/uttam-arinav.md) | Person | active | `#developer` | <https://uttamarinav.freedev.app> |
 | [V. Subhash](people/v-subhash.md) | Person | active | `#developer` `#writer` | <http://www.vsubhash.in/> |

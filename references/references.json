@@ -9435,12 +9435,13 @@
     "state": "active",
     "source": "tools/skein",
     "added": "2026-12-11",
-    "updated": "",
+    "updated": "2026-12-23",
     "organizations": [
       "teze"
     ],
     "tags": [
-      "developer"
+      "developer",
+      "swift"
     ],
     "featured": false,
     "id": "people/tomasz-smieja",
@@ -22838,13 +22839,14 @@
     "state": "active",
     "source": "https://brettterpstra.com/2026/12/01/bretts-favorites-2026/",
     "added": "2026-12-04",
-    "updated": "2026-12-11",
+    "updated": "2026-12-23",
     "tags": [
       "tool",
       "editor",
       "macos",
       "ios",
       "ipados",
+      "swift",
       "paid"
     ],
     "featured": false,

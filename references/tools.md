@@ -403,7 +403,7 @@ Editors, converters, libraries, and services. 420 entries, last updated 2026-12-
 | [unified](tools/unified.md) | Technology | active | `#library` `#open-source` | <https://unifiedjs.com/> |
 | [UpNote](tools/upnote.md) | App | active | `#notes` `#ios` `#android` `#macos` `#windows` `#linux` `#freemium` | <https://getupnote.com/> |
 | [VB Notes](tools/vb-notes.md) | App | active | `#notes` `#editor` `#macos` `#windows` `#linux` `#android` `#ios` `#free` `#typescript` `#open-source` `#offline` | <https://vbnotes.com/> |
-| [Verso Writer](tools/verso-writer.md) | App | active | `#editor` `#macos` `#ios` `#ipados` `#paid` | <https://www.versowriter.app/> |
+| [Verso Writer](tools/verso-writer.md) | App | active | `#editor` `#macos` `#ios` `#ipados` `#swift` `#paid` | <https://www.versowriter.app/> |
 | [Visual Studio Code](tools/vs-code.md) | App | active | `#editor` `#windows` `#macos` `#linux` `#web` `#free` `#typescript` | <https://code.visualstudio.com/> |
 | [Voiden](tools/voiden.md) | App | active | `#offline` `#macos` `#windows` `#linux` `#free` `#typescript` `#open-source` | <https://voiden.md/> |
 | [VSCodium](tools/vscodium.md) | App | active | `#editor` `#windows` `#macos` `#linux` `#free` `#open-source` | <https://vscodium.com/> |
