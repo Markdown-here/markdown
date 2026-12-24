@@ -163,6 +163,7 @@ To add one, save it in its section's folder as `<slug>.svg`, `<slug>.png`, or `<
 | markjason | <https://markjason.sh/favicon.svg> |
 | marked |  |
 | marked-ql |  |
+| markedit |  |
 | marknote |  |
 | markor |  |
 | markpad | <https://markpad.sftwr.dev/icon.png> |
