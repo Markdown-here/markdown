@@ -13,7 +13,7 @@ featured_order: 2
 tagline: Co-designer of Markdown
 source: personal use
 added: 2026-11-22
-updated: 2026-12-22
+updated: 2026-12-24
 organizations:
   - eff
 tags:
@@ -43,7 +43,7 @@ tags:
 
 ## People
 
-- 
+- [John Gruber](john-gruber.md) - creator of Markdown
 
 ## Organizations
 

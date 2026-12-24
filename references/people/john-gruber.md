@@ -13,7 +13,7 @@ featured_order: 1
 tagline: Creator of Markdown
 source: personal use
 added: 2026-11-22
-updated: 2026-12-23
+updated: 2026-12-24
 organizations:
   - 
 tags:
@@ -54,7 +54,7 @@ tags:
 
 ## People
 
-- 
+- [Aaron Swartz](aaron-swartz.md) - Markdown's first beta tester [3]
 
 ## Notes
 
