@@ -80,6 +80,11 @@
   .content .mdh-head-top .mdh-links a { display: flex; margin-bottom: 0.35rem; overflow-wrap: break-word; }
   .content .mdh-head-top .mdh-link-rated { display: flex; margin-bottom: 0.35rem; }
   .content .mdh-head-top .mdh-link-rated a { margin-bottom: 0; }
+  /* The rating never breaks across lines. On narrow phones the whole link is a
+     little smaller, so it still fits beside the picture, and on the narrowest the
+     rating moves under the link */
+  .content .mdh-head-top .mdh-link-rated { flex-wrap: wrap; }
+  .content .mdh-head-top .mdh-link-rated > span { flex: none; white-space: nowrap; }
   /* Links of 15 to 20 characters are a little smaller, to fit beside the picture
      without breaking mid-word */
   .content .mdh-head-top .mdh-links a.mdh-link-snug { font-size: 0.9em; }
@@ -88,6 +93,10 @@
   /* Without min-width: 0 the text keeps its full width and runs over the picture;
      with it, text that still doesn't fit wraps inside its own column */
   .content .mdh-head-top .mdh-links .mdh-link-text { min-width: 0; }
+}
+@media (max-width: 380px) {
+  .content .mdh-head-top .mdh-link-rated { font-size: 0.9em; gap: 0.4em; }
+  .content .mdh-head-top .mdh-links .mdh-link-rated a.mdh-link-snug { font-size: 1em; }
 }
 
 .content .mdh-head .mdh-logo { flex: none; width: 80px; height: 80px; margin: 0 0 0 auto; border-radius: 0.75rem; object-fit: contain; background: #fff; }
