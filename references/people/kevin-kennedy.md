@@ -13,15 +13,13 @@ state: active
 featured: no
 source: tools/rocin
 added: 2026-12-23
-updated: 
+updated: 2026-12-24
 organizations:
   - 
 tags:
   - developer
   - python
   - open-source
-  - cli
-  - yaml
 ---
 
 # Kevin Kennedy

@@ -2293,13 +2293,12 @@
     "state": "active",
     "source": "resources/learn-markdown-in-y-minutes",
     "added": "2026-12-11",
-    "updated": "2026-12-23",
+    "updated": "2026-12-24",
     "organizations": [],
     "tags": [
       "developer",
       "writer",
-      "python",
-      "javascript"
+      "python"
     ],
     "featured": false,
     "id": "people/adam-bard",
@@ -4788,11 +4787,10 @@
     "featured": false,
     "source": "tools/markjason",
     "added": "2026-12-24",
-    "updated": "",
+    "updated": "2026-12-24",
     "organizations": [],
     "tags": [
       "developer",
-      "swift",
       "typescript"
     ],
     "id": "people/gijs-verheijke",
@@ -6206,14 +6204,12 @@
     "featured": false,
     "source": "tools/rocin",
     "added": "2026-12-23",
-    "updated": "",
+    "updated": "2026-12-24",
     "organizations": [],
     "tags": [
       "developer",
       "python",
-      "open-source",
-      "cli",
-      "yaml"
+      "open-source"
     ],
     "id": "people/kevin-kennedy",
     "title": "Kevin Kennedy",
@@ -9248,11 +9244,10 @@
     "featured": false,
     "source": "tools/markdown-neuraxis",
     "added": "2026-12-23",
-    "updated": "",
+    "updated": "2026-12-24",
     "organizations": [],
     "tags": [
-      "developer",
-      "rust"
+      "developer"
     ],
     "id": "people/tim-abell",
     "title": "Tim Abell",
@@ -9465,13 +9460,12 @@
     "state": "active",
     "source": "tools/skein",
     "added": "2026-12-11",
-    "updated": "2026-12-23",
+    "updated": "2026-12-24",
     "organizations": [
       "teze"
     ],
     "tags": [
-      "developer",
-      "swift"
+      "developer"
     ],
     "featured": false,
     "id": "people/tomasz-smieja",

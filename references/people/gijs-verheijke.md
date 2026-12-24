@@ -15,12 +15,11 @@ state: active
 featured: no
 source: tools/markjason
 added: 2026-12-24
-updated: 
+updated: 2026-12-24
 organizations:
   - 
 tags:
   - developer
-  - swift
   - typescript
 ---
 

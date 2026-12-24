@@ -16,12 +16,11 @@ state: active
 featured: no
 source: tools/markdown-neuraxis
 added: 2026-12-23
-updated: 
+updated: 2026-12-24
 organizations:
   - 
 tags:
   - developer
-  - rust
 ---
 
 # Tim Abell

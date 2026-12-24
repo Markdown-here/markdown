@@ -12,12 +12,11 @@ country: United Kingdom
 state: active
 source: tools/skein
 added: 2026-12-11
-updated: 2026-12-23
+updated: 2026-12-24
 organizations:
   - teze
 tags:
   - developer
-  - swift
 ---
 
 # Tomasz Smieja
