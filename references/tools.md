@@ -317,7 +317,7 @@ Editors, converters, libraries, and services. 418 entries, last updated 2026-12-
 | [Poe](tools/poe.md) | Service | active | `#editor` `#web` `#free` `#typescript` `#open-source` | <https://poemd.dev/> |
 | [PowerToys File Explorer add-ons](tools/powertoys-file-explorer.md) | App | active | `#windows` `#renderer` `#free` `#microsoft` | <https://learn.microsoft.com/windows/powertoys/file-explorer> |
 | [Poznote](tools/poznote.md) | App | active | `#notes` `#web` `#free` `#open-source` | <https://poznote.com/> |
-| [presenterm](tools/presenterm.md) | App | active | `#slides` `#cli` `#windows` `#macos` `#linux` `#free` `#open-source` | <https://github.com/mfontanini/presenterm> |
+| [presenterm](tools/presenterm.md) | App | active | `#slides` `#cli` `#rust` `#windows` `#macos` `#linux` `#free` `#open-source` | <https://github.com/mfontanini/presenterm> |
 | [Prettier](tools/prettier.md) | App | active | `#cli` `#free` `#open-source` | <https://prettier.io/> |
 | [ProseMirror](tools/prosemirror.md) | Technology | active | `#library` `#editor` `#web` `#typescript` `#open-source` `#free` | <https://prosemirror.net/> |
 | [Pure Blog](tools/pure-blog.md) | App | active | `#static-site` `#open-source` | <https://kevquirk.com/blog/introducing-pure-blog/> |

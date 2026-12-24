@@ -14,11 +14,12 @@ integrations:
 state: active
 source: https://md-handbook.com/blog/markdown-link-no-33/
 added: 2026-11-29
-updated: 2026-12-06
+updated: 2026-12-24
 tags:
   - tool
   - slides
   - cli
+  - rust
   - windows
   - macos
   - linux
