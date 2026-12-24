@@ -194,6 +194,7 @@ To add one, save it in its section's folder as `<slug>.svg`, `<slug>.png`, or `<
 | mote | <https://www.getmote.md/icon.png> |
 | mud |  |
 | mweb | <https://www.mweb.im/asset/icon_192.png> |
+| nextra |  |
 | nimbalyst | <https://nimbalyst.com/apple-touch-icon.png> |
 | neon-vision-editor |  |
 | nodes | <https://nodes-web.com/favicon.svg> |

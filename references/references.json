@@ -4145,6 +4145,35 @@
   },
   {
     "type": "Person",
+    "first_name": "Dimitri",
+    "last_name": "Postolov",
+    "aliases": [
+      "dimaMachina"
+    ],
+    "slug": "dimitri-postolov",
+    "url": "https://dimamachina.com/",
+    "image": "/media/people/dimitri-postolov.jpg",
+    "github_id": "dimaMachina",
+    "x_id": "dimaMachina_",
+    "linkedin_id": "postolov",
+    "city": "Paris",
+    "country": "France",
+    "state": "active",
+    "source": "tools/nextra",
+    "added": "2026-12-24",
+    "updated": "",
+    "organizations": [],
+    "tags": [
+      "maintainer",
+      "developer"
+    ],
+    "featured": false,
+    "id": "people/dimitri-postolov",
+    "title": "Dimitri Postolov",
+    "path": "references/people/dimitri-postolov.md"
+  },
+  {
+    "type": "Person",
     "first_name": "Djonny Stevens",
     "last_name": "Abenz",
     "aliases": [
@@ -18967,7 +18996,8 @@
     "github_id": "shuding/nextra",
     "organizations": [],
     "people": [
-      "shu-ding"
+      "shu-ding",
+      "dimitri-postolov"
     ],
     "integrations": [
       "mdx"
@@ -18975,7 +19005,7 @@
     "state": "active",
     "source": "https://nextra.site/",
     "added": "2026-12-20",
-    "updated": "",
+    "updated": "2026-12-24",
     "tags": [
       "tool",
       "static-site",
