@@ -5802,6 +5802,30 @@
   },
   {
     "type": "Person",
+    "first_name": "Joseph",
+    "last_name": "Pearson",
+    "aliases": [],
+    "slug": "joseph-pearson",
+    "url": "https://apps.josephpearson.org",
+    "image": "https://avatars.githubusercontent.com/u/900?v=4",
+    "github_id": "joseph",
+    "city": "New York",
+    "country": "United States",
+    "state": "active",
+    "featured": false,
+    "source": "tools/mud",
+    "added": "2026-12-24",
+    "updated": "",
+    "organizations": [],
+    "tags": [
+      "developer"
+    ],
+    "id": "people/joseph-pearson",
+    "title": "Joseph Pearson",
+    "path": "references/people/joseph-pearson.md"
+  },
+  {
+    "type": "Person",
     "first_name": "Josh",
     "last_name": "Pigford",
     "aliases": [
@@ -18589,19 +18613,22 @@
     "slug": "mud",
     "title": "Mud",
     "aliases": [],
-    "url": "https://github.com/joseph/mud",
+    "url": "https://apps.josephpearson.org/mud/",
     "organizations": [],
-    "people": [],
+    "people": [
+      "joseph-pearson"
+    ],
     "integrations": [],
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-22/",
     "added": "2026-11-29",
-    "updated": "",
+    "updated": "2026-12-24",
     "tags": [
       "tool",
       "macos",
       "swift",
-      "open-source"
+      "open-source",
+      "free"
     ],
     "featured": false,
     "id": "tools/mud",

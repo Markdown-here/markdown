@@ -257,7 +257,7 @@ Editors, converters, libraries, and services. 420 entries, last updated 2026-12-
 | [MKEditor](tools/mkeditor.md) | App | active | `#editor` `#web` `#typescript` | <https://versyxdigital.github.io/mkeditor/web/> |
 | [Monoleaf](tools/monoleaf.md) | App | active | `#editor` `#windows` `#typescript` `#open-source` | <https://github.com/vibingbiochemist/Monoleaf> |
 | [Mote](tools/mote.md) | App | active | `#notes` `#macos` `#paid` | <https://www.getmote.md/> |
-| [Mud](tools/mud.md) | App | active | `#macos` `#swift` `#open-source` | <https://github.com/joseph/mud> |
+| [Mud](tools/mud.md) | App | active | `#macos` `#swift` `#open-source` `#free` | <https://apps.josephpearson.org/mud/> |
 | [MultiMarkdown](tools/multimarkdown.md) | Technology | active | `#cli` `#converter` `#open-source` | <https://fletcherpenney.net/multimarkdown/> |
 | [MultiMarkdown Composer](tools/multimarkdown-composer.md) | App | stale | `#stale` `#editor` `#macos` `#ios` `#freemium` | <https://multimarkdown.com/> |
 | [MWeb](tools/mweb.md) | App | active | `#editor` `#notes` `#macos` `#ios` `#paid` | <https://www.mweb.im/> |

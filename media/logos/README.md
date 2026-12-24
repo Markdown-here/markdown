@@ -189,6 +189,7 @@ To add one, save it in its section's folder as `<slug>.svg`, `<slug>.png`, or `<
 | miaoyan | <https://github.com/tw93/MiaoYan/blob/main/Resources/app.icon/Assets/43.png> |
 | milkdown | <https://milkdown.dev/apple-touch-icon.png> |
 | mote | <https://www.getmote.md/icon.png> |
+| mud |  |
 | mweb | <https://www.mweb.im/asset/icon_192.png> |
 | nimbalyst | <https://nimbalyst.com/apple-touch-icon.png> |
 | nodes | <https://nodes-web.com/favicon.svg> |
