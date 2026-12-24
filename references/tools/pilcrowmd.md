@@ -17,7 +17,7 @@ integrations:
 state: active
 featured: no
 added: 2026-12-09
-updated: 
+updated: 2026-12-24
 tags:
   - tool
   - editor
@@ -31,9 +31,9 @@ tags:
 
 ## Summary
 
-Markdown reader and editor for Android and Mac by [Paweł Leks](../people/pawel-leks.md), made for the files AI assistants and agents write, plus READMEs, notes and specs. It draws pages natively, without a web view, and handles GitHub Flavored Markdown, LaTeX math, Mermaid diagrams, callouts and YAML frontmatter. A source editor with syntax highlighting sits one tap away, and any document exports to PDF. Both apps work offline with no account. [1] [2] [3]
+Markdown reader and editor for Android and Mac by [Paweł Leks](../people/pawel-leks.md), made for the files AI assistants and agents write, plus READMEs, notes and specs. It draws pages natively and handles GitHub Flavored Markdown, LaTeX math, Mermaid diagrams, callouts and YAML frontmatter. A source editor with syntax highlighting sits one tap away, and any document exports to PDF. Both apps work offline with no account. [1] [2] [3]
 
-The Android app is free with no ads, open source under GPL-3.0, and on Google Play and F-Droid. The Mac app is a free beta for macOS 14 or later. It is a separate app and not open source. It watches folders, reloads a file when an agent changes it, and can keep earlier versions so you can compare them. [1] [3] [4] [5]
+The Android app is free with no ads, open source under GPL-3.0, and on Google Play and F-Droid. The Mac app is free too, but it is a separate app and not open source. It watches folders, reloads a file when an agent changes it, and can keep earlier versions so you can compare them. [1] [3] [4] [5] [6]
 
 ## Quotes
 
@@ -48,6 +48,7 @@ The Android app is free with no ads, open source under GPL-3.0, and on Google Pl
 3. <https://github.com/pilcrowmd/pilcrow>
 4. <https://github.com/pilcrowmd/pilcrow-mac>
 5. [F-Droid](https://f-droid.org/packages/com.pilcrowmd/)
+6. [PilcrowMD for Mac](https://pilcrowmd.com/mac)
 
 ## People
 

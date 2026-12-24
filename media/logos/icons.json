@@ -140,6 +140,7 @@
  "tools/paper",
  "tools/paperling",
  "tools/pellet",
+ "tools/pilcrowmd",
  "tools/pocketmark",
  "tools/python-markdown",
  "tools/qownnotes",
