@@ -31,7 +31,7 @@ tags:
 
 ## Summary
 
-Native Mac editor that opens the folders of `.md` files you already have and edits them in place. Live preview, wikilinks with backlinks and a graph, tags from front matter, math, and Mermaid diagrams. Free, with an optional subscription for its AI features. Needs macOS 13 or later. [1] [2]
+Native Mac editor that opens the folders of `.md` files you already have and edits them in place. Live preview, wikilinks with backlinks and a graph, tags from front matter, math, and Mermaid diagrams. Free, with an optional subscription for its AI features. [1] [2]
 
 ## Quotes
 
