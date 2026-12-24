@@ -5,6 +5,8 @@ title: Marked QL
 aliases:
   - 
 url: https://markedapp.com/ql/
+x_id: markedapp
+mastodon: https://indieapps.space/@marked
 organizations:
   - 
 people:
@@ -14,7 +16,7 @@ integrations:
 state: active
 source: https://brettterpstra.com/2026/12/01/bretts-favorites-2026/
 added: 2026-12-04
-updated: 
+updated: 2026-12-24
 tags:
   - tool
   - renderer
@@ -37,6 +39,8 @@ Needs macOS 13 or later. A one-time purchase, direct, from the Mac App Store, or
 ## References
 
 1. <https://markedapp.com/ql/>
+2. <https://x.com/markedapp>
+3. <https://indieapps.space/@marked>
 
 ## People
 

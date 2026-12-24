@@ -17063,6 +17063,8 @@
     "title": "Marked QL",
     "aliases": [],
     "url": "https://markedapp.com/ql/",
+    "x_id": "markedapp",
+    "mastodon": "https://indieapps.space/@marked",
     "organizations": [],
     "people": [
       "brett-terpstra"
@@ -17071,7 +17073,7 @@
     "state": "active",
     "source": "https://brettterpstra.com/2026/12/01/bretts-favorites-2026/",
     "added": "2026-12-04",
-    "updated": "",
+    "updated": "2026-12-24",
     "tags": [
       "tool",
       "renderer",

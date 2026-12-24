@@ -162,6 +162,7 @@ To add one, save it in its section's folder as `<slug>.svg`, `<slug>.png`, or `<
 | markdownviewer | <https://markdownviewer.ca/apple-icon.png> |
 | markjason | <https://markjason.sh/favicon.svg> |
 | marked |  |
+| marked-ql |  |
 | marknote |  |
 | markor |  |
 | markpad | <https://markpad.sftwr.dev/icon.png> |
