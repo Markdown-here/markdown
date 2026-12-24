@@ -184,6 +184,7 @@ To add one, save it in its section's folder as `<slug>.svg`, `<slug>.png`, or `<
 | memos | <https://usememos.com/brand/apple-touch-icon.png?v=celadon> |
 | merge2md |  |
 | mermaid | <https://mermaid.js.org/favicon.svg> |
+| metn |  |
 | micromark | <https://github.com/micromark.png> (micromark's GitHub organization) |
 | miaoyan | <https://github.com/tw93/MiaoYan/blob/main/Resources/app.icon/Assets/43.png> |
 | milkdown | <https://milkdown.dev/apple-touch-icon.png> |

@@ -6,6 +6,7 @@ aliases:
   - 
 url: https://metn.app/
 github_id: hasan-li/metn-releases
+x_id: metnapp
 email: hello@metn.app
 organizations:
   - 
@@ -16,7 +17,7 @@ integrations:
 state: active
 source: personal use
 added: 2026-12-11
-updated:
+updated: 2026-12-23
 tags:
   - tool
   - editor
