@@ -14,7 +14,7 @@ integrations:
 state: active
 source: https://md-handbook.com/blog/markdown-link-no-11/
 added: 2026-11-29
-updated: 
+updated: 2026-12-24
 tags:
   - tool
   - editor
@@ -34,6 +34,7 @@ Fast native Mac editor for Markdown, JSON, and other text files.
 ## References
 
 1. <https://markjason.sh/>
+2. <https://github.com/gijsverheijke/markjason-landing>
 
 ## Notes
 
