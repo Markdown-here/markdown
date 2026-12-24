@@ -38,7 +38,7 @@ ROUND_ICONS = ["organizations/freron-software",
                "tools/markview", "tools/marsedit", "tools/md-studio",
                "tools/miaoyan", "tools/nuclino", "tools/paperling",
                "tools/quarto", "tools/simplenote", "tools/tagspaces",
-               "tools/upnote"]
+               "tools/upnote", "tools/vs-code"]
 
 # Wide marks with their own background baked in, so the space above and
 # below them stays see-through
