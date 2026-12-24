@@ -15,10 +15,10 @@ integrations:
 state: active
 source: https://md-handbook.com/blog/markdown-link-no-29/
 added: 2026-11-29
-updated: 2026-12-06
+updated: 2026-12-24
 tags:
   - tool
-  - notes
+  - wiki
   - windows
   - macos
   - linux

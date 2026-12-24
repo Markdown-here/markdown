@@ -14,10 +14,10 @@ integrations:
 state: active
 source: https://md-handbook.com/markdown-editors/
 added: 2026-12-07
-updated: 2026-12-07
+updated: 2026-12-24
 tags:
   - tool
-  - notes
+  - wiki
   - windows
   - macos
   - ios

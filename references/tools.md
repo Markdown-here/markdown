@@ -73,7 +73,7 @@ Editors, converters, libraries, and services. 421 entries, last updated 2026-12-
 | [Dinkus](tools/dinkus.md) | App | active | `#editor` `#macos` `#paid` | <https://dinkus.textualize.io/> |
 | [Divan](tools/divan.md) | App | active | `#editor` `#macos` `#free` `#open-source` | <https://divan.lumaform.xyz/> |
 | [docmd](tools/docmd.md) | App | active | `#static-site` `#cli` `#ai` `#free` `#typescript` `#open-source` | <https://docmd.io/> |
-| [Docmost](tools/docmost.md) | App | active | `#notes` `#web` `#freemium` `#typescript` `#open-source` | <https://docmost.com/> |
+| [Docmost](tools/docmost.md) | App | active | `#wiki` `#web` `#freemium` `#typescript` `#open-source` | <https://docmost.com/> |
 | [Docusaurus](tools/docusaurus.md) | App | active | `#static-site` `#cli` `#typescript` `#open-source` | <https://docusaurus.io/> |
 | [dodeca](tools/dodeca.md) | App | active | `#static-site` `#cli` `#macos` `#linux` `#free` `#open-source` | <https://dodeca.bearcove.eu/> |
 | [Downright](tools/downright.md) | App | active | `#editor` `#macos` `#swift` `#free` `#open-source` | <https://downright.cc/> |
@@ -89,7 +89,7 @@ Editors, converters, libraries, and services. 421 entries, last updated 2026-12-
 | [Effie](tools/effie.md) | App | active | `#editor` `#notes` `#macos` `#windows` `#ios` `#ipados` `#android` `#paid` | <https://www.effie.pro/> |
 | [Ekphos](tools/ekphos.md) | App | active | `#notes` `#cli` `#open-source` | <https://github.com/nostacks/ekphos> |
 | [Enwrite](tools/enwrite.md) | App | stale | `#stale` `#notes` `#android` | <https://play.google.com/store/apps/details?id=com.chuck.unrealnotepad> |
-| [eziwiki](tools/eziwiki.md) | App | active | `#static-site` `#typescript` `#open-source` | <https://github.com/i3months/eziwiki> |
+| [eziwiki](tools/eziwiki.md) | App | active | `#wiki` `#static-site` `#typescript` `#open-source` | <https://github.com/i3months/eziwiki> |
 | [Ferrite](tools/ferrite.md) | App | active | `#editor` `#open-source` | <https://github.com/OlaProeis/Ferrite> |
 | [Finis](tools/finis.md) | App | active | `#editor` `#macos` `#ios` `#ipados` `#paid` | <https://getfinis.com/> |
 | [Flatnotes](tools/flatnotes.md) | App | active | `#notes` `#editor` `#web` `#free` `#open-source` | <https://github.com/Dullage/flatnotes> |
@@ -291,7 +291,7 @@ Editors, converters, libraries, and services. 421 entries, last updated 2026-12-
 | [NotesHub](tools/noteshub.md) | App | active | `#notes` `#editor` `#android` `#ios` `#ipados` `#macos` `#windows` `#linux` `#web` `#paid` | <https://noteshub.app/> |
 | [NotesMe](tools/notesme.md) | App | active | `#notes` `#web` `#open-source` | <https://notesme.cloud/> |
 | [Notesnook](tools/notesnook.md) | App | active | `#notes` `#windows` `#macos` `#linux` `#ios` `#android` `#web` `#freemium` `#typescript` `#open-source` | <https://notesnook.com/> |
-| [Notion](tools/notion.md) | App | active | `#notes` `#windows` `#macos` `#ios` `#android` `#web` `#freemium` | <https://www.notion.com/> |
+| [Notion](tools/notion.md) | App | active | `#wiki` `#windows` `#macos` `#ios` `#android` `#web` `#freemium` | <https://www.notion.com/> |
 | [NppMarkdownPanel](tools/nppmarkdownpanel.md) | App | active | `#windows` `#open-source` | <https://github.com/mohzy83/NppMarkdownPanel> |
 | [Nuclino](tools/nuclino.md) | App | active | `#notes` `#windows` `#macos` `#linux` `#ios` `#android` `#web` `#freemium` | <https://www.nuclino.com/> |
 | [nvALT](tools/nvalt.md) | App | active | `#notes` `#macos` `#free` `#open-source` | <https://brettterpstra.com/projects/nvalt/> |
@@ -409,7 +409,7 @@ Editors, converters, libraries, and services. 421 entries, last updated 2026-12-
 | [Voiden](tools/voiden.md) | App | active | `#offline` `#macos` `#windows` `#linux` `#free` `#typescript` `#open-source` | <https://voiden.md/> |
 | [VSCodium](tools/vscodium.md) | App | active | `#editor` `#windows` `#macos` `#linux` `#free` `#open-source` | <https://vscodium.com/> |
 | [VuePress](tools/vuepress.md) | App | active | `#static-site` `#cli` `#typescript` `#open-source` | <https://vuepress.vuejs.org/> |
-| [wako](tools/wako.md) | App | active | `#notes` `#web` `#linux` `#free` `#open-source` `#ai` | <https://wako.henryvandenbroek.com/> |
+| [wako](tools/wako.md) | App | active | `#wiki` `#web` `#linux` `#free` `#open-source` `#ai` | <https://wako.henryvandenbroek.com/> |
 | [Wander](tools/wander.md) | App | active | `#editor` `#macos` `#ios` `#freemium` | <https://wander.md/> |
 | [webgen](tools/webgen.md) | App | stale | `#stale` `#static-site` `#cli` `#ruby` `#open-source` | <https://webgen.gettalong.org/> |
 | [Word to Markdown](tools/word-to-markdown.md) | App | active | `#converter` `#web` `#cli` `#library` `#free` `#typescript` `#open-source` | <https://word2md.com/> |
@@ -429,5 +429,5 @@ Editors, converters, libraries, and services. 421 entries, last updated 2026-12-
 | [Zettel Notes](tools/zettel-notes.md) | App | active | `#notes` `#editor` `#android` `#free` `#offline` | <https://www.zettelnotes.com/> |
 | [Zettelstore](tools/zettelstore.md) | App | active | `#notes` `#windows` `#macos` `#linux` `#android` `#open-source` | <https://zettelstore.de/> |
 | [Zettlr](tools/zettlr.md) | App | active | `#editor` `#windows` `#macos` `#linux` `#typescript` `#open-source` | <https://zettlr.com/> |
-| [Zim](tools/zim.md) | App | active | `#notes` `#windows` `#macos` `#linux` `#free` `#open-source` | <https://zim-wiki.org/> |
+| [Zim](tools/zim.md) | App | active | `#wiki` `#windows` `#macos` `#linux` `#free` `#open-source` | <https://zim-wiki.org/> |
 | [Zola](tools/zola.md) | App | active | `#static-site` `#cli` `#rust` `#windows` `#macos` `#linux` `#free` `#open-source` | <https://www.getzola.org/> |

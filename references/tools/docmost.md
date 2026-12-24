@@ -16,10 +16,10 @@ integrations:
   - 
 state: active
 added: 2026-12-11
-updated: 
+updated: 2026-12-24
 tags:
   - tool
-  - notes
+  - wiki
   - web
   - freemium
   - typescript
