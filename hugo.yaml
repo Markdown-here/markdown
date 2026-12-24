@@ -115,6 +115,7 @@ params:
   # linking files attached to the latest release. `list: resources` (with a
   # `summary`) pins a page to the top of that reference list.
   # `featured: true` also stars it and puts it first in the Featured group.
+  # `best_for: authoring` puts it in that group instead, among the entries.
   pages:
     course/markdown-101/exercise-before.md: { title: "Example: before", after: exercise, order: 1 }
     course/markdown-101/exercise-after.md: { title: "Example: after", after: exercise, order: 2 }
@@ -130,7 +131,7 @@ params:
       title: What works where
       weight: 1
       list: resources
-      featured: true
+      best_for: authoring
       summary: Which Markdown features work in [GitHub](/organizations/github/), [VS Code](/tools/vs-code/), OneDrive, SharePoint, Teams, and Confluence.
 
   navbar:

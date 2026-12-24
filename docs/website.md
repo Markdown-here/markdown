@@ -39,7 +39,7 @@ You never edit web pages and you never commit them. The workflow builds them fre
 | `/tags/` | Cards too: one per tag with its count. A tag's own page, like `/tags/android/`, lists featured entries first, then the rest, each A to Z. It has the same tag filter once it has 6 or more entries. On wide screens it sits in the left panel, grouped by platform, type, cost, and so on (the groups are listed at the top of the same file) |
 | `/courses/` | Our own courses first, under Featured (`featured: true`, `featured_order`, and the `card` text in each course's `_index.md`, which also puts them under Featured on Resources), then the [resources](../references/README.md#tag-vocabulary) tagged `course` |
 | `/tools/pandoc/` and the other entries | Each entry file in `references/`. In its People, Organizations, and Products sections, a bullet that starts with a link to another entry becomes a small card with the picture, name, and role ([`link-cards.html`](../site/layouts/_partials/link-cards.html)). Citation numbers like `[3]` don't show on the cards, but keep them in the source. Outside links stay bullets. Write plain bullets in the source |
-| `/resources/what-works-where/` | [`markdown-support.md`](../microsoft-atlassian/markdown-support.md), pinned to the top of the Resources list |
+| `/resources/what-works-where/` | [`markdown-support.md`](../microsoft-atlassian/markdown-support.md), listed under Practical authoring on Resources |
 | `/history/` | [`markdown-history.md`](../history/markdown-history.md): in the menu as History. The old address, `/wip/`, forwards here (`site/static/wip/index.html`) |
 | `/` | The home page in [`site/content/_index.md`](../site/content/_index.md). Its card counts and total come from the published entries ([`ref-stats.html`](../site/layouts/_partials/ref-stats.html)) |
 
@@ -107,7 +107,7 @@ Under `pages` in `hugo.yaml`, keyed by the file's repo path:
 - `title` replaces the `# heading`. The exercises need this, because their heading is the meeting's name.
 - `after: exercise` puts the page right after the `exercise` lesson. `order` sorts pages that follow the same lesson.
 - `weight` sets a place directly: lessons are 10, 20, 30, and so on, so `100000` means last. In a reference section, `weight: 1` puts a page first.
-- `list: resources` with a `summary` pins a page to the top of that reference list, the way "What works where" is. Add `featured: true` to give it a green star and put it first in the Featured group.
+- `list: resources` with a `summary` pins a page to the top of that reference list. Add `featured: true` to give it a green star and put it first in the Featured group. On Resources, `best_for` (such as `authoring`) puts it in that group among the entries instead, which is where "What works where" sits.
 
 ### Add a course
 

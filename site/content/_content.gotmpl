@@ -170,14 +170,18 @@
       {{- /* Pinned pages: our own, so they carry the markdown.here M↓ */ -}}
       {{- $pinned := slice -}}
       {{- $pinnedFeatured := slice -}}
+      {{- $pinnedGroup := slice -}}
       {{- range $key, $page := site.Params.pages -}}
         {{- if eq $page.list $folder -}}
           {{- $p := partial "site-path.html" $key -}}
           {{- $desc := $page.summary | default "" | replaceRE `\[([^\]]+)\]\([^)]*\)` "$1" -}}
           {{- $card := partial "card.html" (dict "href" (relURL (printf "%s/" $p.path)) "title" $page.title "desc" $desc "tags" slice "logo" "/media/logos/site/markdown-here.svg" "featured" $page.featured) -}}
-          {{- /* With `featured: true`, a pinned page leads the Featured group instead */ -}}
+          {{- /* With `featured: true`, a pinned page leads the Featured group instead. With
+               `best_for`, it sits in that group, alphabetical like the entries there */ -}}
           {{- if and $grouped $page.featured -}}
             {{- $pinnedFeatured = $pinnedFeatured | append (dict "sort" (printf "0 %s" (lower $page.title)) "card" $card) -}}
+          {{- else if and $grouped $page.best_for -}}
+            {{- $pinnedGroup = $pinnedGroup | append (dict "best" $page.best_for "sort" (printf "2 %s" (lower $page.title)) "card" $card) -}}
           {{- else -}}
             {{- $pinned = $pinned | append $card -}}
           {{- end -}}
@@ -199,6 +203,7 @@
       {{- range $groups -}}
         {{- $g := . -}}
         {{- $cards := cond (default false $g.featured) $pinnedFeatured slice -}}
+        {{- range $pinnedGroup }}{{ if eq .best $g.best }}{{ $cards = $cards | append . }}{{ end }}{{ end -}}
         {{- range $refs -}}
           {{- /* On pages with groups, an entry goes in one only: Graveyard, else Stale, else Featured, else its own */ -}}
           {{- $eol := and (eq $folder "tools") (in (.tags | default slice) "eol") -}}
