@@ -8,18 +8,19 @@ url: https://github.com/MarkEdit-app/MarkEdit
 organizations:
   - 
 people:
-  - 
+  - ying-zhong
 integrations:
   - 
 state: active
 source: https://md-handbook.com/blog/markdown-link-no-5/
 added: 2026-11-29
-updated: 
+updated: 2026-12-24
 tags:
   - tool
   - editor
   - macos
   - swift
+  - typescript
   - free
   - open-source
 ---
@@ -37,6 +38,12 @@ Mac Markdown editor that feels like TextEdit: small, fast, and native.
 ## References
 
 1. <https://github.com/MarkEdit-app/MarkEdit>
+2. [MarkEdit](https://en.wikipedia.org/wiki/MarkEdit), Wikipedia - Article
+3. [MarkEdit](https://mac.softpedia.com/get/Word-Processing/YZ-MarkEdit.shtml) - Review by Catalin Chelariu, Softpedia
+
+## People
+
+- [Ying Zhong](../people/ying-zhong.md) - maker
 
 ## Notes
 

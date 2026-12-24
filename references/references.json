@@ -9705,6 +9705,28 @@
   },
   {
     "type": "Person",
+    "first_name": "Ying",
+    "last_name": "Zhong",
+    "aliases": [],
+    "slug": "ying-zhong",
+    "url": "https://libremac.github.io/",
+    "image": "https://avatars.githubusercontent.com/u/6745066?v=4",
+    "github_id": "cyanzhong",
+    "state": "active",
+    "featured": false,
+    "source": "tools/markedit",
+    "added": "2026-12-24",
+    "updated": "",
+    "organizations": [],
+    "tags": [
+      "developer"
+    ],
+    "id": "people/ying-zhong",
+    "title": "Ying Zhong",
+    "path": "references/people/ying-zhong.md"
+  },
+  {
+    "type": "Person",
     "first_name": "Yugene",
     "last_name": "Lee",
     "aliases": [],
@@ -17165,17 +17187,20 @@
     "aliases": [],
     "url": "https://github.com/MarkEdit-app/MarkEdit",
     "organizations": [],
-    "people": [],
+    "people": [
+      "ying-zhong"
+    ],
     "integrations": [],
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-5/",
     "added": "2026-11-29",
-    "updated": "",
+    "updated": "2026-12-24",
     "tags": [
       "tool",
       "editor",
       "macos",
       "swift",
+      "typescript",
       "free",
       "open-source"
     ],

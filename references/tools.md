@@ -209,7 +209,7 @@ Editors, converters, libraries, and services. 418 entries, last updated 2026-12-
 | [Marked](tools/marked.md) | App | active | `#macos` `#paid` | <https://markedapp.com/> |
 | [Marked QL](tools/marked-ql.md) | App | active | `#renderer` `#macos` `#paid` | <https://markedapp.com/ql/> |
 | [Marked Share](tools/marked-share.md) | Service | active | `#web` `#freemium` | <https://share.markedapp.com/> |
-| [MarkEdit](tools/markedit.md) | App | active | `#editor` `#macos` `#swift` `#free` `#open-source` | <https://github.com/MarkEdit-app/MarkEdit> |
+| [MarkEdit](tools/markedit.md) | App | active | `#editor` `#macos` `#swift` `#typescript` `#free` `#open-source` | <https://github.com/MarkEdit-app/MarkEdit> |
 | [MarkItDown](tools/markitdown.md) | App | active | `#converter` `#cli` `#library` `#python` `#open-source` `#microsoft` `#ai` | <https://github.com/microsoft/markitdown> |
 | [Markjason](tools/markjason.md) | App | active | `#editor` `#macos` | <https://markjason.sh/> |
 | [Markln](tools/markln.md) | App | active | `#editor` `#cli` `#python` | <https://cp737.net/blog/markln-markdown-editor-for-the-terminal> |
