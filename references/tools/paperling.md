@@ -38,7 +38,7 @@ tags:
 
 The optional AI panel works with any OpenAI-compatible endpoint, including a local model through Ollama or llama.cpp. It suggests edits as an inline diff that you accept or reject, and changes nothing in the file until you do. The API key is kept in the OS keychain. [1]
 
-Built with Tauri, Rust, React, and TypeScript. Free and open source under the Apache 2.0 license. Formerly called MarkLite. [1]
+Free and open source under the Apache 2.0 license. Formerly called MarkLite. [1]
 
 ## Quotes
 
