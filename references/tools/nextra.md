@@ -10,6 +10,7 @@ organizations:
   - 
 people:
   - shu-ding
+  - paco-coursey
   - dimitri-postolov
 integrations:
   - mdx
@@ -49,6 +50,7 @@ Builds documentation sites and blogs from Markdown and [MDX](mdx.md) files on to
 ## People
 
 - [Shu Ding](../people/shu-ding.md) - creator [4]
+- [Paco Coursey](../people/paco-coursey.md) - original developer [5]
 - [Dimitri Postolov](../people/dimitri-postolov.md) - maintainer [5]
 
 ## Notes

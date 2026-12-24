@@ -7790,6 +7790,31 @@
   },
   {
     "type": "Person",
+    "first_name": "Paco",
+    "last_name": "Coursey",
+    "aliases": [],
+    "slug": "paco-coursey",
+    "url": "https://paco.me/",
+    "email": "p@paco.me",
+    "image": "https://avatars.githubusercontent.com/u/34928425?v=4",
+    "github_id": "pacocoursey",
+    "x_id": "pacocoursey",
+    "linkedin_id": "pacocoursey",
+    "state": "active",
+    "source": "tools/nextra",
+    "added": "2026-12-24",
+    "updated": "",
+    "organizations": [],
+    "tags": [
+      "developer"
+    ],
+    "featured": false,
+    "id": "people/paco-coursey",
+    "title": "Paco Coursey",
+    "path": "references/people/paco-coursey.md"
+  },
+  {
+    "type": "Person",
     "first_name": "Patrick",
     "last_name": "Lühne",
     "aliases": [],
@@ -18997,6 +19022,7 @@
     "organizations": [],
     "people": [
       "shu-ding",
+      "paco-coursey",
       "dimitri-postolov"
     ],
     "integrations": [
