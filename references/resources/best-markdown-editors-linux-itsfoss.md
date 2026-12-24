@@ -41,4 +41,4 @@ An [It's FOSS](../organizations/its-foss.md) roundup of Markdown editors that ru
 - The article flags the editors that aren't open source, such as Typora.
 - Apostrophe is a rebrand of UberWriter by its original developers, and uses [Pandoc](../tools/pandoc.md) under the hood.
 - Scrivenvar's GitHub repository (DaveJarvis/scrivenvar) no longer exists, so it has no entry here.
-- Abricotine was archived in 2023 and Mark My Words hasn't changed since 2021.
+- Mark My Words hasn't changed since 2021.

@@ -27,7 +27,7 @@ tags:
 
 ## Summary
 
-Open source (GPL-3.0) Android notes app with Markdown, task lists, and experimental Nextcloud sync. The repository is archived; [Quillpad](quillpad.md) continues it.
+Open source (GPL-3.0) Android notes app with Markdown, task lists, and experimental Nextcloud sync. [Quillpad](quillpad.md) continues it.
 
 ## Quotes
 

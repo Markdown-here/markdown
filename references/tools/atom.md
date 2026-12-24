@@ -29,7 +29,7 @@ tags:
 
 ## Summary
 
-GitHub's hackable text editor, with a built-in Markdown preview. GitHub archived it in 2023.
+GitHub's hackable text editor, with a built-in Markdown preview.
 
 ## Quotes
 
@@ -41,4 +41,4 @@ GitHub's hackable text editor, with a built-in Markdown preview. GitHub archived
 
 ## Notes
 
-- Archived on 3 March 2023.
+-

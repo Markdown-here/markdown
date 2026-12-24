@@ -27,7 +27,7 @@ tags:
 
 ## Summary
 
-Simple open source (GPL-3.0) Android notes app that syncs with a self-hosted [Joplin](joplin.md) server. The repository was archived in July 2025.
+Simple open source (GPL-3.0) Android notes app that syncs with a self-hosted [Joplin](joplin.md) server.
 
 ## Quotes
 

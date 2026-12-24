@@ -26,7 +26,7 @@ tags:
 
 ## Summary
 
-Markdown editor that shows the preview inline, in the same pane you type in. Archived by its author in August 2023.
+Markdown editor that shows the preview inline, in the same pane you type in.
 
 ## Quotes
 
