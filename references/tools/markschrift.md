@@ -6,7 +6,7 @@ aliases:
   - 
 url: https://markschrift.com/
 organizations:
-  - 
+  - rfrmd-word-labs
 people:
   - 
 integrations:
@@ -14,7 +14,7 @@ integrations:
 state: active
 source: https://md-handbook.com/blog/markdown-link-no-52/
 added: 2026-11-29
-updated: 
+updated: 2026-12-24
 tags:
   - tool
   - editor
@@ -22,6 +22,7 @@ tags:
   - macos
   - ios
   - ipados
+  - web
   - freemium
 ---
 
@@ -29,7 +30,7 @@ tags:
 
 ## Summary
 
-Plain-text workspace for iPhone, iPad, and Mac with a live Markdown editor and a linked vault.
+Plain-text workspace for iPhone, iPad, Mac, and the web, with a live Markdown editor and a linked vault.
 
 ## Quotes
 
@@ -38,6 +39,10 @@ Plain-text workspace for iPhone, iPad, and Mac with a live Markdown editor and a
 ## References
 
 1. <https://markschrift.com/>
+
+## Organizations
+
+- [RFRMD Word Labs](../organizations/rfrmd-word-labs.md) - maker
 
 ## Notes
 

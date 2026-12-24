@@ -219,7 +219,7 @@ Editors, converters, libraries, and services. 418 entries, last updated 2026-12-
 | [Markor](tools/markor.md) | App | active | `#editor` `#notes` `#android` `#open-source` `#offline` | <https://github.com/gsantner/markor> |
 | [Markoun](tools/markoun.md) | App | active | `#editor` `#web` `#open-source` | <https://github.com/tropical-algae/markoun> |
 | [Markpad](tools/markpad.md) | App | active | `#editor` `#typescript` `#open-source` `#windows` `#macos` `#linux` | <https://markpad.dev/> |
-| [MarkSchrift](tools/markschrift.md) | App | active | `#editor` `#notes` `#macos` `#ios` `#ipados` `#freemium` | <https://markschrift.com/> |
+| [MarkSchrift](tools/markschrift.md) | App | active | `#editor` `#notes` `#macos` `#ios` `#ipados` `#web` `#freemium` | <https://markschrift.com/> |
 | [Markset](tools/markset.md) | App | active | `#macos` | <https://www.markset.app/> |
 | [MarkSlides](tools/markslides.md) | Service | active | `#eol` `#slides` `#web` `#freemium` `#typescript` | <https://www.markslides.ai/> |
 | [MarkText](tools/marktext.md) | App | active | `#editor` `#windows` `#macos` `#linux` `#free` `#typescript` `#open-source` | <https://marktext.me/> |

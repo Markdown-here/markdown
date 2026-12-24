@@ -1448,6 +1448,28 @@
   },
   {
     "type": "Organization",
+    "slug": "rfrmd-word-labs",
+    "title": "RFRMD Word Labs",
+    "aliases": [
+      "RFRMD Word Labs LLC"
+    ],
+    "url": "https://rfrmdwordlabs.com/",
+    "province": "Texas",
+    "country": "USA",
+    "state": "active",
+    "source": "Bob",
+    "added": "2026-12-24",
+    "updated": "",
+    "people": [],
+    "tags": [
+      "indie"
+    ],
+    "featured": false,
+    "id": "organizations/rfrmd-word-labs",
+    "path": "references/organizations/rfrmd-word-labs.md"
+  },
+  {
+    "type": "Organization",
     "slug": "rocketmade-productions",
     "title": "RocketMade Productions",
     "aliases": [
@@ -17473,13 +17495,15 @@
     "title": "MarkSchrift",
     "aliases": [],
     "url": "https://markschrift.com/",
-    "organizations": [],
+    "organizations": [
+      "rfrmd-word-labs"
+    ],
     "people": [],
     "integrations": [],
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-52/",
     "added": "2026-11-29",
-    "updated": "",
+    "updated": "2026-12-24",
     "tags": [
       "tool",
       "editor",
@@ -17487,6 +17511,7 @@
       "macos",
       "ios",
       "ipados",
+      "web",
       "freemium"
     ],
     "featured": false,
