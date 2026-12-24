@@ -35,6 +35,7 @@ SVG_ICONS = ["tools/futo-notes", "tools/kolada", "tools/markjason",
 # keeps the check below from spotting them
 ROUND_ICONS = ["organizations/agile-tortoise", "organizations/freron-software",
                "organizations/rfrmd-word-labs",
+               "organizations/white-magic-software",
                "resources/markdown-in-onedrive-and-sharepoint", "tools/affine",
                "tools/binderus", "tools/blackbear", "tools/coffee",
                "tools/drafting", "tools/effie", "tools/fsnotes",
@@ -50,8 +51,11 @@ ROUND_ICONS = ["organizations/agile-tortoise", "organizations/freron-software",
 
 # Wide marks with their own background baked in, so the space above and
 # below them stays see-through
-FILLED_MARKS = ["organizations/commonmark", "resources/commonmark-reference",
-                "resources/commonmark-spec", "resources/commonmark-tutorial",
+FILLED_MARKS = ["organizations/commonmark", "organizations/wired",
+                "resources/commonmark-reference", "resources/commonmark-spec",
+                "resources/commonmark-tutorial",
+                "resources/how-to-use-markdown",
+                "resources/the-eternal-truth-of-markdown",
                 "tools/markdownlint", "tools/mdx"]
 
 
