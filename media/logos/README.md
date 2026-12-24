@@ -192,6 +192,7 @@ To add one, save it in its section's folder as `<slug>.svg`, `<slug>.png`, or `<
 | mud |  |
 | mweb | <https://www.mweb.im/asset/icon_192.png> |
 | nimbalyst | <https://nimbalyst.com/apple-touch-icon.png> |
+| neon-vision-editor |  |
 | nodes | <https://nodes-web.com/favicon.svg> |
 | nota | <https://nota.md/assets/icon-safari.png> |
 | notanic | <https://notanic.com/logoOnWhite.svg> |

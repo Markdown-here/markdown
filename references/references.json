@@ -5149,6 +5149,37 @@
   },
   {
     "type": "Person",
+    "first_name": "Hilthart",
+    "last_name": "Pedersen",
+    "aliases": [
+      "h3p"
+    ],
+    "slug": "hilthart-pedersen",
+    "url": "https://h3p.me",
+    "image": "/media/people/hilthart-pedersen.jpg",
+    "github_id": "h3pdesign",
+    "linkedin_id": "hilthart-pedersen",
+    "instagram_id": "createurdeimagination",
+    "fivehundredpx": "https://500px.com/p/h3p",
+    "buymeacoffee": "https://buymeacoffee.com/h3pdesign",
+    "city": "Osterwald",
+    "province": "",
+    "country": "Germany",
+    "state": "active",
+    "source": "tools/neon-vision-editor",
+    "added": "2026-12-24",
+    "updated": "",
+    "organizations": [],
+    "tags": [
+      "developer"
+    ],
+    "featured": false,
+    "id": "people/hilthart-pedersen",
+    "title": "Hilthart Pedersen",
+    "path": "references/people/hilthart-pedersen.md"
+  },
+  {
+    "type": "Person",
     "first_name": "Hust",
     "last_name": "Gock",
     "aliases": [],
@@ -18716,14 +18747,17 @@
     "slug": "neon-vision-editor",
     "title": "Neon Vision Editor",
     "aliases": [],
-    "url": "https://github.com/h3pdesign/Neon-Vision-Editor",
+    "url": "https://h3pdesign.github.io/Neon-Vision-Editor/",
     "organizations": [],
-    "people": [],
+    "people": [
+      "hilthart-pedersen"
+    ],
     "integrations": [],
+    "appstore_rating": 3.8,
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-34/",
     "added": "2026-11-29",
-    "updated": "",
+    "updated": "2026-12-24",
     "tags": [
       "tool",
       "editor",

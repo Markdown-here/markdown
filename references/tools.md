@@ -261,7 +261,7 @@ Editors, converters, libraries, and services. 420 entries, last updated 2026-12-
 | [MultiMarkdown](tools/multimarkdown.md) | Technology | active | `#cli` `#converter` `#open-source` | <https://fletcherpenney.net/multimarkdown/> |
 | [MultiMarkdown Composer](tools/multimarkdown-composer.md) | App | stale | `#stale` `#editor` `#macos` `#ios` `#freemium` | <https://multimarkdown.com/> |
 | [MWeb](tools/mweb.md) | App | active | `#editor` `#notes` `#macos` `#ios` `#paid` | <https://www.mweb.im/> |
-| [Neon Vision Editor](tools/neon-vision-editor.md) | App | active | `#editor` `#macos` `#ios` `#ipados` `#swift` `#open-source` | <https://github.com/h3pdesign/Neon-Vision-Editor> |
+| [Neon Vision Editor](tools/neon-vision-editor.md) | App | active | `#editor` `#macos` `#ios` `#ipados` `#swift` `#open-source` | <https://h3pdesign.github.io/Neon-Vision-Editor/> |
 | [neutriNote](tools/neutrinote.md) | App | active | `#notes` `#android` `#open-source` | <https://github.com/appml/neutrinote> |
 | [NeverWrite](tools/neverwrite.md) | App | active | `#editor` `#ai` `#typescript` `#open-source` | <https://github.com/jsgrrchg/NeverWrite> |
 | [Nextcloud Notes](tools/nextcloud-notes.md) | App | active | `#notes` `#web` `#android` `#open-source` | <https://github.com/nextcloud/notes> |
