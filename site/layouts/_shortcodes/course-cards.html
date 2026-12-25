@@ -3,7 +3,8 @@
 
   {{< course-cards "featured" >}}  our own courses with `featured: true` in their
                                    _index.md, ranked by `featured_order`
-  {{< course-cards "outside" >}}   published resources tagged `course`, by title
+  {{< course-cards "more" >}}      our other courses, by weight, then published
+                                   resources tagged `course`, by title
 */ -}}
 <div class="mdh-cards">
 {{- if eq (.Get 0) "featured" -}}
@@ -11,6 +12,9 @@
     {{- partial "card.html" (dict "href" .RelPermalink "title" .Title "desc" .Params.card "tags" (.Params.tags | default slice) "logo" "/media/logos/site/markdown-here.svg" "featured" true) | safeHTML -}}
   {{- end -}}
 {{- else -}}
+  {{- range where (site.GetPage "/courses").Sections.ByWeight "Params.featured" "ne" true -}}
+    {{- partial "card.html" (dict "href" .RelPermalink "title" .Title "desc" .Params.card "tags" (.Params.tags | default slice) "logo" "/media/logos/site/markdown-here.svg") | safeHTML -}}
+  {{- end -}}
   {{- range sort (where (site.GetPage "/resources").RegularPages "Params.tags" "intersect" (slice "course")) "Title" -}}
     {{- partial "page-card.html" . | safeHTML -}}
   {{- end -}}
