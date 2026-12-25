@@ -5,6 +5,7 @@ last_name: Dominik
 aliases:
   -
 slug: carsten-dominik
+card: Professor at the Anton Pannekoek Institute for Astronomy in the Faculty for Natural Sciences at the University of Amsterdam.
 url: https://staff.fnwi.uva.nl/c.dominik/
 image: https://staff.fnwi.uva.nl/c.dominik/img/Dominik5.jpg
 email: dominik@uva.nl
@@ -13,7 +14,7 @@ country: Netherlands
 state: active
 source: resources/org-mode
 added: 2026-11-29
-updated: 2026-12-06
+updated: 2026-12-24
 organizations:
   - 
 tags:
