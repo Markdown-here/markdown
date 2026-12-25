@@ -6,13 +6,13 @@ aliases:
   -
 slug: dustin-curtis
 url: https://dcurt.is/
-image: https://avatars.githubusercontent.com/u/10934?v=4
+image:
 github_id: dcurtis
 x_id: dcurtis
 state: active
 source: tools/nppmarkdownpanel
 added: 2026-11-29
-updated: 2026-12-06
+updated: 2026-12-25
 organizations:
   - 
 tags:
