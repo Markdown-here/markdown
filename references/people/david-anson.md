@@ -7,6 +7,7 @@ aliases:
 slug: david-anson
 url: https://dlaa.me/
 image: https://avatars.githubusercontent.com/u/1828270?v=4
+linkedin_id: david-anson-01314425
 github_id: DavidAnson
 mastodon: https://mastodon.social/@DavidAnson
 bsky_id: davidanson.bsky.social
@@ -16,7 +17,7 @@ featured_order: 12
 tagline: markdownlint
 source: tools/markdownlint
 added: 2026-11-29
-updated: 2026-12-03
+updated: 2026-12-24
 organizations:
   - microsoft
 tags:
@@ -35,6 +36,7 @@ tags:
 2. <https://github.com/DavidAnson>
 3. <https://mastodon.social/@DavidAnson>
 4. <https://bsky.app/profile/davidanson.bsky.social>
+5. <https://www.linkedin.com/in/david-anson-01314425>
 
 ## Products
 
@@ -42,7 +44,7 @@ tags:
 
 ## Positions
 
--
+- Software developer, [Microsoft](../organizations/microsoft.md), 1997 to present [5]
 
 ## People
 

@@ -3958,6 +3958,7 @@
     "slug": "david-anson",
     "url": "https://dlaa.me/",
     "image": "https://avatars.githubusercontent.com/u/1828270?v=4",
+    "linkedin_id": "david-anson-01314425",
     "github_id": "DavidAnson",
     "mastodon": "https://mastodon.social/@DavidAnson",
     "bsky_id": "davidanson.bsky.social",
@@ -3967,7 +3968,7 @@
     "tagline": "markdownlint",
     "source": "tools/markdownlint",
     "added": "2026-11-29",
-    "updated": "2026-12-03",
+    "updated": "2026-12-24",
     "organizations": [
       "microsoft"
     ],
