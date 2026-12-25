@@ -6,7 +6,7 @@ aliases:
   - spladug
 slug: neil-williams
 url: https://spladug.net/
-image: https://avatars.githubusercontent.com/u/338853?v=4
+image: /media/people/neil-williams.jpg
 linkedin_id: ndwilliams
 github_id: spladug
 city: San Francisco
