@@ -13,9 +13,10 @@ youtube_id: itsfoss
 state: active
 source: resources/best-markdown-editors-linux-itsfoss
 added: 2026-11-29
-updated: 
+updated: 2026-12-25
 people:
   - abhishek-prakash
+  - sourav-rudra
 tags:
   - publisher
   - linux
@@ -40,6 +41,7 @@ Website about open source software and desktop Linux, written with beginners in 
 ## People
 
 - [Abhishek Prakash](../people/abhishek-prakash.md) - creator
+- [Sourav Rudra](../people/sourav-rudra.md) - writer
 
 ## Notes
 

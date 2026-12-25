@@ -234,6 +234,7 @@ To add one, save it in its section's folder as `<slug>.svg`, `<slug>.png`, or `<
 | plainva |  |
 | pocketmark |  |
 | poe | <https://poemd.dev/apple-touch-icon.png> |
+| portable-markdown |  |
 | python-markdown |  |
 | qownnotes | <https://www.qownnotes.org/favicon.png> |
 | quarkdown | <https://quarkdown.com/apple-touch-icon.png> |

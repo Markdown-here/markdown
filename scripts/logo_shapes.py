@@ -40,7 +40,8 @@ ROUND_ICONS = ["organizations/agile-tortoise", "organizations/freron-software",
                "tools/haptic", "tools/hedgedoc", "tools/inkdrop",
                "tools/mailmate", "tools/markview", "tools/marsedit",
                "tools/masscode", "tools/md-studio", "tools/miaoyan",
-               "tools/nuclino", "tools/paperling", "tools/quarto",
+               "tools/nuclino", "tools/paperling",
+               "tools/portable-markdown", "tools/quarto",
                "tools/simplenote", "tools/tagspaces", "tools/upnote",
                "tools/vs-code"]
 

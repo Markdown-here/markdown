@@ -170,6 +170,7 @@
  "tools/pilcrowmd",
  "tools/plainva",
  "tools/pocketmark",
+ "tools/portable-markdown",
  "tools/python-markdown",
  "tools/qownnotes",
  "tools/quarto",

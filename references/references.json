@@ -995,9 +995,10 @@
     "state": "active",
     "source": "resources/best-markdown-editors-linux-itsfoss",
     "added": "2026-11-29",
-    "updated": "",
+    "updated": "2026-12-25",
     "people": [
-      "abhishek-prakash"
+      "abhishek-prakash",
+      "sourav-rudra"
     ],
     "tags": [
       "publisher",
@@ -4835,6 +4836,30 @@
     "id": "people/gerald-bauer",
     "title": "Gerald Bauer",
     "path": "references/people/gerald-bauer.md"
+  },
+  {
+    "type": "Person",
+    "first_name": "Gianluca",
+    "last_name": "Esposito",
+    "aliases": [],
+    "slug": "gianluca-esposito",
+    "url": "https://www.esposi.to",
+    "image": "/media/people/gianluca-esposito.jpg",
+    "github_id": "gesposito",
+    "x_id": "_gesposito",
+    "linkedin_id": "espositogianluca",
+    "state": "active",
+    "source": "tools/portable-markdown",
+    "added": "2026-12-25",
+    "updated": "",
+    "organizations": [],
+    "tags": [
+      "developer"
+    ],
+    "featured": false,
+    "id": "people/gianluca-esposito",
+    "title": "Gianluca Esposito",
+    "path": "references/people/gianluca-esposito.md"
   },
   {
     "type": "Person",
@@ -8876,6 +8901,34 @@
     "id": "people/slavo-glinsky",
     "title": "Slavo Glinsky",
     "path": "references/people/slavo-glinsky.md"
+  },
+  {
+    "type": "Person",
+    "first_name": "Sourav",
+    "last_name": "Rudra",
+    "aliases": [],
+    "slug": "sourav-rudra",
+    "url": "https://itsfoss.com/author/sourav/",
+    "image": "/media/people/sourav-rudra.jpg",
+    "linkedin_id": "sourav666",
+    "mastodon": "https://mastodon.social/@sourav666",
+    "city": "Bhubaneswar",
+    "province": "Odisha",
+    "country": "India",
+    "state": "active",
+    "source": "https://itsfoss.com/news/portable-markdown-document-format/",
+    "added": "2026-12-25",
+    "updated": "",
+    "organizations": [
+      "its-foss"
+    ],
+    "tags": [
+      "writer"
+    ],
+    "featured": false,
+    "id": "people/sourav-rudra",
+    "title": "Sourav Rudra",
+    "path": "references/people/sourav-rudra.md"
   },
   {
     "type": "Person",
@@ -20566,6 +20619,39 @@
     "featured": false,
     "id": "tools/poe",
     "path": "references/tools/poe.md"
+  },
+  {
+    "type": "Technology",
+    "slug": "portable-markdown",
+    "title": "Portable Markdown",
+    "aliases": [
+      "PMD"
+    ],
+    "url": "https://portablemarkdown.com",
+    "github_id": "portable-markdown",
+    "organizations": [],
+    "people": [
+      "gianluca-esposito"
+    ],
+    "integrations": [],
+    "state": "active",
+    "source": "https://itsfoss.com/news/portable-markdown-document-format/",
+    "added": "2026-12-25",
+    "updated": "",
+    "tags": [
+      "tool",
+      "converter",
+      "renderer",
+      "parser",
+      "rust",
+      "web",
+      "cli",
+      "free",
+      "open-source"
+    ],
+    "featured": false,
+    "id": "tools/portable-markdown",
+    "path": "references/tools/portable-markdown.md"
   },
   {
     "type": "App",
