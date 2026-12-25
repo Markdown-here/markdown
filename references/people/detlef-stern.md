@@ -2,6 +2,7 @@
 type: Person
 first_name: Detlef
 last_name: Stern
+card: Professor of project management, electronic business, and software development and creator of Zettelstore.
 aliases:
   - t73fde
 slug: detlef-stern
@@ -16,7 +17,7 @@ country: Germany
 state: active
 source: tools/zettelstore
 added: 2026-12-06
-updated: 2026-12-22
+updated: 2026-12-24
 organizations:
   - 
 tags:
