@@ -41,6 +41,7 @@ Software engineer, known as spladug, who led the infrastructure team at Reddit. 
 
 ## Positions
 
+- Reddit, 2010 to 2022
 - Infrastructure team lead, Reddit, 2017 [1]
 
 ## People
