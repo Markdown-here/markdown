@@ -2786,6 +2786,36 @@
   },
   {
     "type": "Person",
+    "first_name": "Andrea",
+    "last_name": "Fomera",
+    "aliases": [
+      "afomera"
+    ],
+    "slug": "andrea-fomera",
+    "url": "https://afomera.dev/",
+    "image": "/media/people/andrea-fomera.jpg",
+    "email": "andrea.fomera@gmail.com",
+    "github_id": "afomera",
+    "x_id": "afomera",
+    "bsky_id": "afomera.dev",
+    "mastodon": "https://ruby.social/@afomera",
+    "province": "Colorado",
+    "country": "United States",
+    "state": "active",
+    "source": "tools/fullbleed",
+    "added": "2026-12-25",
+    "updated": "",
+    "organizations": [],
+    "tags": [
+      "developer"
+    ],
+    "featured": false,
+    "id": "people/andrea-fomera",
+    "title": "Andrea Fomera",
+    "path": "references/people/andrea-fomera.md"
+  },
+  {
+    "type": "Person",
     "first_name": "Angela",
     "last_name": "Alcorn",
     "aliases": [],
@@ -14493,6 +14523,34 @@
     "featured": false,
     "id": "tools/fsnotes",
     "path": "references/tools/fsnotes.md"
+  },
+  {
+    "type": "App",
+    "slug": "fullbleed",
+    "title": "FullBleed",
+    "aliases": [],
+    "url": "https://fullbleed.app/",
+    "github_id": "afomera/fullbleed",
+    "organizations": [],
+    "people": [
+      "andrea-fomera"
+    ],
+    "integrations": [],
+    "state": "active",
+    "source": "https://fullbleed.app/",
+    "added": "2026-12-25",
+    "updated": "",
+    "tags": [
+      "tool",
+      "editor",
+      "macos",
+      "offline",
+      "open-source",
+      "free"
+    ],
+    "featured": false,
+    "id": "tools/fullbleed",
+    "path": "references/tools/fullbleed.md"
   },
   {
     "type": "App",
