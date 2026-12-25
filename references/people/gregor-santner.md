@@ -6,7 +6,7 @@ aliases:
   -
 slug: gregor-santner
 url: https://gsantner.net/
-image: https://avatars.githubusercontent.com/u/6735650?v=4
+image:
 github_id: gsantner
 gitlab: https://gitlab.com/gsantner
 mastodon: https://mastodon.social/@gsantner
@@ -15,7 +15,7 @@ country: Austria
 state: active
 source: https://www.noteapps.ca/
 added: 2026-11-29
-updated: 2026-12-07
+updated: 2026-12-25
 organizations:
   - 
 tags:

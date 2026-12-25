@@ -6,7 +6,7 @@ aliases:
   - mansuiki
 slug: gyeongtaek-kim
 url: https://www.kuku.mom/
-image: https://avatars.githubusercontent.com/u/46621637?v=4
+image:
 github_id: mansuiki
 linkedin_id: mansuiki
 email: iam@gyeongtaek.kim
@@ -16,7 +16,7 @@ country: South Korea
 state: active
 source: tools/kuku
 added: 2026-12-12
-updated:
+updated: 2026-12-25
 organizations:
   - 
 tags:

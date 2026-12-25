@@ -4924,7 +4924,7 @@
     "aliases": [],
     "slug": "gregor-santner",
     "url": "https://gsantner.net/",
-    "image": "https://avatars.githubusercontent.com/u/6735650?v=4",
+    "image": "",
     "github_id": "gsantner",
     "gitlab": "https://gitlab.com/gsantner",
     "mastodon": "https://mastodon.social/@gsantner",
@@ -4933,7 +4933,7 @@
     "state": "active",
     "source": "https://www.noteapps.ca/",
     "added": "2026-11-29",
-    "updated": "2026-12-07",
+    "updated": "2026-12-25",
     "organizations": [],
     "tags": [
       "developer"
@@ -4952,7 +4952,7 @@
     ],
     "slug": "guillermo-villar",
     "url": "https://www.gamosoft.com/",
-    "image": "https://avatars.githubusercontent.com/u/9968384?v=4",
+    "image": "",
     "github_id": "gamosoft",
     "x_id": "gamosoft",
     "linkedin_id": "guillermovillar",
@@ -4962,7 +4962,7 @@
     "state": "active",
     "source": "tools/notediscovery",
     "added": "2026-12-11",
-    "updated": "2026-12-11",
+    "updated": "2026-12-25",
     "organizations": [],
     "tags": [
       "developer"
@@ -4981,7 +4981,7 @@
     ],
     "slug": "gyeongtaek-kim",
     "url": "https://www.kuku.mom/",
-    "image": "https://avatars.githubusercontent.com/u/46621637?v=4",
+    "image": "",
     "github_id": "mansuiki",
     "linkedin_id": "mansuiki",
     "email": "iam@gyeongtaek.kim",
@@ -4991,7 +4991,7 @@
     "state": "active",
     "source": "tools/kuku",
     "added": "2026-12-12",
-    "updated": "",
+    "updated": "2026-12-25",
     "organizations": [],
     "tags": [
       "founder",

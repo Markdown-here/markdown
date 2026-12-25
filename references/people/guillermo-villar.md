@@ -6,7 +6,7 @@ aliases:
   - gamosoft
 slug: guillermo-villar
 url: https://www.gamosoft.com/
-image: https://avatars.githubusercontent.com/u/9968384?v=4
+image:
 github_id: gamosoft
 x_id: gamosoft
 linkedin_id: guillermovillar
@@ -16,7 +16,7 @@ country: Spain
 state: active
 source: tools/notediscovery
 added: 2026-12-11
-updated: 2026-12-11
+updated: 2026-12-25
 organizations:
   - 
 tags:
