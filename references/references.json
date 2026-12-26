@@ -11070,12 +11070,13 @@
     "format": "ebook",
     "read": "",
     "rating": "",
-    "state": "active",
+    "state": "stale",
     "best_for": "authoring",
     "source": "c:\notes",
     "added": "2026-11-22",
-    "updated": "2026-11-24",
+    "updated": "2026-12-26",
     "tags": [
+      "stale",
       "book"
     ],
     "featured": false,

@@ -14,12 +14,13 @@ isbn:
 format: ebook
 read: 
 rating: 
-state: active
+state: stale
 best_for: authoring
 source: "c:\notes"
 added: 2026-11-22
-updated: 2026-11-24
+updated: 2026-12-26
 tags:
+  - stale
   - book
 ---
 
@@ -27,7 +28,7 @@ tags:
 
 ## Summary
 
-A MakeUseOf guide to Markdown for people who write for the web: the basic syntax, a few [MultiMarkdown](../tools/multimarkdown.md) extras, automation shortcuts, and a tour of editors by platform. Fun, but many of the apps it recommends are gone.
+A guide to Markdown for people who write for the web. Fun, but many of the apps it recommends are gone.
 
 ## Quotes
 
