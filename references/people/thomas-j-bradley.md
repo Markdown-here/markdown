@@ -46,6 +46,7 @@ Algonquin College alum who taught HTML, CSS, JavaScript, PHP, and WordPress ther
 3. <https://www.linkedin.com/in/thomasjbradley>
 4. [Keybase](https://keybase.io/thomasjbradley)
 5. [Goodreads](https://www.goodreads.com/author/show/3917042.Thomas_J_Bradley)
+6. [Stack Overflow](https://stackoverflow.com/users/133776/thomas-j-bradley)
 
 ## Products
 
