@@ -5,6 +5,11 @@ title: JotterPad
 aliases:
   - 
 url: https://jotterpad.app/
+email: help@2appstudio.com
+facebook_id: jotterpad.writer
+instagram_id: jotterpad.app
+medium: https://medium.com/@jotterpad
+playstore_rating: 4.0
 organizations:
   - two-app-studio
 people:
@@ -14,7 +19,7 @@ integrations:
 state: active
 source: "c:\notes"
 added: 2026-11-29
-updated:
+updated: 2026-12-26
 tags:
   - tool
   - editor
@@ -37,6 +42,8 @@ WYSIWYG editor for writers and screenwriters that works with Markdown, [Fountain
 
 1. <https://jotterpad.app/>
 2. [JotterPad review on NoteApps.ca](https://www.noteapps.ca/jotterpad/)
+3. [Google Play](https://play.google.com/store/apps/details?id=com.jotterpad.x)
+4. [App Store](https://apps.apple.com/us/app/jotterpad-novel-screenplay/id1520190857)
 
 ## Organizations
 

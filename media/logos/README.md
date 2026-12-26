@@ -132,6 +132,7 @@ To add one, save it in its section's folder as `<slug>.svg`, `<slug>.png`, or `<
 | jade | <https://raw.githubusercontent.com/ianchitdas/Jade/main/icon.png> |
 | jekyll |  |
 | joplin |  |
+| jotterpad |  |
 | kanwas |  |
 | keenwrite | <https://keenwrite.com/images/logo/title.svg> |
 | kept | <https://kept.work/static/logo.png> |
