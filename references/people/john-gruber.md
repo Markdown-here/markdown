@@ -13,7 +13,7 @@ featured_order: 1
 tagline: Creator of Markdown
 source: personal use
 added: 2026-11-22
-updated: 2026-12-24
+updated: 2026-12-26
 organizations:
   - 
 tags:
@@ -55,7 +55,6 @@ tags:
 ## People
 
 - [Aaron Swartz](aaron-swartz.md) - Markdown's first beta tester [3]
-- [Jeff Atwood](jeff-atwood.md) - CommonMark, 2014; Gruber objected to its first name, Standard Markdown
 - [Michel Fortin](michel-fortin.md) - ported Markdown to PHP
 
 ## Notes
