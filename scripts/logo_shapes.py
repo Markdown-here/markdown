@@ -35,7 +35,8 @@ SVG_ICONS = ["tools/kolada", "tools/markjason", "tools/markset",
 # keeps the check below from spotting them
 ROUND_ICONS = ["organizations/agile-tortoise", "organizations/freron-software",
                "organizations/rfrmd-word-labs",
-               "organizations/white-magic-software", "tools/acreom",
+               "organizations/white-magic-software",
+               "organizations/zensical-llc", "tools/acreom",
                "tools/binderus", "tools/drafting", "tools/gnu-emacs",
                "tools/haptic", "tools/hedgedoc", "tools/inkdrop", "tools/jade",
                "tools/mailmate", "tools/markview", "tools/marsedit",
@@ -43,7 +44,7 @@ ROUND_ICONS = ["organizations/agile-tortoise", "organizations/freron-software",
                "tools/nuclino", "tools/paperling",
                "tools/portable-markdown", "tools/quarto",
                "tools/simplenote", "tools/tagspaces", "tools/upnote",
-               "tools/vs-code"]
+               "tools/vs-code", "tools/zensical"]
 
 # Wide marks with their own background baked in, so the space above and
 # below them stays see-through

@@ -312,6 +312,7 @@ To add one, save it in its section's folder as `<slug>.svg`, `<slug>.png`, or `<
 | yay | <https://yay.myanmars.app/logo-1024x1024@1x.png> |
 | yiana-writer | <https://yiana.dev/icon_512x512.png> |
 | zennotes | <https://zennotes.org/apple-touch-icon.png?v=2> |
+| zensical |  |
 | zettlr | <https://zettlr.com/themes/zettlr/assets/img/256x256.png> |
 | zola | <https://raw.githubusercontent.com/getzola/zola/master/docs/static/favicon.ico> |
 
