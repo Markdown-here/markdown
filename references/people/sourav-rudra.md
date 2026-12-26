@@ -15,7 +15,7 @@ country: India
 state: active
 source: https://itsfoss.com/news/portable-markdown-document-format/
 added: 2026-12-25
-updated:
+updated: 2026-12-26
 organizations:
   - its-foss
 tags:
@@ -26,7 +26,7 @@ tags:
 
 ## Bio
 
-Writes for [It's FOSS](../organizations/its-foss.md), including its article on [Portable Markdown](../tools/portable-markdown.md). [1] [2]
+Writes for [It's FOSS](../organizations/its-foss.md), including its article on [Portable Markdown](../tools/portable-markdown.md). [1]
 
 > A nerd with a passion for open source software, custom PC builds, motorsports, and exploring the endless possibilities of this world.
 >
@@ -35,7 +35,6 @@ Writes for [It's FOSS](../organizations/its-foss.md), including its article on [
 ## References
 
 1. <https://itsfoss.com/author/sourav/>
-2. [Portable Markdown is Like PDF But in Editable Markdown. Exactly What We Needed!](https://itsfoss.com/news/portable-markdown-document-format/)
 
 ## Products
 
