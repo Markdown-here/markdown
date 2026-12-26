@@ -22,7 +22,7 @@ tags:
 
 ## Summary
 
-A short explainer from the Vivaldi browser team at [Vivaldi Technologies](../organizations/vivaldi-technologies.md), written for Markdown support in Vivaldi Notes.
+Brief explainer for Markdown support in Vivaldi Notes.
 
 ## Quotes
 
