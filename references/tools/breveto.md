@@ -15,7 +15,7 @@ integrations:
 state: active
 source: https://md-handbook.com/markdown-editors/
 added: 2026-12-07
-updated: 2026-12-07
+updated: 2026-12-26
 tags:
   - tool
   - editor
@@ -30,7 +30,7 @@ tags:
 
 ## Summary
 
-Distraction-free writing and notes app with a rich-text editor that takes Markdown shortcuts, copies and pastes Markdown, and imports and exports Markdown or TextBundle. [1]
+Writing app with a rich-text editor with shortcuts, Markdown copy and paste, as well as import and export. [1]
 
 For Mac, iPhone, and iPad, synced through iCloud. Free to try, then a subscription. [2] [3]
 
