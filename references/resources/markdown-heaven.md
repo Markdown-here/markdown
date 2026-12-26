@@ -27,7 +27,7 @@ tags:
 
 ## Summary
 
-Guides and small tools for moving text between Markdown, the format AI chats use, and Word, PDF, and other office files. The tools are Markdownizer, MarkdownWord, ClipboardFormatter, and ShowMarkdown, as web apps and Windows apps. [1] [2]
+Guides and small tools for moving text between Markdown and other file formats. The tools are Markdownizer, MarkdownWord, ClipboardFormatter, and ShowMarkdown, as web apps and Windows apps. [1] [2]
 
 ## Quotes
 
