@@ -23,7 +23,7 @@ tags:
 
 ## Summary
 
-A 22-minute video that covers Markdown from scratch: paragraphs, headings, emphasis, code blocks, links, images, blockquotes, lists, tables, and checklists. It also explains Markdown flavors and points out which features are extensions, like strikethrough, highlight, superscript, and emoji. [1]
+A 22-minute video that covers Markdown from scratch. It also explains Markdown flavors and points out which features are extensions, like strikethrough, highlight, superscript, and emoji. [1]
 
 ## References
 
