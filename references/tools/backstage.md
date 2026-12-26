@@ -52,7 +52,7 @@ Open source framework for building developer portals, made at Spotify and now a 
 4. [Announcing Backstage](https://backstage.io/blog/2020/03/16/announcing-backstage) - Stefan Ålund, 2020-03-16
 5. [Backstage blog](https://backstage.io/blog)
 6. <https://github.com/backstage/backstage>
-7. [Backstage TechDocs: Turning Documentation From Obligation to Culture](../resources/backstage-techdocs-documentation-culture.md) - Article
+7. [Turning Documentation From Obligation to Culture](../resources/backstage-techdocs-documentation-culture.md) - Article
 
 ## People
 

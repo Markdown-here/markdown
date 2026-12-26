@@ -25,7 +25,6 @@ Books, specs, guides, articles, and videos about Markdown. 76 entries, last upda
 
 | Name | Type | State | Tags | Link |
 |:---|:---|:---|:---|:---|
-| [Backstage TechDocs: Turning Documentation From Obligation to Culture](resources/backstage-techdocs-documentation-culture.md) | Article | active | `#article` `#free` | <https://drodil.medium.com/backstage-techdocs-turning-documentation-from-obligation-to-culture-38464c53c266> |
 | [CommonMark Markdown Reference](resources/commonmark-reference.md) | Resource | active | `#cheatsheet` `#beginner` `#free` | <https://commonmark.org/help/> |
 | [CommonMark Markdown Tutorial](resources/commonmark-tutorial.md) | Resource | active | `#course` `#tutorial` `#beginner` `#free` | <https://commonmark.org/help/tutorial/> |
 | [Comprehensive Markdown Crash Course](resources/markdown-crash-course-jenks.md) | Video | active | `#video` `#tutorial` `#free` | <https://www.youtube.com/watch?v=FEa2diI2qgA> |
@@ -64,6 +63,7 @@ Books, specs, guides, articles, and videos about Markdown. 76 entries, last upda
 | [The Markdown Handbook](resources/md-handbook.md) | Resource | active | `#guide` `#cheatsheet` `#free` | <https://md-handbook.com/> |
 | [The Only Markdown Crash Course You Will Ever Need](resources/markdown-crash-course-wds-video.md) | Video | active | `#video` `#tutorial` `#free` | <https://www.youtube.com/watch?v=_PPWWRV6gbA> |
 | [The Tiny Markdown Course](resources/tiny-markdown-course.md) | Resource | active | `#course` `#tutorial` `#beginner` | <https://reproof.app/blog/learn-markdown> |
+| [Turning Documentation From Obligation to Culture](resources/backstage-techdocs-documentation-culture.md) | Article | active | `#article` `#free` | <https://drodil.medium.com/backstage-techdocs-turning-documentation-from-obligation-to-culture-38464c53c266> |
 | [Using Markdown](resources/using-markdown.md) | Book | active | `#book` `#paid` | <https://www.goodreads.com/book/show/39741949-using-markdown> |
 | [What Is Markdown and Why Should You Care](resources/what-is-markdown-vivaldi.md) | Article | active | `#article` `#beginner` | <https://vivaldi.com/blog/markdown-in-vivaldi-notes/> |
 | [What is Markdown?](resources/what-is-markdown-markdownpaper.md) | Resource | active | `#guide` `#beginner` `#free` | <https://markdownpaper.app/guides/what-is-markdown/> |
