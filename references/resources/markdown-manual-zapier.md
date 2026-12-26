@@ -24,7 +24,7 @@ tags:
 
 ## Summary
 
-A beginner's guide to Markdown, with a cheat sheet and a list of writing apps. [1]
+A beginner's guide with a cheat sheet and list of apps. [1]
 
 ## References
 
