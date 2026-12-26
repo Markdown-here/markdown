@@ -1,7 +1,7 @@
 ---
 type: Article
 slug: commonmark-vs-gfm-formatarc
-title: "CommonMark vs GitHub Flavored Markdown (GFM): Differences and Examples"
+title: "CommonMark vs GitHub Flavored Markdown"
 url: https://formatarc.com/en/blog/commonmark-vs-gfm/
 people:
   - naoki-mori
@@ -19,7 +19,7 @@ tags:
   - free
 ---
 
-# CommonMark vs GitHub Flavored Markdown (GFM): Differences and Examples
+# CommonMark vs GitHub Flavored Markdown
 
 ## Summary
 

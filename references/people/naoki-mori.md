@@ -45,4 +45,4 @@ Software engineer in Tokyo who makes [FormatArc](../tools/formatarc.md), browser
 ## Products
 
 - [FormatArc](../tools/formatarc.md) - App
-- [CommonMark vs GitHub Flavored Markdown (GFM): Differences and Examples](../resources/commonmark-vs-gfm-formatarc.md) - Article
+- [CommonMark vs GitHub Flavored Markdown](../resources/commonmark-vs-gfm-formatarc.md) - Article

@@ -14,7 +14,7 @@ Books, specs, guides, articles, and videos about Markdown. 76 entries, last upda
 |:---|:---|:---|:---|:---|
 | [CommonMark Ready Reference](resources/commonmark-ready-reference.md) | Book | active | `#book` `#paid` | <http://www.vsubhash.in/commonmark.html> |
 | [CommonMark Spec](resources/commonmark-spec.md) | Resource | active | `#spec` `#free` `#open-source` | <https://spec.commonmark.org/> |
-| [CommonMark vs GitHub Flavored Markdown (GFM): Differences and Examples](resources/commonmark-vs-gfm-formatarc.md) | Article | active | `#article` `#commonmark` `#free` | <https://formatarc.com/en/blog/commonmark-vs-gfm/> |
+| [CommonMark vs GitHub Flavored Markdown](resources/commonmark-vs-gfm-formatarc.md) | Article | active | `#article` `#commonmark` `#free` | <https://formatarc.com/en/blog/commonmark-vs-gfm/> |
 | [GitHub Flavored Markdown Spec](resources/gfm-spec.md) | Resource | active | `#spec` `#free` | <https://github.github.com/gfm/> |
 | [llms.txt](resources/llms-txt.md) | Resource | watch | `#spec` `#ai` `#free` | <https://llmstxt.org/> |
 | [Markdown by John Gruber](resources/daring-fireball-markdown.md) | Resource | active | `#spec` `#free` | <https://daringfireball.net/projects/markdown/> |
