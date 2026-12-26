@@ -2781,6 +2781,35 @@
   },
   {
     "type": "Person",
+    "first_name": "Anchit",
+    "last_name": "Das",
+    "aliases": [
+      "ianchitdas"
+    ],
+    "slug": "anchit-das",
+    "url": "https://www.anchitslab.space",
+    "image": "/media/people/anchit-das.jpg",
+    "email": "itsanchitdas@gmail.com",
+    "github_id": "ianchitdas",
+    "x_id": "itsanchitd",
+    "linkedin_id": "itsanchitdas",
+    "country": "India",
+    "state": "active",
+    "source": "tools/jade",
+    "added": "2026-12-26",
+    "updated": "",
+    "organizations": [],
+    "tags": [
+      "founder",
+      "developer"
+    ],
+    "featured": false,
+    "id": "people/anchit-das",
+    "title": "Anchit Das",
+    "path": "references/people/anchit-das.md"
+  },
+  {
+    "type": "Person",
     "first_name": "André",
     "last_name": "Wanlin",
     "aliases": [
@@ -15661,6 +15690,40 @@
     "featured": false,
     "id": "tools/interactive-markdown-editor-wds",
     "path": "references/tools/interactive-markdown-editor-wds.md"
+  },
+  {
+    "type": "App",
+    "slug": "jade",
+    "title": "Jade",
+    "aliases": [],
+    "url": "https://github.com/ianchitdas/Jade",
+    "github_id": "ianchitdas/Jade",
+    "organizations": [],
+    "people": [
+      "anchit-das"
+    ],
+    "integrations": [],
+    "state": "active",
+    "source": "https://github.com/ianchitdas/Jade",
+    "added": "2026-12-26",
+    "updated": "",
+    "tags": [
+      "tool",
+      "editor",
+      "notes",
+      "ai",
+      "windows",
+      "macos",
+      "linux",
+      "offline",
+      "rust",
+      "typescript",
+      "free",
+      "open-source"
+    ],
+    "featured": false,
+    "id": "tools/jade",
+    "path": "references/tools/jade.md"
   },
   {
     "type": "App",

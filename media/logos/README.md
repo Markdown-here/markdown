@@ -129,6 +129,7 @@ To add one, save it in its section's folder as `<slug>.svg`, `<slug>.png`, or `<
 | inkio |  |
 | inkwell |  |
 | interactive-markdown-editor-wds |  |
+| jade | <https://raw.githubusercontent.com/ianchitdas/Jade/main/icon.png> |
 | jekyll |  |
 | joplin |  |
 | kanwas |  |
