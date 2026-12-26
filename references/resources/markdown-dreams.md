@@ -15,9 +15,10 @@ read:
 rating: 
 state: active
 best_for: authoring
+card: A documentation writer's practical survey of Markdown editors, by type and platform.
 source: "c:\notes"
 added: 2026-11-22
-updated: 2026-12-21
+updated: 2026-12-26
 tags:
   - book
   - paid
