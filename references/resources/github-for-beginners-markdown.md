@@ -22,7 +22,7 @@ tags:
 
 ## Summary
 
-A short [GitHub](../organizations/github.md) Blog tutorial by Kedasha Kerr on using Markdown in issues, comments, and READMEs on GitHub. Published 2026-04-28.
+A short tutorial on using Markdown in GitHub.
 
 ## References
 
