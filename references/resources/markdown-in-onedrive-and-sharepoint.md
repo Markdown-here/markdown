@@ -22,7 +22,7 @@ tags:
 
 ## Summary
 
-[Stone](../people/stone.md)'s update on [NoteApps.ca](../tools/noteapps.md) after time away: a coffee-roaster side project, the rise of AI-assisted "vibe coding", and [Microsoft](../organizations/microsoft.md)'s new Markdown support in OneDrive and SharePoint.
+The rise of AI-assisted "vibe coding" and [Microsoft](../organizations/microsoft.md)'s Markdown support in OneDrive and SharePoint.
 
 ## References
 
