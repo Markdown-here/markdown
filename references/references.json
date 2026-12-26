@@ -6629,6 +6629,28 @@
   },
   {
     "type": "Person",
+    "first_name": "Lewpen",
+    "last_name": "Kinross-Skeels",
+    "slug": "lewpen-kinross-skeels",
+    "url": "https://lewpen.com/",
+    "email": "hello@lewpen.com",
+    "linkedin_id": "lewpen-kinross-skeels-6b5471",
+    "country": "United Kingdom",
+    "state": "active",
+    "featured": false,
+    "source": "resources/markdown-org",
+    "added": "2026-12-26",
+    "updated": "",
+    "tags": [
+      "developer",
+      "writer"
+    ],
+    "id": "people/lewpen-kinross-skeels",
+    "title": "Lewpen Kinross-Skeels",
+    "path": "references/people/lewpen-kinross-skeels.md"
+  },
+  {
+    "type": "Person",
     "first_name": "Lovre",
     "last_name": "Crncevic",
     "aliases": [
@@ -11606,6 +11628,9 @@
     "slug": "markdown-org",
     "title": "markdown.org",
     "url": "https://markdown.org/",
+    "people": [
+      "lewpen-kinross-skeels"
+    ],
     "state": "active",
     "best_for": "authoring",
     "added": "2026-12-26",

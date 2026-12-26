@@ -3,6 +3,8 @@ type: Resource
 slug: markdown-org
 title: markdown.org
 url: https://markdown.org/
+people:
+  - lewpen-kinross-skeels
 state: active
 best_for: authoring
 added: 2026-12-26
@@ -23,9 +25,9 @@ Markdown syntax guide and cheat sheet, with free editors, converters, and diagra
 
 1. <https://markdown.org/>
 
-## Organizations
+## People
 
-- [Lewpen](https://lewpen.com/) - maker
+- [Lewpen Kinross-Skeels](../people/lewpen-kinross-skeels.md) - creator
 
 ## Notes
 
