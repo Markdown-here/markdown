@@ -10,7 +10,7 @@ organizations:
 state: active
 best_for: authoring
 added: 2026-12-11
-updated: 2026-12-11
+updated: 2026-12-26
 tags:
   - tutorial
   - cheatsheet
@@ -22,7 +22,7 @@ tags:
 
 ## Summary
 
-The Markdown page on [Learn X in Y minutes](https://learnxinyminutes.com), [Adam Bard](../people/adam-bard.md)'s community-written site of quick tours through programming languages and tools. It walks through Markdown as one long annotated example: headings, text styles, paragraphs, lists, code blocks, rules, links, images, and tables, with notes on where parsers differ. You can download the whole page as a `.md` file, and it's translated into 16 other languages. [1] [2]
+A quick tour of Markdown by walking through one long annotated example. It covers headings, text styles, paragraphs, lists, code blocks, rules, links, images, and tables, with notes on where parsers differ. You can download the whole page as a `.md` file, and it's translated into 16 other languages. [1] [2]
 
 The articles are written by contributors on GitHub and licensed CC BY-SA 3.0. [2] [3]
 
