@@ -463,6 +463,7 @@ To add one, save it in its section's folder as `<slug>.svg`, `<slug>.png`, or `<
 | information-architects |  |
 | its-foss | <https://github.com/itsfoss.png> |
 | kde |  |
+| learn-the-web | |
 | lunaweb |  |
 | ma-kom-agentur |  |
 | mazze-studios |  |

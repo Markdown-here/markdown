@@ -2,17 +2,17 @@
 type: Article
 slug: markdown-yaml-cheat-sheet
 title: Markdown & YAML Cheat Sheet
-url: https://learn-the-web.algonquindesign.ca/topics/markdown-yaml-cheat-sheet/
+url: https://learntheweb.courses/topics/markdown-yaml-cheat-sheet/
 people:
-  - 
+  - thomas-j-bradley
 organizations:
-  - 
+  - learn-the-web
 date: 
 state: active
 best_for: authoring
 source: "c:\notes"
 added: 2026-11-22
-updated: 2026-11-24
+updated: 2026-12-26
 tags:
   - article
   - cheatsheet
@@ -31,7 +31,17 @@ A one-page cheat sheet covering Markdown basics and the [YAML](yaml.md) you need
 
 ## References
 
-1. <https://learn-the-web.algonquindesign.ca/topics/markdown-yaml-cheat-sheet/>
+1. <https://learntheweb.courses/topics/markdown-yaml-cheat-sheet/>
+2. [Markdown](https://learntheweb.courses/topics/markdown/), Learn the Web
+3. [YAML](https://learntheweb.courses/topics/yaml/), Learn the Web
+
+## People
+
+- [Thomas J Bradley](../people/thomas-j-bradley.md) - author
+
+## Organizations
+
+- [Learn the Web](../organizations/learn-the-web.md) - publisher
 
 ## Notes
 

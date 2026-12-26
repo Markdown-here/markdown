@@ -1034,6 +1034,31 @@
   },
   {
     "type": "Organization",
+    "slug": "learn-the-web",
+    "title": "Learn the Web",
+    "aliases": [],
+    "url": "https://learntheweb.courses/",
+    "email": "thomas@learntheweb.courses",
+    "github_id": "learn-the-web",
+    "city": "Ottawa",
+    "province": "Ontario",
+    "country": "Canada",
+    "people": [
+      "thomas-j-bradley"
+    ],
+    "state": "active",
+    "source": "https://learntheweb.courses/",
+    "added": "2026-12-26",
+    "updated": "",
+    "tags": [
+      "education"
+    ],
+    "featured": false,
+    "id": "organizations/learn-the-web",
+    "path": "references/organizations/learn-the-web.md"
+  },
+  {
+    "type": "Organization",
     "slug": "lunaweb",
     "title": "Lunaweb",
     "aliases": [
@@ -9473,6 +9498,37 @@
   },
   {
     "type": "Person",
+    "first_name": "Thomas J",
+    "last_name": "Bradley",
+    "aliases": [],
+    "slug": "thomas-j-bradley",
+    "url": "https://thomasjbradley.ca/",
+    "image": "/media/people/thomas-j-bradley.jpg",
+    "email": "hey@thomasjbradley.ca",
+    "linkedin_id": "thomasjbradley",
+    "github_id": "thomasjbradley",
+    "x_id": "thomasjbradley",
+    "city": "Manotick",
+    "province": "Ontario",
+    "country": "Canada",
+    "state": "active",
+    "source": "https://thomasjbradley.ca/",
+    "added": "2026-12-26",
+    "updated": "",
+    "organizations": [
+      "learn-the-web"
+    ],
+    "tags": [
+      "developer",
+      "writer"
+    ],
+    "featured": false,
+    "id": "people/thomas-j-bradley",
+    "title": "Thomas J Bradley",
+    "path": "references/people/thomas-j-bradley.md"
+  },
+  {
+    "type": "Person",
     "first_name": "Thomas",
     "last_name": "Leitner",
     "aliases": [
@@ -11648,15 +11704,19 @@
     "type": "Article",
     "slug": "markdown-yaml-cheat-sheet",
     "title": "Markdown & YAML Cheat Sheet",
-    "url": "https://learn-the-web.algonquindesign.ca/topics/markdown-yaml-cheat-sheet/",
-    "people": [],
-    "organizations": [],
+    "url": "https://learntheweb.courses/topics/markdown-yaml-cheat-sheet/",
+    "people": [
+      "thomas-j-bradley"
+    ],
+    "organizations": [
+      "learn-the-web"
+    ],
     "date": "",
     "state": "active",
     "best_for": "authoring",
     "source": "c:\notes",
     "added": "2026-11-22",
-    "updated": "2026-11-24",
+    "updated": "2026-12-26",
     "tags": [
       "article",
       "cheatsheet",
