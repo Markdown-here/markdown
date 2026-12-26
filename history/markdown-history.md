@@ -5,7 +5,7 @@ width: full
 
 # Markdown history
 
-![Subway map of Markdown's history: the original Perl script in 2004, the implementations that branched from it, and the CommonMark line from 2014](../media/markdown-subway.svg "expand")
+![Subway map of Markdown's history: the original Perl script in 2004, the implementations that branched from it, GitHub Flavored Markdown from 2009, and the CommonMark line from 2014](../media/markdown-subway.svg "expand")
 
 ## CommonMark history
 
@@ -41,7 +41,7 @@ By 2014 there were dozens of implementations, and no test suite to judge them by
 
 ### 2014: Standard Markdown becomes CommonMark
 
-[David Greenspan](../references/people/david-greenspan.md) of Meteor proposed that Stack Exchange, [GitHub](../references/organizations/github.md), Meteor, Reddit and other busy sites write a Markdown spec together. [9]
+[Jeff Atwood](../references/people/jeff-atwood.md), co-founder of Stack Overflow, was the driving force behind CommonMark. He had worked on Stack Overflow's Markdown parser, [MarkdownSharp](https://github.com/StackExchange/MarkdownSharp), and had been writing about Markdown's problems since 2009. [9] [28] In late 2012 [David Greenspan](../references/people/david-greenspan.md) of Meteor approached him and proposed that Stack Exchange, [GitHub](../references/organizations/github.md), Meteor, Reddit and other busy sites write a Markdown spec together. [9]
 
 - **Sep 2014:** On September 3 [Jeff Atwood](../references/people/jeff-atwood.md) announced the result, a spec and test suite called Standard Markdown, mostly written by [John MacFarlane](../references/people/john-macfarlane.md). [9]
 
@@ -68,7 +68,7 @@ The [CommonMark spec](../references/resources/commonmark-spec.md) comes with two
 
 ### Adoption
 
-- **Mar 2017:** [GitHub](../references/organizations/github.md) published a formal spec for [GitHub Flavored Markdown](../references/resources/gfm-spec.md): [CommonMark](../references/organizations/commonmark.md) plus [GitHub](../references/organizations/github.md)'s extensions, with a C implementation based on [cmark](../references/tools/cmark.md). [Vicent Martí](../references/people/vicent-marti.md) wrote the announcement. [13]
+- **Mar 2017:** [GitHub](../references/organizations/github.md) published a formal spec for [GitHub Flavored Markdown](../references/resources/gfm-spec.md), which it had used since 2009, five years before CommonMark. The spec is [CommonMark](../references/organizations/commonmark.md) plus [GitHub](../references/organizations/github.md)'s extensions, with a C implementation based on [cmark](../references/tools/cmark.md). [Vicent Martí](../references/people/vicent-marti.md) wrote the announcement. [13]
 
 commonmark.org lists Discourse, [GitHub](../references/organizations/github.md), [GitLab](../references/organizations/gitlab.md), Reddit, Qt, Stack Overflow / Stack Exchange and Swift as adopters. [2]
 
@@ -132,3 +132,4 @@ Not all of these follow CommonMark. Each one supports its own dialect.
 25. [MDX v1](https://mdxjs.com/blog/v1/) - Post by John Otander, MDX, 2019-04-11
 26. [About MDX](https://mdxjs.com/community/about/)
 27. [History of Markdown](../references/resources/history-of-markdown-converter.md) - Article, Markdown Converter
+28. <https://github.com/StackExchange/MarkdownSharp>

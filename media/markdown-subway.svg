@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 840" font-family="'Asap Condensed','Arial Narrow',Arial,sans-serif" role="img" aria-labelledby="t d">
 <title id="t">Markdown history subway map</title>
-<desc id="d">Markdown.pl in 2004 is the trunk. PHP Markdown, MultiMarkdown, Pandoc and Sundown branch off while there is no spec. Sundown splits into Redcarpet and Snudown. In 2014 the trunk becomes CommonMark, with commonmark.js, GitHub Flavored Markdown in 2017, and spec 0.31.2 in 2024.</desc>
+<desc id="d">Markdown.pl in 2004 is the trunk. PHP Markdown, MultiMarkdown, Pandoc, GitHub Flavored Markdown (2009) and Sundown branch off while there is no spec. Sundown splits into Redcarpet and Snudown. In 2014 the trunk becomes CommonMark, with commonmark.js in 2014 and spec 0.31.2 in 2024. In 2017 GitHub Flavored Markdown gets a formal spec based on CommonMark.</desc>
 <rect width="1400" height="840" rx="18" fill="#0d1117"/>
 <text x="40" y="40" font-size="26" fill="#fff" text-anchor="start" font-weight="bold">Markdown, 2004 to today</text>
 <text x="40" y="60" font-size="14" fill="#adb5bd" text-anchor="start" font-weight="normal">Lines are implementations and specs. Not to scale: the years are on the stations.</text>
@@ -11,10 +11,11 @@
 <path d="M150,360 L377.3,132.7 Q390,120 408.0,120.0 L1150,120" fill="none" stroke="#f783ac" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M270,360 L417.3,212.7 Q430,200 448.0,200.0 L1300,200" fill="none" stroke="#b197fc" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M380,360 L447.3,292.7 Q460,280 478.0,280.0 L1300,280" fill="none" stroke="#4dabf7" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M400,360 L467.3,427.3 Q480,440 498.0,440.0 L1300,440" fill="none" stroke="#ffd43b" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M480,360 L627.3,507.3 Q640,520 658.0,520.0 L840,520" fill="none" stroke="#00ed64" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M740,520 L887.3,667.3 Q900,680 918.0,680.0 L1250,680" fill="none" stroke="#ff4d4d" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M780,520 L847.3,587.3 Q860,600 878.0,600.0 L1250,600" fill="none" stroke="#ff922b" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M980,360 L1047.3,427.3 Q1060,440 1078.0,440.0 L1300,440" fill="none" stroke="#ffd43b" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M980,360 L1047.3,427.3 Q1060,440 1078.0,440.0" fill="none" stroke="#38d9a9" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
 <rect x="1147" y="106" width="6" height="28" rx="3" fill="#f783ac"/>
 <rect x="1297" y="186" width="6" height="28" rx="3" fill="#b197fc"/>
 <rect x="1297" y="266" width="6" height="28" rx="3" fill="#4dabf7"/>
@@ -57,6 +58,9 @@
 <circle cx="1300" cy="280" r="7.5" fill="#fff" stroke="#4dabf7" stroke-width="4"/>
 <text x="1300" y="246" font-size="17" fill="#f1f3f5" text-anchor="end" font-weight="bold">Pandoc 3.14</text>
 <text x="1300" y="263" font-size="12" fill="#adb5bd" text-anchor="end" font-weight="normal">Nov 2026</text>
+<circle cx="510" cy="440" r="7.5" fill="#fff" stroke="#ffd43b" stroke-width="4"/>
+<text x="535" y="470" font-size="17" fill="#f1f3f5" text-anchor="end" font-weight="bold">GitHub Flavored Markdown</text>
+<text x="535" y="487" font-size="12" fill="#adb5bd" text-anchor="end" font-weight="normal">Apr 2009 · GitHub</text>
 <circle cx="700" cy="520" r="7.5" fill="#fff" stroke="#00ed64" stroke-width="4"/>
 <text x="700" y="486" font-size="17" fill="#f1f3f5" text-anchor="start" font-weight="bold">Sundown</text>
 <text x="700" y="503" font-size="12" fill="#adb5bd" text-anchor="start" font-weight="normal">2011 · Vicent Martí, GitHub · from Upskirt</text>
@@ -80,7 +84,7 @@
 <text x="880" y="326" font-size="17" fill="#f1f3f5" text-anchor="middle" font-weight="bold">commonmark.js</text>
 <text x="880" y="343" font-size="12" fill="#adb5bd" text-anchor="middle" font-weight="normal">Nov 2014 · and cmark (C)</text>
 <circle cx="1080" cy="440" r="7.5" fill="#fff" stroke="#ffd43b" stroke-width="4"/>
-<text x="1080" y="470" font-size="17" fill="#f1f3f5" text-anchor="middle" font-weight="bold">GitHub Flavored Markdown spec</text>
+<text x="1080" y="470" font-size="17" fill="#f1f3f5" text-anchor="middle" font-weight="bold">GFM gets a formal spec</text>
 <text x="1080" y="487" font-size="12" fill="#adb5bd" text-anchor="middle" font-weight="normal">Mar 2017 · CommonMark + extensions, cmark-based</text>
 <circle cx="1200" cy="360" r="7.5" fill="#fff" stroke="#38d9a9" stroke-width="4"/>
 <text x="1200" y="326" font-size="17" fill="#f1f3f5" text-anchor="middle" font-weight="bold">Spec 0.31.2</text>
@@ -103,7 +107,7 @@
 <circle cx="68" cy="721" r="6" fill="#868e96"/>
 <text x="84" y="726" font-size="14" fill="#f1f3f5"><tspan font-weight="bold">Benjamin Dumke-von der Ehe</tspan><tspan fill="#adb5bd"> · Stack Overflow / Stack Exchange</tspan></text>
 <circle cx="68" cy="745" r="6" fill="#38d9a9"/>
-<text x="84" y="750" font-size="14" fill="#f1f3f5"><tspan font-weight="bold">Jeff Atwood</tspan><tspan fill="#adb5bd"> · Discourse</tspan></text>
+<text x="84" y="750" font-size="14" fill="#f1f3f5"><tspan font-weight="bold">Jeff Atwood</tspan><tspan fill="#adb5bd"> · Discourse, co-founder of Stack Overflow</tspan></text>
 </g>
 <text x="1360" y="816" font-size="14" fill="#00ed64" text-anchor="end" font-weight="bold">M↓ markdown.here</text>
 </svg>
