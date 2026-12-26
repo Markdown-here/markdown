@@ -5,6 +5,7 @@ title: Jekyll
 aliases:
   - 
 url: https://jekyllrb.com/
+github_id: jekyll/jekyll
 organizations:
   - 
 people:
@@ -16,7 +17,7 @@ integrations:
 state: active
 source: resources/the-markdown-guide-book
 added: 2026-11-29
-updated: 2026-12-22
+updated: 2026-12-26
 tags:
   - tool
   - static-site
