@@ -12,7 +12,7 @@ state: active
 best_for: history
 source: "c:\notes"
 added: 2026-11-22
-updated: 2026-11-24
+updated: 2026-12-26
 tags:
   - article
   - microsoft
@@ -22,7 +22,7 @@ tags:
 
 ## Summary
 
-Markdown from a [Microsoft](../organizations/microsoft.md) 365 point of view: where it already shows up across Microsoft's products, and why it isn't a single standard.
+Markdown from a [Microsoft](../organizations/microsoft.md) 365 point of view and where it shows up in their products.
 
 ## Quotes
 
