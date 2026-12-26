@@ -15,9 +15,10 @@ mastodon: https://masto.pt/@BrunoMonteiro
 city: Lisbon
 country: Portugal
 state: active
+card: UX designer with about twenty years of work on digital products and creator of Khi.
 source: tools/khi
 added: 2026-12-04
-updated: 2026-12-22
+updated: 2026-12-26
 organizations:
   - 
 tags:
