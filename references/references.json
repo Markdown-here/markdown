@@ -8218,6 +8218,38 @@
   },
   {
     "type": "Person",
+    "first_name": "Phil",
+    "last_name": "Massyn",
+    "aliases": [
+      "massyn"
+    ],
+    "slug": "phil-massyn",
+    "url": "https://www.massyn.net",
+    "image": "/media/people/phil-massyn.jpg",
+    "email": "phil.massyn@icloud.com",
+    "github_id": "massyn",
+    "linkedin_id": "massyn",
+    "x_id": "massyn",
+    "instagram_id": "massyn",
+    "mastodon": "https://aus.social/@massyn",
+    "city": "Flagstone",
+    "province": "Queensland",
+    "country": "Australia",
+    "state": "active",
+    "source": "tools/mddoco",
+    "added": "2026-12-26",
+    "updated": "",
+    "organizations": [],
+    "tags": [
+      "developer"
+    ],
+    "featured": false,
+    "id": "people/phil-massyn",
+    "title": "Phil Massyn",
+    "path": "references/people/phil-massyn.md"
+  },
+  {
+    "type": "Person",
     "first_name": "Philip",
     "last_name": "Okugbe",
     "aliases": [
@@ -18325,6 +18357,35 @@
     "featured": false,
     "id": "tools/mdconvert-diff",
     "path": "references/tools/mdconvert-diff.md"
+  },
+  {
+    "type": "App",
+    "slug": "mddoco",
+    "title": "mddoco",
+    "aliases": [],
+    "url": "https://mddoco.massyn.net/",
+    "github_id": "massyn/mddoco",
+    "organizations": [],
+    "people": [
+      "phil-massyn"
+    ],
+    "integrations": [],
+    "state": "active",
+    "source": "https://github.com/massyn/mddoco",
+    "added": "2026-12-26",
+    "updated": "",
+    "tags": [
+      "tool",
+      "converter",
+      "renderer",
+      "python",
+      "cli",
+      "free",
+      "open-source"
+    ],
+    "featured": false,
+    "id": "tools/mddoco",
+    "path": "references/tools/mddoco.md"
   },
   {
     "type": "App",
