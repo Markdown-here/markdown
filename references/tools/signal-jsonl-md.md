@@ -1,5 +1,6 @@
 ---
 type: App
+card: Converts a Signal Android chat export into one Markdown file per conversation per day, for an Obsidian vault.
 slug: signal-jsonl-md
 title: signal_jsonl_md
 aliases:
@@ -16,7 +17,7 @@ integrations:
 state: active
 source: personal use
 added: 2026-11-29
-updated: 2026-12-22
+updated: 2026-12-26
 tags:
   - tool
   - converter
