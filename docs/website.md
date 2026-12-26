@@ -66,6 +66,7 @@ You never edit web pages and you never commit them. The workflow builds them fre
 | [`site/content/_content.gotmpl`](../site/content/_content.gotmpl) | The template that turns repo files into pages | Almost never |
 | [`site/layouts/`](../site/layouts/) | The other templates: links, images, the download box, the footer | Almost never |
 | [`site/assets/css/custom.css`](../site/assets/css/custom.css) | Colors and small style fixes | Almost never |
+| [`site/static/`](../site/static/) | The browser tab icon (`favicon.*`), the phone home screen icons, and the preview image for shared links | Almost never |
 | [`go.mod`](../go.mod) | Which version of the Hextra theme to use | When you upgrade it |
 | [`.github/workflows/pages.yml`](../.github/workflows/pages.yml) | Builds, checks, and publishes. Also sets the Hugo version | When you upgrade Hugo |
 
