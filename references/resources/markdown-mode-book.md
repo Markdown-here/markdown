@@ -22,7 +22,7 @@ tags:
 
 ## Summary
 
-[Jason Blevins](../people/jason-blevins.md)'s book about [markdown-mode](../tools/markdown-mode.md), written for its 10th birthday: installing and configuring it, editing commands, customization, and tips. Sold on [Leanpub](../tools/leanpub.md).
+[Jason Blevins](../people/jason-blevins.md)'s book about [markdown-mode](../tools/markdown-mode.md), written for its 10th birthday.
 
 ## References
 
