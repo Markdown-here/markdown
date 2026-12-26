@@ -21,7 +21,7 @@ tags:
 
 ## Summary
 
-A witty essay arguing that Markdown won because it built on how people already wrote plain text, and exploring the problems that came with putting Markdown in everything.
+A witty essay on why Markdown won, and the problems with putting it in everything.
 
 ## Quotes
 
