@@ -14,7 +14,7 @@ country: Netherlands
 state: active
 source: resources/org-mode
 added: 2026-11-29
-updated: 2026-12-24
+updated: 2026-12-26
 organizations:
   - 
 tags:
@@ -28,7 +28,7 @@ tags:
 
 > "Professor for Astronomy at the Anton Pannekoek Institute for Astronomy which is part of the Faculty for Natural Sciences of the University of Amsterdam" (from his [homepage](https://staff.fnwi.uva.nl/c.dominik/)) [1]
 
-> Astronomy professor at the University of Amsterdam who created [Org mode](../resources/org-mode.md) in 2003. [1] [2]
+> Astronomy professor at the University of Amsterdam who created [Org mode](https://orgmode.org/) in 2003. [1] [2]
 
 ## References
 
@@ -38,7 +38,7 @@ tags:
 
 ## Products
 
-- [Org mode](../resources/org-mode.md) - Technology
+- [Org mode](https://orgmode.org/) - Emacs's plain-text format for notes, outlines, and planning
 
 ## Positions
 
