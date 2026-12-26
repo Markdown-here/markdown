@@ -37,7 +37,7 @@ Algonquin College alum who taught HTML, CSS, JavaScript, PHP, and WordPress ther
 
 > Currently the senior software architect & partner in a software-as-a-service application targeted at large-scale commercial real-estate holding firms.
 >
-> From [3]
+> From [LinkedIn](https://www.linkedin.com/in/thomasjbradley)
 
 ## References
 
