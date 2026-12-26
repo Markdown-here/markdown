@@ -22,7 +22,7 @@ tags:
 
 ## Summary
 
-A short illustrated history from the Markdown Converter site: plain-text email habits, [John Gruber](../people/john-gruber.md) and [Aaron Swartz](../people/aaron-swartz.md)'s work in 2004, the dialects that followed, and [CommonMark](../organizations/commonmark.md). It has a year-by-year timeline and a look at where Markdown is used now. Available in several languages, including French.
+A short illustrated history from the Markdown Converter site. It has a year-by-year timeline and a look at where Markdown is used now. Available in several languages, including French.
 
 ## References
 
