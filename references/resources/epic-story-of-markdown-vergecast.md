@@ -24,7 +24,7 @@ tags:
 
 ## Summary
 
-A 32-minute episode of The Vergecast, The Verge's podcast, with [John Gruber](../people/john-gruber.md) telling how he came to make Markdown and [Anil Dash](../people/anil-dash.md) adding how it spread. They cover the pain of writing HTML for early blogs, why Gruber put reading ahead of writing, early use at Gawker and the Huffington Post, Stack Overflow and GitHub as turning points, Markdown as a convention more than a spec, and why AI models now use it so much. [1]
+The Verge's podcast episode with [John Gruber](../people/john-gruber.md) telling how he came to make Markdown and [Anil Dash](../people/anil-dash.md) adding how it spread. They cover the pain of writing HTML for early blogs, why Gruber put reading ahead of writing, early use at Gawker and the Huffington Post, Stack Overflow and GitHub as turning points, Markdown as a convention more than a spec, and why AI models now use it so much. [1]
 
 ## References
 
