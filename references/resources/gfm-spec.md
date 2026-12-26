@@ -7,7 +7,7 @@ state: active
 best_for: spec
 source: personal use
 added: 2026-11-22
-updated: 2026-11-24
+updated: 2026-12-26
 people:
   - 
 organizations:
@@ -26,6 +26,8 @@ tags:
 ## References
 
 1. <https://github.github.com/gfm/>
+2. [A formal spec for GitHub Flavored Markdown](https://github.blog/news-insights/product-news/a-formal-spec-for-github-flavored-markdown/) - Post, GitHub Blog, 2017-03-14
+3. <https://github.com/vmg/sundown>
 
 ## Organizations
 

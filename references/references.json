@@ -10658,7 +10658,7 @@
     "best_for": "spec",
     "source": "personal use",
     "added": "2026-11-22",
-    "updated": "",
+    "updated": "2026-12-26",
     "people": [
       "john-macfarlane"
     ],
@@ -10891,7 +10891,7 @@
     "best_for": "spec",
     "source": "personal use",
     "added": "2026-11-22",
-    "updated": "2026-11-24",
+    "updated": "2026-12-26",
     "people": [],
     "organizations": [
       "github"
@@ -22496,7 +22496,7 @@
     "state": "stale",
     "source": "tools/redcarpet",
     "added": "2026-12-21",
-    "updated": "2026-12-23",
+    "updated": "2026-12-26",
     "tags": [
       "stale",
       "tool",

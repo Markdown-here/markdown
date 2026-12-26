@@ -40,6 +40,7 @@ tags:
 5. [The History of Markdown: From 2004 to 2025 — How Plain Text Won](https://markdown.co.in/blog/history-of-markdown.html) - Article, markdown.co.in, 2025-09-08
 6. [John Gruber And Jeff Atwood Explain Why Markdown Is Still Growing Up](https://www.fastcompany.com/3015487/john-gruber-and-jeff-atwood-explain-why-markdown-is-still-growing-up) - Article, by Tyler Hayes, Fast Company, 2013-08-08
 7. [John Gruber](https://en.wikipedia.org/wiki/John_Gruber) - Wikipedia
+8. [Standard Markdown is now Common Markdown](https://blog.codinghorror.com/standard-markdown-is-now-common-markdown/) - Article, by [Jeff Atwood](jeff-atwood.md), Coding Horror, 2014-09-04
 
 ## Products
 

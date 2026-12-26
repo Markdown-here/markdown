@@ -7,7 +7,7 @@ state: active
 best_for: spec
 source: personal use
 added: 2026-11-22
-updated: 
+updated: 2026-12-26
 people:
   - john-macfarlane
 organizations:
@@ -27,6 +27,7 @@ The rigorous, unambiguous specification of Markdown that most modern parsers aim
 ## References
 
 1. <https://spec.commonmark.org/>
+2. [Standard Markdown is now Common Markdown](https://blog.codinghorror.com/standard-markdown-is-now-common-markdown/) - Article, by [Jeff Atwood](../people/jeff-atwood.md), Coding Horror, 2014-09-04
 
 ## People
 

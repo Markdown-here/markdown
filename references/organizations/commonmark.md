@@ -46,6 +46,7 @@ Today the group is John MacFarlane, [Martin Woodward](../people/martin-woodward.
 ## References
 
 1. <https://commonmark.org/>
+2. [Standard Markdown is now Common Markdown](https://blog.codinghorror.com/standard-markdown-is-now-common-markdown/) - Article, by [Jeff Atwood](../people/jeff-atwood.md), Coding Horror, 2014-09-04
 
 ## Products
 

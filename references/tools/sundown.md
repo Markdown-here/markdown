@@ -14,7 +14,7 @@ integrations:
 state: stale
 source: tools/redcarpet
 added: 2026-12-21
-updated: 2026-12-23
+updated: 2026-12-26
 tags:
   - stale
   - tool
@@ -42,6 +42,7 @@ Markdown parser written in C, with no dependencies. [Vicent Martí](../people/vi
 
 1. <https://github.com/vmg/sundown>
 2. <https://github.com/reddit/snudown>
+3. [A formal spec for GitHub Flavored Markdown](https://github.blog/news-insights/product-news/a-formal-spec-for-github-flavored-markdown/) - Post, GitHub Blog, 2017-03-14
 
 ## People
 
