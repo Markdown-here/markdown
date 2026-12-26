@@ -26,7 +26,8 @@ LOGOS = ROOT / "media" / "logos"
 OUT = LOGOS / "icons.json"
 
 # Pillow can't read SVGs, so list the ones that are full app icons by hand
-SVG_ICONS = ["tools/kolada", "tools/markjason", "tools/markset",
+SVG_ICONS = ["resources/markdown-org", "tools/kolada",
+             "tools/markjason", "tools/markset",
              "tools/mermaid", "tools/nodes", "tools/pellet", "tools/solomd",
              "tools/tangent-notes", "tools/tine", "tools/trilium-notes",
              "tools/vscodium"]

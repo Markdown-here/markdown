@@ -371,6 +371,7 @@ To add one, save it in its section's folder as `<slug>.svg`, `<slug>.png`, or `<
 | markdown-manual-zapier | <https://cdn.zapier.com/zapier/images/favicon.ico> |
 | markdown-mark | <https://github.com/dcurtis/markdown-mark/blob/master/svg/markdown-mark.svg> |
 | markdown-mode-book | <https://leanpub.com/apple-touch-icon.png> |
+| markdown-org | <https://markdown.org/icon.svg> |
 | markdown-yaml-cheat-sheet | <https://learn-the-web.algonquindesign.ca/favicon-cheat-sheet.png> |
 | markdownlist | <https://markdownlist.com/apple-icon> |
 | md-handbook |  |

@@ -11602,6 +11602,24 @@
     "path": "references/resources/markdown-mode-book.md"
   },
   {
+    "type": "Resource",
+    "slug": "markdown-org",
+    "title": "markdown.org",
+    "url": "https://markdown.org/",
+    "state": "active",
+    "best_for": "authoring",
+    "added": "2026-12-26",
+    "updated": "",
+    "tags": [
+      "guide",
+      "cheatsheet",
+      "free"
+    ],
+    "featured": false,
+    "id": "resources/markdown-org",
+    "path": "references/resources/markdown-org.md"
+  },
+  {
     "type": "Article",
     "slug": "markdown-yaml-cheat-sheet",
     "title": "Markdown & YAML Cheat Sheet",

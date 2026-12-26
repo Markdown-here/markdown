@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-label="Markdown">
+  <rect width="256" height="256" rx="52" fill="#3b6ef6"/>
+  <path fill="#ffffff" transform="translate(31 70) scale(0.9)"
+        d="M30 98V30h20l20 25 20-25h20v68H90V59L70 84 50 59v39zm125 0l-30-33h20V30h20v35h20z"/>
+</svg>
