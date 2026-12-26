@@ -24,7 +24,7 @@ tags:
 
 ## Summary
 
-A beginner's guide on the Zapier blog, with a cheat sheet table, the basic and advanced syntax, a list of Markdown writing apps, and ways to print, publish, and present what you write. First published in 2016 and last updated in February 2025. [1]
+A beginner's guide to Markdown, with a cheat sheet and a list of writing apps. [1]
 
 ## References
 
