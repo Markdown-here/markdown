@@ -1392,6 +1392,29 @@
   },
   {
     "type": "Organization",
+    "slug": "phine-apps",
+    "title": "Phine Apps",
+    "aliases": [
+      "phine-apps"
+    ],
+    "url": "https://phine-apps.github.io",
+    "github_id": "phine-apps",
+    "email": "phine.apps.jp@gmail.com",
+    "people": [],
+    "state": "active",
+    "source": "tools/markdown-link-assistant",
+    "added": "2026-12-26",
+    "updated": "",
+    "tags": [
+      "indie",
+      "open-source"
+    ],
+    "featured": false,
+    "id": "organizations/phine-apps",
+    "path": "references/organizations/phine-apps.md"
+  },
+  {
+    "type": "Organization",
     "slug": "ramarya",
     "title": "Ramarya Technologies",
     "aliases": [
@@ -16915,6 +16938,34 @@
     "path": "references/tools/markdown-it.md"
   },
   {
+    "type": "App",
+    "slug": "markdown-link-assistant",
+    "title": "Markdown Link Assistant",
+    "aliases": [],
+    "url": "https://marketplace.visualstudio.com/items?itemName=phine-apps.markdown-link-assistant",
+    "github_id": "phine-apps/markdown-link-assistant",
+    "organizations": [
+      "phine-apps"
+    ],
+    "people": [],
+    "integrations": [
+      "vs-code"
+    ],
+    "state": "active",
+    "source": "https://marketplace.visualstudio.com/items?itemName=phine-apps.markdown-link-assistant",
+    "added": "2026-12-26",
+    "updated": "",
+    "tags": [
+      "tool",
+      "free",
+      "typescript",
+      "open-source"
+    ],
+    "featured": false,
+    "id": "tools/markdown-link-assistant",
+    "path": "references/tools/markdown-link-assistant.md"
+  },
+  {
     "type": "Service",
     "slug": "markdown-lipsum",
     "title": "Markdown Lipsum",
@@ -21322,7 +21373,10 @@
     "title": "Rich Markdown Diff",
     "aliases": [],
     "url": "https://marketplace.visualstudio.com/items?itemName=phine-apps.rich-markdown-diff",
-    "organizations": [],
+    "github_id": "phine-apps/rich-markdown-diff",
+    "organizations": [
+      "phine-apps"
+    ],
     "people": [],
     "integrations": [
       "vs-code"
@@ -21330,12 +21384,13 @@
     "state": "active",
     "source": "c:\notes",
     "added": "2026-11-29",
-    "updated": "",
+    "updated": "2026-12-26",
     "tags": [
       "tool",
       "renderer",
       "free",
-      "typescript"
+      "typescript",
+      "open-source"
     ],
     "featured": false,
     "id": "tools/rich-markdown-diff",

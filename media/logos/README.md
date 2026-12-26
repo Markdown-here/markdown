@@ -157,6 +157,7 @@ To add one, save it in its section's folder as `<slug>.svg`, `<slug>.png`, or `<
 | marka-md | <https://markamd.vercel.app/mascot/logo.png> |
 | markdific |  |
 | markdoc |  |
+| markdown-link-assistant |  |
 | markdown-monster | <https://markdownmonster.west-wind.com/favicon-192x192.png> |
 | markdowndb |  |
 | markdownlint |  |
@@ -246,6 +247,7 @@ To add one, save it in its section's folder as `<slug>.svg`, `<slug>.png`, or `<
 | renotes |  |
 | reproof |  |
 | reveal-js | <https://revealjs.com/images/favicon.svg> |
+| rich-markdown-diff |  |
 | roam-research |  |
 | sarala | <https://sarala.solancer.com/assets/icon-180.png> |
 | scratch |  |
@@ -473,6 +475,7 @@ To add one, save it in its section's folder as `<slug>.svg`, `<slug>.png`, or `<
 | notion |  |
 | nurtured-bits |  |
 | peter-producing |  |
+| phine-apps |  |
 | ramarya |  |
 | red-sweater |  |
 | rfrmd-word-labs |  |
