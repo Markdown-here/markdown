@@ -7,11 +7,13 @@
    hidden, and the number on each tag is how many entries you'd see.
    The script reads the tags already on the cards, so there is no second list
    to keep up to date, and without JavaScript the page shows every card.
-   On wide screens, tag pages have an empty left panel, so the filter goes there,
-   in groups like Platform and Cost, without the numbers, and scrolls on its own. The lists keep their A-Z index there.
+   On wide screens, tag pages, People, and Organizations show the filter in the left panel,
+   in groups like Platform and Cost, without the numbers, and it scrolls on its own. On People
+   and Organizations the A to Z list comes below the tags, and narrows with the cards.
    The picks go in the address (?tag=macos&tag=free), so a filtered list can be
    shared, and Back from an entry returns to it. Styles in custom.css (.mdh-filter). */ -}}
-<div class="mdh-filter" role="group" aria-label="Filter by tag"{{ if eq .Kind "term" }} data-side data-own="{{ .Title }}" data-all="{{ .Parent.RelPermalink }}"{{ end }} hidden>
+{{- $list := in (slice "references/people.md" "references/organizations.md") .Params.source -}}
+<div class="mdh-filter" role="group" aria-label="Filter by tag"{{ if $list }} data-side data-list{{ else if eq .Kind "term" }} data-side data-own="{{ .Title }}" data-all="{{ .Parent.RelPermalink }}"{{ end }} hidden>
   <div class="mdh-filter-tags"></div>
   <p class="mdh-filter-status"><span aria-live="polite"></span> <button type="button" class="mdh-filter-clear" hidden>Clear all</button></p>
 </div>
@@ -22,7 +24,8 @@
   const status = bar.querySelector("[aria-live]");
   const clear = bar.querySelector(".mdh-filter-clear");
   const SHOWN = 12; // tags before "more", plus any that fit on the same lines
-  const wide = matchMedia("(min-width: 80rem)"); // when Hextra shows the left panel
+  const list = "list" in bar.dataset; // People and Organizations: an A to Z list is in the panel too
+  const wide = matchMedia(list ? "(min-width: 48rem)" : "(min-width: 80rem)"); // when Hextra shows the left panel
   const panel = "side" in bar.dataset && document.querySelector(".hextra-sidebar-container > .hextra-scrollbar");
   const FEW = 6; // with fewer cards than this, no tags to pick
   // Groups in the left panel, in this order. A tag that isn't listed goes under Topic.
@@ -60,6 +63,10 @@
       const q = new URLSearchParams(rest.map((t) => ["tag", t])).toString();
       location.assign(bar.dataset.all + (next ? `${encodeURIComponent(next)}/` : "") + (q ? `?${q}` : ""));
     };
+    // Each card's line in the A to Z list, so the list narrows with the cards
+    const lines = new Map(list && panel ? [...panel.querySelectorAll("li")].map((li) => [li.querySelector("a")?.pathname, li]) : []);
+    cards.forEach((c) => { c.line = lines.get((c.el.matches("a") ? c.el : c.el.querySelector("a"))?.pathname); });
+    const az = Object.assign(document.createElement("div"), { className: "mdh-filter-label mdh-filter-az", textContent: "A to Z" });
     let open = false;
 
     const chips = new Map(tags.map((t) => {
@@ -107,6 +114,7 @@
       cards.forEach((c) => {
         const show = [...picked].every((t) => c.tags.has(t));
         c.el.classList.toggle("mdh-filtered", !show);
+        c.line?.classList.toggle("mdh-filtered", !show);
         if (show) { n++; c.tags.forEach((t) => counts.set(t, (counts.get(t) || 0) + 1)); }
       });
       // A group with no cards left hides, along with its heading
@@ -173,8 +181,9 @@
       } else box.append(...chips.values(), more);
       // In the panel the count goes on top, so a long list of tags doesn't push it out of view
       side ? bar.prepend(clear.parentElement) : bar.append(clear.parentElement);
-      if (side) panel.append(bar);
+      if (side) list ? panel.prepend(bar, az) : panel.append(bar);
       else if (first) (heading && heading.matches("h2") ? heading : first).before(bar);
+      if (!side) az.remove();
     };
     place();
     bar.hidden = false;
