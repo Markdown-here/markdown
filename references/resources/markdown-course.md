@@ -24,7 +24,7 @@ tags:
 
 ## Summary
 
-Twelve short lessons you do in the browser: type Markdown on one side and watch it render on the other, then answer a quick check to finish each lesson. It covers headings, emphasis, lists, links, images, code, blockquotes, task lists, and more. A final exam has you write one post that uses all of it, and finishing it gets you a printable certificate. There's also a Playground, a Reading Room, and a Workbook. No account needed, and your progress stays in your browser. [1] [2] [3]
+Twelve short lessons in the browser: you type Markdown on one side and it renders on the other. It covers headings, emphasis, lists, links, images, code, blockquotes, task lists, and more. A final exam has you write one post that uses all of it, and finishing it gets you a printable certificate. There's also a Playground, a Reading Room, and a Workbook. No account needed, and your progress stays in your browser. [1] [2] [3]
 
 ## Quotes
 
