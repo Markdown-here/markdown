@@ -19,7 +19,7 @@ city: Randalstown
 country: UK
 state: active
 added: 2026-12-13
-updated: 2026-12-24
+updated: 2026-12-26
 organizations:
   - commonmark
   - github
@@ -32,7 +32,7 @@ tags:
 
 ## Bio
 
-Leads developer relations at [Microsoft](../organizations/microsoft.md) for GitHub, .NET, Visual Studio Code, Visual Studio and Azure Foundry. [1] He joined Microsoft when it bought Teamprise, where he built Team Foundation Server tools for Eclipse and Java developers. At Microsoft he set up the company's GitHub presence and was Executive Director of the .NET Foundation. [1] He then built developer relations at [GitHub](../organizations/github.md) as Vice President of Developer Relations, and was a founding member of the GitHub Copilot team. [1] [2] Today he is one of the three people in the [CommonMark](../organizations/commonmark.md) group, with [John MacFarlane](john-macfarlane.md) and [Jeff Atwood](jeff-atwood.md). He wasn't in the original 2014 group. [3] He is on the board of OpenUK. [1]
+Led developer relations at [Microsoft](../organizations/microsoft.md) for GitHub, .NET, Visual Studio Code, Visual Studio and Azure Foundry. [1] He joined Microsoft when it bought Teamprise, where he built Team Foundation Server tools for Eclipse and Java developers. At Microsoft he set up the company's GitHub presence and was Executive Director of the .NET Foundation. [1] He then built developer relations at [GitHub](../organizations/github.md) as Vice President of Developer Relations, and was a founding member of the GitHub Copilot team. [1] [2] Today he is one of the three people in the [CommonMark](../organizations/commonmark.md) group, with [John MacFarlane](john-macfarlane.md) and [Jeff Atwood](jeff-atwood.md). He wasn't in the original 2014 group. [3] He is on the board of OpenUK. [1]
 
 ## References
 
@@ -41,6 +41,7 @@ Leads developer relations at [Microsoft](../organizations/microsoft.md) for GitH
 3. <https://commonmark.org/>
 4. <https://martin.social/>
 5. <https://openuk.uk/>
+6. [LinkedIn](https://www.linkedin.com/in/martinwoodward/)
 
 ## Products
 
@@ -49,8 +50,8 @@ Leads developer relations at [Microsoft](../organizations/microsoft.md) for GitH
 ## Positions
 
 - Executive Director, .NET Foundation (former) [1]
-- Vice President of Developer Relations, [GitHub](../organizations/github.md) (former) [1] [2]
-- Developer relations lead, [Microsoft](../organizations/microsoft.md) [1]
+- Vice President of Developer Relations, [GitHub](../organizations/github.md), 2022 to 2026 [1] [2] [6]
+- Vice President of Developer Relations, [Microsoft](../organizations/microsoft.md), 2025 to 2026 [6]
 - Board member, [OpenUK](https://openuk.uk/) [1]
 
 ## People
@@ -61,7 +62,7 @@ Leads developer relations at [Microsoft](../organizations/microsoft.md) for GitH
 ## Organizations
 
 - [CommonMark](../organizations/commonmark.md) - group member today [3]
-- [Microsoft](../organizations/microsoft.md) - developer relations [1]
+- [Microsoft](../organizations/microsoft.md) - former VP of Developer Relations [6]
 - [GitHub](../organizations/github.md) - former VP of Developer Relations [1] [2]
 
 ## Notes
