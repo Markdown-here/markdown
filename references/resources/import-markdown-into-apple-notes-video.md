@@ -25,7 +25,7 @@ tags:
 
 ## Summary
 
-A three-minute walkthrough of importing `.md` files into [Apple Notes](../tools/apple-notes.md), first on a Mac and then on an iPhone through the share sheet, checking how the formatting comes through each time. [1]
+A short walkthrough of importing `.md` files into [Apple Notes](../tools/apple-notes.md) on a Mac and on an iPhone. [1]
 
 ## References
 
