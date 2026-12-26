@@ -29,7 +29,7 @@ tags:
 
 ## Summary
 
-A quick-capture text app for iPhone, iPad, Mac, and Apple Watch: open it and type, dictate, or share text in, then send it to other apps with actions. The editor highlights Markdown, and previews convert it to HTML with either [MultiMarkdown](multimarkdown.md) 6 (tables, footnotes, [CriticMarkup](criticmarkup.md)) or a GitHub Flavored Markdown parser. Made by [Agile Tortoise](../organizations/agile-tortoise.md).
+A quick-capture text app for iPhone, iPad, Mac, and Apple Watch. The editor highlights Markdown, and previews convert it to HTML with either [MultiMarkdown](multimarkdown.md) 6 (tables, footnotes, [CriticMarkup](criticmarkup.md)) or a GitHub Flavored Markdown parser. Made by [Agile Tortoise](../organizations/agile-tortoise.md).
 
 Free to use. Drafts Pro, a monthly or yearly subscription, adds more features.
 
