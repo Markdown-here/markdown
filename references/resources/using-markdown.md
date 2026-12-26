@@ -27,7 +27,7 @@ tags:
 
 ## Summary
 
-A thorough, friendly walkthrough of the original Markdown syntax, from an author who caught the Markdown bug restoring old texts. Strongest on links (inline, reference, and automatic) and on the editors the author actually uses.
+A thorough, friendly walkthrough of the original Markdown syntax. Strongest on links (inline, reference, and automatic) and on the editors the author actually uses.
 
 ## Quotes
 
