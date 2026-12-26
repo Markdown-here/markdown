@@ -50,7 +50,7 @@ Spec bodies, app developers, companies, and organizations that shape Markdown. 8
 | [Indie Goodies](organizations/indie-goodies.md) | Organization | active | `#indie` `#macos` `#ios` | <https://indiegoodies.com/> |
 | [Information Architects](organizations/information-architects.md) | Organization | active | `#indie` | <https://ia.net/> |
 | [It's FOSS](organizations/its-foss.md) | Organization | active | `#publisher` `#linux` `#open-source` | <https://itsfoss.com/> |
-| [KDE](organizations/kde.md) | Organization | active | `#community` `#open-source` `#linux` | <https://kde.org/> |
+| [KDE](organizations/kde.md) | Organization | active | `#nonprofit` `#community` `#open-source` `#linux` | <https://kde.org/> |
 | [Lunaweb](organizations/lunaweb.md) | Organization | active | `#indie` | <https://www.lunaweb.de/> |
 | [ma-kom agentur](organizations/ma-kom-agentur.md) | Organization | active | `#company` `#macos` | <https://www.ma-kom.de/> |
 | [Mango App Studio](organizations/mango-app-studio.md) | Organization | active | `#company` | <https://mangoappstudio.com> |

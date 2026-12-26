@@ -8,10 +8,11 @@ url: https://kde.org/
 state: active
 source: tools/ghostwriter
 added: 2026-11-29
-updated:
+updated: 2026-12-26
 people:
   - 
 tags:
+  - nonprofit
   - community
   - open-source
   - linux
