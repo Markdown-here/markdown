@@ -49,6 +49,7 @@ Algonquin College alum who taught HTML, CSS, JavaScript, PHP, and WordPress ther
 ## Products
 
 - [Markdown & YAML Cheat Sheet](../resources/markdown-yaml-cheat-sheet.md) - Article
+- [Books by Thomas Bradley](https://www.blurb.ca/user/tbradley) - Books
 
 ## Positions
 
