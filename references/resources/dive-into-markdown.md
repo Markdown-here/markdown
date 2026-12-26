@@ -2,6 +2,7 @@
 type: Post
 slug: dive-into-markdown
 title: Dive Into Markdown
+card: Gruber on why Markdown accepts imperfect input instead of failing on it.
 url: https://daringfireball.net/2004/03/dive_into_markdown
 people:
   - john-gruber
@@ -12,7 +13,7 @@ state: active
 best_for: history
 source: "c:\notes"
 added: 2026-11-22
-updated: 2026-11-24
+updated: 2026-12-26
 tags:
   - article
   - history
