@@ -67,7 +67,7 @@ Each template also keeps its HAL_md-specific fields (`organizations`, `people`, 
 
 ## Tag vocabulary
 
-Tag pages, People, and Organizations show these in groups on wide screens. When you add a new tag here, add it to `GROUPS` in [tag-filter.html](../site/layouts/_partials/tag-filter.html) too, or it shows under Topic.
+The tag filter on the site shows these in groups on wide screens. When you add a new tag here, add it to `GROUPS` in [tag-filter.html](../site/layouts/_partials/tag-filter.html) too, or it shows under Topic.
 
 - **Platform:** `windows` `macos` `linux` `ios` `ipados` `android` `chromeos` `web` `cli`
 - **Kind (tools):** `tool` (always) `editor` `notes` `wiki` (runs or builds a wiki, like Docmost; use it in place of `notes`) `converter` `linter` `renderer` `static-site` `diagram` `slides` `library` (code you build into your own app) `parser` (reads Markdown so other code can render or change it; usually goes with `library`)

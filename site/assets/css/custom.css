@@ -556,7 +556,7 @@ a[class~="hx:bg-primary-600"]:is(:hover, :focus-visible) { background-color: var
 .mdh-filter-clear { margin-left: 0.5rem; padding: 0.35rem 0.25rem; }
 .mdh-filter button:focus-visible { outline: 2px solid var(--mdh-green); outline-offset: 2px; }
 @media (hover: hover) { .mdh-filter-tag:not([aria-pressed="true"]):hover { border-color: var(--mdh-green); } }
-/* In the left panel of tag pages, People, and Organizations on wide screens: groups of tags, each as
+/* In the left panel on wide screens: groups of tags, each as
    wide as its text, as many per row as fit, without counts */
 /* A little wider than Hextra's panel, into the empty gap before the cards, so more tags fit on a row */
 .hextra-sidebar-container:has(.mdh-filter-side) { width: 17.5rem; margin-inline: var(--mdh-shift, 0px) calc(-1.5rem - var(--mdh-shift, 0px)); }
@@ -568,7 +568,7 @@ a[class~="hx:bg-primary-600"]:is(:hover, :focus-visible) { background-color: var
 .mdh-filter-label { flex-basis: 100%; color: #fff; font-size: 0.9rem; font-weight: 700; line-height: 1.4; }
 .mdh-filter-side .mdh-filter-tag { min-height: 2rem; padding-block: 0.2rem; padding-inline: 0.45rem; font-size: 0.8rem; white-space: nowrap; }
 .mdh-filter-side .mdh-filter-n { display: none; }
-/* People and Organizations: the A to Z list below the tags, its names lined up with them */
+/* Tools, People, and Organizations: the A to Z list below the tags, its names lined up with them */
 .mdh-filter-az { margin-top: 1.5rem; }
 .mdh-filter-az ~ ul { margin-left: -0.5rem; }
 @media (hover: hover) { .mdh-filter-side .mdh-filter-tag:not([aria-pressed="true"]):hover { color: var(--mdh-green); } }
