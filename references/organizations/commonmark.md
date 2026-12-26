@@ -2,6 +2,8 @@
 type: Organization
 slug: commonmark
 title: CommonMark
+card: Community effort behind a standard Markdown spec.
+tagline: Community effort behind a standard Markdown spec.
 aliases:
   - 
 url: https://commonmark.org/
@@ -9,7 +11,7 @@ state: active
 featured: yes
 source: personal use
 added: 2026-11-22
-updated: 2026-12-13
+updated: 2026-12-26
 people:
   - john-macfarlane
   - martin-woodward
