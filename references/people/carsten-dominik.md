@@ -5,7 +5,7 @@ last_name: Dominik
 aliases:
   -
 slug: carsten-dominik
-card: Professor at the Anton Pannekoek Institute for Astronomy in the Faculty for Natural Sciences at the University of Amsterdam.
+card: Creator of OrgMode and Professor at the Anton Pannekoek Institute for Astronomy.
 url: https://staff.fnwi.uva.nl/c.dominik/
 image: https://staff.fnwi.uva.nl/c.dominik/img/Dominik5.jpg
 email: dominik@uva.nl
