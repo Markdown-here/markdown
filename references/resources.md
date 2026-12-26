@@ -18,7 +18,7 @@ Books, specs, guides, articles, and videos about Markdown. 76 entries, last upda
 | [GitHub Flavored Markdown Spec](resources/gfm-spec.md) | Resource | active | `#spec` `#free` | <https://github.github.com/gfm/> |
 | [llms.txt](resources/llms-txt.md) | Resource | watch | `#spec` `#ai` `#free` | <https://llmstxt.org/> |
 | [Markdown by John Gruber](resources/daring-fireball-markdown.md) | Resource | active | `#spec` `#free` | <https://daringfireball.net/projects/markdown/> |
-| [Open Knowledge Format (OKF)](resources/open-knowledge-format.md) | Resource | watch | `#spec` `#ai` `#free` | <https://github.com/open-knowledge-format/open-knowledge-format> |
+| [Open Knowledge Format](resources/open-knowledge-format.md) | Resource | watch | `#spec` `#ai` `#free` | <https://github.com/open-knowledge-format/open-knowledge-format> |
 | [YAML](resources/yaml.md) | Technology | active | `#spec` `#yaml` | <https://yaml.org/> |
 
 ## Practical authoring

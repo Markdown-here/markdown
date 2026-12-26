@@ -11695,7 +11695,7 @@
   {
     "type": "Resource",
     "slug": "open-knowledge-format",
-    "title": "Open Knowledge Format (OKF)",
+    "title": "Open Knowledge Format",
     "url": "https://github.com/open-knowledge-format/open-knowledge-format",
     "state": "watch",
     "best_for": "spec",
