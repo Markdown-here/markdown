@@ -8,10 +8,11 @@ people:
 organizations:
   - web-dev-simplified
 state: active
+card: Markdown syntax with visual examples, made to go with the Web Dev Simplified crash course. You sign up with your name and email address to get it.
 best_for: authoring
 source: https://webdevsimplified.com/markdown-cheat-sheet.html
 added: 2026-12-05
-updated: 
+updated: 2026-12-26
 tags:
   - cheatsheet
 ---
