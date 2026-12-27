@@ -7,7 +7,7 @@ aliases:
 slug: meshal-almutairi
 card: Creator of Cirrus, floating Markdown notes for the Mac.
 url: https://meshal.me/
-image: https://avatars.githubusercontent.com/u/17913113?v=4
+image:
 github_id: mshll
 x_id: themshl
 linkedin_id: almutairi-meshal
