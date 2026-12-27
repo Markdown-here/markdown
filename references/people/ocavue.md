@@ -46,7 +46,7 @@ Full-stack developer who specializes in rich text editors for the web and works 
 
 ## Positions
 
-- Software engineer, Reflect
+- Software Engineer, Reflect
 
 ## People
 
