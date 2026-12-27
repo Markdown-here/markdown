@@ -8,7 +8,7 @@ aliases:
 slug: laurenz-maedje
 card: Founder and CTO of Typst, a typesetting system.
 url: https://laurmaedje.github.io/
-image: https://avatars.githubusercontent.com/u/17899797?v=4
+image:
 email: laurmaedje@gmail.com
 github_id: laurmaedje
 linkedin_id: laurmaedje
