@@ -6,7 +6,7 @@ aliases:
   -
 slug: the-phm
 url: https://github.com/thephm
-image: https://avatars.githubusercontent.com/u/8527588?v=4
+image:
 github_id: thephm
 state: active
 source: personal use
