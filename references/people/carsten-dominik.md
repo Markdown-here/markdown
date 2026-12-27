@@ -26,7 +26,9 @@ tags:
 
 ## Bio
 
-> "Professor for Astronomy at the Anton Pannekoek Institute for Astronomy which is part of the Faculty for Natural Sciences of the University of Amsterdam" (from his [homepage](https://staff.fnwi.uva.nl/c.dominik/)) [1]
+> "Professor for Astronomy at the Anton Pannekoek Institute for Astronomy which is part of the Faculty for Natural Sciences of the University of Amsterdam"
+>
+> From [1]
 
 > Astronomy professor at the University of Amsterdam who created [Org mode](https://orgmode.org/) in 2003. [1] [2]
 
