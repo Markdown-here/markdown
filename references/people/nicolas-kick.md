@@ -8,7 +8,7 @@ slug: nicolas-kick
 card: Creator of uFocus, a Markdown and Fountain writing app.
 url: https://desairem.com/wordpress/about/
 email: info@desairem.com
-image: /media/people/nicolas-kick.jpg
+image:
 mastodon: https://mastodon.social/@nicolaskick
 city: Zurich
 country: Switzerland
