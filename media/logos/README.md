@@ -419,7 +419,6 @@ To add one, save it in its section's folder as `<slug>.svg`, `<slug>.png`, or `<
 | kev-quirk | <https://github.com/kevquirk.png> |
 | khoa-pham | <https://github.com/onmyway133.png> |
 | matt-cone | <https://github.com/mattcone.png> |
-| matt-gemmell | <https://mattgemmell.com/images/favicon-192.png> |
 | matthew-guay |  |
 | renish-bhaskaran |  |
 | sindre-sorhus | <https://github.com/sindresorhus.png> |
