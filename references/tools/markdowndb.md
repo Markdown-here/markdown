@@ -1,6 +1,7 @@
 ---
 type: Technology
 slug: markdowndb
+card: Turns a folder of Markdown into data you can query.
 title: MarkdownDB
 aliases:
   - 
@@ -16,7 +17,7 @@ integrations:
 state: active
 source: tools/flowershow
 added: 2026-11-29
-updated: 2026-12-22
+updated: 2026-12-27
 tags:
   - tool
   - library

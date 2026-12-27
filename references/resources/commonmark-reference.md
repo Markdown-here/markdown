@@ -1,6 +1,7 @@
 ---
 type: Resource
 slug: commonmark-reference
+card: "One page: what you type and what you get."
 title: CommonMark Markdown Reference
 url: https://commonmark.org/help/
 people:
@@ -11,7 +12,7 @@ state: active
 best_for: authoring
 source: "Markdown 101 course"
 added: 2026-12-05
-updated:
+updated: 2026-12-27
 tags:
   - cheatsheet
   - beginner

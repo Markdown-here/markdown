@@ -1,6 +1,7 @@
 ---
 type: Service
 slug: composer-md
+card: Shared Markdown editor for people and AI agents.
 title: Composer
 aliases:
   - 
@@ -15,7 +16,7 @@ integrations:
 state: active
 source: https://md-handbook.com/blog/markdown-link-no-59/
 added: 2026-11-29
-updated: 2026-12-22
+updated: 2026-12-27
 tags:
   - tool
   - editor

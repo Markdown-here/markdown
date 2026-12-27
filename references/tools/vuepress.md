@@ -1,6 +1,7 @@
 ---
 type: App
 slug: vuepress
+card: Vue-powered site generator, mostly for documentation.
 title: VuePress
 aliases:
   - 
@@ -14,7 +15,7 @@ integrations:
 state: active
 source: resources/the-markdown-guide-book
 added: 2026-11-29
-updated: 
+updated: 2026-12-27
 tags:
   - tool
   - static-site

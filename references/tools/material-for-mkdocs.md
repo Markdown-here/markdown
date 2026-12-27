@@ -1,6 +1,7 @@
 ---
 type: App
 slug: material-for-mkdocs
+card: Theme that turns Markdown into a searchable docs site.
 title: Material for MkDocs
 aliases:
   - 
@@ -14,7 +15,7 @@ integrations:
 state: active
 source: resources/yaml
 added: 2026-11-29
-updated: 2026-12-06
+updated: 2026-12-27
 tags:
   - tool
   - static-site

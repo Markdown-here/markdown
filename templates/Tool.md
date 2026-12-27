@@ -1,6 +1,7 @@
 ---
 type: App
 slug: 
+card: 
 title: 
 aliases: 
   - 

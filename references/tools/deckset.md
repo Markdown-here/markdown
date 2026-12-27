@@ -1,6 +1,7 @@
 ---
 type: App
 slug: deckset
+card: Turns Markdown into slides on Mac, iPhone, and iPad.
 title: Deckset
 aliases:
   - 
@@ -17,7 +18,7 @@ integrations:
 state: active
 source: tools/deckless
 added: 2026-11-29
-updated: 2026-12-20
+updated: 2026-12-27
 tags:
   - tool
   - slides

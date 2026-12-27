@@ -1,6 +1,7 @@
 ---
 type: Article
 slug: the-eternal-truth-of-markdown
+card: A witty essay on why Markdown won.
 title: The Eternal Truth of Markdown
 url: https://www.wired.com/story/the-eternal-truth-of-markdown/
 people:
@@ -12,7 +13,7 @@ state: active
 best_for: history
 source: "c:\notes"
 added: 2026-11-22
-updated: 
+updated: 2026-12-27
 tags:
   - article
 ---

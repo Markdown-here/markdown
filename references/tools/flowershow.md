@@ -1,6 +1,7 @@
 ---
 type: Service
 slug: flowershow
+card: Publishes Markdown or an Obsidian vault as a website.
 title: Flowershow
 aliases:
   - 
@@ -19,7 +20,7 @@ integrations:
 state: active
 source: https://md-handbook.com/blog/markdown-link-no-46/
 added: 2026-11-29
-updated: 2026-12-06
+updated: 2026-12-27
 tags:
   - tool
   - cli

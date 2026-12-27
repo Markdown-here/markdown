@@ -1,6 +1,7 @@
 ---
 type: App
 slug: joplin
+card: Open source Markdown notes and to-dos, with sync.
 title: Joplin
 aliases:
   - 
@@ -21,7 +22,7 @@ integrations:
 state: active
 source: "c:\notes"
 added: 2026-11-22
-updated: 2026-12-22
+updated: 2026-12-27
 tags:
   - tool
   - notes

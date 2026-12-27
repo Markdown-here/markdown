@@ -1,6 +1,7 @@
 ---
 type: Article
 slug: best-markdown-editors-linux-itsfoss
+card: It's FOSS roundup of Markdown editors for Linux.
 title: 11 Best Markdown Editors for Linux
 url: https://itsfoss.com/best-markdown-editors-linux/
 people:
@@ -11,7 +12,7 @@ state: active
 best_for: directory
 source: personal use
 added: 2026-11-29
-updated: 
+updated: 2026-12-27
 tags:
   - article
   - linux

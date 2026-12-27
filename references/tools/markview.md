@@ -1,6 +1,7 @@
 ---
 type: App
 slug: markview
+card: Free desktop app for reading Markdown files.
 title: MarkView
 aliases:
   - 
@@ -14,7 +15,7 @@ integrations:
 state: active
 source: "c:\notes"
 added: 2026-11-29
-updated:
+updated: 2026-12-27
 tags:
   - tool
   - renderer

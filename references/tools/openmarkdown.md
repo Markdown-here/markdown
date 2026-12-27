@@ -1,6 +1,7 @@
 ---
 type: App
 slug: openmarkdown
+card: Light editor for working alongside an AI agent.
 title: OpenMarkdown
 aliases:
   - 
@@ -14,7 +15,7 @@ integrations:
 state: active
 source: https://md-handbook.com/blog/markdown-link-no-42/
 added: 2026-11-29
-updated: 
+updated: 2026-12-27
 tags:
   - tool
   - editor

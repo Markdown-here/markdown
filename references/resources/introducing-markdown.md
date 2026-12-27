@@ -1,6 +1,7 @@
 ---
 type: Article
 slug: introducing-markdown
+card: Gruber's announcement of his text-to-HTML tool.
 title: Introducing Markdown
 url: https://daringfireball.net/2004/03/introducing_markdown
 people:
@@ -12,7 +13,7 @@ state: active
 best_for: history
 source: "c:\notes"
 added: 2026-11-22
-updated: 2026-11-24
+updated: 2026-12-27
 tags:
   - article
   - history

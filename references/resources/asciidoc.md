@@ -1,6 +1,7 @@
 ---
 type: Technology
 slug: asciidoc
+card: Markup for technical writing, with more structure.
 title: AsciiDoc
 url: https://asciidoc.org/
 people:
@@ -11,7 +12,7 @@ state: active
 best_for: directory
 source: resources/gfm-spec
 added: 2026-11-29
-updated:
+updated: 2026-12-27
 tags:
   - format
 ---

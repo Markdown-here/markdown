@@ -1,6 +1,7 @@
 ---
 type: Technology
 slug: markdown-to-pdf
+card: GitHub Action that turns Markdown or Word into PDF.
 title: markdown-to-pdf (GitHub Action)
 aliases:
   - 
@@ -14,7 +15,7 @@ integrations:
 state: active
 source: "c:\notes"
 added: 2026-11-29
-updated: 2026-12-06
+updated: 2026-12-27
 tags:
   - tool
   - converter

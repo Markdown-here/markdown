@@ -1,6 +1,7 @@
 ---
 type: Technology
 slug: libsoldout
+card: Small Markdown parser in C, first called Upskirt.
 title: libsoldout
 aliases:
   - Upskirt
@@ -16,7 +17,7 @@ integrations:
 state: stale
 source: tools/sundown
 added: 2026-12-23
-updated:
+updated: 2026-12-27
 tags:
   - stale
   - tool

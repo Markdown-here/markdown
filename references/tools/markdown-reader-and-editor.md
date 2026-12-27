@@ -1,6 +1,7 @@
 ---
 type: App
 slug: markdown-reader-and-editor
+card: Offline Markdown reader and editor for Android.
 title: Markdown Reader & Editor
 aliases:
   - Markdown Reader and Editor
@@ -13,7 +14,7 @@ integrations:
   - 
 state: active
 added: 2026-12-09
-updated: 
+updated: 2026-12-27
 tags:
   - tool
   - editor

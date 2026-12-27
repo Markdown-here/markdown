@@ -1,6 +1,7 @@
 ---
 type: Technology
 slug: yaml
+card: The data format behind frontmatter and config files.
 title: YAML
 url: https://yaml.org/
 people:
@@ -11,7 +12,7 @@ state: active
 best_for: spec
 source: "c:\notes"
 added: 2026-11-22
-updated: 
+updated: 2026-12-27
 tags:
   - spec
   - yaml

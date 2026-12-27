@@ -1,6 +1,7 @@
 ---
 type: App
 slug: multimarkdown-composer
+card: Mac and iOS text editor built around MultiMarkdown.
 title: MultiMarkdown Composer
 aliases:
   - 
@@ -14,7 +15,7 @@ integrations:
 state: stale
 source: people/fletcher-penney
 added: 2026-11-29
-updated: 2026-12-22
+updated: 2026-12-27
 tags:
   - stale
   - tool

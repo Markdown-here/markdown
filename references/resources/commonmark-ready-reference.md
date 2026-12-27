@@ -1,6 +1,7 @@
 ---
 type: Book
 slug: commonmark-ready-reference
+card: A 44-page desk reference on CommonMark.
 title: CommonMark Ready Reference
 subtitle: 
 url: http://www.vsubhash.in/commonmark.html
@@ -17,7 +18,7 @@ state: active
 best_for: spec
 source: "c:\notes"
 added: 2026-11-22
-updated: 2026-12-02
+updated: 2026-12-27
 tags:
   - book
   - paid

@@ -1,6 +1,7 @@
 ---
 type: Book
 slug: macsparky-markdown-field-guide
+card: Interactive e-book for Mac and iOS, with screencasts.
 title: The MacSparky Markdown Field Guide
 subtitle: 
 url: https://www.macsparky.com/markdown/
@@ -18,7 +19,7 @@ state: active
 best_for: authoring
 source: "c:\notes"
 added: 2026-11-22
-updated: 2026-11-24
+updated: 2026-12-27
 tags:
   - book
   - macos

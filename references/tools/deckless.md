@@ -1,6 +1,7 @@
 ---
 type: Service
 slug: deckless
+card: Web app that turns Markdown into slides as you type.
 title: Deckless
 aliases:
   - 
@@ -15,7 +16,7 @@ integrations:
 state: active
 source: https://md-handbook.com/blog/markdown-link-no-30/
 added: 2026-11-29
-updated: 2026-12-08
+updated: 2026-12-27
 tags:
   - tool
   - slides

@@ -1,6 +1,7 @@
 ---
 type: App
 slug: simple-markdown-editor-mazze
+card: Markdown notes and file viewer for Android.
 title: Simple Markdown Editor
 aliases:
   - MD Viewer: Open Markdown Files
@@ -16,7 +17,7 @@ integrations:
 state: active
 featured: no
 added: 2026-12-09
-updated: 
+updated: 2026-12-27
 tags:
   - tool
   - editor

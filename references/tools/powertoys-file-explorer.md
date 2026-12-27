@@ -1,6 +1,7 @@
 ---
 type: App
 slug: powertoys-file-explorer
+card: Adds Markdown previews to Windows File Explorer.
 title: PowerToys File Explorer add-ons
 aliases:
   - 
@@ -14,7 +15,7 @@ integrations:
 state: active
 source: "c:\notes"
 added: 2026-11-22
-updated: 2026-11-24
+updated: 2026-12-27
 tags:
   - tool
   - windows

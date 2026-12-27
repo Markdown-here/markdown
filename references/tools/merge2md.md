@@ -1,6 +1,7 @@
 ---
 type: App
 slug: merge2md
+card: Combines text files into one Markdown file.
 title: merge2md
 aliases:
   - 
@@ -14,7 +15,7 @@ integrations:
 state: active
 source: "c:\notes"
 added: 2026-11-29
-updated: 2026-12-20
+updated: 2026-12-27
 tags:
   - tool
   - converter

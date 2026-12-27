@@ -1,6 +1,7 @@
 ---
 type: App
 slug: typemill
+card: Flat-file CMS for handbooks, manuals, and wikis.
 title: Typemill
 aliases:
   - 
@@ -19,7 +20,7 @@ integrations:
 state: active
 source: https://md-handbook.com/blog/markdown-link-no-24/
 added: 2026-11-29
-updated: 2026-12-11
+updated: 2026-12-27
 tags:
   - tool
   - static-site

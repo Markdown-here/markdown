@@ -1,6 +1,7 @@
 ---
 type: App
 slug: zettel-notes
+card: Android notes app built around Zettelkasten.
 title: Zettel Notes
 aliases:
   - 
@@ -19,7 +20,7 @@ integrations:
 state: active
 source: https://www.noteapps.ca/
 added: 2026-11-29
-updated: 2026-12-10
+updated: 2026-12-27
 tags:
   - tool
   - notes

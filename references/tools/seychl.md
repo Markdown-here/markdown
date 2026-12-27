@@ -1,6 +1,7 @@
 ---
 type: App
 slug: seychl
+card: Keyboard-first knowledge manager built on Markdown.
 title: Seychl
 aliases:
   - 
@@ -14,7 +15,7 @@ integrations:
 state: active
 source: https://md-handbook.com/blog/markdown-link-no-30/
 added: 2026-11-29
-updated: 
+updated: 2026-12-27
 tags:
   - tool
   - notes

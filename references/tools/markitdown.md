@@ -1,6 +1,7 @@
 ---
 type: App
 slug: markitdown
+card: Converts Office files, PDFs, and more into Markdown.
 title: MarkItDown
 aliases:
   - 
@@ -14,7 +15,7 @@ integrations:
 state: active
 source: "c:\notes"
 added: 2026-11-22
-updated: 2026-12-20
+updated: 2026-12-27
 tags:
   - tool
   - converter

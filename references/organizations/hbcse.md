@@ -1,7 +1,7 @@
 ---
 type: Organization
 slug: hbcse
-card: Its Gnowledge Lab made nodeBook, a Markdown notebook.
+card: Its Gnowledge Lab made nodeBook, for Markdown.
 title: Homi Bhabha Centre for Science Education
 aliases:
   - HBCSE

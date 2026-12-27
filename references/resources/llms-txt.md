@@ -1,6 +1,7 @@
 ---
 type: Resource
 slug: llms-txt
+card: Proposal for a Markdown file that guides LLMs.
 title: llms.txt
 url: https://llmstxt.org/
 github_id: answerdotai/llms-txt
@@ -9,7 +10,7 @@ state: watch
 best_for: spec
 source: personal use
 added: 2026-11-22
-updated: 
+updated: 2026-12-27
 people:
   - jeremy-howard
 organizations:

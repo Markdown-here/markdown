@@ -1,6 +1,7 @@
 ---
 type: App
 slug: meread
+card: Previews Markdown the way GitHub will display it.
 title: MEREAD
 aliases:
   - 
@@ -16,7 +17,7 @@ state: active
 featured: no
 source: https://meread.samake.se
 added: 2026-12-24
-updated: 
+updated: 2026-12-27
 tags:
   - tool
   - renderer

@@ -1,6 +1,7 @@
 ---
 type: App
 slug: tokyo-notes
+card: Offline-first Markdown notes for the desktop.
 title: Tokyo Notes
 aliases:
   - 
@@ -15,7 +16,7 @@ integrations:
 state: active
 source: https://md-handbook.com/blog/markdown-link-no-29/
 added: 2026-11-29
-updated: 2026-12-23
+updated: 2026-12-27
 tags:
   - tool
   - notes

@@ -1,6 +1,7 @@
 ---
 type: Service
 slug: rendermd
+card: Write, preview, and share Markdown online.
 title: RenderMD
 aliases:
   - 
@@ -14,7 +15,7 @@ integrations:
 state: active
 source: https://md-handbook.com/blog/markdown-link-no-67/
 added: 2026-11-29
-updated: 
+updated: 2026-12-27
 tags:
   - tool
   - editor

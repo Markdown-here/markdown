@@ -1,6 +1,7 @@
 ---
 type: App
 slug: marked
+card: Mac app for Markdown preview, proofing, and export.
 title: Marked
 aliases:
   - Marked 3
@@ -17,7 +18,7 @@ integrations:
 state: active
 source: https://md-handbook.com/blog/markdown-link-no-68/
 added: 2026-11-29
-updated: 2026-12-23
+updated: 2026-12-27
 tags:
   - tool
   - macos

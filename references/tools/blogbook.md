@@ -1,6 +1,7 @@
 ---
 type: App
 slug: blogbook
+card: Exports WordPress and other blogs to Markdown or EPUB.
 title: BlogBook
 aliases:
   - 
@@ -14,7 +15,7 @@ integrations:
 state: active
 source: https://brettterpstra.com/2026/12/01/bretts-favorites-2026/
 added: 2026-12-04
-updated: 
+updated: 2026-12-27
 tags:
   - tool
   - converter

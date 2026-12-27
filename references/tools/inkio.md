@@ -1,6 +1,7 @@
 ---
 type: App
 slug: inkio
+card: Mac notes app with Markdown and a local database.
 title: Inkio
 aliases:
   - MindBox
@@ -15,7 +16,7 @@ integrations:
 state: active
 source: https://md-handbook.com/markdown-editors/
 added: 2026-12-07
-updated: 2026-12-07
+updated: 2026-12-27
 tags:
   - tool
   - notes

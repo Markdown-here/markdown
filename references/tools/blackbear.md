@@ -1,6 +1,7 @@
 ---
 type: App
 slug: blackbear
+card: Encrypted Markdown notes, calendar, tasks, and chat.
 title: blackbear
 aliases:
   - 
@@ -14,7 +15,7 @@ integrations:
 state: active
 source: https://md-handbook.com/markdown-editors/
 added: 2026-12-07
-updated: 2026-12-07
+updated: 2026-12-27
 tags:
   - tool
   - notes

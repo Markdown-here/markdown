@@ -1,6 +1,7 @@
 ---
 type: App
 slug: markdown-here
+card: Browser extension for writing email in Markdown.
 title: Markdown Here
 aliases:
   - 
@@ -14,7 +15,7 @@ integrations:
 state: active
 source: resources/best-markdown-editors-linux-itsfoss
 added: 2026-11-29
-updated: 2026-12-19
+updated: 2026-12-27
 tags:
   - tool
   - converter

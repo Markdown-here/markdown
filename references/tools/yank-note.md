@@ -1,6 +1,7 @@
 ---
 type: App
 slug: yank-note
+card: Extensible Markdown editor with encrypted files.
 title: Yank Note
 aliases:
   - 
@@ -14,7 +15,7 @@ integrations:
 state: active
 source: https://md-handbook.com/blog/markdown-link-no-31/
 added: 2026-11-29
-updated: 2026-12-11
+updated: 2026-12-27
 tags:
   - tool
   - editor

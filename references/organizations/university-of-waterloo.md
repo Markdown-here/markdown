@@ -1,7 +1,7 @@
 ---
 type: Organization
 slug: university-of-waterloo
-card: Where Obsidian's founders, Shida Li and Erica Xu, met as students.
+card: Where Obsidian's founders met as students.
 title: University of Waterloo
 aliases:
   - UWaterloo

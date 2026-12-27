@@ -1,6 +1,7 @@
 ---
 type: Technology
 slug: hal-md
+card: A personal CRM in plain Markdown files.
 title: hal_md
 aliases:
   - 
@@ -15,7 +16,7 @@ integrations:
 state: active
 source: personal use
 added: 2026-11-29
-updated: 2026-12-22
+updated: 2026-12-27
 tags:
   - tool
   - library

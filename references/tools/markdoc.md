@@ -1,6 +1,7 @@
 ---
 type: Technology
 slug: markdoc
+card: Stripe's Markdown-based system for docs sites.
 title: Markdoc
 aliases:
   - 
@@ -14,7 +15,7 @@ integrations:
 state: active
 source: "c:\notes"
 added: 2026-11-22
-updated: 2026-11-24
+updated: 2026-12-27
 tags:
   - tool
   - docs

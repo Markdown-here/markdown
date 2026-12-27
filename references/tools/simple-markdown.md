@@ -1,6 +1,7 @@
 ---
 type: App
 slug: simple-markdown
+card: Open source Markdown editor for Android.
 title: Simple Markdown
 aliases:
   - 
@@ -15,7 +16,7 @@ integrations:
 state: active
 source: https://play.google.com/store/apps/details?id=com.wbrawner.simplemarkdown
 added: 2026-12-08
-updated: 2026-12-23
+updated: 2026-12-27
 tags:
   - tool
   - editor

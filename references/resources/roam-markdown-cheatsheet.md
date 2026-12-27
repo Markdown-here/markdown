@@ -1,6 +1,7 @@
 ---
 type: Resource
 slug: roam-markdown-cheatsheet
+card: One page on the Markdown that Roam understands.
 title: Roam Markdown Cheatsheet
 url: https://github.com/2b3pro/roam-research-mcp/blob/main/Roam_Markdown_Cheatsheet.md
 people:
@@ -11,7 +12,7 @@ state: active
 best_for: authoring
 source: personal use
 added: 2026-12-05
-updated: 2026-12-21
+updated: 2026-12-27
 tags:
   - cheatsheet
   - ai

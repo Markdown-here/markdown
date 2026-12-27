@@ -1,6 +1,7 @@
 ---
 type: Technology
 slug: snuownd
+card: JavaScript parser that copies Reddit's Markdown.
 title: SnuOwnd
 aliases:
   - 
@@ -13,7 +14,7 @@ integrations:
   - 
 state: stale
 added: 2026-12-11
-updated: 2026-12-22
+updated: 2026-12-27
 tags:
   - stale
   - tool

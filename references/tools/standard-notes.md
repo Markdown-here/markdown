@@ -1,6 +1,7 @@
 ---
 type: App
 slug: standard-notes
+card: Encrypted notes with Markdown and rich-text editors.
 title: Standard Notes
 aliases:
   - 
@@ -20,7 +21,7 @@ integrations:
 state: active
 source: https://www.noteapps.ca/
 added: 2026-11-29
-updated: 2026-12-23
+updated: 2026-12-27
 tags:
   - tool
   - notes

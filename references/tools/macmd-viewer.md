@@ -1,6 +1,7 @@
 ---
 type: App
 slug: macmd-viewer
+card: Mac Markdown reader with Quick Look and Mermaid.
 title: MacMD Viewer
 aliases:
   - 
@@ -14,7 +15,7 @@ integrations:
 state: active
 source: https://md-handbook.com/blog/markdown-link-no-55/
 added: 2026-11-29
-updated: 
+updated: 2026-12-27
 tags:
   - tool
   - macos

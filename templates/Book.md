@@ -1,6 +1,7 @@
 ---
 type: Book
 slug: 
+card: 
 title: 
 subtitle: 
 url: 

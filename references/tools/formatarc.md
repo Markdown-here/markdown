@@ -1,6 +1,7 @@
 ---
 type: App
 slug: formatarc
+card: Browser tools for formatting and converting data.
 title: FormatArc
 aliases:
   - 
@@ -13,7 +14,7 @@ integrations:
   - 
 state: active
 added: 2026-12-18
-updated: 
+updated: 2026-12-27
 tags:
   - tool
   - converter

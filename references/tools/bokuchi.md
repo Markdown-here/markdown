@@ -1,6 +1,7 @@
 ---
 type: App
 slug: bokuchi
+card: Free Markdown editor for Windows, macOS, and Linux.
 title: Bokuchi
 aliases:
   - 
@@ -14,7 +15,7 @@ integrations:
 state: active
 source: https://md-handbook.com/blog/markdown-link-no-38/
 added: 2026-11-29
-updated: 2026-12-04
+updated: 2026-12-27
 tags:
   - tool
   - editor

@@ -5,7 +5,7 @@ weight: 3
 featured: true
 featured_order: 2
 featured_on_resources: false
-card: Frontmatter, callouts, tables, footnotes, comments, wikilinks, and diagrams. After Markdown 101.
+card: Tables, callouts, diagrams, and more, after Markdown 101.
 downloads:
   - { file: markdown-201.pdf, label: "Slides (PDF)" }
   - { file: markdown-201.pptx, label: "Slides (PowerPoint)" }

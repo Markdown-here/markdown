@@ -1,6 +1,7 @@
 ---
 type: App
 slug: ekphos
+card: Fast terminal Markdown app inspired by Obsidian.
 title: Ekphos
 aliases:
   - 
@@ -14,7 +15,7 @@ integrations:
 state: active
 source: https://md-handbook.com/blog/markdown-link-no-54/
 added: 2026-11-29
-updated: 
+updated: 2026-12-27
 tags:
   - tool
   - notes

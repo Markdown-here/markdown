@@ -1,6 +1,7 @@
 ---
 type: App
 slug: interactive-markdown-editor-wds
+card: Practice editor from the Markdown Crash Course.
 title: Interactive Markdown Editor
 aliases:
   - 
@@ -14,7 +15,7 @@ integrations:
 state: active
 source: https://blog.webdevsimplified.com/2023-06/markdown-crash-course/#interactive-markdown-editor
 added: 2026-12-05
-updated: 
+updated: 2026-12-27
 tags:
   - tool
   - editor

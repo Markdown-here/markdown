@@ -1,6 +1,7 @@
 ---
 type: Article
 slug: apple-notes-markdown-appleinsider
+card: Short how-to for Markdown in Apple Notes on iPhone.
 title: How to import and export Markdown with Apple Notes in iOS 26
 url: https://appleinsider.com/inside/ios-26/tips/how-to-import-and-export-markdown-with-apple-notes-in-ios-26
 people:
@@ -12,7 +13,7 @@ state: active
 best_for: authoring
 source: c:\notes
 added: 2026-12-05
-updated: 
+updated: 2026-12-27
 tags:
   - article
   - tutorial

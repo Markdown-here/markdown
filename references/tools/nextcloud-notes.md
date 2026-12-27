@@ -1,6 +1,7 @@
 ---
 type: App
 slug: nextcloud-notes
+card: Distraction-free Markdown notes for Nextcloud.
 title: Nextcloud Notes
 aliases:
   - 
@@ -14,7 +15,7 @@ integrations:
 state: active
 source: https://www.noteapps.ca/
 added: 2026-11-29
-updated:
+updated: 2026-12-27
 tags:
   - tool
   - notes

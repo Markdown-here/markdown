@@ -1,6 +1,7 @@
 ---
 type: App
 slug: flywrite
+card: Mac Markdown app with a terminal for AI agents.
 title: Flywrite
 aliases:
   - 
@@ -15,7 +16,7 @@ integrations:
   - 
 state: active
 added: 2026-12-20
-updated: 
+updated: 2026-12-27
 tags:
   - tool
   - editor

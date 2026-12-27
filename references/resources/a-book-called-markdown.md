@@ -1,6 +1,7 @@
 ---
 type: Article
 slug: a-book-called-markdown
+card: Eddie Smith announces the book with David Sparks.
 title: A book called Markdown
 url: http://www.practicallyefficient.com/2013/03/21/markdown.html
 people:
@@ -12,7 +13,7 @@ state: active
 best_for: history
 source: "c:\notes"
 added: 2026-12-03
-updated:
+updated: 2026-12-27
 tags:
   - article
   - book

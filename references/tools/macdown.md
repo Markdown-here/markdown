@@ -1,6 +1,7 @@
 ---
 type: App
 slug: macdown
+card: Free Markdown editor for macOS with live preview.
 title: MacDown
 aliases:
   - 
@@ -14,7 +15,7 @@ integrations:
 state: stale
 source: https://md-handbook.com/blog/markdown-link-no-11/
 added: 2026-11-29
-updated: 2026-12-22
+updated: 2026-12-27
 tags:
   - stale
   - tool

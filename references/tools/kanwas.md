@@ -1,6 +1,7 @@
 ---
 type: App
 slug: kanwas
+card: Shared canvas for a team and an AI agent.
 title: Kanwas
 aliases:
   - 
@@ -19,7 +20,7 @@ integrations:
 state: active
 source: personal use
 added: 2026-12-12
-updated:
+updated: 2026-12-27
 tags:
   - tool
   - typescript

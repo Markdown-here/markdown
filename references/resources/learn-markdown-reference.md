@@ -1,6 +1,7 @@
 ---
 type: Resource
 slug: learn-markdown-reference
+card: Microsoft's guide to the Markdown in Microsoft Learn.
 title: Learn Markdown reference
 url: https://learn.microsoft.com/en-us/contribute/content/markdown-reference
 people:
@@ -10,7 +11,7 @@ organizations:
 state: active
 best_for: authoring
 added: 2026-12-10
-updated:
+updated: 2026-12-27
 tags:
   - guide
   - style-guide

@@ -1,6 +1,7 @@
 ---
 type: App
 slug: trilium-notes
+card: Large personal knowledge base, kept as a tree of notes.
 title: Trilium Notes
 aliases:
   - Trillium Notes
@@ -19,7 +20,7 @@ integrations:
 state: active
 source: https://md-handbook.com/blog/markdown-link-no-18/
 added: 2026-11-29
-updated: 2026-12-11
+updated: 2026-12-27
 tags:
   - tool
   - notes

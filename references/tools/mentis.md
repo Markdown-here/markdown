@@ -1,6 +1,7 @@
 ---
 type: App
 slug: mentis
+card: Notes, PDFs, tasks, and a journal as ordinary files.
 title: Mentis
 aliases:
   - 
@@ -15,7 +16,7 @@ integrations:
 state: active
 source: https://mentis.ink/
 added: 2026-12-24
-updated:
+updated: 2026-12-27
 tags:
   - tool
   - editor

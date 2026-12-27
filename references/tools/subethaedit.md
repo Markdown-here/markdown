@@ -1,6 +1,7 @@
 ---
 type: App
 slug: subethaedit
+card: Mac text editor for several people at once.
 title: SubEthaEdit
 aliases:
   - Hydra
@@ -17,7 +18,7 @@ integrations:
 state: active
 source: resources/marcia-marcia-markdown
 added: 2026-11-29
-updated: 2026-12-23
+updated: 2026-12-27
 tags:
   - tool
   - editor

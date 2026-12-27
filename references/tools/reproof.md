@@ -1,6 +1,7 @@
 ---
 type: App
 slug: reproof
+card: Writing app that keeps several versions of a paragraph.
 title: Reproof
 aliases:
   - 
@@ -20,7 +21,7 @@ integrations:
 state: active
 featured: no
 added: 2026-12-19
-updated: 
+updated: 2026-12-27
 tags:
   - tool
   - editor

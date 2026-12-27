@@ -15,10 +15,10 @@ read:
 rating: 
 state: active
 best_for: authoring
-card: The book version of the Markdown Guide website, covering basic and extended syntax.
+card: The book version of the Markdown Guide website.
 source: "c:\notes"
 added: 2026-11-22
-updated: 2026-12-26
+updated: 2026-12-27
 tags:
   - book
   - paid

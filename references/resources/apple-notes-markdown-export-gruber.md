@@ -1,6 +1,7 @@
 ---
 type: Post
 slug: apple-notes-markdown-export-gruber
+card: John Gruber on Markdown export coming to Apple Notes.
 title: "9to5Mac Reports Apple Notes Will Gain Markdown Export at WWDC, and, You'll Be Unsurprised to Know, I Have Thoughts"
 url: https://daringfireball.net/linked/2025/06/04/apple-notes-markdown
 people:
@@ -12,7 +13,7 @@ state: active
 best_for: history
 source: tools/apple-notes
 added: 2026-12-05
-updated: 
+updated: 2026-12-27
 tags:
   - article
   - free

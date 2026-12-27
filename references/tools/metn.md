@@ -1,6 +1,7 @@
 ---
 type: App
 slug: metn
+card: Native Mac editor for your folders of .md files.
 title: Metn
 aliases:
   - 
@@ -17,7 +18,7 @@ integrations:
 state: active
 source: personal use
 added: 2026-12-11
-updated: 2026-12-23
+updated: 2026-12-27
 tags:
   - tool
   - editor

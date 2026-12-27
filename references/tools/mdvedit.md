@@ -1,6 +1,7 @@
 ---
 type: App
 slug: mdvedit
+card: Markdown editor for Android, iPhone, and iPad.
 title: Markdown Editor & MD Viewer
 aliases:
   - MDVEdit
@@ -15,7 +16,7 @@ integrations:
   - 
 state: active
 added: 2026-12-08
-updated: 
+updated: 2026-12-27
 tags:
   - tool
   - editor

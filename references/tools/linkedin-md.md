@@ -1,6 +1,7 @@
 ---
 type: App
 slug: linkedin-md
+card: Converts a LinkedIn data export into Markdown.
 title: linkedin_md
 aliases:
   - 
@@ -15,7 +16,7 @@ integrations:
 state: active
 source: personal use
 added: 2026-11-29
-updated: 2026-12-22
+updated: 2026-12-27
 tags:
   - tool
   - converter

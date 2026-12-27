@@ -1,6 +1,7 @@
 ---
 type: App
 slug: nuclino
+card: Shared workspace for team docs, wikis, and projects.
 title: Nuclino
 aliases:
   - 
@@ -21,7 +22,7 @@ state: active
 featured: no
 source: https://www.noteapps.ca/nuclino/
 added: 2026-12-09
-updated: 
+updated: 2026-12-27
 tags:
   - tool
   - notes

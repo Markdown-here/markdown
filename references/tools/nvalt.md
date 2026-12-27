@@ -1,6 +1,7 @@
 ---
 type: App
 slug: nvalt
+card: "Keyboard-first Mac notes: type to search or create."
 title: nvALT
 aliases:
   - 
@@ -14,7 +15,7 @@ integrations:
 state: active
 source: https://md-handbook.com/blog/markdown-link-no-1/
 added: 2026-11-29
-updated: 
+updated: 2026-12-27
 tags:
   - tool
   - notes

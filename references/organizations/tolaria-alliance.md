@@ -1,7 +1,7 @@
 ---
 type: Organization
 slug: tolaria-alliance
-card: Four developer tools that sponsor Tolaria, an open source Markdown app.
+card: Four tools that sponsor Tolaria, a Markdown app.
 title: Tolaria Alliance
 aliases:
   - 

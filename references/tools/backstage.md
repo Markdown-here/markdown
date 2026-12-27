@@ -1,6 +1,7 @@
 ---
 type: App
 slug: backstage
+card: Open source framework for developer portals.
 title: Backstage
 aliases:
   - TechDocs
@@ -21,7 +22,7 @@ state: active
 featured: no
 source: people/gerald-bauer
 added: 2026-12-20
-updated:
+updated: 2026-12-27
 tags:
   - tool
   - web

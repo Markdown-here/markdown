@@ -1,6 +1,7 @@
 ---
 type: App
 slug: markjason
+card: Fast Mac editor for Markdown, JSON, and other text.
 title: Markjason
 aliases:
   - 
@@ -14,7 +15,7 @@ integrations:
 state: active
 source: https://md-handbook.com/blog/markdown-link-no-11/
 added: 2026-11-29
-updated: 2026-12-24
+updated: 2026-12-27
 tags:
   - tool
   - editor

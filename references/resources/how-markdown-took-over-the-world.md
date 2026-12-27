@@ -1,6 +1,7 @@
 ---
 type: Article
 slug: how-markdown-took-over-the-world
+card: Anil Dash on how a blog format ended up everywhere.
 title: How Markdown Took Over the World
 url: https://www.anildash.com/2026/01/09/how-markdown-took-over-the-world/
 people:
@@ -11,7 +12,7 @@ state: active
 best_for: history
 source: tools/gitwriter
 added: 2026-11-29
-updated:
+updated: 2026-12-27
 tags:
   - article
   - history

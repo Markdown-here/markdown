@@ -1,6 +1,7 @@
 ---
 type: Book
 slug: markdown-101-ramsl
+card: Short introduction to Markdown and its tools.
 title: Markdown 101
 subtitle: 
 url: 
@@ -17,7 +18,7 @@ state: active
 best_for: authoring
 source: "c:\notes"
 added: 2026-11-22
-updated: 2026-11-24
+updated: 2026-12-27
 tags:
   - book
 ---

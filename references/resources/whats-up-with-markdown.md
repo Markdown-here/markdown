@@ -1,6 +1,7 @@
 ---
 type: Article
 slug: whats-up-with-markdown
+card: Where Markdown shows up in Microsoft 365.
 title: "What's Up With Markdown"
 url: https://bob1german.com/2021/05/04/whats-up-with-markdown/
 people:
@@ -12,7 +13,7 @@ state: active
 best_for: history
 source: "c:\notes"
 added: 2026-11-22
-updated: 2026-12-26
+updated: 2026-12-27
 tags:
   - article
   - microsoft

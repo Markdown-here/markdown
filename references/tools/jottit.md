@@ -1,6 +1,7 @@
 ---
 type: Service
 slug: jottit
+card: 2007 web service for making simple Markdown websites.
 title: Jottit
 aliases:
   - 
@@ -15,7 +16,7 @@ integrations:
 state: broken
 source: "c:\notes"
 added: 2026-11-22
-updated: 2026-11-22
+updated: 2026-12-27
 tags:
   - tool
   - web

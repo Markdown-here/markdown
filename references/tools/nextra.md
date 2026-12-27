@@ -1,6 +1,7 @@
 ---
 type: App
 slug: nextra
+card: Builds docs sites and blogs from Markdown on Next.js.
 title: Nextra
 aliases:
   - 
@@ -17,7 +18,7 @@ integrations:
 state: active
 source: https://nextra.site/
 added: 2026-12-20
-updated: 2026-12-24
+updated: 2026-12-27
 tags:
   - tool
   - static-site

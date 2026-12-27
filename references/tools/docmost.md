@@ -1,6 +1,7 @@
 ---
 type: App
 slug: docmost
+card: Team wiki, on your own servers or in the cloud.
 title: Docmost
 aliases:
   - 
@@ -16,7 +17,7 @@ integrations:
   - 
 state: active
 added: 2026-12-11
-updated: 2026-12-24
+updated: 2026-12-27
 tags:
   - tool
   - wiki

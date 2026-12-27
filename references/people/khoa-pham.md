@@ -5,7 +5,7 @@ last_name: Pham
 aliases:
   - onmyway133
 slug: khoa-pham
-card: Creator of Notemall, a Markdown notes app for the Mac.
+card: Creator of Notemall, a Mac app for Markdown notes.
 url: https://onmyway133.com/
 email: onmyway133@gmail.com
 github_id: onmyway133

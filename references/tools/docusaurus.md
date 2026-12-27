@@ -1,6 +1,7 @@
 ---
 type: App
 slug: docusaurus
+card: Builds docs sites and blogs from Markdown and MDX.
 title: Docusaurus
 aliases:
   - 
@@ -17,7 +18,7 @@ integrations:
 state: active
 source: resources/the-markdown-guide-book
 added: 2026-11-29
-updated: 2026-12-08
+updated: 2026-12-27
 tags:
   - tool
   - static-site

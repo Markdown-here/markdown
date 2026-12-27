@@ -1,6 +1,7 @@
 ---
 type: App
 slug: apple-notes
+card: The notes app built into Mac, iPhone, and iPad.
 title: Apple Notes
 aliases:
   - Notes
@@ -14,7 +15,7 @@ integrations:
 state: active
 source: c:\notes
 added: 2026-12-05
-updated: 2026-12-05
+updated: 2026-12-27
 tags:
   - tool
   - notes

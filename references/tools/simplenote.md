@@ -1,6 +1,7 @@
 ---
 type: App
 slug: simplenote
+card: Free notes app that syncs across all your devices.
 title: Simplenote
 aliases:
   - 
@@ -19,7 +20,7 @@ integrations:
 state: active
 source: "c:\notes"
 added: 2026-11-29
-updated: 2026-12-23
+updated: 2026-12-27
 tags:
   - tool
   - notes

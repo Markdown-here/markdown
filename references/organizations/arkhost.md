@@ -1,7 +1,7 @@
 ---
 type: Organization
 slug: arkhost
-card: Hosting company behind HelixNotes, a Markdown notes app.
+card: Hosting company behind the HelixNotes Markdown app.
 title: ArkHost
 aliases:
   - 

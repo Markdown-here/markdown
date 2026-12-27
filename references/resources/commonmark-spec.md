@@ -1,13 +1,14 @@
 ---
 type: Resource
 slug: commonmark-spec
+card: The precise Markdown spec most modern parsers follow.
 title: CommonMark Spec
 url: https://spec.commonmark.org/
 state: active
 best_for: spec
 source: personal use
 added: 2026-11-22
-updated: 2026-12-26
+updated: 2026-12-27
 people:
   - john-macfarlane
 organizations:

@@ -1,6 +1,7 @@
 ---
 type: Technology
 slug: unified
+card: JavaScript framework for turning content into trees.
 title: unified
 aliases:
   - unifiedjs
@@ -14,7 +15,7 @@ integrations:
 state: active
 source: tools/mdx
 added: 2026-12-05
-updated:
+updated: 2026-12-27
 tags:
   - tool
   - library

@@ -1,6 +1,7 @@
 ---
 type: Technology
 slug: swift-markdown-engine
+card: Swift package for native Markdown editing in Mac apps.
 title: swift-markdown-engine
 aliases:
   - SwiftMarkdownEngine
@@ -18,7 +19,7 @@ integrations:
 state: active
 source: tools/edgemark
 added: 2026-12-14
-updated: 2026-12-23
+updated: 2026-12-27
 tags:
   - tool
   - library

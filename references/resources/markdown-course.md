@@ -1,6 +1,7 @@
 ---
 type: Resource
 slug: markdown-course
+card: Twelve short lessons you type along with in the browser.
 title: Markdown Course
 url: https://markdowncourse.com/
 email: hi@markdowncourse.com
@@ -8,7 +9,7 @@ state: active
 best_for: authoring
 source: personal use
 added: 2026-12-10
-updated: 
+updated: 2026-12-27
 people:
   - 
 organizations:

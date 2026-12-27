@@ -1,6 +1,7 @@
 ---
 type: App
 slug: macdown-3000
+card: MacDown, continued and kept current for new Macs.
 title: MacDown 3000
 aliases:
   - 
@@ -14,7 +15,7 @@ integrations:
   - 
 state: active
 added: 2026-12-07
-updated: 2026-12-07
+updated: 2026-12-27
 tags:
   - tool
   - editor

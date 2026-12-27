@@ -1,6 +1,7 @@
 ---
 type: App
 slug: renotes
+card: Markdown notes encrypted before they sync.
 title: re/notes
 aliases:
   - re/note
@@ -17,7 +18,7 @@ integrations:
   - 
 state: active
 added: 2026-12-10
-updated:
+updated: 2026-12-27
 tags:
   - tool
   - notes

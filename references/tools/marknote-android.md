@@ -1,6 +1,7 @@
 ---
 type: App
 slug: marknote-android
+card: Open source Markdown notes app for Android.
 title: MarkNote
 aliases:
   - 
@@ -14,7 +15,7 @@ integrations:
 state: stale
 source: https://www.noteapps.ca/
 added: 2026-11-29
-updated: 2026-12-22
+updated: 2026-12-27
 tags:
   - stale
   - tool

@@ -1,6 +1,7 @@
 ---
 type: Service
 slug: poe
+card: Browser Markdown editor with preview and Vim mode.
 title: Poe
 aliases:
   - poe-editor
@@ -14,7 +15,7 @@ integrations:
 state: active
 source: https://md-handbook.com/blog/markdown-link-no-22/
 added: 2026-11-29
-updated: 2026-12-06
+updated: 2026-12-27
 tags:
   - tool
   - editor

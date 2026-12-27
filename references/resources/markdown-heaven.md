@@ -1,6 +1,7 @@
 ---
 type: Resource
 slug: markdown-heaven
+card: Guides and tools for converting to and from Markdown.
 title: Markdown Heaven
 aliases:
   - markdownheaven
@@ -12,7 +13,7 @@ state: active
 best_for: authoring
 source: personal use
 added: 2026-12-06
-updated: 
+updated: 2026-12-27
 people:
   - mattias-linder
 organizations:

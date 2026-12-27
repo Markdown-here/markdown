@@ -1,6 +1,7 @@
 ---
 type: App
 slug: typecraft
+card: WYSIWYG Markdown editor, vibe-coded with AI.
 title: Typecraft
 aliases:
   - 
@@ -15,7 +16,7 @@ integrations:
 state: active
 source: https://www.thurrott.com/paul/344936/typecraft-1-0-7-aligns-the-app-with-the-markdown-book
 added: 2026-12-20
-updated: 
+updated: 2026-12-27
 tags:
   - tool
   - editor

@@ -1,6 +1,7 @@
 ---
 type: App
 slug: drafting
+card: Quick-capture Markdown notes for Android.
 title: Drafting
 aliases:
   - 
@@ -20,7 +21,7 @@ integrations:
 state: active
 source: https://www.noteapps.ca/
 added: 2026-11-29
-updated: 2026-12-22
+updated: 2026-12-27
 tags:
   - tool
   - notes

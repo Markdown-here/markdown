@@ -1,7 +1,7 @@
 ---
 type: Organization
 slug: shaking-the-habitual
-card: Makes Traverse, a Mac outliner that writes and exports Markdown.
+card: Makes Traverse, an outliner with Markdown.
 title: Shaking the Habitual
 aliases:
   - 

@@ -1,6 +1,7 @@
 ---
 type: App
 slug: markedit
+card: Mac Markdown editor that feels like TextEdit.
 title: MarkEdit
 aliases:
   - 
@@ -14,7 +15,7 @@ integrations:
 state: active
 source: https://md-handbook.com/blog/markdown-link-no-5/
 added: 2026-11-29
-updated: 2026-12-24
+updated: 2026-12-27
 tags:
   - tool
   - editor

@@ -1,6 +1,7 @@
 ---
 type: App
 slug: pilcrowmd
+card: Android and Mac editor for the Markdown AI writes.
 title: PilcrowMD
 aliases:
   - Markdown Reader - PilcrowMD
@@ -17,7 +18,7 @@ integrations:
 state: active
 featured: no
 added: 2026-12-09
-updated: 2026-12-24
+updated: 2026-12-27
 tags:
   - tool
   - editor

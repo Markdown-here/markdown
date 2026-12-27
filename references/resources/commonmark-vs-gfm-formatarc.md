@@ -1,6 +1,7 @@
 ---
 type: Article
 slug: commonmark-vs-gfm-formatarc
+card: Where CommonMark stops and GitHub's Markdown starts.
 title: "CommonMark vs GitHub Flavored Markdown"
 url: https://formatarc.com/en/blog/commonmark-vs-gfm/
 people:
@@ -12,7 +13,7 @@ date: 2026-05-13
 state: active
 best_for: spec
 added: 2026-12-18
-updated: 
+updated: 2026-12-27
 tags:
   - article
   - commonmark

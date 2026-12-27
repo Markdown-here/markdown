@@ -1,7 +1,7 @@
 ---
 type: Organization
 slug: alloy
-card: Makes Amplenote, a notes and tasks app that imports Markdown.
+card: Makes Amplenote, a notes app with Markdown import.
 title: Alloy
 aliases:
   - alloy.dev

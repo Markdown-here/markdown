@@ -1,6 +1,7 @@
 ---
 type: Technology
 slug: micromark
+card: Small, safe CommonMark parser for JavaScript.
 title: micromark
 aliases:
   - 
@@ -14,7 +15,7 @@ integrations:
 state: active
 source: tools/markdownlint
 added: 2026-11-29
-updated:
+updated: 2026-12-27
 tags:
   - tool
   - library

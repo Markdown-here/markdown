@@ -1,6 +1,7 @@
 ---
 type: App
 slug: affine
+card: Local-first docs, whiteboards, and databases.
 title: AFFiNE
 aliases:
   - 
@@ -19,7 +20,7 @@ integrations:
 state: active
 source: https://md-handbook.com/markdown-editors/
 added: 2026-12-07
-updated: 
+updated: 2026-12-27
 tags:
   - tool
   - notes

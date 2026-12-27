@@ -1,6 +1,7 @@
 ---
 type: App
 slug: pelican
+card: Python site generator for Markdown and reStructuredText.
 title: Pelican
 aliases:
   - 
@@ -17,7 +18,7 @@ integrations:
 state: active
 source: https://getpelican.com/
 added: 2026-12-18
-updated:
+updated: 2026-12-27
 tags:
   - tool
   - static-site

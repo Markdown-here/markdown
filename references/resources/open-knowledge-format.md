@@ -1,13 +1,14 @@
 ---
 type: Resource
 slug: open-knowledge-format
+card: Spec for knowledge kept as a folder of Markdown files.
 title: Open Knowledge Format
 url: https://github.com/open-knowledge-format/open-knowledge-format
 state: watch
 best_for: spec
 source: https://cloud.google.com/blog/products/data-analytics/how-the-open-knowledge-format-can-improve-data-sharing
 added: 2026-12-05
-updated: 
+updated: 2026-12-27
 people:
   - 
 organizations:

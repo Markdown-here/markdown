@@ -1,6 +1,7 @@
 ---
 type: App
 slug: oryx
+card: Keyboard-first editor, fast on very large files.
 title: Oryx
 aliases:
   - Oryx Editor
@@ -15,7 +16,7 @@ integrations:
 state: active
 source: https://md-handbook.com/markdown-editors/
 added: 2026-12-07
-updated: 2026-12-23
+updated: 2026-12-27
 tags:
   - tool
   - editor

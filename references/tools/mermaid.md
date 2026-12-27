@@ -1,6 +1,7 @@
 ---
 type: App
 slug: mermaid
+card: Diagrams and charts written as text in code blocks.
 title: Mermaid
 aliases:
   - 
@@ -9,7 +10,7 @@ state: active
 featured: no
 source: personal use
 added: 2026-11-22
-updated: 2026-12-22
+updated: 2026-12-27
 organizations:
   - 
 people:

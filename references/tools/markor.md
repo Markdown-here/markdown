@@ -1,6 +1,7 @@
 ---
 type: App
 slug: markor
+card: Light Android editor for Markdown and todo.txt.
 title: Markor
 aliases:
   - 
@@ -14,7 +15,7 @@ integrations:
 state: active
 source: "c:\notes"
 added: 2026-11-29
-updated: 2026-12-10
+updated: 2026-12-27
 tags:
   - tool
   - editor

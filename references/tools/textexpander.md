@@ -1,6 +1,7 @@
 ---
 type: App
 slug: textexpander
+card: Expands short abbreviations as you type, in any app.
 title: TextExpander
 aliases:
   - 
@@ -14,7 +15,7 @@ integrations:
 state: active
 source: resources/learning-markdown
 added: 2026-11-29
-updated: 
+updated: 2026-12-27
 tags:
   - tool
   - windows

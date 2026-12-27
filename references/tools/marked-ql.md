@@ -1,6 +1,7 @@
 ---
 type: App
 slug: marked-ql
+card: Shows rendered Markdown in the Mac's Quick Look.
 title: Marked QL
 aliases:
   - 
@@ -16,7 +17,7 @@ integrations:
 state: active
 source: https://brettterpstra.com/2026/12/01/bretts-favorites-2026/
 added: 2026-12-04
-updated: 2026-12-24
+updated: 2026-12-27
 tags:
   - tool
   - renderer

@@ -1,6 +1,7 @@
 ---
 type: App
 slug: mdl
+card: Markdown style checker written in Ruby.
 title: markdownlint
 aliases:
   - mdl
@@ -14,7 +15,7 @@ integrations:
 state: active
 source: tools/markdownlint
 added: 2026-11-29
-updated: 2026-12-22
+updated: 2026-12-27
 tags:
   - tool
   - linter

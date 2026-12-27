@@ -1,6 +1,7 @@
 ---
 type: Technology
 slug: cl-cmark
+card: Common Lisp library for CommonMark documents.
 title: cl-cmark
 aliases:
   - 
@@ -14,7 +15,7 @@ integrations:
 state: stale
 source: "c:\notes"
 added: 2026-11-22
-updated: 2026-12-22
+updated: 2026-12-27
 tags:
   - stale
   - tool

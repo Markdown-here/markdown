@@ -1,6 +1,7 @@
 ---
 type: App
 slug: gitwriter
+card: Mobile and Mac Markdown editor that syncs with GitHub.
 title: GitWriter
 aliases:
   - 
@@ -14,7 +15,7 @@ integrations:
 state: active
 source: https://md-handbook.com/blog/markdown-link-no-23/
 added: 2026-11-29
-updated: 2026-12-21
+updated: 2026-12-27
 tags:
   - tool
   - editor

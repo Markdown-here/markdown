@@ -1,6 +1,7 @@
 ---
 type: App
 slug: docmd
+card: Builds a docs site and AI-ready output from Markdown.
 title: docmd
 aliases:
   - 
@@ -15,7 +16,7 @@ integrations:
 state: active
 source: https://md-handbook.com/blog/markdown-link-no-17/
 added: 2026-11-29
-updated: 2026-12-08
+updated: 2026-12-27
 tags:
   - tool
   - static-site

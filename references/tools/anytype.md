@@ -1,6 +1,7 @@
 ---
 type: App
 slug: anytype
+card: Encrypted, offline-first notes and databases.
 title: Anytype
 aliases:
   - 
@@ -17,7 +18,7 @@ integrations:
 state: active
 source: https://md-handbook.com/markdown-editors/
 added: 2026-12-07
-updated: 
+updated: 2026-12-27
 tags:
   - tool
   - notes

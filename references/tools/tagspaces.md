@@ -1,6 +1,7 @@
 ---
 type: App
 slug: tagspaces
+card: File organizer with tags and Markdown notes.
 title: TagSpaces
 aliases:
   - 
@@ -19,7 +20,7 @@ integrations:
 state: active
 source: https://www.noteapps.ca/
 added: 2026-11-29
-updated: 2026-12-23
+updated: 2026-12-27
 tags:
   - tool
   - notes

@@ -1,6 +1,7 @@
 ---
 type: Article
 slug: how-to-use-markdown
+card: Beginner's guide to the handful of rules you need.
 title: How to Use Markdown
 url: https://www.wired.com/story/how-to-use-markdown/
 people:
@@ -12,7 +13,7 @@ state: active
 best_for: authoring
 source: "c:\notes"
 added: 2026-11-22
-updated: 
+updated: 2026-12-27
 tags:
   - article
   - beginner

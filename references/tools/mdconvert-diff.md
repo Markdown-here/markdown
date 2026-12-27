@@ -1,6 +1,7 @@
 ---
 type: Service
 slug: mdconvert-diff
+card: Compares two Markdown documents side by side, free.
 title: MDConvert Markdown Diff
 aliases:
   - 
@@ -14,7 +15,7 @@ integrations:
 state: active
 source: "c:\notes"
 added: 2026-11-29
-updated:
+updated: 2026-12-27
 tags:
   - tool
   - web

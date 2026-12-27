@@ -1,6 +1,7 @@
 ---
 type: App
 slug: amplenote
+card: Notes, tasks, and a journal, with Markdown import.
 title: Amplenote
 aliases:
   - 
@@ -17,7 +18,7 @@ integrations:
 state: active
 source: https://www.noteapps.ca/
 added: 2026-11-29
-updated: 2026-12-22
+updated: 2026-12-27
 tags:
   - tool
   - notes

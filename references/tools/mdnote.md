@@ -1,6 +1,7 @@
 ---
 type: App
 slug: mdnote
+card: WYSIWYG Markdown editor for Android and Windows.
 title: mdNote
 aliases:
   - 
@@ -14,7 +15,7 @@ integrations:
 state: stale
 source: "c:\notes"
 added: 2026-11-29
-updated: 2026-12-22
+updated: 2026-12-27
 tags:
   - stale
   - tool

@@ -1,6 +1,7 @@
 ---
 type: App
 slug: markdown-link-assistant
+card: VS Code extension that turns a URL into a titled link.
 title: Markdown Link Assistant
 aliases:
   - 
@@ -15,7 +16,7 @@ integrations:
 state: active
 source: https://marketplace.visualstudio.com/items?itemName=phine-apps.markdown-link-assistant
 added: 2026-12-26
-updated: 
+updated: 2026-12-27
 tags:
   - tool
   - free

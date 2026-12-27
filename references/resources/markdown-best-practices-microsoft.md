@@ -1,6 +1,7 @@
 ---
 type: Article
 slug: markdown-best-practices-microsoft
+card: The Markdown rules PowerShell's docs team follows.
 title: Markdown best practices
 url: https://learn.microsoft.com/en-us/powershell/scripting/community/contributing/general-markdown
 people:
@@ -12,7 +13,7 @@ state: active
 best_for: authoring
 source: "c:\notes"
 added: 2026-11-22
-updated: 2026-11-24
+updated: 2026-12-27
 tags:
   - article
   - style-guide

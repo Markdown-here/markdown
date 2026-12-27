@@ -1,6 +1,7 @@
 ---
 type: Post
 slug: opening-md-files-on-android
+card: My fix for Android refusing to open .md files.
 title: Opening .md files on Android
 url: https://www.mixplorer.com/
 people:
@@ -12,7 +13,7 @@ state: active
 best_for: authoring
 source: "c:\notes"
 added: 2026-11-22
-updated: 
+updated: 2026-12-27
 tags:
   - article
   - android

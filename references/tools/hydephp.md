@@ -1,6 +1,7 @@
 ---
 type: App
 slug: hydephp
+card: Laravel-based site generator for blogs and docs.
 title: HydePHP
 aliases:
   - 
@@ -19,7 +20,7 @@ integrations:
 state: active
 source: https://md-handbook.com/blog/markdown-link-no-41/
 added: 2026-11-29
-updated: 2026-12-22
+updated: 2026-12-27
 tags:
   - tool
   - static-site

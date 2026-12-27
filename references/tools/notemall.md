@@ -1,6 +1,7 @@
 ---
 type: App
 slug: notemall
+card: Mac notes app on a folder of plain .md files.
 title: Notemall
 aliases:
   - NoteMall
@@ -15,7 +16,7 @@ integrations:
 state: active
 source: https://md-handbook.com/blog/markdown-link-no-80/
 added: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-27
 tags:
   - tool
   - notes

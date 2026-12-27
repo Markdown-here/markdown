@@ -1,6 +1,7 @@
 ---
 type: App
 slug: noteplan
+card: Daily notes, tasks, and Apple Calendar on one page.
 title: NotePlan
 aliases:
   - 
@@ -17,7 +18,7 @@ integrations:
 state: active
 source: https://md-handbook.com/markdown-editors/
 added: 2026-12-07
-updated: 2026-12-07
+updated: 2026-12-27
 tags:
   - tool
   - notes

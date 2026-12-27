@@ -1,6 +1,7 @@
 ---
 type: App
 slug: apex
+card: Command-line processor for every Markdown flavor.
 title: Apex
 aliases:
   - Apex Markdown
@@ -15,7 +16,7 @@ integrations:
 state: active
 source: tools/nvalt
 added: 2026-11-29
-updated: 2026-12-04
+updated: 2026-12-27
 tags:
   - tool
   - converter

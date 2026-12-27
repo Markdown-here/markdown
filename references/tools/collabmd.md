@@ -1,6 +1,7 @@
 ---
 type: App
 slug: collabmd
+card: Edit a folder of Markdown together in real time.
 title: CollabMD
 aliases:
   - 
@@ -14,7 +15,7 @@ integrations:
 state: active
 source: https://md-handbook.com/blog/markdown-link-no-14/
 added: 2026-11-29
-updated: 
+updated: 2026-12-27
 tags:
   - tool
   - cli

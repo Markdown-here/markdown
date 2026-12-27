@@ -1,6 +1,7 @@
 ---
 type: Resource
 slug: custom-css-mermaid-flow-charts-jenks
+card: Custom CSS and Mermaid flow charts. Requires signup.
 title: My Custom CSS & Mermaid Flow Charts
 url: https://bryanjenkstech.ck.page/d4ec0713d5
 people:
@@ -11,7 +12,7 @@ state: active
 best_for: authoring
 source: people/bryan-jenks
 added: 2026-12-05
-updated: 
+updated: 2026-12-27
 tags:
   - css
 ---

@@ -1,6 +1,7 @@
 ---
 type: App
 slug: valutorio
+card: Mac and iPhone knowledge base on Markdown files.
 title: Valutorio
 aliases:
   - 
@@ -14,7 +15,7 @@ integrations:
 state: active
 source: people/lovre-crncevic
 added: 2026-12-24
-updated: 
+updated: 2026-12-27
 tags:
   - tool
   - notes

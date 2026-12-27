@@ -1,6 +1,7 @@
 ---
 type: Post
 slug: markdown-1-0
+card: "Markdown leaves beta: what changed, and the first ports."
 title: Markdown 1.0
 url: https://daringfireball.net/2004/08/markdown_10
 people:
@@ -12,7 +13,7 @@ state: active
 best_for: history
 source: "c:\notes"
 added: 2026-11-22
-updated: 
+updated: 2026-12-27
 tags:
   - article
   - history

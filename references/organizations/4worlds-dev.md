@@ -1,7 +1,7 @@
 ---
 type: Organization
 slug: 4worlds-dev
-card: Makes Inkwell, an offline Markdown editor with no accounts.
+card: Makes Inkwell, an offline Markdown editor.
 title: 4WORLDS.DEV
 aliases:
   - 4worlds Studio

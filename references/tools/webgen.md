@@ -1,6 +1,7 @@
 ---
 type: App
 slug: webgen
+card: Static site generator written in Ruby.
 title: webgen
 aliases:
   - 
@@ -14,7 +15,7 @@ integrations:
   - kramdown
 state: stale
 added: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-27
 tags:
   - stale
   - tool

@@ -1,6 +1,7 @@
 ---
 type: App
 slug: markmello
+card: Fast Markdown reader with an optional edit mode.
 title: MarkMello
 aliases:
   - 
@@ -14,7 +15,7 @@ integrations:
 state: active
 source: https://md-handbook.com/blog/markdown-link-no-29/
 added: 2026-11-29
-updated: 
+updated: 2026-12-27
 tags:
   - tool
   - open-source

@@ -1,6 +1,7 @@
 ---
 type: Technology
 slug: markdig
+card: Fast, extensible Markdown processor for .NET.
 title: Markdig
 aliases:
   - 
@@ -14,7 +15,7 @@ integrations:
 state: active
 source: "c:\notes"
 added: 2026-11-22
-updated: 2026-11-29
+updated: 2026-12-27
 tags:
   - tool
   - library

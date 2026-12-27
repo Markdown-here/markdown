@@ -2,7 +2,7 @@
   {
     "type": "Organization",
     "slug": "4worlds-dev",
-    "card": "Makes Inkwell, an offline Markdown editor with no accounts.",
+    "card": "Makes Inkwell, an offline Markdown editor.",
     "title": "4WORLDS.DEV",
     "aliases": [
       "4worlds Studio"
@@ -50,7 +50,7 @@
   {
     "type": "Organization",
     "slug": "alloy",
-    "card": "Makes Amplenote, a notes and tasks app that imports Markdown.",
+    "card": "Makes Amplenote, a notes app with Markdown import.",
     "title": "Alloy",
     "aliases": [
       "alloy.dev"
@@ -171,7 +171,7 @@
   {
     "type": "Organization",
     "slug": "arkhost",
-    "card": "Hosting company behind HelixNotes, a Markdown notes app.",
+    "card": "Hosting company behind the HelixNotes Markdown app.",
     "title": "ArkHost",
     "aliases": [],
     "url": "https://arkhost.com/",
@@ -299,7 +299,7 @@
   {
     "type": "Organization",
     "slug": "bright-light",
-    "card": "Makes Mark-us-Down, a free Markdown editor with live preview.",
+    "card": "Makes Mark-us-Down, a free Markdown editor.",
     "title": "Bright Light",
     "aliases": [
       "Brightlight",
@@ -329,7 +329,7 @@
   {
     "type": "Organization",
     "slug": "caret-io",
-    "card": "Makes the Caret Markdown editor for Windows, Mac, and Linux.",
+    "card": "Makes Caret, a desktop Markdown editor.",
     "title": "Caret.io",
     "aliases": [
       "Caret.io Ltd"
@@ -498,7 +498,7 @@
   {
     "type": "Organization",
     "slug": "desairem",
-    "card": "Makes uFocus, a distraction-free writing app for Markdown and Fountain.",
+    "card": "Makes uFocus, a distraction-free Markdown app.",
     "title": "Desairem",
     "aliases": [],
     "url": "https://desairem.com/wordpress/",
@@ -552,7 +552,7 @@
   {
     "type": "Organization",
     "slug": "easy4u",
-    "card": "Publishes Writer Plus, a Markdown writing app for Android.",
+    "card": "Publishes Writer Plus, a Markdown app for Android.",
     "title": "Easy4U",
     "aliases": [],
     "url": "https://play.google.com/store/apps/details?id=co.easy4u.writer",
@@ -624,7 +624,7 @@
   {
     "type": "Organization",
     "slug": "egroup-labs",
-    "card": "Makes Kept, which saves AI chats as Markdown files you can search.",
+    "card": "Makes Kept, which saves AI chats as Markdown.",
     "title": "E-Group Labs",
     "aliases": [],
     "url": "https://github.com/egroup-labs",
@@ -696,7 +696,7 @@
   {
     "type": "Organization",
     "slug": "freron-software",
-    "card": "Makes MailMate, a Mac email app that lets you write in Markdown.",
+    "card": "Makes MailMate, for writing email in Markdown.",
     "title": "Freron Software",
     "aliases": [],
     "url": "https://freron.com/",
@@ -783,7 +783,7 @@
   {
     "type": "Organization",
     "slug": "gitlab",
-    "card": "Git hosting platform with its own dialect, GitLab Flavored Markdown.",
+    "card": "Git platform with its own flavor of Markdown.",
     "title": "GitLab",
     "aliases": [],
     "url": "https://about.gitlab.com/",
@@ -803,7 +803,7 @@
   {
     "type": "Organization",
     "slug": "gnowledge-lab",
-    "card": "Makes nodeBook, a Markdown notebook for building knowledge graphs.",
+    "card": "Makes nodeBook, a Markdown graph notebook.",
     "title": "Gnowledge Lab",
     "aliases": [
       "gnowledge lab"
@@ -829,7 +829,7 @@
   {
     "type": "Organization",
     "slug": "hbcse",
-    "card": "Its Gnowledge Lab made nodeBook, a Markdown notebook.",
+    "card": "Its Gnowledge Lab made nodeBook, for Markdown.",
     "title": "Homi Bhabha Centre for Science Education",
     "aliases": [
       "HBCSE",
@@ -918,7 +918,7 @@
   {
     "type": "Organization",
     "slug": "hyperact",
-    "card": "Makes Composer, a shared Markdown editor for people and AI agents.",
+    "card": "Makes Composer, a shared Markdown editor.",
     "title": "Hyperact",
     "aliases": [],
     "url": "https://usecomposer.md/",
@@ -942,7 +942,7 @@
   {
     "type": "Organization",
     "slug": "ideapunch",
-    "card": "Makes Breveto, a writing app that imports and exports Markdown.",
+    "card": "Makes Breveto, a writing app with Markdown.",
     "title": "IdeaPunch",
     "aliases": [],
     "url": "https://ideapunch.com/",
@@ -965,7 +965,7 @@
   {
     "type": "Organization",
     "slug": "indie-goodies",
-    "card": "Makes Notemall, a Mac notes app that keeps plain Markdown files.",
+    "card": "Makes Notemall, a Mac app for Markdown notes.",
     "title": "Indie Goodies",
     "aliases": [
       "Indie Goodies LLC"
@@ -1074,7 +1074,7 @@
   {
     "type": "Organization",
     "slug": "learn-the-web",
-    "card": "Web development courses with a Markdown & YAML Cheat Sheet.",
+    "card": "Web courses with a Markdown & YAML Cheat Sheet.",
     "title": "Learn the Web",
     "aliases": [],
     "url": "https://learntheweb.courses/",
@@ -1100,7 +1100,7 @@
   {
     "type": "Organization",
     "slug": "lunaweb",
-    "card": "Makes CloudConvert, a file converter that handles Markdown.",
+    "card": "Makes CloudConvert, which converts Markdown.",
     "title": "Lunaweb",
     "aliases": [
       "Lunaweb GmbH"
@@ -1330,7 +1330,7 @@
   {
     "type": "Organization",
     "slug": "musashino-software",
-    "card": "Makes merge2md, which combines files into one Markdown file.",
+    "card": "Makes merge2md, which joins files into Markdown.",
     "title": "Musashino Software",
     "aliases": [],
     "url": "https://ms-soft.jp/",
@@ -1376,7 +1376,7 @@
   {
     "type": "Organization",
     "slug": "noteplan",
-    "card": "Makes NotePlan, for daily notes and tasks in plain Markdown files.",
+    "card": "Makes NotePlan, for daily notes in Markdown.",
     "title": "NotePlan",
     "aliases": [],
     "url": "https://noteplan.co/",
@@ -1421,7 +1421,7 @@
   {
     "type": "Organization",
     "slug": "nurtured-bits",
-    "card": "Makes DaraCMS, an editor for websites kept as Markdown in Git.",
+    "card": "Makes DaraCMS, for Markdown websites in Git.",
     "title": "Nurtured Bits",
     "aliases": [],
     "url": "https://nurturedbits.com/",
@@ -1604,7 +1604,7 @@
   {
     "type": "Organization",
     "slug": "shaking-the-habitual",
-    "card": "Makes Traverse, a Mac outliner that writes and exports Markdown.",
+    "card": "Makes Traverse, an outliner with Markdown.",
     "title": "Shaking the Habitual",
     "aliases": [],
     "url": "https://shakingthehabitual.com/",
@@ -1767,7 +1767,7 @@
   {
     "type": "Organization",
     "slug": "stripe",
-    "card": "Payments company that created Markdoc to power its public docs.",
+    "card": "Payments company that created Markdoc for its docs.",
     "title": "Stripe",
     "aliases": [],
     "url": "https://stripe.com/",
@@ -1814,7 +1814,7 @@
   {
     "type": "Organization",
     "slug": "the-coding-monkeys",
-    "card": "Makes SubEthaEdit, a shared Mac text editor with a Markdown mode.",
+    "card": "Makes SubEthaEdit, which has a Markdown mode.",
     "title": "The Coding Monkeys",
     "aliases": [
       "TheCodingMonkeys",
@@ -1845,7 +1845,7 @@
   {
     "type": "Organization",
     "slug": "tolaria-alliance",
-    "card": "Four developer tools that sponsor Tolaria, an open source Markdown app.",
+    "card": "Four tools that sponsor Tolaria, a Markdown app.",
     "title": "Tolaria Alliance",
     "aliases": [],
     "url": "https://refactoring.fm/p/introducing-the-tolaria-alliance",
@@ -1949,7 +1949,7 @@
   {
     "type": "Organization",
     "slug": "unified-collective",
-    "card": "Open source group behind unified, remark for Markdown, and MDX.",
+    "card": "Open source group behind unified, remark, and MDX.",
     "title": "unified collective",
     "aliases": [
       "unifiedjs"
@@ -1976,7 +1976,7 @@
   {
     "type": "Organization",
     "slug": "university-of-waterloo",
-    "card": "Where Obsidian's founders, Shida Li and Erica Xu, met as students.",
+    "card": "Where Obsidian's founders met as students.",
     "title": "University of Waterloo",
     "aliases": [
       "UWaterloo"
@@ -2006,7 +2006,7 @@
   {
     "type": "Organization",
     "slug": "vivaldi-technologies",
-    "card": "Makes the Vivaldi browser, whose built-in Notes support Markdown.",
+    "card": "Makes the Vivaldi browser, with Markdown notes.",
     "title": "Vivaldi Technologies",
     "aliases": [
       "Vivaldi Technologies AS"
@@ -2190,7 +2190,7 @@
   {
     "type": "Organization",
     "slug": "zantific",
-    "card": "Makes Markdific, a desktop app for reading and editing Markdown.",
+    "card": "Makes Markdific, a desktop Markdown editor.",
     "title": "Zantific",
     "aliases": [
       "Zantific Pte. Ltd."
@@ -6637,7 +6637,7 @@
       "onmyway133"
     ],
     "slug": "khoa-pham",
-    "card": "Creator of Notemall, a Markdown notes app for the Mac.",
+    "card": "Creator of Notemall, a Mac app for Markdown notes.",
     "url": "https://onmyway133.com/",
     "email": "onmyway133@gmail.com",
     "github_id": "onmyway133",
@@ -10798,6 +10798,7 @@
   {
     "type": "Article",
     "slug": "a-book-called-markdown",
+    "card": "Eddie Smith announces the book with David Sparks.",
     "title": "A book called Markdown",
     "url": "http://www.practicallyefficient.com/2013/03/21/markdown.html",
     "people": [
@@ -10809,7 +10810,7 @@
     "best_for": "history",
     "source": "c:\notes",
     "added": "2026-12-03",
-    "updated": "",
+    "updated": "2026-12-27",
     "tags": [
       "article",
       "book",
@@ -10823,6 +10824,7 @@
   {
     "type": "Article",
     "slug": "apple-notes-markdown-appleinsider",
+    "card": "Short how-to for Markdown in Apple Notes on iPhone.",
     "title": "How to import and export Markdown with Apple Notes in iOS 26",
     "url": "https://appleinsider.com/inside/ios-26/tips/how-to-import-and-export-markdown-with-apple-notes-in-ios-26",
     "people": [],
@@ -10832,7 +10834,7 @@
     "best_for": "authoring",
     "source": "c:\\notes",
     "added": "2026-12-05",
-    "updated": "",
+    "updated": "2026-12-27",
     "tags": [
       "article",
       "tutorial",
@@ -10846,6 +10848,7 @@
   {
     "type": "Post",
     "slug": "apple-notes-markdown-export-gruber",
+    "card": "John Gruber on Markdown export coming to Apple Notes.",
     "title": "9to5Mac Reports Apple Notes Will Gain Markdown Export at WWDC, and, You'll Be Unsurprised to Know, I Have Thoughts",
     "url": "https://daringfireball.net/linked/2025/06/04/apple-notes-markdown",
     "people": [
@@ -10857,7 +10860,7 @@
     "best_for": "history",
     "source": "tools/apple-notes",
     "added": "2026-12-05",
-    "updated": "",
+    "updated": "2026-12-27",
     "tags": [
       "article",
       "free"
@@ -10869,6 +10872,7 @@
   {
     "type": "Technology",
     "slug": "asciidoc",
+    "card": "Markup for technical writing, with more structure.",
     "title": "AsciiDoc",
     "url": "https://asciidoc.org/",
     "people": [],
@@ -10877,7 +10881,7 @@
     "best_for": "directory",
     "source": "resources/gfm-spec",
     "added": "2026-11-29",
-    "updated": "",
+    "updated": "2026-12-27",
     "tags": [
       "format"
     ],
@@ -10888,6 +10892,7 @@
   {
     "type": "Resource",
     "slug": "awesome-markdown-editors",
+    "card": "Community list of Markdown editors on GitHub.",
     "title": "Awesome Markdown Editors",
     "url": "https://github.com/mundimark/awesome-markdown-editors",
     "people": [
@@ -10898,7 +10903,7 @@
     "best_for": "directory",
     "source": "tools/edmund",
     "added": "2026-11-29",
-    "updated": "2026-12-20",
+    "updated": "2026-12-27",
     "tags": [
       "guide",
       "free"
@@ -10910,6 +10915,7 @@
   {
     "type": "Article",
     "slug": "backstage-techdocs-documentation-culture",
+    "card": "How one team moved its docs into Backstage TechDocs.",
     "title": "Turning Documentation From Obligation to Culture",
     "url": "https://drodil.medium.com/backstage-techdocs-turning-documentation-from-obligation-to-culture-38464c53c266",
     "people": [],
@@ -10919,7 +10925,7 @@
     "best_for": "authoring",
     "source": "tools/backstage",
     "added": "2026-12-20",
-    "updated": "",
+    "updated": "2026-12-27",
     "tags": [
       "article",
       "free"
@@ -10931,6 +10937,7 @@
   {
     "type": "Article",
     "slug": "best-markdown-editors-linux-itsfoss",
+    "card": "It's FOSS roundup of Markdown editors for Linux.",
     "title": "11 Best Markdown Editors for Linux",
     "url": "https://itsfoss.com/best-markdown-editors-linux/",
     "people": [
@@ -10943,7 +10950,7 @@
     "best_for": "directory",
     "source": "personal use",
     "added": "2026-11-29",
-    "updated": "",
+    "updated": "2026-12-27",
     "tags": [
       "article",
       "linux"
@@ -10955,6 +10962,7 @@
   {
     "type": "Book",
     "slug": "commonmark-ready-reference",
+    "card": "A 44-page desk reference on CommonMark.",
     "title": "CommonMark Ready Reference",
     "subtitle": "",
     "url": "http://www.vsubhash.in/commonmark.html",
@@ -10973,7 +10981,7 @@
     "best_for": "spec",
     "source": "c:\notes",
     "added": "2026-11-22",
-    "updated": "2026-12-02",
+    "updated": "2026-12-27",
     "tags": [
       "book",
       "paid"
@@ -10985,6 +10993,7 @@
   {
     "type": "Resource",
     "slug": "commonmark-reference",
+    "card": "One page: what you type and what you get.",
     "title": "CommonMark Markdown Reference",
     "url": "https://commonmark.org/help/",
     "people": [],
@@ -10995,7 +11004,7 @@
     "best_for": "authoring",
     "source": "Markdown 101 course",
     "added": "2026-12-05",
-    "updated": "",
+    "updated": "2026-12-27",
     "tags": [
       "cheatsheet",
       "beginner",
@@ -11008,13 +11017,14 @@
   {
     "type": "Resource",
     "slug": "commonmark-spec",
+    "card": "The precise Markdown spec most modern parsers follow.",
     "title": "CommonMark Spec",
     "url": "https://spec.commonmark.org/",
     "state": "active",
     "best_for": "spec",
     "source": "personal use",
     "added": "2026-11-22",
-    "updated": "2026-12-26",
+    "updated": "2026-12-27",
     "people": [
       "john-macfarlane"
     ],
@@ -11057,6 +11067,7 @@
   {
     "type": "Article",
     "slug": "commonmark-vs-gfm-formatarc",
+    "card": "Where CommonMark stops and GitHub's Markdown starts.",
     "title": "CommonMark vs GitHub Flavored Markdown",
     "url": "https://formatarc.com/en/blog/commonmark-vs-gfm/",
     "people": [
@@ -11070,7 +11081,7 @@
     "state": "active",
     "best_for": "spec",
     "added": "2026-12-18",
-    "updated": "",
+    "updated": "2026-12-27",
     "tags": [
       "article",
       "commonmark",
@@ -11083,6 +11094,7 @@
   {
     "type": "Resource",
     "slug": "custom-css-mermaid-flow-charts-jenks",
+    "card": "Custom CSS and Mermaid flow charts. Requires signup.",
     "title": "My Custom CSS & Mermaid Flow Charts",
     "url": "https://bryanjenkstech.ck.page/d4ec0713d5",
     "people": [
@@ -11093,7 +11105,7 @@
     "best_for": "authoring",
     "source": "people/bryan-jenks",
     "added": "2026-12-05",
-    "updated": "",
+    "updated": "2026-12-27",
     "tags": [
       "css"
     ],
@@ -11104,13 +11116,14 @@
   {
     "type": "Resource",
     "slug": "daring-fireball-markdown",
+    "card": "John Gruber's original 2004 description of Markdown.",
     "title": "Markdown by John Gruber",
     "url": "https://daringfireball.net/projects/markdown/",
     "state": "active",
     "best_for": "spec",
     "source": "personal use",
     "added": "2026-11-22",
-    "updated": "2026-11-24",
+    "updated": "2026-12-27",
     "people": [
       "john-gruber"
     ],
@@ -11127,7 +11140,7 @@
     "type": "Post",
     "slug": "dive-into-markdown",
     "title": "Dive Into Markdown",
-    "card": "Gruber on why Markdown accepts imperfect input instead of failing on it.",
+    "card": "Gruber on why Markdown accepts imperfect input.",
     "url": "https://daringfireball.net/2004/03/dive_into_markdown",
     "people": [
       "john-gruber"
@@ -11138,7 +11151,7 @@
     "best_for": "history",
     "source": "c:\notes",
     "added": "2026-11-22",
-    "updated": "2026-12-26",
+    "updated": "2026-12-27",
     "tags": [
       "article",
       "history"
@@ -11150,6 +11163,7 @@
   {
     "type": "Video",
     "slug": "epic-story-of-markdown-vergecast",
+    "card": "Podcast with John Gruber on how Markdown came to be.",
     "title": "The epic story of Markdown",
     "url": "https://www.youtube.com/watch?v=arjKK7fRtSA",
     "people": [
@@ -11162,7 +11176,7 @@
     "best_for": "history",
     "source": "https://youtu.be/arjKK7fRtSA",
     "added": "2026-12-05",
-    "updated": "",
+    "updated": "2026-12-27",
     "tags": [
       "video",
       "history",
@@ -11196,6 +11210,7 @@
   {
     "type": "Resource",
     "slug": "fossil-markdown-overview",
+    "card": "The Markdown that Fossil version control understands.",
     "title": "Markdown Overview",
     "url": "https://fossil-scm.org/home/doc/trunk/src/markdown.md",
     "people": [],
@@ -11203,7 +11218,7 @@
     "state": "active",
     "best_for": "authoring",
     "added": "2026-12-06",
-    "updated": "",
+    "updated": "2026-12-27",
     "tags": [
       "guide",
       "free"
@@ -11215,6 +11230,7 @@
   {
     "type": "Article",
     "slug": "getting-started-with-markdown",
+    "card": "Beginner's tour of the basic syntax, with a cheat sheet.",
     "title": "Getting Started With Markdown",
     "url": "https://itsfoss.com/markdown-guide/",
     "people": [
@@ -11228,7 +11244,7 @@
     "best_for": "authoring",
     "source": "c:\notes",
     "added": "2026-11-22",
-    "updated": "",
+    "updated": "2026-12-27",
     "tags": [
       "article",
       "beginner",
@@ -11241,13 +11257,14 @@
   {
     "type": "Resource",
     "slug": "gfm-spec",
+    "card": "CommonMark plus GitHub's tables, task lists, and more.",
     "title": "GitHub Flavored Markdown Spec",
     "url": "https://github.github.com/gfm/",
     "state": "active",
     "best_for": "spec",
     "source": "personal use",
     "added": "2026-11-22",
-    "updated": "2026-12-26",
+    "updated": "2026-12-27",
     "people": [],
     "organizations": [
       "github"
@@ -11263,6 +11280,7 @@
   {
     "type": "Resource",
     "slug": "github-basic-writing-syntax",
+    "card": "GitHub's guide to Markdown in issues and comments.",
     "title": "GitHub Basic Writing and Formatting Syntax",
     "url": "https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax",
     "people": [],
@@ -11273,7 +11291,7 @@
     "best_for": "authoring",
     "source": "Markdown 201 course",
     "added": "2026-12-05",
-    "updated": "",
+    "updated": "2026-12-27",
     "tags": [
       "guide",
       "free"
@@ -11329,6 +11347,7 @@
   {
     "type": "Article",
     "slug": "how-markdown-took-over-the-world",
+    "card": "Anil Dash on how a blog format ended up everywhere.",
     "title": "How Markdown Took Over the World",
     "url": "https://www.anildash.com/2026/01/09/how-markdown-took-over-the-world/",
     "people": [
@@ -11339,7 +11358,7 @@
     "best_for": "history",
     "source": "tools/gitwriter",
     "added": "2026-11-29",
-    "updated": "",
+    "updated": "2026-12-27",
     "tags": [
       "article",
       "history"
@@ -11351,6 +11370,7 @@
   {
     "type": "Article",
     "slug": "how-to-use-markdown",
+    "card": "Beginner's guide to the handful of rules you need.",
     "title": "How to Use Markdown",
     "url": "https://www.wired.com/story/how-to-use-markdown/",
     "people": [
@@ -11364,7 +11384,7 @@
     "best_for": "authoring",
     "source": "c:\notes",
     "added": "2026-11-22",
-    "updated": "",
+    "updated": "2026-12-27",
     "tags": [
       "article",
       "beginner"
@@ -11376,6 +11396,7 @@
   {
     "type": "Video",
     "slug": "import-markdown-into-apple-notes-video",
+    "card": "How to import .md files on a Mac and an iPhone.",
     "title": "Import Markdown Into Apple Notes",
     "url": "https://www.youtube.com/watch?v=wVzHvrqzpFI",
     "people": [],
@@ -11385,7 +11406,7 @@
     "best_for": "authoring",
     "source": "c:\\notes",
     "added": "2026-12-05",
-    "updated": "",
+    "updated": "2026-12-27",
     "tags": [
       "video",
       "tutorial",
@@ -11400,6 +11421,7 @@
   {
     "type": "Article",
     "slug": "introducing-markdown",
+    "card": "Gruber's announcement of his text-to-HTML tool.",
     "title": "Introducing Markdown",
     "url": "https://daringfireball.net/2004/03/introducing_markdown",
     "people": [
@@ -11411,7 +11433,7 @@
     "best_for": "history",
     "source": "c:\notes",
     "added": "2026-11-22",
-    "updated": "2026-11-24",
+    "updated": "2026-12-27",
     "tags": [
       "article",
       "history"
@@ -11446,6 +11468,7 @@
   {
     "type": "Resource",
     "slug": "learn-markdown-in-y-minutes",
+    "card": "Quick tour through one long annotated example.",
     "title": "Learn Markdown in Y Minutes",
     "url": "https://learnxinyminutes.com/markdown",
     "people": [
@@ -11455,7 +11478,7 @@
     "state": "active",
     "best_for": "authoring",
     "added": "2026-12-11",
-    "updated": "2026-12-26",
+    "updated": "2026-12-27",
     "tags": [
       "tutorial",
       "cheatsheet",
@@ -11469,6 +11492,7 @@
   {
     "type": "Resource",
     "slug": "learn-markdown-reference",
+    "card": "Microsoft's guide to the Markdown in Microsoft Learn.",
     "title": "Learn Markdown reference",
     "url": "https://learn.microsoft.com/en-us/contribute/content/markdown-reference",
     "people": [],
@@ -11478,7 +11502,7 @@
     "state": "active",
     "best_for": "authoring",
     "added": "2026-12-10",
-    "updated": "",
+    "updated": "2026-12-27",
     "tags": [
       "guide",
       "style-guide",
@@ -11521,6 +11545,7 @@
   {
     "type": "Resource",
     "slug": "llms-txt",
+    "card": "Proposal for a Markdown file that guides LLMs.",
     "title": "llms.txt",
     "url": "https://llmstxt.org/",
     "github_id": "answerdotai/llms-txt",
@@ -11529,7 +11554,7 @@
     "best_for": "spec",
     "source": "personal use",
     "added": "2026-11-22",
-    "updated": "",
+    "updated": "2026-12-27",
     "people": [
       "jeremy-howard"
     ],
@@ -11548,6 +11573,7 @@
   {
     "type": "Book",
     "slug": "macsparky-markdown-field-guide",
+    "card": "Interactive e-book for Mac and iOS, with screencasts.",
     "title": "The MacSparky Markdown Field Guide",
     "subtitle": "",
     "url": "https://www.macsparky.com/markdown/",
@@ -11565,7 +11591,7 @@
     "best_for": "authoring",
     "source": "c:\notes",
     "added": "2026-11-22",
-    "updated": "2026-11-24",
+    "updated": "2026-12-27",
     "tags": [
       "book",
       "macos",
@@ -11579,6 +11605,7 @@
   {
     "type": "Post",
     "slug": "marcia-marcia-markdown",
+    "card": "Release note for Markdown 1.0b4 and html2text.",
     "title": "Marcia, Marcia, Markdown",
     "url": "https://daringfireball.net/2004/03/marcia_marcia_markdown",
     "people": [
@@ -11590,7 +11617,7 @@
     "best_for": "history",
     "source": "c:\notes",
     "added": "2026-11-22",
-    "updated": "2026-11-24",
+    "updated": "2026-12-27",
     "tags": [
       "article",
       "history"
@@ -11602,6 +11629,7 @@
   {
     "type": "Post",
     "slug": "markdown-1-0",
+    "card": "Markdown leaves beta: what changed, and the first ports.",
     "title": "Markdown 1.0",
     "url": "https://daringfireball.net/2004/08/markdown_10",
     "people": [
@@ -11613,7 +11641,7 @@
     "best_for": "history",
     "source": "c:\notes",
     "added": "2026-11-22",
-    "updated": "",
+    "updated": "2026-12-27",
     "tags": [
       "article",
       "history"
@@ -11625,6 +11653,7 @@
   {
     "type": "Book",
     "slug": "markdown-101-ramsl",
+    "card": "Short introduction to Markdown and its tools.",
     "title": "Markdown 101",
     "subtitle": "",
     "url": "",
@@ -11641,7 +11670,7 @@
     "best_for": "authoring",
     "source": "c:\notes",
     "added": "2026-11-22",
-    "updated": "2026-11-24",
+    "updated": "2026-12-27",
     "tags": [
       "book"
     ],
@@ -11652,6 +11681,7 @@
   {
     "type": "Article",
     "slug": "markdown-best-practices-microsoft",
+    "card": "The Markdown rules PowerShell's docs team follows.",
     "title": "Markdown best practices",
     "url": "https://learn.microsoft.com/en-us/powershell/scripting/community/contributing/general-markdown",
     "people": [],
@@ -11663,7 +11693,7 @@
     "best_for": "authoring",
     "source": "c:\notes",
     "added": "2026-11-22",
-    "updated": "2026-11-24",
+    "updated": "2026-12-27",
     "tags": [
       "article",
       "style-guide",
@@ -11685,11 +11715,11 @@
       "web-dev-simplified"
     ],
     "state": "active",
-    "card": "Markdown syntax with visual examples, made to go with the Web Dev Simplified crash course and requires signup.",
+    "card": "Markdown syntax with visual examples. Requires signup.",
     "best_for": "authoring",
     "source": "https://webdevsimplified.com/markdown-cheat-sheet.html",
     "added": "2026-12-05",
-    "updated": "2026-12-26",
+    "updated": "2026-12-27",
     "tags": [
       "cheatsheet"
     ],
@@ -11700,6 +11730,7 @@
   {
     "type": "Article",
     "slug": "markdown-considered-harmful",
+    "card": "Critique by a writer who goes by bowerbird.",
     "title": "markdown considered harmful",
     "url": "https://medium.com/the-bower/markdown-considered-harmful-495ccfe24a52",
     "people": [],
@@ -11708,7 +11739,7 @@
     "best_for": "history",
     "source": "people/gerald-bauer",
     "added": "2026-12-20",
-    "updated": "",
+    "updated": "2026-12-27",
     "tags": [
       "article",
       "free"
@@ -11720,6 +11751,7 @@
   {
     "type": "Resource",
     "slug": "markdown-course",
+    "card": "Twelve short lessons you type along with in the browser.",
     "title": "Markdown Course",
     "url": "https://markdowncourse.com/",
     "email": "hi@markdowncourse.com",
@@ -11727,7 +11759,7 @@
     "best_for": "authoring",
     "source": "personal use",
     "added": "2026-12-10",
-    "updated": "",
+    "updated": "2026-12-27",
     "people": [],
     "organizations": [],
     "tags": [
@@ -11818,6 +11850,7 @@
   {
     "type": "Article",
     "slug": "markdown-documentation-best-practices-ibm",
+    "card": "IBM Community post on app docs in Markdown.",
     "title": "Markdown Documentation: Best Practices for Documentation",
     "url": "https://community.ibm.com/community/user/blogs/hiren-dave/2025/05/27/markdown-documentation-best-practices-for-document",
     "people": [],
@@ -11826,7 +11859,7 @@
     "state": "active",
     "best_for": "authoring",
     "added": "2026-12-11",
-    "updated": "",
+    "updated": "2026-12-27",
     "tags": [
       "article",
       "style-guide",
@@ -11853,10 +11886,10 @@
     "rating": "",
     "state": "active",
     "best_for": "authoring",
-    "card": "A documentation writer's practical survey of Markdown editors, by type and platform.",
+    "card": "A documentation writer's survey of Markdown editors.",
     "source": "c:\notes",
     "added": "2026-11-22",
-    "updated": "2026-12-26",
+    "updated": "2026-12-27",
     "tags": [
       "book",
       "paid"
@@ -11891,6 +11924,7 @@
   {
     "type": "Resource",
     "slug": "markdown-heaven",
+    "card": "Guides and tools for converting to and from Markdown.",
     "title": "Markdown Heaven",
     "aliases": [
       "markdownheaven"
@@ -11903,7 +11937,7 @@
     "best_for": "authoring",
     "source": "personal use",
     "added": "2026-12-06",
-    "updated": "",
+    "updated": "2026-12-27",
     "people": [
       "mattias-linder"
     ],
@@ -11922,6 +11956,7 @@
   {
     "type": "Post",
     "slug": "markdown-in-onedrive-and-sharepoint",
+    "card": "Vibe coding and Markdown in OneDrive and SharePoint.",
     "title": "What I Missed: Markdown in OneDrive and SharePoint",
     "url": "https://www.noteapps.ca/what-i-missed-markdown-in-onedrive-and-sharepoint/",
     "people": [
@@ -11935,7 +11970,7 @@
     "best_for": "history",
     "source": "https://www.noteapps.ca/",
     "added": "2026-11-29",
-    "updated": "",
+    "updated": "2026-12-27",
     "tags": [
       "article",
       "microsoft"
@@ -11946,6 +11981,7 @@
   {
     "type": "Article",
     "slug": "markdown-licensing",
+    "card": "Why Markdown moved from the GPL to a BSD-style license.",
     "title": "Markdown Licensing",
     "url": "https://daringfireball.net/2004/12/markdown_licensing",
     "people": [
@@ -11957,7 +11993,7 @@
     "best_for": "history",
     "source": "c:\notes",
     "added": "2026-11-22",
-    "updated": "2026-11-24",
+    "updated": "2026-12-27",
     "tags": [
       "article",
       "history"
@@ -12015,6 +12051,7 @@
   {
     "type": "Book",
     "slug": "markdown-mode-book",
+    "card": "Jason Blevins's book about markdown-mode for Emacs.",
     "title": "Guide to Markdown Mode for Emacs",
     "url": "https://leanpub.com/markdown-mode",
     "people": [
@@ -12026,7 +12063,7 @@
     "best_for": "authoring",
     "source": "tools/markdown-mode",
     "added": "2026-11-29",
-    "updated": "",
+    "updated": "2026-12-27",
     "tags": [
       "book",
       "paid"
@@ -12038,6 +12075,7 @@
   {
     "type": "Resource",
     "slug": "markdown-org",
+    "card": "Syntax guide and cheat sheet, with free browser tools.",
     "title": "markdown.org",
     "url": "https://markdown.org/",
     "people": [
@@ -12046,7 +12084,7 @@
     "state": "active",
     "best_for": "authoring",
     "added": "2026-12-26",
-    "updated": "",
+    "updated": "2026-12-27",
     "tags": [
       "guide",
       "cheatsheet",
@@ -12059,6 +12097,7 @@
   {
     "type": "Article",
     "slug": "markdown-yaml-cheat-sheet",
+    "card": "One page of Markdown basics and frontmatter YAML.",
     "title": "Markdown & YAML Cheat Sheet",
     "url": "https://learntheweb.courses/topics/markdown-yaml-cheat-sheet/",
     "people": [
@@ -12072,7 +12111,7 @@
     "best_for": "authoring",
     "source": "c:\notes",
     "added": "2026-11-22",
-    "updated": "2026-12-26",
+    "updated": "2026-12-27",
     "tags": [
       "article",
       "cheatsheet",
@@ -12134,6 +12173,7 @@
   {
     "type": "Resource",
     "slug": "md-handbook",
+    "card": "How to write Markdown and which apps use it.",
     "title": "The Markdown Handbook",
     "url": "https://md-handbook.com/",
     "github_id": "Wordius",
@@ -12147,7 +12187,7 @@
     "best_for": "authoring",
     "source": "personal use",
     "added": "2026-11-29",
-    "updated": "2026-11-30",
+    "updated": "2026-12-27",
     "tags": [
       "guide",
       "cheatsheet",
@@ -12160,13 +12200,14 @@
   {
     "type": "Resource",
     "slug": "open-knowledge-format",
+    "card": "Spec for knowledge kept as a folder of Markdown files.",
     "title": "Open Knowledge Format",
     "url": "https://github.com/open-knowledge-format/open-knowledge-format",
     "state": "watch",
     "best_for": "spec",
     "source": "https://cloud.google.com/blog/products/data-analytics/how-the-open-knowledge-format-can-improve-data-sharing",
     "added": "2026-12-05",
-    "updated": "",
+    "updated": "2026-12-27",
     "people": [],
     "organizations": [],
     "tags": [
@@ -12181,6 +12222,7 @@
   {
     "type": "Post",
     "slug": "opening-md-files-on-android",
+    "card": "My fix for Android refusing to open .md files.",
     "title": "Opening .md files on Android",
     "url": "https://www.mixplorer.com/",
     "people": [],
@@ -12190,7 +12232,7 @@
     "best_for": "authoring",
     "source": "c:\notes",
     "added": "2026-11-22",
-    "updated": "",
+    "updated": "2026-12-27",
     "tags": [
       "article",
       "android"
@@ -12245,6 +12287,7 @@
   {
     "type": "Book",
     "slug": "professional-markdown",
+    "card": "Short book for developers on flavors and parsers.",
     "title": "Professional Markdown",
     "subtitle": "",
     "url": "https://www.amazon.ca/dp/1661669638",
@@ -12261,7 +12304,7 @@
     "best_for": "authoring",
     "source": "c:\notes",
     "added": "2026-11-22",
-    "updated": "",
+    "updated": "2026-12-27",
     "tags": [
       "book",
       "paid"
@@ -12293,6 +12336,7 @@
   {
     "type": "Resource",
     "slug": "r-markdown",
+    "card": "The Markdown subreddit: questions and new tools.",
     "title": "r/Markdown",
     "url": "https://www.reddit.com/r/Markdown/",
     "people": [],
@@ -12301,7 +12345,7 @@
     "best_for": "directory",
     "source": "c:\notes",
     "added": "2026-11-22",
-    "updated": "",
+    "updated": "2026-12-27",
     "tags": [
       "community"
     ],
@@ -12312,6 +12356,7 @@
   {
     "type": "Resource",
     "slug": "roam-markdown-cheatsheet",
+    "card": "One page on the Markdown that Roam understands.",
     "title": "Roam Markdown Cheatsheet",
     "url": "https://github.com/2b3pro/roam-research-mcp/blob/main/Roam_Markdown_Cheatsheet.md",
     "people": [
@@ -12322,7 +12367,7 @@
     "best_for": "authoring",
     "source": "personal use",
     "added": "2026-12-05",
-    "updated": "2026-12-21",
+    "updated": "2026-12-27",
     "tags": [
       "cheatsheet",
       "ai",
@@ -12336,6 +12381,7 @@
   {
     "type": "Article",
     "slug": "say-yes-to-markdown-no-to-ms-word",
+    "card": "The case for writing in Markdown instead of Word.",
     "title": "Say yes to Markdown, no to MS Word",
     "url": "https://drodil.medium.com/say-yes-to-markdown-no-to-ms-word-be4692e7a8cd",
     "people": [],
@@ -12345,7 +12391,7 @@
     "best_for": "authoring",
     "source": "people/gerald-bauer",
     "added": "2026-12-20",
-    "updated": "",
+    "updated": "2026-12-27",
     "tags": [
       "article",
       "free"
@@ -12379,6 +12425,7 @@
   {
     "type": "Technology",
     "slug": "textile",
+    "card": "Markup language for blogs, around since 2002.",
     "title": "Textile",
     "url": "https://textile-lang.com/",
     "github_id": "textile",
@@ -12389,7 +12436,7 @@
     "best_for": "history",
     "source": "resources/introducing-markdown",
     "added": "2026-11-29",
-    "updated": "2026-11-30",
+    "updated": "2026-12-27",
     "tags": [
       "format"
     ],
@@ -12400,6 +12447,7 @@
   {
     "type": "Article",
     "slug": "the-eternal-truth-of-markdown",
+    "card": "A witty essay on why Markdown won.",
     "title": "The Eternal Truth of Markdown",
     "url": "https://www.wired.com/story/the-eternal-truth-of-markdown/",
     "people": [
@@ -12413,7 +12461,7 @@
     "best_for": "history",
     "source": "c:\notes",
     "added": "2026-11-22",
-    "updated": "",
+    "updated": "2026-12-27",
     "tags": [
       "article"
     ],
@@ -12438,10 +12486,10 @@
     "rating": "",
     "state": "active",
     "best_for": "authoring",
-    "card": "The book version of the Markdown Guide website, covering basic and extended syntax.",
+    "card": "The book version of the Markdown Guide website.",
     "source": "c:\notes",
     "added": "2026-11-22",
-    "updated": "2026-12-26",
+    "updated": "2026-12-27",
     "tags": [
       "book",
       "paid"
@@ -12461,10 +12509,10 @@
     "organizations": [],
     "date": "2023-01-18",
     "state": "active",
-    "card": "A five-day email course. You sign up with your email address to get the lessons.",
+    "card": "A five-day course by email. Requires signup.",
     "best_for": "authoring",
     "added": "2026-12-19",
-    "updated": "",
+    "updated": "2026-12-27",
     "tags": [
       "course",
       "tutorial",
@@ -12477,6 +12525,7 @@
   {
     "type": "Post",
     "slug": "unordered-lists-in-markdown",
+    "card": "Why Markdown allows three bullet characters.",
     "title": "Unordered Lists in Markdown",
     "url": "https://daringfireball.net/2017/07/unordered_lists_in_markdown",
     "people": [
@@ -12488,7 +12537,7 @@
     "best_for": "history",
     "source": "c:\notes",
     "added": "2026-11-22",
-    "updated": "",
+    "updated": "2026-12-27",
     "tags": [
       "article"
     ],
@@ -12499,6 +12548,7 @@
   {
     "type": "Book",
     "slug": "using-markdown",
+    "card": "Friendly walkthrough of the original Markdown syntax.",
     "title": "Using Markdown",
     "subtitle": "",
     "url": "https://www.goodreads.com/book/show/39741949-using-markdown",
@@ -12515,7 +12565,7 @@
     "best_for": "authoring",
     "source": "c:\notes",
     "added": "2026-11-22",
-    "updated": "2026-11-30",
+    "updated": "2026-12-27",
     "tags": [
       "book",
       "paid"
@@ -12573,6 +12623,7 @@
   {
     "type": "Article",
     "slug": "whats-up-with-markdown",
+    "card": "Where Markdown shows up in Microsoft 365.",
     "title": "What's Up With Markdown",
     "url": "https://bob1german.com/2021/05/04/whats-up-with-markdown/",
     "people": [
@@ -12584,7 +12635,7 @@
     "best_for": "history",
     "source": "c:\notes",
     "added": "2026-11-22",
-    "updated": "2026-12-26",
+    "updated": "2026-12-27",
     "tags": [
       "article",
       "microsoft"
@@ -12624,6 +12675,7 @@
   {
     "type": "Technology",
     "slug": "yaml",
+    "card": "The data format behind frontmatter and config files.",
     "title": "YAML",
     "url": "https://yaml.org/",
     "people": [],
@@ -12632,7 +12684,7 @@
     "best_for": "spec",
     "source": "c:\notes",
     "added": "2026-11-22",
-    "updated": "",
+    "updated": "2026-12-27",
     "tags": [
       "spec",
       "yaml"
@@ -12644,6 +12696,7 @@
   {
     "type": "App",
     "slug": "abricotine",
+    "card": "Markdown editor with the preview in the same pane.",
     "title": "Abricotine",
     "aliases": [],
     "url": "https://github.com/brrd/abricotine",
@@ -12655,7 +12708,7 @@
     "state": "stale",
     "source": "resources/best-markdown-editors-linux-itsfoss",
     "added": "2026-11-29",
-    "updated": "2026-12-23",
+    "updated": "2026-12-27",
     "tags": [
       "eol",
       "tool",
@@ -12669,6 +12722,7 @@
   {
     "type": "App",
     "slug": "abyss",
+    "card": "Native Markdown editor for Mac, iPhone, and iPad.",
     "title": "Abyss",
     "aliases": [
       "Abyss.md",
@@ -12688,7 +12742,7 @@
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-64/",
     "added": "2026-11-29",
-    "updated": "2026-12-04",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "editor",
@@ -12734,6 +12788,7 @@
   {
     "type": "App",
     "slug": "affine",
+    "card": "Local-first docs, whiteboards, and databases.",
     "title": "AFFiNE",
     "aliases": [],
     "url": "https://affine.pro/",
@@ -12748,7 +12803,7 @@
     "state": "active",
     "source": "https://md-handbook.com/markdown-editors/",
     "added": "2026-12-07",
-    "updated": "",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "notes",
@@ -12769,6 +12824,7 @@
   {
     "type": "App",
     "slug": "amplenote",
+    "card": "Notes, tasks, and a journal, with Markdown import.",
     "title": "Amplenote",
     "aliases": [],
     "url": "https://www.amplenote.com/",
@@ -12785,7 +12841,7 @@
     "state": "active",
     "source": "https://www.noteapps.ca/",
     "added": "2026-11-29",
-    "updated": "2026-12-22",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "notes",
@@ -12890,6 +12946,7 @@
   {
     "type": "Service",
     "slug": "anyslate",
+    "card": "Saves your AI chat sessions as Markdown.",
     "title": "AnySlate",
     "aliases": [],
     "url": "https://AnySlate.io/",
@@ -12909,7 +12966,7 @@
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-9/",
     "added": "2026-11-29",
-    "updated": "2026-12-04",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "notes",
@@ -12928,6 +12985,7 @@
   {
     "type": "App",
     "slug": "anytype",
+    "card": "Encrypted, offline-first notes and databases.",
     "title": "Anytype",
     "aliases": [],
     "url": "https://anytype.io/",
@@ -12940,7 +12998,7 @@
     "state": "active",
     "source": "https://md-handbook.com/markdown-editors/",
     "added": "2026-12-07",
-    "updated": "",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "notes",
@@ -12958,6 +13016,7 @@
   {
     "type": "App",
     "slug": "apex",
+    "card": "Command-line processor for every Markdown flavor.",
     "title": "Apex",
     "aliases": [
       "Apex Markdown"
@@ -12972,7 +13031,7 @@
     "state": "active",
     "source": "tools/nvalt",
     "added": "2026-11-29",
-    "updated": "2026-12-04",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "converter",
@@ -13014,6 +13073,7 @@
   {
     "type": "App",
     "slug": "apple-notes",
+    "card": "The notes app built into Mac, iPhone, and iPad.",
     "title": "Apple Notes",
     "aliases": [
       "Notes"
@@ -13027,7 +13087,7 @@
     "state": "active",
     "source": "c:\\notes",
     "added": "2026-12-05",
-    "updated": "2026-12-05",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "notes",
@@ -13043,6 +13103,7 @@
   {
     "type": "App",
     "slug": "aster",
+    "card": "Markdown editor for the Mac, written in Rust.",
     "title": "Aster",
     "aliases": [],
     "url": "https://github.com/kumarUjjawal/aster",
@@ -13055,7 +13116,7 @@
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-23/",
     "added": "2026-11-29",
-    "updated": "2026-12-04",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "editor",
@@ -13070,6 +13131,7 @@
   {
     "type": "App",
     "slug": "atom",
+    "card": "GitHub's hackable text editor, with Markdown preview.",
     "title": "Atom",
     "aliases": [],
     "url": "https://github.com/atom/atom",
@@ -13079,7 +13141,7 @@
     "state": "stale",
     "source": "resources/using-markdown",
     "added": "2026-11-29",
-    "updated": "",
+    "updated": "2026-12-27",
     "tags": [
       "eol",
       "tool",
@@ -13096,6 +13158,7 @@
   {
     "type": "Service",
     "slug": "autype",
+    "card": "Business documents in Markdown, with PDF output.",
     "title": "Autype",
     "aliases": [],
     "url": "https://autype.com/",
@@ -13105,7 +13168,7 @@
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-16/",
     "added": "2026-11-29",
-    "updated": "",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "web",
@@ -13118,6 +13181,7 @@
   {
     "type": "App",
     "slug": "babelmark",
+    "card": "Compares how dozens of parsers render your Markdown.",
     "title": "Babelmark 3",
     "aliases": [],
     "url": "https://babelmark.github.io/",
@@ -13129,7 +13193,7 @@
     "state": "active",
     "source": "c:\notes",
     "added": "2026-11-22",
-    "updated": "2026-11-29",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "web",
@@ -13142,6 +13206,7 @@
   {
     "type": "App",
     "slug": "babelmark-2",
+    "card": "Earlier Babelmark, for comparing Markdown parsers.",
     "title": "Babelmark 2",
     "aliases": [],
     "url": "https://johnmacfarlane.net/babelmark2/",
@@ -13151,7 +13216,7 @@
     "state": "stale",
     "source": "resources/professional-markdown",
     "added": "2026-11-29",
-    "updated": "",
+    "updated": "2026-12-27",
     "tags": [
       "eol",
       "tool",
@@ -13164,6 +13229,7 @@
   {
     "type": "App",
     "slug": "backstage",
+    "card": "Open source framework for developer portals.",
     "title": "Backstage",
     "aliases": [
       "TechDocs"
@@ -13186,7 +13252,7 @@
     "featured": false,
     "source": "people/gerald-bauer",
     "added": "2026-12-20",
-    "updated": "",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "web",
@@ -13200,6 +13266,7 @@
   {
     "type": "App",
     "slug": "bbedit",
+    "card": "Long-running text and code editor for the Mac.",
     "title": "BBEdit",
     "aliases": [],
     "url": "https://www.barebones.com/products/bbedit/",
@@ -13213,7 +13280,7 @@
     "state": "active",
     "source": "resources/introducing-markdown",
     "added": "2026-11-29",
-    "updated": "2026-12-05",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "editor",
@@ -13227,6 +13294,7 @@
   {
     "type": "App",
     "slug": "bear",
+    "card": "Markdown notes for Mac, iPhone, and iPad, with tags.",
     "title": "Bear",
     "aliases": [],
     "url": "https://bear.app/",
@@ -13242,7 +13310,7 @@
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-37/",
     "added": "2026-11-29",
-    "updated": "2026-11-29",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "notes",
@@ -13259,6 +13327,7 @@
   {
     "type": "App",
     "slug": "binderus",
+    "card": "Local-first WYSIWYG notes on plain .md files.",
     "title": "Binderus",
     "aliases": [],
     "url": "https://www.binderus.com/",
@@ -13270,7 +13339,7 @@
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-24/",
     "added": "2026-11-29",
-    "updated": "2026-11-29",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "notes",
@@ -13287,6 +13356,7 @@
   {
     "type": "App",
     "slug": "blackbear",
+    "card": "Encrypted Markdown notes, calendar, tasks, and chat.",
     "title": "blackbear",
     "aliases": [],
     "url": "https://blackbear.app/",
@@ -13298,7 +13368,7 @@
     "state": "active",
     "source": "https://md-handbook.com/markdown-editors/",
     "added": "2026-12-07",
-    "updated": "2026-12-07",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "notes",
@@ -13342,6 +13412,7 @@
   {
     "type": "App",
     "slug": "blogbook",
+    "card": "Exports WordPress and other blogs to Markdown or EPUB.",
     "title": "BlogBook",
     "aliases": [],
     "url": "https://blogbook.my/",
@@ -13353,7 +13424,7 @@
     "state": "active",
     "source": "https://brettterpstra.com/2026/12/01/bretts-favorites-2026/",
     "added": "2026-12-04",
-    "updated": "",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "converter",
@@ -13392,6 +13463,7 @@
   {
     "type": "App",
     "slug": "blogr",
+    "card": "Write and publish a Markdown blog from the terminal.",
     "title": "Blogr",
     "aliases": [],
     "url": "https://github.com/bahdotsh/blogr",
@@ -13403,7 +13475,7 @@
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-23/",
     "added": "2026-11-29",
-    "updated": "2026-11-29",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "static-site",
@@ -13417,6 +13489,7 @@
   {
     "type": "App",
     "slug": "bokuchi",
+    "card": "Free Markdown editor for Windows, macOS, and Linux.",
     "title": "Bokuchi",
     "aliases": [],
     "url": "https://bokuchi.com/",
@@ -13428,7 +13501,7 @@
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-38/",
     "added": "2026-11-29",
-    "updated": "2026-12-04",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "editor",
@@ -13446,6 +13519,7 @@
   {
     "type": "App",
     "slug": "breveto",
+    "card": "Rich-text writing app with Markdown import and export.",
     "title": "Breveto",
     "aliases": [],
     "url": "https://breveto.com/",
@@ -13458,7 +13532,7 @@
     "state": "active",
     "source": "https://md-handbook.com/markdown-editors/",
     "added": "2026-12-07",
-    "updated": "2026-12-26",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "editor",
@@ -13475,6 +13549,7 @@
   {
     "type": "App",
     "slug": "bundled-notes",
+    "card": "Notes and lists in bundles, with Kanban boards.",
     "title": "Bundled Notes",
     "aliases": [],
     "url": "https://bundlednotes.com/",
@@ -13488,7 +13563,7 @@
     "state": "active",
     "source": "https://www.noteapps.ca/",
     "added": "2026-11-29",
-    "updated": "2026-12-20",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "notes",
@@ -13503,6 +13578,7 @@
   {
     "type": "App",
     "slug": "byword",
+    "card": "Simple Markdown editor for Mac, iPhone, and iPad.",
     "title": "Byword",
     "aliases": [],
     "url": "https://www.bywordapp.com/",
@@ -13519,7 +13595,7 @@
     "state": "stale",
     "source": "https://md-handbook.com/blog/markdown-link-no-21/",
     "added": "2026-11-29",
-    "updated": "2026-12-22",
+    "updated": "2026-12-27",
     "tags": [
       "stale",
       "tool",
@@ -13536,6 +13612,7 @@
   {
     "type": "App",
     "slug": "caliu",
+    "card": "Local-first Markdown notes on Apple, Android, and web.",
     "title": "Caliu",
     "aliases": [],
     "url": "https://caliuapp.com/",
@@ -13548,7 +13625,7 @@
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-60/",
     "added": "2026-11-29",
-    "updated": "2026-12-02",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "notes",
@@ -13565,6 +13642,7 @@
   {
     "type": "App",
     "slug": "caret",
+    "card": "Markdown editor for Windows, Mac, and Linux.",
     "title": "Caret",
     "aliases": [],
     "url": "https://caret.io/",
@@ -13581,7 +13659,7 @@
     "state": "stale",
     "source": "resources/using-markdown",
     "added": "2026-11-29",
-    "updated": "2026-12-22",
+    "updated": "2026-12-27",
     "tags": [
       "stale",
       "tool",
@@ -13598,6 +13676,7 @@
   {
     "type": "App",
     "slug": "cheaters",
+    "card": "Cheat sheets in a floating window on the Mac.",
     "title": "Cheaters",
     "aliases": [],
     "url": "https://brettterpstra.com/projects/cheaters/",
@@ -13609,7 +13688,7 @@
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-4/",
     "added": "2026-11-29",
-    "updated": "",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "cheatsheet",
@@ -13623,6 +13702,7 @@
   {
     "type": "App",
     "slug": "cirrus",
+    "card": "Floating Markdown notes on the Mac, behind a hotkey.",
     "title": "Cirrus",
     "aliases": [],
     "url": "https://trycirrus.app/",
@@ -13636,7 +13716,7 @@
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-55/",
     "added": "2026-11-29",
-    "updated": "2026-11-29",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "notes",
@@ -13650,6 +13730,7 @@
   {
     "type": "Technology",
     "slug": "cl-cmark",
+    "card": "Common Lisp library for CommonMark documents.",
     "title": "cl-cmark",
     "aliases": [],
     "url": "https://github.com/hiphish/cl-cmark",
@@ -13659,7 +13740,7 @@
     "state": "stale",
     "source": "c:\notes",
     "added": "2026-11-22",
-    "updated": "2026-12-22",
+    "updated": "2026-12-27",
     "tags": [
       "stale",
       "tool",
@@ -13733,6 +13814,7 @@
   {
     "type": "Technology",
     "slug": "cmark",
+    "card": "The CommonMark reference implementation, in C.",
     "title": "cmark",
     "aliases": [],
     "url": "https://github.com/commonmark/cmark",
@@ -13750,7 +13832,7 @@
     "state": "active",
     "source": "tools/cl-cmark",
     "added": "2026-11-29",
-    "updated": "2026-12-13",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "library",
@@ -13765,6 +13847,7 @@
   {
     "type": "Technology",
     "slug": "codemirror",
+    "card": "Browser code editor component with Markdown support.",
     "title": "CodeMirror 6",
     "aliases": [],
     "url": "https://codemirror.net/",
@@ -13776,7 +13859,7 @@
     "state": "draft",
     "source": "c:\notes",
     "added": "2026-11-22",
-    "updated": "",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "library",
@@ -13792,6 +13875,7 @@
   {
     "type": "App",
     "slug": "coffee",
+    "card": "Native Markdown notes for Mac, iPhone, and iPad.",
     "title": "Coffee",
     "aliases": [
       "Coffee for Mac"
@@ -13805,7 +13889,7 @@
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-74/",
     "added": "2026-12-04",
-    "updated": "2026-12-23",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "editor",
@@ -13826,6 +13910,7 @@
   {
     "type": "App",
     "slug": "cogito",
+    "card": "Minimal Mac app for reading and editing Markdown.",
     "title": "Cogito",
     "aliases": [],
     "url": "https://cogito.md/",
@@ -13838,7 +13923,7 @@
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-39/",
     "added": "2026-11-29",
-    "updated": "2026-12-02",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "editor",
@@ -13851,6 +13936,7 @@
   {
     "type": "Service",
     "slug": "colibri",
+    "card": "Real-time shared Markdown editor with Git.",
     "title": "Colibri",
     "aliases": [],
     "url": "https://www.get-colibri.com/",
@@ -13861,7 +13947,7 @@
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-21/",
     "added": "2026-11-29",
-    "updated": "2026-12-02",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "editor",
@@ -13874,6 +13960,7 @@
   {
     "type": "App",
     "slug": "collabmd",
+    "card": "Edit a folder of Markdown together in real time.",
     "title": "CollabMD",
     "aliases": [],
     "url": "https://github.com/andes90/collabmd",
@@ -13883,7 +13970,7 @@
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-14/",
     "added": "2026-11-29",
-    "updated": "",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "cli",
@@ -13897,6 +13984,7 @@
   {
     "type": "Service",
     "slug": "composer-md",
+    "card": "Shared Markdown editor for people and AI agents.",
     "title": "Composer",
     "aliases": [],
     "url": "https://usecomposer.md/",
@@ -13909,7 +13997,7 @@
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-59/",
     "added": "2026-11-29",
-    "updated": "2026-12-22",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "editor",
@@ -13924,6 +14012,7 @@
   {
     "type": "App",
     "slug": "cordelia",
+    "card": "Mac Markdown editor that formats as you type.",
     "title": "Cordelia",
     "aliases": [],
     "url": "https://cordelia.ink/",
@@ -13934,7 +14023,7 @@
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-48/",
     "added": "2026-11-29",
-    "updated": "2026-12-08",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "editor",
@@ -13947,6 +14036,7 @@
   {
     "type": "Technology",
     "slug": "criticmarkup",
+    "card": "Plain text marks for editing and reviewing Markdown.",
     "title": "CriticMarkup",
     "aliases": [],
     "url": "https://github.com/CriticMarkup/CriticMarkup-toolkit",
@@ -13956,7 +14046,7 @@
     "state": "stale",
     "source": "resources/using-markdown",
     "added": "2026-11-29",
-    "updated": "2026-12-22",
+    "updated": "2026-12-27",
     "tags": [
       "stale",
       "tool",
@@ -13992,6 +14082,7 @@
   {
     "type": "App",
     "slug": "curio",
+    "card": "Freeform Mac notebook for text, mind maps, and PDFs.",
     "title": "Curio",
     "aliases": [],
     "url": "https://www.zengobi.com/curio/",
@@ -14006,7 +14097,7 @@
     "state": "active",
     "source": "https://brettterpstra.com/2026/12/01/bretts-favorites-2026/",
     "added": "2026-12-04",
-    "updated": "2026-12-23",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "notes",
@@ -14020,6 +14111,7 @@
   {
     "type": "App",
     "slug": "cyberwriter",
+    "card": "Native Markdown notes with wikilinks and a graph.",
     "title": "Cyberwriter",
     "aliases": [],
     "url": "https://cyberwriter.app/",
@@ -14032,7 +14124,7 @@
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-26/",
     "added": "2026-11-29",
-    "updated": "2026-12-08",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "notes",
@@ -14075,6 +14167,7 @@
   {
     "type": "Service",
     "slug": "daracms",
+    "card": "Web editor for sites kept as Markdown in Git.",
     "title": "DaraCMS",
     "aliases": [
       "Dara CMS"
@@ -14090,7 +14183,7 @@
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-70/",
     "added": "2026-11-29",
-    "updated": "2026-12-08",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "static-site",
@@ -14129,6 +14222,7 @@
   {
     "type": "Service",
     "slug": "deckless",
+    "card": "Web app that turns Markdown into slides as you type.",
     "title": "Deckless",
     "aliases": [],
     "url": "https://deckless.app/",
@@ -14141,7 +14235,7 @@
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-30/",
     "added": "2026-11-29",
-    "updated": "2026-12-08",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "slides",
@@ -14154,6 +14248,7 @@
   {
     "type": "App",
     "slug": "deckset",
+    "card": "Turns Markdown into slides on Mac, iPhone, and iPad.",
     "title": "Deckset",
     "aliases": [],
     "url": "https://www.deckset.com/",
@@ -14166,7 +14261,7 @@
     "state": "active",
     "source": "tools/deckless",
     "added": "2026-11-29",
-    "updated": "2026-12-20",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "slides",
@@ -14182,6 +14277,7 @@
   {
     "type": "Service",
     "slug": "defuddle",
+    "card": "Pulls clean Markdown out of a web page.",
     "title": "Defuddle",
     "aliases": [],
     "url": "https://defuddle.md/",
@@ -14193,7 +14289,7 @@
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-8/",
     "added": "2026-11-29",
-    "updated": "2026-11-29",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "cli",
@@ -14208,6 +14304,7 @@
   {
     "type": "App",
     "slug": "devonthink",
+    "card": "Document database for the Mac, with OCR and AI.",
     "title": "DEVONthink",
     "aliases": [],
     "url": "https://www.devontechnologies.com/apps/devonthink",
@@ -14220,7 +14317,7 @@
     "state": "active",
     "source": "https://brettterpstra.com/2026/12/01/bretts-favorites-2026/",
     "added": "2026-12-04",
-    "updated": "2026-12-11",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "notes",
@@ -14236,6 +14333,7 @@
   {
     "type": "App",
     "slug": "diary-bill-farmer",
+    "card": "Free, open source Android diary with Markdown.",
     "title": "Diary (Bill Farmer)",
     "aliases": [],
     "url": "https://billthefarmer.github.io/diary/",
@@ -14247,7 +14345,7 @@
     "state": "active",
     "source": "https://www.noteapps.ca/",
     "added": "2026-11-29",
-    "updated": "",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "notes",
@@ -14336,6 +14434,7 @@
   {
     "type": "App",
     "slug": "docmd",
+    "card": "Builds a docs site and AI-ready output from Markdown.",
     "title": "docmd",
     "aliases": [],
     "url": "https://docmd.io/",
@@ -14346,7 +14445,7 @@
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-17/",
     "added": "2026-11-29",
-    "updated": "2026-12-08",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "static-site",
@@ -14363,6 +14462,7 @@
   {
     "type": "App",
     "slug": "docmost",
+    "card": "Team wiki, on your own servers or in the cloud.",
     "title": "Docmost",
     "aliases": [],
     "url": "https://docmost.com/",
@@ -14376,7 +14476,7 @@
     "integrations": [],
     "state": "active",
     "added": "2026-12-11",
-    "updated": "2026-12-24",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "wiki",
@@ -14392,6 +14492,7 @@
   {
     "type": "App",
     "slug": "docusaurus",
+    "card": "Builds docs sites and blogs from Markdown and MDX.",
     "title": "Docusaurus",
     "aliases": [],
     "url": "https://docusaurus.io/",
@@ -14406,7 +14507,7 @@
     "state": "active",
     "source": "resources/the-markdown-guide-book",
     "added": "2026-11-29",
-    "updated": "2026-12-08",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "static-site",
@@ -14421,6 +14522,7 @@
   {
     "type": "App",
     "slug": "dodeca",
+    "card": "Static site generator that rebuilds only what changed.",
     "title": "dodeca",
     "aliases": [],
     "url": "https://dodeca.bearcove.eu/",
@@ -14435,7 +14537,7 @@
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-11/",
     "added": "2026-11-29",
-    "updated": "2026-12-08",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "static-site",
@@ -14452,6 +14554,7 @@
   {
     "type": "App",
     "slug": "downright",
+    "card": "Free native Markdown editor and viewer for macOS.",
     "title": "Downright",
     "aliases": [],
     "url": "https://downright.cc/",
@@ -14461,7 +14564,7 @@
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-43/",
     "added": "2026-11-29",
-    "updated": "",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "editor",
@@ -14477,6 +14580,7 @@
   {
     "type": "App",
     "slug": "drafting",
+    "card": "Quick-capture Markdown notes for Android.",
     "title": "Drafting",
     "aliases": [],
     "url": "https://thedrafting.app/",
@@ -14496,7 +14600,7 @@
     "state": "active",
     "source": "https://www.noteapps.ca/",
     "added": "2026-11-29",
-    "updated": "2026-12-22",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "notes",
@@ -14511,6 +14615,7 @@
   {
     "type": "App",
     "slug": "drafts",
+    "card": "Quick-capture text app for Apple devices.",
     "title": "Drafts",
     "aliases": [],
     "url": "https://getdrafts.com/",
@@ -14523,7 +14628,7 @@
     "state": "active",
     "source": "https://brettterpstra.com/2026/12/01/bretts-favorites-2026/",
     "added": "2026-12-04",
-    "updated": "",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "notes",
@@ -14539,6 +14644,7 @@
   {
     "type": "App",
     "slug": "dumbnote",
+    "card": "Desktop Markdown notes for quick capture.",
     "title": "Dumbnote",
     "aliases": [
       "DumbNote"
@@ -14555,7 +14661,7 @@
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-10/",
     "added": "2026-11-29",
-    "updated": "2026-12-14",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "notes",
@@ -14570,6 +14676,7 @@
   {
     "type": "Technology",
     "slug": "easymark",
+    "card": "Markdown parser, editor, and viewer for Android apps.",
     "title": "EasyMark",
     "aliases": [],
     "url": "https://github.com/Shouheng88/EasyMark",
@@ -14581,7 +14688,7 @@
     "state": "stale",
     "source": "c:\notes",
     "added": "2026-11-22",
-    "updated": "2026-12-22",
+    "updated": "2026-12-27",
     "tags": [
       "stale",
       "tool",
@@ -14599,7 +14706,7 @@
     "type": "App",
     "slug": "edgemark",
     "title": "EdgeMark",
-    "card": "Notes in a panel that slides in from the screen edge, open-source.",
+    "card": "Notes that slide in from the screen edge, open-source.",
     "aliases": [],
     "url": "https://github.com/Ender-Wang/EdgeMark",
     "github_id": "Ender-Wang/EdgeMark",
@@ -14613,7 +14720,7 @@
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-18/",
     "added": "2026-11-29",
-    "updated": "2026-12-26",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "notes",
@@ -14655,6 +14762,7 @@
   {
     "type": "App",
     "slug": "editorial",
+    "card": "iPad Markdown editor with automation workflows.",
     "title": "Editorial",
     "aliases": [],
     "url": "https://www.omz-software.com/editorial/",
@@ -14664,7 +14772,7 @@
     "state": "stale",
     "source": "https://md-handbook.com/blog/markdown-link-no-40/",
     "added": "2026-11-29",
-    "updated": "2026-12-22",
+    "updated": "2026-12-27",
     "tags": [
       "stale",
       "tool",
@@ -14730,6 +14838,7 @@
   {
     "type": "App",
     "slug": "edmund",
+    "card": "Minimal macOS Markdown editor with inline preview.",
     "title": "Edmund",
     "aliases": [],
     "url": "https://edmund.md/",
@@ -14742,7 +14851,7 @@
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-52/",
     "added": "2026-11-29",
-    "updated": "2026-12-23",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "editor",
@@ -14758,6 +14867,7 @@
   {
     "type": "App",
     "slug": "effie",
+    "card": "Minimalist app for notes, outlines, and mind maps.",
     "title": "Effie",
     "aliases": [],
     "url": "https://www.effie.pro/",
@@ -14770,7 +14880,7 @@
     "state": "active",
     "source": "https://www.noteapps.ca/",
     "added": "2026-11-29",
-    "updated": "2026-12-09",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "editor",
@@ -14789,6 +14899,7 @@
   {
     "type": "App",
     "slug": "ekphos",
+    "card": "Fast terminal Markdown app inspired by Obsidian.",
     "title": "Ekphos",
     "aliases": [],
     "url": "https://github.com/nostacks/ekphos",
@@ -14798,7 +14909,7 @@
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-54/",
     "added": "2026-11-29",
-    "updated": "",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "notes",
@@ -14837,6 +14948,7 @@
   {
     "type": "App",
     "slug": "eziwiki",
+    "card": "Builds a wiki site from Markdown, with graph views.",
     "title": "eziwiki",
     "aliases": [],
     "url": "https://github.com/i3months/eziwiki",
@@ -14846,7 +14958,7 @@
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-40/",
     "added": "2026-11-29",
-    "updated": "2026-12-24",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "wiki",
@@ -14861,6 +14973,7 @@
   {
     "type": "App",
     "slug": "ferrite",
+    "card": "Light editor for Markdown, JSON, YAML, and TOML.",
     "title": "Ferrite",
     "aliases": [],
     "url": "https://github.com/OlaProeis/Ferrite",
@@ -14870,7 +14983,7 @@
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-1/",
     "added": "2026-11-29",
-    "updated": "",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "editor",
@@ -14910,6 +15023,7 @@
   {
     "type": "App",
     "slug": "flatnotes",
+    "card": "Self-hosted notes, kept as Markdown in one flat folder.",
     "title": "Flatnotes",
     "aliases": [
       "flatnotes"
@@ -14923,7 +15037,7 @@
     "integrations": [],
     "state": "active",
     "added": "2026-12-11",
-    "updated": "",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "notes",
@@ -14939,6 +15053,7 @@
   {
     "type": "Service",
     "slug": "flowershow",
+    "card": "Publishes Markdown or an Obsidian vault as a website.",
     "title": "Flowershow",
     "aliases": [],
     "url": "https://flowershow.app/",
@@ -14957,7 +15072,7 @@
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-46/",
     "added": "2026-11-29",
-    "updated": "2026-12-06",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "cli",
@@ -15008,6 +15123,7 @@
   {
     "type": "App",
     "slug": "flywrite",
+    "card": "Mac Markdown app with a terminal for AI agents.",
     "title": "Flywrite",
     "aliases": [],
     "url": "https://flywrite.app/",
@@ -15020,7 +15136,7 @@
     "integrations": [],
     "state": "active",
     "added": "2026-12-20",
-    "updated": "",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "editor",
@@ -15035,6 +15151,7 @@
   {
     "type": "App",
     "slug": "foldnotes",
+    "card": "Mac and iOS Markdown notes with folding sections.",
     "title": "FoldNotes",
     "aliases": [],
     "url": "https://foldnotes.io/",
@@ -15044,7 +15161,7 @@
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-42/",
     "added": "2026-11-29",
-    "updated": "",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "notes",
@@ -15059,6 +15176,7 @@
   {
     "type": "App",
     "slug": "formatarc",
+    "card": "Browser tools for formatting and converting data.",
     "title": "FormatArc",
     "aliases": [],
     "url": "https://formatarc.com",
@@ -15069,7 +15187,7 @@
     "integrations": [],
     "state": "active",
     "added": "2026-12-18",
-    "updated": "",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "converter",
@@ -15086,6 +15204,7 @@
   {
     "type": "Technology",
     "slug": "fountain",
+    "card": "Plain text screenplays, in the spirit of Markdown.",
     "title": "Fountain",
     "aliases": [],
     "url": "https://fountain.io/",
@@ -15095,7 +15214,7 @@
     "state": "active",
     "source": "resources/using-markdown",
     "added": "2026-11-29",
-    "updated": "",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "open-source"
@@ -15107,6 +15226,7 @@
   {
     "type": "App",
     "slug": "fsnotes",
+    "card": "Open source Markdown notes for Mac and iPhone.",
     "title": "FSNotes",
     "aliases": [],
     "url": "https://fsnot.es/",
@@ -15116,7 +15236,7 @@
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-29/",
     "added": "2026-11-29",
-    "updated": "",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "notes",
@@ -15132,6 +15252,7 @@
   {
     "type": "App",
     "slug": "fullbleed",
+    "card": "Native Mac Markdown editor with four views.",
     "title": "FullBleed",
     "aliases": [],
     "url": "https://fullbleed.app/",
@@ -15144,7 +15265,7 @@
     "state": "active",
     "source": "https://fullbleed.app/",
     "added": "2026-12-25",
-    "updated": "",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "editor",
@@ -15160,6 +15281,7 @@
   {
     "type": "App",
     "slug": "futo-notes",
+    "card": "Private Markdown notes with encrypted sync.",
     "title": "FUTO Notes",
     "aliases": [],
     "url": "https://notes.futo.tech/",
@@ -15169,7 +15291,7 @@
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-56/",
     "added": "2026-11-29",
-    "updated": "",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "notes",
@@ -15186,6 +15308,7 @@
   {
     "type": "App",
     "slug": "ghostmd",
+    "card": "Free macOS notes app modeled on the Ghostty terminal.",
     "title": "GhostMD",
     "aliases": [],
     "url": "https://mimoo.github.io/ghostmd/",
@@ -15198,7 +15321,7 @@
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-7/",
     "added": "2026-11-29",
-    "updated": "2026-12-21",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "editor",
@@ -15214,6 +15337,7 @@
   {
     "type": "App",
     "slug": "ghostwriter",
+    "card": "Free, distraction-free editor with live preview.",
     "title": "ghostwriter",
     "aliases": [],
     "url": "https://ghostwriter.kde.org/",
@@ -15226,7 +15350,7 @@
     "state": "active",
     "source": "c:\notes",
     "added": "2026-11-22",
-    "updated": "2026-12-21",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "editor",
@@ -15241,6 +15365,7 @@
   {
     "type": "Service",
     "slug": "gitbook",
+    "card": "Online docs platform that can sync with Git.",
     "title": "GitBook",
     "aliases": [],
     "url": "https://www.gitbook.com/",
@@ -15250,7 +15375,7 @@
     "state": "active",
     "source": "resources/best-markdown-editors-linux-itsfoss",
     "added": "2026-11-29",
-    "updated": "",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "static-site",
@@ -15264,6 +15389,7 @@
   {
     "type": "Technology",
     "slug": "github-markdown-css",
+    "card": "Makes rendered Markdown look like it does on GitHub.",
     "title": "github-markdown-css",
     "aliases": [],
     "url": "https://github.com/sindresorhus/github-markdown-css",
@@ -15275,7 +15401,7 @@
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-3/",
     "added": "2026-11-29",
-    "updated": "",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "library",
@@ -15316,6 +15442,7 @@
   {
     "type": "App",
     "slug": "gitjournal",
+    "card": "Mobile-first Markdown notes kept in a Git repository.",
     "title": "GitJournal",
     "aliases": [],
     "url": "https://gitjournal.io/",
@@ -15331,7 +15458,7 @@
     "state": "active",
     "source": "https://www.noteapps.ca/",
     "added": "2026-11-29",
-    "updated": "2026-12-22",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "notes",
@@ -15349,6 +15476,7 @@
   {
     "type": "App",
     "slug": "gitwriter",
+    "card": "Mobile and Mac Markdown editor that syncs with GitHub.",
     "title": "GitWriter",
     "aliases": [],
     "url": "https://gitwriter.io/",
@@ -15358,7 +15486,7 @@
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-23/",
     "added": "2026-11-29",
-    "updated": "2026-12-21",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "editor",
@@ -15404,6 +15532,7 @@
   {
     "type": "App",
     "slug": "glyph",
+    "card": "Local-first Markdown notes app for the Mac.",
     "title": "Glyph",
     "aliases": [
       "Glyph for Mac"
@@ -15419,7 +15548,7 @@
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-20/",
     "added": "2026-11-29",
-    "updated": "2026-12-03",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "notes",
@@ -15437,6 +15566,7 @@
   {
     "type": "App",
     "slug": "gnu-emacs",
+    "card": "Free, extensible text editor for most platforms.",
     "title": "GNU Emacs",
     "aliases": [
       "Emacs"
@@ -15450,7 +15580,7 @@
     "state": "active",
     "source": "resources/org-mode",
     "added": "2026-11-29",
-    "updated": "2026-12-22",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "editor",
@@ -15468,6 +15598,7 @@
   {
     "type": "App",
     "slug": "gramax",
+    "card": "Docs editor that keeps articles as Markdown in Git.",
     "title": "Gramax",
     "aliases": [],
     "url": "https://gram.ax/",
@@ -15480,7 +15611,7 @@
     "integrations": [],
     "state": "active",
     "added": "2026-12-20",
-    "updated": "2026-12-20",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "editor",
@@ -15531,6 +15662,7 @@
   {
     "type": "Technology",
     "slug": "hal-md",
+    "card": "A personal CRM in plain Markdown files.",
     "title": "hal_md",
     "aliases": [],
     "url": "https://github.com/thephm/hal_md",
@@ -15545,7 +15677,7 @@
     "state": "active",
     "source": "personal use",
     "added": "2026-11-29",
-    "updated": "2026-12-22",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "library",
@@ -15560,6 +15692,7 @@
   {
     "type": "App",
     "slug": "haptic",
+    "card": "Local-first, private notes app for Markdown files.",
     "title": "Haptic",
     "aliases": [],
     "url": "https://www.haptic.md/",
@@ -15573,7 +15706,7 @@
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-19/",
     "added": "2026-11-29",
-    "updated": "2026-12-22",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "notes",
@@ -15589,6 +15722,7 @@
   {
     "type": "App",
     "slug": "header",
+    "card": "Mac notes and meetings in a folder of Markdown files.",
     "title": "Header",
     "aliases": [
       "HeaderNotes",
@@ -15604,7 +15738,7 @@
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-56/",
     "added": "2026-11-29",
-    "updated": "2026-12-03",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "editor",
@@ -15681,6 +15815,7 @@
   {
     "type": "App",
     "slug": "helixnotes",
+    "card": "Local notes app that keeps plain .md files.",
     "title": "HelixNotes",
     "aliases": [],
     "url": "https://helixnotes.com/",
@@ -15700,7 +15835,7 @@
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-4/",
     "added": "2026-11-29",
-    "updated": "2026-12-03",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "notes"
@@ -15712,6 +15847,7 @@
   {
     "type": "Service",
     "slug": "hermesmarkdown",
+    "card": "Browser Markdown editor for files on your device.",
     "title": "HermesMarkdown",
     "aliases": [
       "Hermes Markdown",
@@ -15729,7 +15865,7 @@
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-42/",
     "added": "2026-11-29",
-    "updated": "2026-12-12",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "editor",
@@ -15768,6 +15904,7 @@
   {
     "type": "App",
     "slug": "hexo",
+    "card": "Turns a folder of Markdown posts into a blog.",
     "title": "Hexo",
     "aliases": [],
     "url": "https://hexo.io/",
@@ -15784,7 +15921,7 @@
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-71/",
     "added": "2026-11-29",
-    "updated": "2026-12-03",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "static-site",
@@ -15859,6 +15996,7 @@
   {
     "type": "App",
     "slug": "hotdog-cms",
+    "card": "Website builder: write Markdown and publish from Git.",
     "title": "HotDog CMS",
     "aliases": [],
     "url": "https://hotdogcms.org/",
@@ -15868,7 +16006,7 @@
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-63/",
     "added": "2026-11-29",
-    "updated": "",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "static-site"
@@ -15880,6 +16018,7 @@
   {
     "type": "Technology",
     "slug": "html2text",
+    "card": "Python script that turns HTML into Markdown.",
     "title": "html2text",
     "aliases": [],
     "url": "https://github.com/aaronsw/html2text",
@@ -15891,7 +16030,7 @@
     "state": "stale",
     "source": "c:\notes",
     "added": "2026-11-22",
-    "updated": "2026-12-22",
+    "updated": "2026-12-27",
     "tags": [
       "stale",
       "tool",
@@ -15933,6 +16072,7 @@
   {
     "type": "App",
     "slug": "hydephp",
+    "card": "Laravel-based site generator for blogs and docs.",
     "title": "HydePHP",
     "aliases": [],
     "url": "https://hydephp.com/",
@@ -15949,7 +16089,7 @@
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-41/",
     "added": "2026-11-29",
-    "updated": "2026-12-22",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "static-site",
@@ -15963,6 +16103,7 @@
   {
     "type": "App",
     "slug": "hyperdeck",
+    "card": "Mac presentation app: type your slides in Markdown.",
     "title": "Hyperdeck",
     "aliases": [],
     "url": "https://hyperdeck.io/",
@@ -15975,7 +16116,7 @@
     "state": "active",
     "source": "tools/deckless",
     "added": "2026-11-29",
-    "updated": "2026-12-24",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "slides",
@@ -15988,6 +16129,7 @@
   {
     "type": "Technology",
     "slug": "hypermarkdown",
+    "card": "Proposed Markdown extension with wiki links.",
     "title": "HyperMarkdown",
     "aliases": [],
     "url": "https://hypermarkdown.org/",
@@ -15997,7 +16139,7 @@
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-42/",
     "added": "2026-11-29",
-    "updated": "",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "ai"
@@ -16009,6 +16151,7 @@
   {
     "type": "App",
     "slug": "ia-writer",
+    "card": "Minimal app for distraction-free Markdown writing.",
     "title": "iA Writer",
     "aliases": [],
     "url": "https://ia.net/writer",
@@ -16026,7 +16169,7 @@
     "state": "active",
     "source": "c:\notes",
     "added": "2026-11-22",
-    "updated": "2026-12-20",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "editor",
@@ -16045,6 +16188,7 @@
   {
     "type": "App",
     "slug": "inkdrop",
+    "card": "Markdown notes for developers, with encrypted sync.",
     "title": "Inkdrop",
     "aliases": [],
     "url": "https://www.inkdrop.app/",
@@ -16057,7 +16201,7 @@
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-10/",
     "added": "2026-11-29",
-    "updated": "2026-12-02",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "notes",
@@ -16075,6 +16219,7 @@
   {
     "type": "App",
     "slug": "inkio",
+    "card": "Mac notes app with Markdown and a local database.",
     "title": "Inkio",
     "aliases": [
       "MindBox"
@@ -16089,7 +16234,7 @@
     "state": "active",
     "source": "https://md-handbook.com/markdown-editors/",
     "added": "2026-12-07",
-    "updated": "2026-12-07",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "notes",
@@ -16135,6 +16280,7 @@
   {
     "type": "App",
     "slug": "interactive-markdown-editor-wds",
+    "card": "Practice editor from the Markdown Crash Course.",
     "title": "Interactive Markdown Editor",
     "aliases": [],
     "url": "https://blog.webdevsimplified.com/2023-06/markdown-crash-course/#interactive-markdown-editor",
@@ -16148,7 +16294,7 @@
     "state": "active",
     "source": "https://blog.webdevsimplified.com/2023-06/markdown-crash-course/#interactive-markdown-editor",
     "added": "2026-12-05",
-    "updated": "",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "editor",
@@ -16162,6 +16308,7 @@
   {
     "type": "App",
     "slug": "jade",
+    "card": "Desktop notes app for a folder of Markdown files.",
     "title": "Jade",
     "aliases": [],
     "url": "https://github.com/ianchitdas/Jade",
@@ -16174,7 +16321,7 @@
     "state": "active",
     "source": "https://github.com/ianchitdas/Jade",
     "added": "2026-12-26",
-    "updated": "",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "editor",
@@ -16227,6 +16374,7 @@
   {
     "type": "App",
     "slug": "joplin",
+    "card": "Open source Markdown notes and to-dos, with sync.",
     "title": "Joplin",
     "aliases": [],
     "url": "https://joplinapp.org/",
@@ -16245,7 +16393,7 @@
     "state": "active",
     "source": "c:\notes",
     "added": "2026-11-22",
-    "updated": "2026-12-22",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "notes",
@@ -16267,6 +16415,7 @@
   {
     "type": "App",
     "slug": "jotterpad",
+    "card": "WYSIWYG editor for writers and screenwriters.",
     "title": "JotterPad",
     "aliases": [],
     "url": "https://jotterpad.app/",
@@ -16286,7 +16435,7 @@
     "state": "active",
     "source": "c:\notes",
     "added": "2026-11-29",
-    "updated": "2026-12-26",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "editor",
@@ -16304,6 +16453,7 @@
   {
     "type": "Service",
     "slug": "jottit",
+    "card": "2007 web service for making simple Markdown websites.",
     "title": "Jottit",
     "aliases": [],
     "url": "https://jottit.com/",
@@ -16316,7 +16466,7 @@
     "state": "broken",
     "source": "c:\notes",
     "added": "2026-11-22",
-    "updated": "2026-11-22",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "web",
@@ -16329,6 +16479,7 @@
   {
     "type": "App",
     "slug": "kanwas",
+    "card": "Shared canvas for a team and an AI agent.",
     "title": "Kanwas",
     "aliases": [],
     "url": "https://kanwas.ai/",
@@ -16345,7 +16496,7 @@
     "state": "active",
     "source": "personal use",
     "added": "2026-12-12",
-    "updated": "",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "typescript",
@@ -16361,6 +16512,7 @@
   {
     "type": "App",
     "slug": "keenwrite",
+    "card": "Markdown editor for long documents and typeset PDFs.",
     "title": "KeenWrite",
     "aliases": [],
     "url": "https://keenwrite.com/",
@@ -16373,7 +16525,7 @@
     "integrations": [],
     "state": "active",
     "added": "2026-12-07",
-    "updated": "2026-12-07",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "editor",
@@ -16390,6 +16542,7 @@
   {
     "type": "App",
     "slug": "kept",
+    "card": "Archives your AI chats as plain Markdown files.",
     "title": "Kept",
     "aliases": [],
     "url": "https://kept.work/",
@@ -16402,7 +16555,7 @@
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-37/",
     "added": "2026-11-29",
-    "updated": "2026-12-03",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "ai",
@@ -16419,6 +16572,7 @@
   {
     "type": "App",
     "slug": "keyboard-maestro",
+    "card": "Mac automation app that can wrap text in Markdown.",
     "title": "Keyboard Maestro",
     "aliases": [],
     "url": "https://www.keyboardmaestro.com/",
@@ -16434,7 +16588,7 @@
     "state": "active",
     "source": "resources/learning-markdown",
     "added": "2026-11-29",
-    "updated": "2026-12-03",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "macos",
@@ -16477,6 +16631,7 @@
   {
     "type": "Service",
     "slug": "kinetic-notes",
+    "card": "Notes that come back for review on a schedule.",
     "title": "Kinetic Notes",
     "aliases": [],
     "url": "https://kinetic-notes.com/",
@@ -16488,7 +16643,7 @@
     "integrations": [],
     "state": "active",
     "added": "2026-12-08",
-    "updated": "",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "notes",
@@ -16617,6 +16772,7 @@
   {
     "type": "App",
     "slug": "kuku",
+    "card": "Mac Markdown editor for a local folder of .md files.",
     "title": "Kuku",
     "aliases": [],
     "url": "https://www.kuku.mom/",
@@ -16634,7 +16790,7 @@
     "state": "active",
     "source": "https://www.producthunt.com/products/kuku",
     "added": "2026-12-12",
-    "updated": "",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "editor",
@@ -16651,6 +16807,7 @@
   {
     "type": "App",
     "slug": "landslide",
+    "card": "Python tool that turns Markdown into HTML5 slides.",
     "title": "Landslide",
     "aliases": [],
     "url": "https://github.com/adamzap/landslide",
@@ -16660,7 +16817,7 @@
     "state": "stale",
     "source": "resources/markdown-101-ramsl",
     "added": "2026-11-29",
-    "updated": "2026-12-22",
+    "updated": "2026-12-27",
     "tags": [
       "stale",
       "tool",
@@ -16675,6 +16832,7 @@
   {
     "type": "App",
     "slug": "leaf-note",
+    "card": "Encrypted Markdown notes for Android, with cloud sync.",
     "title": "Leaf Note",
     "aliases": [],
     "url": "https://play.google.com/store/apps/details?id=me.shouheng.leafnote",
@@ -16686,7 +16844,7 @@
     "state": "active",
     "source": "https://www.noteapps.ca/",
     "added": "2026-11-29",
-    "updated": "",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "notes",
@@ -16699,6 +16857,7 @@
   {
     "type": "Service",
     "slug": "leanpub",
+    "card": "Write, publish, and sell ebooks and courses.",
     "title": "Leanpub",
     "aliases": [],
     "url": "https://leanpub.com/",
@@ -16708,7 +16867,7 @@
     "state": "active",
     "source": "c:\notes",
     "added": "2026-11-29",
-    "updated": "",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "web",
@@ -16721,6 +16880,7 @@
   {
     "type": "App",
     "slug": "leif",
+    "card": "Apple notes app that keeps plain .md files.",
     "title": "Leif",
     "aliases": [
       "Leif Markdown"
@@ -16738,7 +16898,7 @@
     "state": "active",
     "source": "https://leif.md/",
     "added": "2026-12-07",
-    "updated": "2026-12-07",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "notes",
@@ -16790,6 +16950,7 @@
   {
     "type": "Technology",
     "slug": "libsoldout",
+    "card": "Small Markdown parser in C, first called Upskirt.",
     "title": "libsoldout",
     "aliases": [
       "Upskirt",
@@ -16805,7 +16966,7 @@
     "state": "stale",
     "source": "tools/sundown",
     "added": "2026-12-23",
-    "updated": "",
+    "updated": "2026-12-27",
     "tags": [
       "stale",
       "tool",
@@ -16820,6 +16981,7 @@
   {
     "type": "App",
     "slug": "linkedin-md",
+    "card": "Converts a LinkedIn data export into Markdown.",
     "title": "linkedin_md",
     "aliases": [],
     "url": "https://github.com/thephm/linkedin_md",
@@ -16834,7 +16996,7 @@
     "state": "active",
     "source": "personal use",
     "added": "2026-11-29",
-    "updated": "2026-12-22",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "converter",
@@ -16849,6 +17011,7 @@
   {
     "type": "Technology",
     "slug": "lobster-js",
+    "card": "JavaScript library for an extended Markdown.",
     "title": "Lobster.js",
     "aliases": [],
     "url": "https://hacknock.github.io/lobsterjs/",
@@ -16861,7 +17024,7 @@
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-5/",
     "added": "2026-11-29",
-    "updated": "2026-12-22",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "library",
@@ -16877,6 +17040,7 @@
   {
     "type": "App",
     "slug": "localeditor",
+    "card": "Mac workspace for notes, sketches, and code.",
     "title": "LocalEditor",
     "aliases": [],
     "url": "https://localeditor.app/",
@@ -16886,7 +17050,7 @@
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-47/",
     "added": "2026-11-29",
-    "updated": "",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "notes",
@@ -16900,6 +17064,7 @@
   {
     "type": "App",
     "slug": "logseq",
+    "card": "Open source outliner that stores pages as Markdown.",
     "title": "Logseq",
     "aliases": [],
     "url": "https://logseq.com/",
@@ -16909,7 +17074,7 @@
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-49/",
     "added": "2026-11-29",
-    "updated": "2026-12-10",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "notes",
@@ -16973,6 +17138,7 @@
   {
     "type": "App",
     "slug": "lydie",
+    "card": "Writing app for a folder of Markdown, alone or shared.",
     "title": "Lydie",
     "aliases": [],
     "url": "https://lydie.co/",
@@ -16982,7 +17148,7 @@
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-68/",
     "added": "2026-11-29",
-    "updated": "",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "editor",
@@ -16996,6 +17162,7 @@
   {
     "type": "App",
     "slug": "macdown",
+    "card": "Free Markdown editor for macOS with live preview.",
     "title": "MacDown",
     "aliases": [],
     "url": "https://macdown.uranusjr.com/",
@@ -17005,7 +17172,7 @@
     "state": "stale",
     "source": "https://md-handbook.com/blog/markdown-link-no-11/",
     "added": "2026-11-29",
-    "updated": "2026-12-22",
+    "updated": "2026-12-27",
     "tags": [
       "stale",
       "tool",
@@ -17021,6 +17188,7 @@
   {
     "type": "App",
     "slug": "macdown-3000",
+    "card": "MacDown, continued and kept current for new Macs.",
     "title": "MacDown 3000",
     "aliases": [],
     "url": "https://macdown.app/",
@@ -17032,7 +17200,7 @@
     "integrations": [],
     "state": "active",
     "added": "2026-12-07",
-    "updated": "2026-12-07",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "editor",
@@ -17047,6 +17215,7 @@
   {
     "type": "App",
     "slug": "macmd-viewer",
+    "card": "Mac Markdown reader with Quick Look and Mermaid.",
     "title": "MacMD Viewer",
     "aliases": [],
     "url": "https://macmdviewer.com/",
@@ -17056,7 +17225,7 @@
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-55/",
     "added": "2026-11-29",
-    "updated": "",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "macos",
@@ -17091,6 +17260,7 @@
   {
     "type": "App",
     "slug": "mailmate",
+    "card": "Keyboard-first IMAP email client for the Mac.",
     "title": "MailMate",
     "aliases": [],
     "url": "https://freron.com/",
@@ -17108,7 +17278,7 @@
     "state": "active",
     "source": "https://brettterpstra.com/2026/12/01/bretts-favorites-2026/",
     "added": "2026-12-04",
-    "updated": "2026-12-24",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "macos",
@@ -17121,6 +17291,7 @@
   {
     "type": "App",
     "slug": "makko",
+    "card": "Static site generator for quick personal blogs.",
     "title": "Makko",
     "aliases": [],
     "url": "https://makko.starlightnet.work/",
@@ -17130,7 +17301,7 @@
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-11/",
     "added": "2026-11-29",
-    "updated": "",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "static-site"
@@ -17239,6 +17410,7 @@
   {
     "type": "App",
     "slug": "mark-my-words",
+    "card": "Small Linux Markdown editor with a side preview.",
     "title": "Mark My Words",
     "aliases": [],
     "url": "https://github.com/voldyman/MarkMyWords",
@@ -17248,7 +17420,7 @@
     "state": "stale",
     "source": "resources/best-markdown-editors-linux-itsfoss",
     "added": "2026-11-29",
-    "updated": "2026-12-22",
+    "updated": "2026-12-27",
     "tags": [
       "stale",
       "tool",
@@ -17263,6 +17435,7 @@
   {
     "type": "App",
     "slug": "mark-us-down",
+    "card": "Small, fast Markdown editor with live preview.",
     "title": "Mark Us Down",
     "aliases": [
       "Mark-us-Down"
@@ -17279,7 +17452,7 @@
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-25/",
     "added": "2026-11-29",
-    "updated": "2026-12-23",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "editor",
@@ -17298,6 +17471,7 @@
   {
     "type": "App",
     "slug": "marka",
+    "card": "Markdown viewer and editor with themes.",
     "title": "Marka",
     "aliases": [],
     "url": "https://marka.webcms.lu/",
@@ -17307,7 +17481,7 @@
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-35/",
     "added": "2026-11-29",
-    "updated": "",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "editor",
@@ -17324,6 +17498,7 @@
   {
     "type": "App",
     "slug": "marka-md",
+    "card": "Local-first editor that can bundle notes for AI.",
     "title": "marka.md",
     "aliases": [],
     "url": "https://markamd.vercel.app/",
@@ -17333,7 +17508,7 @@
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-36/",
     "added": "2026-11-29",
-    "updated": "",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "editor",
@@ -17408,6 +17583,7 @@
   {
     "type": "Technology",
     "slug": "markdig",
+    "card": "Fast, extensible Markdown processor for .NET.",
     "title": "Markdig",
     "aliases": [],
     "url": "https://github.com/xoofx/markdig",
@@ -17419,7 +17595,7 @@
     "state": "active",
     "source": "c:\notes",
     "added": "2026-11-22",
-    "updated": "2026-11-29",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "library",
@@ -17434,6 +17610,7 @@
   {
     "type": "Technology",
     "slug": "markdoc",
+    "card": "Stripe's Markdown-based system for docs sites.",
     "title": "Markdoc",
     "aliases": [],
     "url": "https://markdoc.io/",
@@ -17445,7 +17622,7 @@
     "state": "active",
     "source": "c:\notes",
     "added": "2026-11-22",
-    "updated": "2026-11-24",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "docs",
@@ -17459,6 +17636,7 @@
   {
     "type": "App",
     "slug": "markdown-here",
+    "card": "Browser extension for writing email in Markdown.",
     "title": "Markdown Here",
     "aliases": [],
     "url": "https://github.com/adam-p/markdown-here",
@@ -17470,7 +17648,7 @@
     "state": "active",
     "source": "resources/best-markdown-editors-linux-itsfoss",
     "added": "2026-11-29",
-    "updated": "2026-12-19",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "converter",
@@ -17485,6 +17663,7 @@
   {
     "type": "Technology",
     "slug": "markdown-it",
+    "card": "Fast JavaScript Markdown parser with plugins.",
     "title": "markdown-it",
     "aliases": [],
     "url": "https://github.com/markdown-it/markdown-it",
@@ -17496,7 +17675,7 @@
     "state": "active",
     "source": "c:\notes",
     "added": "2026-11-22",
-    "updated": "2026-12-06",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "cli",
@@ -17513,6 +17692,7 @@
   {
     "type": "App",
     "slug": "markdown-link-assistant",
+    "card": "VS Code extension that turns a URL into a titled link.",
     "title": "Markdown Link Assistant",
     "aliases": [],
     "url": "https://marketplace.visualstudio.com/items?itemName=phine-apps.markdown-link-assistant",
@@ -17527,7 +17707,7 @@
     "state": "active",
     "source": "https://marketplace.visualstudio.com/items?itemName=phine-apps.markdown-link-assistant",
     "added": "2026-12-26",
-    "updated": "",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "free",
@@ -17541,6 +17721,7 @@
   {
     "type": "Service",
     "slug": "markdown-lipsum",
+    "card": "Generates placeholder text as Markdown.",
     "title": "Markdown Lipsum",
     "aliases": [
       "md-lipsum"
@@ -17554,7 +17735,7 @@
     "state": "active",
     "source": "https://brettterpstra.com/2026/12/01/bretts-favorites-2026/",
     "added": "2026-12-04",
-    "updated": "",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "web",
@@ -17567,6 +17748,7 @@
   {
     "type": "App",
     "slug": "markdown-live-preview",
+    "card": "Free web page: Markdown on the left, result on the right.",
     "title": "Markdown Live Preview",
     "aliases": [],
     "url": "https://markdownlivepreview.com/",
@@ -17578,7 +17760,7 @@
     "state": "active",
     "source": "resources/how-to-use-markdown",
     "added": "2026-11-29",
-    "updated": "2026-12-10",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "editor",
@@ -17689,6 +17871,7 @@
   {
     "type": "App",
     "slug": "markdown-outliner",
+    "card": "Adds collapsible sections to VS Code's preview.",
     "title": "Markdown Outliner",
     "aliases": [],
     "url": "https://github.com/timabell/vscode-markdown-outliner",
@@ -17700,7 +17883,7 @@
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-22/",
     "added": "2026-11-29",
-    "updated": "2026-12-24",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "open-source"
@@ -17740,6 +17923,7 @@
   {
     "type": "App",
     "slug": "markdown-reader-and-editor",
+    "card": "Offline Markdown reader and editor for Android.",
     "title": "Markdown Reader & Editor",
     "aliases": [
       "Markdown Reader and Editor"
@@ -17752,7 +17936,7 @@
     "integrations": [],
     "state": "active",
     "added": "2026-12-09",
-    "updated": "",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "editor",
@@ -17766,6 +17950,7 @@
   {
     "type": "App",
     "slug": "markdown-reader-arinav",
+    "card": "Android Markdown reader, editor, and converter.",
     "title": "Markdown- Reader",
     "aliases": [
       "Markdown- Reader & Viewer Edit",
@@ -17782,7 +17967,7 @@
     "state": "active",
     "featured": false,
     "added": "2026-12-09",
-    "updated": "",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "editor",
@@ -17824,6 +18009,7 @@
   {
     "type": "Technology",
     "slug": "markdown-to-pdf",
+    "card": "GitHub Action that turns Markdown or Word into PDF.",
     "title": "markdown-to-pdf (GitHub Action)",
     "aliases": [],
     "url": "https://bryanpaget.com/markdown-to-pdf/",
@@ -17835,7 +18021,7 @@
     "state": "active",
     "source": "c:\notes",
     "added": "2026-11-29",
-    "updated": "2026-12-06",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "converter",
@@ -17848,6 +18034,7 @@
   {
     "type": "Technology",
     "slug": "markdowndb",
+    "card": "Turns a folder of Markdown into data you can query.",
     "title": "MarkdownDB",
     "aliases": [],
     "url": "https://markdowndb.com/",
@@ -17861,7 +18048,7 @@
     "state": "active",
     "source": "tools/flowershow",
     "added": "2026-11-29",
-    "updated": "2026-12-22",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "library",
@@ -17878,13 +18065,14 @@
   {
     "type": "App",
     "slug": "markdownlint",
+    "card": "Style and consistency checker for Markdown files.",
     "title": "markdownlint",
     "aliases": [],
     "url": "https://github.com/DavidAnson/markdownlint",
     "state": "active",
     "source": "personal use",
     "added": "2026-11-22",
-    "updated": "2026-12-22",
+    "updated": "2026-12-27",
     "organizations": [],
     "people": [
       "david-anson"
@@ -17904,6 +18092,7 @@
   {
     "type": "App",
     "slug": "markdownmate",
+    "card": "Free Markdown notes for Mac and Ubuntu.",
     "title": "MarkdownMate",
     "aliases": [],
     "url": "https://markdownmate.homielab.com/",
@@ -17917,7 +18106,7 @@
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-38/",
     "added": "2026-11-29",
-    "updated": "2026-12-23",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "editor",
@@ -18017,6 +18206,7 @@
   {
     "type": "Service",
     "slug": "markdownutils",
+    "card": "Nine free Markdown tools on one website.",
     "title": "md/utils",
     "aliases": [
       "Markdown Utils"
@@ -18029,7 +18219,7 @@
     "state": "active",
     "featured": false,
     "added": "2026-12-11",
-    "updated": "",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "web",
@@ -18041,6 +18231,7 @@
   {
     "type": "Service",
     "slug": "markdownutils-diff",
+    "card": "Free web page that compares two Markdown files.",
     "title": "Markdown Utils Diff",
     "aliases": [],
     "url": "https://markdownutils.com/markdown-diff/",
@@ -18050,7 +18241,7 @@
     "state": "active",
     "source": "c:\notes",
     "added": "2026-11-29",
-    "updated": "2026-12-11",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "web",
@@ -18063,6 +18254,7 @@
   {
     "type": "App",
     "slug": "markdownviewer",
+    "card": "Free web app to read, edit, and convert Markdown.",
     "title": "MarkdownViewer",
     "aliases": [
       "Markdown Viewer"
@@ -18076,7 +18268,7 @@
     "state": "active",
     "featured": false,
     "added": "2026-12-18",
-    "updated": "",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "editor",
@@ -18091,6 +18283,7 @@
   {
     "type": "App",
     "slug": "marked",
+    "card": "Mac app for Markdown preview, proofing, and export.",
     "title": "Marked",
     "aliases": [
       "Marked 3",
@@ -18107,7 +18300,7 @@
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-68/",
     "added": "2026-11-29",
-    "updated": "2026-12-23",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "macos",
@@ -18120,6 +18313,7 @@
   {
     "type": "Technology",
     "slug": "marked-js",
+    "card": "Fast Markdown compiler for JavaScript.",
     "title": "Marked",
     "aliases": [
       "marked.js"
@@ -18133,7 +18327,7 @@
     "state": "active",
     "source": "resources/whats-up-with-markdown",
     "added": "2026-11-29",
-    "updated": "2026-12-23",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "library",
@@ -18149,6 +18343,7 @@
   {
     "type": "App",
     "slug": "marked-ql",
+    "card": "Shows rendered Markdown in the Mac's Quick Look.",
     "title": "Marked QL",
     "aliases": [],
     "url": "https://markedapp.com/ql/",
@@ -18162,7 +18357,7 @@
     "state": "active",
     "source": "https://brettterpstra.com/2026/12/01/bretts-favorites-2026/",
     "added": "2026-12-04",
-    "updated": "2026-12-24",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "renderer",
@@ -18176,6 +18371,7 @@
   {
     "type": "Service",
     "slug": "marked-share",
+    "card": "Web service for publishing Markdown documents.",
     "title": "Marked Share",
     "aliases": [],
     "url": "https://share.markedapp.com/",
@@ -18187,7 +18383,7 @@
     "state": "active",
     "source": "https://brettterpstra.com/2026/12/01/bretts-favorites-2026/",
     "added": "2026-12-04",
-    "updated": "",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "web",
@@ -18200,6 +18396,7 @@
   {
     "type": "App",
     "slug": "markedit",
+    "card": "Mac Markdown editor that feels like TextEdit.",
     "title": "MarkEdit",
     "aliases": [],
     "url": "https://github.com/MarkEdit-app/MarkEdit",
@@ -18211,7 +18408,7 @@
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-5/",
     "added": "2026-11-29",
-    "updated": "2026-12-24",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "editor",
@@ -18228,6 +18425,7 @@
   {
     "type": "App",
     "slug": "markitdown",
+    "card": "Converts Office files, PDFs, and more into Markdown.",
     "title": "MarkItDown",
     "aliases": [],
     "url": "https://github.com/microsoft/markitdown",
@@ -18241,7 +18439,7 @@
     "state": "active",
     "source": "c:\notes",
     "added": "2026-11-22",
-    "updated": "2026-12-20",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "converter",
@@ -18259,6 +18457,7 @@
   {
     "type": "App",
     "slug": "markjason",
+    "card": "Fast Mac editor for Markdown, JSON, and other text.",
     "title": "Markjason",
     "aliases": [],
     "url": "https://markjason.sh/",
@@ -18270,7 +18469,7 @@
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-11/",
     "added": "2026-11-29",
-    "updated": "2026-12-24",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "editor",
@@ -18307,6 +18506,7 @@
   {
     "type": "App",
     "slug": "markmello",
+    "card": "Fast Markdown reader with an optional edit mode.",
     "title": "MarkMello",
     "aliases": [],
     "url": "https://github.com/dartdavros/MarkMello",
@@ -18316,7 +18516,7 @@
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-29/",
     "added": "2026-11-29",
-    "updated": "",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "open-source"
@@ -18353,6 +18553,7 @@
   {
     "type": "App",
     "slug": "marknote-android",
+    "card": "Open source Markdown notes app for Android.",
     "title": "MarkNote",
     "aliases": [],
     "url": "https://github.com/Shouheng88/MarkNote",
@@ -18364,7 +18565,7 @@
     "state": "stale",
     "source": "https://www.noteapps.ca/",
     "added": "2026-11-29",
-    "updated": "2026-12-22",
+    "updated": "2026-12-27",
     "tags": [
       "stale",
       "tool",
@@ -18379,6 +18580,7 @@
   {
     "type": "App",
     "slug": "markor",
+    "card": "Light Android editor for Markdown and todo.txt.",
     "title": "Markor",
     "aliases": [],
     "url": "https://github.com/gsantner/markor",
@@ -18390,7 +18592,7 @@
     "state": "active",
     "source": "c:\notes",
     "added": "2026-11-29",
-    "updated": "2026-12-10",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "editor",
@@ -18429,6 +18631,7 @@
   {
     "type": "App",
     "slug": "markpad",
+    "card": "Light, tabbed Markdown editor to replace Notepad.",
     "title": "Markpad",
     "aliases": [
       "MarkPad"
@@ -18443,7 +18646,7 @@
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-27/",
     "added": "2026-11-29",
-    "updated": "2026-12-12",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "editor",
@@ -18460,6 +18663,7 @@
   {
     "type": "App",
     "slug": "markschrift",
+    "card": "Plain-text workspace for Apple devices and the web.",
     "title": "MarkSchrift",
     "aliases": [],
     "url": "https://markschrift.com/",
@@ -18471,7 +18675,7 @@
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-52/",
     "added": "2026-11-29",
-    "updated": "2026-12-24",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "editor",
@@ -18489,6 +18693,7 @@
   {
     "type": "App",
     "slug": "markset",
+    "card": "Menu bar app for Markdown previews in Finder.",
     "title": "Markset",
     "aliases": [],
     "url": "https://www.markset.app/",
@@ -18500,7 +18705,7 @@
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-25/",
     "added": "2026-11-29",
-    "updated": "2026-12-24",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "renderer",
@@ -18550,6 +18755,7 @@
   {
     "type": "App",
     "slug": "marktext",
+    "card": "Desktop Markdown editor that renders as you type.",
     "title": "MarkText",
     "aliases": [
       "Mark Text"
@@ -18564,7 +18770,7 @@
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-23/",
     "added": "2026-11-29",
-    "updated": "2026-12-23",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "editor",
@@ -18603,6 +18809,7 @@
   {
     "type": "App",
     "slug": "markview",
+    "card": "Free desktop app for reading Markdown files.",
     "title": "MarkView",
     "aliases": [],
     "url": "https://markview.io/",
@@ -18612,7 +18819,7 @@
     "state": "active",
     "source": "c:\notes",
     "added": "2026-11-29",
-    "updated": "",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "renderer",
@@ -18651,6 +18858,7 @@
   {
     "type": "Technology",
     "slug": "markwon",
+    "card": "Android library that shows Markdown as native text.",
     "title": "Markwon",
     "aliases": [],
     "url": "https://github.com/noties/Markwon",
@@ -18660,7 +18868,7 @@
     "state": "stale",
     "source": "c:\notes",
     "added": "2026-11-22",
-    "updated": "2026-12-22",
+    "updated": "2026-12-27",
     "tags": [
       "stale",
       "tool",
@@ -18711,6 +18919,7 @@
   {
     "type": "App",
     "slug": "marsedit",
+    "card": "Mac app for writing and publishing blog posts.",
     "title": "MarsEdit",
     "aliases": [],
     "url": "https://redsweater.com/marsedit/",
@@ -18727,7 +18936,7 @@
     "state": "active",
     "source": "resources/markdown-licensing",
     "added": "2026-11-29",
-    "updated": "2026-12-23",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "editor",
@@ -18741,6 +18950,7 @@
   {
     "type": "App",
     "slug": "marxico",
+    "card": "Markdown editor that stores and syncs in Evernote.",
     "title": "Marxico",
     "aliases": [],
     "url": "https://marxi.co",
@@ -18753,7 +18963,7 @@
     "state": "stale",
     "source": "https://marxi.co",
     "added": "2026-12-23",
-    "updated": "",
+    "updated": "2026-12-27",
     "tags": [
       "stale",
       "tool",
@@ -18769,6 +18979,7 @@
   {
     "type": "App",
     "slug": "masscode",
+    "card": "Local code snippets, Markdown notes, and diagrams.",
     "title": "massCode",
     "aliases": [],
     "url": "https://masscode.io/",
@@ -18783,7 +18994,7 @@
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-63/",
     "added": "2026-11-29",
-    "updated": "2026-12-23",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "notes",
@@ -18803,6 +19014,7 @@
   {
     "type": "App",
     "slug": "material-for-mkdocs",
+    "card": "Theme that turns Markdown into a searchable docs site.",
     "title": "Material for MkDocs",
     "aliases": [],
     "url": "https://squidfunk.github.io/mkdocs-material/",
@@ -18816,7 +19028,7 @@
     "state": "active",
     "source": "resources/yaml",
     "added": "2026-11-29",
-    "updated": "2026-12-06",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "static-site",
@@ -18829,6 +19041,7 @@
   {
     "type": "App",
     "slug": "md-studio",
+    "card": "Free Markdown editor for Windows, macOS, and Linux.",
     "title": "MD Studio",
     "aliases": [],
     "url": "https://releases.jonbarnes.dev/md-studio/",
@@ -18840,7 +19053,7 @@
     "state": "active",
     "source": "c:\notes",
     "added": "2026-11-29",
-    "updated": "2026-12-23",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "editor",
@@ -18880,6 +19093,7 @@
   {
     "type": "Service",
     "slug": "mdconvert-diff",
+    "card": "Compares two Markdown documents side by side, free.",
     "title": "MDConvert Markdown Diff",
     "aliases": [],
     "url": "https://mdconvert.app/diff",
@@ -18889,7 +19103,7 @@
     "state": "active",
     "source": "c:\notes",
     "added": "2026-11-29",
-    "updated": "",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "web",
@@ -18902,6 +19116,7 @@
   {
     "type": "App",
     "slug": "mddoco",
+    "card": "Combines a folder of Markdown into one document.",
     "title": "mddoco",
     "aliases": [],
     "url": "https://mddoco.massyn.net/",
@@ -18914,7 +19129,7 @@
     "state": "active",
     "source": "https://github.com/massyn/mddoco",
     "added": "2026-12-26",
-    "updated": "",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "converter",
@@ -18971,6 +19186,7 @@
   {
     "type": "App",
     "slug": "mdl",
+    "card": "Markdown style checker written in Ruby.",
     "title": "markdownlint",
     "aliases": [
       "mdl"
@@ -18982,7 +19198,7 @@
     "state": "active",
     "source": "tools/markdownlint",
     "added": "2026-11-29",
-    "updated": "2026-12-22",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "linter",
@@ -18997,6 +19213,7 @@
   {
     "type": "App",
     "slug": "mdnote",
+    "card": "WYSIWYG Markdown editor for Android and Windows.",
     "title": "mdNote",
     "aliases": [],
     "url": "https://alekseychan.github.io/mdNote/",
@@ -19006,7 +19223,7 @@
     "state": "stale",
     "source": "c:\notes",
     "added": "2026-11-29",
-    "updated": "2026-12-22",
+    "updated": "2026-12-27",
     "tags": [
       "stale",
       "tool",
@@ -19072,6 +19289,7 @@
   {
     "type": "App",
     "slug": "mdvedit",
+    "card": "Markdown editor for Android, iPhone, and iPad.",
     "title": "Markdown Editor & MD Viewer",
     "aliases": [
       "MDVEdit",
@@ -19088,7 +19306,7 @@
     "integrations": [],
     "state": "active",
     "added": "2026-12-08",
-    "updated": "",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "editor",
@@ -19105,6 +19323,7 @@
   {
     "type": "Technology",
     "slug": "mdx",
+    "card": "Markdown with JSX, for components in your content.",
     "title": "MDX",
     "aliases": [],
     "url": "https://mdxjs.com/",
@@ -19121,7 +19340,7 @@
     "state": "active",
     "source": "tools/docusaurus",
     "added": "2026-11-29",
-    "updated": "2026-12-22",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "library",
@@ -19134,6 +19353,7 @@
   {
     "type": "App",
     "slug": "memos",
+    "card": "A notes app you run on your own server.",
     "title": "Memos",
     "aliases": [],
     "url": "https://usememos.com/",
@@ -19147,7 +19367,7 @@
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-27/",
     "added": "2026-11-29",
-    "updated": "2026-12-11",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "notes",
@@ -19162,6 +19382,7 @@
   {
     "type": "App",
     "slug": "mentis",
+    "card": "Notes, PDFs, tasks, and a journal as ordinary files.",
     "title": "Mentis",
     "aliases": [],
     "url": "https://mentis.ink/",
@@ -19174,7 +19395,7 @@
     "state": "active",
     "source": "https://mentis.ink/",
     "added": "2026-12-24",
-    "updated": "",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "editor",
@@ -19197,6 +19418,7 @@
   {
     "type": "App",
     "slug": "meread",
+    "card": "Previews Markdown the way GitHub will display it.",
     "title": "MEREAD",
     "aliases": [],
     "url": "https://meread.samake.se",
@@ -19210,7 +19432,7 @@
     "featured": false,
     "source": "https://meread.samake.se",
     "added": "2026-12-24",
-    "updated": "",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "renderer",
@@ -19229,6 +19451,7 @@
   {
     "type": "App",
     "slug": "merge2md",
+    "card": "Combines text files into one Markdown file.",
     "title": "merge2md",
     "aliases": [],
     "url": "https://ms-soft.jp/en/tools/merge2md/",
@@ -19240,7 +19463,7 @@
     "state": "active",
     "source": "c:\notes",
     "added": "2026-11-29",
-    "updated": "2026-12-20",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "converter",
@@ -19254,6 +19477,7 @@
   {
     "type": "App",
     "slug": "mermaid",
+    "card": "Diagrams and charts written as text in code blocks.",
     "title": "Mermaid",
     "aliases": [],
     "url": "https://mermaid.js.org/",
@@ -19261,7 +19485,7 @@
     "featured": false,
     "source": "personal use",
     "added": "2026-11-22",
-    "updated": "2026-12-22",
+    "updated": "2026-12-27",
     "organizations": [],
     "people": [],
     "integrations": [],
@@ -19279,6 +19503,7 @@
   {
     "type": "Technology",
     "slug": "message-md",
+    "card": "Python library that converts messages to Markdown.",
     "title": "message_md",
     "aliases": [],
     "url": "https://github.com/thephm/message_md",
@@ -19290,7 +19515,7 @@
     "state": "active",
     "source": "personal use",
     "added": "2026-11-29",
-    "updated": "2026-12-22",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "library",
@@ -19305,6 +19530,7 @@
   {
     "type": "App",
     "slug": "metn",
+    "card": "Native Mac editor for your folders of .md files.",
     "title": "Metn",
     "aliases": [],
     "url": "https://metn.app/",
@@ -19319,7 +19545,7 @@
     "state": "active",
     "source": "personal use",
     "added": "2026-12-11",
-    "updated": "2026-12-23",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "editor",
@@ -19335,6 +19561,7 @@
   {
     "type": "App",
     "slug": "miaoyan",
+    "card": "Light Markdown notebook for Mac, iPhone, and iPad.",
     "title": "MiaoYan",
     "aliases": [],
     "url": "https://miaoyan.app/",
@@ -19349,7 +19576,7 @@
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-6/",
     "added": "2026-11-29",
-    "updated": "2026-12-23",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "notes",
@@ -19366,6 +19593,7 @@
   {
     "type": "Technology",
     "slug": "micromark",
+    "card": "Small, safe CommonMark parser for JavaScript.",
     "title": "micromark",
     "aliases": [],
     "url": "https://github.com/micromark/micromark",
@@ -19377,7 +19605,7 @@
     "state": "active",
     "source": "tools/markdownlint",
     "added": "2026-11-29",
-    "updated": "",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "library",
@@ -19391,6 +19619,7 @@
   {
     "type": "Technology",
     "slug": "milkdown",
+    "card": "Framework for building WYSIWYG Markdown editors.",
     "title": "Milkdown",
     "aliases": [],
     "url": "https://milkdown.dev/",
@@ -19400,7 +19629,7 @@
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-15/",
     "added": "2026-11-29",
-    "updated": "",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "library",
@@ -19439,6 +19668,7 @@
   {
     "type": "App",
     "slug": "minoo",
+    "card": "Minimal Markdown notes that sync without a server.",
     "title": "Minoo",
     "aliases": [],
     "url": "https://github.com/ScepticDope/Minoo",
@@ -19448,7 +19678,7 @@
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-46/",
     "added": "2026-11-29",
-    "updated": "",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "notes",
@@ -19461,6 +19691,7 @@
   {
     "type": "App",
     "slug": "mixplorer",
+    "card": "Android file manager that can open .md files.",
     "title": "MiXplorer",
     "aliases": [],
     "url": "https://www.mixplorer.com/",
@@ -19470,7 +19701,7 @@
     "state": "active",
     "source": "c:\notes",
     "added": "2026-11-22",
-    "updated": "",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "android",
@@ -19512,6 +19743,7 @@
   {
     "type": "App",
     "slug": "mkeditor",
+    "card": "Markdown editor with live preview, web or desktop.",
     "title": "MKEditor",
     "aliases": [],
     "url": "https://versyxdigital.github.io/mkeditor/web/",
@@ -19521,7 +19753,7 @@
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-13/",
     "added": "2026-11-29",
-    "updated": "",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "editor",
@@ -19535,6 +19767,7 @@
   {
     "type": "App",
     "slug": "monoleaf",
+    "card": "Edits .md files with comments and tracked changes.",
     "title": "Monoleaf",
     "aliases": [],
     "url": "https://github.com/vibingbiochemist/Monoleaf",
@@ -19544,7 +19777,7 @@
     "state": "active",
     "source": "c:\notes",
     "added": "2026-11-29",
-    "updated": "",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "editor",
@@ -19559,6 +19792,7 @@
   {
     "type": "App",
     "slug": "mote",
+    "card": "Floating Mac notes that can use your Obsidian vault.",
     "title": "Mote",
     "aliases": [],
     "url": "https://www.getmote.md/",
@@ -19568,7 +19802,7 @@
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-66/",
     "added": "2026-11-29",
-    "updated": "",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "notes",
@@ -19582,6 +19816,7 @@
   {
     "type": "App",
     "slug": "mud",
+    "card": "Markdown viewer for macOS that flips to the source.",
     "title": "Mud",
     "aliases": [],
     "url": "https://apps.josephpearson.org/mud/",
@@ -19593,7 +19828,7 @@
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-22/",
     "added": "2026-11-29",
-    "updated": "2026-12-24",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "macos",
@@ -19608,6 +19843,7 @@
   {
     "type": "Technology",
     "slug": "multimarkdown",
+    "card": "Markdown plus tables, footnotes, and citations.",
     "title": "MultiMarkdown",
     "aliases": [],
     "url": "https://fletcherpenney.net/multimarkdown/",
@@ -19619,7 +19855,7 @@
     "state": "active",
     "source": "c:\notes",
     "added": "2026-11-22",
-    "updated": "2026-11-24",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "cli",
@@ -19633,6 +19869,7 @@
   {
     "type": "App",
     "slug": "multimarkdown-composer",
+    "card": "Mac and iOS text editor built around MultiMarkdown.",
     "title": "MultiMarkdown Composer",
     "aliases": [],
     "url": "https://multimarkdown.com/",
@@ -19644,7 +19881,7 @@
     "state": "stale",
     "source": "people/fletcher-penney",
     "added": "2026-11-29",
-    "updated": "2026-12-22",
+    "updated": "2026-12-27",
     "tags": [
       "stale",
       "tool",
@@ -19660,6 +19897,7 @@
   {
     "type": "App",
     "slug": "mweb",
+    "card": "Markdown notes for Mac and iOS that can publish a blog.",
     "title": "MWeb",
     "aliases": [],
     "url": "https://www.mweb.im/",
@@ -19669,7 +19907,7 @@
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-20/",
     "added": "2026-11-29",
-    "updated": "",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "editor",
@@ -19685,6 +19923,7 @@
   {
     "type": "App",
     "slug": "neon-vision-editor",
+    "card": "Native code and Markdown editor for Apple devices.",
     "title": "Neon Vision Editor",
     "aliases": [],
     "url": "https://h3pdesign.github.io/Neon-Vision-Editor/",
@@ -19697,7 +19936,7 @@
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-34/",
     "added": "2026-11-29",
-    "updated": "2026-12-24",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "editor",
@@ -19714,6 +19953,7 @@
   {
     "type": "App",
     "slug": "neutrinote",
+    "card": "Open source Android notes for Markdown and math.",
     "title": "neutriNote",
     "aliases": [],
     "url": "https://github.com/appml/neutrinote",
@@ -19723,7 +19963,7 @@
     "state": "active",
     "source": "https://www.noteapps.ca/",
     "added": "2026-11-29",
-    "updated": "",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "notes",
@@ -19761,6 +20001,7 @@
   {
     "type": "App",
     "slug": "nextcloud-notes",
+    "card": "Distraction-free Markdown notes for Nextcloud.",
     "title": "Nextcloud Notes",
     "aliases": [],
     "url": "https://github.com/nextcloud/notes",
@@ -19772,7 +20013,7 @@
     "state": "active",
     "source": "https://www.noteapps.ca/",
     "added": "2026-11-29",
-    "updated": "",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "notes",
@@ -19787,6 +20028,7 @@
   {
     "type": "App",
     "slug": "nextra",
+    "card": "Builds docs sites and blogs from Markdown on Next.js.",
     "title": "Nextra",
     "aliases": [],
     "url": "https://nextra.site/",
@@ -19803,7 +20045,7 @@
     "state": "active",
     "source": "https://nextra.site/",
     "added": "2026-12-20",
-    "updated": "2026-12-24",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "static-site",
@@ -19817,6 +20059,7 @@
   {
     "type": "App",
     "slug": "nimbalyst",
+    "card": "Visual workspace for working with coding agents.",
     "title": "Nimbalyst",
     "aliases": [],
     "url": "https://nimbalyst.com/",
@@ -19826,7 +20069,7 @@
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-25/",
     "added": "2026-11-29",
-    "updated": "",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "editor",
@@ -19841,6 +20084,7 @@
   {
     "type": "Technology",
     "slug": "node-pandoc",
+    "card": "Node.js wrapper for converting files with Pandoc.",
     "title": "node-pandoc",
     "aliases": [],
     "url": "https://www.npmjs.com/package/node-pandoc",
@@ -19850,7 +20094,7 @@
     "state": "stale",
     "source": "c:\notes",
     "added": "2026-11-22",
-    "updated": "2026-12-22",
+    "updated": "2026-12-27",
     "tags": [
       "stale",
       "tool",
@@ -19866,6 +20110,7 @@
   {
     "type": "App",
     "slug": "nodebook",
+    "card": "Shared Markdown notebook for knowledge graphs.",
     "title": "nodeBook",
     "aliases": [
       "Nodebook",
@@ -19883,7 +20128,7 @@
     "state": "active",
     "source": "https://nodebook.co.in/n/tutorial",
     "added": "2026-12-03",
-    "updated": "",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "notes",
@@ -19933,6 +20178,7 @@
   {
     "type": "App",
     "slug": "nota",
+    "card": "Free app for local Markdown, from notes to wikis.",
     "title": "Nota",
     "aliases": [],
     "url": "https://nota.md/",
@@ -19946,7 +20192,7 @@
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-11/",
     "added": "2026-11-29",
-    "updated": "2026-12-03",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "notes",
@@ -19961,6 +20207,7 @@
   {
     "type": "App",
     "slug": "notable",
+    "card": "Markdown notes app with KaTeX math and Mermaid.",
     "title": "Notable",
     "aliases": [],
     "url": "https://notable.app/",
@@ -19972,7 +20219,7 @@
     "state": "stale",
     "source": "c:\notes",
     "added": "2026-11-29",
-    "updated": "2026-12-22",
+    "updated": "2026-12-27",
     "tags": [
       "stale",
       "tool",
@@ -20075,6 +20322,7 @@
   {
     "type": "Service",
     "slug": "noteapps",
+    "card": "Independent reviews of mobile note-taking apps.",
     "title": "NoteApps.ca",
     "aliases": [],
     "url": "https://noteapps.ca/",
@@ -20089,7 +20337,7 @@
     "state": "active",
     "source": "personal use",
     "added": "2026-11-29",
-    "updated": "",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "notes",
@@ -20103,6 +20351,7 @@
   {
     "type": "App",
     "slug": "notebooks",
+    "card": "Writing, notes, and tasks, with PDF and ebook export.",
     "title": "Notebooks",
     "aliases": [],
     "url": "https://www.notebooksapp.com/",
@@ -20112,7 +20361,7 @@
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-10/",
     "added": "2026-11-29",
-    "updated": "",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "notes",
@@ -20128,6 +20377,7 @@
   {
     "type": "App",
     "slug": "notediscovery",
+    "card": "Self-hosted Markdown knowledge base.",
     "title": "NoteDiscovery",
     "aliases": [],
     "url": "https://www.notediscovery.com/",
@@ -20140,7 +20390,7 @@
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-24/",
     "added": "2026-11-29",
-    "updated": "2026-12-11",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "notes",
@@ -20156,6 +20406,7 @@
   {
     "type": "App",
     "slug": "notelane",
+    "card": "Free iPhone and iPad notes, saved as .md files.",
     "title": "Notelane",
     "aliases": [],
     "url": "https://notelane.app/",
@@ -20165,7 +20416,7 @@
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-34/",
     "added": "2026-11-29",
-    "updated": "",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "notes",
@@ -20180,6 +20431,7 @@
   {
     "type": "App",
     "slug": "notemall",
+    "card": "Mac notes app on a folder of plain .md files.",
     "title": "Notemall",
     "aliases": [
       "NoteMall"
@@ -20196,7 +20448,7 @@
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-80/",
     "added": "2026-12-18",
-    "updated": "2026-12-18",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "notes",
@@ -20210,6 +20462,7 @@
   {
     "type": "App",
     "slug": "notenik",
+    "card": "Mac notes in plain text, with structured fields.",
     "title": "Notenik",
     "aliases": [],
     "url": "https://notenik.app/",
@@ -20223,7 +20476,7 @@
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-31/",
     "added": "2026-11-29",
-    "updated": "2026-12-23",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "notes",
@@ -20239,6 +20492,7 @@
   {
     "type": "App",
     "slug": "notepad-farmerbb",
+    "card": "Simple, open source notes app for Android.",
     "title": "Notepad (Braden Farmer)",
     "aliases": [],
     "url": "https://github.com/farmerbb/Notepad",
@@ -20250,7 +20504,7 @@
     "state": "active",
     "source": "https://www.noteapps.ca/",
     "added": "2026-11-29",
-    "updated": "",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "notes",
@@ -20288,6 +20542,7 @@
   {
     "type": "App",
     "slug": "notepadmd",
+    "card": "Block-based Markdown editor for Windows.",
     "title": "NotepadMD",
     "aliases": [],
     "url": "https://notepadmd.com/",
@@ -20297,7 +20552,7 @@
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-23/",
     "added": "2026-11-29",
-    "updated": "",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "editor",
@@ -20311,6 +20566,7 @@
   {
     "type": "App",
     "slug": "noteplan",
+    "card": "Daily notes, tasks, and Apple Calendar on one page.",
     "title": "NotePlan",
     "aliases": [],
     "url": "https://noteplan.co/",
@@ -20325,7 +20581,7 @@
     "state": "active",
     "source": "https://md-handbook.com/markdown-editors/",
     "added": "2026-12-07",
-    "updated": "2026-12-07",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "notes",
@@ -20342,6 +20598,7 @@
   {
     "type": "App",
     "slug": "notes-bill-farmer",
+    "card": "Free, open source Android notebook with Markdown.",
     "title": "Notes (Bill Farmer)",
     "aliases": [],
     "url": "https://billthefarmer.github.io/notes/",
@@ -20353,7 +20610,7 @@
     "state": "active",
     "source": "https://www.noteapps.ca/",
     "added": "2026-11-29",
-    "updated": "",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "notes",
@@ -20367,6 +20624,7 @@
   {
     "type": "App",
     "slug": "notes-widget-for-markdown",
+    "card": "Android home-screen widget for Markdown notes.",
     "title": "Notes Widget for Markdown",
     "aliases": [],
     "url": "https://github.com/marfolog/notes-widget-for-markdown",
@@ -20376,7 +20634,7 @@
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-57/",
     "added": "2026-11-29",
-    "updated": "",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "android",
@@ -20389,6 +20647,7 @@
   {
     "type": "App",
     "slug": "noteshub",
+    "card": "Markdown notes for phones, computers, and the web.",
     "title": "NotesHub",
     "aliases": [
       "NotesHub: Notes, Kanban Boards"
@@ -20408,7 +20667,7 @@
     "featured": false,
     "source": "https://www.noteapps.ca/",
     "added": "2026-11-29",
-    "updated": "2026-12-09",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "notes",
@@ -20428,6 +20687,7 @@
   {
     "type": "App",
     "slug": "notesme",
+    "card": "Self-hosted, encrypted notes app with Markdown.",
     "title": "NotesMe",
     "aliases": [],
     "url": "https://notesme.cloud/",
@@ -20437,7 +20697,7 @@
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-17/",
     "added": "2026-11-29",
-    "updated": "",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "notes",
@@ -20451,6 +20711,7 @@
   {
     "type": "App",
     "slug": "notesnook",
+    "card": "Encrypted, open source notes with Markdown shortcuts.",
     "title": "Notesnook",
     "aliases": [],
     "url": "https://notesnook.com/",
@@ -20470,7 +20731,7 @@
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-33/",
     "added": "2026-11-29",
-    "updated": "2026-12-03",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "notes",
@@ -20542,6 +20803,7 @@
   {
     "type": "App",
     "slug": "nuclino",
+    "card": "Shared workspace for team docs, wikis, and projects.",
     "title": "Nuclino",
     "aliases": [],
     "url": "https://www.nuclino.com/",
@@ -20560,7 +20822,7 @@
     "featured": false,
     "source": "https://www.noteapps.ca/nuclino/",
     "added": "2026-12-09",
-    "updated": "",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "notes",
@@ -20578,6 +20840,7 @@
   {
     "type": "App",
     "slug": "nvalt",
+    "card": "Keyboard-first Mac notes: type to search or create.",
     "title": "nvALT",
     "aliases": [],
     "url": "https://brettterpstra.com/projects/nvalt/",
@@ -20589,7 +20852,7 @@
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-1/",
     "added": "2026-11-29",
-    "updated": "",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "notes",
@@ -20688,6 +20951,7 @@
   {
     "type": "App",
     "slug": "octarine",
+    "card": "Private, local Markdown notes and tasks, built for speed.",
     "title": "Octarine",
     "aliases": [],
     "url": "https://octarine.app/",
@@ -20697,7 +20961,7 @@
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-9/",
     "added": "2026-11-29",
-    "updated": "",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "notes",
@@ -20734,6 +20998,7 @@
   {
     "type": "App",
     "slug": "openmarkdown",
+    "card": "Light editor for working alongside an AI agent.",
     "title": "OpenMarkdown",
     "aliases": [],
     "url": "https://openmarkdown.dev/",
@@ -20743,7 +21008,7 @@
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-42/",
     "added": "2026-11-29",
-    "updated": "",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "editor",
@@ -20756,6 +21021,7 @@
   {
     "type": "App",
     "slug": "oryx",
+    "card": "Keyboard-first editor, fast on very large files.",
     "title": "Oryx",
     "aliases": [
       "Oryx Editor"
@@ -20770,7 +21036,7 @@
     "state": "active",
     "source": "https://md-handbook.com/markdown-editors/",
     "added": "2026-12-07",
-    "updated": "2026-12-23",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "editor",
@@ -20788,6 +21054,7 @@
   {
     "type": "App",
     "slug": "otterly",
+    "card": "Desktop Markdown notes in a folder you choose.",
     "title": "Otterly",
     "aliases": [],
     "url": "https://github.com/ajkdrag/otterly",
@@ -20797,7 +21064,7 @@
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-8/",
     "added": "2026-11-29",
-    "updated": "",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "notes",
@@ -20833,6 +21100,7 @@
   {
     "type": "App",
     "slug": "outl",
+    "card": "Bullet outliner that stores notes as Markdown.",
     "title": "outl",
     "aliases": [],
     "url": "https://outl.app/",
@@ -20842,7 +21110,7 @@
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-41/",
     "added": "2026-11-29",
-    "updated": "",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "cli",
@@ -20884,6 +21152,7 @@
   {
     "type": "App",
     "slug": "paper",
+    "card": "Minimal writing app for Mac, iPhone, and iPad.",
     "title": "Paper",
     "aliases": [
       "Paper: Writing App + Notes"
@@ -20900,7 +21169,7 @@
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-51/",
     "added": "2026-11-29",
-    "updated": "2026-12-06",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "editor",
@@ -20979,6 +21248,7 @@
   {
     "type": "App",
     "slug": "paste-as-markdown",
+    "card": "Pastes Markdown into LibreOffice as real formatting.",
     "title": "Paste as Markdown",
     "aliases": [
       "libre-office-paste-markdown"
@@ -20992,7 +21262,7 @@
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-41/",
     "added": "2026-11-29",
-    "updated": "2026-12-06",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "converter",
@@ -21007,6 +21277,7 @@
   {
     "type": "Service",
     "slug": "pdf-markdown",
+    "card": "Turns a PDF into Markdown in your browser.",
     "title": "pdf.markdown",
     "aliases": [],
     "url": "https://pdfmarkdown.app/",
@@ -21016,7 +21287,7 @@
     "integrations": [],
     "state": "active",
     "added": "2026-12-11",
-    "updated": "",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "converter",
@@ -21030,6 +21301,7 @@
   {
     "type": "App",
     "slug": "pelican",
+    "card": "Python site generator for Markdown and reStructuredText.",
     "title": "Pelican",
     "aliases": [],
     "url": "https://getpelican.com/",
@@ -21046,7 +21318,7 @@
     "state": "active",
     "source": "https://getpelican.com/",
     "added": "2026-12-18",
-    "updated": "",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "static-site",
@@ -21060,6 +21332,7 @@
   {
     "type": "App",
     "slug": "pellet",
+    "card": "Notes, tasks, and a calendar in Markdown files.",
     "title": "Pellet",
     "aliases": [],
     "url": "https://getpellet.app/",
@@ -21075,7 +21348,7 @@
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-45/",
     "added": "2026-11-29",
-    "updated": "2026-12-06",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "notes",
@@ -21123,6 +21396,7 @@
   {
     "type": "App",
     "slug": "pilcrowmd",
+    "card": "Android and Mac editor for the Markdown AI writes.",
     "title": "PilcrowMD",
     "aliases": [
       "Markdown Reader - PilcrowMD"
@@ -21139,7 +21413,7 @@
     "state": "active",
     "featured": false,
     "added": "2026-12-09",
-    "updated": "2026-12-24",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "editor",
@@ -21184,6 +21458,7 @@
   {
     "type": "App",
     "slug": "plainva",
+    "card": "Notes, databases, and tasks, all in Markdown files.",
     "title": "Plainva",
     "aliases": [],
     "url": "https://plainva.com/",
@@ -21198,7 +21473,7 @@
     "state": "active",
     "source": "c:\notes",
     "added": "2026-11-29",
-    "updated": "2026-12-24",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "notes",
@@ -21217,6 +21492,7 @@
   {
     "type": "App",
     "slug": "pocketmark",
+    "card": "Markdown editor for Android.",
     "title": "PocketMark",
     "aliases": [
       "Markdown editor - PocketMark"
@@ -21233,7 +21509,7 @@
     "state": "active",
     "featured": false,
     "added": "2026-12-09",
-    "updated": "",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "editor",
@@ -21247,6 +21523,7 @@
   {
     "type": "Service",
     "slug": "poe",
+    "card": "Browser Markdown editor with preview and Vim mode.",
     "title": "Poe",
     "aliases": [
       "poe-editor"
@@ -21260,7 +21537,7 @@
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-22/",
     "added": "2026-11-29",
-    "updated": "2026-12-06",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "editor",
@@ -21276,6 +21553,7 @@
   {
     "type": "Technology",
     "slug": "portable-markdown",
+    "card": "Text, styles, fonts, and images in one .pmd file.",
     "title": "Portable Markdown",
     "aliases": [
       "PMD"
@@ -21290,7 +21568,7 @@
     "state": "active",
     "source": "https://itsfoss.com/news/portable-markdown-document-format/",
     "added": "2026-12-25",
-    "updated": "",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "converter",
@@ -21309,6 +21587,7 @@
   {
     "type": "App",
     "slug": "powertoys-file-explorer",
+    "card": "Adds Markdown previews to Windows File Explorer.",
     "title": "PowerToys File Explorer add-ons",
     "aliases": [],
     "url": "https://learn.microsoft.com/windows/powertoys/file-explorer",
@@ -21320,7 +21599,7 @@
     "state": "active",
     "source": "c:\notes",
     "added": "2026-11-22",
-    "updated": "2026-11-24",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "windows",
@@ -21363,6 +21642,7 @@
   {
     "type": "App",
     "slug": "presenterm",
+    "card": "Presents a Markdown file as slides in the terminal.",
     "title": "presenterm",
     "aliases": [],
     "url": "https://github.com/mfontanini/presenterm",
@@ -21374,7 +21654,7 @@
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-33/",
     "added": "2026-11-29",
-    "updated": "2026-12-24",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "slides",
@@ -21393,6 +21673,7 @@
   {
     "type": "App",
     "slug": "prettier",
+    "card": "Code formatter that also tidies Markdown and YAML.",
     "title": "Prettier",
     "aliases": [],
     "url": "https://prettier.io/",
@@ -21407,7 +21688,7 @@
     "state": "active",
     "source": "personal use",
     "added": "2026-12-22",
-    "updated": "",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "cli",
@@ -21449,6 +21730,7 @@
   {
     "type": "App",
     "slug": "pure-blog",
+    "card": "Small blogging system with posts in Markdown.",
     "title": "Pure Blog",
     "aliases": [],
     "url": "https://kevquirk.com/blog/introducing-pure-blog/",
@@ -21460,7 +21742,7 @@
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-2/",
     "added": "2026-11-29",
-    "updated": "",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "static-site",
@@ -21473,6 +21755,7 @@
   {
     "type": "App",
     "slug": "pure-writer",
+    "card": "Fast plain-text and Markdown app with cloud backups.",
     "title": "Pure Writer",
     "aliases": [
       "PureWriter"
@@ -21484,7 +21767,7 @@
     "state": "active",
     "source": "https://www.noteapps.ca/",
     "added": "2026-11-29",
-    "updated": "",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "editor",
@@ -21500,6 +21783,7 @@
   {
     "type": "Technology",
     "slug": "python-markdown",
+    "card": "Python version of John Gruber's Markdown.",
     "title": "Python-Markdown",
     "aliases": [],
     "url": "https://python-markdown.github.io/",
@@ -21517,7 +21801,7 @@
     "state": "active",
     "source": "tools/landslide",
     "added": "2026-11-29",
-    "updated": "2026-12-22",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "library",
@@ -21533,6 +21817,7 @@
   {
     "type": "App",
     "slug": "qownnotes",
+    "card": "Open source Markdown notes that work with Nextcloud.",
     "title": "QOwnNotes",
     "aliases": [],
     "url": "https://www.qownnotes.org/",
@@ -21548,7 +21833,7 @@
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-24/",
     "added": "2026-11-29",
-    "updated": "2026-11-29",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "notes",
@@ -21564,6 +21849,7 @@
   {
     "type": "Technology",
     "slug": "quarkdown",
+    "card": "Markdown with functions, for papers and books.",
     "title": "Quarkdown",
     "aliases": [],
     "url": "https://quarkdown.com/",
@@ -21576,7 +21862,7 @@
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-23/",
     "added": "2026-11-29",
-    "updated": "2026-12-11",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "slides",
@@ -21630,6 +21916,7 @@
   {
     "type": "App",
     "slug": "quillnote",
+    "card": "Open source Android notes app with Markdown.",
     "title": "Quillnote",
     "aliases": [],
     "url": "https://github.com/msoultanidis/quillnote",
@@ -21639,7 +21926,7 @@
     "state": "stale",
     "source": "https://www.noteapps.ca/",
     "added": "2026-11-29",
-    "updated": "",
+    "updated": "2026-12-27",
     "tags": [
       "eol",
       "tool",
@@ -21654,6 +21941,7 @@
   {
     "type": "App",
     "slug": "quillpad",
+    "card": "Open source Android notes with Markdown and tasks.",
     "title": "Quillpad",
     "aliases": [],
     "url": "https://quillpad.github.io/",
@@ -21665,7 +21953,7 @@
     "state": "active",
     "source": "https://www.noteapps.ca/",
     "added": "2026-11-29",
-    "updated": "",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "notes",
@@ -21750,6 +22038,7 @@
   {
     "type": "Technology",
     "slug": "remark",
+    "card": "Slideshow tool: Markdown in one HTML file.",
     "title": "remark (slideshow)",
     "aliases": [
       "remark.js"
@@ -21761,7 +22050,7 @@
     "state": "stale",
     "source": "references/inbox.md",
     "added": "2026-11-22",
-    "updated": "2026-12-22",
+    "updated": "2026-12-27",
     "tags": [
       "stale",
       "tool",
@@ -21809,6 +22098,7 @@
   {
     "type": "App",
     "slug": "remarkable",
+    "card": "Markdown editor for Linux and Windows, with preview.",
     "title": "Remarkable",
     "aliases": [],
     "url": "https://remarkableapp.github.io/",
@@ -21818,7 +22108,7 @@
     "state": "stale",
     "source": "resources/best-markdown-editors-linux-itsfoss",
     "added": "2026-11-29",
-    "updated": "2026-12-22",
+    "updated": "2026-12-27",
     "tags": [
       "stale",
       "tool",
@@ -21834,6 +22124,7 @@
   {
     "type": "Service",
     "slug": "rendermd",
+    "card": "Write, preview, and share Markdown online.",
     "title": "RenderMD",
     "aliases": [],
     "url": "https://www.rendermd.link/",
@@ -21843,7 +22134,7 @@
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-67/",
     "added": "2026-11-29",
-    "updated": "",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "editor",
@@ -21856,6 +22147,7 @@
   {
     "type": "App",
     "slug": "renotes",
+    "card": "Markdown notes encrypted before they sync.",
     "title": "re/notes",
     "aliases": [
       "re/note",
@@ -21872,7 +22164,7 @@
     "integrations": [],
     "state": "active",
     "added": "2026-12-10",
-    "updated": "",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "notes",
@@ -21894,6 +22186,7 @@
   {
     "type": "App",
     "slug": "reproof",
+    "card": "Writing app that keeps several versions of a paragraph.",
     "title": "Reproof",
     "aliases": [],
     "url": "https://reproof.app/",
@@ -21911,7 +22204,7 @@
     "state": "active",
     "featured": false,
     "added": "2026-12-19",
-    "updated": "",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "editor",
@@ -21924,6 +22217,7 @@
   {
     "type": "App",
     "slug": "retext",
+    "card": "Simple editor for Markdown and reStructuredText.",
     "title": "ReText",
     "aliases": [],
     "url": "https://github.com/retext-project/retext",
@@ -21933,7 +22227,7 @@
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-4/",
     "added": "2026-11-29",
-    "updated": "",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "editor",
@@ -21947,6 +22241,7 @@
   {
     "type": "Technology",
     "slug": "reveal-js",
+    "card": "The longest-running HTML presentation framework.",
     "title": "reveal.js",
     "aliases": [],
     "url": "https://revealjs.com/",
@@ -21956,7 +22251,7 @@
     "state": "watch",
     "source": "https://www.pkgpulse.com/guides/slidev-vs-marp-vs-revealjs-code-first-presentations-2026",
     "added": "2026-11-22",
-    "updated": "",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "slides",
@@ -21972,6 +22267,7 @@
   {
     "type": "App",
     "slug": "rich-markdown-diff",
+    "card": "VS Code extension that compares rendered Markdown.",
     "title": "Rich Markdown Diff",
     "aliases": [],
     "url": "https://marketplace.visualstudio.com/items?itemName=phine-apps.rich-markdown-diff",
@@ -21986,7 +22282,7 @@
     "state": "active",
     "source": "c:\notes",
     "added": "2026-11-29",
-    "updated": "2026-12-26",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "renderer",
@@ -22001,6 +22297,7 @@
   {
     "type": "App",
     "slug": "roam-research",
+    "card": "Outliner where every bullet can be linked or queried.",
     "title": "Roam Research",
     "aliases": [
       "Roam"
@@ -22019,7 +22316,7 @@
     "state": "active",
     "source": "personal use",
     "added": "2026-12-05",
-    "updated": "",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "notes",
@@ -22038,6 +22335,7 @@
   {
     "type": "App",
     "slug": "rocin",
+    "card": "Keyboard-only terminal app for novels and notes.",
     "title": "Rocin",
     "aliases": [
       "Scribe"
@@ -22053,7 +22351,7 @@
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-74/",
     "added": "2026-12-04",
-    "updated": "2026-12-23",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "editor",
@@ -22073,6 +22371,7 @@
   {
     "type": "App",
     "slug": "ruslin",
+    "card": "Android notes app that syncs with a Joplin server.",
     "title": "Ruslin",
     "aliases": [],
     "url": "https://github.com/ruslin-note/ruslin-android",
@@ -22084,7 +22383,7 @@
     "state": "stale",
     "source": "https://www.noteapps.ca/",
     "added": "2026-11-29",
-    "updated": "",
+    "updated": "2026-12-27",
     "tags": [
       "eol",
       "tool",
@@ -22099,6 +22398,7 @@
   {
     "type": "App",
     "slug": "sarala",
+    "card": "Free WYSIWYG Markdown editor with diagrams and math.",
     "title": "Sarala",
     "aliases": [],
     "url": "https://sarala.solancer.com/",
@@ -22108,7 +22408,7 @@
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-62/",
     "added": "2026-11-29",
-    "updated": "",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "editor",
@@ -22180,6 +22480,7 @@
   {
     "type": "App",
     "slug": "searchlink",
+    "card": "Turns selected text into Markdown links by web search.",
     "title": "SearchLink",
     "aliases": [],
     "url": "https://brettterpstra.com/projects/searchlink/",
@@ -22192,7 +22493,7 @@
     "state": "active",
     "source": "https://brettterpstra.com/2026/12/01/bretts-favorites-2026/",
     "added": "2026-12-04",
-    "updated": "",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "macos",
@@ -22207,6 +22508,7 @@
   {
     "type": "App",
     "slug": "seychl",
+    "card": "Keyboard-first knowledge manager built on Markdown.",
     "title": "Seychl",
     "aliases": [],
     "url": "https://www.seychl.app/",
@@ -22216,7 +22518,7 @@
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-30/",
     "added": "2026-11-29",
-    "updated": "",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "notes"
@@ -22253,6 +22555,7 @@
   {
     "type": "App",
     "slug": "sidenotes",
+    "card": "Mac notes in a panel at the edge of the screen.",
     "title": "Sidenotes",
     "aliases": [],
     "url": "https://www.apptorium.com/sidenotes",
@@ -22262,7 +22565,7 @@
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-14/",
     "added": "2026-11-29",
-    "updated": "",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "notes",
@@ -22275,7 +22578,7 @@
   },
   {
     "type": "App",
-    "card": "Converts a Signal Android chat export into one Markdown file per conversation per day, for an Obsidian vault.",
+    "card": "Converts a Signal chat export into Markdown files.",
     "slug": "signal-jsonl-md",
     "title": "signal_jsonl_md",
     "aliases": [],
@@ -22292,7 +22595,7 @@
     "state": "active",
     "source": "personal use",
     "added": "2026-11-29",
-    "updated": "2026-12-26",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "converter",
@@ -22335,6 +22638,7 @@
   {
     "type": "App",
     "slug": "silverbullet",
+    "card": "Self-hosted Markdown knowledge base you can script.",
     "title": "SilverBullet",
     "aliases": [],
     "url": "https://silverbullet.md/",
@@ -22346,7 +22650,7 @@
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-13/",
     "added": "2026-11-29",
-    "updated": "2026-11-29",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "notes",
@@ -22361,6 +22665,7 @@
   {
     "type": "App",
     "slug": "simple-markdown",
+    "card": "Open source Markdown editor for Android.",
     "title": "Simple Markdown",
     "aliases": [],
     "url": "https://play.google.com/store/apps/details?id=com.wbrawner.simplemarkdown",
@@ -22373,7 +22678,7 @@
     "state": "active",
     "source": "https://play.google.com/store/apps/details?id=com.wbrawner.simplemarkdown",
     "added": "2026-12-08",
-    "updated": "2026-12-23",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "editor",
@@ -22416,6 +22721,7 @@
   {
     "type": "App",
     "slug": "simple-markdown-editor-mazze",
+    "card": "Markdown notes and file viewer for Android.",
     "title": "Simple Markdown Editor",
     "aliases": [
       {
@@ -22435,7 +22741,7 @@
     "state": "active",
     "featured": false,
     "added": "2026-12-09",
-    "updated": "",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "editor",
@@ -22449,6 +22755,7 @@
   {
     "type": "App",
     "slug": "simplenote",
+    "card": "Free notes app that syncs across all your devices.",
     "title": "Simplenote",
     "aliases": [],
     "url": "https://simplenote.com/",
@@ -22465,7 +22772,7 @@
     "state": "active",
     "source": "c:\notes",
     "added": "2026-11-29",
-    "updated": "2026-12-23",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "notes",
@@ -22484,6 +22791,7 @@
   {
     "type": "App",
     "slug": "siyuan",
+    "card": "Knowledge app that keeps notes on your own device.",
     "title": "SiYuan",
     "aliases": [],
     "url": "https://b3log.org/siyuan/en/",
@@ -22497,7 +22805,7 @@
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-40/",
     "added": "2026-11-29",
-    "updated": "2026-12-23",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "notes",
@@ -22516,6 +22824,7 @@
   {
     "type": "App",
     "slug": "skein",
+    "card": "Mac notes app on a plain folder of .md files.",
     "title": "Skein",
     "aliases": [
       "Skein Notes"
@@ -22532,7 +22841,7 @@
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-65/",
     "added": "2026-11-29",
-    "updated": "2026-12-11",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "notes",
@@ -22547,6 +22856,7 @@
   {
     "type": "App",
     "slug": "slidev",
+    "card": "Write slides in Markdown, with live code.",
     "title": "Slidev",
     "aliases": [],
     "url": "https://sli.dev/",
@@ -22556,7 +22866,7 @@
     "state": "draft",
     "source": "c:\notes",
     "added": "2026-11-22",
-    "updated": "",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "cli",
@@ -22572,6 +22882,7 @@
   {
     "type": "App",
     "slug": "smolpad",
+    "card": "Tiny Markdown notes for Mac, iPhone, and Apple Watch.",
     "title": "Smolpad",
     "aliases": [],
     "url": "https://www.smolpad.com/",
@@ -22581,7 +22892,7 @@
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-43/",
     "added": "2026-11-29",
-    "updated": "",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "notes",
@@ -22597,6 +22908,7 @@
   {
     "type": "App",
     "slug": "sms-backup-md",
+    "card": "Converts Android SMS backups into Markdown files.",
     "title": "sms_backup_md",
     "aliases": [],
     "url": "https://github.com/thephm/sms_backup_md",
@@ -22610,7 +22922,7 @@
     "state": "active",
     "source": "personal use",
     "added": "2026-11-29",
-    "updated": "2026-12-22",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "converter",
@@ -22626,6 +22938,7 @@
   {
     "type": "Technology",
     "slug": "snuownd",
+    "card": "JavaScript parser that copies Reddit's Markdown.",
     "title": "SnuOwnd",
     "aliases": [],
     "url": "https://github.com/gamefreak/snuownd",
@@ -22636,7 +22949,7 @@
     "integrations": [],
     "state": "stale",
     "added": "2026-12-11",
-    "updated": "2026-12-22",
+    "updated": "2026-12-27",
     "tags": [
       "stale",
       "tool",
@@ -22652,6 +22965,7 @@
   {
     "type": "App",
     "slug": "solomd",
+    "card": "WYSIWYG Markdown editor with a synced local vault.",
     "title": "SoloMD",
     "aliases": [],
     "url": "https://solomd.app/",
@@ -22661,7 +22975,7 @@
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-46/",
     "added": "2026-11-29",
-    "updated": "",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "editor",
@@ -22679,6 +22993,7 @@
   {
     "type": "App",
     "slug": "soot",
+    "card": "Apple notes app where each note is a Markdown file.",
     "title": "Soot",
     "aliases": [],
     "url": "https://sootsync.com/",
@@ -22688,7 +23003,7 @@
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-57/",
     "added": "2026-11-29",
-    "updated": "",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "notes",
@@ -22704,6 +23019,7 @@
   {
     "type": "App",
     "slug": "stackedit",
+    "card": "Browser Markdown editor with Google Drive sync.",
     "title": "StackEdit",
     "aliases": [],
     "url": "https://stackedit.io/",
@@ -22713,7 +23029,7 @@
     "state": "stale",
     "source": "c:\notes",
     "added": "2026-11-22",
-    "updated": "2026-12-22",
+    "updated": "2026-12-27",
     "tags": [
       "stale",
       "tool",
@@ -22728,6 +23044,7 @@
   {
     "type": "App",
     "slug": "standard-notes",
+    "card": "Encrypted notes with Markdown and rich-text editors.",
     "title": "Standard Notes",
     "aliases": [],
     "url": "https://standardnotes.com/",
@@ -22743,7 +23060,7 @@
     "state": "active",
     "source": "https://www.noteapps.ca/",
     "added": "2026-11-29",
-    "updated": "2026-12-23",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "notes",
@@ -22793,6 +23110,7 @@
   {
     "type": "App",
     "slug": "subethaedit",
+    "card": "Mac text editor for several people at once.",
     "title": "SubEthaEdit",
     "aliases": [
       "Hydra"
@@ -22811,7 +23129,7 @@
     "state": "active",
     "source": "resources/marcia-marcia-markdown",
     "added": "2026-11-29",
-    "updated": "2026-12-23",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "editor",
@@ -22878,6 +23196,7 @@
   {
     "type": "Service",
     "slug": "supernotes",
+    "card": "Shared notecards written in Markdown.",
     "title": "Supernotes",
     "aliases": [],
     "url": "https://supernotes.app/",
@@ -22887,7 +23206,7 @@
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-37/",
     "added": "2026-11-29",
-    "updated": "2026-11-29",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "notes",
@@ -22901,6 +23220,7 @@
   {
     "type": "Service",
     "slug": "sveltemark",
+    "card": "Offline browser editor and viewer for Markdown.",
     "title": "SvelteMark",
     "aliases": [],
     "url": "https://sm.fana.my.id/",
@@ -22912,7 +23232,7 @@
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-25/",
     "added": "2026-11-29",
-    "updated": "2026-12-21",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "editor",
@@ -22926,6 +23246,7 @@
   {
     "type": "Technology",
     "slug": "swift-markdown-engine",
+    "card": "Swift package for native Markdown editing in Mac apps.",
     "title": "swift-markdown-engine",
     "aliases": [
       "SwiftMarkdownEngine",
@@ -22945,7 +23266,7 @@
     "state": "active",
     "source": "tools/edgemark",
     "added": "2026-12-14",
-    "updated": "2026-12-23",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "library",
@@ -22962,6 +23283,7 @@
   {
     "type": "Service",
     "slug": "tablacognita",
+    "card": "Browser editor you share live with an AI assistant.",
     "title": "TablaCognita",
     "aliases": [],
     "url": "https://www.tablacognita.com/",
@@ -22971,7 +23293,7 @@
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-11/",
     "added": "2026-11-29",
-    "updated": "",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "editor",
@@ -23011,6 +23333,7 @@
   {
     "type": "Service",
     "slug": "tables-generator",
+    "card": "Builds tables for Markdown, LaTeX, or HTML.",
     "title": "Tables Generator",
     "aliases": [],
     "url": "https://www.tablesgenerator.com/markdown_tables",
@@ -23020,7 +23343,7 @@
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-37/",
     "added": "2026-11-29",
-    "updated": "",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "converter",
@@ -23033,6 +23356,7 @@
   {
     "type": "App",
     "slug": "tagspaces",
+    "card": "File organizer with tags and Markdown notes.",
     "title": "TagSpaces",
     "aliases": [],
     "url": "https://www.tagspaces.org/",
@@ -23047,7 +23371,7 @@
     "state": "active",
     "source": "https://www.noteapps.ca/",
     "added": "2026-11-29",
-    "updated": "2026-12-23",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "notes",
@@ -23067,6 +23391,7 @@
   {
     "type": "App",
     "slug": "taio",
+    "card": "Markdown editor and clipboard app for Apple devices.",
     "title": "Taio",
     "aliases": [],
     "url": "https://taio.app/",
@@ -23076,7 +23401,7 @@
     "state": "stale",
     "source": "c:\notes",
     "added": "2026-11-29",
-    "updated": "2026-12-22",
+    "updated": "2026-12-27",
     "tags": [
       "stale",
       "tool",
@@ -23127,6 +23452,7 @@
   {
     "type": "App",
     "slug": "tape",
+    "card": "Bare-bones notes app that keeps plain .md files.",
     "title": "Tape",
     "aliases": [],
     "url": "https://tape.a2n.dev/",
@@ -23138,7 +23464,7 @@
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-5/",
     "added": "2026-11-29",
-    "updated": "2026-12-11",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "notes",
@@ -23186,6 +23512,7 @@
   {
     "type": "App",
     "slug": "textexpander",
+    "card": "Expands short abbreviations as you type, in any app.",
     "title": "TextExpander",
     "aliases": [],
     "url": "https://textexpander.com/",
@@ -23195,7 +23522,7 @@
     "state": "active",
     "source": "resources/learning-markdown",
     "added": "2026-11-29",
-    "updated": "",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "windows",
@@ -23210,6 +23537,7 @@
   {
     "type": "App",
     "slug": "texts",
+    "card": "Markdown word processor that hides the markup.",
     "title": "Texts",
     "aliases": [],
     "url": "http://www.texts.io/",
@@ -23223,7 +23551,7 @@
     "featured": false,
     "source": "https://zapier.com/blog/beginner-ultimate-guide-markdown/",
     "added": "2026-12-19",
-    "updated": "2026-12-22",
+    "updated": "2026-12-27",
     "tags": [
       "eol",
       "tool",
@@ -23238,6 +23566,7 @@
   {
     "type": "App",
     "slug": "tine",
+    "card": "Fast outliner that shares its files with Logseq.",
     "title": "Tine",
     "aliases": [],
     "url": "https://tine.page/",
@@ -23250,7 +23579,7 @@
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-49/",
     "added": "2026-11-29",
-    "updated": "2026-12-11",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "notes",
@@ -23269,6 +23598,7 @@
   {
     "type": "Technology",
     "slug": "tiptap",
+    "card": "Rich text editor framework built on ProseMirror.",
     "title": "Tiptap",
     "aliases": [],
     "url": "https://tiptap.dev/",
@@ -23291,7 +23621,7 @@
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-36/",
     "added": "2026-11-29",
-    "updated": "2026-12-11",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "library",
@@ -23307,6 +23637,7 @@
   {
     "type": "App",
     "slug": "tokyo-notes",
+    "card": "Offline-first Markdown notes for the desktop.",
     "title": "Tokyo Notes",
     "aliases": [],
     "url": "https://github.com/tanay1337/tokyo-notes",
@@ -23319,7 +23650,7 @@
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-29/",
     "added": "2026-11-29",
-    "updated": "2026-12-23",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "notes",
@@ -23399,6 +23730,7 @@
   {
     "type": "App",
     "slug": "trilium-notes",
+    "card": "Large personal knowledge base, kept as a tree of notes.",
     "title": "Trilium Notes",
     "aliases": [
       "Trillium Notes",
@@ -23417,7 +23749,7 @@
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-18/",
     "added": "2026-11-29",
-    "updated": "2026-12-11",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "notes",
@@ -23437,6 +23769,7 @@
   {
     "type": "Technology",
     "slug": "turndown",
+    "card": "Converts HTML to Markdown in JavaScript.",
     "title": "Turndown",
     "aliases": [
       "to-markdown"
@@ -23451,7 +23784,7 @@
     "state": "active",
     "source": "c:\notes",
     "added": "2026-11-29",
-    "updated": "2026-12-11",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "converter",
@@ -23465,6 +23798,7 @@
   {
     "type": "App",
     "slug": "typecraft",
+    "card": "WYSIWYG Markdown editor, vibe-coded with AI.",
     "title": "Typecraft",
     "aliases": [],
     "url": "https://github.com/thurrott/Typecraft",
@@ -23477,7 +23811,7 @@
     "state": "active",
     "source": "https://www.thurrott.com/paul/344936/typecraft-1-0-7-aligns-the-app-with-the-markdown-book",
     "added": "2026-12-20",
-    "updated": "",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "editor",
@@ -23492,6 +23826,7 @@
   {
     "type": "App",
     "slug": "typed",
+    "card": "Markdown notes app for Android, built to keep order.",
     "title": "Typed",
     "aliases": [
       "Typed: Markdown Notes & Editor"
@@ -23510,7 +23845,7 @@
     "state": "active",
     "featured": false,
     "added": "2026-12-09",
-    "updated": "",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "editor",
@@ -23524,6 +23859,7 @@
   {
     "type": "App",
     "slug": "typemill",
+    "card": "Flat-file CMS for handbooks, manuals, and wikis.",
     "title": "Typemill",
     "aliases": [],
     "url": "https://typemill.net/",
@@ -23542,7 +23878,7 @@
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-24/",
     "added": "2026-11-29",
-    "updated": "2026-12-11",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "static-site",
@@ -23651,6 +23987,7 @@
   {
     "type": "App",
     "slug": "ufocus",
+    "card": "Distraction-free app for Markdown and Fountain.",
     "title": "uFocus",
     "aliases": [],
     "url": "https://desairem.com/wordpress/ufocus/",
@@ -23665,7 +24002,7 @@
     "state": "active",
     "source": "https://md-handbook.com/markdown-editors/",
     "added": "2026-12-07",
-    "updated": "2026-12-07",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "editor",
@@ -23681,6 +24018,7 @@
   {
     "type": "App",
     "slug": "ulysses",
+    "card": "Writing app for Mac, iPad, and iPhone, with a library.",
     "title": "Ulysses",
     "aliases": [],
     "url": "https://ulysses.app/",
@@ -23692,7 +24030,7 @@
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-2/",
     "added": "2026-11-29",
-    "updated": "",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "editor",
@@ -23708,6 +24046,7 @@
   {
     "type": "Technology",
     "slug": "unified",
+    "card": "JavaScript framework for turning content into trees.",
     "title": "unified",
     "aliases": [
       "unifiedjs"
@@ -23723,7 +24062,7 @@
     "state": "active",
     "source": "tools/mdx",
     "added": "2026-12-05",
-    "updated": "",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "library",
@@ -23736,6 +24075,7 @@
   {
     "type": "App",
     "slug": "upnote",
+    "card": "Rich-text notes app with Markdown support.",
     "title": "UpNote",
     "aliases": [],
     "url": "https://getupnote.com/",
@@ -23750,7 +24090,7 @@
     "state": "active",
     "source": "https://www.noteapps.ca/",
     "added": "2026-11-29",
-    "updated": "2026-12-11",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "notes",
@@ -23768,6 +24108,7 @@
   {
     "type": "App",
     "slug": "valutorio",
+    "card": "Mac and iPhone knowledge base on Markdown files.",
     "title": "Valutorio",
     "aliases": [],
     "url": "https://valutorio.com/",
@@ -23779,7 +24120,7 @@
     "state": "active",
     "source": "people/lovre-crncevic",
     "added": "2026-12-24",
-    "updated": "",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "notes",
@@ -23797,6 +24138,7 @@
   {
     "type": "App",
     "slug": "vb-notes",
+    "card": "Markdown notes for computers, Android, and iPhone.",
     "title": "VB Notes",
     "aliases": [],
     "url": "https://vbnotes.com/",
@@ -23811,7 +24153,7 @@
     "state": "active",
     "featured": false,
     "added": "2026-12-19",
-    "updated": "",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "notes",
@@ -23832,6 +24174,7 @@
   {
     "type": "App",
     "slug": "verso-writer",
+    "card": "Mac and iPad word processor for .docx and .md files.",
     "title": "Verso Writer",
     "aliases": [
       "Verso"
@@ -23847,7 +24190,7 @@
     "state": "active",
     "source": "https://brettterpstra.com/2026/12/01/bretts-favorites-2026/",
     "added": "2026-12-04",
-    "updated": "2026-12-23",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "editor",
@@ -23864,6 +24207,7 @@
   {
     "type": "App",
     "slug": "voiden",
+    "card": "Offline desktop app for designing and testing APIs.",
     "title": "Voiden",
     "aliases": [],
     "url": "https://voiden.md/",
@@ -23879,7 +24223,7 @@
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-10/",
     "added": "2026-11-29",
-    "updated": "2026-12-11",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "offline",
@@ -23934,6 +24278,7 @@
   {
     "type": "App",
     "slug": "vscodium",
+    "card": "VS Code without Microsoft's branding or telemetry.",
     "title": "VSCodium",
     "aliases": [],
     "url": "https://vscodium.com/",
@@ -23944,7 +24289,7 @@
     "state": "active",
     "source": "https://md-handbook.com/markdown-editors/",
     "added": "2026-12-07",
-    "updated": "2026-12-23",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "editor",
@@ -23961,6 +24306,7 @@
   {
     "type": "App",
     "slug": "vuepress",
+    "card": "Vue-powered site generator, mostly for documentation.",
     "title": "VuePress",
     "aliases": [],
     "url": "https://vuepress.vuejs.org/",
@@ -23970,7 +24316,7 @@
     "state": "active",
     "source": "resources/the-markdown-guide-book",
     "added": "2026-11-29",
-    "updated": "",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "static-site",
@@ -23985,6 +24331,7 @@
   {
     "type": "App",
     "slug": "wako",
+    "card": "Self-hosted wiki with GitHub Flavored Markdown pages.",
     "title": "wako",
     "aliases": [],
     "url": "https://wako.henryvandenbroek.com/",
@@ -23997,7 +24344,7 @@
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-74/",
     "added": "2026-12-04",
-    "updated": "2026-12-24",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "wiki",
@@ -24014,6 +24361,7 @@
   {
     "type": "App",
     "slug": "wander",
+    "card": "Mac and iPhone editor that opens Obsidian vaults.",
     "title": "Wander",
     "aliases": [],
     "url": "https://wander.md/",
@@ -24025,7 +24373,7 @@
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-44/",
     "added": "2026-11-29",
-    "updated": "2026-12-11",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "editor",
@@ -24040,6 +24388,7 @@
   {
     "type": "App",
     "slug": "webgen",
+    "card": "Static site generator written in Ruby.",
     "title": "webgen",
     "aliases": [],
     "url": "https://webgen.gettalong.org/",
@@ -24053,7 +24402,7 @@
     ],
     "state": "stale",
     "added": "2026-12-22",
-    "updated": "2026-12-22",
+    "updated": "2026-12-27",
     "tags": [
       "stale",
       "tool",
@@ -24069,6 +24418,7 @@
   {
     "type": "App",
     "slug": "word-to-markdown",
+    "card": "Converts Word (.docx) documents to Markdown.",
     "title": "Word to Markdown",
     "aliases": [
       "w2m",
@@ -24084,7 +24434,7 @@
     "state": "active",
     "source": "c:\notes",
     "added": "2026-11-22",
-    "updated": "2026-12-11",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "converter",
@@ -24125,6 +24475,7 @@
   {
     "type": "App",
     "slug": "wrangle",
+    "card": "Free Mac Markdown editor for work with AI agents.",
     "title": "Wrangle",
     "aliases": [],
     "url": "https://www.wrangleapp.dev/",
@@ -24137,7 +24488,7 @@
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-26/",
     "added": "2026-11-29",
-    "updated": "2026-12-23",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "editor",
@@ -24154,6 +24505,7 @@
   {
     "type": "App",
     "slug": "writemonkey",
+    "card": "Distraction-free, full-screen writing app.",
     "title": "Writemonkey",
     "aliases": [
       "WriteMonkey"
@@ -24167,7 +24519,7 @@
     "state": "stale",
     "source": "https://md-handbook.com/blog/markdown-link-no-24/",
     "added": "2026-11-29",
-    "updated": "2026-12-22",
+    "updated": "2026-12-27",
     "tags": [
       "stale",
       "tool",
@@ -24184,6 +24536,7 @@
   {
     "type": "App",
     "slug": "writer-computer",
+    "card": "Small, fast Mac editor for a folder of Markdown.",
     "title": "Writer Computer",
     "aliases": [
       "Writer"
@@ -24198,7 +24551,7 @@
     "state": "active",
     "source": "https://md-handbook.com/markdown-editors/",
     "added": "2026-12-07",
-    "updated": "2026-12-07",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "editor",
@@ -24214,6 +24567,7 @@
   {
     "type": "App",
     "slug": "writer-plus",
+    "card": "Android writing app for quick ideas, with Markdown.",
     "title": "Writer Plus",
     "aliases": [
       "WriterPlus"
@@ -24231,7 +24585,7 @@
     "state": "stale",
     "source": "https://www.noteapps.ca/",
     "added": "2026-11-29",
-    "updated": "2026-12-22",
+    "updated": "2026-12-27",
     "tags": [
       "stale",
       "tool",
@@ -24298,6 +24652,7 @@
   {
     "type": "App",
     "slug": "yank-note",
+    "card": "Extensible Markdown editor with encrypted files.",
     "title": "Yank Note",
     "aliases": [],
     "url": "https://yank-note.com/",
@@ -24309,7 +24664,7 @@
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-31/",
     "added": "2026-11-29",
-    "updated": "2026-12-11",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "editor",
@@ -24326,6 +24681,7 @@
   {
     "type": "App",
     "slug": "yay",
+    "card": "Free Mac Markdown editor with live preview.",
     "title": "Yay",
     "aliases": [],
     "url": "https://yay.myanmars.app/",
@@ -24337,7 +24693,7 @@
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-53/",
     "added": "2026-11-29",
-    "updated": "2026-12-11",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "editor",
@@ -24351,6 +24707,7 @@
   {
     "type": "App",
     "slug": "yiana-writer",
+    "card": "Markdown editor that hides the syntax as you write.",
     "title": "Yiana Writer",
     "aliases": [],
     "url": "https://yiana.dev/",
@@ -24365,7 +24722,7 @@
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-63/",
     "added": "2026-11-29",
-    "updated": "2026-11-29",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "editor",
@@ -24411,6 +24768,7 @@
   {
     "type": "App",
     "slug": "zennotes",
+    "card": "Keyboard-first Markdown notes with local files.",
     "title": "ZenNotes",
     "aliases": [],
     "url": "https://zennotes.org/",
@@ -24420,7 +24778,7 @@
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-27/",
     "added": "2026-11-29",
-    "updated": "",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "notes",
@@ -24434,6 +24792,7 @@
   {
     "type": "App",
     "slug": "zensical",
+    "card": "Turns Markdown files into a searchable docs site.",
     "title": "Zensical",
     "aliases": [],
     "url": "https://zensical.org/",
@@ -24454,7 +24813,7 @@
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-25/",
     "added": "2026-11-29",
-    "updated": "2026-12-06",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "static-site",
@@ -24468,6 +24827,7 @@
   {
     "type": "App",
     "slug": "zettel-notes",
+    "card": "Android notes app built around Zettelkasten.",
     "title": "Zettel Notes",
     "aliases": [],
     "url": "https://www.zettelnotes.com/",
@@ -24484,7 +24844,7 @@
     "state": "active",
     "source": "https://www.noteapps.ca/",
     "added": "2026-11-29",
-    "updated": "2026-12-10",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "notes",
@@ -24529,6 +24889,7 @@
   {
     "type": "App",
     "slug": "zettlr",
+    "card": "Open source Markdown editor for academic writing.",
     "title": "Zettlr",
     "aliases": [],
     "url": "https://zettlr.com/",
@@ -24547,7 +24908,7 @@
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-42/",
     "added": "2026-11-29",
-    "updated": "2026-12-23",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "editor",
@@ -24564,6 +24925,7 @@
   {
     "type": "App",
     "slug": "zim",
+    "card": "Desktop wiki that keeps its pages in plain text files.",
     "title": "Zim",
     "aliases": [
       "Zim Desktop Wiki"
@@ -24578,7 +24940,7 @@
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-29/",
     "added": "2026-11-29",
-    "updated": "2026-12-24",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "wiki",
@@ -24595,6 +24957,7 @@
   {
     "type": "App",
     "slug": "zola",
+    "card": "Static site generator in a single program.",
     "title": "Zola",
     "aliases": [
       "Gutenberg"
@@ -24609,7 +24972,7 @@
     "state": "active",
     "source": "https://www.getzola.org/",
     "added": "2026-12-24",
-    "updated": "",
+    "updated": "2026-12-27",
     "tags": [
       "tool",
       "static-site",

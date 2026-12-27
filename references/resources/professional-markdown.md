@@ -1,6 +1,7 @@
 ---
 type: Book
 slug: professional-markdown
+card: Short book for developers on flavors and parsers.
 title: Professional Markdown
 subtitle: 
 url: https://www.amazon.ca/dp/1661669638
@@ -17,7 +18,7 @@ state: active
 best_for: authoring
 source: "c:\notes"
 added: 2026-11-22
-updated: 
+updated: 2026-12-27
 tags:
   - book
   - paid

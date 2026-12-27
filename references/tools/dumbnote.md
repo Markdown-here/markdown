@@ -1,6 +1,7 @@
 ---
 type: App
 slug: dumbnote
+card: Desktop Markdown notes for quick capture.
 title: Dumbnote
 aliases:
   - DumbNote
@@ -17,7 +18,7 @@ integrations:
 state: active
 source: https://md-handbook.com/blog/markdown-link-no-10/
 added: 2026-11-29
-updated: 2026-12-14
+updated: 2026-12-27
 tags:
   - tool
   - notes

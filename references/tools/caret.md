@@ -1,6 +1,7 @@
 ---
 type: App
 slug: caret
+card: Markdown editor for Windows, Mac, and Linux.
 title: Caret
 aliases:
   - 
@@ -17,7 +18,7 @@ integrations:
 state: stale
 source: resources/using-markdown
 added: 2026-11-29
-updated: 2026-12-22
+updated: 2026-12-27
 tags:
   - stale
   - tool

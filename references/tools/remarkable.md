@@ -1,6 +1,7 @@
 ---
 type: App
 slug: remarkable
+card: Markdown editor for Linux and Windows, with preview.
 title: Remarkable
 aliases:
   - 
@@ -14,7 +15,7 @@ integrations:
 state: stale
 source: resources/best-markdown-editors-linux-itsfoss
 added: 2026-11-29
-updated: 2026-12-22
+updated: 2026-12-27
 tags:
   - stale
   - tool

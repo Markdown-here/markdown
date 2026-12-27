@@ -361,42 +361,34 @@ a[class~="hx:bg-primary-600"]:is(:hover, :focus-visible) { background-color: var
 .content a.mdh-card:hover { border-color: var(--mdh-green); }
 .mdh-card-name { font-family: var(--mdh-display); font-size: 1.2rem; font-weight: 700; line-height: 1.2; color: #fff; margin-bottom: 0.55rem; }
 .mdh-card-desc { font-size: 0.9rem; line-height: 1.45; color: var(--mdh-muted); margin-bottom: 0.45rem; }
-/* Bottom row, the same spot on every card: tags */
+/* Tags, right under the text */
 .mdh-card-foot { margin-top: auto; display: flex; align-items: flex-end; justify-content: space-between; gap: 0.75rem; }
-/* Photo or logo beside the text (people's photos move to the left further down; people a tall rectangle, tools and
-   organizations a rounded square of the same width). The name runs the full width and the
-   image's top lines up with the top of the description, which wraps beside it;
-   tags stay on the bottom row, with the same gap below the image as below the
-   description so tags never touch it. Photos fill the shape (cover); logos
-   fit inside it (contain). */
+/* The picture sits on the left, with the name, two lines of text, and the tags
+   stacked beside it. People's photos are a tall rectangle, so the top lines up
+   with the name and the bottom with the tags; logos are a rounded square of the
+   same width. Photos fill the shape (cover); logos fit inside it (contain). */
 .content a.mdh-card.mdh-card-has-photo {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) auto;
-  grid-template-rows: auto 1fr auto;
-  column-gap: 0.75rem;
+  grid-template-columns: auto minmax(0, 1fr);
+  grid-template-rows: auto auto 1fr;
+  column-gap: 0.9rem;
 }
-.mdh-card-has-photo .mdh-card-name { grid-column: 1 / -1; grid-row: 1; }
-.mdh-card-has-photo .mdh-card-desc { grid-column: 1; grid-row: 2; }
-.mdh-card-has-photo .mdh-card-foot { grid-column: 1 / -1; grid-row: 3; }
-.content .mdh-card img.mdh-card-photo {
-  grid-column: 2; grid-row: 2; align-self: start;
-  width: 3.5rem; height: 4.375rem; max-width: none;
-  margin: 0 0 0.45rem; border-radius: 0.4rem; object-fit: cover; background: #fff;
+.mdh-card-has-photo .mdh-card-name { grid-column: 2; grid-row: 1; margin-bottom: 0.35rem; }
+.mdh-card-has-photo .mdh-card-desc { grid-column: 2; grid-row: 2; }
+.mdh-card-has-photo .mdh-card-foot { grid-column: 2; grid-row: 3; align-self: start; margin-top: 0; }
+.content .mdh-card .mdh-card-photo {
+  grid-column: 1; grid-row: 1 / span 3; align-self: start; box-sizing: border-box;
+  width: 4.4rem; height: 5.9rem; max-width: none;
+  margin: 0.1rem 0 0; border-radius: 0.4rem; object-fit: cover; background: #fff;
 }
-.content .mdh-card img.mdh-card-logo { height: 3.5rem; border-radius: 0.6rem; object-fit: contain; }
+.content .mdh-card .mdh-card-logo { height: 4.4rem; border-radius: 0.75rem; object-fit: contain; }
 .content .mdh-card img.mdh-card-icon { background: none; }
-/* People: the photo sits on the left, with the name, two lines of text, and the
-   tags beside it, so its top lines up with the name and its bottom with the tags */
-.content a.mdh-card.mdh-card-has-photo:not(.mdh-card-has-logo) { grid-template-columns: auto minmax(0, 1fr); column-gap: 0.9rem; }
-.mdh-card-has-photo:not(.mdh-card-has-logo) .mdh-card-name { grid-column: 2; margin-bottom: 0.35rem; }
-.mdh-card-has-photo:not(.mdh-card-has-logo) .mdh-card-desc { grid-column: 2; }
-.mdh-card-has-photo:not(.mdh-card-has-logo) .mdh-card-foot { grid-column: 2; }
-.content .mdh-card img.mdh-card-photo:not(.mdh-card-logo) { grid-column: 1; grid-row: 1 / span 3; width: 4.4rem; height: 5.9rem; margin: 0.1rem 0 0; }
-/* No photo: a box the same size with the person's initials */
-.mdh-card-nophoto { display: flex; align-items: center; justify-content: center; font-size: 1.6rem; font-weight: 700; line-height: 1; color: var(--mdh-muted); grid-column: 1; grid-row: 1 / span 3; align-self: start; width: 4.4rem; height: 5.9rem; margin: 0.1rem 0 0; border-radius: 0.4rem; background: #08303f; border: 1px solid var(--mdh-line); }
-/* Organizations: two lines of text, then the tags, beside the logo */
-.content .mdh-card-has-logo[href*="/organizations/"] img.mdh-card-logo { grid-row: 2 / span 2; margin-bottom: 0; }
-.mdh-card-has-logo[href*="/organizations/"] .mdh-card-foot { grid-column: 1; }
+/* No photo or logo: a box the same size with the initials */
+.content .mdh-card .mdh-card-nophoto {
+  display: flex; align-items: center; justify-content: center;
+  font-size: 1.6rem; font-weight: 700; line-height: 1; color: var(--mdh-muted);
+  background: #08303f; border: 1px solid var(--mdh-line);
+}
 .mdh-card-tags { display: flex; flex-wrap: wrap; gap: 0.25rem; }
 .mdh-card-tags .mdh-tag {
   display: inline-block;

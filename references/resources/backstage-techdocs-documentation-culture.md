@@ -1,6 +1,7 @@
 ---
 type: Article
 slug: backstage-techdocs-documentation-culture
+card: How one team moved its docs into Backstage TechDocs.
 title: Turning Documentation From Obligation to Culture
 url: https://drodil.medium.com/backstage-techdocs-turning-documentation-from-obligation-to-culture-38464c53c266
 people:
@@ -12,7 +13,7 @@ state: active
 best_for: authoring
 source: tools/backstage
 added: 2026-12-20
-updated:
+updated: 2026-12-27
 tags:
   - article
   - free

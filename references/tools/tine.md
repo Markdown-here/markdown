@@ -1,6 +1,7 @@
 ---
 type: App
 slug: tine
+card: Fast outliner that shares its files with Logseq.
 title: Tine
 aliases:
   - 
@@ -15,7 +16,7 @@ integrations:
 state: active
 source: https://md-handbook.com/blog/markdown-link-no-49/
 added: 2026-11-29
-updated: 2026-12-11
+updated: 2026-12-27
 tags:
   - tool
   - notes

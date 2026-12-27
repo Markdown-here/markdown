@@ -1,6 +1,7 @@
 ---
 type: Technology
 slug: tiptap
+card: Rich text editor framework built on ProseMirror.
 title: Tiptap
 aliases:
   - 
@@ -23,7 +24,7 @@ integrations:
 state: active
 source: https://md-handbook.com/blog/markdown-link-no-36/
 added: 2026-11-29
-updated: 2026-12-11
+updated: 2026-12-27
 tags:
   - tool
   - library

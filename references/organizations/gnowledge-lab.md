@@ -1,7 +1,7 @@
 ---
 type: Organization
 slug: gnowledge-lab
-card: Makes nodeBook, a Markdown notebook for building knowledge graphs.
+card: Makes nodeBook, a Markdown graph notebook.
 title: Gnowledge Lab
 aliases:
   - gnowledge lab

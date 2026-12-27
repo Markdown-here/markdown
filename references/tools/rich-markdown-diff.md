@@ -1,6 +1,7 @@
 ---
 type: App
 slug: rich-markdown-diff
+card: VS Code extension that compares rendered Markdown.
 title: Rich Markdown Diff
 aliases:
   - 
@@ -15,7 +16,7 @@ integrations:
 state: active
 source: "c:\notes"
 added: 2026-11-29
-updated: 2026-12-26
+updated: 2026-12-27
 tags:
   - tool
   - renderer

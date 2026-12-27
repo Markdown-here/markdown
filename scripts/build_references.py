@@ -31,11 +31,8 @@ URL_OPTIONAL = {"Person", "Book"}
 FEATURED_SECTIONS = {"people", "organizations", "tools", "resources"}
 # Sections whose page lists featured entries in the right column, ranked by `featured_order`.
 ORDERED_SECTIONS = {"people", "organizations"}
-# Longest `card` text that fits 2 lines on a People or Organizations card. Featured entries can run longer.
-# Beside a photo, blank photo box, or logo.
+# Longest text that fits 2 lines on a card. Featured entries can run longer.
 CARD_MAX = 70
-# An organization with no logo has wider lines. (People without a photo get a blank box.)
-CARD_MAX_NO_LOGO = 85
 # `best_for` sorts resources into the groups on the Resources page. `directory`
 # entries (lists of tools, communities, related formats) go in a short footnote.
 BEST_FOR = {
@@ -75,6 +72,14 @@ def load(path, errors):
         errors.append(f"{path}: invalid YAML: {e}")
         return None
     return {k: clean(v) for k, v in data.items()}
+
+
+def first_sentence(path):
+    """The first sentence of the Summary, as plain text: what a card shows without `card`."""
+    m = re.search(r"\n## Summary\n+(.+?)(?:\n\n|\n#|\Z)", path.read_text(encoding="utf-8"), re.S)
+    text = re.sub(r"\[([^\]]+)\]\([^)]*\)", r"\1", " ".join(m.group(1).split())) if m else ""
+    text = re.sub(r"\s*\[\d+\]|[`*]", "", text)
+    return re.split(r"(?<=[.!?])\s", text, maxsplit=1)[0]
 
 
 def title_of(e):
@@ -133,15 +138,15 @@ def collect():
             if order != "" and (folder not in ORDERED_SECTIONS or featured is not True or isinstance(order, bool)
                                 or not isinstance(order, int) or order < 1):
                 errors.append(f"{where}: featured_order must be a whole number from 1, on featured people and organizations only")
-            # People and Organizations cards say what they did for Markdown, in 2 lines.
-            if folder in ORDERED_SECTIONS and featured is not True and e.get("state") != "retired":
+            # Cards on the list pages hold 2 lines.
+            if featured is not True and e.get("state") != "retired":
                 card = str(e.get("card") or "")
-                has_image = folder == "people" or any((ROOT / "media/logos/organizations").glob(f"{path.stem}.*"))
-                limit = CARD_MAX if has_image else CARD_MAX_NO_LOGO
-                if not card:
-                    errors.append(f"{where}: add `card`: what they did for Markdown, in at most {limit} characters")
-                elif len(card) > limit:
-                    errors.append(f"{where}: card is {len(card)} characters, the limit is {limit} (2 lines)")
+                if not card and folder in ORDERED_SECTIONS:
+                    errors.append(f"{where}: add `card`: what they did for Markdown, in at most {CARD_MAX} characters")
+                elif len(card) > CARD_MAX:
+                    errors.append(f"{where}: card is {len(card)} characters, the limit is {CARD_MAX} (2 lines)")
+                elif not card and len(first_sentence(path)) > CARD_MAX:
+                    errors.append(f"{where}: the Summary's first sentence is too long for a card. Add `card`, in at most {CARD_MAX} characters")
             if folder in FEATURED_SECTIONS:
                 e["featured"] = featured is True
             else:

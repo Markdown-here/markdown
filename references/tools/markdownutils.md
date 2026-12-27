@@ -1,6 +1,7 @@
 ---
 type: Service
 slug: markdownutils
+card: Nine free Markdown tools on one website.
 title: md/utils
 aliases:
   - Markdown Utils
@@ -15,7 +16,7 @@ integrations:
 state: active
 featured: no
 added: 2026-12-11
-updated:
+updated: 2026-12-27
 tags:
   - tool
   - web

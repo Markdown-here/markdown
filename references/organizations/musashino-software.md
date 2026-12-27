@@ -1,7 +1,7 @@
 ---
 type: Organization
 slug: musashino-software
-card: Makes merge2md, which combines files into one Markdown file.
+card: Makes merge2md, which joins files into Markdown.
 title: Musashino Software
 aliases:
   - 

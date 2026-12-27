@@ -1,6 +1,7 @@
 ---
 type: App
 slug: sms-backup-md
+card: Converts Android SMS backups into Markdown files.
 title: sms_backup_md
 aliases:
   - 
@@ -14,7 +15,7 @@ integrations:
 state: active
 source: personal use
 added: 2026-11-29
-updated: 2026-12-22
+updated: 2026-12-27
 tags:
   - tool
   - converter

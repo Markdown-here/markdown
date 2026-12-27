@@ -1,6 +1,7 @@
 ---
 type: Service
 slug: pdf-markdown
+card: Turns a PDF into Markdown in your browser.
 title: pdf.markdown
 aliases:
   - 
@@ -14,7 +15,7 @@ integrations:
   - 
 state: active
 added: 2026-12-11
-updated:
+updated: 2026-12-27
 tags:
   - tool
   - converter

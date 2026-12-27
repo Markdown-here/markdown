@@ -2,7 +2,7 @@
 type: Readme
 title: "Markdown 101: Microsoft edition"
 weight: 2
-card: The same course using VS Code, Notepad, OneDrive, Teams, and Copilot.
+card: The same course using VS Code, Teams, and Copilot.
 downloads:
   - { file: markdown-101-microsoft.pdf, label: "Slides (PDF)" }
   - { file: markdown-101-microsoft.pptx, label: "Slides (PowerPoint)" }

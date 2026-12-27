@@ -1,6 +1,7 @@
 ---
 type: Resource
 slug: md-handbook
+card: How to write Markdown and which apps use it.
 title: The Markdown Handbook
 url: https://md-handbook.com/
 github_id: Wordius
@@ -14,7 +15,7 @@ state: active
 best_for: authoring
 source: personal use
 added: 2026-11-29
-updated: 2026-11-30
+updated: 2026-12-27
 tags:
   - guide
   - cheatsheet

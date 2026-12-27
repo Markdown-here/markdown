@@ -1,6 +1,7 @@
 ---
 type: App
 slug: keyboard-maestro
+card: Mac automation app that can wrap text in Markdown.
 title: Keyboard Maestro
 aliases:
   - 
@@ -16,7 +17,7 @@ integrations:
 state: active
 source: resources/learning-markdown
 added: 2026-11-29
-updated: 2026-12-03
+updated: 2026-12-27
 tags:
   - tool
   - macos

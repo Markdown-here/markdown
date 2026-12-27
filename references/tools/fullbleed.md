@@ -1,6 +1,7 @@
 ---
 type: App
 slug: fullbleed
+card: Native Mac Markdown editor with four views.
 title: FullBleed
 aliases:
   - 
@@ -15,7 +16,7 @@ integrations:
 state: active
 source: https://fullbleed.app/
 added: 2026-12-25
-updated:
+updated: 2026-12-27
 tags:
   - tool
   - editor

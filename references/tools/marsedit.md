@@ -1,6 +1,7 @@
 ---
 type: App
 slug: marsedit
+card: Mac app for writing and publishing blog posts.
 title: MarsEdit
 aliases:
   - 
@@ -17,7 +18,7 @@ integrations:
 state: active
 source: resources/markdown-licensing
 added: 2026-11-29
-updated: 2026-12-23
+updated: 2026-12-27
 tags:
   - tool
   - editor

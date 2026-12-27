@@ -1,6 +1,7 @@
 ---
 type: App
 slug: typed
+card: Markdown notes app for Android, built to keep order.
 title: Typed
 aliases:
   - "Typed: Markdown Notes & Editor"
@@ -17,7 +18,7 @@ integrations:
 state: active
 featured: no
 added: 2026-12-09
-updated: 
+updated: 2026-12-27
 tags:
   - tool
   - editor

@@ -1,7 +1,7 @@
 ---
 type: Organization
 slug: freron-software
-card: Makes MailMate, a Mac email app that lets you write in Markdown.
+card: Makes MailMate, for writing email in Markdown.
 title: Freron Software
 aliases:
   - 

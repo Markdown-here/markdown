@@ -1,6 +1,7 @@
 ---
 type: App
 slug: markdownviewer
+card: Free web app to read, edit, and convert Markdown.
 title: MarkdownViewer
 aliases:
   - Markdown Viewer
@@ -14,7 +15,7 @@ integrations:
 state: active
 featured: no
 added: 2026-12-18
-updated: 
+updated: 2026-12-27
 tags:
   - tool
   - editor

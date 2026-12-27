@@ -1,6 +1,7 @@
 ---
 type: Article
 slug: getting-started-with-markdown
+card: Beginner's tour of the basic syntax, with a cheat sheet.
 title: Getting Started With Markdown
 url: https://itsfoss.com/markdown-guide/
 people:
@@ -12,7 +13,7 @@ state: active
 best_for: authoring
 source: "c:\notes"
 added: 2026-11-22
-updated: 
+updated: 2026-12-27
 tags:
   - article
   - beginner

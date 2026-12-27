@@ -1,6 +1,7 @@
 ---
 type: App
 slug: sarala
+card: Free WYSIWYG Markdown editor with diagrams and math.
 title: Sarala
 aliases:
   - 
@@ -14,7 +15,7 @@ integrations:
 state: active
 source: https://md-handbook.com/blog/markdown-link-no-62/
 added: 2026-11-29
-updated: 
+updated: 2026-12-27
 tags:
   - tool
   - editor

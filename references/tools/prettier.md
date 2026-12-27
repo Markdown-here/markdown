@@ -1,6 +1,7 @@
 ---
 type: App
 slug: prettier
+card: Code formatter that also tidies Markdown and YAML.
 title: Prettier
 aliases:
   - 
@@ -17,7 +18,7 @@ integrations:
 state: active
 source: personal use
 added: 2026-12-22
-updated:
+updated: 2026-12-27
 tags:
   - tool
   - cli

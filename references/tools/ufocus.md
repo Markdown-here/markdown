@@ -1,6 +1,7 @@
 ---
 type: App
 slug: ufocus
+card: Distraction-free app for Markdown and Fountain.
 title: uFocus
 aliases:
   - 
@@ -15,7 +16,7 @@ integrations:
 state: active
 source: https://md-handbook.com/markdown-editors/
 added: 2026-12-07
-updated: 2026-12-07
+updated: 2026-12-27
 tags:
   - tool
   - editor

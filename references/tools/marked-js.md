@@ -1,6 +1,7 @@
 ---
 type: Technology
 slug: marked-js
+card: Fast Markdown compiler for JavaScript.
 title: Marked
 aliases:
   - marked.js
@@ -14,7 +15,7 @@ integrations:
 state: active
 source: resources/whats-up-with-markdown
 added: 2026-11-29
-updated: 2026-12-23
+updated: 2026-12-27
 tags:
   - tool
   - library

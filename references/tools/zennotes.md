@@ -1,6 +1,7 @@
 ---
 type: App
 slug: zennotes
+card: Keyboard-first Markdown notes with local files.
 title: ZenNotes
 aliases:
   - 
@@ -14,7 +15,7 @@ integrations:
 state: active
 source: https://md-handbook.com/blog/markdown-link-no-27/
 added: 2026-11-29
-updated: 
+updated: 2026-12-27
 tags:
   - tool
   - notes

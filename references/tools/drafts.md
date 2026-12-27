@@ -1,6 +1,7 @@
 ---
 type: App
 slug: drafts
+card: Quick-capture text app for Apple devices.
 title: Drafts
 aliases:
   - 
@@ -15,7 +16,7 @@ integrations:
 state: active
 source: https://brettterpstra.com/2026/12/01/bretts-favorites-2026/
 added: 2026-12-04
-updated: 
+updated: 2026-12-27
 tags:
   - tool
   - notes

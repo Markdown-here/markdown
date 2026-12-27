@@ -1,6 +1,7 @@
 ---
 type: App
 slug: skein
+card: Mac notes app on a plain folder of .md files.
 title: Skein
 aliases:
   - Skein Notes
@@ -15,7 +16,7 @@ appstore_rating: 4.0
 state: active
 source: https://md-handbook.com/blog/markdown-link-no-65/
 added: 2026-11-29
-updated: 2026-12-11
+updated: 2026-12-27
 tags:
   - tool
   - notes

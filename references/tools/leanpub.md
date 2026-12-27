@@ -1,6 +1,7 @@
 ---
 type: Service
 slug: leanpub
+card: Write, publish, and sell ebooks and courses.
 title: Leanpub
 aliases:
   - 
@@ -14,7 +15,7 @@ integrations:
 state: active
 source: "c:\notes"
 added: 2026-11-29
-updated:
+updated: 2026-12-27
 tags:
   - tool
   - web

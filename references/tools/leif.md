@@ -1,6 +1,7 @@
 ---
 type: App
 slug: leif
+card: Apple notes app that keeps plain .md files.
 title: Leif
 aliases:
   - Leif Markdown
@@ -16,7 +17,7 @@ integrations:
 state: active
 source: https://leif.md/
 added: 2026-12-07
-updated: 2026-12-07
+updated: 2026-12-27
 tags:
   - tool
   - notes

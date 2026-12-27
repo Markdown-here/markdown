@@ -1,6 +1,7 @@
 ---
 type: App
 slug: markdown-live-preview
+card: "Free web page: Markdown on the left, result on the right."
 title: Markdown Live Preview
 aliases:
   - 
@@ -14,7 +15,7 @@ integrations:
 state: active
 source: resources/how-to-use-markdown
 added: 2026-11-29
-updated: 2026-12-10
+updated: 2026-12-27
 tags:
   - tool
   - editor

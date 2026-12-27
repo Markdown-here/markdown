@@ -1,6 +1,7 @@
 ---
 type: App
 slug: mailmate
+card: Keyboard-first IMAP email client for the Mac.
 title: MailMate
 aliases:
   - 
@@ -18,7 +19,7 @@ integrations:
 state: active
 source: https://brettterpstra.com/2026/12/01/bretts-favorites-2026/
 added: 2026-12-04
-updated: 2026-12-24
+updated: 2026-12-27
 tags:
   - tool
   - macos

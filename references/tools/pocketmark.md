@@ -1,6 +1,7 @@
 ---
 type: App
 slug: pocketmark
+card: Markdown editor for Android.
 title: PocketMark
 aliases:
   - Markdown editor - PocketMark
@@ -17,7 +18,7 @@ integrations:
 state: active
 featured: no
 added: 2026-12-09
-updated: 
+updated: 2026-12-27
 tags:
   - tool
   - editor

@@ -1,6 +1,7 @@
 ---
 type: App
 slug: paste-as-markdown
+card: Pastes Markdown into LibreOffice as real formatting.
 title: Paste as Markdown
 aliases:
   - libre-office-paste-markdown
@@ -14,7 +15,7 @@ integrations:
 state: active
 source: https://md-handbook.com/blog/markdown-link-no-41/
 added: 2026-11-29
-updated: 2026-12-06
+updated: 2026-12-27
 tags:
   - tool
   - converter

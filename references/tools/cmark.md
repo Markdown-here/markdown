@@ -1,6 +1,7 @@
 ---
 type: Technology
 slug: cmark
+card: The CommonMark reference implementation, in C.
 title: cmark
 aliases:
   - 
@@ -18,7 +19,7 @@ integrations:
 state: active
 source: tools/cl-cmark
 added: 2026-11-29
-updated: 2026-12-13
+updated: 2026-12-27
 tags:
   - tool
   - library

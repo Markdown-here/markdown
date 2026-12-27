@@ -1,7 +1,7 @@
 ---
 type: Organization
 slug: vivaldi-technologies
-card: Makes the Vivaldi browser, whose built-in Notes support Markdown.
+card: Makes the Vivaldi browser, with Markdown notes.
 title: Vivaldi Technologies
 aliases:
   - Vivaldi Technologies AS

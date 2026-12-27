@@ -1,7 +1,7 @@
 ---
 type: Organization
 slug: hyperact
-card: Makes Composer, a shared Markdown editor for people and AI agents.
+card: Makes Composer, a shared Markdown editor.
 title: Hyperact
 aliases:
   - 

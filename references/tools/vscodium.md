@@ -1,6 +1,7 @@
 ---
 type: App
 slug: vscodium
+card: VS Code without Microsoft's branding or telemetry.
 title: VSCodium
 aliases:
   - 
@@ -15,7 +16,7 @@ integrations:
 state: active
 source: https://md-handbook.com/markdown-editors/
 added: 2026-12-07
-updated: 2026-12-23
+updated: 2026-12-27
 tags:
   - tool
   - editor

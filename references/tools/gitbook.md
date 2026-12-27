@@ -1,6 +1,7 @@
 ---
 type: Service
 slug: gitbook
+card: Online docs platform that can sync with Git.
 title: GitBook
 aliases:
   - 
@@ -14,7 +15,7 @@ integrations:
 state: active
 source: resources/best-markdown-editors-linux-itsfoss
 added: 2026-11-29
-updated: 
+updated: 2026-12-27
 tags:
   - tool
   - static-site

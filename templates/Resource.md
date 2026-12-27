@@ -1,6 +1,7 @@
 ---
 type: Resource
 slug: 
+card: 
 title: 
 url: 
 people:

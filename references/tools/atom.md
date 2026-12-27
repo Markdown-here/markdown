@@ -1,6 +1,7 @@
 ---
 type: App
 slug: atom
+card: GitHub's hackable text editor, with Markdown preview.
 title: Atom
 aliases:
   - 
@@ -14,7 +15,7 @@ integrations:
 state: stale
 source: resources/using-markdown
 added: 2026-11-29
-updated: 
+updated: 2026-12-27
 tags:
   - eol
   - tool

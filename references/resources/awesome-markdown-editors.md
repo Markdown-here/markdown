@@ -1,6 +1,7 @@
 ---
 type: Resource
 slug: awesome-markdown-editors
+card: Community list of Markdown editors on GitHub.
 title: Awesome Markdown Editors
 url: https://github.com/mundimark/awesome-markdown-editors
 people:
@@ -11,7 +12,7 @@ state: active
 best_for: directory
 source: tools/edmund
 added: 2026-11-29
-updated: 2026-12-20
+updated: 2026-12-27
 tags:
   - guide
   - free

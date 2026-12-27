@@ -1,6 +1,7 @@
 ---
 type: Resource
 slug: github-basic-writing-syntax
+card: GitHub's guide to Markdown in issues and comments.
 title: GitHub Basic Writing and Formatting Syntax
 url: https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax
 people:
@@ -11,7 +12,7 @@ state: active
 best_for: authoring
 source: "Markdown 201 course"
 added: 2026-12-05
-updated:
+updated: 2026-12-27
 tags:
   - guide
   - free

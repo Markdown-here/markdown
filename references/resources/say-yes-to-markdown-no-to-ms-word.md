@@ -1,6 +1,7 @@
 ---
 type: Article
 slug: say-yes-to-markdown-no-to-ms-word
+card: The case for writing in Markdown instead of Word.
 title: Say yes to Markdown, no to MS Word
 url: https://drodil.medium.com/say-yes-to-markdown-no-to-ms-word-be4692e7a8cd
 people:
@@ -12,7 +13,7 @@ state: active
 best_for: authoring
 source: people/gerald-bauer
 added: 2026-12-20
-updated:
+updated: 2026-12-27
 tags:
   - article
   - free

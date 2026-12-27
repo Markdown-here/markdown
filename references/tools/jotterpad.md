@@ -1,6 +1,7 @@
 ---
 type: App
 slug: jotterpad
+card: WYSIWYG editor for writers and screenwriters.
 title: JotterPad
 aliases:
   - 
@@ -20,7 +21,7 @@ integrations:
 state: active
 source: "c:\notes"
 added: 2026-11-29
-updated: 2026-12-26
+updated: 2026-12-27
 tags:
   - tool
   - editor

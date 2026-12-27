@@ -1,6 +1,7 @@
 ---
 type: App
 slug: qownnotes
+card: Open source Markdown notes that work with Nextcloud.
 title: QOwnNotes
 aliases:
   - 
@@ -18,7 +19,7 @@ integrations:
 state: active
 source: https://md-handbook.com/blog/markdown-link-no-24/
 added: 2026-11-29
-updated: 2026-11-29
+updated: 2026-12-27
 tags:
   - tool
   - notes

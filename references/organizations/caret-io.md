@@ -1,7 +1,7 @@
 ---
 type: Organization
 slug: caret-io
-card: Makes the Caret Markdown editor for Windows, Mac, and Linux.
+card: Makes Caret, a desktop Markdown editor.
 title: Caret.io
 aliases:
   - Caret.io Ltd

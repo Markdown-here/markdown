@@ -1,7 +1,7 @@
 ---
 type: Organization
 slug: stripe
-card: Payments company that created Markdoc to power its public docs.
+card: Payments company that created Markdoc for its docs.
 title: Stripe
 aliases:
   - 

@@ -1,6 +1,7 @@
 ---
 type: App
 slug: bbedit
+card: Long-running text and code editor for the Mac.
 title: BBEdit
 aliases:
   - 
@@ -14,7 +15,7 @@ integrations:
 state: active
 source: resources/introducing-markdown
 added: 2026-11-29
-updated: 2026-12-05
+updated: 2026-12-27
 tags:
   - tool
   - editor

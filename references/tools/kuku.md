@@ -1,6 +1,7 @@
 ---
 type: App
 slug: kuku
+card: Mac Markdown editor for a local folder of .md files.
 title: Kuku
 aliases:
   - 
@@ -20,7 +21,7 @@ country: United States
 state: active
 source: https://www.producthunt.com/products/kuku
 added: 2026-12-12
-updated:
+updated: 2026-12-27
 tags:
   - tool
   - editor

@@ -1,6 +1,7 @@
 ---
 type: App
 slug: gramax
+card: Docs editor that keeps articles as Markdown in Git.
 title: Gramax
 aliases:
   - 
@@ -17,7 +18,7 @@ integrations:
   - 
 state: active
 added: 2026-12-20
-updated: 2026-12-20
+updated: 2026-12-27
 tags:
   - tool
   - editor

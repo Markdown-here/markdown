@@ -1,6 +1,7 @@
 ---
 type: App
 slug: cirrus
+card: Floating Markdown notes on the Mac, behind a hotkey.
 title: Cirrus
 aliases:
   - 
@@ -16,7 +17,7 @@ integrations:
 state: active
 source: https://md-handbook.com/blog/markdown-link-no-55/
 added: 2026-11-29
-updated: 2026-11-29
+updated: 2026-12-27
 tags:
   - tool
   - notes

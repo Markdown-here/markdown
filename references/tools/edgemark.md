@@ -2,7 +2,7 @@
 type: App
 slug: edgemark
 title: EdgeMark
-card: Notes in a panel that slides in from the screen edge, open-source.
+card: Notes that slide in from the screen edge, open-source.
 aliases:
   - 
 url: https://github.com/Ender-Wang/EdgeMark
@@ -16,7 +16,7 @@ integrations:
 state: active
 source: https://md-handbook.com/blog/markdown-link-no-18/
 added: 2026-11-29
-updated: 2026-12-26
+updated: 2026-12-27
 tags:
   - tool
   - notes

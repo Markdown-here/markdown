@@ -1,6 +1,7 @@
 ---
 type: App
 slug: mddoco
+card: Combines a folder of Markdown into one document.
 title: mddoco
 aliases:
   - 
@@ -15,7 +16,7 @@ integrations:
 state: active
 source: https://github.com/massyn/mddoco
 added: 2026-12-26
-updated:
+updated: 2026-12-27
 tags:
   - tool
   - converter

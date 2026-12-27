@@ -1,6 +1,7 @@
 ---
 type: Technology
 slug: mdx
+card: Markdown with JSX, for components in your content.
 title: MDX
 aliases:
   - 
@@ -17,7 +18,7 @@ integrations:
 state: active
 source: tools/docusaurus
 added: 2026-11-29
-updated: 2026-12-22
+updated: 2026-12-27
 tags:
   - tool
   - library

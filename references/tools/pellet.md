@@ -1,6 +1,7 @@
 ---
 type: App
 slug: pellet
+card: Notes, tasks, and a calendar in Markdown files.
 title: Pellet
 aliases:
   - 
@@ -18,7 +19,7 @@ integrations:
 state: active
 source: https://md-handbook.com/blog/markdown-link-no-45/
 added: 2026-11-29
-updated: 2026-12-06
+updated: 2026-12-27
 tags:
   - tool
   - notes

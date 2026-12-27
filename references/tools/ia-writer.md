@@ -1,6 +1,7 @@
 ---
 type: App
 slug: ia-writer
+card: Minimal app for distraction-free Markdown writing.
 title: iA Writer
 aliases:
   - 
@@ -18,7 +19,7 @@ integrations:
 state: active
 source: "c:\notes"
 added: 2026-11-22
-updated: 2026-12-20
+updated: 2026-12-27
 tags:
   - tool
   - editor

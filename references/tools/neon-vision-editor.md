@@ -1,6 +1,7 @@
 ---
 type: App
 slug: neon-vision-editor
+card: Native code and Markdown editor for Apple devices.
 title: Neon Vision Editor
 aliases:
   - 
@@ -15,7 +16,7 @@ appstore_rating: 3.8
 state: active
 source: https://md-handbook.com/blog/markdown-link-no-34/
 added: 2026-11-29
-updated: 2026-12-24
+updated: 2026-12-27
 tags:
   - tool
   - editor

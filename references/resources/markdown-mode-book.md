@@ -1,6 +1,7 @@
 ---
 type: Book
 slug: markdown-mode-book
+card: Jason Blevins's book about markdown-mode for Emacs.
 title: Guide to Markdown Mode for Emacs
 url: https://leanpub.com/markdown-mode
 people:
@@ -12,7 +13,7 @@ state: active
 best_for: authoring
 source: tools/markdown-mode
 added: 2026-11-29
-updated:
+updated: 2026-12-27
 tags:
   - book
   - paid

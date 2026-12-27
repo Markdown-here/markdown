@@ -1,7 +1,7 @@
 ---
 type: Organization
 slug: lunaweb
-card: Makes CloudConvert, a file converter that handles Markdown.
+card: Makes CloudConvert, which converts Markdown.
 title: Lunaweb
 aliases:
   - Lunaweb GmbH

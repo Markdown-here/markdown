@@ -1,6 +1,7 @@
 ---
 type: App
 slug: taio
+card: Markdown editor and clipboard app for Apple devices.
 title: Taio
 aliases:
   - 
@@ -14,7 +15,7 @@ integrations:
 state: stale
 source: "c:\notes"
 added: 2026-11-29
-updated: 2026-12-22
+updated: 2026-12-27
 tags:
   - stale
   - tool

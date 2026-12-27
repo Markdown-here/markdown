@@ -1,6 +1,7 @@
 ---
 type: App
 slug: mark-my-words
+card: Small Linux Markdown editor with a side preview.
 title: Mark My Words
 aliases:
   - 
@@ -14,7 +15,7 @@ integrations:
 state: stale
 source: resources/best-markdown-editors-linux-itsfoss
 added: 2026-11-29
-updated: 2026-12-22
+updated: 2026-12-27
 tags:
   - stale
   - tool

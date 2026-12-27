@@ -1,6 +1,7 @@
 ---
 type: Technology
 slug: message-md
+card: Python library that converts messages to Markdown.
 title: message_md
 aliases:
   - 
@@ -14,7 +15,7 @@ integrations:
 state: active
 source: personal use
 added: 2026-11-29
-updated: 2026-12-22
+updated: 2026-12-27
 tags:
   - tool
   - library

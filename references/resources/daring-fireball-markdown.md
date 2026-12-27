@@ -1,13 +1,14 @@
 ---
 type: Resource
 slug: daring-fireball-markdown
+card: John Gruber's original 2004 description of Markdown.
 title: Markdown by John Gruber
 url: https://daringfireball.net/projects/markdown/
 state: active
 best_for: spec
 source: personal use
 added: 2026-11-22
-updated: 2026-11-24
+updated: 2026-12-27
 people:
   - john-gruber
 organizations:

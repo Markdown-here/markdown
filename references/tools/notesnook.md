@@ -1,6 +1,7 @@
 ---
 type: App
 slug: notesnook
+card: Encrypted, open source notes with Markdown shortcuts.
 title: Notesnook
 aliases:
   - 
@@ -20,7 +21,7 @@ integrations:
 state: active
 source: https://md-handbook.com/blog/markdown-link-no-33/
 added: 2026-11-29
-updated: 2026-12-03
+updated: 2026-12-27
 tags:
   - tool
   - notes

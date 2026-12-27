@@ -1,6 +1,7 @@
 ---
 type: Technology
 slug: portable-markdown
+card: Text, styles, fonts, and images in one .pmd file.
 title: Portable Markdown
 aliases:
   - PMD
@@ -15,7 +16,7 @@ integrations:
 state: active
 source: https://itsfoss.com/news/portable-markdown-document-format/
 added: 2026-12-25
-updated:
+updated: 2026-12-27
 tags:
   - tool
   - converter

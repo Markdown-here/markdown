@@ -1,6 +1,7 @@
 ---
 type: App
 slug: blogr
+card: Write and publish a Markdown blog from the terminal.
 title: Blogr
 aliases:
   - 
@@ -14,7 +15,7 @@ integrations:
 state: active
 source: https://md-handbook.com/blog/markdown-link-no-23/
 added: 2026-11-29
-updated: 2026-11-29
+updated: 2026-12-27
 tags:
   - tool
   - static-site

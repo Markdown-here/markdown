@@ -1,6 +1,7 @@
 ---
 type: Service
 slug: daracms
+card: Web editor for sites kept as Markdown in Git.
 title: DaraCMS
 aliases:
   - Dara CMS
@@ -14,7 +15,7 @@ integrations:
 state: active
 source: https://md-handbook.com/blog/markdown-link-no-70/
 added: 2026-11-29
-updated: 2026-12-08
+updated: 2026-12-27
 tags:
   - tool
   - static-site

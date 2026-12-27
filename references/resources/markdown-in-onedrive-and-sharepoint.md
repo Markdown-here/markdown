@@ -1,6 +1,7 @@
 ---
 type: Post
 slug: markdown-in-onedrive-and-sharepoint
+card: Vibe coding and Markdown in OneDrive and SharePoint.
 title: "What I Missed: Markdown in OneDrive and SharePoint"
 url: https://www.noteapps.ca/what-i-missed-markdown-in-onedrive-and-sharepoint/
 people:
@@ -12,7 +13,7 @@ featured: no
 best_for: history
 source: https://www.noteapps.ca/
 added: 2026-11-29
-updated:
+updated: 2026-12-27
 tags:
   - article
   - microsoft

@@ -1,6 +1,7 @@
 ---
 type: App
 slug: plainva
+card: Notes, databases, and tasks, all in Markdown files.
 title: Plainva
 aliases:
   - 
@@ -17,7 +18,7 @@ integrations:
 state: active
 source: "c:\notes"
 added: 2026-11-29
-updated: 2026-12-24
+updated: 2026-12-27
 tags:
   - tool
   - notes

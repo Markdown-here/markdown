@@ -1,6 +1,7 @@
 ---
 type: App
 slug: writemonkey
+card: Distraction-free, full-screen writing app.
 title: Writemonkey
 aliases:
   - WriteMonkey
@@ -14,7 +15,7 @@ integrations:
 state: stale
 source: https://md-handbook.com/blog/markdown-link-no-24/
 added: 2026-11-29
-updated: 2026-12-22
+updated: 2026-12-27
 tags:
   - stale
   - tool

@@ -1,6 +1,7 @@
 ---
 type: App
 slug: markdown-reader-arinav
+card: Android Markdown reader, editor, and converter.
 title: Markdown- Reader
 aliases:
   - Markdown- Reader & Viewer Edit
@@ -17,7 +18,7 @@ integrations:
 state: active
 featured: no
 added: 2026-12-09
-updated: 
+updated: 2026-12-27
 tags:
   - tool
   - editor

@@ -1,7 +1,7 @@
 ---
 type: Organization
 slug: desairem
-card: Makes uFocus, a distraction-free writing app for Markdown and Fountain.
+card: Makes uFocus, a distraction-free Markdown app.
 title: Desairem
 aliases:
   - 

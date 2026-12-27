@@ -1,6 +1,7 @@
 ---
 type: App
 slug: nota
+card: Free app for local Markdown, from notes to wikis.
 title: Nota
 aliases:
   - 
@@ -16,7 +17,7 @@ integrations:
 state: active
 source: https://md-handbook.com/blog/markdown-link-no-11/
 added: 2026-11-29
-updated: 2026-12-03
+updated: 2026-12-27
 tags:
   - tool
   - notes

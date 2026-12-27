@@ -1,6 +1,7 @@
 ---
 type: App
 slug: word-to-markdown
+card: Converts Word (.docx) documents to Markdown.
 title: Word to Markdown
 aliases:
   - w2m
@@ -16,7 +17,7 @@ integrations:
 state: active
 source: "c:\notes"
 added: 2026-11-22
-updated: 2026-12-11
+updated: 2026-12-27
 tags:
   - tool
   - converter

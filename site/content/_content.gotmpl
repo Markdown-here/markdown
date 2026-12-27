@@ -175,6 +175,7 @@
         {{- if eq $page.list $folder -}}
           {{- $p := partial "site-path.html" $key -}}
           {{- $desc := $page.summary | default "" | replaceRE `\[([^\]]+)\]\([^)]*\)` "$1" -}}
+          {{- with $page.card -}}{{- $desc = . -}}{{- end -}}
           {{- $card := partial "card.html" (dict "href" (relURL (printf "%s/" $p.path)) "title" $page.title "desc" $desc "tags" slice "logo" "/media/logos/site/markdown-here.svg" "featured" $page.featured) -}}
           {{- /* With `featured: true`, a pinned page leads the Featured group instead. With
                `best_for`, it sits in that group, alphabetical like the entries there */ -}}

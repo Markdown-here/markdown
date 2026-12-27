@@ -1,6 +1,7 @@
 ---
 type: App
 slug: rocin
+card: Keyboard-only terminal app for novels and notes.
 title: Rocin
 aliases:
   - Scribe
@@ -16,7 +17,7 @@ integrations:
 state: active
 source: https://md-handbook.com/blog/markdown-link-no-74/
 added: 2026-12-04
-updated: 2026-12-23
+updated: 2026-12-27
 tags:
   - tool
   - editor

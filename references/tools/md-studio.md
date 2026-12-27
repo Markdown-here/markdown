@@ -1,6 +1,7 @@
 ---
 type: App
 slug: md-studio
+card: Free Markdown editor for Windows, macOS, and Linux.
 title: MD Studio
 aliases:
   - 
@@ -14,7 +15,7 @@ integrations:
 state: active
 source: "c:\notes"
 added: 2026-11-29
-updated: 2026-12-23
+updated: 2026-12-27
 tags:
   - tool
   - editor

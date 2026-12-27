@@ -1,6 +1,7 @@
 ---
 type: App
 slug: vb-notes
+card: Markdown notes for computers, Android, and iPhone.
 title: VB Notes
 aliases:
   - 
@@ -15,7 +16,7 @@ integrations:
 state: active
 featured: no
 added: 2026-12-19
-updated: 
+updated: 2026-12-27
 tags:
   - tool
   - notes

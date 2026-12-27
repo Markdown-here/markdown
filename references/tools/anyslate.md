@@ -1,6 +1,7 @@
 ---
 type: Service
 slug: anyslate
+card: Saves your AI chat sessions as Markdown.
 title: AnySlate
 aliases:
   - 
@@ -22,7 +23,7 @@ integrations:
 state: active
 source: https://md-handbook.com/blog/markdown-link-no-9/
 added: 2026-11-29
-updated: 2026-12-04
+updated: 2026-12-27
 tags:
   - tool
   - notes

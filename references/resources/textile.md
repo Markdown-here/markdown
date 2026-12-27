@@ -1,6 +1,7 @@
 ---
 type: Technology
 slug: textile
+card: Markup language for blogs, around since 2002.
 title: Textile
 url: https://textile-lang.com/
 github_id: textile
@@ -13,7 +14,7 @@ state: active
 best_for: history
 source: resources/introducing-markdown
 added: 2026-11-29
-updated: 2026-11-30
+updated: 2026-12-27
 tags:
   - format
 ---

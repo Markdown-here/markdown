@@ -1,6 +1,7 @@
 ---
 type: App
 slug: kept
+card: Archives your AI chats as plain Markdown files.
 title: Kept
 aliases:
   - 
@@ -15,7 +16,7 @@ integrations:
 state: active
 source: https://md-handbook.com/blog/markdown-link-no-37/
 added: 2026-11-29
-updated: 2026-12-03
+updated: 2026-12-27
 tags:
   - tool
   - ai

@@ -1,6 +1,7 @@
 ---
 type: Service
 slug: noteapps
+card: Independent reviews of mobile note-taking apps.
 title: NoteApps.ca
 aliases:
   - 
@@ -17,7 +18,7 @@ integrations:
 state: active
 source: personal use
 added: 2026-11-29
-updated: 
+updated: 2026-12-27
 tags:
   - tool
   - notes

@@ -1,6 +1,7 @@
 ---
 type: App
 slug: slidev
+card: Write slides in Markdown, with live code.
 title: Slidev
 aliases:
   - 
@@ -14,7 +15,7 @@ integrations:
 state: draft
 source: "c:\notes"
 added: 2026-11-22
-updated: 
+updated: 2026-12-27
 tags:
   - tool
   - cli

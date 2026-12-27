@@ -1,7 +1,7 @@
 ---
 type: Organization
 slug: egroup-labs
-card: Makes Kept, which saves AI chats as Markdown files you can search.
+card: Makes Kept, which saves AI chats as Markdown.
 title: E-Group Labs
 aliases:
   - 

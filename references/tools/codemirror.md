@@ -1,6 +1,7 @@
 ---
 type: Technology
 slug: codemirror
+card: Browser code editor component with Markdown support.
 title: CodeMirror 6
 aliases:
   - 
@@ -14,7 +15,7 @@ integrations:
 state: draft
 source: "c:\notes"
 added: 2026-11-22
-updated: 
+updated: 2026-12-27
 tags:
   - tool
   - library

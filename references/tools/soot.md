@@ -1,6 +1,7 @@
 ---
 type: App
 slug: soot
+card: Apple notes app where each note is a Markdown file.
 title: Soot
 aliases:
   - 
@@ -14,7 +15,7 @@ integrations:
 state: active
 source: https://md-handbook.com/blog/markdown-link-no-57/
 added: 2026-11-29
-updated: 
+updated: 2026-12-27
 tags:
   - tool
   - notes

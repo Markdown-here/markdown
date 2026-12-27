@@ -1,6 +1,7 @@
 ---
 type: App
 slug: makko
+card: Static site generator for quick personal blogs.
 title: Makko
 aliases:
   - 
@@ -14,7 +15,7 @@ integrations:
 state: active
 source: https://md-handbook.com/blog/markdown-link-no-11/
 added: 2026-11-29
-updated: 
+updated: 2026-12-27
 tags:
   - tool
   - static-site

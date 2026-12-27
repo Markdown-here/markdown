@@ -1,6 +1,7 @@
 ---
 type: App
 slug: nodebook
+card: Shared Markdown notebook for knowledge graphs.
 title: nodeBook
 aliases:
   - Nodebook
@@ -16,7 +17,7 @@ integrations:
 state: active
 source: https://nodebook.co.in/n/tutorial
 added: 2026-12-03
-updated:
+updated: 2026-12-27
 tags:
   - tool
   - notes

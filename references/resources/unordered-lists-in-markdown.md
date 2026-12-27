@@ -1,6 +1,7 @@
 ---
 type: Post
 slug: unordered-lists-in-markdown
+card: Why Markdown allows three bullet characters.
 title: Unordered Lists in Markdown
 url: https://daringfireball.net/2017/07/unordered_lists_in_markdown
 people:
@@ -12,7 +13,7 @@ state: active
 best_for: history
 source: "c:\notes"
 added: 2026-11-22
-updated: 
+updated: 2026-12-27
 tags:
   - article
 ---

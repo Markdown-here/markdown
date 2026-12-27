@@ -1,6 +1,7 @@
 ---
 type: App
 slug: quillnote
+card: Open source Android notes app with Markdown.
 title: Quillnote
 aliases:
   - 
@@ -14,7 +15,7 @@ integrations:
 state: stale
 source: https://www.noteapps.ca/
 added: 2026-11-29
-updated:
+updated: 2026-12-27
 tags:
   - eol
   - tool

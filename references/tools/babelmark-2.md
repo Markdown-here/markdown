@@ -1,6 +1,7 @@
 ---
 type: App
 slug: babelmark-2
+card: Earlier Babelmark, for comparing Markdown parsers.
 title: Babelmark 2
 aliases:
   - 
@@ -14,7 +15,7 @@ integrations:
 state: stale
 source: resources/professional-markdown
 added: 2026-11-29
-updated: 
+updated: 2026-12-27
 tags:
   - eol
   - tool

@@ -1,6 +1,7 @@
 ---
 type: Service
 slug: kinetic-notes
+card: Notes that come back for review on a schedule.
 title: Kinetic Notes
 aliases:
   - 
@@ -14,7 +15,7 @@ integrations:
   - 
 state: active
 added: 2026-12-08
-updated: 
+updated: 2026-12-27
 tags:
   - tool
   - notes

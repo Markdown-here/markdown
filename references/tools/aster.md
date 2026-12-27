@@ -1,6 +1,7 @@
 ---
 type: App
 slug: aster
+card: Markdown editor for the Mac, written in Rust.
 title: Aster
 aliases:
   - 
@@ -15,7 +16,7 @@ integrations:
 state: active
 source: https://md-handbook.com/blog/markdown-link-no-23/
 added: 2026-11-29
-updated: 2026-12-04
+updated: 2026-12-27
 tags:
   - tool
   - editor

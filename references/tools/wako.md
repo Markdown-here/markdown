@@ -1,6 +1,7 @@
 ---
 type: App
 slug: wako
+card: Self-hosted wiki with GitHub Flavored Markdown pages.
 title: wako
 aliases:
   - 
@@ -15,7 +16,7 @@ integrations:
 state: active
 source: https://md-handbook.com/blog/markdown-link-no-74/
 added: 2026-12-04
-updated: 2026-12-24
+updated: 2026-12-27
 tags:
   - tool
   - wiki

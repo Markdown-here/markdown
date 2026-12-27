@@ -1,6 +1,7 @@
 ---
 type: App
 slug: zim
+card: Desktop wiki that keeps its pages in plain text files.
 title: Zim
 aliases:
   - Zim Desktop Wiki
@@ -15,7 +16,7 @@ integrations:
 state: active
 source: https://md-handbook.com/blog/markdown-link-no-29/
 added: 2026-11-29
-updated: 2026-12-24
+updated: 2026-12-27
 tags:
   - tool
   - wiki

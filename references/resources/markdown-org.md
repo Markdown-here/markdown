@@ -1,6 +1,7 @@
 ---
 type: Resource
 slug: markdown-org
+card: Syntax guide and cheat sheet, with free browser tools.
 title: markdown.org
 url: https://markdown.org/
 people:
@@ -8,7 +9,7 @@ people:
 state: active
 best_for: authoring
 added: 2026-12-26
-updated: 
+updated: 2026-12-27
 tags:
   - guide
   - cheatsheet

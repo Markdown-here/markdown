@@ -1,6 +1,7 @@
 ---
 type: Video
 slug: import-markdown-into-apple-notes-video
+card: How to import .md files on a Mac and an iPhone.
 title: Import Markdown Into Apple Notes
 url: https://www.youtube.com/watch?v=wVzHvrqzpFI
 people:
@@ -12,7 +13,7 @@ state: active
 best_for: authoring
 source: c:\notes
 added: 2026-12-05
-updated: 
+updated: 2026-12-27
 tags:
   - video
   - tutorial

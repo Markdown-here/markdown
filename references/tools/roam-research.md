@@ -1,6 +1,7 @@
 ---
 type: App
 slug: roam-research
+card: Outliner where every bullet can be linked or queried.
 title: Roam Research
 aliases:
   - Roam
@@ -19,7 +20,7 @@ integrations:
 state: active
 source: personal use
 added: 2026-12-05
-updated: 
+updated: 2026-12-27
 tags:
   - tool
   - notes

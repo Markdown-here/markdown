@@ -1,6 +1,7 @@
 ---
 type: Video
 slug: epic-story-of-markdown-vergecast
+card: Podcast with John Gruber on how Markdown came to be.
 title: The epic story of Markdown
 url: https://www.youtube.com/watch?v=arjKK7fRtSA
 people:
@@ -13,7 +14,7 @@ state: active
 best_for: history
 source: https://youtu.be/arjKK7fRtSA
 added: 2026-12-05
-updated: 
+updated: 2026-12-27
 tags:
   - video
   - history

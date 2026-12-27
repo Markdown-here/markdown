@@ -1,6 +1,7 @@
 ---
 type: App
 slug: markdownlint
+card: Style and consistency checker for Markdown files.
 title: markdownlint
 aliases:
   - 
@@ -8,7 +9,7 @@ url: https://github.com/DavidAnson/markdownlint
 state: active
 source: personal use
 added: 2026-11-22
-updated: 2026-12-22
+updated: 2026-12-27
 organizations:
   - 
 people:

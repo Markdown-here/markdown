@@ -1,6 +1,7 @@
 ---
 type: App
 slug: gnu-emacs
+card: Free, extensible text editor for most platforms.
 title: GNU Emacs
 aliases:
   - Emacs
@@ -14,7 +15,7 @@ integrations:
 state: active
 source: resources/org-mode
 added: 2026-11-29
-updated: 2026-12-22
+updated: 2026-12-27
 tags:
   - tool
   - editor

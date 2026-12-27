@@ -1,6 +1,7 @@
 ---
 type: App
 slug: dodeca
+card: Static site generator that rebuilds only what changed.
 title: dodeca
 aliases:
   - 
@@ -15,7 +16,7 @@ integrations:
 state: active
 source: https://md-handbook.com/blog/markdown-link-no-11/
 added: 2026-11-29
-updated: 2026-12-08
+updated: 2026-12-27
 tags:
   - tool
   - static-site

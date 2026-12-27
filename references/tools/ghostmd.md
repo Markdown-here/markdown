@@ -1,6 +1,7 @@
 ---
 type: App
 slug: ghostmd
+card: Free macOS notes app modeled on the Ghostty terminal.
 title: GhostMD
 aliases:
   - 
@@ -15,7 +16,7 @@ integrations:
 state: active
 source: https://md-handbook.com/blog/markdown-link-no-7/
 added: 2026-11-29
-updated: 2026-12-21
+updated: 2026-12-27
 tags:
   - tool
   - editor

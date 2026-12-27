@@ -1,6 +1,7 @@
 ---
 type: App
 slug: leaf-note
+card: Encrypted Markdown notes for Android, with cloud sync.
 title: Leaf Note
 aliases:
   - 
@@ -14,7 +15,7 @@ integrations:
 state: active
 source: https://www.noteapps.ca/
 added: 2026-11-29
-updated:
+updated: 2026-12-27
 tags:
   - tool
   - notes

@@ -1,6 +1,7 @@
 ---
 type: App
 slug: miaoyan
+card: Light Markdown notebook for Mac, iPhone, and iPad.
 title: MiaoYan
 aliases:
   - 
@@ -15,7 +16,7 @@ integrations:
 state: active
 source: https://md-handbook.com/blog/markdown-link-no-6/
 added: 2026-11-29
-updated: 2026-12-23
+updated: 2026-12-27
 tags:
   - tool
   - notes

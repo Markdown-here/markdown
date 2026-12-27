@@ -1,6 +1,7 @@
 ---
 type: App
 slug: header
+card: Mac notes and meetings in a folder of Markdown files.
 title: Header
 aliases:
   - HeaderNotes
@@ -16,7 +17,7 @@ integrations:
 state: active
 source: https://md-handbook.com/blog/markdown-link-no-56/
 added: 2026-11-29
-updated: 2026-12-03
+updated: 2026-12-27
 tags:
   - tool
   - editor

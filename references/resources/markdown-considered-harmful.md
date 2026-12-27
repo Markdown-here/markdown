@@ -1,6 +1,7 @@
 ---
 type: Article
 slug: markdown-considered-harmful
+card: Critique by a writer who goes by bowerbird.
 title: markdown considered harmful
 url: https://medium.com/the-bower/markdown-considered-harmful-495ccfe24a52
 people:
@@ -11,7 +12,7 @@ state: active
 best_for: history
 source: people/gerald-bauer
 added: 2026-12-20
-updated:
+updated: 2026-12-27
 tags:
   - article
   - free

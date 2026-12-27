@@ -1,6 +1,7 @@
 ---
 type: App
 slug: hyperdeck
+card: "Mac presentation app: type your slides in Markdown."
 title: Hyperdeck
 aliases:
   - 
@@ -15,7 +16,7 @@ integrations:
 state: active
 source: tools/deckless
 added: 2026-11-29
-updated: 2026-12-24
+updated: 2026-12-27
 tags:
   - tool
   - slides

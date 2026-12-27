@@ -1,6 +1,7 @@
 ---
 type: App
 slug: ghostwriter
+card: Free, distraction-free editor with live preview.
 title: ghostwriter
 aliases:
   - 
@@ -15,7 +16,7 @@ integrations:
 state: active
 source: "c:\notes"
 added: 2026-11-22
-updated: 2026-12-21
+updated: 2026-12-27
 tags:
   - tool
   - editor

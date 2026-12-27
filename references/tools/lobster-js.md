@@ -1,6 +1,7 @@
 ---
 type: Technology
 slug: lobster-js
+card: JavaScript library for an extended Markdown.
 title: Lobster.js
 aliases:
   - 
@@ -15,7 +16,7 @@ integrations:
 state: active
 source: https://md-handbook.com/blog/markdown-link-no-5/
 added: 2026-11-29
-updated: 2026-12-22
+updated: 2026-12-27
 tags:
   - tool
   - library

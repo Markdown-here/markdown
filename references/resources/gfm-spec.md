@@ -1,13 +1,14 @@
 ---
 type: Resource
 slug: gfm-spec
+card: CommonMark plus GitHub's tables, task lists, and more.
 title: GitHub Flavored Markdown Spec
 url: https://github.github.com/gfm/
 state: active
 best_for: spec
 source: personal use
 added: 2026-11-22
-updated: 2026-12-26
+updated: 2026-12-27
 people:
   - 
 organizations:

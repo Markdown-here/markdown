@@ -1,6 +1,7 @@
 ---
 type: Article
 slug: markdown-documentation-best-practices-ibm
+card: IBM Community post on app docs in Markdown.
 title: "Markdown Documentation: Best Practices for Documentation"
 url: https://community.ibm.com/community/user/blogs/hiren-dave/2025/05/27/markdown-documentation-best-practices-for-document
 people:
@@ -11,7 +12,7 @@ date: 2025-05-27
 state: active
 best_for: authoring
 added: 2026-12-11
-updated: 
+updated: 2026-12-27
 tags:
   - article
   - style-guide

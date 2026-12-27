@@ -1,6 +1,7 @@
 ---
 type: App
 slug: jade
+card: Desktop notes app for a folder of Markdown files.
 title: Jade
 aliases:
   - 
@@ -15,7 +16,7 @@ integrations:
 state: active
 source: https://github.com/ianchitdas/Jade
 added: 2026-12-26
-updated:
+updated: 2026-12-27
 tags:
   - tool
   - editor

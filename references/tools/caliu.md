@@ -1,6 +1,7 @@
 ---
 type: App
 slug: caliu
+card: Local-first Markdown notes on Apple, Android, and web.
 title: Caliu
 aliases:
   - 
@@ -15,7 +16,7 @@ integrations:
 state: active
 source: https://md-handbook.com/blog/markdown-link-no-60/
 added: 2026-11-29
-updated: 2026-12-02
+updated: 2026-12-27
 tags:
   - tool
   - notes

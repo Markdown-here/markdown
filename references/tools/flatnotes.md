@@ -1,6 +1,7 @@
 ---
 type: App
 slug: flatnotes
+card: Self-hosted notes, kept as Markdown in one flat folder.
 title: Flatnotes
 aliases:
   - flatnotes
@@ -14,7 +15,7 @@ integrations:
   - 
 state: active
 added: 2026-12-11
-updated:
+updated: 2026-12-27
 tags:
   - tool
   - notes

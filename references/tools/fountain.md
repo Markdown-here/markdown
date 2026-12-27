@@ -1,6 +1,7 @@
 ---
 type: Technology
 slug: fountain
+card: Plain text screenplays, in the spirit of Markdown.
 title: Fountain
 aliases:
   - 
@@ -14,7 +15,7 @@ integrations:
 state: active
 source: resources/using-markdown
 added: 2026-11-29
-updated: 
+updated: 2026-12-27
 tags:
   - tool
   - open-source

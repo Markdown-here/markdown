@@ -1,6 +1,7 @@
 ---
 type: Article
 slug: markdown-yaml-cheat-sheet
+card: One page of Markdown basics and frontmatter YAML.
 title: Markdown & YAML Cheat Sheet
 url: https://learntheweb.courses/topics/markdown-yaml-cheat-sheet/
 people:
@@ -12,7 +13,7 @@ state: active
 best_for: authoring
 source: "c:\notes"
 added: 2026-11-22
-updated: 2026-12-26
+updated: 2026-12-27
 tags:
   - article
   - cheatsheet

@@ -1,6 +1,7 @@
 ---
 type: Technology
 slug: remark
+card: "Slideshow tool: Markdown in one HTML file."
 title: remark (slideshow)
 aliases:
   - remark.js
@@ -14,7 +15,7 @@ integrations:
 state: stale
 source: references/inbox.md
 added: 2026-11-22
-updated: 2026-12-22
+updated: 2026-12-27
 tags:
   - stale
   - tool

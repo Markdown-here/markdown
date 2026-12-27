@@ -1,6 +1,7 @@
 ---
 type: Resource
 slug: learn-markdown-in-y-minutes
+card: Quick tour through one long annotated example.
 title: Learn Markdown in Y Minutes
 url: https://learnxinyminutes.com/markdown
 people:
@@ -10,7 +11,7 @@ organizations:
 state: active
 best_for: authoring
 added: 2026-12-11
-updated: 2026-12-26
+updated: 2026-12-27
 tags:
   - tutorial
   - cheatsheet

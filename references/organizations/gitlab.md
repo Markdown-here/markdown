@@ -1,7 +1,7 @@
 ---
 type: Organization
 slug: gitlab
-card: Git hosting platform with its own dialect, GitLab Flavored Markdown.
+card: Git platform with its own flavor of Markdown.
 title: GitLab
 aliases:
   - 

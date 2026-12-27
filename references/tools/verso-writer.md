@@ -1,6 +1,7 @@
 ---
 type: App
 slug: verso-writer
+card: Mac and iPad word processor for .docx and .md files.
 title: Verso Writer
 aliases:
   - Verso
@@ -14,7 +15,7 @@ integrations:
 state: active
 source: https://brettterpstra.com/2026/12/01/bretts-favorites-2026/
 added: 2026-12-04
-updated: 2026-12-23
+updated: 2026-12-27
 tags:
   - tool
   - editor

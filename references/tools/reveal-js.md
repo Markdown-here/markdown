@@ -1,6 +1,7 @@
 ---
 type: Technology
 slug: reveal-js
+card: The longest-running HTML presentation framework.
 title: reveal.js
 aliases:
   - 
@@ -14,7 +15,7 @@ integrations:
 state: watch
 source: https://www.pkgpulse.com/guides/slidev-vs-marp-vs-revealjs-code-first-presentations-2026
 added: 2026-11-22
-updated: 
+updated: 2026-12-27
 tags:
   - tool
   - slides

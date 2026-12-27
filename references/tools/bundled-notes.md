@@ -1,6 +1,7 @@
 ---
 type: App
 slug: bundled-notes
+card: Notes and lists in bundles, with Kanban boards.
 title: Bundled Notes
 aliases:
   - 
@@ -16,7 +17,7 @@ integrations:
 state: active
 source: https://www.noteapps.ca/
 added: 2026-11-29
-updated: 2026-12-20
+updated: 2026-12-27
 tags:
   - tool
   - notes

@@ -1,6 +1,7 @@
 ---
 type: App
 slug: texts
+card: Markdown word processor that hides the markup.
 title: Texts
 aliases:
   - 
@@ -16,7 +17,7 @@ state: stale
 featured: no
 source: https://zapier.com/blog/beginner-ultimate-guide-markdown/
 added: 2026-12-19
-updated: 2026-12-22
+updated: 2026-12-27
 tags:
   - eol
   - tool

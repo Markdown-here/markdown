@@ -1,6 +1,7 @@
 ---
 type: Book
 slug: using-markdown
+card: Friendly walkthrough of the original Markdown syntax.
 title: Using Markdown
 subtitle: 
 url: https://www.goodreads.com/book/show/39741949-using-markdown
@@ -17,7 +18,7 @@ state: active
 best_for: authoring
 source: "c:\notes"
 added: 2026-11-22
-updated: 2026-11-30
+updated: 2026-12-27
 tags:
   - book
   - paid

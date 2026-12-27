@@ -9,10 +9,10 @@ organizations:
   - 
 date: 2023-01-18
 state: active
-card: A five-day email course. You sign up with your email address to get the lessons.
+card: A five-day course by email. Requires signup.
 best_for: authoring
 added: 2026-12-19
-updated: 
+updated: 2026-12-27
 tags:
   - course
   - tutorial

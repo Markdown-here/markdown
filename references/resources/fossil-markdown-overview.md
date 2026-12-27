@@ -1,6 +1,7 @@
 ---
 type: Resource
 slug: fossil-markdown-overview
+card: The Markdown that Fossil version control understands.
 title: Markdown Overview
 url: https://fossil-scm.org/home/doc/trunk/src/markdown.md
 people:
@@ -10,7 +11,7 @@ organizations:
 state: active
 best_for: authoring
 added: 2026-12-06
-updated: 
+updated: 2026-12-27
 tags:
   - guide
   - free

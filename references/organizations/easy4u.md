@@ -1,7 +1,7 @@
 ---
 type: Organization
 slug: easy4u
-card: Publishes Writer Plus, a Markdown writing app for Android.
+card: Publishes Writer Plus, a Markdown app for Android.
 title: Easy4U
 aliases:
   -

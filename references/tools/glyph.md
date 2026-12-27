@@ -1,6 +1,7 @@
 ---
 type: App
 slug: glyph
+card: Local-first Markdown notes app for the Mac.
 title: Glyph
 aliases:
   - Glyph for Mac
@@ -16,7 +17,7 @@ integrations:
 state: active
 source: https://md-handbook.com/blog/markdown-link-no-20/
 added: 2026-11-29
-updated: 2026-12-03
+updated: 2026-12-27
 tags:
   - tool
   - notes

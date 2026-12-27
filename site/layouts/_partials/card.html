@@ -1,7 +1,7 @@
 {{- /* One card for the index pages (Tools, Resources, People, Organizations, tags,
    Courses): name, a one-sentence description, then a bottom row with the tags.
-   A logo, if there is one, sits on the right, its top level with the description. A person's photo, or a box with their initials,
-   sits top left. No address: the
+   The logo sits on the left, or a person's photo, or a box with the initials if
+   there's neither, with the text and tags beside it. No address: the
    card itself is the link, to the entry's page. Returns HTML.
    Takes dict: href, title, desc (plain text), tags (slice of strings), logo
    (site path like /media/logos/tools/bear.png, or ""), and optional photo (a
@@ -20,24 +20,24 @@
     {{- /* Full app icons and our own tile have their own background: no white tile */ -}}
     {{- $id := replaceRE `^/media/logos/(.*)\.\w+$` "$1" . -}}
     {{- $icon := or (eq $id "site/markdown-here") (in (resources.Get "logos/icons.json" | transform.Unmarshal) $id) -}}
-    {{- $photo = printf `<img class="mdh-card-photo mdh-card-logo%s" src="%s" alt="" width="56" height="56" loading="lazy">` (cond $icon " mdh-card-icon" "") (relURL (strings.TrimPrefix "/" .)) -}}
+    {{- $photo = printf `<img class="mdh-card-photo mdh-card-logo%s" src="%s" alt="" width="70" height="70" loading="lazy">` (cond $icon " mdh-card-icon" "") (relURL (strings.TrimPrefix "/" .)) -}}
   {{- end -}}
 {{- end -}}
-{{- /* A person without a photo gets a box with their initials (first and last
-       word of the name) in its place, so names and text line up */ -}}
-{{- if and (not $photo) (in .href "/people/") -}}
+{{- /* No photo or logo: a box with the initials (first and last word of the name)
+       in its place, so names and text line up */ -}}
+{{- if not $photo -}}
   {{- $words := findRE `[\p{L}\p{N}][^\s]*` .title -}}
   {{- $initials := "" -}}
   {{- with $words -}}
     {{- $initials = substr (index . 0) 0 1 -}}
     {{- if gt (len .) 1 -}}{{- $initials = print $initials (substr (index (last 1 .) 0) 0 1) -}}{{- end -}}
   {{- end -}}
-  {{- $photo = printf `<span class="mdh-card-photo mdh-card-nophoto" aria-hidden="true">%s</span>` (htmlEscape (upper $initials)) -}}
+  {{- $photo = printf `<span class="mdh-card-photo%s mdh-card-nophoto" aria-hidden="true">%s</span>` (cond (in .href "/people/") "" " mdh-card-logo") (htmlEscape (upper $initials)) -}}
 {{- end -}}
 {{- $desc := "" -}}
 {{- with .desc -}}{{- $desc = printf `<span class="mdh-card-desc">%s</span>` (htmlEscape .) -}}{{- end -}}
 {{- $foot := "" -}}
 {{- if or $tags $img -}}{{- $foot = printf `<span class="mdh-card-foot"><span class="mdh-card-tags">%s</span>%s</span>` (delimit $tags "") $img -}}{{- end -}}
 {{- $star := cond (eq (printf "%v" .featured) "true") `<span class="mdh-featured" role="img" aria-label="Featured" title="Featured"></span>` "" -}}
-{{- $class := printf "%s%s%s" (cond (ne $photo "") " mdh-card-has-photo" "") (cond (and (not .photo) .logo) " mdh-card-has-logo" "") (cond (ne $star "") " mdh-card-featured" "") -}}
+{{- $class := printf "%s%s" (cond (ne $photo "") " mdh-card-has-photo" "") (cond (ne $star "") " mdh-card-featured" "") -}}
 {{- return printf `<a class="mdh-card%s" href="%s"><span class="mdh-card-name">%s%s</span>%s%s%s</a>` $class .href (htmlEscape .title) $star $photo $desc $foot -}}

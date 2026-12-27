@@ -1,6 +1,7 @@
 ---
 type: App
 slug: cogito
+card: Minimal Mac app for reading and editing Markdown.
 title: Cogito
 aliases:
   - 
@@ -15,7 +16,7 @@ integrations:
 state: active
 source: https://md-handbook.com/blog/markdown-link-no-39/
 added: 2026-11-29
-updated: 2026-12-02
+updated: 2026-12-27
 tags:
   - tool
   - editor

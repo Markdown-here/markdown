@@ -1,6 +1,7 @@
 ---
 type: App
 slug: marxico
+card: Markdown editor that stores and syncs in Evernote.
 title: Marxico
 aliases:
   - 
@@ -15,7 +16,7 @@ integrations:
 state: stale
 source: https://marxi.co
 added: 2026-12-23
-updated: 
+updated: 2026-12-27
 tags:
   - stale
   - tool

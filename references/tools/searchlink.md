@@ -1,6 +1,7 @@
 ---
 type: App
 slug: searchlink
+card: Turns selected text into Markdown links by web search.
 title: SearchLink
 aliases:
   - 
@@ -15,7 +16,7 @@ integrations:
 state: active
 source: https://brettterpstra.com/2026/12/01/bretts-favorites-2026/
 added: 2026-12-04
-updated: 
+updated: 2026-12-27
 tags:
   - tool
   - macos

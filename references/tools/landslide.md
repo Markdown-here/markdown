@@ -1,6 +1,7 @@
 ---
 type: App
 slug: landslide
+card: Python tool that turns Markdown into HTML5 slides.
 title: Landslide
 aliases:
   - 
@@ -14,7 +15,7 @@ integrations:
 state: stale
 source: resources/markdown-101-ramsl
 added: 2026-11-29
-updated: 2026-12-22
+updated: 2026-12-27
 tags:
   - stale
   - tool

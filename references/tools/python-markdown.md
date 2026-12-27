@@ -1,6 +1,7 @@
 ---
 type: Technology
 slug: python-markdown
+card: Python version of John Gruber's Markdown.
 title: Python-Markdown
 aliases:
   - 
@@ -20,7 +21,7 @@ integrations:
 state: active
 source: tools/landslide
 added: 2026-11-29
-updated: 2026-12-22
+updated: 2026-12-27
 tags:
   - tool
   - library
