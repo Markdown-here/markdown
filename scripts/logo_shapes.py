@@ -26,9 +26,10 @@ LOGOS = ROOT / "media" / "logos"
 OUT = LOGOS / "icons.json"
 
 # Pillow can't read SVGs, so list the ones that are full app icons by hand
-SVG_ICONS = ["resources/markdown-org", "tools/kolada",
+SVG_ICONS = ["resources/markdown-org", "tools/composer-md", "tools/kolada",
              "tools/markjason", "tools/markset",
-             "tools/mermaid", "tools/nodes", "tools/pellet", "tools/solomd",
+             "tools/mermaid", "tools/nodes", "tools/pdf-markdown",
+             "tools/pellet", "tools/solomd",
              "tools/tangent-notes", "tools/tine", "tools/trilium-notes",
              "tools/vscodium"]
 
@@ -38,7 +39,8 @@ ROUND_ICONS = ["organizations/agile-tortoise", "organizations/freron-software",
                "organizations/rfrmd-word-labs",
                "organizations/white-magic-software",
                "organizations/zensical-llc", "tools/acreom",
-               "tools/binderus", "tools/drafting", "tools/enso", "tools/gnu-emacs",
+               "tools/binderus", "tools/cloudconvert", "tools/drafting",
+               "tools/enso", "tools/gnu-emacs",
                "tools/haptic", "tools/hedgedoc", "tools/inkdrop", "tools/jade",
                "tools/mailmate", "tools/markmap", "tools/markview",
                "tools/marsedit",
