@@ -25,7 +25,9 @@ tags:
 
 ## Bio
 
-> "Developer, Emacs addict, geek." (from his [GitHub profile](https://github.com/davep)) [2]
+> "Developer, Emacs addict, geek."
+>
+> From [2]
 
 > Developer of terminal and Python tools, including the Markdown browser [Hike](../tools/hike.md) and the blog generator [BlogMore](../tools/blogmore.md). [1]
 

@@ -23,7 +23,9 @@ tags:
 
 ## Bio
 
-> "Partner Technology Architect at [Microsoft](../organizations/microsoft.md), where he helps partners succeed with Office 365 development offerings, architecture, and development. Bob has been developing on the SharePoint platform since it was called “Site Server”, and now uses all of Office 365 and Office as the basis for solutions." (from his [speaker bio](https://bob1german.com/about/speaker/)) [2]
+> "Partner Technology Architect at [Microsoft](../organizations/microsoft.md), where he helps partners succeed with Office 365 development offerings, architecture, and development. Bob has been developing on the SharePoint platform since it was called “Site Server”, and now uses all of Office 365 and Office as the basis for solutions."
+>
+> From [2]
 
 Author of *[What's Up With Markdown](../resources/whats-up-with-markdown.md)*.
 

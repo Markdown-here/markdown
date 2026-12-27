@@ -25,7 +25,9 @@ tags:
 
 ## Bio
 
-> "Apache Datafusion Committer | Software Engineer @Supermetal-Inc" (from his [GitHub profile](https://github.com/kumarUjjawal)) [1]
+> "Apache Datafusion Committer | Software Engineer @Supermetal-Inc"
+>
+> From [1]
 
 Rust developer in India who made [Aster](../tools/aster.md), a Markdown editor built with GPUI. [1] [2]
 

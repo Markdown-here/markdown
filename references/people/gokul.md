@@ -24,7 +24,11 @@ tags:
 
 ## Bio
 
-> "Opensourcerer" (from his [GitHub profile](https://github.com/bahdotsh)). Software developer who writes terminal tools in Rust, including [Blogr](../tools/blogr.md), [mdterm](../tools/mdterm.md), and wrkflw, a way to run GitHub Actions locally. [1] [2]
+> "Opensourcerer"
+>
+> From [2]
+
+Software developer who writes terminal tools in Rust, including [Blogr](../tools/blogr.md), [mdterm](../tools/mdterm.md), and wrkflw, a way to run GitHub Actions locally. [1] [2]
 
 ## References
 
