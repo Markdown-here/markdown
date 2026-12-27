@@ -7,7 +7,7 @@ aliases:
 slug: kevin-hosey
 card: DevOps engineer at Tiptap, an editor framework.
 url: https://kevinhosey.com/
-image: https://avatars.githubusercontent.com/u/33280637?v=4
+image:
 email: mail@kevinhosey.com
 github_id: KevinHosey
 linkedin_id: kev-ops
