@@ -134,6 +134,7 @@
  "tools/markdific",
  "tools/markdoc",
  "tools/markdown-link-assistant",
+ "tools/markdown-mermaid-viewer",
  "tools/markdown-monster",
  "tools/markdownlint",
  "tools/markdownmate",

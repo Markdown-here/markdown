@@ -61,6 +61,7 @@ These render Mermaid diagrams:
 - [MacMD Viewer](macmd-viewer.md)
 - [Markdific](markdific.md)
 - [Markdown Editor & MD Viewer](mdvedit.md)
+- [Markdown-Mermaid Viewer](markdown-mermaid-viewer.md)
 - [Markdown Reader & Editor](markdown-reader-and-editor.md)
 - [MarkdownPaper](markdownpaper.md)
 - [MarkdownViewer](markdownviewer.md)

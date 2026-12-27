@@ -166,6 +166,7 @@ To add one, save it in its section's folder as `<slug>.svg`, `<slug>.png`, or `<
 | markdific |  |
 | markdoc |  |
 | markdown-link-assistant |  |
+| markdown-mermaid-viewer | <https://mdmermaid.fenglife.xyz/img/apple-touch-icon.png> |
 | markdown-monster | <https://markdownmonster.west-wind.com/favicon-192x192.png> |
 | markdowndb |  |
 | markdownlint |  |

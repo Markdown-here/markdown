@@ -18212,6 +18212,35 @@
   },
   {
     "type": "App",
+    "slug": "markdown-mermaid-viewer",
+    "card": "Offline Mac editor for Mermaid and Markdown.",
+    "title": "Markdown-Mermaid Viewer",
+    "aliases": [
+      "Markdown-Mermaid",
+      "Mermaid Diagram Viewer"
+    ],
+    "url": "https://mdmermaid.fenglife.xyz/",
+    "email": "023672@gmail.com",
+    "organizations": [],
+    "people": [],
+    "integrations": [],
+    "state": "active",
+    "featured": false,
+    "added": "2026-12-27",
+    "updated": "2026-12-27",
+    "tags": [
+      "tool",
+      "editor",
+      "diagram",
+      "macos",
+      "offline",
+      "paid"
+    ],
+    "id": "tools/markdown-mermaid-viewer",
+    "path": "references/tools/markdown-mermaid-viewer.md"
+  },
+  {
+    "type": "App",
     "slug": "markdown-mode",
     "title": "markdown-mode",
     "aliases": [],
