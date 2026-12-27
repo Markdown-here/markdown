@@ -360,7 +360,7 @@ a[class~="hx:bg-primary-600"]:is(:hover, :focus-visible) { background-color: var
 }
 .content a.mdh-card:hover { border-color: var(--mdh-green); }
 .mdh-card-name { font-family: var(--mdh-display); font-size: 1.2rem; font-weight: 700; line-height: 1.2; color: #fff; margin-bottom: 0.55rem; }
-.mdh-card-desc { font-size: 0.9rem; line-height: 1.45; color: var(--mdh-muted); margin-bottom: 0.75rem; }
+.mdh-card-desc { font-size: 0.9rem; line-height: 1.45; color: var(--mdh-muted); margin-bottom: 0.45rem; }
 /* Bottom row, the same spot on every card: tags */
 .mdh-card-foot { margin-top: auto; display: flex; align-items: flex-end; justify-content: space-between; gap: 0.75rem; }
 /* Photo or logo on the right (people a tall rectangle, tools and
@@ -381,7 +381,7 @@ a[class~="hx:bg-primary-600"]:is(:hover, :focus-visible) { background-color: var
 .content .mdh-card img.mdh-card-photo {
   grid-column: 2; grid-row: 2; align-self: start;
   width: 3.5rem; height: 4.375rem; max-width: none;
-  margin: 0 0 0.75rem; border-radius: 0.4rem; object-fit: cover; background: #fff;
+  margin: 0 0 0.45rem; border-radius: 0.4rem; object-fit: cover; background: #fff;
 }
 .content .mdh-card img.mdh-card-logo { height: 3.5rem; border-radius: 0.6rem; object-fit: contain; }
 .content .mdh-card img.mdh-card-icon { background: none; }
