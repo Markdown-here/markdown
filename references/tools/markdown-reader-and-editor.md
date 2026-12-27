@@ -26,7 +26,7 @@ tags:
 
 ## Summary
 
-Android app for opening, reading, and editing Markdown files offline, with no account. It renders tables, task lists, code with syntax colors, LaTeX math, and Mermaid diagrams, and has write, split, and preview modes, wiki links, a side-by-side document compare, and export to PDF, HTML, or JSON. Free with ads. In-app purchases cost $1.99 to $28.99. [1] [2]
+Android app for opening, reading, and editing Markdown files offline, with no account. It renders tables, task lists, code with syntax colors, LaTeX math, and [Mermaid](mermaid.md) diagrams, and has write, split, and preview modes, wiki links, a side-by-side document compare, and export to PDF, HTML, or JSON. Free with ads. In-app purchases cost $1.99 to $28.99. [1] [2]
 
 ## Quotes
 

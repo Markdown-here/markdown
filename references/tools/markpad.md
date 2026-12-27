@@ -31,7 +31,7 @@ tags:
 
 ## Summary
 
-Light, tabbed Markdown viewer and editor, a Notepad replacement with live preview. It renders GitHub-style Markdown with KaTeX maths and Mermaid diagrams, and edits in Monaco (the VS Code editor) with Vim keys and a synced split view. No telemetry. Built with Rust, Tauri and SvelteKit. [1] [2]
+Light, tabbed Markdown viewer and editor, a Notepad replacement with live preview. It renders GitHub-style Markdown with KaTeX maths and [Mermaid](mermaid.md) diagrams, and edits in Monaco (the VS Code editor) with Vim keys and a synced split view. No telemetry. Built with Rust, Tauri and SvelteKit. [1] [2]
 
 ## Quotes
 

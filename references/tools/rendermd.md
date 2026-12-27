@@ -26,7 +26,7 @@ tags:
 
 ## Summary
 
-Write, preview, and share Markdown online, with Mermaid and PDF export.
+Write, preview, and share Markdown online, with [Mermaid](mermaid.md) and PDF export.
 
 ## Quotes
 

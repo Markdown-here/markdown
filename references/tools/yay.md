@@ -27,7 +27,7 @@ tags:
 
 ## Summary
 
-Free Mac Markdown editor with live preview, Mermaid, math, and export to PDF, EPUB, and Word.
+Free Mac Markdown editor with live preview, [Mermaid](mermaid.md), math, and export to PDF, EPUB, and Word.
 
 ## Quotes
 

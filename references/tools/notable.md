@@ -30,7 +30,7 @@ tags:
 
 ## Summary
 
-Markdown notes app. Its editor is the same one VS Code uses, and notes can include KaTeX math and Mermaid diagrams. The desktop app is free.
+Markdown notes app. Its editor is the same one VS Code uses, and notes can include KaTeX math and [Mermaid](mermaid.md) diagrams. The desktop app is free.
 
 ## Quotes
 

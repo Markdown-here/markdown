@@ -38,7 +38,7 @@ Markdown editor that runs in the browser and works on files on your own device. 
 
 In Chrome or Edge on a computer it opens a folder on your disk, including an Obsidian vault, and keeps wikilinks working. Safari, Firefox, and phones keep notes in browser storage instead, so you export a zip now and then. Install it from the browser as an app and it starts offline. [1] [2]
 
-Markdown marks show only on the line you're typing. Pipe tables edit like a spreadsheet grid, with formulas, and Mermaid diagrams and math render in place. It also has a vault-wide tasks page, optional Vim keys, and export to PDF, HTML, or a zip. AI is off by default: you bring your own Anthropic or Gemini key, or use a local Ollama model. [1] [2]
+Markdown marks show only on the line you're typing. Pipe tables edit like a spreadsheet grid, with formulas, and [Mermaid](mermaid.md) diagrams and math render in place. It also has a vault-wide tasks page, optional Vim keys, and export to PDF, HTML, or a zip. AI is off by default: you bring your own Anthropic or Gemini key, or use a local Ollama model. [1] [2]
 
 Free to use. The source is on GitHub, but the repo has no license file, so it isn't tagged open source. First launched on Product Hunt as HermesMD in September 2023. [2] [3] [4]
 

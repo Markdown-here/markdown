@@ -30,7 +30,7 @@ tags:
 
 ## Summary
 
-Small, fast Mac editor for a folder of Markdown files, with Mermaid, LaTeX math, tables, and YAML frontmatter. In beta. [1] [2]
+Small, fast Mac editor for a folder of Markdown files, with [Mermaid](mermaid.md), LaTeX math, tables, and YAML frontmatter. In beta. [1] [2]
 
 ## References
 

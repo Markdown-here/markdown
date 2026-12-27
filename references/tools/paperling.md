@@ -16,7 +16,7 @@ integrations:
 state: active
 source: https://md-handbook.com/blog/markdown-link-no-12/
 added: 2026-11-29
-updated: 2026-12-23
+updated: 2026-12-27
 tags:
   - tool
   - editor
@@ -34,7 +34,7 @@ tags:
 
 ## Summary
 
-[Saqlain Razee](../people/saqlain-razee.md)'s Markdown reader and editor. You open any `.md` file and start writing: there's no vault to set up and no plugins to install. It switches between a rendered reader view, the raw source, and a split view, and renders math (KaTeX), chemistry (mhchem), and Mermaid diagrams live as you type. It handles GitHub Flavored Markdown, wikilinks, Obsidian-style callouts, and frontmatter, and keeps 30 days of local file history. [1] [2]
+[Saqlain Razee](../people/saqlain-razee.md)'s Markdown reader and editor. You open any `.md` file and start writing: there's no vault to set up and no plugins to install. It switches between a rendered reader view, the raw source, and a split view, and renders math (KaTeX), chemistry (mhchem), and [Mermaid](mermaid.md) diagrams live as you type. It handles GitHub Flavored Markdown, wikilinks, Obsidian-style callouts, and frontmatter, and keeps 30 days of local file history. [1] [2]
 
 The optional AI panel works with any OpenAI-compatible endpoint, including a local model through Ollama or llama.cpp. It suggests edits as an inline diff that you accept or reject, and changes nothing in the file until you do. The API key is kept in the OS keychain. [1]
 

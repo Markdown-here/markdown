@@ -31,7 +31,7 @@ tags:
 
 ## Summary
 
-Free WYSIWYG Markdown editor with Mermaid and D2 diagrams, math, and voice typing.
+Free WYSIWYG Markdown editor with [Mermaid](mermaid.md) and D2 diagrams, math, and voice typing.
 
 ## Quotes
 

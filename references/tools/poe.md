@@ -29,7 +29,7 @@ tags:
 
 ## Summary
 
-Markdown editor that runs in the browser, with a live preview that scrolls along with your text and an optional Vim mode. There's no account and no server storage: the document is compressed into the page's URL, so you save it by bookmarking the link and share it by sending the link. It also has more than 25 text operations (sort lines, remove duplicates, change case, slugify, encode, and so on) that you can chain into reusable pipelines. It exports to Markdown or HTML, formats tables, and renders Mermaid diagrams. Free and open source (MIT). [1]
+Markdown editor that runs in the browser, with a live preview that scrolls along with your text and an optional Vim mode. There's no account and no server storage: the document is compressed into the page's URL, so you save it by bookmarking the link and share it by sending the link. It also has more than 25 text operations (sort lines, remove duplicates, change case, slugify, encode, and so on) that you can chain into reusable pipelines. It exports to Markdown or HTML, formats tables, and renders [Mermaid](mermaid.md) diagrams. Free and open source (MIT). [1]
 
 [Paul Chiu](../people/paul-chiu.md) says it was inspired by [Dillinger](dillinger.md) and the [TypeScript Playground](https://www.typescriptlang.org/play). [1]
 

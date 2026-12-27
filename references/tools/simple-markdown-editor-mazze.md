@@ -30,7 +30,7 @@ tags:
 
 ## Summary
 
-Android Markdown notes app from [Mazze Studios](../organizations/mazze-studios.md), listed on Google Play as "MD Viewer: Open Markdown Files". Not the same app as Yuki Tanaike's [Simple Markdown Editor](simple-markdown-editor.md) or [Simple Markdown](simple-markdown.md). A formatting bar covers headings, lists, checklists, links, and tables, and you switch between Editor and Preview tabs. The preview renders math and Mermaid diagrams offline. Notes go in folders, with favorites, templates, and version snapshots you can restore. Imports Markdown and exports Markdown, HTML, or PDF. Documents stay on the device, with no account and no cloud sync. Every feature is free, with optional one-time purchases to support development. [1] [2]
+Android Markdown notes app from [Mazze Studios](../organizations/mazze-studios.md), listed on Google Play as "MD Viewer: Open Markdown Files". Not the same app as Yuki Tanaike's [Simple Markdown Editor](simple-markdown-editor.md) or [Simple Markdown](simple-markdown.md). A formatting bar covers headings, lists, checklists, links, and tables, and you switch between Editor and Preview tabs. The preview renders math and [Mermaid](mermaid.md) diagrams offline. Notes go in folders, with favorites, templates, and version snapshots you can restore. Imports Markdown and exports Markdown, HTML, or PDF. Documents stay on the device, with no account and no cloud sync. Every feature is free, with optional one-time purchases to support development. [1] [2]
 
 ## Quotes
 

@@ -29,7 +29,7 @@ tags:
 
 ## Summary
 
-[VS Code](vs-code.md) extension that compares Markdown as rendered output instead of raw source, including math and Mermaid diagrams. Works with Git changes and merge conflicts, so document reviews are easier to follow. [2]
+[VS Code](vs-code.md) extension that compares Markdown as rendered output instead of raw source, including math and [Mermaid](mermaid.md) diagrams. Works with Git changes and merge conflicts, so document reviews are easier to follow. [2]
 
 ## Quotes
 

@@ -14,7 +14,7 @@ integrations:
 state: active
 source: https://md-handbook.com/blog/markdown-link-no-28/
 added: 2026-11-29
-updated: 2026-12-23
+updated: 2026-12-27
 tags:
   - tool
   - editor
@@ -29,7 +29,7 @@ tags:
 
 ## Summary
 
-Native Markdown editor for Mac and iPhone by [Josh Pigford](../people/josh-pigford.md). It highlights Markdown as you type and previews GitHub Flavored Markdown with math, Mermaid diagrams, and callouts. Includes a menu-bar scratchpad, Quick Look previews, and PDF export. Free, with no subscription or telemetry. Source code is under the FSL-1.1-MIT license, which turns into MIT after two years.
+Native Markdown editor for Mac and iPhone by [Josh Pigford](../people/josh-pigford.md). It highlights Markdown as you type and previews GitHub Flavored Markdown with math, [Mermaid](mermaid.md) diagrams, and callouts. Includes a menu-bar scratchpad, Quick Look previews, and PDF export. Free, with no subscription or telemetry. Source code is under the FSL-1.1-MIT license, which turns into MIT after two years.
 
 ## Quotes
 

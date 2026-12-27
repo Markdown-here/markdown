@@ -16,7 +16,7 @@ state: active
 featured: no
 source: personal use
 added: 2026-12-20
-updated:
+updated: 2026-12-27
 tags:
   - tool
   - editor
@@ -34,7 +34,7 @@ tags:
 
 ## Summary
 
-A Markdown reader first and an editor second. Open or paste a `.md` file and it shows a typeset page with a contents list in the margin, GitHub Flavored Markdown, KaTeX math, Mermaid diagrams, and highlighted code. Press E to edit, with an optional split view. Rendering happens in the browser, so nothing is uploaded, and there's no account. Print gives a clean PDF, and the site has free converters to and from Word, HTML, and PDF. [1] [2]
+A Markdown reader first and an editor second. Open or paste a `.md` file and it shows a typeset page with a contents list in the margin, GitHub Flavored Markdown, KaTeX math, [Mermaid](mermaid.md) diagrams, and highlighted code. Press E to edit, with an optional split view. Rendering happens in the browser, so nothing is uploaded, and there's no account. Print gives a clean PDF, and the site has free converters to and from Word, HTML, and PDF. [1] [2]
 
 The web reader is free, and so are a Chrome extension and the `mdpaper` command on npm. The Mac and Windows apps cost $6.99 once. They open `.md` files from Finder or File Explorer, browse a folder, and refresh the page as an AI agent rewrites the file. [1] [4] [5]
 

@@ -29,7 +29,7 @@ tags:
 
 ## Summary
 
-Desktop Markdown editor built for long documents that end up as typeset PDFs. You can define variables once and reuse them across the text, and it renders TeX math and diagrams such as Mermaid and GraphViz as you type. PDF export goes through ConTeXt. It runs on Windows, Linux, and macOS, or anywhere with Java. [1] [2]
+Desktop Markdown editor built for long documents that end up as typeset PDFs. You can define variables once and reuse them across the text, and it renders TeX math and diagrams such as [Mermaid](mermaid.md) and GraphViz as you type. PDF export goes through ConTeXt. It runs on Windows, Linux, and macOS, or anywhere with Java. [1] [2]
 
 ## Quotes
 

@@ -31,7 +31,7 @@ tags:
 
 ## Summary
 
-Markdown editor and viewer for Android, iPhone, and iPad, also called MDVEdit. Split view with live preview, Mermaid diagrams, slides, and PDF and HTML export, mostly offline. A Live Server mode lets you edit from a desktop browser. Free with ads. Pro (monthly or one-time) and COSMO AI credits cost extra. [2] [3]
+Markdown editor and viewer for Android, iPhone, and iPad, also called MDVEdit. Split view with live preview, [Mermaid](mermaid.md) diagrams, slides, and PDF and HTML export, mostly offline. A Live Server mode lets you edit from a desktop browser. Free with ads. Pro (monthly or one-time) and COSMO AI credits cost extra. [2] [3]
 
 ## Quotes
 

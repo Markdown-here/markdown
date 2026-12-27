@@ -36,7 +36,7 @@ tags:
 
 ## Summary
 
-[Lavneet Sharma](../people/lavneet-sharma.md)'s Markdown notes app for Mac, Windows, Linux, Android, and iPhone. Each note is a plain `.md` file in a folder you choose, so iCloud Drive or a sync app like Syncthing keeps the phone and desktop in step, with no account and no server. It uses tags instead of folders, `[[wiki links]]`, tables, task lists, Mermaid diagrams, and Bear-style themes and shortcuts. Search works by meaning with a model that runs on your device, and the desktop and iPhone apps do voice typing on the device too. Chat with AI about your notes is off until you add your own key. Written in TypeScript and Rust. [1] [2]
+[Lavneet Sharma](../people/lavneet-sharma.md)'s Markdown notes app for Mac, Windows, Linux, Android, and iPhone. Each note is a plain `.md` file in a folder you choose, so iCloud Drive or a sync app like Syncthing keeps the phone and desktop in step, with no account and no server. It uses tags instead of folders, `[[wiki links]]`, tables, task lists, [Mermaid](mermaid.md) diagrams, and Bear-style themes and shortcuts. Search works by meaning with a model that runs on your device, and the desktop and iPhone apps do voice typing on the device too. Chat with AI about your notes is off until you add your own key. Written in TypeScript and Rust. [1] [2]
 
 Free and MIT licensed, with no ads. Published by [Ramarya Technologies](../organizations/ramarya.md). [1] [2]
 

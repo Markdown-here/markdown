@@ -29,7 +29,7 @@ tags:
 
 ## Summary
 
-Free web app for reading, editing, and converting Markdown, with no install and no account. Each job has its own page: viewer, editor, formatter, linter, Mermaid editor, diff, table and README tools, and converters to and from Word, PDF, HTML, and more. Most tools run in the browser, so text stays on your device. Only Share and the Markdown Fixer send it to the server. [1] [2]
+Free web app for reading, editing, and converting Markdown, with no install and no account. Each job has its own page: viewer, editor, formatter, linter, [Mermaid](mermaid.md) editor, diff, table and README tools, and converters to and from Word, PDF, HTML, and more. Most tools run in the browser, so text stays on your device. Only Share and the Markdown Fixer send it to the server. [1] [2]
 
 ## Quotes
 

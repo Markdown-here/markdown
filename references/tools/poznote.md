@@ -16,7 +16,7 @@ integrations:
   - 
 state: active
 added: 2026-12-11
-updated: 
+updated: 2026-12-27
 tags:
   - tool
   - notes
@@ -31,7 +31,7 @@ tags:
 
 Self-hosted note-taking web app. You run it on your own server, or pay a host to run it for you. [1] [2]
 
-Notes are plain `.md` files on disk, with Mermaid diagrams and math. Next to notes it has task lists with due dates and a tasks calendar, Excalidraw drawings, templates, and note revisions. Notes can be shared by public link, and recent notes stay editable in the browser without a network. It installs as a web app on phones and computers. [2]
+Notes are plain `.md` files on disk, with [Mermaid](mermaid.md) diagrams and math. Next to notes it has task lists with due dates and a tasks calendar, Excalidraw drawings, templates, and note revisions. Notes can be shared by public link, and recent notes stay editable in the browser without a network. It installs as a web app on phones and computers. [2]
 
 ## Quotes
 

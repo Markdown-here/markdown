@@ -31,7 +31,7 @@ tags:
 
 ## Summary
 
-Free, open source Markdown editor for Windows, macOS, and Linux. It opens plain `.md` files directly with no vault, works offline with no account, and shows a live preview with KaTeX math, Mermaid and PlantUML diagrams, and Marp slides. It also lets you define `{{variables}}` once and reuse them across documents. Made by [Saita Shinya](../people/saita-shinya.md) with Tauri, under the MIT license.
+Free, open source Markdown editor for Windows, macOS, and Linux. It opens plain `.md` files directly with no vault, works offline with no account, and shows a live preview with KaTeX math, [Mermaid](mermaid.md) and PlantUML diagrams, and Marp slides. It also lets you define `{{variables}}` once and reuse them across documents. Made by [Saita Shinya](../people/saita-shinya.md) with Tauri, under the MIT license.
 
 ## Quotes
 

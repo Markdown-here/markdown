@@ -29,7 +29,7 @@ tags:
 
 ## Summary
 
-Free desktop app for reading Markdown files on macOS, Windows, and Linux, so people without an editor can open a `.md` file you send them. Renders Mermaid diagrams, and files stay on your computer.
+Free desktop app for reading Markdown files on macOS, Windows, and Linux, so people without an editor can open a `.md` file you send them. Renders [Mermaid](mermaid.md) diagrams, and files stay on your computer.
 
 ## Quotes
 

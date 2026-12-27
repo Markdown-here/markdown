@@ -19,7 +19,7 @@ integrations:
 state: active
 source: tools/deckless
 added: 2026-12-08
-updated: 2026-12-22
+updated: 2026-12-27
 tags:
   - eol
   - tool
@@ -35,7 +35,7 @@ tags:
 
 **Shutting down on December 31, 2026.** Export your slides as Markdown or PDF before then. [2]
 
-Web app that turns Markdown into slides, with AI to draft them, Mermaid diagrams, cloud sync, and publishing. Free plan with monthly AI credits, paid plans from $9 a month. [1] Inje Lee started it at a 2023 generative AI hackathon and launched it in January 2024. [2] Its renderer, editor, and themes are MIT-licensed packages on GitHub. [3]
+Web app that turns Markdown into slides, with AI to draft them, [Mermaid](mermaid.md) diagrams, cloud sync, and publishing. Free plan with monthly AI credits, paid plans from $9 a month. [1] Inje Lee started it at a 2023 generative AI hackathon and launched it in January 2024. [2] Its renderer, editor, and themes are MIT-licensed packages on GitHub. [3]
 
 ## Quotes
 

@@ -31,7 +31,7 @@ tags:
 
 ## Summary
 
-Wiki and documentation app for teams, run on your own servers or in Docmost's cloud. Several people edit a page at the same time, with spaces, permissions, comments, page history, and diagrams (Draw.io, Excalidraw, and Mermaid). It imports and exports Markdown, and imports from Notion. [2]
+Wiki and documentation app for teams, run on your own servers or in Docmost's cloud. Several people edit a page at the same time, with spaces, permissions, comments, page history, and diagrams (Draw.io, Excalidraw, and [Mermaid](mermaid.md)). It imports and exports Markdown, and imports from Notion. [2]
 
 The core is free under AGPL-3.0. Paid editions add SSO, AI, Confluence import, page-level permissions, and more. [2] [1] [Philip Okugbe](../people/philip-okugbe.md) built it over about a year and launched it in June 2024. [5]
 

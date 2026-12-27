@@ -30,7 +30,7 @@ tags:
 
 ## Summary
 
-Self-hosted Markdown knowledge base that you run on your own server with Docker, then use in the browser or install as a web app on desktop or mobile. Notes stay as plain `.md` files in folders. It has wikilinks, a graph view, full-text search, LaTeX math, Mermaid diagrams, and a drawing editor that saves sketches next to your notes. A built-in MCP server lets AI assistants like Claude and Cursor search and edit your notes. [1] [2]
+Self-hosted Markdown knowledge base that you run on your own server with Docker, then use in the browser or install as a web app on desktop or mobile. Notes stay as plain `.md` files in folders. It has wikilinks, a graph view, full-text search, LaTeX math, [Mermaid](mermaid.md) diagrams, and a drawing editor that saves sketches next to your notes. A built-in MCP server lets AI assistants like Claude and Cursor search and edit your notes. [1] [2]
 
 Free and open source under the MIT license. [1] [2]
 

@@ -16,7 +16,7 @@ integrations:
 state: active
 source: https://markdific.com/
 added: 2026-12-06
-updated: 2026-12-06
+updated: 2026-12-27
 tags:
   - tool
   - editor
@@ -31,7 +31,7 @@ tags:
 
 ## Summary
 
-A desktop app for opening, reading, and editing `.md` files. You can edit visually and still save plain Markdown, or work in the source with a live preview beside it. It renders code, math, Mermaid diagrams, tables, task lists, GitHub-style alerts, charts, and front matter, and exports to 14 formats, including PDF, Word, HTML, EPUB, and LaTeX. On the Mac, a Quick Look extension shows a formatted `.md` file when you press Space in Finder. [1] [2]
+A desktop app for opening, reading, and editing `.md` files. You can edit visually and still save plain Markdown, or work in the source with a live preview beside it. It renders code, math, [Mermaid](mermaid.md) diagrams, tables, task lists, GitHub-style alerts, charts, and front matter, and exports to 14 formats, including PDF, Word, HTML, EPUB, and LaTeX. On the Mac, a Quick Look extension shows a formatted `.md` file when you press Space in Finder. [1] [2]
 
 Reading is free. Editing, export, themes, and presentation mode come with a one-time Premium license. There's also an online editor in the browser, and iOS and Android apps are listed as coming soon. [1] [3]
 

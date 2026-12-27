@@ -16,7 +16,7 @@ integrations:
   - 
 state: active
 added: 2026-12-11
-updated:
+updated: 2026-12-27
 tags:
   - tool
   - editor
@@ -37,7 +37,7 @@ tags:
 
 ## Summary
 
-Markdown editor for technical writing, made by [Vivek Maskara](../people/vivek-maskara.md). It has a live preview, linting with autofix, Mermaid, Graphviz, and Markmap diagrams, and a visual table editor. An AI assistant proposes edits you review before they land. Teams can co-edit, comment, and suggest changes, then publish to GitHub, WordPress, Ghost, DEV, Hashnode, and others, or export to DOCX, EPUB, PDF, and HTML. Runs in the browser, as a desktop app for macOS, Windows, and Linux that works offline with local files, and on iPhone, iPad, and Android. There is also a command line tool and browser and VS Code extensions. The same maker runs the [MarkdownList](../resources/markdownlist.md) directory. [1] [3]
+Markdown editor for technical writing, made by [Vivek Maskara](../people/vivek-maskara.md). It has a live preview, linting with autofix, [Mermaid](mermaid.md), Graphviz, and Markmap diagrams, and a visual table editor. An AI assistant proposes edits you review before they land. Teams can co-edit, comment, and suggest changes, then publish to GitHub, WordPress, Ghost, DEV, Hashnode, and others, or export to DOCX, EPUB, PDF, and HTML. Runs in the browser, as a desktop app for macOS, Windows, and Linux that works offline with local files, and on iPhone, iPad, and Android. There is also a command line tool and browser and VS Code extensions. The same maker runs the [MarkdownList](../resources/markdownlist.md) directory. [1] [3]
 
 Free plan with limits, plus Standard and Premium subscriptions. [1]
 

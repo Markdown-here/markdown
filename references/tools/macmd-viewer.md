@@ -26,7 +26,7 @@ tags:
 
 ## Summary
 
-Native Mac Markdown reader with Quick Look, Mermaid, and live reload.
+Native Mac Markdown reader with Quick Look, [Mermaid](mermaid.md), and live reload.
 
 ## Quotes
 

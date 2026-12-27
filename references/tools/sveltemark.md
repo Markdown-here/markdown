@@ -27,7 +27,7 @@ tags:
 
 ## Summary
 
-Offline browser editor and viewer for Markdown, handy for rendering AI output. Supports Mermaid and math.
+Offline browser editor and viewer for Markdown, handy for rendering AI output. Supports [Mermaid](mermaid.md) and math.
 
 ## Quotes
 
