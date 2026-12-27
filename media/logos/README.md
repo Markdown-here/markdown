@@ -190,6 +190,7 @@ To add one, save it in its section's folder as `<slug>.svg`, `<slug>.png`, or `<
 | masscode | <https://github.com/massCodeIO/massCode/blob/main/.github/assets/logo.png> |
 | md-studio |  |
 | mdash |  |
+| mdbook | <https://github.com/rust-lang/mdBook/blob/main/crates/mdbook-html/front-end/images/favicon.svg> |
 | mdedit-ai |  |
 | mdvedit |  |
 | mdx |  |

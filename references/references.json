@@ -19505,6 +19505,36 @@
     "path": "references/tools/mdash.md"
   },
   {
+    "type": "App",
+    "slug": "mdbook",
+    "card": "Turns Markdown files into an online book.",
+    "title": "mdBook",
+    "aliases": [],
+    "url": "https://rust-lang.github.io/mdBook/",
+    "github_id": "rust-lang/mdBook",
+    "organizations": [],
+    "people": [],
+    "integrations": [],
+    "state": "active",
+    "featured": false,
+    "source": "https://github.com/rust-lang/mdBook",
+    "added": "2026-12-27",
+    "updated": "2026-12-27",
+    "tags": [
+      "tool",
+      "static-site",
+      "cli",
+      "rust",
+      "windows",
+      "macos",
+      "linux",
+      "free",
+      "open-source"
+    ],
+    "id": "tools/mdbook",
+    "path": "references/tools/mdbook.md"
+  },
+  {
     "type": "Service",
     "slug": "mdconvert-diff",
     "card": "Compares two Markdown documents side by side, free.",
