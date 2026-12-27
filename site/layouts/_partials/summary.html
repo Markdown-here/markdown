@@ -5,7 +5,8 @@
 */ -}}
 {{- $summary := "" -}}
 {{- with findRESubmatch `(?s)\n## (?:Summary|Bio)\n+(.+?)(?:\n\n|\n#|\z)` (printf "\n%s" .) 1 -}}
-  {{- $summary = index (index . 0) 1 | replaceRE `(?m)^\s*>\s?` "" | replaceRE `\s*\n\s*` " " | strings.TrimSpace -}}
+  {{- /* Leave out a quote's "From [1]" credit line */ -}}
+  {{- $summary = index (index . 0) 1 | replaceRE `(?m)^>\s*From \[\d+\]\s*$` "" | replaceRE `(?m)^\s*>\s?` "" | replaceRE `\s*\n\s*` " " | strings.TrimSpace -}}
   {{- /* Drop citation markers like [1] that point into the entry's References */ -}}
   {{- $summary = $summary | replaceRE `\s*\[\^?\d+\]([^(]|$)` "$1" | strings.TrimSpace -}}
   {{- if or (eq $summary "-") (hasPrefix $summary "- ") -}}{{- $summary = "" -}}{{- end -}}
