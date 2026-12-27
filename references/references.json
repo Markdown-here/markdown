@@ -2720,6 +2720,37 @@
   {
     "type": "Person",
     "first_name": "Alex",
+    "last_name": "MacCaw",
+    "aliases": [
+      "Alex MacClaw"
+    ],
+    "slug": "alex-maccaw",
+    "card": "Co-founder of Reflect, a Markdown notes app.",
+    "url": "https://alexmaccaw.com/",
+    "image": "/media/people/alex-maccaw.jpg",
+    "github_id": "maccman",
+    "x_id": "maccaw",
+    "email": "alex@alexmaccaw.com",
+    "city": "Austin",
+    "province": "Texas",
+    "country": "United States",
+    "state": "active",
+    "source": "tools/reflect-open",
+    "added": "2026-12-27",
+    "updated": "2026-12-27",
+    "organizations": [],
+    "tags": [
+      "founder",
+      "developer"
+    ],
+    "featured": false,
+    "id": "people/alex-maccaw",
+    "title": "Alex MacCaw",
+    "path": "references/people/alex-maccaw.md"
+  },
+  {
+    "type": "Person",
+    "first_name": "Alex",
     "last_name": "Titarenko",
     "aliases": [],
     "slug": "alex-titarenko",
@@ -8108,6 +8139,35 @@
     "id": "people/nizar-ismail",
     "title": "Nizar Ismail",
     "path": "references/people/nizar-ismail.md"
+  },
+  {
+    "type": "Person",
+    "first_name": "Ocavue",
+    "last_name": "",
+    "aliases": [],
+    "slug": "ocavue",
+    "card": "Developer on Reflect Open and creator of ProseKit.",
+    "url": "https://ocavue.com/",
+    "image": "",
+    "github_id": "ocavue",
+    "x_id": "ocavue",
+    "email": "hi@ocavue.com",
+    "city": "Melbourne",
+    "province": "Victoria",
+    "country": "Australia",
+    "state": "active",
+    "source": "tools/reflect-open",
+    "added": "2026-12-27",
+    "updated": "2026-12-27",
+    "organizations": [],
+    "tags": [
+      "developer",
+      "maintainer"
+    ],
+    "featured": false,
+    "id": "people/ocavue",
+    "title": "Ocavue",
+    "path": "references/people/ocavue.md"
   },
   {
     "type": "Person",
@@ -22034,6 +22094,47 @@
     "featured": false,
     "id": "tools/redcarpet",
     "path": "references/tools/redcarpet.md"
+  },
+  {
+    "type": "App",
+    "slug": "reflect-open",
+    "card": "Local-first, open source notes in plain Markdown.",
+    "title": "Reflect Open",
+    "aliases": [
+      "Reflect"
+    ],
+    "url": "https://reflect.app/download",
+    "github_id": "team-reflect/reflect-open",
+    "x_id": "reflectnotes",
+    "discord": "https://discord.com/invite/kYGUWnhJVh",
+    "email": "support@reflect.app",
+    "organizations": [],
+    "people": [
+      "alex-maccaw",
+      "ocavue"
+    ],
+    "integrations": [],
+    "state": "active",
+    "source": "https://reflect.app/download",
+    "added": "2026-12-27",
+    "updated": "2026-12-27",
+    "tags": [
+      "tool",
+      "notes",
+      "macos",
+      "ios",
+      "ipados",
+      "windows",
+      "linux",
+      "chromeos",
+      "typescript",
+      "free",
+      "open-source",
+      "ai"
+    ],
+    "featured": false,
+    "id": "tools/reflect-open",
+    "path": "references/tools/reflect-open.md"
   },
   {
     "type": "Technology",

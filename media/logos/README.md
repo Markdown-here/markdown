@@ -244,6 +244,7 @@ To add one, save it in its section's folder as `<slug>.svg`, `<slug>.png`, or `<
 | quarto |  |
 | read-the-docs | <https://about.readthedocs.com/theme/img/apple-touch-icon.png> |
 | readdown | <https://heya.studio/readdown/icon.png> |
+| reflect-open | <https://github.com/team-reflect/reflect-open/blob/master/design-system/assets/reflect-app-icon.png> |
 | remark-unified | <https://github.com/remarkjs.png> |
 | rendermd | <https://www.rendermd.link/icon.png?icon.2qujp74ymy0r1.png> |
 | renotes |  |
