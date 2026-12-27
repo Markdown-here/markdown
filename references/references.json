@@ -5426,7 +5426,7 @@
     "slug": "henry-van-den-broek",
     "card": "Creator of wako, a self-hosted Markdown wiki in one Go binary.",
     "url": "https://www.henryvandenbroek.com/",
-    "image": "https://avatars.githubusercontent.com/u/17624088?v=4",
+    "image": "",
     "github_id": "hbroek",
     "state": "active",
     "source": "tools/wako",
