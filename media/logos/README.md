@@ -417,7 +417,6 @@ To add one, save it in its section's folder as `<slug>.svg`, `<slug>.png`, or `<
 | josias-montag |  |
 | justin-pot | <https://justinpot.com/wp-content/uploads/2024/08/cropped-headshot-sunglasses-180x180.jpg> |
 | kev-quirk | <https://github.com/kevquirk.png> |
-| khoa-pham | <https://github.com/onmyway133.png> |
 | matt-cone | <https://github.com/mattcone.png> |
 | matthew-guay |  |
 | renish-bhaskaran |  |
