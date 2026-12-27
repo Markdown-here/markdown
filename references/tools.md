@@ -140,7 +140,7 @@ Editors, converters, libraries, and services. 428 entries, last updated 2026-12-
 | [Jade](tools/jade.md) | App | active | `#editor` `#notes` `#ai` `#windows` `#macos` `#linux` `#offline` `#rust` `#typescript` `#free` `#open-source` | <https://github.com/ianchitdas/Jade> |
 | [Jekyll](tools/jekyll.md) | App | active | `#static-site` `#cli` `#ruby` `#open-source` | <https://jekyllrb.com/> |
 | [Joplin](tools/joplin.md) | App | active | `#notes` `#editor` `#windows` `#macos` `#linux` `#ios` `#android` `#freemium` `#typescript` `#open-source` `#offline` | <https://joplinapp.org/> |
-| [JotterPad](tools/jotterpad.md) | App | active | `#editor` `#web` `#android` `#freemium` | <https://jotterpad.app/> |
+| [JotterPad](tools/jotterpad.md) | App | active | `#editor` `#web` `#macos` `#ios` `#ipados` `#android` `#freemium` | <https://jotterpad.app/> |
 | [Jottit](tools/jottit.md) | Service | broken | `#web` `#history` | <https://jottit.com/> |
 | [Kanwas](tools/kanwas.md) | App | active | `#typescript` `#open-source` `#web` `#ai` `#cli` | <https://kanwas.ai/> |
 | [KeenWrite](tools/keenwrite.md) | App | active | `#editor` `#windows` `#macos` `#linux` `#free` `#open-source` | <https://keenwrite.com/> |

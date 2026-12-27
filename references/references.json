@@ -15921,6 +15921,7 @@
     "instagram_id": "jotterpad.app",
     "medium": "https://medium.com/@jotterpad",
     "playstore_rating": 4.0,
+    "appstore_rating": 3.8,
     "organizations": [
       "two-app-studio"
     ],
@@ -15936,6 +15937,9 @@
       "tool",
       "editor",
       "web",
+      "macos",
+      "ios",
+      "ipados",
       "android",
       "freemium"
     ],

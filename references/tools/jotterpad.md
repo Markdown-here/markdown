@@ -10,6 +10,7 @@ facebook_id: jotterpad.writer
 instagram_id: jotterpad.app
 medium: https://medium.com/@jotterpad
 playstore_rating: 4.0
+appstore_rating: 3.8
 organizations:
   - two-app-studio
 people:
@@ -24,6 +25,9 @@ tags:
   - tool
   - editor
   - web
+  - macos
+  - ios
+  - ipados
   - android
   - freemium
 ---
@@ -32,7 +36,7 @@ tags:
 
 ## Summary
 
-WYSIWYG editor for writers and screenwriters that works with Markdown, [Fountain](fountain.md), and LaTeX. Has an online editor and an Android app, with a paid Pro plan.
+WYSIWYG editor for writers and screenwriters that works with Markdown, [Fountain](fountain.md), and LaTeX. Has an online editor and apps for Android, iPhone, iPad, and Mac, with a paid Pro plan.
 
 ## Quotes
 
