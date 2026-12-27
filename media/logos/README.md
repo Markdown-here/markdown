@@ -159,6 +159,7 @@ To add one, save it in its section's folder as `<slug>.svg`, `<slug>.png`, or `<
 | mark-us-down |  |
 | marka | <https://marka.webcms.lu/icon.png> |
 | marka-md | <https://markamd.vercel.app/mascot/logo.png> |
+| markd | <https://github.com/starc007/markd/blob/main/src-tauri/icons/icon.png> |
 | markdific |  |
 | markdoc |  |
 | markdown-link-assistant |  |

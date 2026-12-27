@@ -9124,6 +9124,37 @@
   },
   {
     "type": "Person",
+    "first_name": "Saurabh",
+    "last_name": "Chauhan",
+    "aliases": [
+      "starc007"
+    ],
+    "slug": "saurabh-chauhan",
+    "card": "Creator of Markd, a local-first Markdown notes app.",
+    "url": "https://saura3h.xyz/",
+    "image": "/media/people/saurabh-chauhan.jpg",
+    "email": "saurabh10102@gmail.com",
+    "github_id": "starc007",
+    "linkedin_id": "starc007",
+    "x_id": "saurra3h",
+    "threads": "https://www.threads.com/@saurra3h",
+    "country": "India",
+    "state": "active",
+    "source": "tools/markd",
+    "added": "2026-12-27",
+    "updated": "2026-12-27",
+    "organizations": [],
+    "tags": [
+      "developer",
+      "designer"
+    ],
+    "featured": false,
+    "id": "people/saurabh-chauhan",
+    "title": "Saurabh Chauhan",
+    "path": "references/people/saurabh-chauhan.md"
+  },
+  {
+    "type": "Person",
     "first_name": "Schuyler",
     "last_name": "Erle",
     "aliases": [],
@@ -17694,6 +17725,38 @@
     "featured": false,
     "id": "tools/marka-md",
     "path": "references/tools/marka-md.md"
+  },
+  {
+    "type": "App",
+    "slug": "markd",
+    "card": "Local-first Markdown notes for macOS and Linux.",
+    "title": "Markd",
+    "aliases": [],
+    "url": "https://usemarkd.app/",
+    "github_id": "starc007/markd",
+    "organizations": [],
+    "people": [
+      "saurabh-chauhan"
+    ],
+    "integrations": [],
+    "state": "active",
+    "source": "https://usemarkd.app/",
+    "added": "2026-12-27",
+    "updated": "2026-12-27",
+    "tags": [
+      "tool",
+      "editor",
+      "notes",
+      "macos",
+      "linux",
+      "offline",
+      "typescript",
+      "freemium",
+      "open-source"
+    ],
+    "featured": false,
+    "id": "tools/markd",
+    "path": "references/tools/markd.md"
   },
   {
     "type": "Technology",
