@@ -237,6 +237,7 @@ To add one, save it in its section's folder as `<slug>.svg`, `<slug>.png`, or `<
 | php-markdown |  |
 | pilcrowmd |  |
 | plainva |  |
+| pocket |  |
 | pocketmark |  |
 | poe | <https://poemd.dev/apple-touch-icon.png> |
 | portable-markdown |  |

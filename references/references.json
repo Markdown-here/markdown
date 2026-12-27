@@ -7029,6 +7029,33 @@
   },
   {
     "type": "Person",
+    "first_name": "Luis",
+    "last_name": "",
+    "aliases": [
+      "g3nisis"
+    ],
+    "slug": "luis-g3nisis",
+    "card": "Maker of Pocket, a Markdown editor for Mac.",
+    "url": "https://semilla.to/",
+    "image": "/media/people/luis-g3nisis.jpg",
+    "instagram_id": "g3nisis",
+    "threads": "https://www.threads.com/@g3nisis",
+    "country": "Canada",
+    "state": "active",
+    "source": "tools/pocket",
+    "added": "2026-12-27",
+    "updated": "2026-12-27",
+    "organizations": [],
+    "tags": [
+      "developer"
+    ],
+    "featured": false,
+    "id": "people/luis-g3nisis",
+    "title": "Luis",
+    "path": "references/people/luis-g3nisis.md"
+  },
+  {
+    "type": "Person",
     "first_name": "Manfred",
     "last_name": "Stienstra",
     "aliases": [],
@@ -21633,6 +21660,37 @@
     "featured": false,
     "id": "tools/plainva",
     "path": "references/tools/plainva.md"
+  },
+  {
+    "type": "App",
+    "slug": "pocket",
+    "card": "Mac Markdown editor with floating sticky notes.",
+    "title": "Pocket",
+    "aliases": [],
+    "url": "https://pocket.semilla.to/",
+    "email": "help@semilla.to",
+    "country": "Canada",
+    "organizations": [],
+    "people": [
+      "luis-g3nisis"
+    ],
+    "integrations": [],
+    "state": "active",
+    "featured": false,
+    "source": "https://pocket.semilla.to/",
+    "added": "2026-12-27",
+    "updated": "2026-12-27",
+    "tags": [
+      "tool",
+      "editor",
+      "notes",
+      "macos",
+      "free",
+      "offline",
+      "ai"
+    ],
+    "id": "tools/pocket",
+    "path": "references/tools/pocket.md"
   },
   {
     "type": "App",
