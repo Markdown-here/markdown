@@ -35,11 +35,9 @@ Software designer in Brno, Czechia, who created [Locus](../tools/locus.md), a vi
 
 > Hi, I’m Pavel. I design and build software, and I care about the people on the other side of the screen.
 >
-> From [1]
-
 > I have a master’s in computer science and studied human–computer interaction in Sweden.
 >
-> From [2]
+> From [1]
 
 ## References
 
