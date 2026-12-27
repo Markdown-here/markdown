@@ -1,5 +1,6 @@
 {{- /* Footer credit, as for slides and handouts. On course pages the link
-   opens that page's own source file on GitHub; elsewhere, the repo. */ -}}
+   opens that page's own source file on GitHub; elsewhere, the repo.
+   Below it: what the site is built with, and who makes it. */ -}}
 {{- $page := .context -}}
 {{- $href := site.Params.repo -}}
 {{- with $page -}}
@@ -12,4 +13,10 @@
 {{- end -}}
 <div class="hx:text-sm">
   Made in Markdown. To contribute, see <a class="hx:underline" href="{{ $href }}" target="_blank" rel="noopener">{{ strings.TrimPrefix "https://" site.Params.repo }}</a>
+  <div class="hx:mt-2">
+    Built with <a class="hx:underline" href="{{ "tools/hugo/" | relURL }}">Hugo</a>, <a class="hx:underline" href="https://github.com/imfing/hextra" target="_blank" rel="noopener">Hextra</a>, <a class="hx:underline" href="{{ "tools/marp/" | relURL }}">Marp</a>, and <a class="hx:underline" href="{{ "tools/mermaid/" | relURL }}">Mermaid</a>. Hosted on <a class="hx:underline" href="{{ "tools/github-pages/" | relURL }}">GitHub Pages</a>.
+  </div>
+  <div class="hx:mt-2">
+    By <a class="hx:underline" href="{{ "people/the-phm/" | relURL }}">The PHM</a> (<a class="hx:underline" href="https://github.com/thephm" target="_blank" rel="noopener">GitHub</a>)
+  </div>
 </div>
