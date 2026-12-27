@@ -7,7 +7,7 @@ aliases:
 slug: rich-siegel
 card: Creator of BBEdit, a Mac text editor with Markdown.
 url:
-image: https://cdn.bsky.app/img/avatar/plain/did:plc:ynpzfzkymgp2f4ajsnhxzw6x/bafkreih77lgtf7ze62adshdc6jrbzsinnityu6eulw5vrjflb3fkotk2b4
+image:
 x_id: siegel
 bsky_id: siegel.bsky.social
 mastodon: https://mastodon.social/@siegel

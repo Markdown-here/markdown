@@ -7,7 +7,7 @@ aliases:
 slug: shu-ding
 card: Co-creator of Nextra, which builds sites from Markdown.
 url: https://shud.in/
-image: https://avatars.githubusercontent.com/u/3676859?v=4
+image:
 github_id: shuding
 x_id: shuding
 linkedin_id: shuding

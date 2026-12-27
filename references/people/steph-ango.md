@@ -6,7 +6,7 @@ aliases:
   -
 slug: steph-ango
 url: https://stephango.com/
-image: https://avatars.githubusercontent.com/u/10565871?v=4
+image:
 github_id: kepano
 x_id: kepano
 state: active

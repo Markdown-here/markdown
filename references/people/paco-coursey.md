@@ -8,7 +8,7 @@ slug: paco-coursey
 card: Co-creator of Nextra, which builds sites from Markdown.
 url: https://paco.me/
 email: p@paco.me
-image: https://avatars.githubusercontent.com/u/34928425?v=4
+image:
 github_id: pacocoursey
 x_id: pacocoursey
 linkedin_id: pacocoursey

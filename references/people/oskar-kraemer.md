@@ -7,7 +7,7 @@ aliases:
 slug: oskar-kraemer
 card: Creator of Notanic, a canvas app with Markdown notes.
 url: https://oskarkraemer.me/
-image: https://avatars.githubusercontent.com/u/42745862?v=4
+image:
 github_id: oskarkraemer
 medium: https://medium.com/@oskarkraemer
 email: krae0sk_765@outlook.de
