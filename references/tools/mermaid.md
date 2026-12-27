@@ -30,7 +30,7 @@ tags:
 
 ## Summary
 
-Diagrams and charts written as text in fenced code blocks; renders natively on [GitHub](../organizations/github.md) and in many editors.
+Diagrams and charts written as text in fenced code blocks; renders natively on [GitHub](../organizations/github.md), in [Obsidian](obsidian.md), and in many editors.
 
 ## References
 
