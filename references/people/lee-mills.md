@@ -5,7 +5,7 @@ last_name: Mills
 aliases:
   - leemills83
 slug: lee-mills
-card: Led the community for Backstage, which has Markdown docs.
+card: Led the open source community for Backstage.
 image: /media/people/lee-mills.jpg
 linkedin_id: leeam
 github_id: leemills83

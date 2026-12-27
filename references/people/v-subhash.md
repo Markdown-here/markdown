@@ -5,7 +5,7 @@ last_name: Subhash
 aliases:
   - 
 slug: v-subhash
-card: Author of CommonMark Ready Reference, a book on CommonMark.
+card: Author of the book CommonMark Ready Reference.
 url: http://www.vsubhash.in/
 email: SubhashBrowser-Site@Yahoo.co.in
 state: active

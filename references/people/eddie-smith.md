@@ -5,7 +5,7 @@ last_name: Smith
 aliases:
   - 
 slug: eddie-smith
-card: Co-author of The MacSparky Markdown Field Guide with David Sparks.
+card: Co-author of The MacSparky Markdown Field Guide.
 url: http://www.practicallyefficient.com/
 x_id: eddie_smith
 email: j.eddie.smith.iv+pe@gmail.com

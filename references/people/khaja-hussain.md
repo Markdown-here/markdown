@@ -5,7 +5,7 @@ last_name: Hussain
 aliases:
   - 
 slug: khaja-hussain
-card: Creator of MarkdownViewer, a free web app to read, edit, and convert Markdown.
+card: Creator of MarkdownViewer, a free web app.
 url: 
 image: 
 linkedin_id: khajahussain2

@@ -5,7 +5,7 @@ last_name: Ålund
 aliases:
   - stalund
 slug: stefan-alund
-card: Announced Backstage, whose TechDocs builds docs from Markdown, in 2020.
+card: Announced Backstage, which has Markdown docs.
 x_id: stalund
 city: Stockholm
 country: Sweden

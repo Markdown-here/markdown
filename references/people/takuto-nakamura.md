@@ -5,7 +5,7 @@ last_name: Nakamura
 aliases:
   - Kyome
 slug: takuto-nakamura
-card: Creator of Lobster.js, which renders an extended Markdown in the browser.
+card: Creator of Lobster.js, which renders Markdown.
 url: https://kyome.io
 email: kyomesuke@icloud.com
 image:

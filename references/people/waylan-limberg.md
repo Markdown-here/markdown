@@ -5,7 +5,7 @@ last_name: Limberg
 aliases:
   - 
 slug: waylan-limberg
-card: Maintainer of Python-Markdown and a current or past maintainer of MkDocs.
+card: Maintainer of Python-Markdown who also worked on MkDocs.
 url: https://waylan.limberg.name/
 image:
 github_id: waylan

@@ -5,7 +5,7 @@ last_name: Bram
 aliases:
   - 
 slug: kat-bram
-card: Co-founder of Caret.io, which makes the Caret Markdown editor.
+card: Co-founder of Caret.io, maker of the Caret editor.
 url: 
 image: https://caret.io/team-square/k-fb.jpg
 state: active

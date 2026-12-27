@@ -5,7 +5,7 @@ last_name: Métaireau
 aliases:
   - 
 slug: alexis-metaireau
-card: Creator of Pelican, a Python static site generator for Markdown.
+card: Creator of Pelican, a Markdown site generator.
 url: https://notmyidea.org/
 email: alexis@notmyidea.org
 github_id: almet

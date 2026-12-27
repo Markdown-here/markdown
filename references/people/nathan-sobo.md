@@ -5,7 +5,7 @@ last_name: Sobo
 aliases:
   -
 slug: nathan-sobo
-card: Co-founder and CEO of Zed, a code editor with Markdown preview.
+card: Co-founder and CEO of Zed, an editor with Markdown.
 url: https://zed.dev/team
 image: /media/people/nathan-sobo.jpg
 linkedin_id: nathan-sobo-92b46720

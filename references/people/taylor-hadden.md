@@ -5,7 +5,7 @@ last_name: Hadden
 aliases:
   - 
 slug: taylor-hadden
-card: Creator of Tangent Notes, an open source Markdown notes app.
+card: Creator of Tangent Notes, a Markdown notes app.
 url: https://everything-abridged.com/me
 image: https://avatars.githubusercontent.com/u/15878743?v=4
 github_id: taylorhadden

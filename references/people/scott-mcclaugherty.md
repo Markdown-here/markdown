@@ -5,7 +5,7 @@ last_name: McClaugherty
 aliases:
   -
 slug: scott-mcclaugherty
-card: Creator of SnuOwnd, a JavaScript port of Reddit's Markdown parser.
+card: Creator of SnuOwnd, Reddit's Markdown in JavaScript.
 url: https://github.com/gamefreak
 email: gamefreak4321@gmail.com
 image:

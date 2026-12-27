@@ -5,7 +5,7 @@ last_name: Li
 aliases:
   - licat
 slug: shida-li
-card: Co-founder and CTO of Obsidian, a Markdown notes app.
+card: Co-founder and CTO of Obsidian, for Markdown notes.
 url: https://obsidian.md/about
 image: https://obsidian.md/images/team/licat.png
 state: active

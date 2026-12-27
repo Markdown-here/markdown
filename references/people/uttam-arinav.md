@@ -5,7 +5,7 @@ last_name: Arinav
 aliases:
   - 
 slug: uttam-arinav
-card: Creator of Markdown- Reader, an Android app for reading Markdown.
+card: Creator of Markdown- Reader for Android.
 url: https://uttamarinav.freedev.app
 email: uttamarinav1@gmail.com
 city: Nalanda

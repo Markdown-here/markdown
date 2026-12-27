@@ -5,7 +5,7 @@ last_name: Lee
 aliases:
   - soaple
 slug: inje-lee
-card: Creator of MarkSlides, a web app that turns Markdown into slides.
+card: Creator of MarkSlides, for making slides in Markdown.
 url: https://www.soaple.io/
 image: https://avatars.githubusercontent.com/u/34570624?v=4
 email: inje@soaple.io

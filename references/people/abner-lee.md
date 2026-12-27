@@ -5,7 +5,7 @@ last_name: Lee
 aliases:
   - 
 slug: abner-lee
-card: Creator of Typora, a Markdown editor that shows formatted text as you type.
+card: Creator of Typora, a live-preview Markdown editor.
 url: https://github.com/abnerlee
 image: 
 github_id: abnerlee

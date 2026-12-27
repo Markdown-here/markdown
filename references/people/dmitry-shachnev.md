@@ -5,7 +5,7 @@ last_name: Shachnev
 aliases:
   - 
 slug: dmitry-shachnev
-card: Creator of the ReText editor and a maintainer of Python-Markdown.
+card: Creator of ReText. Helps maintain Python-Markdown.
 url: https://mitya57.me/
 image: /media/people/dmitry-shachnev.jpg
 github_id: mitya57

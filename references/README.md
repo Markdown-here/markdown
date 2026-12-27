@@ -60,7 +60,7 @@ The card says what they did for Markdown, not what their job is now.
 
 - Start with the role and the work, then say what the work is: `Creator of Paste as Markdown, a LibreOffice extension.` For an organization: `Makes Glow, a Markdown reader for the terminal.`
 - Skip the city, employer, and years of experience. One short sentence is enough.
-- Fit 2 lines, so photos, text, and tags line up: aim for 55 characters beside a photo or logo, 75 without one. `build_references.py` stops with an error if the card is missing, or over 70 (85 without a photo or logo).
+- Fit 2 lines, so photos, text, and tags line up: aim for 52 characters, or 75 for an organization with no logo. `build_references.py` stops with an error if the card is missing, or over 70 (85 for an organization with no logo).
 - Featured people and organizations can run longer.
 - Use only facts already in the entry. The Bio or Summary stays as it is.
 

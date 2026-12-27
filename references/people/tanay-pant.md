@@ -5,7 +5,7 @@ last_name: Pant
 aliases:
   - tanay1337
 slug: tanay-pant
-card: Creator of Tokyo Notes, an offline-first Markdown notes app.
+card: Creator of Tokyo Notes, an offline Markdown app.
 url: https://github.com/tanay1337
 image: https://avatars.githubusercontent.com/u/7481165?v=4
 github_id: tanay1337

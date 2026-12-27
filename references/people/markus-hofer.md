@@ -5,7 +5,7 @@ last_name: Hofer
 aliases:
   -
 slug: markus-hofer
-card: Creator of Mark-us-Down, a small Markdown editor with live preview.
+card: Creator of Mark-us-Down, a small Markdown editor.
 url: https://markus.hofer.rocks/
 image: https://avatars.githubusercontent.com/u/110910?v=4
 linkedin_id: markushofer

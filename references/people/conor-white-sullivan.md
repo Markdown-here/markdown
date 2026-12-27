@@ -5,7 +5,7 @@ last_name: White-Sullivan
 aliases:
   - Conaw
 slug: conor-white-sullivan
-card: Co-founder and CEO of Roam Research, an outliner for linked notes.
+card: Co-founder and CEO of Roam Research, a notes app.
 x_id: Conaw
 province: New Hampshire
 country: USA

@@ -6,7 +6,7 @@ aliases:
   - Natacha Porté
   - faelys
 slug: natasha-kerensikova
-card: Author of the C parser that became Sundown, which GitHub used for Markdown.
+card: Author of the C parser behind Sundown, used by GitHub.
 url: https://fossil.instinctive.eu/
 github_id: faelys
 state: active

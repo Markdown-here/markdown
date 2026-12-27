@@ -5,7 +5,7 @@ last_name: Tanabe
 aliases:
   - 
 slug: hideaki-tanabe
-card: Creator of Markdown Live Preview, a free online Markdown editor.
+card: Creator of Markdown Live Preview, an online editor.
 url: https://kaihatsubu.com/
 image: https://avatars.githubusercontent.com/u/14134?v=4
 github_id: tanabe

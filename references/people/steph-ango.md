@@ -11,7 +11,7 @@ github_id: kepano
 x_id: kepano
 state: active
 source: https://stephango.com/
-card: Also known as kepano. CEO of Obsidian and maker of Defuddle.
+card: CEO of Obsidian and maker of Defuddle.
 added: 2026-11-29
 updated: 2026-12-27
 organizations:

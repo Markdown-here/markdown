@@ -5,7 +5,7 @@ last_name: Xu
 aliases:
   - silver
 slug: erica-xu
-card: Co-founder of Obsidian, a notes app built on plain Markdown files.
+card: Co-founder of Obsidian, a Markdown notes app.
 url: https://ericaxu.com/
 email: iam@ericaxu.com
 image: https://obsidian.md/images/team/silver.jpg

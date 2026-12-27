@@ -5,7 +5,7 @@ last_name: Pritchard
 aliases:
   -
 slug: adam-pritchard
-card: Creator of Markdown Here, a browser extension for writing email in Markdown.
+card: Creator of Markdown Here, for email in Markdown.
 url: https://adam-p.ca/
 image:
 github_id: adam-p

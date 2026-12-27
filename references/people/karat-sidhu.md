@@ -5,7 +5,7 @@ last_name: Sidhu
 aliases:
   - SidhuK
 slug: karat-sidhu
-card: Creator of Glyph, a local-first Markdown notes app for the Mac.
+card: Creator of Glyph, a Markdown notes app for the Mac.
 url: https://karat.rbind.io/
 image: /media/people/karat-sidhu.jpg
 github_id: SidhuK

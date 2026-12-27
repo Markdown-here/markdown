@@ -5,7 +5,7 @@ last_name: Schmitz
 aliases:
   - Saecki
 slug: tobias-schmitz
-card: Software engineer on Typst, a markup-based typesetting system.
+card: Software engineer on the Typst typesetting system.
 url: https://github.com/saecki
 image: https://avatars.githubusercontent.com/u/43008152?v=4
 email: tobiasschmitz2001@gmail.com

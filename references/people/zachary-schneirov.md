@@ -5,7 +5,7 @@ last_name: Schneirov
 aliases:
   - scrod
 slug: zachary-schneirov
-card: Creator of Notational Velocity, a keyboard-first notes app for the Mac.
+card: Creator of Notational Velocity, a Mac notes app.
 url: https://notational.net/
 image:
 github_id: scrod

@@ -5,7 +5,7 @@ last_name: Karssenberg
 aliases:
   - jaap-karssenberg
 slug: jaap-karssenberg
-card: Creator of Zim, a desktop wiki that keeps notes as plain text files.
+card: Creator of Zim, a desktop wiki in plain text files.
 url: https://github.com/jaap-karssenberg
 image: https://avatars.githubusercontent.com/jaap-karssenberg
 github_id: jaap-karssenberg

@@ -5,7 +5,7 @@ last_name: Haverbeke
 aliases:
   -
 slug: marijn-haverbeke
-card: Creator of CodeMirror, the editor inside Obsidian and many apps, and ProseMirror.
+card: Creator of the CodeMirror and ProseMirror editors.
 url: https://marijnhaverbeke.nl/
 mastodon: https://mastodon.social/@marijn
 email: marijn@haverbeke.berlin

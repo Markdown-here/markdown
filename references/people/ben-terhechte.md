@@ -5,7 +5,7 @@ last_name: Terhechte
 aliases:
   - 
 slug: ben-terhechte
-card: Creator of Hyperdeck, a Markdown presentation app for the Mac.
+card: Creator of Hyperdeck, for Markdown presentations.
 url: https://ben.terhech.de/
 email: terhechte@gmail.com
 image: /media/people/ben-terhechte.jpg
