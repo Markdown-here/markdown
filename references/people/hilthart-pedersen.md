@@ -5,7 +5,7 @@ last_name: Pedersen
 aliases:
   - h3p
 slug: hilthart-pedersen
-card: Creator of Neon Vision Editor, for code and Markdown on Apple devices.
+card: Creator of Neon Vision Editor, for code and Markdown.
 url: https://h3p.me
 image: /media/people/hilthart-pedersen.jpg
 github_id: h3pdesign

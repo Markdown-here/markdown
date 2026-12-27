@@ -5,7 +5,7 @@ last_name: Adlung
 aliases:
   - svenadlung
 slug: sven-adlung
-card: Co-founder and CTO of Tiptap, a text editor framework with Markdown support.
+card: Co-founder and CTO of the Tiptap editor framework.
 url: https://tiptap.dev/
 image: https://avatars.githubusercontent.com/u/11420688?v=4
 github_id: svenadlung

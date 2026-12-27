@@ -5,7 +5,7 @@ last_name: Williams
 aliases:
   - spladug
 slug: neil-williams
-card: Maintainer of Snudown, Reddit's Markdown parser, from 2012 to 2015.
+card: Maintained Snudown, Reddit's Markdown parser.
 url: https://spladug.net/
 image: /media/people/neil-williams.jpg
 linkedin_id: ndwilliams

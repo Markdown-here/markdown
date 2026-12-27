@@ -1,7 +1,7 @@
 ---
 type: Organization
 slug: indie-goodies
-card: Makes Notemall, a Mac notes app that keeps plain Markdown files. Also makes PastePal.
+card: Makes Notemall, a Mac notes app that keeps plain Markdown files.
 title: Indie Goodies
 aliases:
   - Indie Goodies LLC

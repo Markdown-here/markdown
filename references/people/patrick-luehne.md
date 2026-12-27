@@ -5,7 +5,7 @@ last_name: Lühne
 aliases:
   - 
 slug: patrick-luehne
-card: Contributor to HedgeDoc, a self-hosted Markdown editor for writing together.
+card: Contributor to HedgeDoc, a shared Markdown editor.
 url: https://www.luehne.de/
 image: https://avatars.githubusercontent.com/u/3244280?v=4
 github_id: pluehne

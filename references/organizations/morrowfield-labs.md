@@ -1,7 +1,7 @@
 ---
 type: Organization
 slug: morrowfield-labs
-card: Makes Header, a Markdown notes app for the Mac. Independent software studio.
+card: Makes Header, a Markdown notes app for the Mac.
 title: Morrowfield Labs
 aliases:
   - Morrowfield Labs, Inc.

@@ -6,7 +6,7 @@ aliases:
   - 
 slug: craig-lambie
 url: https://craiglambie.com/
-card: Creator of Paste as Markdown, a LibreOffice extension. Developer and IT consultant.
+card: Creator of Paste as Markdown, a LibreOffice extension.
 image: https://avatars.githubusercontent.com/u/877921?v=4
 github_id: cclambie
 linkedin_id: craiglambie42

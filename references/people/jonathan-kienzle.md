@@ -5,7 +5,7 @@ last_name: Kienzle
 aliases:
   - 
 slug: jonathan-kienzle
-card: Co-founder of Nuclino, a team workspace that imports and exports Markdown.
+card: Co-founder of Nuclino, which exports Markdown.
 url: 
 image: /media/people/jonathan-kienzle.jpg
 linkedin_id: jonathan-kienzle-7a68a378

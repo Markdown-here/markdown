@@ -5,7 +5,7 @@ last_name: Spampinato
 aliases:
   - 
 slug: fabio-spampinato
-card: Creator of Notable, a Markdown notes app. Software engineer at Meta in London.
+card: Creator of Notable, a Markdown notes app.
 url: https://fabiospampinato.com/
 email: fabio@notable.app
 image: /media/people/fabio-spampinato.jpg

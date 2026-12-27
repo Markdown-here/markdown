@@ -10,9 +10,9 @@ image: https://avatars.githubusercontent.com/u/8527588?v=4
 github_id: thephm
 state: active
 source: personal use
-card: Makes small open source tools that turn people, chat messages, and emails into Markdown files.
+card: Makes tools that turn messages into Markdown files.
 added: 2026-11-29
-updated: 2026-12-23
+updated: 2026-12-27
 organizations:
   - 
 tags:

@@ -1,7 +1,7 @@
 ---
 type: Organization
 slug: shiny-frog
-card: Makes Bear, a Markdown notes app for Mac, iPhone, and iPad. Also makes the Lettera app.
+card: Makes Bear, a Markdown notes app for Mac, iPhone, and iPad.
 title: Shiny Frog
 aliases:
   - Shiny Frog Ltd

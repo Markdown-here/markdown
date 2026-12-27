@@ -5,7 +5,7 @@ last_name: Massyn
 aliases:
   - massyn
 slug: phil-massyn
-card: Creator of mddoco, which turns a folder of Markdown into one document.
+card: Creator of mddoco, which joins Markdown files.
 url: https://www.massyn.net
 image: /media/people/phil-massyn.jpg
 email: phil.massyn@icloud.com

@@ -1,7 +1,7 @@
 ---
 type: Organization
 slug: mobiway-technology
-card: Makes Markdown Reader & Editor for Android. Android app studio in Hanoi, Vietnam.
+card: Makes Markdown Reader & Editor for Android.
 title: MobiWay Technology
 aliases:
   - Mobiway Technology

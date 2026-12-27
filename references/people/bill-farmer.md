@@ -5,7 +5,7 @@ last_name: Farmer
 aliases:
   -
 slug: bill-farmer
-card: Creator of Diary and Notes, two open source Markdown apps for Android. Based in the UK.
+card: Creator of Diary and Notes, Markdown apps for Android.
 url: https://billthefarmer.github.io/
 image: https://avatars.githubusercontent.com/u/3448386?v=4
 github_id: billthefarmer

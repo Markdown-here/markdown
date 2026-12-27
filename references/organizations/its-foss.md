@@ -1,7 +1,7 @@
 ---
 type: Organization
 slug: its-foss
-card: Linux and open source site with Markdown tutorials and editor roundups.
+card: Linux site with Markdown tutorials and editor roundups.
 title: It's FOSS
 aliases:
   - 

@@ -5,7 +5,7 @@ last_name: Kjær Nielsen
 aliases:
   -
 slug: benny-kjaer-nielsen
-card: Creator of MailMate, a Mac email app that lets you write in Markdown. Based in Copenhagen.
+card: Creator of MailMate, for writing email in Markdown.
 url: https://freron.com/about/
 image: /media/people/benny-kjaer-nielsen.jpg
 email: kjaer@freron.com

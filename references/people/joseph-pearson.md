@@ -5,7 +5,7 @@ last_name: Pearson
 aliases:
   - 
 slug: joseph-pearson
-card: Creator of Mud, a Markdown viewer for macOS. Other apps include Libby, the library app.
+card: Creator of Mud, a Markdown viewer for macOS.
 url: https://apps.josephpearson.org
 image: https://avatars.githubusercontent.com/u/900?v=4
 github_id: joseph

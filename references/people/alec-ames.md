@@ -5,7 +5,7 @@ last_name: Ames
 aliases:
   - alecdotdev
 slug: alec-ames
-card: Creator of Markpad, an open source Markdown viewer and editor. Developer in Ontario.
+card: Creator of Markpad, a Markdown viewer and editor.
 url: https://alecames.dev/
 image: /media/people/alec-ames.jpg
 email: hello@alecames.dev

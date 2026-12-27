@@ -5,7 +5,7 @@ last_name: Thurrott
 aliases:
   - 
 slug: paul-thurrott
-card: Writer of The Markdown Book, in progress, and maker of the Typecraft editor. Journalist at Thurrott.com.
+card: Writer of The Markdown Book, in progress, and maker of the Typecraft editor.
 url: https://www.thurrott.com/
 x_id: thurrott
 city: Lower Macungie

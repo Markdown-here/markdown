@@ -5,7 +5,7 @@ last_name: Cook
 aliases:
   - 
 slug: kyle-cook
-card: Creator of Web Dev Simplified and its Markdown crash course and cheat sheet.
+card: Creator of Web Dev Simplified's Markdown Crash Course.
 url: https://webdevsimplified.com/
 image: /media/people/kyle-cook.jpg
 email: kyle@webdevsimplified.com

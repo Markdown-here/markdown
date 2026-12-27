@@ -5,7 +5,7 @@ last_name: Bowie
 aliases:
   - 
 slug: herb-bowie
-card: Creator of Notenik, a Mac notes app with Markdown and structured fields. Based in Seattle.
+card: Creator of Notenik, a Mac notes app with Markdown.
 url: https://hbowie.net/
 email: herb@hbowie.net
 image: /media/people/herb-bowie.jpg

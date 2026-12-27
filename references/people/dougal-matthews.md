@@ -5,7 +5,7 @@ last_name: Matthews
 aliases:
   - 
 slug: dougal-matthews
-card: Current or past maintainer of MkDocs, which builds docs from Markdown.
+card: Has helped maintain MkDocs, for Markdown docs sites.
 url: http://dougalmatthews.com
 image: https://avatars.githubusercontent.com/u/48211?v=4
 github_id: d0ugal

@@ -6,7 +6,7 @@ aliases:
   - Ana Velez
   - elegaanz
 slug: ana-gelez
-card: Software engineer on Typst, a markup-based typesetting system. Typst's first hire.
+card: Software engineer on Typst, a markup-based typesetting system.
 url: https://ana.gelez.xyz/
 image: https://ana.gelez.xyz/avatar.png
 github_id: elegaanz

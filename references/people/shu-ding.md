@@ -5,7 +5,7 @@ last_name: Ding
 aliases:
   - 
 slug: shu-ding
-card: Co-creator of Nextra, for building sites from Markdown, with Paco Coursey.
+card: Co-creator of Nextra, which builds sites from Markdown.
 url: https://shud.in/
 image: https://avatars.githubusercontent.com/u/3676859?v=4
 github_id: shuding

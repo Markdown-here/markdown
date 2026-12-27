@@ -5,7 +5,7 @@ last_name: Karamian
 aliases:
   - LastTyper88
 slug: yuri-karamian
-card: Creator of HelixNotes, a Markdown notes app, and founder of ArkHost. Ships every release.
+card: Creator of HelixNotes, a Markdown notes app.
 url: https://karamian.am/
 image: https://pbs.twimg.com/profile_images/2125649726691225600/2T7x3O_D_400x400.jpg
 linkedin_id: yuri-karamian

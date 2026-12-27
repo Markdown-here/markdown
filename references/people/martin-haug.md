@@ -5,7 +5,7 @@ last_name: Haug
 aliases:
   - reknih
 slug: martin-haug
-card: Founder of Typst, a markup-based typesetting system. Builds it in Berlin with Laurenz Mädje.
+card: Founder of Typst, a markup-based typesetting system.
 url: https://mha.ug/
 image: https://avatars.githubusercontent.com/u/3874949?v=4
 email: mhaug@live.de

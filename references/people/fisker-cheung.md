@@ -5,7 +5,7 @@ last_name: Cheung
 aliases:
   - 
 slug: fisker-cheung
-card: Core maintainer of Prettier, a code formatter that also formats Markdown.
+card: Core maintainer of Prettier, which formats Markdown.
 url: https://fiskercheung.com/
 image: /media/people/fisker-cheung.jpg
 github_id: fisker

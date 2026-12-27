@@ -5,7 +5,7 @@ last_name: Chen
 aliases:
   - luca-chen198
 slug: luca-chen
-card: One of the makers of Nodes, a Markdown writing app for the Mac. Studies at LMU Munich.
+card: One of the makers of Nodes, a Markdown writing app for the Mac.
 url: https://github.com/luca-chen198
 image: https://avatars.githubusercontent.com/u/120277108?v=4
 github_id: luca-chen198

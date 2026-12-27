@@ -3,7 +3,7 @@ type: Person
 first_name: Lewpen
 last_name: Kinross-Skeels
 slug: lewpen-kinross-skeels
-card: Creator of markdown.org, a Markdown syntax guide with free online tools. Engineer in the UK.
+card: Creator of markdown.org, a Markdown syntax guide with free online tools.
 url: https://lewpen.com/
 email: hello@lewpen.com
 linkedin_id: lewpen-kinross-skeels-6b5471

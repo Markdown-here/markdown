@@ -1,7 +1,7 @@
 ---
 type: Organization
 slug: zed-industries
-card: Makes Zed, a code editor with Markdown preview. Founded by former members of the Atom team.
+card: Makes Zed, a code editor with Markdown preview.
 title: Zed Industries
 aliases:
   -

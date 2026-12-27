@@ -5,7 +5,7 @@ last_name: Shen
 aliases:
   - 2b3pro
 slug: ian-shen
-card: Creator of the Roam Research MCP server and the Roam Markdown Cheatsheet.
+card: Creator of the Roam Markdown Cheatsheet and an MCP server.
 url: https://github.com/2b3pro
 image: /media/people/ian-shen.jpg
 github_id: 2b3pro

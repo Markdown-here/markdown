@@ -5,7 +5,7 @@ last_name: Atta
 aliases:
   -
 slug: abdullah-atta
-card: Developer of Notesnook, an encrypted notes app with Markdown shortcuts.
+card: Developer of Notesnook, an encrypted Markdown notes app.
 url: https://github.com/thecodrr
 image: https://avatars.githubusercontent.com/u/7473959?v=4
 github_id: thecodrr

@@ -5,7 +5,7 @@ last_name: Rossi
 aliases:
   - lucaronin
 slug: luca-rossi
-card: Creator of Tolaria, a free, open source app for Markdown knowledge bases.
+card: Creator of Tolaria, for Markdown knowledge bases.
 url: https://refactoring.fm/
 image: /media/people/luca-rossi.jpg
 github_id: LucaRonin

@@ -5,7 +5,7 @@ last_name: Koutecký
 aliases:
   -
 slug: martin-koutecky
-card: Creator of Tine, an outliner that shares Markdown files with Logseq. Researcher in Prague.
+card: Creator of Tine, a Markdown outliner like Logseq.
 url: https://research.koutecky.name/
 image: /media/people/martin-koutecky.jpg
 email: koutecky@iuuk.mff.cuni.cz

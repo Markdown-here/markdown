@@ -5,7 +5,7 @@ last_name: Bauer
 aliases:
   - geraldb
 slug: gerald-bauer
-card: Creator of the Awesome Markdown Editors list and others at Mundi Mark.
+card: Creator of the Awesome Markdown Editors list.
 url: https://mundimark.github.io/
 image: /media/people/gerald-bauer.jpg
 x_id: geraldbauer

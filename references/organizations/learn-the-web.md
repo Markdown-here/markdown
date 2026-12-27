@@ -1,7 +1,7 @@
 ---
 type: Organization
 slug: learn-the-web
-card: Web development courses with a Markdown & YAML Cheat Sheet. Made for graphic designers.
+card: Web development courses with a Markdown & YAML Cheat Sheet.
 title: Learn the Web
 aliases:
   - 

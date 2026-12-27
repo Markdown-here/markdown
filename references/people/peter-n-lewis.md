@@ -6,7 +6,7 @@ aliases:
   - Peter N Lewis
   - Peter Lewis
 slug: peter-n-lewis
-card: Developer of Keyboard Maestro, which can automate Markdown on the Mac.
+card: Developer of Keyboard Maestro, a Mac automation app.
 url: https://www.stairways.com/main/history
 image: https://files.mastodon.social/accounts/avatars/000/411/451/original/2069019deefa0518.jpg
 mastodon: https://mastodon.social/@PeterNLewis

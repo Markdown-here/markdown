@@ -5,7 +5,7 @@ last_name: Phad
 aliases:
   - 
 slug: mayuri-phad
-card: Contributor to HedgeDoc, a self-hosted Markdown editor for writing together.
+card: Contributor to HedgeDoc, a shared Markdown editor.
 url: https://mayuri.tech/
 image: https://avatars.githubusercontent.com/u/163738104?v=4
 github_id: mayuriphad

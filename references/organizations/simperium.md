@@ -1,7 +1,7 @@
 ---
 type: Organization
 slug: simperium
-card: Data sync service behind Simplenote, a notes app with Markdown.
+card: Syncs Simplenote, a notes app with Markdown.
 title: Simperium
 aliases:
   - 

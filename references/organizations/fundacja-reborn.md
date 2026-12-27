@@ -1,7 +1,7 @@
 ---
 type: Organization
 slug: fundacja-reborn
-card: Polish nonprofit that makes re/notes, an encrypted open source notes app.
+card: Makes re/notes, an encrypted Markdown notes app.
 title: Fundacja Reborn
 aliases:
   - Reborn Foundation

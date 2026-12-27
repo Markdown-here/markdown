@@ -5,7 +5,7 @@ last_name: Vybíral
 aliases:
   - SiNTEx
 slug: marek-vybiral
-card: Co-founder of Kanwas, a team workspace that stores everything as Markdown.
+card: Co-founder of Kanwas, a shared Markdown workspace.
 url: https://marekv.com/
 image: /media/people/marek-vybiral.jpg
 github_id: marek-vybiral

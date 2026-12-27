@@ -1,7 +1,7 @@
 ---
 type: Organization
 slug: devontechnologies
-card: Makes DEVONthink, a Mac document database with Markdown notes.
+card: Makes DEVONthink, a Mac app with Markdown notes.
 title: DEVONtechnologies
 aliases:
   - DEVONtechnologies, LLC

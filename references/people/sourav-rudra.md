@@ -5,7 +5,7 @@ last_name: Rudra
 aliases:
   - 
 slug: sourav-rudra
-card: Writer at It's FOSS who covered Portable Markdown. Open source and custom PC fan.
+card: Writer at It's FOSS who covered Portable Markdown.
 url: https://itsfoss.com/author/sourav/
 image: /media/people/sourav-rudra.jpg
 linkedin_id: sourav666

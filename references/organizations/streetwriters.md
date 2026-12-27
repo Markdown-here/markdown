@@ -1,7 +1,7 @@
 ---
 type: Organization
 slug: streetwriters
-card: Makes Notesnook, an encrypted notes app with Markdown shortcuts.
+card: Makes Notesnook, an encrypted Markdown notes app.
 title: Streetwriters
 aliases:
   -

@@ -1,7 +1,7 @@
 ---
 type: Organization
 slug: homielab
-card: Makes MarkdownMate, a free Markdown editor for Mac and Ubuntu.
+card: Makes MarkdownMate, a free Markdown editor.
 title: HomieLab
 aliases:
   - 

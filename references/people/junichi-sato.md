@@ -5,7 +5,7 @@ last_name: Sato
 aliases:
   - 
 slug: junichi-sato
-card: Creator of Kosshi, an outliner for Apple devices with Markdown formatting. Runs Shirokuma MAKE in Japan.
+card: Creator of Kosshi, an outliner for Apple devices with Markdown formatting.
 url: https://shirokumamake.com/about
 email: junichi@shirokumamake.com
 country: Japan

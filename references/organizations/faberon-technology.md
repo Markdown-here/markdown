@@ -1,7 +1,7 @@
 ---
 type: Organization
 slug: faberon-technology
-card: Makes MiaoYan, a Markdown notebook for Mac, iPhone, and iPad.
+card: Makes MiaoYan, a Markdown notebook for Apple devices.
 title: Faberon Technology
 aliases:
   - Faberon

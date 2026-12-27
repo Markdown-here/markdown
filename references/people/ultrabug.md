@@ -5,7 +5,7 @@ last_name:
 aliases:
   - 
 slug: ultrabug
-card: Creator of mkdocs-static-i18n, a plugin for translated MkDocs sites. Also made py3status.
+card: Creator of mkdocs-static-i18n, a plugin for translated MkDocs sites.
 url: https://www.ultrabug.fr
 image: https://avatars.githubusercontent.com/u/474389?v=4
 github_id: ultrabug

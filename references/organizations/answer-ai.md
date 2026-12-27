@@ -1,7 +1,7 @@
 ---
 type: Organization
 slug: answer-ai
-card: AI research lab that published the llms.txt proposal. Co-founded by Jeremy Howard.
+card: AI research lab that published the llms.txt proposal.
 title: Answer.AI
 aliases:
   -

@@ -5,7 +5,7 @@ last_name: Sparks
 aliases:
   - 
 slug: david-sparks
-card: Co-author of The MacSparky Markdown Field Guide, writer, and podcaster.
+card: Co-author of The MacSparky Markdown Field Guide.
 url: https://www.macsparky.com/
 image: https://www.macsparky.com/wp-content/uploads/2026/05/Sparky-Headshot-2026-05-scaled.jpg
 email: desk@macsparky.com

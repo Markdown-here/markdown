@@ -5,7 +5,7 @@ last_name: Wu
 aliases:
   - realsimonwu
 slug: simon-wu
-card: Creator of HighMark, a web-based Markdown editor. Wrote it as a school assignment.
+card: Creator of HighMark, a web-based Markdown editor.
 url: https://www.simonwu.dev
 image: /media/people/simon-wu.jpg
 github_id: realsimonwu

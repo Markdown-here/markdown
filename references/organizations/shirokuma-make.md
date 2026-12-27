@@ -1,7 +1,7 @@
 ---
 type: Organization
 slug: shirokuma-make
-card: Makes Kosshi, an outliner with Markdown formatting. Junichi Sato's studio in Japan.
+card: Makes Kosshi, an outliner with Markdown formatting.
 title: Shirokuma MAKE
 aliases:
   - 

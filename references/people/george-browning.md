@@ -5,7 +5,7 @@ last_name: Browning
 aliases:
   - 
 slug: george-browning
-card: Creator of Curio, a Mac notebook app that supports Markdown. Founder of Zengobi, building Curio since 2002.
+card: Creator of Curio, a Mac notebook app that supports Markdown.
 url: 
 state: active
 source: organizations/zengobi

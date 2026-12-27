@@ -5,7 +5,7 @@ last_name: van den Broek
 aliases:
   - hbroek
 slug: henry-van-den-broek
-card: Creator of wako, a self-hosted Markdown wiki in one Go binary. Also makes the Reken framework.
+card: Creator of wako, a self-hosted Markdown wiki in one Go binary.
 url: https://www.henryvandenbroek.com/
 image: https://avatars.githubusercontent.com/u/17624088?v=4
 github_id: hbroek

@@ -5,7 +5,7 @@ last_name: Bektes
 aliases:
   - abektes
 slug: ahmet-bektes
-card: Creator of Divan, a free Mac editor for one Markdown file at a time. UX and design leader.
+card: Creator of Divan, a free Mac editor for one Markdown file at a time.
 url: 
 image: https://avatars.githubusercontent.com/u/3226152?v=4
 github_id: abektes

@@ -5,7 +5,7 @@ last_name: Sorhus
 aliases:
   - 
 slug: sindre-sorhus
-card: Creator of github-markdown-css, which styles Markdown the way GitHub does.
+card: Creator of github-markdown-css, for GitHub-style pages.
 url: https://sindresorhus.com/
 image: https://avatars.githubusercontent.com/u/170270?v=4
 github_id: sindresorhus

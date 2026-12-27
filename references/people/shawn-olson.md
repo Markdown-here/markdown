@@ -5,7 +5,7 @@ last_name: Olson
 aliases:
   - locodarwin
 slug: shawn-olson
-card: Contributes fixes and Linux testing to HelixNotes, a Markdown notes app.
+card: Contributor to HelixNotes, a Markdown notes app.
 url:
 image: https://gitlab.com/uploads/-/system/user/avatar/10830441/avatar.png?v=1795534981&width=800
 linkedin_id: shawn-olson-cissp-lead-cca-74b14b8

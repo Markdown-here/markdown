@@ -5,7 +5,7 @@ last_name: Littauer
 aliases:
   - RichardLitt
 slug: richard-littauer
-card: Core contributor to unified, the group behind remark for Markdown.
+card: Core contributor to unified, for Markdown and more.
 url: https://burntfen.com/
 email: richard@burntfen.com
 image: https://avatars.githubusercontent.com/u/910753?v=4

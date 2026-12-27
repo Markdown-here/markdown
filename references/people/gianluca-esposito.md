@@ -5,7 +5,7 @@ last_name: Esposito
 aliases:
   - 
 slug: gianluca-esposito
-card: Creator of Portable Markdown, a format that keeps text and layout in one file.
+card: Creator of Portable Markdown, a document format.
 url: https://www.esposi.to
 image: /media/people/gianluca-esposito.jpg
 github_id: gesposito

@@ -1,7 +1,7 @@
 ---
 type: Organization
 slug: teze
-card: Makes Skein, a Markdown notes app, and the Verso Writer word processor.
+card: Makes Skein, a Markdown notes app, and Verso Writer.
 title: TeZe
 aliases:
   - TeZe Ltd

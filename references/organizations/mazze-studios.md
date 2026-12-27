@@ -1,7 +1,7 @@
 ---
 type: Organization
 slug: mazze-studios
-card: Makes the Android Markdown apps Typed and Simple Markdown Editor.
+card: Makes Typed and Simple Markdown Editor for Android.
 title: Mazze Studios
 aliases:
   - 

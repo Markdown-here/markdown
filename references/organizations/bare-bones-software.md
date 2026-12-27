@@ -1,7 +1,7 @@
 ---
 type: Organization
 slug: bare-bones-software
-card: Makes BBEdit, a Mac text editor with Markdown coloring and preview.
+card: Makes BBEdit, a Mac text editor with Markdown support.
 title: Bare Bones Software
 aliases:
   - Bare Bones Software, Inc.

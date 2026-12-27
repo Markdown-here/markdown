@@ -5,7 +5,7 @@ last_name: Lambert
 aliases:
   - benjdlambert
 slug: ben-lambert
-card: Core maintainer of Backstage, whose TechDocs builds docs sites from Markdown.
+card: Core maintainer of Backstage, which has Markdown docs.
 image: https://avatars.githubusercontent.com/u/3645856?v=4
 linkedin_id: benlambert1
 github_id: benjdlambert

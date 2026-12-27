@@ -5,7 +5,7 @@ last_name: Terpstra
 aliases:
   - 
 slug: brett-terpstra
-card: Creator of Marked, nvALT, and many other Markdown tools for the Mac. Also a writer.
+card: Creator of Marked, nvALT, and other Markdown tools.
 url: https://brettterpstra.com/
 email: me@brettterpstra.com
 image: https://media.hachyderm.io/accounts/avatars/113/912/529/968/235/267/original/aca8a3b39158fada.jpeg

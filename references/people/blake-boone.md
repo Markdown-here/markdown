@@ -5,7 +5,7 @@ last_name: Boone
 aliases:
   - RockyRoad226
 slug: blake-boone
-card: Handles design and community for HelixNotes, a Markdown notes app. Designer in Iowa.
+card: Runs community for HelixNotes, a Markdown app.
 url: https://blakeboone.me/
 image: https://gitlab.com/uploads/-/system/user/avatar/10905956/avatar.png?v=1796545805
 x_id: RockyRoad226

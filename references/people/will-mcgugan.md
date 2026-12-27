@@ -5,7 +5,7 @@ last_name: McGugan
 aliases:
   - 
 slug: will-mcgugan
-card: Creator of Dinkus, a Markdown studio for the Mac. Also created Rich and Textual.
+card: Creator of Dinkus, a Markdown studio for the Mac.
 url: https://willmcgugan.github.io/
 image: https://willmcgugan.github.io/images/will2025.jpeg
 x_id: willmcgugan

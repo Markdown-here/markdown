@@ -5,7 +5,7 @@ last_name:
 aliases:
   - 
 slug: hacksalot
-card: Creator of HackMyResume, a résumé builder that exports to Markdown and more.
+card: Creator of HackMyResume, which exports to Markdown.
 url: https://github.com/hacksalot
 image: https://avatars.githubusercontent.com/u/8078272?v=4
 github_id: hacksalot

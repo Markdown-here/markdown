@@ -5,7 +5,7 @@ last_name: Dominik
 aliases:
   -
 slug: carsten-dominik
-card: Creator of OrgMode and Professor at the Anton Pannekoek Institute for Astronomy.
+card: Creator of OrgMode and astronomy professor.
 url: https://staff.fnwi.uva.nl/c.dominik/
 image: https://staff.fnwi.uva.nl/c.dominik/img/Dominik5.jpg
 email: dominik@uva.nl
@@ -14,7 +14,7 @@ country: Netherlands
 state: active
 source: resources/org-mode
 added: 2026-11-29
-updated: 2026-12-26
+updated: 2026-12-27
 organizations:
   - 
 tags:

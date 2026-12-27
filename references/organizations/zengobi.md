@@ -1,7 +1,7 @@
 ---
 type: Organization
 slug: zengobi
-card: Makes Curio, a Mac notebook app that supports Markdown. Founded by George Browning.
+card: Makes Curio, a Mac notebook app that supports Markdown.
 title: Zengobi
 aliases:
   - Zengobi, Inc.

@@ -15,10 +15,10 @@ mastodon: https://masto.pt/@BrunoMonteiro
 city: Lisbon
 country: Portugal
 state: active
-card: UX designer with about twenty years of work on digital products and creator of Khi.
+card: UX designer and creator of Khi, for Kobo highlights.
 source: tools/khi
 added: 2026-12-04
-updated: 2026-12-26
+updated: 2026-12-27
 organizations:
   - 
 tags:

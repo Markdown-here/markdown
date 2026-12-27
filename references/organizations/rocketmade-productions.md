@@ -1,7 +1,7 @@
 ---
 type: Organization
 slug: rocketmade-productions
-card: Makes Markdown Heaven, guides and tools for converting Markdown.
+card: Makes Markdown Heaven, guides and tools for Markdown.
 title: RocketMade Productions
 aliases:
   - RocketMade Productions AB

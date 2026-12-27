@@ -5,7 +5,7 @@ last_name: Farmer
 aliases:
   -
 slug: braden-farmer
-card: Creator of Notepad, an Android notes app that can format text with Markdown.
+card: Creator of Notepad, an Android app with Markdown.
 url: https://github.com/farmerbb
 image: https://avatars.githubusercontent.com/u/6822476?v=4
 github_id: farmerbb

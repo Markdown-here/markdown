@@ -5,7 +5,7 @@ last_name: German
 aliases:
   - 
 slug: bob-german
-card: Author of What's Up With Markdown and architect at Microsoft.
+card: Author of What's Up With Markdown.
 url: https://bob1german.com/
 image: https://bob1german.com/wp-content/uploads/2015/02/bob-german-3.jpg
 state: active

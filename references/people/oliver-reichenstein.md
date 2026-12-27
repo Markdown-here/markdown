@@ -5,7 +5,7 @@ last_name: Reichenstein
 aliases:
   - 
 slug: oliver-reichenstein
-card: Founder of Information Architects, which makes iA Writer for Markdown.
+card: Founder of iA, which makes iA Writer for Markdown.
 image: /media/people/oliver-reichenstein.jpg
 linkedin_id: informationarchitect
 threads: https://www.threads.com/@oreichenstein

@@ -5,7 +5,7 @@ last_name: Ramsl
 aliases:
   - 
 slug: hans-martin-ramsl
-card: Author of Markdown 101, a short introduction to Markdown. Comes with a long list of links.
+card: Author of Markdown 101, a short introduction to Markdown.
 url: 
 state: active
 source: "c:\notes"

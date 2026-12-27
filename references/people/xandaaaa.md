@@ -5,7 +5,7 @@ last_name:
 aliases:
   - xandaaaa
 slug: xandaaaa
-card: One of the makers of Nodes, a Markdown writing app for the Mac. Studies at ETH Zurich.
+card: One of the makers of Nodes, a Markdown writing app for the Mac.
 url: https://github.com/xandaaaa
 image:
 github_id: xandaaaa

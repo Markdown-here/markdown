@@ -1,7 +1,7 @@
 ---
 type: Organization
 slug: werk-42
-card: Makes Nodes, a Markdown writing app for the Mac, and its open source editor.
+card: Makes Nodes, a Markdown writing app for the Mac.
 title: Werk 42
 aliases:
   - Werk

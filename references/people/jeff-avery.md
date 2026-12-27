@@ -5,7 +5,7 @@ last_name: Avery
 aliases:
   - j2avery
 slug: jeff-avery
-card: Computer science professor who reviewed Markdown editors for course notes.
+card: Professor who reviewed Markdown editors.
 organizations:
   - university-of-waterloo
 url: https://cs.uwaterloo.ca/~j2avery/

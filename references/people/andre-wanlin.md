@@ -6,7 +6,7 @@ aliases:
   - awanlin
   - Ahhhndre
 slug: andre-wanlin
-card: Contributor to Backstage, whose TechDocs builds docs sites from Markdown.
+card: Contributor to Backstage, which has Markdown docs.
 image: https://avatars.githubusercontent.com/u/67169551?v=4
 linkedin_id: andré-wanlin-31a00a16a
 github_id: awanlin

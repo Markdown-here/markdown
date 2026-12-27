@@ -5,7 +5,7 @@ last_name: Pollock
 aliases:
   - rufuspollock
 slug: rufus-pollock
-card: Founder of Flowershow, which publishes Markdown files as websites.
+card: Founder of Flowershow, which publishes Markdown.
 url: https://flowershow.app/people/rufuspollock
 image: https://avatars.githubusercontent.com/rufuspollock
 github_id: rufuspollock

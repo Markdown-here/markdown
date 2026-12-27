@@ -1,7 +1,7 @@
 ---
 type: Organization
 slug: ma-kom-agentur
-card: Makes AnnexEdit, a native Markdown editor for macOS. German agency in Vellberg.
+card: Makes AnnexEdit, a native Markdown editor for macOS.
 title: ma-kom agentur
 aliases:
   - ma-kom

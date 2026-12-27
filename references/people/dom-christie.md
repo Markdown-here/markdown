@@ -5,7 +5,7 @@ last_name: Christie
 aliases:
   - domchristie
 slug: dom-christie
-card: Creator of Turndown, a JavaScript library that converts HTML to Markdown.
+card: Creator of Turndown, which turns HTML into Markdown.
 url: https://domchristie.co.uk/
 image: https://avatars.githubusercontent.com/u/111734?v=4
 github_id: domchristie

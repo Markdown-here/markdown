@@ -5,7 +5,7 @@ last_name: Fomera
 aliases:
   - afomera
 slug: andrea-fomera
-card: Creator of FullBleed, a native Markdown editor for Mac. Product engineer in Colorado.
+card: Creator of FullBleed, a native Markdown editor for Mac.
 url: https://afomera.dev/
 image: /media/people/andrea-fomera.jpg
 email: andrea.fomera@gmail.com

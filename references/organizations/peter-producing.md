@@ -1,7 +1,7 @@
 ---
 type: Organization
 slug: peter-producing
-card: Production house behind Leif, a notes app that keeps Markdown files.
+card: Makes Leif, a notes app that keeps Markdown files.
 title: Peter Producing
 aliases:
   - Peter Producing AB

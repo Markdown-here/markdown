@@ -5,7 +5,7 @@ last_name: Sharma
 aliases:
   - 
 slug: lavneet-sharma
-card: Creator of VB Notes, a notes app that keeps plain Markdown files. Founder of Ramarya.
+card: Creator of VB Notes, a notes app that keeps plain Markdown files.
 url: https://lavneet.com/about
 email: lavneet@ramarya.com
 image: /media/people/lavneet-sharma.jpg

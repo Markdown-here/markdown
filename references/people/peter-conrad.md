@@ -5,7 +5,7 @@ last_name: Conrad
 aliases:
   - 
 slug: peter-conrad
-card: Author of Markdown Dreams and a documentation writer. Artist in the San Francisco area.
+card: Author of Markdown Dreams and a documentation writer.
 url: https://peterconrad.com/
 image: /media/people/peter-conrad.jpg
 linkedin_id: peterconrad

@@ -1,7 +1,7 @@
 ---
 type: Organization
 slug: bright-light
-card: Makes Mark-us-Down, a free Markdown editor with live preview. Studio in New Zealand.
+card: Makes Mark-us-Down, a free Markdown editor with live preview.
 title: Bright Light
 aliases:
   - Brightlight

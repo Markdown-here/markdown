@@ -5,7 +5,7 @@ last_name: Åkesson
 aliases:
   - sermuns
 slug: samuel-akesson
-card: Creator of MEREAD, which previews Markdown the way GitHub shows it.
+card: Creator of MEREAD, for GitHub-style Markdown previews.
 url: https://samake.se
 image: /media/people/samuel-akesson.jpg
 github_id: sermuns

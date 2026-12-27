@@ -5,7 +5,7 @@ last_name: Montag
 aliases:
   - 
 slug: josias-montag
-card: Founder of Lunaweb, which makes CloudConvert, a converter that handles Markdown.
+card: Founder of CloudConvert, which converts Markdown.
 url: https://www.lunaweb.de/
 image: /media/people/josias-montag.jpg
 linkedin_id: josiasmontag

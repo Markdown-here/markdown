@@ -5,7 +5,7 @@ last_name: Leitner
 aliases:
   - gettalong
 slug: thomas-leitner
-card: Creator of kramdown, a Markdown converter for Ruby. Also wrote webgen and the HexaPDF library.
+card: Creator of kramdown, a Markdown converter for Ruby.
 url: https://gettalong.org/
 email: t_leitner@gmx.at
 image: https://avatars.githubusercontent.com/u/4104?v=4

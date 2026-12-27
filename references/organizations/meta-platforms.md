@@ -1,7 +1,7 @@
 ---
 type: Organization
 slug: meta-platforms
-card: Makes Docusaurus, which builds documentation sites from Markdown.
+card: Makes Docusaurus, which builds docs sites from Markdown.
 title: Meta Platforms
 aliases:
   - Meta

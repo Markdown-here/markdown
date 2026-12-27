@@ -5,7 +5,7 @@ last_name: Rusev
 aliases:
   - 
 slug: emanuil-rusev
-card: Creator of the Parsedown parser and the Nota notes app, and co-founder of Caret.io.
+card: Creator of the Parsedown parser and the Nota notes app.
 url: https://erusev.com/
 image: https://avatars.githubusercontent.com/u/184170?v=4
 github_id: erusev

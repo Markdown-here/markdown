@@ -5,7 +5,7 @@ last_name:
 aliases:
   - 
 slug: purocean
-card: Developer of Yank Note, a Markdown editor you extend with plugins.
+card: Developer of Yank Note, an extensible Markdown editor.
 url: https://blog-purocean.vercel.app
 image: https://avatars.githubusercontent.com/u/7115690?v=4
 github_id: purocean

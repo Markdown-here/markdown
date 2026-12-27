@@ -5,7 +5,7 @@ last_name: Oldsberg
 aliases:
   - Rugvip
 slug: patrik-oldsberg
-card: Core maintainer of Backstage, whose TechDocs builds docs from Markdown.
+card: Core maintainer of Backstage, which has Markdown docs.
 image: https://avatars.githubusercontent.com/u/4984472?v=4
 linkedin_id: patrik-oldsberg
 github_id: Rugvip

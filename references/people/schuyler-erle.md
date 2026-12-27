@@ -5,7 +5,7 @@ last_name: Erle
 aliases:
   - 
 slug: schuyler-erle
-card: Creator of MacDown 3000, a Markdown editor for the Mac. Also co-founded OpenLayers.
+card: Creator of MacDown 3000, a Markdown editor for the Mac.
 url: https://en.wikipedia.org/wiki/Schuyler_Erle
 image: https://www.ardc.net/wp-content/uploads/schuyler-erle-headshot.png
 github_id: schuyler

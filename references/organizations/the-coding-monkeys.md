@@ -1,7 +1,7 @@
 ---
 type: Organization
 slug: the-coding-monkeys
-card: Makes SubEthaEdit, a shared Mac text editor with a Markdown mode. Also makes games.
+card: Makes SubEthaEdit, a shared Mac text editor with a Markdown mode.
 title: The Coding Monkeys
 aliases:
   - TheCodingMonkeys

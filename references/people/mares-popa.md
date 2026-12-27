@@ -5,7 +5,7 @@ last_name: Popa
 aliases:
   -
 slug: mares-popa
-card: Creator of HermesMarkdown, a Markdown editor that runs in the browser.
+card: Creator of HermesMarkdown, a browser Markdown editor.
 url: https://www.marespopa.com/
 image: https://avatars.githubusercontent.com/u/9416513?v=4
 linkedin_id: mares-popa

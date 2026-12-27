@@ -5,7 +5,7 @@ last_name: Chen
 aliases:
   -
 slug: ian-chen
-card: Creator of Yiana Writer, a Markdown editor for macOS. Software engineer from Singapore.
+card: Creator of Yiana Writer, a Markdown editor for macOS.
 url: https://www.linkedin.com/in/ianchen83/
 linkedin_id: ianchen83
 country: Singapore

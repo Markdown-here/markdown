@@ -1,7 +1,7 @@
 ---
 type: Organization
 slug: zensical-llc
-card: Makes Zensical, a site generator for Markdown docs. Founded by Martin Donath.
+card: Makes Zensical, a site generator for Markdown docs.
 title: Zensical LLC
 aliases:
   - Zensical

@@ -5,7 +5,7 @@ last_name: Pavlisin
 aliases:
   - hackal_
 slug: adam-pavlisin
-card: Co-founder of acreom, a Markdown knowledge base for developers. Also co-founded Modeinspect.
+card: Co-founder of acreom, a Markdown knowledge base.
 url: https://modeinspect.com/
 image: https://pbs.twimg.com/profile_images/1669824762669932546/oGuF_Ir3_400x400.jpg
 linkedin_id: adampavlisin

@@ -5,7 +5,7 @@ last_name: Ujjawal
 aliases:
   - 
 slug: kumar-ujjawal
-card: Creator of Aster, a Markdown editor written in Rust. Committer on Apache DataFusion.
+card: Creator of Aster, a Markdown editor written in Rust.
 url: https://github.com/kumarUjjawal
 image: https://avatars.githubusercontent.com/u/10569915?v=4
 github_id: kumarUjjawal

@@ -1,7 +1,7 @@
 ---
 type: Organization
 slug: datopian
-card: Makes Flowershow, which publishes Markdown as websites, and MarkdownDB.
+card: Makes Flowershow and MarkdownDB.
 title: Datopian
 aliases:
   - Viderum

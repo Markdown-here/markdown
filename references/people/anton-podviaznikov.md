@@ -5,7 +5,7 @@ last_name: Podviaznikov
 aliases:
   - podviaznikov
 slug: anton-podviaznikov
-card: Creator of Wander, a Markdown editor for folders of notes. Makes small apps in Miami.
+card: Creator of Wander, a Markdown editor for folders of notes.
 url: https://podviaznikov.com/
 image: https://avatars.githubusercontent.com/u/429706?v=4
 github_id: podviaznikov

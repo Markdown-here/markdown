@@ -1,7 +1,7 @@
 ---
 type: Organization
 slug: stairways-software
-card: Makes Keyboard Maestro, which can automate Markdown on the Mac.
+card: Makes Keyboard Maestro, which can automate Markdown.
 title: Stairways Software
 aliases:
   - Stairways

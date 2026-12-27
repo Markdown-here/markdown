@@ -1,7 +1,7 @@
 ---
 type: Organization
 slug: charm
-card: Makes Glow, a Markdown reader for the terminal. Company behind open source terminal tools.
+card: Makes Glow, a Markdown reader for the terminal.
 title: Charm
 aliases:
   - Charmbracelet, Inc.

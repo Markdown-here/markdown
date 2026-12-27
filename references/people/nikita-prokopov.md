@@ -5,7 +5,7 @@ last_name: Prokopov
 aliases:
   - tonsky
 slug: nikita-prokopov
-card: Creator of the Fira Code font and former engineer at Roam Research. Works in Clojure.
+card: Creator of Fira Code. Worked on Roam Research.
 url: https://tonsky.me/
 image: https://avatars.githubusercontent.com/u/285292?v=4
 github_id: tonsky

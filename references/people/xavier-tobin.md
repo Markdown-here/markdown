@@ -5,7 +5,7 @@ last_name: Tobin
 aliases:
   -
 slug: xavier-tobin
-card: Creator of Bundled Notes, a notes app with Markdown formatting. Developer in Melbourne.
+card: Creator of Bundled Notes, a notes app with Markdown formatting.
 url: 
 image: https://avatars.githubusercontent.com/u/17561822?v=4
 github_id: xaviertobin

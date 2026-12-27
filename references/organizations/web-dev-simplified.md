@@ -1,7 +1,7 @@
 ---
 type: Organization
 slug: web-dev-simplified
-card: Web development lessons, with a Markdown crash course and cheat sheet.
+card: Web lessons, with a Markdown crash course.
 title: Web Dev Simplified
 aliases:
   - WDS

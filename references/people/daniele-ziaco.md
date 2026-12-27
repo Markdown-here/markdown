@@ -6,7 +6,7 @@ aliases:
   - ErZicky
   - ZetaDevs
 slug: daniele-ziaco
-card: Creator of PocketMark, a Markdown editor for Android. Software engineer in Italy.
+card: Creator of PocketMark, a Markdown editor for Android.
 url: https://zetadevs.com/
 email: devszeta@gmail.com
 image: /media/people/daniele-ziaco.jpg

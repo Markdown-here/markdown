@@ -1,7 +1,7 @@
 ---
 type: Organization
 slug: apple
-card: Maker of Apple Notes, which reads and writes Markdown since the 26 releases.
+card: Makes Apple Notes, which reads and writes Markdown.
 title: Apple
 aliases:
   - 

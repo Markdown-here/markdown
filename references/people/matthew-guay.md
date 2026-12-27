@@ -5,7 +5,7 @@ last_name: Guay
 aliases:
   - 
 slug: matthew-guay
-card: Author of Zapier's Markdown guide and The Tiny Markdown Course. Co-founder of Reproof.
+card: Author of Zapier's Markdown guide.
 url: https://techinch.com/
 email: maguay@techinch.com
 image: /media/people/matthew-guay.jpg

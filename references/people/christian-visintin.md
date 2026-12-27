@@ -5,7 +5,7 @@ last_name: Visintin
 aliases:
   - veeso
 slug: christian-visintin
-card: Creator of Blogatto, a Gleam framework for blogs written in Markdown.
+card: Creator of Blogatto, which builds blogs from Markdown.
 url: https://veeso.dev/
 image: https://avatars.githubusercontent.com/u/27995909?v=4
 github_id: veeso

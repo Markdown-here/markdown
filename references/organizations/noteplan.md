@@ -1,7 +1,7 @@
 ---
 type: Organization
 slug: noteplan
-card: Makes NotePlan, for daily notes and tasks in plain Markdown files. Works with calendars too.
+card: Makes NotePlan, for daily notes and tasks in plain Markdown files.
 title: NotePlan
 aliases:
   - 

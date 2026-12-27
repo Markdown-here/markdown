@@ -5,7 +5,7 @@ last_name: Handa
 aliases:
   -
 slug: vishesh-handa
-card: Creator of GitJournal, a mobile app that keeps Markdown notes in Git. Based in Barcelona.
+card: Creator of GitJournal, for Markdown notes in Git.
 url: https://vhanda.in/
 image: /media/people/vishesh-handa.jpg
 github_id: vHanda

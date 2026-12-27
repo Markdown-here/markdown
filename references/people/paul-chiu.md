@@ -5,7 +5,7 @@ last_name: Chiu
 aliases:
   - 
 slug: paul-chiu
-card: Creator of Poe, a Markdown editor that runs in the browser. Also makes FitKit for Obsidian.
+card: Creator of Poe, a Markdown editor that runs in the browser.
 url: https://paulchiu.net/
 image: https://avatars.githubusercontent.com/u/3478672?v=4
 github_id: paulchiu

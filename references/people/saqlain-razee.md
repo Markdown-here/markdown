@@ -5,7 +5,7 @@ last_name: Razee
 aliases:
   - Saqlain Abbas
 slug: saqlain-razee
-card: Creator of Paperling, a no-setup Markdown reader and editor. Full-stack and AI engineer.
+card: Creator of Paperling, a no-setup Markdown reader and editor.
 url: https://saqlainabbas.me/
 email: saqlainrazee@gmail.com
 image: https://github.com/Razee4315.png

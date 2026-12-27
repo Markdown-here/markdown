@@ -1,7 +1,7 @@
 ---
 type: Organization
 slug: ramarya
-card: Publishes VB Notes, a notes app that keeps plain Markdown files. Based in Punjab, India.
+card: Publishes VB Notes, a notes app that keeps plain Markdown files.
 title: Ramarya Technologies
 aliases:
   - Ramarya Consultancy

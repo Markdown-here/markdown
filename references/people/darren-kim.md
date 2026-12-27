@@ -5,7 +5,7 @@ last_name: Kim
 aliases:
   - 
 slug: darren-kim
-card: Creator of Deckless, a web app that turns Markdown into slides. Web developer.
+card: Creator of Deckless, a web app that turns Markdown into slides.
 url: https://deckless.app/
 email: darren@deckless.app
 image: https://deckless.app/images/darren-head.png

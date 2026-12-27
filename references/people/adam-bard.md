@@ -5,7 +5,7 @@ last_name: Bard
 aliases:
   - 
 slug: adam-bard
-card: Creator of Learn X in Y Minutes, home of Learn Markdown in Y Minutes.
+card: Creator of Learn X in Y Minutes, which covers Markdown.
 url: https://adambard.com/
 image: https://avatars.githubusercontent.com/u/515720?v=4
 github_id: adambard

@@ -5,7 +5,7 @@ last_name: Sulikowski
 aliases:
   - sulistef
 slug: stephane-sulikowski
-card: Creator of Lemonize, a Mac app that sends quick notes to Obsidian and Bear.
+card: Creator of Lemonize, for quick notes to Obsidian.
 url: https://suliworld.com
 image: /media/people/stephane-sulikowski.jpg
 github_id: sulistef

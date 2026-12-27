@@ -6,7 +6,7 @@ aliases:
   - DivineDominion
   - ctietze
 slug: christian-tietze
-card: Creator of TableFlip, a Mac editor for Markdown tables. Mac and iOS developer in Germany.
+card: Creator of TableFlip, a Mac editor for Markdown tables.
 url: https://christiantietze.de/
 image: https://christiantietze.de/contact/profile-square.jpg
 github_id: DivineDominion

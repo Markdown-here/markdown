@@ -5,7 +5,7 @@ last_name:
 aliases:
   - 
 slug: zadam
-card: Creator of Trilium Notes, a personal knowledge base with Markdown support. Handed it to the community later.
+card: Creator of Trilium Notes, a personal knowledge base with Markdown support.
 url: https://github.com/zadam
 image:
 github_id: zadam

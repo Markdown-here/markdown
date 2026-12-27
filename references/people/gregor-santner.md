@@ -5,7 +5,7 @@ last_name: Santner
 aliases:
   -
 slug: gregor-santner
-card: Creator of Markor, a Markdown editor for Android. Developer in Austria who blogs about Linux and Android.
+card: Creator of Markor, a Markdown editor for Android.
 url: https://gsantner.net/
 image:
 github_id: gsantner

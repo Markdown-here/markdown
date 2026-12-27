@@ -5,7 +5,7 @@ last_name: Lu
 aliases:
   - 
 slug: eric-lu
-card: Developer of Writer Plus, a Markdown writing app for Android. Based in Beijing.
+card: Developer of Writer Plus, a Markdown writing app for Android.
 url: 
 image:
 github_id: easy4u

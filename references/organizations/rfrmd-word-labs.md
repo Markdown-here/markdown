@@ -1,7 +1,7 @@
 ---
 type: Organization
 slug: rfrmd-word-labs
-card: Makes MarkSchrift, a writing workspace with a live Markdown editor.
+card: Makes MarkSchrift, a workspace with a Markdown editor.
 title: RFRMD Word Labs
 aliases:
   - RFRMD Word Labs LLC

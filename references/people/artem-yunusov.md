@@ -5,7 +5,7 @@ last_name: Yunusov
 aliases:
   - 
 slug: artem-yunusov
-card: Refactored Python-Markdown as a 2008 Google Summer of Code project.
+card: Refactored Python-Markdown for Google Summer of Code.
 image: /media/people/artem-yunusov.jpg
 linkedin_id: artem-yunusov-577ab311
 city: Sydney

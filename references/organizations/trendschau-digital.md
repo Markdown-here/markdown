@@ -1,7 +1,7 @@
 ---
 type: Organization
 slug: trendschau-digital
-card: Helps companies publish with Typemill, a flat-file CMS for Markdown.
+card: Helps companies publish with Typemill, a Markdown CMS.
 title: Trendschau Digital
 aliases:
   - Trendschau

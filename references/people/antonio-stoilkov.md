@@ -5,7 +5,7 @@ last_name: Stoilkov
 aliases:
   - 
 slug: antonio-stoilkov
-card: Co-founder of Caret.io, which makes the Caret Markdown editor. Also worked on Parsedown.
+card: Co-founder of Caret.io, which makes the Caret Markdown editor.
 url: https://astoilkov.com/
 image: https://avatars.githubusercontent.com/u/884810?v=4
 github_id: astoilkov

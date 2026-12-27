@@ -5,7 +5,7 @@ last_name: Das
 aliases:
   - ianchitdas
 slug: anchit-das
-card: Creator of Jade, a desktop notes app for Markdown files with optional AI. Based in India.
+card: Creator of Jade, a desktop app for Markdown notes.
 url: https://www.anchitslab.space
 image: /media/people/anchit-das.jpg
 email: itsanchitdas@gmail.com

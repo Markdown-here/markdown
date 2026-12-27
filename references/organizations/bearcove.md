@@ -1,7 +1,7 @@
 ---
 type: Organization
 slug: bearcove
-card: Makes dodeca, a static site generator that builds sites from Markdown.
+card: Makes dodeca, a static site generator for Markdown.
 title: Bearcove
 aliases:
   - bearcove SARL

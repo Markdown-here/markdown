@@ -5,7 +5,7 @@ last_name: Mutel
 aliases:
   - xoofx
 slug: alexandre-mutel
-card: Creator of Markdig, a Markdown processor for .NET, and Babelmark 3. Works at Unity.
+card: Creator of Markdig, for .NET, and Babelmark 3.
 url: https://xoofx.github.io/
 image: https://avatars.githubusercontent.com/u/715038?v=4
 github_id: xoofx

@@ -5,7 +5,7 @@ last_name: Lee
 aliases:
   -
 slug: yugene-lee
-card: Founder of Zantific, which makes the Markdific Markdown editor. Also runs JIN Design.
+card: Founder of Zantific, which makes the Markdific Markdown editor.
 url: https://yugenelee.com/
 image: /media/people/yugene-lee.jpg
 linkedin_id: yugenelee

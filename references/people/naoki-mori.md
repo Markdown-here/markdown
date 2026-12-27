@@ -5,7 +5,7 @@ last_name: Mori
 aliases:
   - m-naoki-m
 slug: naoki-mori
-card: Creator of FormatArc, browser tools for converting Markdown, JSON, and more.
+card: Creator of FormatArc, for converting Markdown and more.
 url: https://m-naoki-m.com
 image: https://avatars.githubusercontent.com/u/194503836?v=4
 github_id: m-naoki-m

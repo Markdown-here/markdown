@@ -5,7 +5,7 @@ last_name: Jarvis
 aliases:
   - David Jarvis
 slug: dave-jarvis
-card: Creator of KeenWrite, a Markdown editor for long documents and typeset PDFs.
+card: Creator of KeenWrite, a Markdown editor for typeset PDFs.
 url: https://dave.autonoma.ca/
 image: /media/people/dave-jarvis.jpg
 email: Dave.Jarvis@gmail.com

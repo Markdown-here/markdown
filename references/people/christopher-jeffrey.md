@@ -5,7 +5,7 @@ last_name: Jeffrey
 aliases:
   - chjj
 slug: christopher-jeffrey
-card: Original author of Marked, a Markdown compiler for JavaScript. Software developer.
+card: Original author of Marked, a Markdown compiler for JavaScript.
 url: https://github.com/chjj
 image: /media/people/christopher-jeffrey.jpg
 github_id: chjj

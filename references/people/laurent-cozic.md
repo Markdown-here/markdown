@@ -5,7 +5,7 @@ last_name: Cozic
 aliases:
   -
 slug: laurent-cozic
-card: Creator of Joplin, an open source Markdown notes app. Developer in London.
+card: Creator of Joplin, an open source Markdown notes app.
 url: https://github.com/laurent22
 image: /media/people/laurent-cozic.jpg
 github_id: laurent22

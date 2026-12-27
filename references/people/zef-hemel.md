@@ -5,7 +5,7 @@ last_name: Hemel
 aliases:
   - 
 slug: zef-hemel
-card: Creator of SilverBullet, a self-hosted Markdown knowledge base. Also CTO of Fixly.
+card: Creator of SilverBullet, a Markdown knowledge base.
 url: https://zef.me/
 image: https://avatars.githubusercontent.com/u/59073?v=4
 github_id: zefhemel

@@ -1,7 +1,7 @@
 ---
 type: Organization
 slug: ueberdosis
-card: Makes Tiptap, a text editor framework with Markdown support.
+card: Makes Tiptap, an editor framework with Markdown.
 title: ueberdosis
 aliases:
   - Tiptap GmbH

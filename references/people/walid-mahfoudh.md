@@ -5,7 +5,7 @@ last_name: Mahfoudh
 aliases:
   - wmahfoudh
 slug: walid-mahfoudh
-card: Creator of Oryx, a native Markdown and code editor written in Rust. Engineer for 25 years.
+card: Creator of Oryx, a native Markdown and code editor.
 url: https://github.com/wmahfoudh
 image: /media/people/walid-mahfoudh.jpg
 github_id: wmahfoudh

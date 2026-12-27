@@ -5,7 +5,7 @@ last_name: Lee
 aliases:
   - 
 slug: nate-lee
-card: Co-founder of Effie, a minimalist writing app that uses Markdown. From Shanghai.
+card: Co-founder of Effie, a minimalist writing app that uses Markdown.
 url: 
 image: /media/people/nate-lee.jpg
 linkedin_id: nateleex

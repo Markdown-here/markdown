@@ -5,7 +5,7 @@ last_name: Casel
 aliases:
   - 
 slug: brian-casel
-card: Creator of Flywrite, a Markdown writing app for working with an AI agent.
+card: Creator of Flywrite, a Markdown writing app with AI.
 url: https://briancasel.com/
 image: /media/people/brian-casel.jpg
 x_id: casjam

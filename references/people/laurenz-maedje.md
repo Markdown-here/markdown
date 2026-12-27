@@ -6,7 +6,7 @@ aliases:
   - Laurenz Maedje
   - laurmaedje
 slug: laurenz-maedje
-card: Founder and CTO of Typst, a markup-based typesetting system. Based in Berlin.
+card: Founder and CTO of Typst, a markup-based typesetting system.
 url: https://laurmaedje.github.io/
 image: https://avatars.githubusercontent.com/u/17899797?v=4
 email: laurmaedje@gmail.com

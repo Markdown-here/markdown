@@ -5,7 +5,7 @@ last_name: Linder
 aliases:
   - MLinder
 slug: mattias-linder
-card: Developer at RocketMade Productions, which makes Markdown Heaven.
+card: Developer at the company behind Markdown Heaven.
 url: 
 image: https://avatars.githubusercontent.com/u/123074190?v=4
 github_id: MattiasLinder

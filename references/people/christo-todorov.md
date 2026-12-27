@@ -5,7 +5,7 @@ last_name: Todorov
 aliases:
   - chroxify
 slug: christo-todorov
-card: Creator of Haptic, an open source Markdown notes app. Design engineer at Superwall in Berlin.
+card: Creator of Haptic, an open source Markdown notes app.
 url: https://www.chroxify.com/
 image: https://pbs.twimg.com/profile_images/1957442656268693505/Ei7j1tS7_400x400.jpg
 github_id: chroxify

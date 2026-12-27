@@ -5,7 +5,7 @@ last_name: Quirk
 aliases:
   - 
 slug: kev-quirk
-card: Creator of Pure Blog, a small blogging system built on Markdown files.
+card: Creator of Pure Blog, a blogging system for Markdown.
 url: https://kevquirk.com/
 image: https://avatars.githubusercontent.com/u/16818377?v=4
 github_id: kevquirk

@@ -5,7 +5,7 @@ last_name: Phillips
 aliases:
   - 
 slug: jordan-phillips
-card: Co-founder of Alloy, which makes Amplenote, a notes app with Markdown import.
+card: Co-founder of Amplenote, which imports Markdown.
 url: 
 image: /media/people/jordan-phillips.jpg
 github_id: jordoh

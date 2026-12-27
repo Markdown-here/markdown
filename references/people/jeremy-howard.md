@@ -5,7 +5,7 @@ last_name: Howard
 aliases:
   -
 slug: jeremy-howard
-card: Author of the llms.txt proposal and co-founder of Answer.AI. Founding researcher at fast.ai.
+card: Author of the llms.txt proposal and co-founder of Answer.AI.
 url: https://jeremy.fast.ai/
 image: https://jeremy.fast.ai/images/jeremy.jpg
 mastodon: https://sigmoid.social/@jh

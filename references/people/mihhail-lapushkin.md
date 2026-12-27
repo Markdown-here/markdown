@@ -5,7 +5,7 @@ last_name: Lapushkin
 aliases:
   - 
 slug: mihhail-lapushkin
-card: Creator of Paper, a minimal Markdown writing app for Apple devices.
+card: Creator of Paper, a minimal Markdown writing app.
 url: https://mihhail.dev/
 image: https://cdn.awesomeindie.com/users/510/profile-531b30334ce3.webp
 github_id: mihhail-lapushkin

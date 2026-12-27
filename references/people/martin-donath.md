@@ -5,7 +5,7 @@ last_name: Donath
 aliases:
   - squidfunk
 slug: martin-donath
-card: Creator of Material for MkDocs and founder of Zensical, for Markdown docs sites.
+card: Creator of Material for MkDocs and founder of Zensical.
 url: https://github.com/squidfunk
 image: https://zensical.org/assets/team/martin.jpg
 github_id: squidfunk

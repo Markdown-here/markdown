@@ -5,7 +5,7 @@ last_name: Bloch
 aliases:
   - 
 slug: raul-bloch
-card: Creator of Dackel, a Markdown editor for the Mac. Also publishes experiments in machine learning.
+card: Creator of Dackel, a Markdown editor for the Mac.
 url: https://rblch.com/
 email: support@rblch.com
 image: 

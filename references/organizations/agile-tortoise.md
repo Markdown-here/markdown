@@ -1,7 +1,7 @@
 ---
 type: Organization
 slug: agile-tortoise
-card: Makes Drafts, a quick-capture text app with Markdown for Apple devices.
+card: Makes Drafts, a quick-capture app with Markdown.
 title: Agile Tortoise
 aliases:
   - 

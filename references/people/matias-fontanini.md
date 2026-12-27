@@ -5,7 +5,7 @@ last_name: Fontanini
 aliases:
   - mfontanini
 slug: matias-fontanini
-card: Creator of presenterm, which shows Markdown files as slides in the terminal.
+card: Creator of presenterm, for Markdown slides in a terminal.
 url: https://github.com/mfontanini
 image: https://avatars.githubusercontent.com/u/969090?v=4
 github_id: mfontanini

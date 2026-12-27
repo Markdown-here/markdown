@@ -1,7 +1,7 @@
 ---
 type: Organization
 slug: gnowledge-lab
-card: Makes nodeBook, a Markdown notebook for building knowledge graphs. Research lab in Mumbai.
+card: Makes nodeBook, a Markdown notebook for building knowledge graphs.
 title: Gnowledge Lab
 aliases:
   - gnowledge lab

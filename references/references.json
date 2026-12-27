@@ -2,7 +2,7 @@
   {
     "type": "Organization",
     "slug": "4worlds-dev",
-    "card": "Makes Inkwell, an offline Markdown editor with no accounts. Independent software studio.",
+    "card": "Makes Inkwell, an offline Markdown editor with no accounts.",
     "title": "4WORLDS.DEV",
     "aliases": [
       "4worlds Studio"
@@ -26,7 +26,7 @@
   {
     "type": "Organization",
     "slug": "agile-tortoise",
-    "card": "Makes Drafts, a quick-capture text app with Markdown for Apple devices.",
+    "card": "Makes Drafts, a quick-capture app with Markdown.",
     "title": "Agile Tortoise",
     "aliases": [],
     "url": "https://agiletortoise.com",
@@ -50,7 +50,7 @@
   {
     "type": "Organization",
     "slug": "alloy",
-    "card": "Makes Amplenote, a notes and tasks app that imports Markdown. Based in the Pacific Northwest, it also makes GitClear.",
+    "card": "Makes Amplenote, a notes and tasks app that imports Markdown.",
     "title": "Alloy",
     "aliases": [
       "alloy.dev"
@@ -78,7 +78,7 @@
   {
     "type": "Organization",
     "slug": "alpstack-technologies",
-    "card": "Makes MarkdownPaper, a Markdown reader and editor. Founded by Renish Bhaskaran in Coimbatore, India.",
+    "card": "Makes MarkdownPaper, a Markdown reader and editor.",
     "title": "Alpstack Technologies",
     "aliases": [
       "Alpstack"
@@ -105,7 +105,7 @@
   {
     "type": "Organization",
     "slug": "answer-ai",
-    "card": "AI research lab that published the llms.txt proposal. Co-founded by Jeremy Howard.",
+    "card": "AI research lab that published the llms.txt proposal.",
     "title": "Answer.AI",
     "aliases": [],
     "url": "https://www.answer.ai/",
@@ -128,7 +128,7 @@
   {
     "type": "Organization",
     "slug": "apple",
-    "card": "Maker of Apple Notes, which reads and writes Markdown since the 26 releases.",
+    "card": "Makes Apple Notes, which reads and writes Markdown.",
     "title": "Apple",
     "aliases": [],
     "url": "https://www.apple.com/",
@@ -150,7 +150,7 @@
   {
     "type": "Organization",
     "slug": "appmakes",
-    "card": "Makes Typora, a Markdown editor that shows formatted text as you type.",
+    "card": "Makes Typora, a live-preview Markdown editor.",
     "title": "appmakes",
     "aliases": [],
     "url": "https://appmakes.io/",
@@ -171,7 +171,7 @@
   {
     "type": "Organization",
     "slug": "arkhost",
-    "card": "Hosting company behind HelixNotes, a Markdown notes app. Founded by Yuri Karamian.",
+    "card": "Hosting company behind HelixNotes, a Markdown notes app.",
     "title": "ArkHost",
     "aliases": [],
     "url": "https://arkhost.com/",
@@ -196,7 +196,7 @@
   {
     "type": "Organization",
     "slug": "automattic",
-    "card": "Makes Simplenote, a notes app with Markdown, and runs WordPress.com.",
+    "card": "Makes Simplenote, a notes app with Markdown.",
     "title": "Automattic",
     "aliases": [
       "Automattic Inc."
@@ -220,7 +220,7 @@
   {
     "type": "Organization",
     "slug": "badkom",
-    "card": "Makes Telescopo, a Markdown editor for Mac, iPhone, and iPad. Also makes Chessboard.",
+    "card": "Makes Telescopo, a Markdown editor for Mac, iPhone, and iPad.",
     "title": "Badkom",
     "aliases": [
       "Bad Command AI"
@@ -244,7 +244,7 @@
   {
     "type": "Organization",
     "slug": "bare-bones-software",
-    "card": "Makes BBEdit, a Mac text editor with Markdown coloring and preview.",
+    "card": "Makes BBEdit, a Mac text editor with Markdown support.",
     "title": "Bare Bones Software",
     "aliases": [
       "Bare Bones Software, Inc."
@@ -272,7 +272,7 @@
   {
     "type": "Organization",
     "slug": "bearcove",
-    "card": "Makes dodeca, a static site generator that builds sites from Markdown.",
+    "card": "Makes dodeca, a static site generator for Markdown.",
     "title": "Bearcove",
     "aliases": [
       "bearcove SARL"
@@ -299,7 +299,7 @@
   {
     "type": "Organization",
     "slug": "bright-light",
-    "card": "Makes Mark-us-Down, a free Markdown editor with live preview. Studio in New Zealand.",
+    "card": "Makes Mark-us-Down, a free Markdown editor with live preview.",
     "title": "Bright Light",
     "aliases": [
       "Brightlight",
@@ -329,7 +329,7 @@
   {
     "type": "Organization",
     "slug": "caret-io",
-    "card": "Makes the Caret Markdown editor for Windows, Mac, and Linux. Based in Sofia, Bulgaria.",
+    "card": "Makes the Caret Markdown editor for Windows, Mac, and Linux.",
     "title": "Caret.io",
     "aliases": [
       "Caret.io Ltd"
@@ -357,7 +357,7 @@
   {
     "type": "Organization",
     "slug": "charm",
-    "card": "Makes Glow, a Markdown reader for the terminal. Company behind open source terminal tools.",
+    "card": "Makes Glow, a Markdown reader for the terminal.",
     "title": "Charm",
     "aliases": [
       "Charmbracelet, Inc."
@@ -415,7 +415,7 @@
   {
     "type": "Organization",
     "slug": "comquas",
-    "card": "Makes Yay, a free Markdown editor for the Mac. Software studio in Yangon, Myanmar.",
+    "card": "Makes Yay, a free Markdown editor for the Mac.",
     "title": "COMQUAS",
     "aliases": [
       "COMQUAS Co., Ltd"
@@ -442,7 +442,7 @@
   {
     "type": "Organization",
     "slug": "cosmovex",
-    "card": "Makes Markdown Editor & MD Viewer and other developer and productivity apps. Based in India.",
+    "card": "Makes Markdown Editor & MD Viewer.",
     "title": "CosmoVex",
     "aliases": [
       "Cosmovex"
@@ -469,7 +469,7 @@
   {
     "type": "Organization",
     "slug": "datopian",
-    "card": "Makes Flowershow, which publishes Markdown as websites, and MarkdownDB.",
+    "card": "Makes Flowershow and MarkdownDB.",
     "title": "Datopian",
     "aliases": [
       "Viderum"
@@ -498,7 +498,7 @@
   {
     "type": "Organization",
     "slug": "desairem",
-    "card": "Makes uFocus, a distraction-free writing app for Markdown and Fountain. One-person studio in Zurich.",
+    "card": "Makes uFocus, a distraction-free writing app for Markdown and Fountain.",
     "title": "Desairem",
     "aliases": [],
     "url": "https://desairem.com/wordpress/",
@@ -525,7 +525,7 @@
   {
     "type": "Organization",
     "slug": "devontechnologies",
-    "card": "Makes DEVONthink, a Mac document database with Markdown notes.",
+    "card": "Makes DEVONthink, a Mac app with Markdown notes.",
     "title": "DEVONtechnologies",
     "aliases": [
       "DEVONtechnologies, LLC"
@@ -574,7 +574,7 @@
   {
     "type": "Organization",
     "slug": "eco-mobile",
-    "card": "Makes Writez, an Android writing app with Markdown. Mobile app company in Hanoi, Vietnam.",
+    "card": "Makes Writez, an Android writing app with Markdown.",
     "title": "Eco Mobile",
     "aliases": [
       "Eco Mobile for Work",
@@ -600,7 +600,7 @@
   {
     "type": "Organization",
     "slug": "eff",
-    "card": "Digital rights nonprofit that uses Markdown in its open source projects.",
+    "card": "Digital rights nonprofit that uses Markdown for its docs.",
     "title": "Electronic Frontier Foundation",
     "aliases": [
       "EFF"
@@ -624,7 +624,7 @@
   {
     "type": "Organization",
     "slug": "egroup-labs",
-    "card": "Makes Kept, which saves AI chats as Markdown files you can search. Based in Hungary.",
+    "card": "Makes Kept, which saves AI chats as Markdown files you can search.",
     "title": "E-Group Labs",
     "aliases": [],
     "url": "https://github.com/egroup-labs",
@@ -646,7 +646,7 @@
   {
     "type": "Organization",
     "slug": "faberon-technology",
-    "card": "Makes MiaoYan, a Markdown notebook for Mac, iPhone, and iPad.",
+    "card": "Makes MiaoYan, a Markdown notebook for Apple devices.",
     "title": "Faberon Technology",
     "aliases": [
       "Faberon"
@@ -670,7 +670,7 @@
   {
     "type": "Organization",
     "slug": "floof-logic",
-    "card": "Makes Mardo, a native Markdown viewer for the Mac. Independent software lab.",
+    "card": "Makes Mardo, a native Markdown viewer for the Mac.",
     "title": "Floof Logic",
     "aliases": [
       "Floof Logic LLC"
@@ -696,7 +696,7 @@
   {
     "type": "Organization",
     "slug": "freron-software",
-    "card": "Makes MailMate, a Mac email app that lets you write in Markdown. Based in Copenhagen.",
+    "card": "Makes MailMate, a Mac email app that lets you write in Markdown.",
     "title": "Freron Software",
     "aliases": [],
     "url": "https://freron.com/",
@@ -722,7 +722,7 @@
   {
     "type": "Organization",
     "slug": "fundacja-reborn",
-    "card": "Polish nonprofit that makes re/notes, an encrypted open source notes app.",
+    "card": "Makes re/notes, an encrypted Markdown notes app.",
     "title": "Fundacja Reborn",
     "aliases": [
       "Reborn Foundation",
@@ -803,7 +803,7 @@
   {
     "type": "Organization",
     "slug": "gnowledge-lab",
-    "card": "Makes nodeBook, a Markdown notebook for building knowledge graphs. Research lab in Mumbai.",
+    "card": "Makes nodeBook, a Markdown notebook for building knowledge graphs.",
     "title": "Gnowledge Lab",
     "aliases": [
       "gnowledge lab"
@@ -829,7 +829,7 @@
   {
     "type": "Organization",
     "slug": "hbcse",
-    "card": "Science education centre whose Gnowledge Lab made nodeBook for Markdown.",
+    "card": "Its Gnowledge Lab made nodeBook, a Markdown notebook.",
     "title": "Homi Bhabha Centre for Science Education",
     "aliases": [
       "HBCSE",
@@ -861,7 +861,7 @@
   {
     "type": "Organization",
     "slug": "homielab",
-    "card": "Makes MarkdownMate, a free Markdown editor for Mac and Ubuntu.",
+    "card": "Makes MarkdownMate, a free Markdown editor.",
     "title": "HomieLab",
     "aliases": [],
     "url": "https://homielab.com/en",
@@ -885,7 +885,7 @@
   {
     "type": "Organization",
     "slug": "hottest-lab",
-    "card": "Makes MarkSlides, a web app that turns Markdown into slides. App studio in Seoul.",
+    "card": "Makes MarkSlides, a web app that turns Markdown into slides.",
     "title": "Hottest Lab",
     "aliases": [
       "HottestLab"
@@ -918,7 +918,7 @@
   {
     "type": "Organization",
     "slug": "hyperact",
-    "card": "Makes Composer, a shared Markdown editor for people and AI agents. Based in Golden, Colorado.",
+    "card": "Makes Composer, a shared Markdown editor for people and AI agents.",
     "title": "Hyperact",
     "aliases": [],
     "url": "https://usecomposer.md/",
@@ -942,7 +942,7 @@
   {
     "type": "Organization",
     "slug": "ideapunch",
-    "card": "Makes Breveto, a writing app that imports and exports Markdown. Also makes ColorSlurp.",
+    "card": "Makes Breveto, a writing app that imports and exports Markdown.",
     "title": "IdeaPunch",
     "aliases": [],
     "url": "https://ideapunch.com/",
@@ -965,7 +965,7 @@
   {
     "type": "Organization",
     "slug": "indie-goodies",
-    "card": "Makes Notemall, a Mac notes app that keeps plain Markdown files. Also makes PastePal.",
+    "card": "Makes Notemall, a Mac notes app that keeps plain Markdown files.",
     "title": "Indie Goodies",
     "aliases": [
       "Indie Goodies LLC"
@@ -1023,7 +1023,7 @@
   {
     "type": "Organization",
     "slug": "its-foss",
-    "card": "Linux and open source site with Markdown tutorials and editor roundups.",
+    "card": "Linux site with Markdown tutorials and editor roundups.",
     "title": "It's FOSS",
     "aliases": [],
     "url": "https://itsfoss.com/",
@@ -1052,7 +1052,7 @@
   {
     "type": "Organization",
     "slug": "kde",
-    "card": "Open source community that makes the Markdown apps ghostwriter and Marknote.",
+    "card": "Makes the Markdown apps ghostwriter and Marknote.",
     "title": "KDE",
     "aliases": [],
     "url": "https://kde.org/",
@@ -1074,7 +1074,7 @@
   {
     "type": "Organization",
     "slug": "learn-the-web",
-    "card": "Web development courses with a Markdown & YAML Cheat Sheet. Made for graphic designers.",
+    "card": "Web development courses with a Markdown & YAML Cheat Sheet.",
     "title": "Learn the Web",
     "aliases": [],
     "url": "https://learntheweb.courses/",
@@ -1100,7 +1100,7 @@
   {
     "type": "Organization",
     "slug": "lunaweb",
-    "card": "Makes CloudConvert, a file converter that handles Markdown. Small company near Munich.",
+    "card": "Makes CloudConvert, a file converter that handles Markdown.",
     "title": "Lunaweb",
     "aliases": [
       "Lunaweb GmbH"
@@ -1128,7 +1128,7 @@
   {
     "type": "Organization",
     "slug": "ma-kom-agentur",
-    "card": "Makes AnnexEdit, a native Markdown editor for macOS. German agency in Vellberg.",
+    "card": "Makes AnnexEdit, a native Markdown editor for macOS.",
     "title": "ma-kom agentur",
     "aliases": [
       "ma-kom",
@@ -1154,7 +1154,7 @@
   {
     "type": "Organization",
     "slug": "mango-app-studio",
-    "card": "Makes mdedit.ai and runs the MarkdownList directory. Run by Vivek Maskara.",
+    "card": "Makes mdedit.ai and runs the MarkdownList directory.",
     "title": "Mango App Studio",
     "aliases": [],
     "url": "https://mangoappstudio.com",
@@ -1175,7 +1175,7 @@
   {
     "type": "Organization",
     "slug": "mazze-studios",
-    "card": "Makes the Android Markdown apps Typed and Simple Markdown Editor.",
+    "card": "Makes Typed and Simple Markdown Editor for Android.",
     "title": "Mazze Studios",
     "aliases": [],
     "url": "https://www.mazzestudios.com/",
@@ -1200,7 +1200,7 @@
   {
     "type": "Organization",
     "slug": "meta-platforms",
-    "card": "Makes Docusaurus, which builds documentation sites from Markdown.",
+    "card": "Makes Docusaurus, which builds docs sites from Markdown.",
     "title": "Meta Platforms",
     "aliases": [
       "Meta",
@@ -1228,7 +1228,7 @@
   {
     "type": "Organization",
     "slug": "metaclassy",
-    "card": "Makes Byword, a Markdown editor for Mac, iPhone, and iPad. Founded in 2010.",
+    "card": "Makes Byword, a Markdown editor for Mac, iPhone, and iPad.",
     "title": "Metaclassy",
     "aliases": [
       "Metaclassy, Lda."
@@ -1282,7 +1282,7 @@
   {
     "type": "Organization",
     "slug": "mobiway-technology",
-    "card": "Makes Markdown Reader & Editor for Android. Android app studio in Hanoi, Vietnam.",
+    "card": "Makes Markdown Reader & Editor for Android.",
     "title": "MobiWay Technology",
     "aliases": [
       "Mobiway Technology",
@@ -1308,7 +1308,7 @@
   {
     "type": "Organization",
     "slug": "morrowfield-labs",
-    "card": "Makes Header, a Markdown notes app for the Mac. Independent software studio.",
+    "card": "Makes Header, a Markdown notes app for the Mac.",
     "title": "Morrowfield Labs",
     "aliases": [
       "Morrowfield Labs, Inc."
@@ -1330,7 +1330,7 @@
   {
     "type": "Organization",
     "slug": "musashino-software",
-    "card": "Makes merge2md, which combines files into one Markdown file. Also makes Obsidian plugins.",
+    "card": "Makes merge2md, which combines files into one Markdown file.",
     "title": "Musashino Software",
     "aliases": [],
     "url": "https://ms-soft.jp/",
@@ -1352,7 +1352,7 @@
   {
     "type": "Organization",
     "slug": "nextcloud",
-    "card": "Makes Nextcloud, whose Notes app supports Markdown. Self-hosted file sync software.",
+    "card": "Makes Nextcloud, whose Notes app supports Markdown.",
     "title": "Nextcloud",
     "aliases": [],
     "url": "https://nextcloud.com/",
@@ -1376,7 +1376,7 @@
   {
     "type": "Organization",
     "slug": "noteplan",
-    "card": "Makes NotePlan, for daily notes and tasks in plain Markdown files. Works with calendars too.",
+    "card": "Makes NotePlan, for daily notes and tasks in plain Markdown files.",
     "title": "NotePlan",
     "aliases": [],
     "url": "https://noteplan.co/",
@@ -1398,7 +1398,7 @@
   {
     "type": "Organization",
     "slug": "notion",
-    "card": "Makes Notion, a workspace that imports and exports Markdown. San Francisco company.",
+    "card": "Makes Notion, a workspace that imports and exports Markdown.",
     "title": "Notion",
     "aliases": [
       "Notion Labs"
@@ -1421,7 +1421,7 @@
   {
     "type": "Organization",
     "slug": "nurtured-bits",
-    "card": "Makes DaraCMS, an editor for websites kept as Markdown in Git. Started by Tobias Berg.",
+    "card": "Makes DaraCMS, an editor for websites kept as Markdown in Git.",
     "title": "Nurtured Bits",
     "aliases": [],
     "url": "https://nurturedbits.com/",
@@ -1445,7 +1445,7 @@
   {
     "type": "Organization",
     "slug": "peter-producing",
-    "card": "Production house behind Leif, a notes app that keeps Markdown files.",
+    "card": "Makes Leif, a notes app that keeps Markdown files.",
     "title": "Peter Producing",
     "aliases": [
       "Peter Producing AB",
@@ -1475,7 +1475,7 @@
   {
     "type": "Organization",
     "slug": "phine-apps",
-    "card": "Makes two VS Code extensions, Markdown Link Assistant and Rich Markdown Diff.",
+    "card": "Makes Markdown Link Assistant and Rich Markdown Diff.",
     "title": "Phine Apps",
     "aliases": [
       "phine-apps"
@@ -1499,7 +1499,7 @@
   {
     "type": "Organization",
     "slug": "ramarya",
-    "card": "Publishes VB Notes, a notes app that keeps plain Markdown files. Based in Punjab, India.",
+    "card": "Publishes VB Notes, a notes app that keeps plain Markdown files.",
     "title": "Ramarya Technologies",
     "aliases": [
       "Ramarya Consultancy",
@@ -1527,7 +1527,7 @@
   {
     "type": "Organization",
     "slug": "red-sweater",
-    "card": "Makes MarsEdit, a Mac blogging app with Markdown preview. Founded by Daniel Jalkut.",
+    "card": "Makes MarsEdit, a Mac blogging app with Markdown preview.",
     "title": "Red Sweater",
     "aliases": [
       "Red Sweater Software"
@@ -1556,7 +1556,7 @@
   {
     "type": "Organization",
     "slug": "rfrmd-word-labs",
-    "card": "Makes MarkSchrift, a writing workspace with a live Markdown editor.",
+    "card": "Makes MarkSchrift, a workspace with a Markdown editor.",
     "title": "RFRMD Word Labs",
     "aliases": [
       "RFRMD Word Labs LLC"
@@ -1578,7 +1578,7 @@
   {
     "type": "Organization",
     "slug": "rocketmade-productions",
-    "card": "Makes Markdown Heaven, guides and tools for converting Markdown.",
+    "card": "Makes Markdown Heaven, guides and tools for Markdown.",
     "title": "RocketMade Productions",
     "aliases": [
       "RocketMade Productions AB"
@@ -1604,7 +1604,7 @@
   {
     "type": "Organization",
     "slug": "shaking-the-habitual",
-    "card": "Makes Traverse, a Mac outliner that writes and exports Markdown. Based in Glasgow.",
+    "card": "Makes Traverse, a Mac outliner that writes and exports Markdown.",
     "title": "Shaking the Habitual",
     "aliases": [],
     "url": "https://shakingthehabitual.com/",
@@ -1630,7 +1630,7 @@
   {
     "type": "Organization",
     "slug": "shiny-frog",
-    "card": "Makes Bear, a Markdown notes app for Mac, iPhone, and iPad. Also makes the Lettera app.",
+    "card": "Makes Bear, a Markdown notes app for Mac, iPhone, and iPad.",
     "title": "Shiny Frog",
     "aliases": [
       "Shiny Frog Ltd"
@@ -1656,7 +1656,7 @@
   {
     "type": "Organization",
     "slug": "shirokuma-make",
-    "card": "Makes Kosshi, an outliner with Markdown formatting. Junichi Sato's studio in Japan.",
+    "card": "Makes Kosshi, an outliner with Markdown formatting.",
     "title": "Shirokuma MAKE",
     "aliases": [],
     "url": "https://shirokumamake.com/",
@@ -1683,7 +1683,7 @@
   {
     "type": "Organization",
     "slug": "simperium",
-    "card": "Data sync service behind Simplenote, a notes app with Markdown.",
+    "card": "Syncs Simplenote, a notes app with Markdown.",
     "title": "Simperium",
     "aliases": [],
     "url": "https://simperium.com/",
@@ -1707,7 +1707,7 @@
   {
     "type": "Organization",
     "slug": "stairways-software",
-    "card": "Makes Keyboard Maestro, which can automate Markdown on the Mac.",
+    "card": "Makes Keyboard Maestro, which can automate Markdown.",
     "title": "Stairways Software",
     "aliases": [
       "Stairways",
@@ -1738,7 +1738,7 @@
   {
     "type": "Organization",
     "slug": "streetwriters",
-    "card": "Makes Notesnook, an encrypted notes app with Markdown shortcuts.",
+    "card": "Makes Notesnook, an encrypted Markdown notes app.",
     "title": "Streetwriters",
     "aliases": [],
     "url": "https://streetwriters.co/",
@@ -1786,7 +1786,7 @@
   {
     "type": "Organization",
     "slug": "teze",
-    "card": "Makes Skein, a Markdown notes app, and the Verso Writer word processor.",
+    "card": "Makes Skein, a Markdown notes app, and Verso Writer.",
     "title": "TeZe",
     "aliases": [
       "TeZe Ltd"
@@ -1814,7 +1814,7 @@
   {
     "type": "Organization",
     "slug": "the-coding-monkeys",
-    "card": "Makes SubEthaEdit, a shared Mac text editor with a Markdown mode. Also makes games.",
+    "card": "Makes SubEthaEdit, a shared Mac text editor with a Markdown mode.",
     "title": "The Coding Monkeys",
     "aliases": [
       "TheCodingMonkeys",
@@ -1845,7 +1845,7 @@
   {
     "type": "Organization",
     "slug": "tolaria-alliance",
-    "card": "Four developer tools that sponsor Tolaria, an open source Markdown app. Announced in 2026.",
+    "card": "Four developer tools that sponsor Tolaria, an open source Markdown app.",
     "title": "Tolaria Alliance",
     "aliases": [],
     "url": "https://refactoring.fm/p/introducing-the-tolaria-alliance",
@@ -1866,7 +1866,7 @@
   {
     "type": "Organization",
     "slug": "trendschau-digital",
-    "card": "Helps companies publish with Typemill, a flat-file CMS for Markdown.",
+    "card": "Helps companies publish with Typemill, a Markdown CMS.",
     "title": "Trendschau Digital",
     "aliases": [
       "Trendschau"
@@ -1890,7 +1890,7 @@
   {
     "type": "Organization",
     "slug": "two-app-studio",
-    "card": "Makes JotterPad, an editor for Markdown, Fountain, and LaTeX. Based in Singapore.",
+    "card": "Makes JotterPad, an editor for Markdown, Fountain, and LaTeX.",
     "title": "Two App Studio",
     "aliases": [
       "Two App Studio Pte. Ltd."
@@ -1917,7 +1917,7 @@
   {
     "type": "Organization",
     "slug": "ueberdosis",
-    "card": "Makes Tiptap, a text editor framework with Markdown support.",
+    "card": "Makes Tiptap, an editor framework with Markdown.",
     "title": "ueberdosis",
     "aliases": [
       "Tiptap GmbH"
@@ -1949,7 +1949,7 @@
   {
     "type": "Organization",
     "slug": "unified-collective",
-    "card": "Open source group behind unified, remark for Markdown, and MDX. Funded by sponsors.",
+    "card": "Open source group behind unified, remark for Markdown, and MDX.",
     "title": "unified collective",
     "aliases": [
       "unifiedjs"
@@ -2006,7 +2006,7 @@
   {
     "type": "Organization",
     "slug": "vivaldi-technologies",
-    "card": "Makes the Vivaldi browser, whose built-in Notes support Markdown. Based in Oslo.",
+    "card": "Makes the Vivaldi browser, whose built-in Notes support Markdown.",
     "title": "Vivaldi Technologies",
     "aliases": [
       "Vivaldi Technologies AS"
@@ -2037,7 +2037,7 @@
   {
     "type": "Organization",
     "slug": "web-dev-simplified",
-    "card": "Web development lessons, with a Markdown crash course and cheat sheet.",
+    "card": "Web lessons, with a Markdown crash course.",
     "title": "Web Dev Simplified",
     "aliases": [
       "WDS"
@@ -2068,7 +2068,7 @@
   {
     "type": "Organization",
     "slug": "werk-42",
-    "card": "Makes Nodes, a Markdown writing app for the Mac, and its open source editor.",
+    "card": "Makes Nodes, a Markdown writing app for the Mac.",
     "title": "Werk 42",
     "aliases": [
       "Werk"
@@ -2100,7 +2100,7 @@
   {
     "type": "Organization",
     "slug": "white-magic-software",
-    "card": "Dave Jarvis's company behind KeenWrite, a Markdown editor for long documents.",
+    "card": "Dave Jarvis's company behind the KeenWrite Markdown editor.",
     "title": "White Magic Software",
     "aliases": [
       "White Magic Software, Ltd."
@@ -2128,7 +2128,7 @@
   {
     "type": "Organization",
     "slug": "wired",
-    "card": "Technology magazine that has published several pieces on Markdown.",
+    "card": "Magazine that has published several pieces on Markdown.",
     "title": "Wired",
     "aliases": [],
     "url": "https://www.wired.com/",
@@ -2147,7 +2147,7 @@
   {
     "type": "Organization",
     "slug": "xavi-group",
-    "card": "Makes blackbear, an encrypted app with Markdown notes. Small company making private software.",
+    "card": "Makes blackbear, an encrypted app with Markdown notes.",
     "title": "Xavi Group",
     "aliases": [],
     "url": "https://xavigroup.io/",
@@ -2166,7 +2166,7 @@
   {
     "type": "Organization",
     "slug": "yunnan-liandi-technology",
-    "card": "Makes SiYuan, a notes app with a block-based Markdown editor. Based in China.",
+    "card": "Makes SiYuan, a notes app with a block-based Markdown editor.",
     "title": "Yunnan Liandi Technology",
     "aliases": [
       "Yunnan Liandi Technology Co., Ltd.",
@@ -2190,7 +2190,7 @@
   {
     "type": "Organization",
     "slug": "zantific",
-    "card": "Makes Markdific, a desktop app for reading and editing Markdown. Based in Singapore.",
+    "card": "Makes Markdific, a desktop app for reading and editing Markdown.",
     "title": "Zantific",
     "aliases": [
       "Zantific Pte. Ltd."
@@ -2217,7 +2217,7 @@
   {
     "type": "Organization",
     "slug": "zed-industries",
-    "card": "Makes Zed, a code editor with Markdown preview. Founded by former members of the Atom team.",
+    "card": "Makes Zed, a code editor with Markdown preview.",
     "title": "Zed Industries",
     "aliases": [],
     "url": "https://zed.dev/",
@@ -2247,7 +2247,7 @@
   {
     "type": "Organization",
     "slug": "zengobi",
-    "card": "Makes Curio, a Mac notebook app that supports Markdown. Founded by George Browning.",
+    "card": "Makes Curio, a Mac notebook app that supports Markdown.",
     "title": "Zengobi",
     "aliases": [
       "Zengobi, Inc.",
@@ -2282,7 +2282,7 @@
   {
     "type": "Organization",
     "slug": "zensical-llc",
-    "card": "Makes Zensical, a site generator for Markdown docs. Founded by Martin Donath.",
+    "card": "Makes Zensical, a site generator for Markdown docs.",
     "title": "Zensical LLC",
     "aliases": [
       "Zensical"
@@ -2342,7 +2342,7 @@
     "last_name": "Atta",
     "aliases": [],
     "slug": "abdullah-atta",
-    "card": "Developer of Notesnook, an encrypted notes app with Markdown shortcuts.",
+    "card": "Developer of Notesnook, an encrypted Markdown notes app.",
     "url": "https://github.com/thecodrr",
     "image": "https://avatars.githubusercontent.com/u/7473959?v=4",
     "github_id": "thecodrr",
@@ -2366,7 +2366,7 @@
     "last_name": "Prakash",
     "aliases": [],
     "slug": "abhishek-prakash",
-    "card": "Creator of It's FOSS and author of 11 Best Markdown Editors for Linux. Writes Linux tutorials.",
+    "card": "Creator of It's FOSS, with a guide to Markdown editors.",
     "url": "https://itsfoss.com/author/abhishek/",
     "image": "https://www.gravatar.com/avatar/84de387e32f72af3e12bf434a82ea8e8?s=250&r=x&d=mp",
     "x_id": "abhishek_foss",
@@ -2392,7 +2392,7 @@
     "last_name": "Lee",
     "aliases": [],
     "slug": "abner-lee",
-    "card": "Creator of Typora, a Markdown editor that shows formatted text as you type. Developer in Shanghai who founded appmakes.",
+    "card": "Creator of Typora, a Markdown editor that shows formatted text as you type.",
     "url": "https://github.com/abnerlee",
     "image": "",
     "github_id": "abnerlee",
@@ -2422,7 +2422,7 @@
     "last_name": "Bard",
     "aliases": [],
     "slug": "adam-bard",
-    "card": "Creator of Learn X in Y Minutes, home of Learn Markdown in Y Minutes.",
+    "card": "Creator of Learn X in Y Minutes, which covers Markdown.",
     "url": "https://adambard.com/",
     "image": "https://avatars.githubusercontent.com/u/515720?v=4",
     "github_id": "adambard",
@@ -2453,7 +2453,7 @@
       "Dullage"
     ],
     "slug": "adam-dullage",
-    "card": "Creator of Flatnotes, a self-hosted app that keeps notes as Markdown files.",
+    "card": "Creator of Flatnotes, a self-hosted Markdown notes app.",
     "url": "https://adam.dullage.com",
     "image": "https://avatars.githubusercontent.com/u/16575268?v=4",
     "github_id": "Dullage",
@@ -2481,7 +2481,7 @@
       "afourney"
     ],
     "slug": "adam-fourney",
-    "card": "Project lead of MarkItDown, Microsoft's tool for turning documents into Markdown.",
+    "card": "Project lead of MarkItDown, Microsoft's converter.",
     "url": "https://www.adamfourney.com/",
     "email": "adam@adamfourney.com",
     "image": "/media/people/adam-fourney.jpg",
@@ -2514,7 +2514,7 @@
       "hackal_"
     ],
     "slug": "adam-pavlisin",
-    "card": "Co-founder of acreom, a Markdown knowledge base for developers. Also co-founded Modeinspect.",
+    "card": "Co-founder of acreom, a Markdown knowledge base.",
     "url": "https://modeinspect.com/",
     "image": "https://pbs.twimg.com/profile_images/1669824762669932546/oGuF_Ir3_400x400.jpg",
     "linkedin_id": "adampavlisin",
@@ -2539,7 +2539,7 @@
     "last_name": "Pritchard",
     "aliases": [],
     "slug": "adam-pritchard",
-    "card": "Creator of Markdown Here, a browser extension for writing email in Markdown. Developer in Toronto.",
+    "card": "Creator of Markdown Here, a browser extension for writing email in Markdown.",
     "url": "https://adam-p.ca/",
     "image": "",
     "github_id": "adam-p",
@@ -2566,7 +2566,7 @@
       "Aditya R"
     ],
     "slug": "aditya-ramesh",
-    "card": "Creator of Flutter Markdown Editor, built mainly for phones. Software engineer.",
+    "card": "Creator of Flutter Markdown Editor, built mainly for phones.",
     "url": "https://adeeteya.me",
     "image": "https://avatars.githubusercontent.com/adeeteya?v=4",
     "github_id": "adeeteya",
@@ -2599,7 +2599,7 @@
       "MasFana"
     ],
     "slug": "adrian-fathan",
-    "card": "Creator of SvelteMark, an offline Markdown editor that runs in the browser.",
+    "card": "Creator of SvelteMark, an offline Markdown editor.",
     "url": "https://masfana.github.io/",
     "email": "fanaapi425@gmail.com",
     "image": "/media/people/adrian-fathan.jpg",
@@ -2630,7 +2630,7 @@
       "abektes"
     ],
     "slug": "ahmet-bektes",
-    "card": "Creator of Divan, a free Mac editor for one Markdown file at a time. UX and design leader.",
+    "card": "Creator of Divan, a free Mac editor for one Markdown file at a time.",
     "url": "",
     "image": "https://avatars.githubusercontent.com/u/3226152?v=4",
     "github_id": "abektes",
@@ -2660,7 +2660,7 @@
       "a2n"
     ],
     "slug": "alan-bouteiller",
-    "card": "Creator of Tape, a no-frills Markdown notes app for Linux, Windows, and macOS.",
+    "card": "Creator of Tape, a no-frills Markdown notes app.",
     "url": "https://alanbouteiller.pm",
     "image": "https://avatars.githubusercontent.com/u/30547569?v=4",
     "github_id": "bouteillerAlan",
@@ -2693,7 +2693,7 @@
       "alecdotdev"
     ],
     "slug": "alec-ames",
-    "card": "Creator of Markpad, an open source Markdown viewer and editor. Developer in Ontario.",
+    "card": "Creator of Markpad, a Markdown viewer and editor.",
     "url": "https://alecames.dev/",
     "image": "/media/people/alec-ames.jpg",
     "email": "hello@alecames.dev",
@@ -2723,7 +2723,7 @@
     "last_name": "Titarenko",
     "aliases": [],
     "slug": "alex-titarenko",
-    "card": "Creator of NotesHub, a Markdown notes app for phones, computers, and the web.",
+    "card": "Creator of NotesHub, a Markdown notes app.",
     "url": "https://alextitarenko.me/",
     "image": "https://avatars.githubusercontent.com/u/3290313?v=4",
     "github_id": "alex-titarenko",
@@ -2756,7 +2756,7 @@
       "xoofx"
     ],
     "slug": "alexandre-mutel",
-    "card": "Creator of Markdig, a Markdown processor for .NET, and Babelmark 3. Works at Unity.",
+    "card": "Creator of Markdig, for .NET, and Babelmark 3.",
     "url": "https://xoofx.github.io/",
     "image": "https://avatars.githubusercontent.com/u/715038?v=4",
     "github_id": "xoofx",
@@ -2781,7 +2781,7 @@
     "last_name": "Métaireau",
     "aliases": [],
     "slug": "alexis-metaireau",
-    "card": "Creator of Pelican, a Python static site generator for Markdown. Also started the I Hate Money expense app.",
+    "card": "Creator of Pelican, a Python static site generator for Markdown.",
     "url": "https://notmyidea.org/",
     "email": "alexis@notmyidea.org",
     "github_id": "almet",
@@ -2808,7 +2808,7 @@
     "last_name": "Ahmed",
     "aliases": [],
     "slug": "ammar-ahmed",
-    "card": "Developer of Notesnook, an encrypted notes app with Markdown shortcuts.",
+    "card": "Developer of Notesnook, an encrypted Markdown notes app.",
     "url": "https://github.com/ammarahm-ed",
     "image": "https://avatars.githubusercontent.com/u/40239442?v=4",
     "github_id": "ammarahm-ed",
@@ -2833,7 +2833,7 @@
       "fasterthanlime"
     ],
     "slug": "amos-wenger",
-    "card": "Creator of dodeca, a static site generator that builds sites from Markdown.",
+    "card": "Creator of dodeca, a static site generator for Markdown.",
     "url": "https://fasterthanli.me/",
     "image": "https://cdn.fasterthanli.me/content/about/amos-poetic-nolight~4d44c24f04a6ac58.w800.webp",
     "github_id": "fasterthanlime",
@@ -2870,7 +2870,7 @@
       "elegaanz"
     ],
     "slug": "ana-gelez",
-    "card": "Software engineer on Typst, a markup-based typesetting system. Typst's first hire.",
+    "card": "Software engineer on Typst, a markup-based typesetting system.",
     "url": "https://ana.gelez.xyz/",
     "image": "https://ana.gelez.xyz/avatar.png",
     "github_id": "elegaanz",
@@ -2894,7 +2894,7 @@
     "last_name": "Churazova",
     "aliases": [],
     "slug": "anastasia-churazova",
-    "card": "Product marketer at Nuclino, a team workspace that imports and exports Markdown.",
+    "card": "Product marketer at Nuclino, which exports Markdown.",
     "url": "",
     "image": "/media/people/anastasia-churazova.jpg",
     "linkedin_id": "anastasia-churazova",
@@ -2920,7 +2920,7 @@
       "ianchitdas"
     ],
     "slug": "anchit-das",
-    "card": "Creator of Jade, a desktop notes app for Markdown files with optional AI. Based in India.",
+    "card": "Creator of Jade, a desktop app for Markdown notes.",
     "url": "https://www.anchitslab.space",
     "image": "/media/people/anchit-das.jpg",
     "email": "itsanchitdas@gmail.com",
@@ -2951,7 +2951,7 @@
       "Ahhhndre"
     ],
     "slug": "andre-wanlin",
-    "card": "Contributor to Backstage, whose TechDocs builds docs sites from Markdown.",
+    "card": "Contributor to Backstage, which has Markdown docs.",
     "image": "https://avatars.githubusercontent.com/u/67169551?v=4",
     "linkedin_id": "andré-wanlin-31a00a16a",
     "github_id": "awanlin",
@@ -2979,7 +2979,7 @@
       "afomera"
     ],
     "slug": "andrea-fomera",
-    "card": "Creator of FullBleed, a native Markdown editor for Mac. Product engineer in Colorado.",
+    "card": "Creator of FullBleed, a native Markdown editor for Mac.",
     "url": "https://afomera.dev/",
     "image": "/media/people/andrea-fomera.jpg",
     "email": "andrea.fomera@gmail.com",
@@ -3061,7 +3061,7 @@
       "podviaznikov"
     ],
     "slug": "anton-podviaznikov",
-    "card": "Creator of Wander, a Markdown editor for folders of notes. Makes small apps in Miami.",
+    "card": "Creator of Wander, a Markdown editor for folders of notes.",
     "url": "https://podviaznikov.com/",
     "image": "https://avatars.githubusercontent.com/u/429706?v=4",
     "github_id": "podviaznikov",
@@ -3090,7 +3090,7 @@
     "last_name": "Reshetov",
     "aliases": [],
     "slug": "anton-reshetov",
-    "card": "Creator of massCode, an open source app for code snippets and Markdown notes.",
+    "card": "Creator of massCode, for code snippets and Markdown notes.",
     "url": "https://antonreshetov.com/",
     "email": "reshetov.art@gmail.com",
     "image": "/media/people/anton-reshetov.jpg",
@@ -3118,7 +3118,7 @@
     "last_name": "Heyward",
     "aliases": [],
     "slug": "antone-heyward",
-    "card": "Creator of Pellet, a notes, tasks, and calendar app that keeps Markdown files.",
+    "card": "Creator of Pellet, a Markdown notes and tasks app.",
     "url": "https://productivematters.com/",
     "image": "/media/people/antone-heyward.jpg",
     "linkedin_id": "antoneheyward",
@@ -3144,7 +3144,7 @@
     "last_name": "Scandurra",
     "aliases": [],
     "slug": "antonio-scandurra",
-    "card": "Co-founder of Zed, a code editor with Markdown preview. Joined GitHub's Atom team in 2014.",
+    "card": "Co-founder of Zed, a code editor with Markdown preview.",
     "url": "https://zed.dev/team",
     "image": "https://avatars.githubusercontent.com/u/482957?v=4",
     "linkedin_id": "antonio-scandurra-41975b26a",
@@ -3172,7 +3172,7 @@
     "last_name": "Stoilkov",
     "aliases": [],
     "slug": "antonio-stoilkov",
-    "card": "Co-founder of Caret.io, which makes the Caret Markdown editor. Also worked on Parsedown.",
+    "card": "Co-founder of Caret.io, which makes the Caret Markdown editor.",
     "url": "https://astoilkov.com/",
     "image": "https://avatars.githubusercontent.com/u/884810?v=4",
     "github_id": "astoilkov",
@@ -3199,7 +3199,7 @@
     "last_name": "Barinov",
     "aliases": [],
     "slug": "artem-barinov",
-    "card": "Product designer on Zettlr, a Markdown editor for academic writing.",
+    "card": "Product designer on Zettlr, an academic Markdown editor.",
     "url": "https://www.sensologica.com/",
     "image": "/media/people/artem-barinov.jpg",
     "city": "Paris",
@@ -3223,7 +3223,7 @@
     "last_name": "Yunusov",
     "aliases": [],
     "slug": "artem-yunusov",
-    "card": "Refactored Python-Markdown as a 2008 Google Summer of Code project.",
+    "card": "Refactored Python-Markdown for Google Summer of Code.",
     "image": "/media/people/artem-yunusov.jpg",
     "linkedin_id": "artem-yunusov-577ab311",
     "city": "Sydney",
@@ -3248,7 +3248,7 @@
     "last_name": "Jeganathan",
     "aliases": [],
     "slug": "arumugam-jeganathan",
-    "card": "Developer of Quillpad, an open source Android notes app with Markdown.",
+    "card": "Developer of Quillpad, a Markdown notes app for Android.",
     "url": "https://arumugam.net/",
     "image": "https://avatars.githubusercontent.com/u/2518805?v=4",
     "github_id": "jsixface",
@@ -3271,7 +3271,7 @@
     "last_name": "Chavanu",
     "aliases": [],
     "slug": "bakari-chavanu",
-    "card": "Author of the eBook Learning Markdown and founder of Kinetic Notes.",
+    "card": "Author of the eBook Learning Markdown.",
     "url": "https://kinetic-notes.com/",
     "image": "/media/people/bakari-chavanu.jpg",
     "linkedin_id": "bakarichavanu",
@@ -3332,7 +3332,7 @@
       "benjdlambert"
     ],
     "slug": "ben-lambert",
-    "card": "Core maintainer of Backstage, whose TechDocs builds docs sites from Markdown.",
+    "card": "Core maintainer of Backstage, which has Markdown docs.",
     "image": "https://avatars.githubusercontent.com/u/3645856?v=4",
     "linkedin_id": "benlambert1",
     "github_id": "benjdlambert",
@@ -3358,7 +3358,7 @@
     "last_name": "Terhechte",
     "aliases": [],
     "slug": "ben-terhechte",
-    "card": "Creator of Hyperdeck, a Markdown presentation app for the Mac. Software engineer in Hamburg.",
+    "card": "Creator of Hyperdeck, a Markdown presentation app for the Mac.",
     "url": "https://ben.terhech.de/",
     "email": "terhechte@gmail.com",
     "image": "/media/people/ben-terhechte.jpg",
@@ -3390,7 +3390,7 @@
       "Ben"
     ],
     "slug": "benjamin-dumke-von-der-ehe",
-    "card": "Represented Stack Overflow in the group that started CommonMark in 2014.",
+    "card": "Helped start CommonMark for Stack Overflow.",
     "url": "https://balpha.de/",
     "image": "https://avatars.githubusercontent.com/u/1763000?v=4",
     "linkedin_id": "benjamin-dumke-von-der-ehe",
@@ -3418,7 +3418,7 @@
     "last_name": "Kjær Nielsen",
     "aliases": [],
     "slug": "benny-kjaer-nielsen",
-    "card": "Creator of MailMate, a Mac email app that lets you write in Markdown. Based in Copenhagen.",
+    "card": "Creator of MailMate, for writing email in Markdown.",
     "url": "https://freron.com/about/",
     "image": "/media/people/benny-kjaer-nielsen.jpg",
     "email": "kjaer@freron.com",
@@ -3446,7 +3446,7 @@
     "last_name": "Farmer",
     "aliases": [],
     "slug": "bill-farmer",
-    "card": "Creator of Diary and Notes, two open source Markdown apps for Android. Based in the UK.",
+    "card": "Creator of Diary and Notes, Markdown apps for Android.",
     "url": "https://billthefarmer.github.io/",
     "image": "https://avatars.githubusercontent.com/u/3448386?v=4",
     "github_id": "billthefarmer",
@@ -3469,7 +3469,7 @@
     "last_name": "Harding",
     "aliases": [],
     "slug": "bill-harding",
-    "card": "Co-founder of Alloy, which makes Amplenote, a notes app with Markdown import.",
+    "card": "Co-founder of Amplenote, which imports Markdown.",
     "url": "",
     "image": "/media/people/bill-harding.jpg",
     "linkedin_id": "wiharding",
@@ -3500,7 +3500,7 @@
       "bep"
     ],
     "slug": "bjorn-erik-pedersen",
-    "card": "Lead developer of Hugo, which turns Markdown into websites, since 2015. Also a saxophonist.",
+    "card": "Lead developer of Hugo, which builds sites from Markdown.",
     "url": "https://bep.is/en",
     "email": "bjorn.erik.pedersen@gmail.com",
     "image": "/media/people/bjorn-erik-pedersen.jpg",
@@ -3525,7 +3525,7 @@
     "last_name": "Michelsen",
     "aliases": [],
     "slug": "bjorn-michelsen",
-    "card": "Co-founder of Nuclino, a team workspace that imports and exports Markdown.",
+    "card": "Co-founder of Nuclino, which exports Markdown.",
     "url": "",
     "image": "/media/people/bjorn-michelsen.jpg",
     "linkedin_id": "bjoernmichelsen",
@@ -3553,7 +3553,7 @@
       "RockyRoad226"
     ],
     "slug": "blake-boone",
-    "card": "Handles design and community for HelixNotes, a Markdown notes app. Designer in Iowa.",
+    "card": "Runs community for HelixNotes, a Markdown app.",
     "url": "https://blakeboone.me/",
     "image": "https://gitlab.com/uploads/-/system/user/avatar/10905956/avatar.png?v=1796545805",
     "x_id": "RockyRoad226",
@@ -3581,7 +3581,7 @@
     "last_name": "German",
     "aliases": [],
     "slug": "bob-german",
-    "card": "Author of What's Up With Markdown and architect at Microsoft.",
+    "card": "Author of What's Up With Markdown.",
     "url": "https://bob1german.com/",
     "image": "https://bob1german.com/wp-content/uploads/2015/02/bob-german-3.jpg",
     "state": "active",
@@ -3606,7 +3606,7 @@
     "last_name": "Farmer",
     "aliases": [],
     "slug": "braden-farmer",
-    "card": "Creator of Notepad, an Android notes app that can format text with Markdown.",
+    "card": "Creator of Notepad, an Android app with Markdown.",
     "url": "https://github.com/farmerbb",
     "image": "https://avatars.githubusercontent.com/u/6822476?v=4",
     "github_id": "farmerbb",
@@ -3629,7 +3629,7 @@
     "last_name": "Simmons",
     "aliases": [],
     "slug": "brent-simmons",
-    "card": "Author of the first versions of MarsEdit, a Mac blogging app with Markdown.",
+    "card": "Author of the first MarsEdit, a blogging app with Markdown.",
     "url": "https://inessential.com/",
     "image": "https://avatars.githubusercontent.com/u/1297121?v=4",
     "github_id": "brentsimmons",
@@ -3658,7 +3658,7 @@
     "last_name": "Terpstra",
     "aliases": [],
     "slug": "brett-terpstra",
-    "card": "Creator of Marked, nvALT, and many other Markdown tools for the Mac. Also a writer.",
+    "card": "Creator of Marked, nvALT, and other Markdown tools.",
     "url": "https://brettterpstra.com/",
     "email": "me@brettterpstra.com",
     "image": "https://media.hachyderm.io/accounts/avatars/113/912/529/968/235/267/original/aca8a3b39158fada.jpeg",
@@ -3686,7 +3686,7 @@
     "last_name": "Casel",
     "aliases": [],
     "slug": "brian-casel",
-    "card": "Creator of Flywrite, a Markdown writing app for working with an AI agent.",
+    "card": "Creator of Flywrite, a Markdown writing app with AI.",
     "url": "https://briancasel.com/",
     "image": "/media/people/brian-casel.jpg",
     "x_id": "casjam",
@@ -3724,10 +3724,10 @@
     "city": "Lisbon",
     "country": "Portugal",
     "state": "active",
-    "card": "UX designer with about twenty years of work on digital products and creator of Khi.",
+    "card": "UX designer and creator of Khi, for Kobo highlights.",
     "source": "tools/khi",
     "added": "2026-12-04",
-    "updated": "2026-12-26",
+    "updated": "2026-12-27",
     "organizations": [],
     "tags": [
       "developer",
@@ -3746,7 +3746,7 @@
       "tallguyjenks"
     ],
     "slug": "bryan-jenks",
-    "card": "Creator of the Comprehensive Markdown Crash Course and Obsidian videos.",
+    "card": "Creator of the Comprehensive Markdown Crash Course.",
     "url": "https://www.bryanjenks.dev/",
     "image": "https://avatars.githubusercontent.com/u/29872822?v=4",
     "email": "bryanjenks@protonmail.com",
@@ -3783,7 +3783,7 @@
       "bryanpaget"
     ],
     "slug": "bryan-paget",
-    "card": "Creator of markdown-to-pdf, a GitHub Action that makes PDFs from Markdown.",
+    "card": "Creator of markdown-to-pdf, a GitHub Action.",
     "url": "https://bryanpaget.com/",
     "image": "https://avatars.githubusercontent.com/u/8212170?v=4",
     "email": "vazt357ja@mozmail.com",
@@ -3814,7 +3814,7 @@
     "last_name": "Dominik",
     "aliases": [],
     "slug": "carsten-dominik",
-    "card": "Creator of OrgMode and Professor at the Anton Pannekoek Institute for Astronomy.",
+    "card": "Creator of OrgMode and astronomy professor.",
     "url": "https://staff.fnwi.uva.nl/c.dominik/",
     "image": "https://staff.fnwi.uva.nl/c.dominik/img/Dominik5.jpg",
     "email": "dominik@uva.nl",
@@ -3823,7 +3823,7 @@
     "state": "active",
     "source": "resources/org-mode",
     "added": "2026-11-29",
-    "updated": "2026-12-26",
+    "updated": "2026-12-27",
     "organizations": [],
     "tags": [
       "developer",
@@ -3842,7 +3842,7 @@
       "Chikhna Diouf"
     ],
     "slug": "chikhna-diouf",
-    "card": "Author of the book Professional Markdown. Tech lead and IT consultant.",
+    "card": "Author of the book Professional Markdown.",
     "url": "https://www.cheikhnadiouf.com/",
     "image": "https://avatars.githubusercontent.com/u/6173466?v=4",
     "email": "contact@cheikhnadiouf.com",
@@ -3872,7 +3872,7 @@
       "ctietze"
     ],
     "slug": "christian-tietze",
-    "card": "Creator of TableFlip, a Mac editor for Markdown tables. Mac and iOS developer in Germany.",
+    "card": "Creator of TableFlip, a Mac editor for Markdown tables.",
     "url": "https://christiantietze.de/",
     "image": "https://christiantietze.de/contact/profile-square.jpg",
     "github_id": "DivineDominion",
@@ -3903,7 +3903,7 @@
       "veeso"
     ],
     "slug": "christian-visintin",
-    "card": "Creator of Blogatto, a Gleam framework for blogs written in Markdown.",
+    "card": "Creator of Blogatto, which builds blogs from Markdown.",
     "url": "https://veeso.dev/",
     "image": "https://avatars.githubusercontent.com/u/27995909?v=4",
     "github_id": "veeso",
@@ -3933,7 +3933,7 @@
       "chroxify"
     ],
     "slug": "christo-todorov",
-    "card": "Creator of Haptic, an open source Markdown notes app. Design engineer at Superwall in Berlin.",
+    "card": "Creator of Haptic, an open source Markdown notes app.",
     "url": "https://www.chroxify.com/",
     "image": "https://pbs.twimg.com/profile_images/1957442656268693505/Ei7j1tS7_400x400.jpg",
     "github_id": "chroxify",
@@ -3963,7 +3963,7 @@
       "chjj"
     ],
     "slug": "christopher-jeffrey",
-    "card": "Original author of Marked, a Markdown compiler for JavaScript. Software developer.",
+    "card": "Original author of Marked, a Markdown compiler for JavaScript.",
     "url": "https://github.com/chjj",
     "image": "/media/people/christopher-jeffrey.jpg",
     "github_id": "chjj",
@@ -3989,7 +3989,7 @@
       "CEBEDEV"
     ],
     "slug": "claude-bezeaud",
-    "card": "Creator of SteelNote, a Markdown notes app for iPhone, iPad, and Mac. Based in France.",
+    "card": "Creator of SteelNote, a Markdown notes app.",
     "url": "",
     "image": "/media/people/claude-bezeaud.jpg",
     "x_id": "CEBEDEV",
@@ -4019,7 +4019,7 @@
       "Conaw"
     ],
     "slug": "conor-white-sullivan",
-    "card": "Co-founder and CEO of Roam Research, an outliner for linked notes. Also co-founded HuffPost Labs.",
+    "card": "Co-founder and CEO of Roam Research, an outliner for linked notes.",
     "x_id": "Conaw",
     "province": "New Hampshire",
     "country": "USA",
@@ -4044,7 +4044,7 @@
     "aliases": [],
     "slug": "craig-lambie",
     "url": "https://craiglambie.com/",
-    "card": "Creator of Paste as Markdown, a LibreOffice extension. Developer and IT consultant.",
+    "card": "Creator of Paste as Markdown, a LibreOffice extension.",
     "image": "https://avatars.githubusercontent.com/u/877921?v=4",
     "github_id": "cclambie",
     "linkedin_id": "craiglambie42",
@@ -4070,7 +4070,7 @@
     "last_name": "Jalkut",
     "aliases": [],
     "slug": "daniel-jalkut",
-    "card": "Lead developer of MarsEdit, a Mac blogging app with Markdown preview.",
+    "card": "Lead developer of MarsEdit, a blogging app with Markdown.",
     "url": "https://bitsplitting.org/",
     "image": "https://pbs.twimg.com/profile_images/1549038301876715525/gLWcJTpU_400x400.jpg",
     "x_id": "danielpunkass",
@@ -4102,7 +4102,7 @@
       "ZetaDevs"
     ],
     "slug": "daniele-ziaco",
-    "card": "Creator of PocketMark, a Markdown editor for Android. Software engineer in Italy.",
+    "card": "Creator of PocketMark, a Markdown editor for Android.",
     "url": "https://zetadevs.com/",
     "email": "devszeta@gmail.com",
     "image": "/media/people/daniele-ziaco.jpg",
@@ -4132,7 +4132,7 @@
     "last_name": "Kim",
     "aliases": [],
     "slug": "darren-kim",
-    "card": "Creator of Deckless, a web app that turns Markdown into slides. Web developer.",
+    "card": "Creator of Deckless, a web app that turns Markdown into slides.",
     "url": "https://deckless.app/",
     "email": "darren@deckless.app",
     "image": "https://deckless.app/images/darren-head.png",
@@ -4156,7 +4156,7 @@
       "David Jarvis"
     ],
     "slug": "dave-jarvis",
-    "card": "Creator of KeenWrite, a Markdown editor for long documents and typeset PDFs.",
+    "card": "Creator of KeenWrite, a Markdown editor for typeset PDFs.",
     "url": "https://dave.autonoma.ca/",
     "image": "/media/people/dave-jarvis.jpg",
     "email": "Dave.Jarvis@gmail.com",
@@ -4185,7 +4185,7 @@
     "last_name": "Pearson",
     "aliases": [],
     "slug": "dave-pearson",
-    "card": "Creator of Hike, a terminal Markdown browser, and the BlogMore blog generator.",
+    "card": "Creator of Hike, a terminal Markdown browser.",
     "url": "https://davep.at/",
     "image": "https://avatars.githubusercontent.com/u/28237?v=4",
     "github_id": "davep",
@@ -4272,7 +4272,7 @@
     "last_name": "Sparks",
     "aliases": [],
     "slug": "david-sparks",
-    "card": "Co-author of The MacSparky Markdown Field Guide, writer, and podcaster.",
+    "card": "Co-author of The MacSparky Markdown Field Guide.",
     "url": "https://www.macsparky.com/",
     "image": "https://www.macsparky.com/wp-content/uploads/2026/05/Sparky-Headshot-2026-05-scaled.jpg",
     "email": "desk@macsparky.com",
@@ -4296,7 +4296,7 @@
     "last_name": "Wolever",
     "aliases": [],
     "slug": "david-wolever",
-    "card": "Refactored the extension API in Python-Markdown. Also co-founded PyCon Canada in 2012.",
+    "card": "Refactored the extension API in Python-Markdown.",
     "url": "https://github.com/wolever",
     "image": "https://avatars.githubusercontent.com/u/59575?v=4",
     "github_id": "wolever",
@@ -4325,7 +4325,7 @@
       "mimoo"
     ],
     "slug": "david-wong",
-    "card": "Creator of GhostMD, a Mac notes app that keeps plain Markdown files. Cryptographer.",
+    "card": "Creator of GhostMD, a Markdown notes app for the Mac.",
     "url": "https://www.davidwong.fr",
     "image": "/media/people/david-wong.jpg",
     "github_id": "mimoo",
@@ -4355,7 +4355,7 @@
     "last_name": "Laca",
     "aliases": [],
     "slug": "denis-laca",
-    "card": "Co-founder of acreom, a Markdown knowledge base for developers. Also co-founded Modeinspect.",
+    "card": "Co-founder of acreom, a Markdown knowledge base.",
     "url": "",
     "image": "/media/people/denis-laca.jpg",
     "linkedin_id": "denis-laca-442a4815b",
@@ -4379,7 +4379,7 @@
     "type": "Person",
     "first_name": "Detlef",
     "last_name": "Stern",
-    "card": "Professor and creator of Zettelstore, a note store for the Zettelkasten method.",
+    "card": "Professor and creator of the Zettelstore note store.",
     "aliases": [
       "t73fde"
     ],
@@ -4414,7 +4414,7 @@
       "dimaMachina"
     ],
     "slug": "dimitri-postolov",
-    "card": "Developer of Nextra versions 2 to 4, for building sites from Markdown. Now at Inkeep.",
+    "card": "Developer of Nextra, which builds sites from Markdown.",
     "url": "https://dimamachina.com/",
     "image": "/media/people/dimitri-postolov.jpg",
     "github_id": "dimaMachina",
@@ -4444,7 +4444,7 @@
       "Sen"
     ],
     "slug": "djonny-stevens-abenz",
-    "card": "Creator of Drafting, a quick-capture Markdown notes app for Android. Android developer.",
+    "card": "Creator of Drafting, for quick Markdown notes on Android.",
     "url": "https://sensen.dev/",
     "image": "/media/people/djonny-stevens-abenz.jpg",
     "linkedin_id": "djonnystevensabenz",
@@ -4471,7 +4471,7 @@
     "last_name": "Shachnev",
     "aliases": [],
     "slug": "dmitry-shachnev",
-    "card": "Creator of the ReText editor and a maintainer of Python-Markdown. Also works on Debian and Qt.",
+    "card": "Creator of the ReText editor and a maintainer of Python-Markdown.",
     "url": "https://mitya57.me/",
     "image": "/media/people/dmitry-shachnev.jpg",
     "github_id": "mitya57",
@@ -4498,7 +4498,7 @@
       "domchristie"
     ],
     "slug": "dom-christie",
-    "card": "Creator of Turndown, a JavaScript library that converts HTML to Markdown.",
+    "card": "Creator of Turndown, which turns HTML into Markdown.",
     "url": "https://domchristie.co.uk/",
     "image": "https://avatars.githubusercontent.com/u/111734?v=4",
     "github_id": "domchristie",
@@ -4527,7 +4527,7 @@
       "bdbch"
     ],
     "slug": "dominik-biedebach",
-    "card": "Core maintainer of Tiptap, a text editor framework with Markdown support.",
+    "card": "Core maintainer of the Tiptap editor framework.",
     "url": "https://bdbch.com/",
     "image": "https://avatars.githubusercontent.com/u/6538827?v=4",
     "email": "dominik@bdbch.com",
@@ -4560,7 +4560,7 @@
       "monkeydom"
     ],
     "slug": "dominik-wagner",
-    "card": "Started SubEthaEdit, a shared Mac text editor with a Markdown mode. CEO of The Coding Monkeys.",
+    "card": "Started SubEthaEdit, a shared Mac text editor with a Markdown mode.",
     "url": "https://rant.monkeydom.de/",
     "image": "https://avatars.githubusercontent.com/u/5106?v=4",
     "mastodon": "https://mastodon.social/@monkeydom",
@@ -4589,7 +4589,7 @@
     "last_name": "Matthews",
     "aliases": [],
     "slug": "dougal-matthews",
-    "card": "Current or past maintainer of MkDocs, which builds docs from Markdown.",
+    "card": "Has helped maintain MkDocs, for Markdown docs sites.",
     "url": "http://dougalmatthews.com",
     "image": "https://avatars.githubusercontent.com/u/48211?v=4",
     "github_id": "d0ugal",
@@ -4641,7 +4641,7 @@
     "last_name": "Smith",
     "aliases": [],
     "slug": "eddie-smith",
-    "card": "Co-author of The MacSparky Markdown Field Guide with David Sparks. Actuary who wrote the blog Practically Efficient.",
+    "card": "Co-author of The MacSparky Markdown Field Guide with David Sparks.",
     "url": "http://www.practicallyefficient.com/",
     "x_id": "eddie_smith",
     "email": "j.eddie.smith.iv+pe@gmail.com",
@@ -4669,7 +4669,7 @@
       "eliandoran"
     ],
     "slug": "elian-doran",
-    "card": "Main developer of Trilium Notes, a personal knowledge base with Markdown support.",
+    "card": "Main developer of Trilium Notes, a knowledge base.",
     "url": "",
     "image": "https://avatars.githubusercontent.com/u/21236836?v=4",
     "email": "contact@eliandoran.me",
@@ -4697,7 +4697,7 @@
     "last_name": "Rusev",
     "aliases": [],
     "slug": "emanuil-rusev",
-    "card": "Creator of the Parsedown parser and the Nota notes app, and co-founder of Caret.io.",
+    "card": "Creator of the Parsedown parser and the Nota notes app.",
     "url": "https://erusev.com/",
     "image": "https://avatars.githubusercontent.com/u/184170?v=4",
     "github_id": "erusev",
@@ -4725,7 +4725,7 @@
     "last_name": "De Silva",
     "aliases": [],
     "slug": "emma-de-silva",
-    "card": "Creator of HydePHP, a Laravel static site generator for Markdown. PHP developer in Malmö.",
+    "card": "Creator of HydePHP, a Laravel static site generator for Markdown.",
     "url": "https://emma.desilva.se/",
     "image": "/media/people/emma-de-silva.jpg",
     "github_id": "emmadesilva",
@@ -4757,7 +4757,7 @@
       "Ender-Wang"
     ],
     "slug": "ender-wang",
-    "card": "Creator of EdgeMark, a Markdown notes panel for the Mac. Also makes Swifka and Remmich.",
+    "card": "Creator of EdgeMark, a Markdown notes panel for the Mac.",
     "url": "https://github.com/Ender-Wang",
     "image": "/media/people/ender-wang.jpg",
     "github_id": "Ender-Wang",
@@ -4784,7 +4784,7 @@
     "last_name": "Li",
     "aliases": [],
     "slug": "eric-li",
-    "card": "Creator of Scratch, an offline-first Markdown notes app. Designer and developer in Brooklyn.",
+    "card": "Creator of Scratch, an offline-first Markdown notes app.",
     "url": "https://www.ericli.io/",
     "email": "hi@ericli.io",
     "image": "/media/people/eric-li.jpg",
@@ -4813,7 +4813,7 @@
     "last_name": "Lu",
     "aliases": [],
     "slug": "eric-lu",
-    "card": "Developer of Writer Plus, a Markdown writing app for Android. Based in Beijing.",
+    "card": "Developer of Writer Plus, a Markdown writing app for Android.",
     "url": "",
     "image": "",
     "github_id": "easy4u",
@@ -4842,7 +4842,7 @@
       "silver"
     ],
     "slug": "erica-xu",
-    "card": "Co-founder of Obsidian, a notes app built on plain Markdown files. Studied at Waterloo.",
+    "card": "Co-founder of Obsidian, a notes app built on plain Markdown files.",
     "url": "https://ericaxu.com/",
     "email": "iam@ericaxu.com",
     "image": "https://obsidian.md/images/team/silver.jpg",
@@ -4867,7 +4867,7 @@
     "last_name": "Michelson",
     "aliases": [],
     "slug": "erik-michelson",
-    "card": "Core developer of HedgeDoc, a self-hosted Markdown editor for writing together.",
+    "card": "Core developer of HedgeDoc, a shared Markdown editor.",
     "url": "https://erik.michelson.eu/",
     "image": "https://avatars.githubusercontent.com/u/52606896?v=4",
     "github_id": "ErikMichelson",
@@ -4896,7 +4896,7 @@
     "last_name": "Spampinato",
     "aliases": [],
     "slug": "fabio-spampinato",
-    "card": "Creator of Notable, a Markdown notes app. Software engineer at Meta in London.",
+    "card": "Creator of Notable, a Markdown notes app.",
     "url": "https://fabiospampinato.com/",
     "email": "fabio@notable.app",
     "image": "/media/people/fabio-spampinato.jpg",
@@ -4929,7 +4929,7 @@
       "linuz90"
     ],
     "slug": "fabrizio-rinaldi",
-    "card": "Creator of Cogito, a minimal Mac app for Markdown files. Also co-founded Typefully.",
+    "card": "Creator of Cogito, a minimal Mac app for Markdown files.",
     "url": "https://fabrizio.so/",
     "image": "https://www.fabrizio.so/_next/static/immutable/media/avatar.1u1-zo13wv3v0.jpeg",
     "x_id": "linuz90",
@@ -4956,7 +4956,7 @@
     "last_name": "Cheung",
     "aliases": [],
     "slug": "fisker-cheung",
-    "card": "Core maintainer of Prettier, a code formatter that also formats Markdown.",
+    "card": "Core maintainer of Prettier, which formats Markdown.",
     "url": "https://fiskercheung.com/",
     "image": "/media/people/fisker-cheung.jpg",
     "github_id": "fisker",
@@ -5012,7 +5012,7 @@
       "garyniemen"
     ],
     "slug": "gary-niemen",
-    "card": "Helped open source TechDocs, the part of Backstage that builds docs from Markdown.",
+    "card": "Helped open source TechDocs, Backstage's Markdown docs.",
     "image": "https://avatars.githubusercontent.com/u/65337273?v=4",
     "linkedin_id": "garyniemen",
     "github_id": "garyniemen",
@@ -5037,7 +5037,7 @@
     "last_name": "Browning",
     "aliases": [],
     "slug": "george-browning",
-    "card": "Creator of Curio, a Mac notebook app that supports Markdown. Founder of Zengobi, building Curio since 2002.",
+    "card": "Creator of Curio, a Mac notebook app that supports Markdown.",
     "url": "",
     "state": "active",
     "source": "organizations/zengobi",
@@ -5063,7 +5063,7 @@
       "geraldb"
     ],
     "slug": "gerald-bauer",
-    "card": "Creator of the Awesome Markdown Editors list and others at Mundi Mark.",
+    "card": "Creator of the Awesome Markdown Editors list.",
     "url": "https://mundimark.github.io/",
     "image": "/media/people/gerald-bauer.jpg",
     "x_id": "geraldbauer",
@@ -5090,7 +5090,7 @@
     "last_name": "Esposito",
     "aliases": [],
     "slug": "gianluca-esposito",
-    "card": "Creator of Portable Markdown, a format that keeps text and layout in one file.",
+    "card": "Creator of Portable Markdown, a document format.",
     "url": "https://www.esposi.to",
     "image": "/media/people/gianluca-esposito.jpg",
     "github_id": "gesposito",
@@ -5115,7 +5115,7 @@
     "last_name": "Verheijke",
     "aliases": [],
     "slug": "gijs-verheijke",
-    "card": "Creator of Markjason, a Mac editor for Markdown and JSON. Entrepreneur in Singapore.",
+    "card": "Creator of Markjason, a Mac editor for Markdown and JSON.",
     "url": "https://www.gijsverheijke.com/",
     "image": "/media/people/gijs-verheijke.jpg",
     "linkedin_id": "gverheijke",
@@ -5143,7 +5143,7 @@
       "iamgio"
     ],
     "slug": "giorgio-garofalo",
-    "card": "Creator of Quarkdown, which adds functions and page layout to Markdown.",
+    "card": "Creator of Quarkdown, for typesetting with Markdown.",
     "url": "https://iamgio.eu/",
     "image": "https://avatars.githubusercontent.com/u/16124324?v=4",
     "github_id": "iamgio",
@@ -5175,7 +5175,7 @@
     "last_name": "Di Gregorio",
     "aliases": [],
     "slug": "giovanni-di-gregorio",
-    "card": "Creator of Finis, a book-writing app that stores chapters as Markdown.",
+    "card": "Creator of Finis, for writing books in Markdown.",
     "url": "https://www.linkedin.com/in/giovannidigregorio",
     "image": "https://avatars.githubusercontent.com/u/315168?v=4",
     "github_id": "shaithana",
@@ -5206,7 +5206,7 @@
       "bahdotsh"
     ],
     "slug": "gokul",
-    "card": "Creator of Blogr and mdterm, terminal tools for Markdown blogs and files.",
+    "card": "Creator of Blogr and mdterm, terminal Markdown tools.",
     "url": "https://gokuls.in/",
     "image": "https://avatars.githubusercontent.com/u/26796930?v=4",
     "github_id": "bahdotsh",
@@ -5230,7 +5230,7 @@
     "last_name": "Santner",
     "aliases": [],
     "slug": "gregor-santner",
-    "card": "Creator of Markor, a Markdown editor for Android. Developer in Austria who blogs about Linux and Android.",
+    "card": "Creator of Markor, a Markdown editor for Android.",
     "url": "https://gsantner.net/",
     "image": "",
     "github_id": "gsantner",
@@ -5259,7 +5259,7 @@
       "gamosoft"
     ],
     "slug": "guillermo-villar",
-    "card": "Creator of NoteDiscovery, a self-hosted Markdown knowledge base. Developer in Madrid, known as Gamosoft.",
+    "card": "Creator of NoteDiscovery, a self-hosted Markdown knowledge base.",
     "url": "https://www.gamosoft.com/",
     "image": "",
     "github_id": "gamosoft",
@@ -5289,7 +5289,7 @@
       "mansuiki"
     ],
     "slug": "gyeongtaek-kim",
-    "card": "Founder of Kuku, a Markdown editor for macOS with an AI agent. Based in Seoul.",
+    "card": "Founder of Kuku, a Markdown editor for macOS with an AI agent.",
     "url": "https://www.kuku.mom/",
     "image": "",
     "github_id": "mansuiki",
@@ -5318,7 +5318,7 @@
     "last_name": "",
     "aliases": [],
     "slug": "hacksalot",
-    "card": "Creator of HackMyResume, a résumé builder that exports to Markdown and more.",
+    "card": "Creator of HackMyResume, which exports to Markdown.",
     "url": "https://github.com/hacksalot",
     "image": "https://avatars.githubusercontent.com/u/8078272?v=4",
     "github_id": "hacksalot",
@@ -5341,7 +5341,7 @@
     "last_name": "Ramsl",
     "aliases": [],
     "slug": "hans-martin-ramsl",
-    "card": "Author of Markdown 101, a short introduction to Markdown. Comes with a long list of links.",
+    "card": "Author of Markdown 101, a short introduction to Markdown.",
     "url": "",
     "state": "active",
     "source": "c:\notes",
@@ -5362,7 +5362,7 @@
     "last_name": "Hasanli",
     "aliases": [],
     "slug": "hasan-hasanli",
-    "card": "Creator of Metn, a native Mac Markdown editor. Software developer in Warsaw.",
+    "card": "Creator of Metn, a native Mac Markdown editor.",
     "url": "https://bolm.app/",
     "image": "/media/people/hasan-hasanli.jpg",
     "email": "gasanello@gmail.com",
@@ -5392,7 +5392,7 @@
       "nathanlesage"
     ],
     "slug": "hendrik-erz",
-    "card": "Creator of Zettlr, a Markdown editor for academic writing. Postdoctoral researcher at GESIS.",
+    "card": "Creator of Zettlr, a Markdown editor for academic writing.",
     "url": "https://www.hendrik-erz.de/",
     "image": "/media/people/hendrik-erz.jpg",
     "github_id": "nathanlesage",
@@ -5424,7 +5424,7 @@
       "hbroek"
     ],
     "slug": "henry-van-den-broek",
-    "card": "Creator of wako, a self-hosted Markdown wiki in one Go binary. Also makes the Reken framework.",
+    "card": "Creator of wako, a self-hosted Markdown wiki in one Go binary.",
     "url": "https://www.henryvandenbroek.com/",
     "image": "https://avatars.githubusercontent.com/u/17624088?v=4",
     "github_id": "hbroek",
@@ -5447,7 +5447,7 @@
     "last_name": "Bowie",
     "aliases": [],
     "slug": "herb-bowie",
-    "card": "Creator of Notenik, a Mac notes app with Markdown and structured fields. Based in Seattle.",
+    "card": "Creator of Notenik, a Mac notes app with Markdown.",
     "url": "https://hbowie.net/",
     "email": "herb@hbowie.net",
     "image": "/media/people/herb-bowie.jpg",
@@ -5476,7 +5476,7 @@
     "last_name": "Tanabe",
     "aliases": [],
     "slug": "hideaki-tanabe",
-    "card": "Creator of Markdown Live Preview, a free online Markdown editor. Developer in Japan.",
+    "card": "Creator of Markdown Live Preview, a free online Markdown editor.",
     "url": "https://kaihatsubu.com/",
     "image": "https://avatars.githubusercontent.com/u/14134?v=4",
     "github_id": "tanabe",
@@ -5503,7 +5503,7 @@
       "h3p"
     ],
     "slug": "hilthart-pedersen",
-    "card": "Creator of Neon Vision Editor, for code and Markdown on Apple devices.",
+    "card": "Creator of Neon Vision Editor, for code and Markdown.",
     "url": "https://h3p.me",
     "image": "/media/people/hilthart-pedersen.jpg",
     "github_id": "h3pdesign",
@@ -5557,7 +5557,7 @@
     "last_name": "Chen",
     "aliases": [],
     "slug": "ian-chen",
-    "card": "Creator of Yiana Writer, a Markdown editor for macOS. Software engineer from Singapore.",
+    "card": "Creator of Yiana Writer, a Markdown editor for macOS.",
     "url": "https://www.linkedin.com/in/ianchen83/",
     "linkedin_id": "ianchen83",
     "country": "Singapore",
@@ -5582,7 +5582,7 @@
       "2b3pro"
     ],
     "slug": "ian-shen",
-    "card": "Creator of the Roam Research MCP server and the Roam Markdown Cheatsheet.",
+    "card": "Creator of the Roam Markdown Cheatsheet and an MCP server.",
     "url": "https://github.com/2b3pro",
     "image": "/media/people/ian-shen.jpg",
     "github_id": "2b3pro",
@@ -5609,7 +5609,7 @@
       "Iko-jdr"
     ],
     "slug": "iko",
-    "card": "Creator of Pixel and Paper, for laying out print pages with Markdown and CSS.",
+    "card": "Creator of Pixel and Paper, for print pages in Markdown.",
     "url": "https://www.ateliereffe.com/",
     "image": "https://cdn.masto.host/mastodondesign/accounts/avatars/114/632/999/497/715/578/original/60cf0239d57b4797.jpg",
     "email": "contact@ateliereffe.com",
@@ -5640,7 +5640,7 @@
       "I7T5"
     ],
     "slug": "ina-tang",
-    "card": "Creator of Edmund, a native macOS Markdown editor with live preview. Computer science student.",
+    "card": "Creator of Edmund, a native macOS Markdown editor.",
     "url": "https://i7t5.com",
     "image": "https://avatars.githubusercontent.com/u/105357663?v=4",
     "github_id": "I7T5",
@@ -5670,7 +5670,7 @@
       "soaple"
     ],
     "slug": "inje-lee",
-    "card": "Creator of MarkSlides, a web app that turns Markdown into slides. Founder of Hottest Lab.",
+    "card": "Creator of MarkSlides, a web app that turns Markdown into slides.",
     "url": "https://www.soaple.io/",
     "image": "https://avatars.githubusercontent.com/u/34570624?v=4",
     "email": "inje@soaple.io",
@@ -5701,7 +5701,7 @@
     "last_name": "Muse",
     "aliases": [],
     "slug": "isaac-muse",
-    "card": "Creator of PyMdown Extensions and a maintainer of Python-Markdown.",
+    "card": "Creator of PyMdown Extensions for Python-Markdown.",
     "url": "https://github.com/facelessuser",
     "image": "https://avatars.githubusercontent.com/u/1055125?v=4",
     "github_id": "facelessuser",
@@ -5729,7 +5729,7 @@
       "Iztok Strzinar"
     ],
     "slug": "iztok-strzinar",
-    "card": "Creator of Writemonkey, a distraction-free writing app with Markdown.",
+    "card": "Creator of Writemonkey, a writing app with Markdown.",
     "url": "https://writemonkey.com/",
     "image": "https://avatars.githubusercontent.com/u/4973443?v=4",
     "github_id": "writemonkey",
@@ -5758,7 +5758,7 @@
       "jaap-karssenberg"
     ],
     "slug": "jaap-karssenberg",
-    "card": "Creator of Zim, a desktop wiki that keeps notes as plain text files. Engineer at ASML.",
+    "card": "Creator of Zim, a desktop wiki that keeps notes as plain text files.",
     "url": "https://github.com/jaap-karssenberg",
     "image": "https://avatars.githubusercontent.com/jaap-karssenberg",
     "github_id": "jaap-karssenberg",
@@ -5787,7 +5787,7 @@
     "last_name": "Blevins",
     "aliases": [],
     "slug": "jason-blevins",
-    "card": "Creator of markdown-mode for Emacs, author of its guide, and economics professor.",
+    "card": "Creator of markdown-mode for Emacs and its guide.",
     "url": "https://jblevins.org/",
     "image": "https://avatars.githubusercontent.com/u/12706530?v=4",
     "email": "blevins.141@osu.edu",
@@ -5853,7 +5853,7 @@
       "j2avery"
     ],
     "slug": "jeff-avery",
-    "card": "Computer science professor who reviewed Markdown editors for course notes.",
+    "card": "Professor who reviewed Markdown editors.",
     "organizations": [
       "university-of-waterloo"
     ],
@@ -5885,7 +5885,7 @@
       "Wordius"
     ],
     "slug": "jeff-porter",
-    "card": "Creator of The Markdown Handbook and a journalist who writes in Markdown.",
+    "card": "Creator of The Markdown Handbook and a journalist.",
     "url": "https://wordius.com/",
     "image": "https://avatars.githubusercontent.com/u/1343791?v=4",
     "github_id": "Wordius",
@@ -5911,7 +5911,7 @@
     "last_name": "Howard",
     "aliases": [],
     "slug": "jeremy-howard",
-    "card": "Author of the llms.txt proposal and co-founder of Answer.AI. Founding researcher at fast.ai.",
+    "card": "Author of the llms.txt proposal and co-founder of Answer.AI.",
     "url": "https://jeremy.fast.ai/",
     "image": "https://jeremy.fast.ai/images/jeremy.jpg",
     "mastodon": "https://sigmoid.social/@jh",
@@ -5938,7 +5938,7 @@
     "last_name": "Grosjean",
     "aliases": [],
     "slug": "jesse-grosjean",
-    "card": "Creator of WriteRoom, a full-screen Mac writing app that uses Markdown.",
+    "card": "Creator of WriteRoom, a Mac writing app with Markdown.",
     "url": "https://www.hogbaysoftware.com/",
     "image": "https://avatars.githubusercontent.com/u/21868?v=4",
     "github_id": "jessegrosjean",
@@ -5967,7 +5967,7 @@
       "joelbqz"
     ],
     "slug": "joelbqz",
-    "card": "Creator of Writer Computer, a Markdown editor for macOS. Freelance designer and developer.",
+    "card": "Creator of Writer Computer, a Markdown editor for macOS.",
     "url": "https://github.com/joelbqz",
     "image": "https://avatars.githubusercontent.com/u/19965325?v=4",
     "github_id": "joelbqz",
@@ -5992,7 +5992,7 @@
     "last_name": "Cutych",
     "aliases": [],
     "slug": "johan-cutych",
-    "card": "Co-founder of Kanwas, a team workspace that stores everything as Markdown.",
+    "card": "Co-founder of Kanwas, a shared Markdown workspace.",
     "url": "",
     "image": "/media/people/johan-cutych.jpg",
     "github_id": "johancutych",
@@ -6049,7 +6049,7 @@
       "jkrush"
     ],
     "slug": "john-kreisher",
-    "card": "Creator of Wrangle, a Mac Markdown editor for working with AI agents.",
+    "card": "Creator of Wrangle, a Markdown editor for AI work.",
     "url": "https://jkrush.dev",
     "image": "https://avatars.githubusercontent.com/u/22059594?v=4",
     "github_id": "J-Krush",
@@ -6108,7 +6108,7 @@
     "last_name": "Barnes",
     "aliases": [],
     "slug": "jonathan-barnes",
-    "card": "Creator of MD Studio, a free desktop Markdown editor. Full-stack developer and agency founder.",
+    "card": "Creator of MD Studio, a free desktop Markdown editor.",
     "url": "https://www.jonbarnes.dev/",
     "country": "United States",
     "state": "active",
@@ -6130,7 +6130,7 @@
     "last_name": "Kienzle",
     "aliases": [],
     "slug": "jonathan-kienzle",
-    "card": "Co-founder of Nuclino, a team workspace that imports and exports Markdown.",
+    "card": "Co-founder of Nuclino, which exports Markdown.",
     "url": "",
     "image": "/media/people/jonathan-kienzle.jpg",
     "linkedin_id": "jonathan-kienzle-7a68a378",
@@ -6157,7 +6157,7 @@
     "last_name": "Phillips",
     "aliases": [],
     "slug": "jordan-phillips",
-    "card": "Co-founder of Alloy, which makes Amplenote, a notes app with Markdown import.",
+    "card": "Co-founder of Amplenote, which imports Markdown.",
     "url": "",
     "image": "/media/people/jordan-phillips.jpg",
     "github_id": "jordoh",
@@ -6183,7 +6183,7 @@
     "last_name": "Pedroso",
     "aliases": [],
     "slug": "jorge-pedroso",
-    "card": "Co-creator of Byword, a Markdown editor for Mac, iPhone, and iPad. Founder of Metaclassy.",
+    "card": "Co-creator of Byword, a Markdown editor for Mac, iPhone, and iPad.",
     "url": "https://metaclassy.com/",
     "image": "https://david-sparks.squarespace.com/static/5008676d84aeae82b8acdd8c/500867d2e4b06f363737209e/500867d5e4b06f3637373853/1316145250467/1000w",
     "x_id": "jpedroso",
@@ -6210,7 +6210,7 @@
     "last_name": "Pearson",
     "aliases": [],
     "slug": "joseph-pearson",
-    "card": "Creator of Mud, a Markdown viewer for macOS. Other apps include Libby, the library app.",
+    "card": "Creator of Mud, a Markdown viewer for macOS.",
     "url": "https://apps.josephpearson.org",
     "image": "https://avatars.githubusercontent.com/u/900?v=4",
     "github_id": "joseph",
@@ -6237,7 +6237,7 @@
       "Shpigford"
     ],
     "slug": "josh-pigford",
-    "card": "Creator of Clearly, a native Markdown editor for Mac and iPhone.",
+    "card": "Creator of Clearly, a Markdown editor for Mac and iPhone.",
     "url": "https://joshpigford.com/",
     "image": "https://avatars.githubusercontent.com/u/35243?v=4",
     "github_id": "Shpigford",
@@ -6264,7 +6264,7 @@
       "panterarocks49"
     ],
     "slug": "joshua-brown",
-    "card": "Co-founder and CTO of Roam Research, an outliner for linked notes.",
+    "card": "Co-founder and CTO of Roam Research, a notes outliner.",
     "github_id": "panterarocks49",
     "image": "https://avatars.githubusercontent.com/u/23647837?v=4",
     "linkedin_id": "joshua-brown-44412210a",
@@ -6291,7 +6291,7 @@
     "last_name": "Montag",
     "aliases": [],
     "slug": "josias-montag",
-    "card": "Founder of Lunaweb, which makes CloudConvert, a converter that handles Markdown.",
+    "card": "Founder of CloudConvert, which converts Markdown.",
     "url": "https://www.lunaweb.de/",
     "image": "/media/people/josias-montag.jpg",
     "linkedin_id": "josiasmontag",
@@ -6319,7 +6319,7 @@
     "last_name": "Sato",
     "aliases": [],
     "slug": "junichi-sato",
-    "card": "Creator of Kosshi, an outliner for Apple devices with Markdown formatting. Runs Shirokuma MAKE in Japan.",
+    "card": "Creator of Kosshi, an outliner for Apple devices with Markdown formatting.",
     "url": "https://shirokumamake.com/about",
     "email": "junichi@shirokumamake.com",
     "country": "Japan",
@@ -6344,7 +6344,7 @@
     "last_name": "Mayer",
     "aliases": [],
     "slug": "justin-mayer",
-    "card": "Lead maintainer of Pelican, a Python static site generator for Markdown.",
+    "card": "Lead maintainer of Pelican, which builds sites from Markdown.",
     "url": "https://justinmayer.com/",
     "image": "https://avatars.githubusercontent.com/u/1503700?v=4",
     "github_id": "justinmayer",
@@ -6371,7 +6371,7 @@
     "last_name": "Pot",
     "aliases": [],
     "slug": "justin-pot",
-    "card": "Editor of Learning Markdown and author of Wired's How to Use Markdown.",
+    "card": "Editor of Learning Markdown and a tech writer.",
     "url": "https://justinpot.com/",
     "image": "https://cdn.bsky.app/img/avatar/plain/did:plc:ppt4dvvtdbpoaac6pofdsnit/bafkreihmckgi3wiovtqo33jqvcwgtauhnrr4ot24nku7l4w25ksebpzehi",
     "bsky_id": "justinpot.com",
@@ -6395,7 +6395,7 @@
     "last_name": "Stach",
     "aliases": [],
     "slug": "justin-stach",
-    "card": "Creator of Markset, which previews Markdown files in the Mac Finder. Based in London.",
+    "card": "Creator of Markset, which previews Markdown files in the Mac Finder.",
     "url": "https://justin.stach.uk/",
     "image": "/media/people/justin-stach.jpg",
     "email": "hello@stach.ltd",
@@ -6424,7 +6424,7 @@
       "SidhuK"
     ],
     "slug": "karat-sidhu",
-    "card": "Creator of Glyph, a local-first Markdown notes app for the Mac. Biochemist in Vermont.",
+    "card": "Creator of Glyph, a local-first Markdown notes app for the Mac.",
     "url": "https://karat.rbind.io/",
     "image": "/media/people/karat-sidhu.jpg",
     "github_id": "SidhuK",
@@ -6453,7 +6453,7 @@
       "knagis"
     ],
     "slug": "karlis-gangis",
-    "card": "Creator of CommonMark.NET and one of the authors of cmark. Software architect and developer.",
+    "card": "Creator of CommonMark.NET and one of the authors of cmark.",
     "url": "https://github.com/knagis",
     "image": "/media/people/karlis-gangis.jpg",
     "linkedin_id": "karlisgangis",
@@ -6478,7 +6478,7 @@
     "last_name": "Bram",
     "aliases": [],
     "slug": "kat-bram",
-    "card": "Co-founder of Caret.io, which makes the Caret Markdown editor. Worked on it from mid-2015.",
+    "card": "Co-founder of Caret.io, which makes the Caret Markdown editor.",
     "url": "",
     "image": "https://caret.io/team-square/k-fb.jpg",
     "state": "active",
@@ -6505,7 +6505,7 @@
       "Kathi"
     ],
     "slug": "katharina-linnenkugel",
-    "card": "Runs community at Zensical, which makes a site generator for Markdown docs.",
+    "card": "Runs community at Zensical, for Markdown docs sites.",
     "url": "https://zensical.org/about/team/",
     "image": "https://zensical.org/assets/team/kathi.jpg",
     "city": "Cologne",
@@ -6529,7 +6529,7 @@
     "last_name": "Quirk",
     "aliases": [],
     "slug": "kev-quirk",
-    "card": "Creator of Pure Blog, a small blogging system built on Markdown files.",
+    "card": "Creator of Pure Blog, a blogging system for Markdown.",
     "url": "https://kevquirk.com/",
     "image": "https://avatars.githubusercontent.com/u/16818377?v=4",
     "github_id": "kevquirk",
@@ -6557,7 +6557,7 @@
       "KevinHosey"
     ],
     "slug": "kevin-hosey",
-    "card": "DevOps engineer at Tiptap, a text editor framework with Markdown support.",
+    "card": "DevOps engineer at Tiptap, an editor framework.",
     "url": "https://kevinhosey.com/",
     "image": "https://avatars.githubusercontent.com/u/33280637?v=4",
     "email": "mail@kevinhosey.com",
@@ -6585,7 +6585,7 @@
     "last_name": "Kennedy",
     "aliases": [],
     "slug": "kevin-kennedy",
-    "card": "Creator of Rocin, a terminal writing app that keeps plain Markdown files.",
+    "card": "Creator of Rocin, a terminal Markdown writing app.",
     "url": "https://github.com/Ganymede-Lab",
     "image": "/media/people/kevin-kennedy.jpg",
     "github_id": "Ganymede-Lab",
@@ -6609,7 +6609,7 @@
     "last_name": "Hussain",
     "aliases": [],
     "slug": "khaja-hussain",
-    "card": "Creator of MarkdownViewer, a free web app to read, edit, and convert Markdown. .NET and Azure developer in Vancouver.",
+    "card": "Creator of MarkdownViewer, a free web app to read, edit, and convert Markdown.",
     "url": "",
     "image": "",
     "linkedin_id": "khajahussain2",
@@ -6637,7 +6637,7 @@
       "onmyway133"
     ],
     "slug": "khoa-pham",
-    "card": "Creator of Notemall, a Mac notes app that keeps plain Markdown files.",
+    "card": "Creator of Notemall, a Markdown notes app for the Mac.",
     "url": "https://onmyway133.com/",
     "email": "onmyway133@gmail.com",
     "github_id": "onmyway133",
@@ -6671,7 +6671,7 @@
       "kyaso"
     ],
     "slug": "kirthihan-yasotharan",
-    "card": "Developer on Zettlr, a Markdown editor for academic writing. Also co-writes Bits&Volts.",
+    "card": "Developer on Zettlr, a Markdown editor for academic writing.",
     "url": "https://bitsandvolts.org/",
     "email": "contact@bitsandvolts.org",
     "image": "/media/people/kirthihan-yasotharan.jpg",
@@ -6697,7 +6697,7 @@
     "last_name": "Ujjawal",
     "aliases": [],
     "slug": "kumar-ujjawal",
-    "card": "Creator of Aster, a Markdown editor written in Rust. Committer on Apache DataFusion.",
+    "card": "Creator of Aster, a Markdown editor written in Rust.",
     "url": "https://github.com/kumarUjjawal",
     "image": "https://avatars.githubusercontent.com/u/10569915?v=4",
     "github_id": "kumarUjjawal",
@@ -6722,7 +6722,7 @@
     "last_name": "Cook",
     "aliases": [],
     "slug": "kyle-cook",
-    "card": "Creator of Web Dev Simplified and its Markdown crash course and cheat sheet.",
+    "card": "Creator of Web Dev Simplified's Markdown Crash Course.",
     "url": "https://webdevsimplified.com/",
     "image": "/media/people/kyle-cook.jpg",
     "email": "kyle@webdevsimplified.com",
@@ -6750,7 +6750,7 @@
     "last_name": "Chang",
     "aliases": [],
     "slug": "laeyoung-chang",
-    "card": "Co-creator of MarkSlides, a web app that turns Markdown into slides.",
+    "card": "Co-creator of MarkSlides, which makes Markdown slides.",
     "url": "https://laeyoung.com/",
     "image": "https://avatars.githubusercontent.com/u/1391299?v=4",
     "email": "gadise@gmail.com",
@@ -6777,7 +6777,7 @@
     "last_name": "Cozic",
     "aliases": [],
     "slug": "laurent-cozic",
-    "card": "Creator of Joplin, an open source Markdown notes app. Developer in London.",
+    "card": "Creator of Joplin, an open source Markdown notes app.",
     "url": "https://github.com/laurent22",
     "image": "/media/people/laurent-cozic.jpg",
     "github_id": "laurent22",
@@ -6804,7 +6804,7 @@
       "laurmaedje"
     ],
     "slug": "laurenz-maedje",
-    "card": "Founder and CTO of Typst, a markup-based typesetting system. Based in Berlin.",
+    "card": "Founder and CTO of Typst, a markup-based typesetting system.",
     "url": "https://laurmaedje.github.io/",
     "image": "https://avatars.githubusercontent.com/u/17899797?v=4",
     "email": "laurmaedje@gmail.com",
@@ -6832,7 +6832,7 @@
     "last_name": "Sharma",
     "aliases": [],
     "slug": "lavneet-sharma",
-    "card": "Creator of VB Notes, a notes app that keeps plain Markdown files. Founder of Ramarya.",
+    "card": "Creator of VB Notes, a notes app that keeps plain Markdown files.",
     "url": "https://lavneet.com/about",
     "email": "lavneet@ramarya.com",
     "image": "/media/people/lavneet-sharma.jpg",
@@ -6864,7 +6864,7 @@
       "leemills83"
     ],
     "slug": "lee-mills",
-    "card": "Led the community for Backstage, whose TechDocs builds docs from Markdown.",
+    "card": "Led the community for Backstage, which has Markdown docs.",
     "image": "/media/people/lee-mills.jpg",
     "linkedin_id": "leeam",
     "github_id": "leemills83",
@@ -6886,7 +6886,7 @@
     "first_name": "Lewpen",
     "last_name": "Kinross-Skeels",
     "slug": "lewpen-kinross-skeels",
-    "card": "Creator of markdown.org, a Markdown syntax guide with free online tools. Engineer in the UK.",
+    "card": "Creator of markdown.org, a Markdown syntax guide with free online tools.",
     "url": "https://lewpen.com/",
     "email": "hello@lewpen.com",
     "linkedin_id": "lewpen-kinross-skeels-6b5471",
@@ -6920,7 +6920,7 @@
     "country": "Germany",
     "state": "active",
     "source": "tools/editorio",
-    "card": "Creator of the Markdown apps Editorio and Valutorio. Software engineer in Frankfurt.",
+    "card": "Creator of the Markdown apps Editorio and Valutorio.",
     "added": "2026-12-24",
     "updated": "2026-12-27",
     "organizations": [],
@@ -6940,7 +6940,7 @@
       "luca-chen198"
     ],
     "slug": "luca-chen",
-    "card": "One of the makers of Nodes, a Markdown writing app for the Mac. Studies at LMU Munich.",
+    "card": "One of the makers of Nodes, a Markdown writing app for the Mac.",
     "url": "https://github.com/luca-chen198",
     "image": "https://avatars.githubusercontent.com/u/120277108?v=4",
     "github_id": "luca-chen198",
@@ -6971,7 +6971,7 @@
       "lucaronin"
     ],
     "slug": "luca-rossi",
-    "card": "Creator of Tolaria, a free, open source app for Markdown knowledge bases.",
+    "card": "Creator of Tolaria, for Markdown knowledge bases.",
     "url": "https://refactoring.fm/",
     "image": "/media/people/luca-rossi.jpg",
     "github_id": "LucaRonin",
@@ -7027,7 +7027,7 @@
       "somas"
     ],
     "slug": "manuel-genoves",
-    "card": "Maintainer of Apostrophe, the GNOME Markdown editor. Spanish physicist and artist turned programmer.",
+    "card": "Maintainer of Apostrophe, the GNOME Markdown editor.",
     "url": "https://gitlab.gnome.org/somas",
     "gitlab": "https://gitlab.gnome.org/somas",
     "state": "active",
@@ -7050,7 +7050,7 @@
     "last_name": "Torrelles",
     "aliases": [],
     "slug": "marc-torrelles",
-    "card": "Creator of Caliu, a local-first Markdown notes app. Software developer in Barcelona.",
+    "card": "Creator of Caliu, a local-first Markdown notes app.",
     "url": "https://marctorrelles.com/",
     "image": "/media/people/marc-torrelles.jpg",
     "email": "hi@marctorrelles.com",
@@ -7081,7 +7081,7 @@
       "MaKammi"
     ],
     "slug": "marco-kammradt",
-    "card": "Creator of Plainva, which keeps notes, databases, and tasks as Markdown.",
+    "card": "Creator of Plainva, a workspace of Markdown files.",
     "url": "https://github.com/MaKammi",
     "image": "https://avatars.githubusercontent.com/u/3381922?v=4",
     "github_id": "MaKammi",
@@ -7109,7 +7109,7 @@
       "maluyckx"
     ],
     "slug": "marco-luyckx",
-    "card": "Contributor to HedgeDoc, a self-hosted Markdown editor for writing together.",
+    "card": "Contributor to HedgeDoc, a shared Markdown editor.",
     "url": "https://marco.luyckx.dev/",
     "image": "https://avatars.githubusercontent.com/u/57415729?v=4",
     "github_id": "maluyckx",
@@ -7138,7 +7138,7 @@
       "SiNTEx"
     ],
     "slug": "marek-vybiral",
-    "card": "Co-founder of Kanwas, a team workspace that stores everything as Markdown.",
+    "card": "Co-founder of Kanwas, a shared Markdown workspace.",
     "url": "https://marekv.com/",
     "image": "/media/people/marek-vybiral.jpg",
     "github_id": "marek-vybiral",
@@ -7169,7 +7169,7 @@
     "last_name": "Popa",
     "aliases": [],
     "slug": "mares-popa",
-    "card": "Creator of HermesMarkdown, a Markdown editor that runs in the browser.",
+    "card": "Creator of HermesMarkdown, a browser Markdown editor.",
     "url": "https://www.marespopa.com/",
     "image": "https://avatars.githubusercontent.com/u/9416513?v=4",
     "linkedin_id": "mares-popa",
@@ -7196,7 +7196,7 @@
     "last_name": "Haverbeke",
     "aliases": [],
     "slug": "marijn-haverbeke",
-    "card": "Creator of CodeMirror, the editor inside Obsidian and many apps, and ProseMirror. Wrote Eloquent JavaScript.",
+    "card": "Creator of CodeMirror, the editor inside Obsidian and many apps, and ProseMirror.",
     "url": "https://marijnhaverbeke.nl/",
     "mastodon": "https://mastodon.social/@marijn",
     "email": "marijn@haverbeke.berlin",
@@ -7221,7 +7221,7 @@
     "last_name": "Hofer",
     "aliases": [],
     "slug": "markus-hofer",
-    "card": "Creator of Mark-us-Down, a small Markdown editor with live preview. Game developer.",
+    "card": "Creator of Mark-us-Down, a small Markdown editor with live preview.",
     "url": "https://markus.hofer.rocks/",
     "image": "https://avatars.githubusercontent.com/u/110910?v=4",
     "linkedin_id": "markushofer",
@@ -7252,7 +7252,7 @@
       "squidfunk"
     ],
     "slug": "martin-donath",
-    "card": "Creator of Material for MkDocs and founder of Zensical, for Markdown docs sites.",
+    "card": "Creator of Material for MkDocs and founder of Zensical.",
     "url": "https://github.com/squidfunk",
     "image": "https://zensical.org/assets/team/martin.jpg",
     "github_id": "squidfunk",
@@ -7284,7 +7284,7 @@
       "reknih"
     ],
     "slug": "martin-haug",
-    "card": "Founder of Typst, a markup-based typesetting system. Builds it in Berlin with Laurenz Mädje.",
+    "card": "Founder of Typst, a markup-based typesetting system.",
     "url": "https://mha.ug/",
     "image": "https://avatars.githubusercontent.com/u/3874949?v=4",
     "email": "mhaug@live.de",
@@ -7315,7 +7315,7 @@
     "last_name": "Koutecký",
     "aliases": [],
     "slug": "martin-koutecky",
-    "card": "Creator of Tine, an outliner that shares Markdown files with Logseq. Researcher in Prague.",
+    "card": "Creator of Tine, a Markdown outliner like Logseq.",
     "url": "https://research.koutecky.name/",
     "image": "/media/people/martin-koutecky.jpg",
     "email": "koutecky@iuuk.mff.cuni.cz",
@@ -7345,7 +7345,7 @@
     "last_name": "Stoeckli",
     "aliases": [],
     "slug": "martin-stoeckli",
-    "card": "Creator of SilentNotes, a private notes app that converts to and from Markdown.",
+    "card": "Creator of SilentNotes, which exports to Markdown.",
     "url": "https://www.martinstoeckli.ch/misc/aboutme.html",
     "image": "/media/people/martin-stoeckli.jpg",
     "github_id": "martinstoeckli",
@@ -7371,7 +7371,7 @@
     "last_name": "Woodward",
     "aliases": [],
     "slug": "martin-woodward",
-    "card": "Member of the CommonMark group who set up Microsoft's GitHub presence.",
+    "card": "Member of the group that runs CommonMark.",
     "url": "https://www.woodwardweb.com/",
     "email": "hello@woodwardweb.com",
     "image": "https://avatars.githubusercontent.com/u/856858?v=4",
@@ -7408,7 +7408,7 @@
       "mfontanini"
     ],
     "slug": "matias-fontanini",
-    "card": "Creator of presenterm, which shows Markdown files as slides in the terminal.",
+    "card": "Creator of presenterm, for Markdown slides in a terminal.",
     "url": "https://github.com/mfontanini",
     "image": "https://avatars.githubusercontent.com/u/969090?v=4",
     "github_id": "mfontanini",
@@ -7435,7 +7435,7 @@
     "last_name": "Cone",
     "aliases": [],
     "slug": "matt-cone",
-    "card": "Creator of the Markdown Guide website and book. Technical writer who also makes JotBird.",
+    "card": "Creator of the Markdown Guide website and book.",
     "url": "https://www.mattcone.com/",
     "image": "https://avatars.githubusercontent.com/u/40424?v=4",
     "linkedin_id": "matthewcone",
@@ -7509,7 +7509,7 @@
     "last_name": "Guay",
     "aliases": [],
     "slug": "matthew-guay",
-    "card": "Author of Zapier's Markdown guide and The Tiny Markdown Course. Co-founder of Reproof.",
+    "card": "Author of Zapier's Markdown guide.",
     "url": "https://techinch.com/",
     "email": "maguay@techinch.com",
     "image": "/media/people/matthew-guay.jpg",
@@ -7541,7 +7541,7 @@
       "MLinder"
     ],
     "slug": "mattias-linder",
-    "card": "Developer at RocketMade Productions, which makes Markdown Heaven.",
+    "card": "Developer at the company behind Markdown Heaven.",
     "url": "",
     "image": "https://avatars.githubusercontent.com/u/123074190?v=4",
     "github_id": "MattiasLinder",
@@ -7569,7 +7569,7 @@
     "last_name": "Brunsfeld",
     "aliases": [],
     "slug": "max-brunsfeld",
-    "card": "Co-founder of Zed, a code editor with Markdown preview. Also created Tree-sitter.",
+    "card": "Co-founder of Zed, a code editor with Markdown preview.",
     "url": "https://zed.dev/team",
     "image": "https://pbs.twimg.com/profile_images/1444927189/251213_556231630500_30901848_31623089_2614946_n_400x400.jpg",
     "linkedin_id": "max-brunsfeld-12528840",
@@ -7599,7 +7599,7 @@
     "last_name": "Phad",
     "aliases": [],
     "slug": "mayuri-phad",
-    "card": "Contributor to HedgeDoc, a self-hosted Markdown editor for writing together.",
+    "card": "Contributor to HedgeDoc, a shared Markdown editor.",
     "url": "https://mayuri.tech/",
     "image": "https://avatars.githubusercontent.com/u/163738104?v=4",
     "github_id": "mayuriphad",
@@ -7626,7 +7626,7 @@
     "last_name": "Almutairi",
     "aliases": [],
     "slug": "meshal-almutairi",
-    "card": "Creator of Cirrus, floating Markdown notes for the Mac. Software engineer in Kuwait.",
+    "card": "Creator of Cirrus, floating Markdown notes for the Mac.",
     "url": "https://meshal.me/",
     "image": "https://avatars.githubusercontent.com/u/17913113?v=4",
     "github_id": "mshll",
@@ -7677,7 +7677,7 @@
     "last_name": "Lapushkin",
     "aliases": [],
     "slug": "mihhail-lapushkin",
-    "card": "Creator of Paper, a minimal Markdown writing app for Apple devices.",
+    "card": "Creator of Paper, a minimal Markdown writing app.",
     "url": "https://mihhail.dev/",
     "image": "https://cdn.awesomeindie.com/users/510/profile-531b30334ce3.webp",
     "github_id": "mihhail-lapushkin",
@@ -7704,7 +7704,7 @@
     "last_name": "Shen",
     "aliases": [],
     "slug": "min-shen",
-    "card": "Co-founder and CTO of Effie, a minimalist writing app that uses Markdown.",
+    "card": "Co-founder and CTO of Effie, a Markdown writing app.",
     "url": "",
     "image": "/media/people/min-shen.jpg",
     "linkedin_id": "tshenmin",
@@ -7733,7 +7733,7 @@
       "bigmacfive"
     ],
     "slug": "minkyu-lee",
-    "card": "Co-creator of Kuku, a local-first Markdown editor for macOS. Works with GyeongTaek Kim.",
+    "card": "Co-creator of Kuku, a local-first Markdown editor for macOS.",
     "url": "",
     "image": "https://avatars.githubusercontent.com/u/28479028?v=4",
     "github_id": "bigmacfive",
@@ -7759,7 +7759,7 @@
       "gnowgi"
     ],
     "slug": "nagarjuna-g",
-    "card": "Creator of nodeBook, a Markdown notebook for building knowledge graphs.",
+    "card": "Creator of nodeBook, a Markdown notebook.",
     "url": "https://www.gnowledge.org/team/nagarjuna-g.html",
     "image": "https://avatars.githubusercontent.com/u/1177117?v=4",
     "email": "nagarjun@gnowledge.org",
@@ -7795,7 +7795,7 @@
       "m-naoki-m"
     ],
     "slug": "naoki-mori",
-    "card": "Creator of FormatArc, browser tools for converting Markdown, JSON, and more.",
+    "card": "Creator of FormatArc, for converting Markdown and more.",
     "url": "https://m-naoki-m.com",
     "image": "https://avatars.githubusercontent.com/u/194503836?v=4",
     "github_id": "m-naoki-m",
@@ -7828,7 +7828,7 @@
       "faelys"
     ],
     "slug": "natasha-kerensikova",
-    "card": "Author of the C parser that became Sundown, which GitHub used for Markdown. Wrote it as Upskirt in 2009.",
+    "card": "Author of the C parser that became Sundown, which GitHub used for Markdown.",
     "url": "https://fossil.instinctive.eu/",
     "github_id": "faelys",
     "state": "active",
@@ -7849,7 +7849,7 @@
     "last_name": "Lee",
     "aliases": [],
     "slug": "nate-lee",
-    "card": "Co-founder of Effie, a minimalist writing app that uses Markdown. From Shanghai.",
+    "card": "Co-founder of Effie, a minimalist writing app that uses Markdown.",
     "url": "",
     "image": "/media/people/nate-lee.jpg",
     "linkedin_id": "nateleex",
@@ -7874,7 +7874,7 @@
     "last_name": "Sobo",
     "aliases": [],
     "slug": "nathan-sobo",
-    "card": "Co-founder and CEO of Zed, a code editor with Markdown preview. Led GitHub's Atom team.",
+    "card": "Co-founder and CEO of Zed, a code editor with Markdown preview.",
     "url": "https://zed.dev/team",
     "image": "/media/people/nathan-sobo.jpg",
     "linkedin_id": "nathan-sobo-92b46720",
@@ -7903,7 +7903,7 @@
       "spladug"
     ],
     "slug": "neil-williams",
-    "card": "Maintainer of Snudown, Reddit's Markdown parser, from 2012 to 2015.",
+    "card": "Maintained Snudown, Reddit's Markdown parser.",
     "url": "https://spladug.net/",
     "image": "/media/people/neil-williams.jpg",
     "linkedin_id": "ndwilliams",
@@ -7934,7 +7934,7 @@
       "nwellnhof"
     ],
     "slug": "nick-wellnhofer",
-    "card": "Developer of most of cmark's C library API and its test harness. Maintained libxml2 for years.",
+    "card": "Developer of most of cmark's C library API and its test harness.",
     "url": "https://github.com/nwellnhof",
     "email": "wellnhofer@aevum.de",
     "image": "/media/people/nick-wellnhofer.jpg",
@@ -7963,7 +7963,7 @@
       "Nick"
     ],
     "slug": "nicolas-kick",
-    "card": "Creator of uFocus, a distraction-free writing app for Markdown and Fountain.",
+    "card": "Creator of uFocus, a Markdown and Fountain writing app.",
     "url": "https://desairem.com/wordpress/about/",
     "email": "info@desairem.com",
     "image": "/media/people/nicolas-kick.jpg",
@@ -7996,7 +7996,7 @@
       "Nicolas-Py"
     ],
     "slug": "nicolas-von-mallinckrodt",
-    "card": "Developer of Nodes, a Markdown writing app for the Mac. Runs Werk 42 in Munich.",
+    "card": "Developer of Nodes, a Markdown writing app for the Mac.",
     "url": "https://nicolas-py.github.io/portfolio-m/",
     "image": "https://avatars.githubusercontent.com/u/80885367?v=4",
     "github_id": "Nicolas-Py",
@@ -8026,7 +8026,7 @@
       "tonsky"
     ],
     "slug": "nikita-prokopov",
-    "card": "Creator of the Fira Code font and former engineer at Roam Research. Works in Clojure.",
+    "card": "Creator of Fira Code. Worked on Roam Research.",
     "url": "https://tonsky.me/",
     "image": "https://avatars.githubusercontent.com/u/285292?v=4",
     "github_id": "tonsky",
@@ -8056,7 +8056,7 @@
       "htcni"
     ],
     "slug": "nitin-bartwal",
-    "card": "Developer of Typed and Simple Markdown Editor for Android. Works at Mazze Studios.",
+    "card": "Developer of Typed and Simple Markdown Editor for Android.",
     "url": "https://www.mazzestudios.com/",
     "email": "help@mazzestudios.com",
     "image": "https://avatars.githubusercontent.com/u/17424605?v=4",
@@ -8086,7 +8086,7 @@
       "doctorniz"
     ],
     "slug": "nizar-ismail",
-    "card": "Creator of Mentis, which keeps Markdown notes, PDFs, and drawings as files.",
+    "card": "Creator of Mentis, for Markdown notes, PDFs, and drawings.",
     "url": "",
     "image": "/media/people/nizar-ismail.jpg",
     "email": "niz.ismail@gmail.com",
@@ -8117,7 +8117,7 @@
       "olayway"
     ],
     "slug": "ola-rubaj",
-    "card": "Product engineer on Flowershow, which publishes Markdown as websites.",
+    "card": "Engineer on Flowershow, which publishes Markdown.",
     "url": "https://flowershow.app/people/olayway",
     "image": "https://avatars.githubusercontent.com/olayway",
     "github_id": "olayway",
@@ -8142,7 +8142,7 @@
     "last_name": "Prypin",
     "aliases": [],
     "slug": "oleh-prypin",
-    "card": "Current or past maintainer of MkDocs, which builds docs from Markdown.",
+    "card": "Has helped maintain MkDocs, for Markdown docs sites.",
     "url": "http://pryp.in/",
     "image": "https://avatars.githubusercontent.com/u/371383?v=4",
     "github_id": "oprypin",
@@ -8168,7 +8168,7 @@
     "last_name": "Reichenstein",
     "aliases": [],
     "slug": "oliver-reichenstein",
-    "card": "Founder of Information Architects, which makes iA Writer for Markdown.",
+    "card": "Founder of iA, which makes iA Writer for Markdown.",
     "image": "/media/people/oliver-reichenstein.jpg",
     "linkedin_id": "informationarchitect",
     "threads": "https://www.threads.com/@oreichenstein",
@@ -8202,7 +8202,7 @@
       "oskarkraemer"
     ],
     "slug": "oskar-kraemer",
-    "card": "Creator of Notanic, an infinite-canvas app with Markdown notes. Web developer in Germany.",
+    "card": "Creator of Notanic, an infinite-canvas app with Markdown notes.",
     "url": "https://oskarkraemer.me/",
     "image": "https://avatars.githubusercontent.com/u/42745862?v=4",
     "github_id": "oskarkraemer",
@@ -8230,7 +8230,7 @@
     "last_name": "Coursey",
     "aliases": [],
     "slug": "paco-coursey",
-    "card": "Co-creator of Nextra, for building sites from Markdown, with Shu Ding.",
+    "card": "Co-creator of Nextra, which builds sites from Markdown.",
     "url": "https://paco.me/",
     "email": "p@paco.me",
     "image": "https://avatars.githubusercontent.com/u/34928425?v=4",
@@ -8256,7 +8256,7 @@
     "last_name": "Lühne",
     "aliases": [],
     "slug": "patrick-luehne",
-    "card": "Contributor to HedgeDoc, a self-hosted Markdown editor for writing together.",
+    "card": "Contributor to HedgeDoc, a shared Markdown editor.",
     "url": "https://www.luehne.de/",
     "image": "https://avatars.githubusercontent.com/u/3244280?v=4",
     "github_id": "pluehne",
@@ -8281,7 +8281,7 @@
       "Rugvip"
     ],
     "slug": "patrik-oldsberg",
-    "card": "Core maintainer of Backstage, whose TechDocs builds docs from Markdown.",
+    "card": "Core maintainer of Backstage, which has Markdown docs.",
     "image": "https://avatars.githubusercontent.com/u/4984472?v=4",
     "linkedin_id": "patrik-oldsberg",
     "github_id": "Rugvip",
@@ -8305,7 +8305,7 @@
     "last_name": "Bekerle",
     "aliases": [],
     "slug": "patrizio-bekerle",
-    "card": "Creator of QOwnNotes, an open source Markdown notes app for Nextcloud.",
+    "card": "Creator of QOwnNotes, an open source Markdown notes app.",
     "url": "https://bekerle.com/",
     "image": "https://avatars.githubusercontent.com/u/1798101?v=4",
     "github_id": "pbek",
@@ -8337,7 +8337,7 @@
     "last_name": "Chiu",
     "aliases": [],
     "slug": "paul-chiu",
-    "card": "Creator of Poe, a Markdown editor that runs in the browser. Also makes FitKit for Obsidian.",
+    "card": "Creator of Poe, a Markdown editor that runs in the browser.",
     "url": "https://paulchiu.net/",
     "image": "https://avatars.githubusercontent.com/u/3478672?v=4",
     "github_id": "paulchiu",
@@ -8364,7 +8364,7 @@
     "last_name": "Thurrott",
     "aliases": [],
     "slug": "paul-thurrott",
-    "card": "Writer of The Markdown Book, in progress, and maker of the Typecraft editor. Journalist at Thurrott.com.",
+    "card": "Writer of The Markdown Book, in progress, and maker of the Typecraft editor.",
     "url": "https://www.thurrott.com/",
     "x_id": "thurrott",
     "city": "Lower Macungie",
@@ -8392,7 +8392,7 @@
       "Paweł Grzegorz Leks"
     ],
     "slug": "pawel-leks",
-    "card": "Creator of PilcrowMD, a Markdown reader and editor for Android and Mac.",
+    "card": "Creator of PilcrowMD, a Markdown reader and editor.",
     "url": "",
     "email": "pilcrowmd@gmail.com",
     "image": "/media/people/pawel-leks.jpg",
@@ -8419,7 +8419,7 @@
     "last_name": "Thomaz",
     "aliases": [],
     "slug": "pedro-thomaz",
-    "card": "Creator of Coffee, a native Markdown editor for Mac, iPhone, and iPad.",
+    "card": "Creator of Coffee, a Markdown editor for Apple devices.",
     "url": "https://pedrothomaz.pt/",
     "image": "https://pedrothomaz.pt/assets/img/pedro-thomaz-portrait-night-1120.webp",
     "email": "ola@pedrothomaz.pt",
@@ -8448,7 +8448,7 @@
       "devslovecoffee"
     ],
     "slug": "peter-bokor",
-    "card": "Creator of keycheck, made at acreom, a Markdown knowledge base.",
+    "card": "Creator of keycheck, made at acreom.",
     "url": "https://www.devslovecoffee.com/",
     "image": "https://avatars.githubusercontent.com/u/22456373?v=4",
     "email": "hi@devslovecoffee.com",
@@ -8476,7 +8476,7 @@
     "last_name": "Conrad",
     "aliases": [],
     "slug": "peter-conrad",
-    "card": "Author of Markdown Dreams and a documentation writer. Artist in the San Francisco area.",
+    "card": "Author of Markdown Dreams and a documentation writer.",
     "url": "https://peterconrad.com/",
     "image": "/media/people/peter-conrad.jpg",
     "linkedin_id": "peterconrad",
@@ -8501,7 +8501,7 @@
     "last_name": "Mukhortov",
     "aliases": [],
     "slug": "peter-mukhortov",
-    "card": "Creator of Abyss, a free Markdown editor for Mac, iPhone, and iPad. Engineering manager.",
+    "card": "Creator of Abyss, a free Markdown editor for Mac, iPhone, and iPad.",
     "url": "https://www.mukhortov.com/",
     "github_id": "mukhortov",
     "linkedin_id": "mukhortov",
@@ -8531,7 +8531,7 @@
       "Peter Lewis"
     ],
     "slug": "peter-n-lewis",
-    "card": "Developer of Keyboard Maestro, which can automate Markdown on the Mac.",
+    "card": "Developer of Keyboard Maestro, a Mac automation app.",
     "url": "https://www.stairways.com/main/history",
     "image": "https://files.mastodon.social/accounts/avatars/000/411/451/original/2069019deefa0518.jpg",
     "mastodon": "https://mastodon.social/@PeterNLewis",
@@ -8558,7 +8558,7 @@
     "last_name": "Sydén",
     "aliases": [],
     "slug": "peter-syden",
-    "card": "Creator of Leif, an Apple notes app that keeps plain Markdown files. Works on music and film in Stockholm.",
+    "card": "Creator of Leif, an Apple notes app that keeps plain Markdown files.",
     "url": "https://producing.se/team/",
     "email": "peter@producing.se",
     "city": "Stockholm",
@@ -8586,7 +8586,7 @@
       "massyn"
     ],
     "slug": "phil-massyn",
-    "card": "Creator of mddoco, which turns a folder of Markdown into one document.",
+    "card": "Creator of mddoco, which joins Markdown files.",
     "url": "https://www.massyn.net",
     "image": "/media/people/phil-massyn.jpg",
     "email": "phil.massyn@icloud.com",
@@ -8619,7 +8619,7 @@
       "Philipinho"
     ],
     "slug": "philip-okugbe",
-    "card": "Founder of Docmost, a team wiki that imports and exports Markdown.",
+    "card": "Founder of Docmost, a team wiki that exports Markdown.",
     "url": "",
     "image": "/media/people/philip-okugbe.jpg",
     "github_id": "Philipinho",
@@ -8646,7 +8646,7 @@
     "last_name": "",
     "aliases": [],
     "slug": "purocean",
-    "card": "Developer of Yank Note, a Markdown editor you extend with plugins.",
+    "card": "Developer of Yank Note, an extensible Markdown editor.",
     "url": "https://blog-purocean.vercel.app",
     "image": "https://avatars.githubusercontent.com/u/7115690?v=4",
     "github_id": "purocean",
@@ -8676,7 +8676,7 @@
       "Jocs"
     ],
     "slug": "ran-luo",
-    "card": "Creator of MarkText, an open source Markdown editor. Known as Jocs, a developer in Shanghai.",
+    "card": "Creator of MarkText, an open source Markdown editor.",
     "url": "https://www.jocs.me/",
     "image": "https://avatars.githubusercontent.com/u/9712830?v=4",
     "github_id": "Jocs",
@@ -8703,7 +8703,7 @@
     "last_name": "Bloch",
     "aliases": [],
     "slug": "raul-bloch",
-    "card": "Creator of Dackel, a Markdown editor for the Mac. Also publishes experiments in machine learning.",
+    "card": "Creator of Dackel, a Markdown editor for the Mac.",
     "url": "https://rblch.com/",
     "email": "support@rblch.com",
     "image": "",
@@ -8728,7 +8728,7 @@
     "last_name": "Bhaskaran",
     "aliases": [],
     "slug": "renish-bhaskaran",
-    "card": "Creator of MarkdownPaper, a Markdown reader and editor. Founder of Alpstack Technologies.",
+    "card": "Creator of MarkdownPaper, a Markdown reader and editor.",
     "url": "https://renish.me/",
     "image": "/media/people/renish-bhaskaran.jpg",
     "github_id": "renishb10",
@@ -8757,7 +8757,7 @@
     "last_name": "Siegel",
     "aliases": [],
     "slug": "rich-siegel",
-    "card": "Creator of BBEdit, a Mac text editor with Markdown coloring and preview.",
+    "card": "Creator of BBEdit, a Mac text editor with Markdown.",
     "url": "",
     "image": "https://cdn.bsky.app/img/avatar/plain/did:plc:ynpzfzkymgp2f4ajsnhxzw6x/bafkreih77lgtf7ze62adshdc6jrbzsinnityu6eulw5vrjflb3fkotk2b4",
     "x_id": "siegel",
@@ -8787,7 +8787,7 @@
       "RichardLitt"
     ],
     "slug": "richard-littauer",
-    "card": "Core contributor to unified, the group behind remark for Markdown.",
+    "card": "Core contributor to unified, for Markdown and more.",
     "url": "https://burntfen.com/",
     "email": "richard@burntfen.com",
     "image": "https://avatars.githubusercontent.com/u/910753?v=4",
@@ -8823,7 +8823,7 @@
       "damionx7"
     ],
     "slug": "rohit-sharma",
-    "card": "Creator of Zettel Notes, an Android app that keeps Markdown files. Android developer in India.",
+    "card": "Creator of Zettel Notes, an Android app that keeps Markdown files.",
     "url": "https://thedoc.eu.org/",
     "image": "https://avatars.githubusercontent.com/u/6530843?v=4",
     "github_id": "damionx7",
@@ -8852,7 +8852,7 @@
       "rufuspollock"
     ],
     "slug": "rufus-pollock",
-    "card": "Founder of Flowershow, which publishes Markdown files as websites.",
+    "card": "Founder of Flowershow, which publishes Markdown.",
     "url": "https://flowershow.app/people/rufuspollock",
     "image": "https://avatars.githubusercontent.com/rufuspollock",
     "github_id": "rufuspollock",
@@ -8878,7 +8878,7 @@
     "last_name": "A S",
     "aliases": [],
     "slug": "sahana-a-s",
-    "card": "Developer of Markdown Editor & MD Viewer and the other CosmoVex apps. Based in Udupi, India.",
+    "card": "Developer of Markdown Editor & MD Viewer.",
     "url": "https://cosmovexapps.com/",
     "email": "trionapps@gmail.com",
     "city": "Udupi",
@@ -8905,7 +8905,7 @@
     "last_name": "Shinya",
     "aliases": [],
     "slug": "saita-shinya",
-    "card": "Creator of Bokuchi, an open source Markdown editor built with Tauri. Engineer since 2008.",
+    "card": "Creator of Bokuchi, an open source Markdown editor built with Tauri.",
     "url": "https://shinya.dev/",
     "image": "https://shinya.dev/img/profile.jpg",
     "github_id": "shinya",
@@ -8931,7 +8931,7 @@
       "sermuns"
     ],
     "slug": "samuel-akesson",
-    "card": "Creator of MEREAD, which previews Markdown the way GitHub shows it.",
+    "card": "Creator of MEREAD, for GitHub-style Markdown previews.",
     "url": "https://samake.se",
     "image": "/media/people/samuel-akesson.jpg",
     "github_id": "sermuns",
@@ -8961,7 +8961,7 @@
       "sanjithmsk"
     ],
     "slug": "sanjith-msk",
-    "card": "Developer on AnySlate, which saves AI chats as Markdown documents.",
+    "card": "Developer on AnySlate, which saves AI chats as Markdown.",
     "url": "https://github.com/sanjithmsk",
     "image": "https://avatars.githubusercontent.com/u/46193060?v=4",
     "github_id": "sanjithmsk",
@@ -8986,7 +8986,7 @@
       "Saqlain Abbas"
     ],
     "slug": "saqlain-razee",
-    "card": "Creator of Paperling, a no-setup Markdown reader and editor. Full-stack and AI engineer.",
+    "card": "Creator of Paperling, a no-setup Markdown reader and editor.",
     "url": "https://saqlainabbas.me/",
     "email": "saqlainrazee@gmail.com",
     "image": "https://github.com/Razee4315.png",
@@ -9015,7 +9015,7 @@
     "last_name": "Erle",
     "aliases": [],
     "slug": "schuyler-erle",
-    "card": "Creator of MacDown 3000, a Markdown editor for the Mac. Also co-founded OpenLayers.",
+    "card": "Creator of MacDown 3000, a Markdown editor for the Mac.",
     "url": "https://en.wikipedia.org/wiki/Schuyler_Erle",
     "image": "https://www.ardc.net/wp-content/uploads/schuyler-erle-headshot.png",
     "github_id": "schuyler",
@@ -9095,7 +9095,7 @@
       "trendschau"
     ],
     "slug": "sebastian-schuermanns",
-    "card": "Creator of Typemill, a flat-file CMS for Markdown. Runs Trendschau Digital.",
+    "card": "Creator of Typemill, a flat-file CMS for Markdown.",
     "url": "https://trendschau.net/",
     "image": "https://avatars.githubusercontent.com/u/2714547?v=4",
     "github_id": "trendschau",
@@ -9127,7 +9127,7 @@
       "locodarwin"
     ],
     "slug": "shawn-olson",
-    "card": "Contributes fixes and Linux testing to HelixNotes, a Markdown notes app.",
+    "card": "Contributor to HelixNotes, a Markdown notes app.",
     "url": "",
     "image": "https://gitlab.com/uploads/-/system/user/avatar/10830441/avatar.png?v=1795534981&width=800",
     "linkedin_id": "shawn-olson-cissp-lead-cca-74b14b8",
@@ -9156,7 +9156,7 @@
       "licat"
     ],
     "slug": "shida-li",
-    "card": "Co-founder and CTO of Obsidian, a notes app built on plain Markdown files.",
+    "card": "Co-founder and CTO of Obsidian, a Markdown notes app.",
     "url": "https://obsidian.md/about",
     "image": "https://obsidian.md/images/team/licat.png",
     "state": "active",
@@ -9210,7 +9210,7 @@
     "last_name": "Ding",
     "aliases": [],
     "slug": "shu-ding",
-    "card": "Co-creator of Nextra, for building sites from Markdown, with Paco Coursey.",
+    "card": "Co-creator of Nextra, which builds sites from Markdown.",
     "url": "https://shud.in/",
     "image": "https://avatars.githubusercontent.com/u/3676859?v=4",
     "github_id": "shuding",
@@ -9237,7 +9237,7 @@
     "last_name": "Carstensen",
     "aliases": [],
     "slug": "simon-carstensen",
-    "card": "Co-creator of Jottit, a Markdown-based site maker, with Aaron Swartz.",
+    "card": "Co-creator of Jottit, a site maker using Markdown.",
     "url": "https://simonbc.com/",
     "image": "https://pbs.twimg.com/profile_images/1348944443844472832/RP9WOxbq_400x400.jpg",
     "linkedin_id": "simoncarstensen",
@@ -9267,7 +9267,7 @@
       "realsimonwu"
     ],
     "slug": "simon-wu",
-    "card": "Creator of HighMark, a web-based Markdown editor. Wrote it as a school assignment.",
+    "card": "Creator of HighMark, a web-based Markdown editor.",
     "url": "https://www.simonwu.dev",
     "image": "/media/people/simon-wu.jpg",
     "github_id": "realsimonwu",
@@ -9297,7 +9297,7 @@
     "last_name": "Sorhus",
     "aliases": [],
     "slug": "sindre-sorhus",
-    "card": "Creator of github-markdown-css, which styles Markdown the way GitHub does.",
+    "card": "Creator of github-markdown-css, for GitHub-style pages.",
     "url": "https://sindresorhus.com/",
     "image": "https://avatars.githubusercontent.com/u/170270?v=4",
     "github_id": "sindresorhus",
@@ -9324,7 +9324,7 @@
       "slavomier"
     ],
     "slug": "slavo-glinsky",
-    "card": "Co-founder and designer of acreom, a Markdown knowledge base.",
+    "card": "Co-founder of acreom, a Markdown knowledge base.",
     "url": "https://www.slavoglinsky.com/",
     "image": "https://pbs.twimg.com/profile_images/1589923737423564801/8xc9MIUj_400x400.jpg",
     "email": "hello@slavoglinsky.com",
@@ -9351,7 +9351,7 @@
     "last_name": "Rudra",
     "aliases": [],
     "slug": "sourav-rudra",
-    "card": "Writer at It's FOSS who covered Portable Markdown. Open source and custom PC fan.",
+    "card": "Writer at It's FOSS who covered Portable Markdown.",
     "url": "https://itsfoss.com/author/sourav/",
     "image": "/media/people/sourav-rudra.jpg",
     "linkedin_id": "sourav666",
@@ -9380,7 +9380,7 @@
     "last_name": "Venkateswaran",
     "aliases": [],
     "slug": "sri-venkateswaran",
-    "card": "Contributor to HedgeDoc, a self-hosted Markdown editor for writing together.",
+    "card": "Contributor to HedgeDoc, a shared Markdown editor.",
     "url": "https://github.com/srivenkateswaran6002",
     "image": "https://lh3.googleusercontent.com/a/ACg8ocLnHIt97rvbhXQhu--mGHO-NrSd77iwV9hau3qEhCtXB-EVRg4=s96-c",
     "github_id": "srivenkateswaran6002",
@@ -9436,7 +9436,7 @@
     "x_id": "kepano",
     "state": "active",
     "source": "https://stephango.com/",
-    "card": "Also known as kepano. CEO of Obsidian and maker of Defuddle. Co-founded Lumi and Inkodye.",
+    "card": "Also known as kepano. CEO of Obsidian and maker of Defuddle.",
     "added": "2026-11-29",
     "updated": "2026-12-27",
     "organizations": [],
@@ -9457,7 +9457,7 @@
       "onigoetz"
     ],
     "slug": "stephane-goetz",
-    "card": "Maintainer of Daux.io, which turns folders of Markdown into a docs site.",
+    "card": "Maintainer of Daux.io, which builds docs from Markdown.",
     "url": "https://onigoetz.ch/",
     "email": "stephane.goetz@onigoetz.ch",
     "image": "https://images.ctfassets.net/burifsk12ngh/3AZQgFLB2eJIUWxMezzA5W/dc62829a8bb3ef4c9878582d71ad0fb3/oie_aOZw5pee5Y2N.png?w=640&q=75",
@@ -9488,7 +9488,7 @@
       "sulistef"
     ],
     "slug": "stephane-sulikowski",
-    "card": "Creator of Lemonize, a Mac app that sends quick notes to Obsidian and Bear.",
+    "card": "Creator of Lemonize, for quick notes to Obsidian.",
     "url": "https://suliworld.com",
     "image": "/media/people/stephane-sulikowski.jpg",
     "github_id": "sulistef",
@@ -9519,7 +9519,7 @@
       "spf13"
     ],
     "slug": "steve-francia",
-    "card": "Creator of Hugo, a static site generator that turns Markdown into websites.",
+    "card": "Creator of Hugo, which builds sites from Markdown.",
     "url": "https://spf13.com",
     "image": "/media/people/steve-francia.jpg",
     "x_id": "spf13",
@@ -9575,7 +9575,7 @@
       "habitualshaker"
     ],
     "slug": "stuart-marshall",
-    "card": "Creator of Traverse, a Mac outliner that writes and exports Markdown. Based in Glasgow.",
+    "card": "Creator of Traverse, a Mac outliner that writes and exports Markdown.",
     "url": "https://shakingthehabitual.com/about.html",
     "image": "https://shakingthehabitual.com/sth-resources/stuart-marshall-portrait.png",
     "email": "stuart@shakingthehabitual.com",
@@ -9605,7 +9605,7 @@
       "svenadlung"
     ],
     "slug": "sven-adlung",
-    "card": "Co-founder and CTO of Tiptap, a text editor framework with Markdown support.",
+    "card": "Co-founder and CTO of the Tiptap editor framework.",
     "url": "https://tiptap.dev/",
     "image": "https://avatars.githubusercontent.com/u/11420688?v=4",
     "github_id": "svenadlung",
@@ -9637,7 +9637,7 @@
       "Kyome"
     ],
     "slug": "takuto-nakamura",
-    "card": "Creator of Lobster.js, which renders an extended Markdown in the browser. macOS and iOS developer.",
+    "card": "Creator of Lobster.js, which renders an extended Markdown in the browser.",
     "url": "https://kyome.io",
     "email": "kyomesuke@icloud.com",
     "image": "",
@@ -9666,7 +9666,7 @@
     "last_name": "Matsuyama",
     "aliases": [],
     "slug": "takuya-matsuyama",
-    "card": "Creator of Inkdrop, a Markdown notes app for developers. Indie developer in Osaka.",
+    "card": "Creator of Inkdrop, a Markdown notes app for developers.",
     "url": "https://www.craftz.dog/",
     "image": "/media/people/takuya-matsuyama.jpg",
     "github_id": "craftzdog",
@@ -9696,7 +9696,7 @@
       "tanay1337"
     ],
     "slug": "tanay-pant",
-    "card": "Creator of Tokyo Notes, an offline-first Markdown notes app. Author of five books.",
+    "card": "Creator of Tokyo Notes, an offline-first Markdown notes app.",
     "url": "https://github.com/tanay1337",
     "image": "https://avatars.githubusercontent.com/u/7481165?v=4",
     "github_id": "tanay1337",
@@ -9726,7 +9726,7 @@
       "Tw93"
     ],
     "slug": "tang-wei",
-    "card": "Creator of MiaoYan, a Markdown notebook for Mac, iPhone, and iPad.",
+    "card": "Creator of MiaoYan, a Markdown notebook.",
     "url": "https://tw93.fun/",
     "image": "https://avatars.githubusercontent.com/u/8736212?v=4",
     "github_id": "tw93",
@@ -9752,7 +9752,7 @@
     "last_name": "Hadden",
     "aliases": [],
     "slug": "taylor-hadden",
-    "card": "Creator of Tangent Notes, an open source Markdown notes app. Programmer at Epic Games.",
+    "card": "Creator of Tangent Notes, an open source Markdown notes app.",
     "url": "https://everything-abridged.com/me",
     "image": "https://avatars.githubusercontent.com/u/15878743?v=4",
     "github_id": "taylorhadden",
@@ -9782,9 +9782,9 @@
     "github_id": "thephm",
     "state": "active",
     "source": "personal use",
-    "card": "Makes small open source tools that turn people, chat messages, and emails into Markdown files.",
+    "card": "Makes tools that turn messages into Markdown files.",
     "added": "2026-11-29",
-    "updated": "2026-12-23",
+    "updated": "2026-12-27",
     "organizations": [],
     "tags": [
       "developer"
@@ -9800,7 +9800,7 @@
     "last_name": "Brouard",
     "aliases": [],
     "slug": "thomas-brouard",
-    "card": "Creator of Abricotine, a Markdown editor. Web developer in France.",
+    "card": "Creator of Abricotine, a Markdown editor.",
     "url": "https://brrd.fr/",
     "image": "https://avatars.githubusercontent.com/u/7335302?v=4",
     "email": "contact@brrd.fr",
@@ -9825,7 +9825,7 @@
     "last_name": "Bradley",
     "aliases": [],
     "slug": "thomas-j-bradley",
-    "card": "Creator of Learn the Web and its Markdown & YAML Cheat Sheet. Educator and developer.",
+    "card": "Creator of Learn the Web and its Markdown & YAML Cheat Sheet.",
     "url": "https://thomasjbradley.ca/",
     "image": "/media/people/thomas-j-bradley.jpg",
     "email": "hey@thomasjbradley.ca",
@@ -9859,7 +9859,7 @@
       "gettalong"
     ],
     "slug": "thomas-leitner",
-    "card": "Creator of kramdown, a Markdown converter for Ruby. Also wrote webgen and the HexaPDF library.",
+    "card": "Creator of kramdown, a Markdown converter for Ruby.",
     "url": "https://gettalong.org/",
     "email": "t_leitner@gmx.at",
     "image": "https://avatars.githubusercontent.com/u/4104?v=4",
@@ -9889,7 +9889,7 @@
     "last_name": "Abell",
     "aliases": [],
     "slug": "tim-abell",
-    "card": "Creator of Markdown Neuraxis, for personal notes, and Markdown Outliner.",
+    "card": "Creator of Markdown Neuraxis and Markdown Outliner.",
     "url": "https://0x5.uk/",
     "image": "/media/people/tim-abell.jpg",
     "github_id": "timabell",
@@ -9918,7 +9918,7 @@
       "timothepoznanski"
     ],
     "slug": "timothe-poznanski",
-    "card": "Creator of Poznote, a self-hosted app that keeps notes as Markdown files.",
+    "card": "Creator of Poznote, a self-hosted Markdown notes app.",
     "url": "",
     "image": "https://avatars.githubusercontent.com/u/8541705?v=4",
     "github_id": "timothepoznanski",
@@ -9947,7 +9947,7 @@
       "pawamoy"
     ],
     "slug": "timothee-mazzucotelli",
-    "card": "Creator of mkdocstrings, which adds API docs to MkDocs sites. Core developer at Zensical.",
+    "card": "Creator of mkdocstrings, which adds API docs to MkDocs sites.",
     "url": "https://pawamoy.github.io/",
     "image": "https://zensical.org/assets/team/tim.jpg",
     "email": "dev@pawamoy.fr",
@@ -9978,7 +9978,7 @@
     "last_name": "Wormer",
     "aliases": [],
     "slug": "titus-wormer",
-    "card": "Maintainer of unified, remark, micromark, and markdown-rs, which parse Markdown. Developer in Amsterdam.",
+    "card": "Maintainer of unified, remark, micromark, and markdown-rs, which parse Markdown.",
     "url": "https://wooorm.com/",
     "image": "",
     "github_id": "wooorm",
@@ -10007,7 +10007,7 @@
     "last_name": "Berg",
     "aliases": [],
     "slug": "tobias-berg",
-    "card": "Creator of DaraCMS, an editor for websites kept as Markdown in Git. Based in Denmark.",
+    "card": "Creator of DaraCMS, an editor for websites kept as Markdown in Git.",
     "url": "https://tobiasberg.net/",
     "image": "/media/people/tobias-berg.jpg",
     "linkedin_id": "tobiasbt",
@@ -10041,7 +10041,7 @@
       "Saecki"
     ],
     "slug": "tobias-schmitz",
-    "card": "Software engineer on Typst, a markup-based typesetting system. Works on its Rust compiler.",
+    "card": "Software engineer on Typst, a markup-based typesetting system.",
     "url": "https://github.com/saecki",
     "image": "https://avatars.githubusercontent.com/u/43008152?v=4",
     "email": "tobiasschmitz2001@gmail.com",
@@ -10065,7 +10065,7 @@
     "last_name": "Christie",
     "aliases": [],
     "slug": "tom-christie",
-    "card": "Creator of MkDocs, which builds documentation sites from Markdown. Started it in 2014.",
+    "card": "Creator of MkDocs, which builds documentation sites from Markdown.",
     "url": "https://github.com/tomchristie",
     "github_id": "tomchristie",
     "state": "active",
@@ -10090,7 +10090,7 @@
       "mojombo"
     ],
     "slug": "tom-preston-werner",
-    "card": "Creator of Jekyll, which builds blogs from Markdown, and co-founder of GitHub.",
+    "card": "Creator of Jekyll and co-founder of GitHub.",
     "url": "https://tom.preston-werner.com/",
     "image": "https://avatars.githubusercontent.com/u/1?v=4",
     "github_id": "mojombo",
@@ -10117,7 +10117,7 @@
     "last_name": "Smieja",
     "aliases": [],
     "slug": "tomasz-smieja",
-    "card": "Creator of Skein, a Markdown notes app, and the Verso Writer word processor.",
+    "card": "Creator of Skein, a Markdown notes app, and Verso Writer.",
     "url": "https://www.teze.app/",
     "image": "https://www.skeinnotes.app/_next/image?url=%2Ftomasz.jpg&w=128&q=75&dpl=dpl_7zK6kRyQ2YBmdop7Ep3VunR3sHyL",
     "city": "Brighton",
@@ -10143,7 +10143,7 @@
     "last_name": "",
     "aliases": [],
     "slug": "ultrabug",
-    "card": "Creator of mkdocs-static-i18n, a plugin for translated MkDocs sites. Also made py3status.",
+    "card": "Creator of mkdocs-static-i18n, a plugin for translated MkDocs sites.",
     "url": "https://www.ultrabug.fr",
     "image": "https://avatars.githubusercontent.com/u/474389?v=4",
     "github_id": "ultrabug",
@@ -10167,7 +10167,7 @@
     "last_name": "Arinav",
     "aliases": [],
     "slug": "uttam-arinav",
-    "card": "Creator of Markdown- Reader, an Android app for reading Markdown. Android developer in Bihar, India.",
+    "card": "Creator of Markdown- Reader, an Android app for reading Markdown.",
     "url": "https://uttamarinav.freedev.app",
     "email": "uttamarinav1@gmail.com",
     "city": "Nalanda",
@@ -10191,7 +10191,7 @@
     "last_name": "Subhash",
     "aliases": [],
     "slug": "v-subhash",
-    "card": "Author of CommonMark Ready Reference, a book on CommonMark. Indian writer, programmer, and illustrator.",
+    "card": "Author of CommonMark Ready Reference, a book on CommonMark.",
     "url": "http://www.vsubhash.in/",
     "email": "SubhashBrowser-Site@Yahoo.co.in",
     "state": "active",
@@ -10248,7 +10248,7 @@
       "Keats"
     ],
     "slug": "vincent-prouillet",
-    "card": "Creator of Zola, a static site generator that builds sites from Markdown.",
+    "card": "Creator of Zola, which builds sites from Markdown.",
     "url": "https://www.vincentprouillet.com/",
     "image": "/media/people/vincent-prouillet.jpg",
     "email": "hello@vincentprouillet.com",
@@ -10279,7 +10279,7 @@
       "baibao577"
     ],
     "slug": "viriya-reungwai",
-    "card": "Creator of Dumbnote, a desktop Markdown notes app. Technology lead in Bangkok, known as Knot.",
+    "card": "Creator of Dumbnote, a desktop Markdown notes app.",
     "url": "https://www.producthunt.com/@viriya_reungwai",
     "image": "/media/people/viriya-reungwai.jpg",
     "github_id": "baibao577",
@@ -10305,7 +10305,7 @@
     "last_name": "Handa",
     "aliases": [],
     "slug": "vishesh-handa",
-    "card": "Creator of GitJournal, a mobile app that keeps Markdown notes in Git. Based in Barcelona.",
+    "card": "Creator of GitJournal, for Markdown notes in Git.",
     "url": "https://vhanda.in/",
     "image": "/media/people/vishesh-handa.jpg",
     "github_id": "vHanda",
@@ -10333,7 +10333,7 @@
       "puzrin"
     ],
     "slug": "vitaly-puzrin",
-    "card": "Creator of markdown-it, a fast CommonMark parser for JavaScript.",
+    "card": "Creator of markdown-it, a JavaScript Markdown parser.",
     "url": "https://hackaday.io/projects/hacker/440909",
     "image": "https://avatars.githubusercontent.com/u/319465?v=4",
     "github_id": "puzrin",
@@ -10365,7 +10365,7 @@
       "Vivek Kumar Maskara"
     ],
     "slug": "vivek-maskara",
-    "card": "Creator of mdedit.ai and the MarkdownList directory of Markdown software.",
+    "card": "Creator of mdedit.ai and the MarkdownList directory.",
     "url": "https://www.maskaravivek.com/",
     "image": "https://avatars.githubusercontent.com/u/3069373?v=4",
     "github_id": "maskaravivek",
@@ -10398,7 +10398,7 @@
       "wmahfoudh"
     ],
     "slug": "walid-mahfoudh",
-    "card": "Creator of Oryx, a native Markdown and code editor written in Rust. Engineer for 25 years.",
+    "card": "Creator of Oryx, a native Markdown and code editor.",
     "url": "https://github.com/wmahfoudh",
     "image": "/media/people/walid-mahfoudh.jpg",
     "github_id": "wmahfoudh",
@@ -10447,7 +10447,7 @@
     "last_name": "McGugan",
     "aliases": [],
     "slug": "will-mcgugan",
-    "card": "Creator of Dinkus, a Markdown studio for the Mac. Also created Rich and Textual.",
+    "card": "Creator of Dinkus, a Markdown studio for the Mac.",
     "url": "https://willmcgugan.github.io/",
     "image": "https://willmcgugan.github.io/images/will2025.jpeg",
     "x_id": "willmcgugan",
@@ -10475,7 +10475,7 @@
       "wbrawner"
     ],
     "slug": "william-brawner",
-    "card": "Creator of Simple Markdown, an open source Android editor. Senior software engineer at Ford.",
+    "card": "Creator of Simple Markdown, an open source Android editor.",
     "url": "https://wbrawner.com",
     "image": "/media/people/william-brawner.jpg",
     "github_id": "wbrawner",
@@ -10506,7 +10506,7 @@
       "Bill Dyer"
     ],
     "slug": "william-dyer",
-    "card": "Author of Using Markdown and Getting Started With Markdown. Writes as Bill Dyer.",
+    "card": "Author of Using Markdown and Getting Started With Markdown.",
     "url": "http://www.dyrobooks.com/",
     "image": "https://secure.gravatar.com/avatar/9a8f0a6b5adf63b59f0e17fae44f5987?s=512&d=mm&r=g",
     "state": "active",
@@ -10531,7 +10531,7 @@
       "xandaaaa"
     ],
     "slug": "xandaaaa",
-    "card": "One of the makers of Nodes, a Markdown writing app for the Mac. Studies at ETH Zurich.",
+    "card": "One of the makers of Nodes, a Markdown writing app for the Mac.",
     "url": "https://github.com/xandaaaa",
     "image": "",
     "github_id": "xandaaaa",
@@ -10558,7 +10558,7 @@
     "last_name": "Tobin",
     "aliases": [],
     "slug": "xavier-tobin",
-    "card": "Creator of Bundled Notes, a notes app with Markdown formatting. Developer in Melbourne.",
+    "card": "Creator of Bundled Notes, a notes app with Markdown formatting.",
     "url": "",
     "image": "https://avatars.githubusercontent.com/u/17561822?v=4",
     "github_id": "xaviertobin",
@@ -10582,7 +10582,7 @@
     "last_name": "Zhong",
     "aliases": [],
     "slug": "ying-zhong",
-    "card": "Creator of MarkEdit, a free, open source Markdown editor for the Mac.",
+    "card": "Creator of MarkEdit, a free Markdown editor for the Mac.",
     "url": "https://libremac.github.io/",
     "image": "https://avatars.githubusercontent.com/u/6745066?v=4",
     "github_id": "cyanzhong",
@@ -10605,7 +10605,7 @@
     "last_name": "Lee",
     "aliases": [],
     "slug": "yugene-lee",
-    "card": "Founder of Zantific, which makes the Markdific Markdown editor. Also runs JIN Design.",
+    "card": "Founder of Zantific, which makes the Markdific Markdown editor.",
     "url": "https://yugenelee.com/",
     "image": "/media/people/yugene-lee.jpg",
     "linkedin_id": "yugenelee",
@@ -10635,7 +10635,7 @@
       "棚池 祐樹"
     ],
     "slug": "yuki-tanaike",
-    "card": "Creator of Simple Markdown Editor, a Markdown notes app for Android.",
+    "card": "Creator of Simple Markdown Editor for Android.",
     "url": "https://tanaike.jp/",
     "email": "yuki.tanaike@gmail.com",
     "image": "https://pbs.twimg.com/profile_images/1562020868410118145/FEQXQQ0A_400x400.jpg",
@@ -10665,7 +10665,7 @@
       "LastTyper88"
     ],
     "slug": "yuri-karamian",
-    "card": "Creator of HelixNotes, a Markdown notes app, and founder of ArkHost. Ships every release.",
+    "card": "Creator of HelixNotes, a Markdown notes app.",
     "url": "https://karamian.am/",
     "image": "https://pbs.twimg.com/profile_images/2125649726691225600/2T7x3O_D_400x400.jpg",
     "linkedin_id": "yuri-karamian",
@@ -10695,7 +10695,7 @@
     "last_name": "Takhteyev",
     "aliases": [],
     "slug": "yuri-takhteyev",
-    "card": "Author of most of Python-Markdown 1.x. Wrote it while working on a Ph.D. at UC Berkeley.",
+    "card": "Author of most of Python-Markdown 1.x.",
     "url": "http://yto.io/",
     "email": "yuri@yto.io",
     "image": "https://avatars.githubusercontent.com/u/2119?v=4",
@@ -10724,7 +10724,7 @@
       "scrod"
     ],
     "slug": "zachary-schneirov",
-    "card": "Creator of Notational Velocity, a keyboard-first notes app for the Mac. Still maintains it.",
+    "card": "Creator of Notational Velocity, a keyboard-first notes app for the Mac.",
     "url": "https://notational.net/",
     "image": "",
     "github_id": "scrod",
@@ -10749,7 +10749,7 @@
     "last_name": "",
     "aliases": [],
     "slug": "zadam",
-    "card": "Creator of Trilium Notes, a personal knowledge base with Markdown support. Handed it to the community later.",
+    "card": "Creator of Trilium Notes, a personal knowledge base with Markdown support.",
     "url": "https://github.com/zadam",
     "image": "",
     "github_id": "zadam",
@@ -10772,7 +10772,7 @@
     "last_name": "Hemel",
     "aliases": [],
     "slug": "zef-hemel",
-    "card": "Creator of SilverBullet, a self-hosted Markdown knowledge base. Also CTO of Fixly.",
+    "card": "Creator of SilverBullet, a Markdown knowledge base.",
     "url": "https://zef.me/",
     "image": "https://avatars.githubusercontent.com/u/59073?v=4",
     "github_id": "zefhemel",

@@ -5,7 +5,7 @@ last_name: Cone
 aliases:
   - 
 slug: matt-cone
-card: Creator of the Markdown Guide website and book. Technical writer who also makes JotBird.
+card: Creator of the Markdown Guide website and book.
 url: https://www.mattcone.com/
 image: https://avatars.githubusercontent.com/u/40424?v=4
 linkedin_id: matthewcone

@@ -5,7 +5,7 @@ last_name: Reshetov
 aliases:
   - 
 slug: anton-reshetov
-card: Creator of massCode, an open source app for code snippets and Markdown notes.
+card: Creator of massCode, for code snippets and Markdown notes.
 url: https://antonreshetov.com/
 email: reshetov.art@gmail.com
 image: /media/people/anton-reshetov.jpg

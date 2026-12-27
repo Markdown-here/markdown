@@ -5,7 +5,7 @@ last_name: Brown
 aliases:
   - panterarocks49
 slug: joshua-brown
-card: Co-founder and CTO of Roam Research, an outliner for linked notes.
+card: Co-founder and CTO of Roam Research, a notes outliner.
 github_id: panterarocks49
 image: https://avatars.githubusercontent.com/u/23647837?v=4
 linkedin_id: joshua-brown-44412210a

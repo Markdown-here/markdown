@@ -5,7 +5,7 @@ last_name: Kick
 aliases:
   - Nick
 slug: nicolas-kick
-card: Creator of uFocus, a distraction-free writing app for Markdown and Fountain.
+card: Creator of uFocus, a Markdown and Fountain writing app.
 url: https://desairem.com/wordpress/about/
 email: info@desairem.com
 image: /media/people/nicolas-kick.jpg

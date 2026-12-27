@@ -1,7 +1,7 @@
 ---
 type: Organization
 slug: eff
-card: Digital rights nonprofit that uses Markdown in its open source projects.
+card: Digital rights nonprofit that uses Markdown for its docs.
 title: Electronic Frontier Foundation
 aliases:
   - EFF

@@ -1,7 +1,7 @@
 ---
 type: Organization
 slug: ideapunch
-card: Makes Breveto, a writing app that imports and exports Markdown. Also makes ColorSlurp.
+card: Makes Breveto, a writing app that imports and exports Markdown.
 title: IdeaPunch
 aliases:
   - 

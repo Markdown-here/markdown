@@ -1,7 +1,7 @@
 ---
 type: Organization
 slug: metaclassy
-card: Makes Byword, a Markdown editor for Mac, iPhone, and iPad. Founded in 2010.
+card: Makes Byword, a Markdown editor for Mac, iPhone, and iPad.
 title: Metaclassy
 aliases:
   - Metaclassy, Lda.

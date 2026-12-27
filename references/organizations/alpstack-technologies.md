@@ -1,7 +1,7 @@
 ---
 type: Organization
 slug: alpstack-technologies
-card: Makes MarkdownPaper, a Markdown reader and editor. Founded by Renish Bhaskaran in Coimbatore, India.
+card: Makes MarkdownPaper, a Markdown reader and editor.
 title: Alpstack Technologies
 aliases:
   - Alpstack

@@ -5,7 +5,7 @@ last_name: Linnenkugel
 aliases:
   - Kathi
 slug: katharina-linnenkugel
-card: Runs community at Zensical, which makes a site generator for Markdown docs.
+card: Runs community at Zensical, for Markdown docs sites.
 url: https://zensical.org/about/team/
 image: https://zensical.org/assets/team/kathi.jpg
 city: Cologne

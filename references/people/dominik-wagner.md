@@ -5,7 +5,7 @@ last_name: Wagner
 aliases:
   - monkeydom
 slug: dominik-wagner
-card: Started SubEthaEdit, a shared Mac text editor with a Markdown mode. CEO of The Coding Monkeys.
+card: Started SubEthaEdit, a shared Mac text editor with a Markdown mode.
 url: https://rant.monkeydom.de/
 image: https://avatars.githubusercontent.com/u/5106?v=4
 mastodon: https://mastodon.social/@monkeydom

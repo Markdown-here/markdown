@@ -5,7 +5,7 @@ last_name: Rubaj
 aliases:
   - olayway
 slug: ola-rubaj
-card: Product engineer on Flowershow, which publishes Markdown as websites.
+card: Engineer on Flowershow, which publishes Markdown.
 url: https://flowershow.app/people/olayway
 image: https://avatars.githubusercontent.com/olayway
 github_id: olayway

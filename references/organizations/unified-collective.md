@@ -1,7 +1,7 @@
 ---
 type: Organization
 slug: unified-collective
-card: Open source group behind unified, remark for Markdown, and MDX. Funded by sponsors.
+card: Open source group behind unified, remark for Markdown, and MDX.
 title: unified collective
 aliases:
   - unifiedjs

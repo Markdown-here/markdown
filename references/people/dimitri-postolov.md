@@ -5,7 +5,7 @@ last_name: Postolov
 aliases:
   - dimaMachina
 slug: dimitri-postolov
-card: Developer of Nextra versions 2 to 4, for building sites from Markdown. Now at Inkeep.
+card: Developer of Nextra, which builds sites from Markdown.
 url: https://dimamachina.com/
 image: /media/people/dimitri-postolov.jpg
 github_id: dimaMachina

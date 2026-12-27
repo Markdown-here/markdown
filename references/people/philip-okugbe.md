@@ -5,7 +5,7 @@ last_name: Okugbe
 aliases:
   - Philipinho
 slug: philip-okugbe
-card: Founder of Docmost, a team wiki that imports and exports Markdown.
+card: Founder of Docmost, a team wiki that exports Markdown.
 url: 
 image: /media/people/philip-okugbe.jpg
 github_id: Philipinho

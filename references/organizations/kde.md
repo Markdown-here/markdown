@@ -1,7 +1,7 @@
 ---
 type: Organization
 slug: kde
-card: Open source community that makes the Markdown apps ghostwriter and Marknote.
+card: Makes the Markdown apps ghostwriter and Marknote.
 title: KDE
 aliases:
   -

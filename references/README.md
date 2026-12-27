@@ -59,8 +59,8 @@ Each template also keeps its HAL_md-specific fields (`organizations`, `people`, 
 The card says what they did for Markdown, not what their job is now.
 
 - Start with the role and the work, then say what the work is: `Creator of Paste as Markdown, a LibreOffice extension.` For an organization: `Makes Glow, a Markdown reader for the terminal.`
-- If that leaves the third line empty, use it for a little more about them, like their day job, city, or another project: `Creator of OrgMode and Professor at the Anton Pannekoek Institute for Astronomy.`
-- Fit 3 lines: aim for 80 characters beside a photo or logo, 110 without one. `build_references.py` stops with an error if the card is missing, or over 95 (120 without a photo or logo).
+- Skip the city, employer, and years of experience. One short sentence is enough.
+- Fit 2 lines, so photos, text, and tags line up: aim for 55 characters beside a photo or logo, 75 without one. `build_references.py` stops with an error if the card is missing, or over 70 (85 without a photo or logo).
 - Featured people and organizations can run longer.
 - Use only facts already in the entry. The Bio or Summary stays as it is.
 

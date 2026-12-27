@@ -5,7 +5,7 @@ last_name: De Silva
 aliases:
   - 
 slug: emma-de-silva
-card: Creator of HydePHP, a Laravel static site generator for Markdown. PHP developer in Malmö.
+card: Creator of HydePHP, a Laravel static site generator for Markdown.
 url: https://emma.desilva.se/
 image: /media/people/emma-de-silva.jpg
 github_id: emmadesilva

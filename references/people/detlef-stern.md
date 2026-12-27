@@ -2,7 +2,7 @@
 type: Person
 first_name: Detlef
 last_name: Stern
-card: Professor and creator of Zettelstore, a note store for the Zettelkasten method.
+card: Professor and creator of the Zettelstore note store.
 aliases:
   - t73fde
 slug: detlef-stern

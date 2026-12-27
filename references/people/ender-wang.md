@@ -7,7 +7,7 @@ aliases:
   - Rui Wang
   - Ender-Wang
 slug: ender-wang
-card: Creator of EdgeMark, a Markdown notes panel for the Mac. Also makes Swifka and Remmich.
+card: Creator of EdgeMark, a Markdown notes panel for the Mac.
 url: https://github.com/Ender-Wang
 image: /media/people/ender-wang.jpg
 github_id: Ender-Wang

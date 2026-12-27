@@ -5,7 +5,7 @@ last_name: Siegel
 aliases:
   -
 slug: rich-siegel
-card: Creator of BBEdit, a Mac text editor with Markdown coloring and preview.
+card: Creator of BBEdit, a Mac text editor with Markdown.
 url:
 image: https://cdn.bsky.app/img/avatar/plain/did:plc:ynpzfzkymgp2f4ajsnhxzw6x/bafkreih77lgtf7ze62adshdc6jrbzsinnityu6eulw5vrjflb3fkotk2b4
 x_id: siegel

@@ -1,7 +1,7 @@
 ---
 type: Organization
 slug: wired
-card: Technology magazine that has published several pieces on Markdown.
+card: Magazine that has published several pieces on Markdown.
 title: Wired
 aliases:
   - 

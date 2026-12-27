@@ -5,7 +5,7 @@ last_name: Di Gregorio
 aliases:
   - 
 slug: giovanni-di-gregorio
-card: Creator of Finis, a book-writing app that stores chapters as Markdown.
+card: Creator of Finis, for writing books in Markdown.
 url: https://www.linkedin.com/in/giovannidigregorio
 image: https://avatars.githubusercontent.com/u/315168?v=4
 github_id: shaithana

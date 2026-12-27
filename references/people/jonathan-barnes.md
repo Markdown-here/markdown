@@ -5,7 +5,7 @@ last_name: Barnes
 aliases:
   - 
 slug: jonathan-barnes
-card: Creator of MD Studio, a free desktop Markdown editor. Full-stack developer and agency founder.
+card: Creator of MD Studio, a free desktop Markdown editor.
 url: https://www.jonbarnes.dev/
 country: United States
 state: active

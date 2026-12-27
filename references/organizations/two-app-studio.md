@@ -1,7 +1,7 @@
 ---
 type: Organization
 slug: two-app-studio
-card: Makes JotterPad, an editor for Markdown, Fountain, and LaTeX. Based in Singapore.
+card: Makes JotterPad, an editor for Markdown, Fountain, and LaTeX.
 title: Two App Studio
 aliases:
   - Two App Studio Pte. Ltd.

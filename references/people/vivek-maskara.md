@@ -6,7 +6,7 @@ aliases:
   - maskaravivek
   - Vivek Kumar Maskara
 slug: vivek-maskara
-card: Creator of mdedit.ai and the MarkdownList directory of Markdown software.
+card: Creator of mdedit.ai and the MarkdownList directory.
 url: https://www.maskaravivek.com/
 image: https://avatars.githubusercontent.com/u/3069373?v=4
 github_id: maskaravivek

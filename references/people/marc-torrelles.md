@@ -5,7 +5,7 @@ last_name: Torrelles
 aliases:
   - 
 slug: marc-torrelles
-card: Creator of Caliu, a local-first Markdown notes app. Software developer in Barcelona.
+card: Creator of Caliu, a local-first Markdown notes app.
 url: https://marctorrelles.com/
 image: /media/people/marc-torrelles.jpg
 email: hi@marctorrelles.com

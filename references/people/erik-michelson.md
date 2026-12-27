@@ -5,7 +5,7 @@ last_name: Michelson
 aliases:
   - 
 slug: erik-michelson
-card: Core developer of HedgeDoc, a self-hosted Markdown editor for writing together.
+card: Core developer of HedgeDoc, a shared Markdown editor.
 url: https://erik.michelson.eu/
 image: https://avatars.githubusercontent.com/u/52606896?v=4
 github_id: ErikMichelson

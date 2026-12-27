@@ -5,7 +5,7 @@ last_name: Titarenko
 aliases:
   - 
 slug: alex-titarenko
-card: Creator of NotesHub, a Markdown notes app for phones, computers, and the web.
+card: Creator of NotesHub, a Markdown notes app.
 url: https://alextitarenko.me/
 image: https://avatars.githubusercontent.com/u/3290313?v=4
 github_id: alex-titarenko

@@ -5,7 +5,7 @@ last_name: Stach
 aliases:
   - 
 slug: justin-stach
-card: Creator of Markset, which previews Markdown files in the Mac Finder. Based in London.
+card: Creator of Markset, which previews Markdown files in the Mac Finder.
 url: https://justin.stach.uk/
 image: /media/people/justin-stach.jpg
 email: hello@stach.ltd

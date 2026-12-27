@@ -1,7 +1,7 @@
 ---
 type: Organization
 slug: white-magic-software
-card: Dave Jarvis's company behind KeenWrite, a Markdown editor for long documents.
+card: Dave Jarvis's company behind the KeenWrite Markdown editor.
 title: White Magic Software
 aliases:
   - White Magic Software, Ltd.

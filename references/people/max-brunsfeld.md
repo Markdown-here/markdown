@@ -5,7 +5,7 @@ last_name: Brunsfeld
 aliases:
   -
 slug: max-brunsfeld
-card: Co-founder of Zed, a code editor with Markdown preview. Also created Tree-sitter.
+card: Co-founder of Zed, a code editor with Markdown preview.
 url: https://zed.dev/team
 image: https://pbs.twimg.com/profile_images/1444927189/251213_556231630500_30901848_31623089_2614946_n_400x400.jpg
 linkedin_id: max-brunsfeld-12528840

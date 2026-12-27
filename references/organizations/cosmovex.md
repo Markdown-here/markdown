@@ -1,7 +1,7 @@
 ---
 type: Organization
 slug: cosmovex
-card: Makes Markdown Editor & MD Viewer and other developer and productivity apps. Based in India.
+card: Makes Markdown Editor & MD Viewer.
 title: CosmoVex
 aliases:
   - Cosmovex

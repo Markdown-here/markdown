@@ -5,7 +5,7 @@ last_name: Doran
 aliases:
   - eliandoran
 slug: elian-doran
-card: Main developer of Trilium Notes, a personal knowledge base with Markdown support.
+card: Main developer of Trilium Notes, a knowledge base.
 url: 
 image: https://avatars.githubusercontent.com/u/21236836?v=4
 email: contact@eliandoran.me

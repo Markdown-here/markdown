@@ -5,7 +5,7 @@ last_name: Blevins
 aliases:
   -
 slug: jason-blevins
-card: Creator of markdown-mode for Emacs, author of its guide, and economics professor.
+card: Creator of markdown-mode for Emacs and its guide.
 url: https://jblevins.org/
 image: https://avatars.githubusercontent.com/u/12706530?v=4
 email: blevins.141@osu.edu

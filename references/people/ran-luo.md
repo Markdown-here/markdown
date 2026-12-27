@@ -5,7 +5,7 @@ last_name: Luo
 aliases:
   - Jocs
 slug: ran-luo
-card: Creator of MarkText, an open source Markdown editor. Known as Jocs, a developer in Shanghai.
+card: Creator of MarkText, an open source Markdown editor.
 url: https://www.jocs.me/
 image: https://avatars.githubusercontent.com/u/9712830?v=4
 github_id: Jocs

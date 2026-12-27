@@ -1,7 +1,7 @@
 ---
 type: Organization
 slug: comquas
-card: Makes Yay, a free Markdown editor for the Mac. Software studio in Yangon, Myanmar.
+card: Makes Yay, a free Markdown editor for the Mac.
 title: COMQUAS
 aliases:
   - COMQUAS Co., Ltd

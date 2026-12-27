@@ -5,7 +5,7 @@ last_name: Fathan
 aliases:
   - MasFana
 slug: adrian-fathan
-card: Creator of SvelteMark, an offline Markdown editor that runs in the browser.
+card: Creator of SvelteMark, an offline Markdown editor.
 url: https://masfana.github.io/
 email: fanaapi425@gmail.com
 image: /media/people/adrian-fathan.jpg

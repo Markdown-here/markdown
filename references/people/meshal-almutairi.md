@@ -5,7 +5,7 @@ last_name: Almutairi
 aliases:
   - 
 slug: meshal-almutairi
-card: Creator of Cirrus, floating Markdown notes for the Mac. Software engineer in Kuwait.
+card: Creator of Cirrus, floating Markdown notes for the Mac.
 url: https://meshal.me/
 image: https://avatars.githubusercontent.com/u/17913113?v=4
 github_id: mshll

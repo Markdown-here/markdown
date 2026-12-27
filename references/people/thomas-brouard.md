@@ -5,7 +5,7 @@ last_name: Brouard
 aliases:
   -
 slug: thomas-brouard
-card: Creator of Abricotine, a Markdown editor. Web developer in France.
+card: Creator of Abricotine, a Markdown editor.
 url: https://brrd.fr/
 image: https://avatars.githubusercontent.com/u/7335302?v=4
 email: contact@brrd.fr

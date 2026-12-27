@@ -1,7 +1,7 @@
 ---
 type: Organization
 slug: arkhost
-card: Hosting company behind HelixNotes, a Markdown notes app. Founded by Yuri Karamian.
+card: Hosting company behind HelixNotes, a Markdown notes app.
 title: ArkHost
 aliases:
   - 

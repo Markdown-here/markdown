@@ -6,7 +6,7 @@ aliases:
   - Knot
   - baibao577
 slug: viriya-reungwai
-card: Creator of Dumbnote, a desktop Markdown notes app. Technology lead in Bangkok, known as Knot.
+card: Creator of Dumbnote, a desktop Markdown notes app.
 url: https://www.producthunt.com/@viriya_reungwai
 image: /media/people/viriya-reungwai.jpg
 github_id: baibao577

@@ -1,7 +1,7 @@
 ---
 type: Organization
 slug: appmakes
-card: Makes Typora, a Markdown editor that shows formatted text as you type.
+card: Makes Typora, a live-preview Markdown editor.
 title: appmakes
 aliases:
   -

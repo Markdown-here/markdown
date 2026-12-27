@@ -5,7 +5,7 @@ last_name:
 aliases:
   - bahdotsh
 slug: gokul
-card: Creator of Blogr and mdterm, terminal tools for Markdown blogs and files.
+card: Creator of Blogr and mdterm, terminal Markdown tools.
 url: https://gokuls.in/
 image: https://avatars.githubusercontent.com/u/26796930?v=4
 github_id: bahdotsh

@@ -1,7 +1,7 @@
 ---
 type: Organization
 slug: nextcloud
-card: Makes Nextcloud, whose Notes app supports Markdown. Self-hosted file sync software.
+card: Makes Nextcloud, whose Notes app supports Markdown.
 title: Nextcloud
 aliases:
   -

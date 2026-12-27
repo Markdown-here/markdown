@@ -5,7 +5,7 @@ last_name: Fourney
 aliases:
   - afourney
 slug: adam-fourney
-card: Project lead of MarkItDown, Microsoft's tool for turning documents into Markdown.
+card: Project lead of MarkItDown, Microsoft's converter.
 url: https://www.adamfourney.com/
 email: adam@adamfourney.com
 image: /media/people/adam-fourney.jpg

@@ -5,7 +5,7 @@ last_name: Dullage
 aliases:
   - Dullage
 slug: adam-dullage
-card: Creator of Flatnotes, a self-hosted app that keeps notes as Markdown files.
+card: Creator of Flatnotes, a self-hosted Markdown notes app.
 url: https://adam.dullage.com
 image: https://avatars.githubusercontent.com/u/16575268?v=4
 github_id: Dullage

@@ -5,7 +5,7 @@ last_name: Poznanski
 aliases:
   - timothepoznanski
 slug: timothe-poznanski
-card: Creator of Poznote, a self-hosted app that keeps notes as Markdown files.
+card: Creator of Poznote, a self-hosted Markdown notes app.
 url:
 image: https://avatars.githubusercontent.com/u/8541705?v=4
 github_id: timothepoznanski

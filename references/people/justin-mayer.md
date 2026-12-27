@@ -5,7 +5,7 @@ last_name: Mayer
 aliases:
   - 
 slug: justin-mayer
-card: Lead maintainer of Pelican, a Python static site generator for Markdown.
+card: Lead maintainer of Pelican, which builds sites from Markdown.
 url: https://justinmayer.com/
 image: https://avatars.githubusercontent.com/u/1503700?v=4
 github_id: justinmayer

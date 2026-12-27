@@ -5,7 +5,7 @@ last_name: Takhteyev
 aliases:
   - 
 slug: yuri-takhteyev
-card: Author of most of Python-Markdown 1.x. Wrote it while working on a Ph.D. at UC Berkeley.
+card: Author of most of Python-Markdown 1.x.
 url: http://yto.io/
 email: yuri@yto.io
 image: https://avatars.githubusercontent.com/u/2119?v=4

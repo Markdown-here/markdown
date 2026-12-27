@@ -5,7 +5,7 @@ last_name: Bekerle
 aliases:
   -
 slug: patrizio-bekerle
-card: Creator of QOwnNotes, an open source Markdown notes app for Nextcloud.
+card: Creator of QOwnNotes, an open source Markdown notes app.
 url: https://bekerle.com/
 image: https://avatars.githubusercontent.com/u/1798101?v=4
 github_id: pbek

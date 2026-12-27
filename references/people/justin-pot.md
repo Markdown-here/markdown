@@ -5,7 +5,7 @@ last_name: Pot
 aliases:
   - 
 slug: justin-pot
-card: Editor of Learning Markdown and author of Wired's How to Use Markdown.
+card: Editor of Learning Markdown and a tech writer.
 url: https://justinpot.com/
 image: https://cdn.bsky.app/img/avatar/plain/did:plc:ppt4dvvtdbpoaac6pofdsnit/bafkreihmckgi3wiovtqo33jqvcwgtauhnrr4ot24nku7l4w25ksebpzehi
 bsky_id: justinpot.com

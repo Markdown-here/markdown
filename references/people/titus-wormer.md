@@ -5,7 +5,7 @@ last_name: Wormer
 aliases:
   -
 slug: titus-wormer
-card: Maintainer of unified, remark, micromark, and markdown-rs, which parse Markdown. Developer in Amsterdam.
+card: Maintainer of unified, remark, micromark, and markdown-rs, which parse Markdown.
 url: https://wooorm.com/
 image:
 github_id: wooorm

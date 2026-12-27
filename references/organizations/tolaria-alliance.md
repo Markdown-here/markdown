@@ -1,7 +1,7 @@
 ---
 type: Organization
 slug: tolaria-alliance
-card: Four developer tools that sponsor Tolaria, an open source Markdown app. Announced in 2026.
+card: Four developer tools that sponsor Tolaria, an open source Markdown app.
 title: Tolaria Alliance
 aliases:
   - 

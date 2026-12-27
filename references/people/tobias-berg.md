@@ -5,7 +5,7 @@ last_name: Berg
 aliases:
   - 
 slug: tobias-berg
-card: Creator of DaraCMS, an editor for websites kept as Markdown in Git. Based in Denmark.
+card: Creator of DaraCMS, an editor for websites kept as Markdown in Git.
 url: https://tobiasberg.net/
 image: /media/people/tobias-berg.jpg
 linkedin_id: tobiasbt
