@@ -5,6 +5,7 @@ last_name: Rinaldi
 aliases:
   - linuz90
 slug: fabrizio-rinaldi
+card: Creator of Cogito, a minimal Mac app for Markdown files. Also co-founded Typefully.
 url: https://fabrizio.so/
 image: https://www.fabrizio.so/_next/static/immutable/media/avatar.1u1-zo13wv3v0.jpeg
 x_id: linuz90
@@ -13,7 +14,7 @@ country: Portugal
 state: active
 source: https://cogito.md/
 added: 2026-12-02
-updated: 2026-12-06
+updated: 2026-12-27
 organizations:
   - 
 tags:

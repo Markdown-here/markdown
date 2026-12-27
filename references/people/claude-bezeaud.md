@@ -5,6 +5,7 @@ last_name: Bezeaud
 aliases:
   - CEBEDEV
 slug: claude-bezeaud
+card: Creator of SteelNote, a Markdown notes app for iPhone, iPad, and Mac. Based in France.
 url: 
 image: /media/people/claude-bezeaud.jpg
 x_id: CEBEDEV
@@ -15,7 +16,7 @@ country: France
 state: active
 source: tools/steelnote
 added: 2026-12-19
-updated: 
+updated: 2026-12-27
 organizations:
   - 
 tags:

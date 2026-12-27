@@ -1,6 +1,7 @@
 ---
 type: Organization
 slug: unified-collective
+card: Open source group behind unified, remark for Markdown, and MDX. Funded by sponsors.
 title: unified collective
 aliases:
   - unifiedjs
@@ -10,7 +11,7 @@ opencollective: https://opencollective.com/unified
 state: active
 source: tools/remark-unified
 added: 2026-12-05
-updated: 2026-12-11
+updated: 2026-12-27
 people:
   - titus-wormer
   - richard-littauer

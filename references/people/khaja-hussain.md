@@ -5,6 +5,7 @@ last_name: Hussain
 aliases:
   - 
 slug: khaja-hussain
+card: Creator of MarkdownViewer, a free web app to read, edit, and convert Markdown. .NET and Azure developer in Vancouver.
 url: 
 image: 
 linkedin_id: khajahussain2
@@ -15,7 +16,7 @@ state: active
 featured: no
 source: tools/markdownviewer
 added: 2026-12-18
-updated: 
+updated: 2026-12-27
 organizations:
   - 
 tags:

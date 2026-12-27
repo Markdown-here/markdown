@@ -1,6 +1,7 @@
 ---
 type: Organization
 slug: automattic
+card: Makes Simplenote, a notes app with Markdown, and runs WordPress.com.
 title: Automattic
 aliases:
   - Automattic Inc.
@@ -12,7 +13,7 @@ state: active
 featured: no
 source: tools/simplenote
 added: 2026-12-09
-updated: 
+updated: 2026-12-27
 people:
   - 
 tags:

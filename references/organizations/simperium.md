@@ -1,6 +1,7 @@
 ---
 type: Organization
 slug: simperium
+card: Data sync service behind Simplenote, a notes app with Markdown.
 title: Simperium
 aliases:
   - 
@@ -11,7 +12,7 @@ state: active
 featured: no
 source: tools/simplenote
 added: 2026-12-09
-updated: 
+updated: 2026-12-27
 organizations:
   - automattic
 people:

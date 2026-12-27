@@ -1,6 +1,7 @@
 ---
 type: Organization
 slug: hyperact
+card: Makes Composer, a shared Markdown editor for people and AI agents. Based in Golden, Colorado.
 title: Hyperact
 aliases:
   - 
@@ -12,7 +13,7 @@ country: USA
 state: active
 source: tools/composer-md
 added: 2026-12-02
-updated: 2026-12-13
+updated: 2026-12-27
 people:
   - 
 tags:

@@ -1,6 +1,7 @@
 ---
 type: Organization
 slug: yunnan-liandi-technology
+card: Makes SiYuan, a notes app with a block-based Markdown editor. Based in China.
 title: Yunnan Liandi Technology
 aliases:
   - Yunnan Liandi Technology Co., Ltd.
@@ -12,7 +13,7 @@ country: China
 state: active
 featured: no
 added: 2026-12-23
-updated:
+updated: 2026-12-27
 people:
   - 
 tags:

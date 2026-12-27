@@ -31,6 +31,11 @@ URL_OPTIONAL = {"Person", "Book"}
 FEATURED_SECTIONS = {"people", "organizations", "tools", "resources"}
 # Sections whose page lists featured entries in the right column, ranked by `featured_order`.
 ORDERED_SECTIONS = {"people", "organizations"}
+# Longest `card` text that fits 3 lines on a People or Organizations card. Featured entries can run longer.
+# Aim for 80. Nothing over 95 fits beside a photo.
+CARD_MAX = 95
+# A card with no photo or logo has wider lines.
+CARD_MAX_NO_IMAGE = 120
 # `best_for` sorts resources into the groups on the Resources page. `directory`
 # entries (lists of tools, communities, related formats) go in a short footnote.
 BEST_FOR = {
@@ -128,6 +133,15 @@ def collect():
             if order != "" and (folder not in ORDERED_SECTIONS or featured is not True or isinstance(order, bool)
                                 or not isinstance(order, int) or order < 1):
                 errors.append(f"{where}: featured_order must be a whole number from 1, on featured people and organizations only")
+            # People and Organizations cards say what they did for Markdown, in 3 lines.
+            if folder in ORDERED_SECTIONS and featured is not True and e.get("state") != "retired":
+                card = str(e.get("card") or "")
+                has_image = e.get("image") if folder == "people" else any((ROOT / "media/logos/organizations").glob(f"{path.stem}.*"))
+                limit = CARD_MAX if has_image else CARD_MAX_NO_IMAGE
+                if not card:
+                    errors.append(f"{where}: add `card`: what they did for Markdown, in at most {limit} characters")
+                elif len(card) > limit:
+                    errors.append(f"{where}: card is {len(card)} characters, the limit is {limit} (3 lines)")
             if folder in FEATURED_SECTIONS:
                 e["featured"] = featured is True
             else:

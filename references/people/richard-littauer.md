@@ -5,6 +5,7 @@ last_name: Littauer
 aliases:
   - RichardLitt
 slug: richard-littauer
+card: Core contributor to unified, the group behind remark for Markdown.
 url: https://burntfen.com/
 email: richard@burntfen.com
 image: https://avatars.githubusercontent.com/u/910753?v=4
@@ -19,7 +20,7 @@ country: New Zealand
 state: active
 source: organizations/unified-collective
 added: 2026-12-11
-updated:
+updated: 2026-12-27
 organizations:
   - unified-collective
 tags:

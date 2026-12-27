@@ -5,7 +5,7 @@ last_name: Doran
 aliases:
   - eliandoran
 slug: elian-doran
-card: Software developer in Sibiu, Romania and the main developer of Trilium Notes.
+card: Main developer of Trilium Notes, a personal knowledge base with Markdown support.
 url: 
 image: https://avatars.githubusercontent.com/u/21236836?v=4
 email: contact@eliandoran.me
@@ -16,7 +16,7 @@ country: Romania
 state: active
 source: tools/trilium-notes
 added: 2026-12-11
-updated: 2026-12-24
+updated: 2026-12-27
 organizations:
   - 
 tags:

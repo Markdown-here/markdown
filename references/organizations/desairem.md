@@ -1,6 +1,7 @@
 ---
 type: Organization
 slug: desairem
+card: Makes uFocus, a distraction-free writing app for Markdown and Fountain. One-person studio in Zurich.
 title: Desairem
 aliases:
   - 
@@ -14,7 +15,7 @@ people:
 state: active
 source: tools/ufocus
 added: 2026-12-07
-updated: 
+updated: 2026-12-27
 tags:
   - indie
   - macos

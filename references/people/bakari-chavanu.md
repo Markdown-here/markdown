@@ -5,6 +5,7 @@ last_name: Chavanu
 aliases:
   - 
 slug: bakari-chavanu
+card: Author of the eBook Learning Markdown and founder of Kinetic Notes.
 url: https://kinetic-notes.com/
 image: /media/people/bakari-chavanu.jpg
 linkedin_id: bakarichavanu
@@ -16,7 +17,7 @@ country: USA
 state: active
 source: "c:\notes"
 added: 2026-11-22
-updated: 2026-12-12
+updated: 2026-12-27
 organizations:
   - 
 tags:

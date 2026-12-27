@@ -1,6 +1,7 @@
 ---
 type: Organization
 slug: lunaweb
+card: Makes CloudConvert, a file converter that handles Markdown. Small company near Munich.
 title: Lunaweb
 aliases:
   - Lunaweb GmbH
@@ -16,7 +17,7 @@ state: active
 featured: no
 source: tools/cloudconvert
 added: 2026-12-20
-updated: 
+updated: 2026-12-27
 tags:
   - indie
 ---

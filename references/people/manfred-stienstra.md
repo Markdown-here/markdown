@@ -5,13 +5,14 @@ last_name: Stienstra
 aliases:
   - 
 slug: manfred-stienstra
+card: Author of the original version of Python-Markdown in 2004.
 url: https://github.com/Manfred
 image: https://avatars.githubusercontent.com/u/1195?v=4
 github_id: Manfred
 state: active
 source: https://python-markdown.github.io/authors/
 added: 2026-12-22
-updated:
+updated: 2026-12-27
 organizations:
   - 
 tags:

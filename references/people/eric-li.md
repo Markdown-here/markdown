@@ -5,6 +5,7 @@ last_name: Li
 aliases:
   - 
 slug: eric-li
+card: Creator of Scratch, an offline-first Markdown notes app. Designer and developer in Brooklyn.
 url: https://www.ericli.io/
 email: hi@ericli.io
 image: /media/people/eric-li.jpg
@@ -18,7 +19,7 @@ state: active
 featured: no
 source: tools/scratch
 added: 2026-12-23
-updated: 2026-12-24
+updated: 2026-12-27
 organizations:
   - 
 tags:

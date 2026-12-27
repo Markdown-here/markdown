@@ -5,6 +5,7 @@ last_name: Gock
 aliases:
   - 
 slug: hust-gock
+card: Creator of Marxico, a Markdown editor for Evernote.
 url: 
 email: hustgock@gmail.com
 image: /media/people/hust-gock.jpg
@@ -13,7 +14,7 @@ state: active
 featured: no
 source: tools/marxico
 added: 2026-12-23
-updated: 
+updated: 2026-12-27
 organizations:
   - 
 tags:

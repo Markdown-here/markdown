@@ -5,6 +5,7 @@ last_name: Wenger
 aliases:
   - fasterthanlime
 slug: amos-wenger
+card: Creator of dodeca, a static site generator that builds sites from Markdown.
 url: https://fasterthanli.me/
 image: https://cdn.fasterthanli.me/content/about/amos-poetic-nolight~4d44c24f04a6ac58.w800.webp
 github_id: fasterthanlime
@@ -19,7 +20,7 @@ country: France
 state: active
 source: tools/dodeca
 added: 2026-12-08
-updated: 2026-12-19
+updated: 2026-12-27
 organizations:
   - bearcove
 tags:

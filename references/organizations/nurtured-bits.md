@@ -1,6 +1,7 @@
 ---
 type: Organization
 slug: nurtured-bits
+card: Makes DaraCMS, an editor for websites kept as Markdown in Git. Started by Tobias Berg.
 title: Nurtured Bits
 aliases:
   - 
@@ -11,7 +12,7 @@ x_id:
 state: active
 source: tools/daracms
 added: 2026-12-08
-updated: 
+updated: 2026-12-27
 people:
   - tobias-berg
 tags:

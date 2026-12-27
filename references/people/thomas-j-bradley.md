@@ -5,6 +5,7 @@ last_name: Bradley
 aliases:
   - 
 slug: thomas-j-bradley
+card: Creator of Learn the Web and its Markdown & YAML Cheat Sheet. Educator and developer.
 url: https://thomasjbradley.ca/
 image: /media/people/thomas-j-bradley.jpg
 email: hey@thomasjbradley.ca
@@ -17,7 +18,7 @@ country: Canada
 state: active
 source: https://thomasjbradley.ca/
 added: 2026-12-26
-updated: 
+updated: 2026-12-27
 organizations:
   - learn-the-web
 tags:

@@ -5,6 +5,7 @@ last_name: Stržinar
 aliases:
   - Iztok Strzinar
 slug: iztok-strzinar
+card: Creator of Writemonkey, a distraction-free writing app with Markdown.
 url: https://writemonkey.com/
 image: https://avatars.githubusercontent.com/u/4973443?v=4
 github_id: writemonkey
@@ -14,7 +15,7 @@ city: Ljubljana
 country: Slovenia
 state: active
 added: 2026-12-11
-updated:
+updated: 2026-12-27
 organizations:
   - 
 tags:

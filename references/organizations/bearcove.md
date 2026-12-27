@@ -1,6 +1,7 @@
 ---
 type: Organization
 slug: bearcove
+card: Makes dodeca, a static site generator that builds sites from Markdown.
 title: Bearcove
 aliases:
   - bearcove SARL
@@ -11,7 +12,7 @@ bsky_id: bearcove.eu
 state: active
 source: tools/dodeca
 added: 2026-12-08
-updated:
+updated: 2026-12-27
 people:
   - amos-wenger
 tags:

@@ -1,6 +1,7 @@
 ---
 type: Organization
 slug: shaking-the-habitual
+card: Makes Traverse, a Mac outliner that writes and exports Markdown. Based in Glasgow.
 title: Shaking the Habitual
 aliases:
   - 
@@ -13,7 +14,7 @@ people:
 state: active
 source: https://brettterpstra.com/2026/12/01/bretts-favorites-2026/
 added: 2026-12-04
-updated: 2026-12-05
+updated: 2026-12-27
 tags:
   - indie
   - macos

@@ -5,6 +5,7 @@ last_name: Lambert
 aliases:
   - benjdlambert
 slug: ben-lambert
+card: Core maintainer of Backstage, whose TechDocs builds docs sites from Markdown.
 image: https://avatars.githubusercontent.com/u/3645856?v=4
 linkedin_id: benlambert1
 github_id: benjdlambert
@@ -13,7 +14,7 @@ country: Sweden
 state: active
 source: tools/backstage
 added: 2026-12-20
-updated: 2026-12-24
+updated: 2026-12-27
 organizations:
   - 
 tags:

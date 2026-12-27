@@ -5,6 +5,7 @@ last_name: Diouf
 aliases:
   - Chikhna Diouf
 slug: chikhna-diouf
+card: Author of the book Professional Markdown. Tech lead and IT consultant.
 url: https://www.cheikhnadiouf.com/
 image: https://avatars.githubusercontent.com/u/6173466?v=4
 email: contact@cheikhnadiouf.com
@@ -13,7 +14,7 @@ linkedin_id: cheikhna-diouf-754006404
 state: active
 source: "c:\notes"
 added: 2026-11-22
-updated: 2026-12-06
+updated: 2026-12-27
 organizations:
   - 
 tags:

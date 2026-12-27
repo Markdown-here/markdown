@@ -5,6 +5,7 @@ last_name: Jalkut
 aliases:
   -
 slug: daniel-jalkut
+card: Lead developer of MarsEdit, a Mac blogging app with Markdown preview.
 url: https://bitsplitting.org/
 image: https://pbs.twimg.com/profile_images/1549038301876715525/gLWcJTpU_400x400.jpg
 x_id: danielpunkass
@@ -14,7 +15,7 @@ country: USA
 state: active
 source: tools/marsedit
 added: 2026-11-29
-updated: 2026-12-24
+updated: 2026-12-27
 organizations:
   - red-sweater
 tags:

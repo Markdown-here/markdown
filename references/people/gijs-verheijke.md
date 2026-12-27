@@ -5,6 +5,7 @@ last_name: Verheijke
 aliases:
   - 
 slug: gijs-verheijke
+card: Creator of Markjason, a Mac editor for Markdown and JSON. Entrepreneur in Singapore.
 url: https://www.gijsverheijke.com/
 image: /media/people/gijs-verheijke.jpg
 linkedin_id: gverheijke
@@ -15,7 +16,7 @@ state: active
 featured: no
 source: tools/markjason
 added: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-27
 organizations:
   - 
 tags:

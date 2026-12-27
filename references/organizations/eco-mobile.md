@@ -1,6 +1,7 @@
 ---
 type: Organization
 slug: eco-mobile
+card: Makes Writez, an Android writing app with Markdown. Mobile app company in Hanoi, Vietnam.
 title: Eco Mobile
 aliases:
   - Eco Mobile for Work
@@ -15,7 +16,7 @@ state: active
 featured: no
 source: tools/writez
 added: 2026-12-09
-updated: 
+updated: 2026-12-27
 tags:
   - company
   - android

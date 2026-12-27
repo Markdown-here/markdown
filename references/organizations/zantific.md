@@ -1,6 +1,7 @@
 ---
 type: Organization
 slug: zantific
+card: Makes Markdific, a desktop app for reading and editing Markdown. Based in Singapore.
 title: Zantific
 aliases:
   - Zantific Pte. Ltd.
@@ -12,7 +13,7 @@ country: Singapore
 state: active
 source: tools/markdific
 added: 2026-12-06
-updated: 2026-12-06
+updated: 2026-12-27
 people:
   - yugene-lee
 tags:

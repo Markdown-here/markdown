@@ -5,6 +5,7 @@ last_name: Rudra
 aliases:
   - 
 slug: sourav-rudra
+card: Writer at It's FOSS who covered Portable Markdown. Open source and custom PC fan.
 url: https://itsfoss.com/author/sourav/
 image: /media/people/sourav-rudra.jpg
 linkedin_id: sourav666
@@ -15,7 +16,7 @@ country: India
 state: active
 source: https://itsfoss.com/news/portable-markdown-document-format/
 added: 2026-12-25
-updated: 2026-12-26
+updated: 2026-12-27
 organizations:
   - its-foss
 tags:

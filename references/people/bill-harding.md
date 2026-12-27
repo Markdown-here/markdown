@@ -5,6 +5,7 @@ last_name: Harding
 aliases:
   - 
 slug: bill-harding
+card: Co-founder of Alloy, which makes Amplenote, a notes app with Markdown import.
 url: 
 image: /media/people/bill-harding.jpg
 linkedin_id: wiharding
@@ -14,7 +15,7 @@ country: United States
 state: active
 source: https://alloy.dev/
 added: 2026-11-29
-updated: 2026-12-24
+updated: 2026-12-27
 organizations:
   - alloy
 tags:

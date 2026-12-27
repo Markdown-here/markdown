@@ -5,6 +5,7 @@ last_name: Kennedy
 aliases:
   - 
 slug: kevin-kennedy
+card: Creator of Rocin, a terminal writing app that keeps plain Markdown files.
 url: https://github.com/Ganymede-Lab
 image: /media/people/kevin-kennedy.jpg
 github_id: Ganymede-Lab
@@ -13,7 +14,7 @@ state: active
 featured: no
 source: tools/rocin
 added: 2026-12-23
-updated: 2026-12-24
+updated: 2026-12-27
 organizations:
   - 
 tags:

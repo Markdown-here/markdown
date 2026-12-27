@@ -1,6 +1,7 @@
 ---
 type: Organization
 slug: 4worlds-dev
+card: Makes Inkwell, an offline Markdown editor with no accounts. Independent software studio.
 title: 4WORLDS.DEV
 aliases:
   - 4worlds Studio
@@ -13,7 +14,7 @@ people:
 state: active
 source: tools/inkwell
 added: 2026-12-22
-updated: 
+updated: 2026-12-27
 tags:
   - indie
 ---

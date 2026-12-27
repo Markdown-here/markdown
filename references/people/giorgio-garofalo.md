@@ -5,6 +5,7 @@ last_name: Garofalo
 aliases:
   - iamgio
 slug: giorgio-garofalo
+card: Creator of Quarkdown, which adds functions and page layout to Markdown.
 url: https://iamgio.eu/
 image: https://avatars.githubusercontent.com/u/16124324?v=4
 github_id: iamgio
@@ -19,7 +20,7 @@ country: United States
 state: active
 source: tools/quarkdown
 added: 2026-12-11
-updated: 
+updated: 2026-12-27
 organizations:
   - 
 tags:

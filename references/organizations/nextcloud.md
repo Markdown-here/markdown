@@ -1,6 +1,7 @@
 ---
 type: Organization
 slug: nextcloud
+card: Makes Nextcloud, whose Notes app supports Markdown. Self-hosted file sync software.
 title: Nextcloud
 aliases:
   -
@@ -12,7 +13,7 @@ mastodon: https://mastodon.xyz/@nextcloud
 state: active
 source: https://www.noteapps.ca/
 added: 2026-11-29
-updated: 2026-11-30
+updated: 2026-12-27
 people:
   - 
 tags:

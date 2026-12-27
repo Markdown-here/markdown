@@ -5,6 +5,7 @@ last_name: Shinya
 aliases:
   - 
 slug: saita-shinya
+card: Creator of Bokuchi, an open source Markdown editor built with Tauri. Engineer since 2008.
 url: https://shinya.dev/
 image: https://shinya.dev/img/profile.jpg
 github_id: shinya
@@ -12,7 +13,7 @@ x_id: saita_shinya
 state: active
 source: tools/bokuchi
 added: 2026-11-29
-updated: 2026-12-06
+updated: 2026-12-27
 organizations:
   - 
 tags:

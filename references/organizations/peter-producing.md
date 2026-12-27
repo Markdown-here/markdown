@@ -1,6 +1,7 @@
 ---
 type: Organization
 slug: peter-producing
+card: Production house behind Leif, a notes app that keeps Markdown files.
 title: Peter Producing
 aliases:
   - Peter Producing AB
@@ -13,7 +14,7 @@ country: Sweden
 state: active
 source: tools/leif
 added: 2026-12-07
-updated: 2026-12-07
+updated: 2026-12-27
 people:
   - peter-syden
 tags:

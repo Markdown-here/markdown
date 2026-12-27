@@ -1,6 +1,7 @@
 ---
 type: Organization
 slug: xavi-group
+card: Makes blackbear, an encrypted app with Markdown notes. Small company making private software.
 title: Xavi Group
 aliases:
   - 
@@ -8,7 +9,7 @@ url: https://xavigroup.io/
 state: active
 source: tools/blackbear
 added: 2026-12-07
-updated: 
+updated: 2026-12-27
 people:
   - 
 tags:

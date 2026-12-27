@@ -1,6 +1,7 @@
 ---
 type: Organization
 slug: gitlab
+card: Git hosting platform with its own dialect, GitLab Flavored Markdown.
 title: GitLab
 aliases:
   - 
@@ -9,7 +10,7 @@ x_id: gitlab
 state: active
 source: resources/professional-markdown
 added: 2026-11-29
-updated: 
+updated: 2026-12-27
 people:
   - 
 tags:

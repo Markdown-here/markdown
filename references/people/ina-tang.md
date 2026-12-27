@@ -6,6 +6,7 @@ aliases:
   - Yina Tang
   - I7T5
 slug: ina-tang
+card: Creator of Edmund, a native macOS Markdown editor with live preview. Computer science student.
 url: https://i7t5.com
 image: https://avatars.githubusercontent.com/u/105357663?v=4
 github_id: I7T5
@@ -17,7 +18,7 @@ country: United States
 state: active
 source: tools/edmund
 added: 2026-12-20
-updated:
+updated: 2026-12-27
 organizations:
   - 
 tags:

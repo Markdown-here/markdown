@@ -1,6 +1,7 @@
 ---
 type: Organization
 slug: alloy
+card: Makes Amplenote, a notes and tasks app that imports Markdown. Based in the Pacific Northwest, it also makes GitClear.
 title: Alloy
 aliases:
   - alloy.dev
@@ -12,7 +13,7 @@ country: USA
 state: active
 source: tools/amplenote
 added: 2026-11-29
-updated: 2026-12-22
+updated: 2026-12-27
 people:
   - bill-harding
   - jordan-phillips

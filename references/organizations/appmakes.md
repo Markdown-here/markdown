@@ -1,6 +1,7 @@
 ---
 type: Organization
 slug: appmakes
+card: Makes Typora, a Markdown editor that shows formatted text as you type.
 title: appmakes
 aliases:
   -
@@ -8,7 +9,7 @@ url: https://appmakes.io/
 state: active
 source: tools/typora
 added: 2026-11-29
-updated:
+updated: 2026-12-27
 people:
   - abner-lee
 tags:

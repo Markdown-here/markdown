@@ -5,6 +5,7 @@ last_name: Métaireau
 aliases:
   - 
 slug: alexis-metaireau
+card: Creator of Pelican, a Python static site generator for Markdown. Also started the I Hate Money expense app.
 url: https://notmyidea.org/
 email: alexis@notmyidea.org
 github_id: almet
@@ -15,7 +16,7 @@ country: France
 state: active
 source: tools/pelican
 added: 2026-12-18
-updated: 2026-12-24
+updated: 2026-12-27
 organizations:
   - 
 tags:

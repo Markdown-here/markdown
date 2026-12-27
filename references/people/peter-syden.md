@@ -5,6 +5,7 @@ last_name: Sydén
 aliases:
   -
 slug: peter-syden
+card: Creator of Leif, an Apple notes app that keeps plain Markdown files. Works on music and film in Stockholm.
 url: https://producing.se/team/
 email: peter@producing.se
 city: Stockholm
@@ -12,7 +13,7 @@ country: Sweden
 state: active
 source: tools/leif
 added: 2026-12-07
-updated: 2026-12-19
+updated: 2026-12-27
 organizations:
   - peter-producing
 tags:

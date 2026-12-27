@@ -5,6 +5,7 @@ last_name: Marshall
 aliases:
   - habitualshaker
 slug: stuart-marshall
+card: Creator of Traverse, a Mac outliner that writes and exports Markdown. Based in Glasgow.
 url: https://shakingthehabitual.com/about.html
 image: https://shakingthehabitual.com/sth-resources/stuart-marshall-portrait.png
 email: stuart@shakingthehabitual.com
@@ -14,7 +15,7 @@ country: United Kingdom
 state: active
 source: organizations/shaking-the-habitual
 added: 2026-12-05
-updated: 2026-12-06
+updated: 2026-12-27
 organizations:
   - shaking-the-habitual
 tags:

@@ -5,6 +5,7 @@ last_name: Sobo
 aliases:
   -
 slug: nathan-sobo
+card: Co-founder and CEO of Zed, a code editor with Markdown preview. Led GitHub's Atom team.
 url: https://zed.dev/team
 image: /media/people/nathan-sobo.jpg
 linkedin_id: nathan-sobo-92b46720
@@ -12,7 +13,7 @@ x_id: nathansobo
 state: active
 source: personal use
 added: 2026-11-29
-updated: 2026-12-24
+updated: 2026-12-27
 organizations:
   - zed-industries
 tags:

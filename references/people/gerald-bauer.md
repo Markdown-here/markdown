@@ -5,6 +5,7 @@ last_name: Bauer
 aliases:
   - geraldb
 slug: gerald-bauer
+card: Creator of the Awesome Markdown Editors list and others at Mundi Mark.
 url: https://mundimark.github.io/
 image: /media/people/gerald-bauer.jpg
 x_id: geraldbauer
@@ -14,7 +15,7 @@ country: Austria
 state: active
 source: personal use
 added: 2026-12-20
-updated:
+updated: 2026-12-27
 organizations:
   - 
 tags:

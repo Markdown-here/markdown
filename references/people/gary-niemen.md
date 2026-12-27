@@ -5,6 +5,7 @@ last_name: Niemen
 aliases:
   - garyniemen
 slug: gary-niemen
+card: Helped open source TechDocs, the part of Backstage that builds docs from Markdown.
 image: https://avatars.githubusercontent.com/u/65337273?v=4
 linkedin_id: garyniemen
 github_id: garyniemen
@@ -13,7 +14,7 @@ country: Sweden
 state: active
 source: tools/backstage
 added: 2026-12-20
-updated:
+updated: 2026-12-27
 organizations:
   - 
 tags:

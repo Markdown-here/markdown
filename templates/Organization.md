@@ -1,6 +1,7 @@
 ---
 type: Organization
 slug: 
+card: 
 title: 
 aliases: 
   - 

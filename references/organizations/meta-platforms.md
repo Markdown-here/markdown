@@ -1,6 +1,7 @@
 ---
 type: Organization
 slug: meta-platforms
+card: Makes Docusaurus, which builds documentation sites from Markdown.
 title: Meta Platforms
 aliases:
   - Meta
@@ -14,7 +15,7 @@ country: USA
 state: active
 source: tools/docusaurus
 added: 2026-12-08
-updated: 
+updated: 2026-12-27
 people:
   - 
 tags:

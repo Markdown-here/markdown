@@ -5,6 +5,7 @@ last_name: Laca
 aliases:
   - 
 slug: denis-laca
+card: Co-founder of acreom, a Markdown knowledge base for developers. Also co-founded Modeinspect.
 url: 
 image: /media/people/denis-laca.jpg
 linkedin_id: denis-laca-442a4815b
@@ -13,7 +14,7 @@ country: Czechia
 state: active
 source: tools/acreom
 added: 2026-12-04
-updated: 2026-12-19
+updated: 2026-12-27
 organizations:
   - 
 tags:

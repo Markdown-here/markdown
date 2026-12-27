@@ -5,6 +5,7 @@ last_name: Hofer
 aliases:
   -
 slug: markus-hofer
+card: Creator of Mark-us-Down, a small Markdown editor with live preview. Game developer.
 url: https://markus.hofer.rocks/
 image: https://avatars.githubusercontent.com/u/110910?v=4
 linkedin_id: markushofer
@@ -14,7 +15,7 @@ telegram: https://t.me/projectmarkus
 state: active
 source: tools/mark-us-down
 added: 2026-11-29
-updated: 2026-12-23
+updated: 2026-12-27
 organizations:
   - bright-light
 tags:

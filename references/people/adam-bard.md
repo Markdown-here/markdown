@@ -5,6 +5,7 @@ last_name: Bard
 aliases:
   - 
 slug: adam-bard
+card: Creator of Learn X in Y Minutes, home of Learn Markdown in Y Minutes.
 url: https://adambard.com/
 image: https://avatars.githubusercontent.com/u/515720?v=4
 github_id: adambard
@@ -16,7 +17,7 @@ country: Canada
 state: active
 source: resources/learn-markdown-in-y-minutes
 added: 2026-12-11
-updated: 2026-12-24
+updated: 2026-12-27
 organizations:
   - 
 tags:

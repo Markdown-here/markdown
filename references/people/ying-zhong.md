@@ -5,6 +5,7 @@ last_name: Zhong
 aliases:
   - 
 slug: ying-zhong
+card: Creator of MarkEdit, a free, open source Markdown editor for the Mac.
 url: https://libremac.github.io/
 image: https://avatars.githubusercontent.com/u/6745066?v=4
 github_id: cyanzhong
@@ -12,7 +13,7 @@ state: active
 featured: no
 source: tools/markedit
 added: 2026-12-24
-updated: 
+updated: 2026-12-27
 organizations:
   - 
 tags:

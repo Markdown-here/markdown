@@ -6,7 +6,7 @@ aliases:
   - awanlin
   - Ahhhndre
 slug: andre-wanlin
-card: "A full Stack Developer from Winnipeg, Canada, and active member of the Backstage project having contributed 3 plugins – Azure DevOps, DevTools, and Linguist."
+card: Contributor to Backstage, whose TechDocs builds docs sites from Markdown.
 image: https://avatars.githubusercontent.com/u/67169551?v=4
 linkedin_id: andré-wanlin-31a00a16a
 github_id: awanlin
@@ -16,7 +16,7 @@ country: Canada
 state: active
 source: tools/backstage
 added: 2026-12-20
-updated:
+updated: 2026-12-27
 organizations:
   - 
 tags:

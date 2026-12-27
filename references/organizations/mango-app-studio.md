@@ -1,6 +1,7 @@
 ---
 type: Organization
 slug: mango-app-studio
+card: Makes mdedit.ai and runs the MarkdownList directory. Run by Vivek Maskara.
 title: Mango App Studio
 aliases:
   - 
@@ -10,7 +11,7 @@ people:
   - vivek-maskara
 state: active
 added: 2026-12-12
-updated: 
+updated: 2026-12-27
 tags:
   - company
 ---

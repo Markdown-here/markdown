@@ -5,6 +5,7 @@ last_name: Grosjean
 aliases:
   - 
 slug: jesse-grosjean
+card: Creator of WriteRoom, a full-screen Mac writing app that uses Markdown.
 url: https://www.hogbaysoftware.com/
 image: https://avatars.githubusercontent.com/u/21868?v=4
 github_id: jessegrosjean
@@ -14,7 +15,7 @@ email: jesse@hogbaysoftware.com
 state: active
 source: https://md-handbook.com/
 added: 2026-11-29
-updated: 2026-12-06
+updated: 2026-12-27
 organizations:
   - 
 tags:

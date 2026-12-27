@@ -5,6 +5,7 @@ last_name: Scandurra
 aliases:
   -
 slug: antonio-scandurra
+card: Co-founder of Zed, a code editor with Markdown preview. Joined GitHub's Atom team in 2014.
 url: https://zed.dev/team
 image: https://avatars.githubusercontent.com/u/482957?v=4
 linkedin_id: antonio-scandurra-41975b26a
@@ -13,7 +14,7 @@ github_id: as-cii
 state: active
 source: personal use
 added: 2026-11-29
-updated: 2026-12-24
+updated: 2026-12-27
 organizations:
   - zed-industries
 tags:

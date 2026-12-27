@@ -5,6 +5,7 @@ last_name: Thomaz
 aliases:
   - 
 slug: pedro-thomaz
+card: Creator of Coffee, a native Markdown editor for Mac, iPhone, and iPad.
 url: https://pedrothomaz.pt/
 image: https://pedrothomaz.pt/assets/img/pedro-thomaz-portrait-night-1120.webp
 email: ola@pedrothomaz.pt
@@ -14,7 +15,7 @@ country: Portugal
 state: active
 source: tools/coffee
 added: 2026-12-04
-updated: 2026-12-22
+updated: 2026-12-27
 organizations:
   - 
 tags:

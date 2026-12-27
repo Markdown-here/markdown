@@ -1,6 +1,7 @@
 ---
 type: Organization
 slug: wired
+card: Technology magazine that has published several pieces on Markdown.
 title: Wired
 aliases:
   - 
@@ -10,7 +11,7 @@ people:
 state: active
 source: "c:\notes"
 added: 2026-11-22
-updated: 
+updated: 2026-12-27
 tags:
   - publisher
 ---

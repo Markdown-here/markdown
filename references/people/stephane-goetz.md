@@ -5,6 +5,7 @@ last_name: Goetz
 aliases:
   - onigoetz
 slug: stephane-goetz
+card: Maintainer of Daux.io, which turns folders of Markdown into a docs site.
 url: https://onigoetz.ch/
 email: stephane.goetz@onigoetz.ch
 image: https://images.ctfassets.net/burifsk12ngh/3AZQgFLB2eJIUWxMezzA5W/dc62829a8bb3ef4c9878582d71ad0fb3/oie_aOZw5pee5Y2N.png?w=640&q=75
@@ -16,7 +17,7 @@ city: Lausanne
 country: Switzerland
 state: active
 added: 2026-12-08
-updated: 
+updated: 2026-12-27
 organizations:
   - 
 tags:

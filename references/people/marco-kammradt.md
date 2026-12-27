@@ -5,6 +5,7 @@ last_name: Kammradt
 aliases:
   - MaKammi
 slug: marco-kammradt
+card: Creator of Plainva, which keeps notes, databases, and tasks as Markdown.
 url: https://github.com/MaKammi
 image: https://avatars.githubusercontent.com/u/3381922?v=4
 github_id: MaKammi
@@ -13,7 +14,7 @@ city: Fredersdorf-Vogelsdorf
 state: active
 source: tools/plainva
 added: 2026-12-06
-updated: 2026-12-06
+updated: 2026-12-27
 organizations:
   - 
 tags:

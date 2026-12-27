@@ -5,7 +5,7 @@ last_name: Visintin
 aliases:
   - veeso
 slug: christian-visintin
-card: Freelance software engineer in Udine, Italy who made Blogatto.
+card: Creator of Blogatto, a Gleam framework for blogs written in Markdown.
 url: https://veeso.dev/
 image: https://avatars.githubusercontent.com/u/27995909?v=4
 github_id: veeso
@@ -17,7 +17,7 @@ country: Italy
 state: active
 source: tools/blogatto
 added: 2026-11-29
-updated: 2026-12-24
+updated: 2026-12-27
 organizations:
   - 
 tags:

@@ -5,6 +5,7 @@ last_name: Barinov
 aliases:
   - 
 slug: artem-barinov
+card: Product designer on Zettlr, a Markdown editor for academic writing.
 url: https://www.sensologica.com/
 image: /media/people/artem-barinov.jpg
 city: Paris
@@ -13,7 +14,7 @@ state: active
 featured: no
 source: tools/zettlr
 added: 2026-12-23
-updated: 2026-12-24
+updated: 2026-12-27
 organizations:
   - 
 tags:

@@ -5,6 +5,7 @@ last_name: Kim
 aliases:
   - mansuiki
 slug: gyeongtaek-kim
+card: Founder of Kuku, a Markdown editor for macOS with an AI agent. Based in Seoul.
 url: https://www.kuku.mom/
 image:
 github_id: mansuiki
@@ -16,7 +17,7 @@ country: South Korea
 state: active
 source: tools/kuku
 added: 2026-12-12
-updated: 2026-12-25
+updated: 2026-12-27
 organizations:
   - 
 tags:

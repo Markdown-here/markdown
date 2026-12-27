@@ -5,12 +5,12 @@ last_name: Ramsl
 aliases:
   - 
 slug: hans-martin-ramsl
-card: Author of Markdown 101, a short introduction to Markdown with a long list of links.
+card: Author of Markdown 101, a short introduction to Markdown. Comes with a long list of links.
 url: 
 state: active
 source: "c:\notes"
 added: 2026-11-22
-updated: 2026-12-19
+updated: 2026-12-27
 organizations:
   - 
 tags:

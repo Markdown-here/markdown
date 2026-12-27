@@ -5,6 +5,7 @@ last_name: Bhaskaran
 aliases:
   - 
 slug: renish-bhaskaran
+card: Creator of MarkdownPaper, a Markdown reader and editor. Founder of Alpstack Technologies.
 url: https://renish.me/
 image: /media/people/renish-bhaskaran.jpg
 github_id: renishb10
@@ -14,7 +15,7 @@ medium: https://medium.com/@renishb10
 state: active
 source: tools/markdownpaper
 added: 2026-12-20
-updated: 2026-12-21
+updated: 2026-12-27
 organizations:
   - alpstack-technologies
 tags:

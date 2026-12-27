@@ -5,6 +5,7 @@ last_name: Yasotharan
 aliases:
   - kyaso
 slug: kirthihan-yasotharan
+card: Developer on Zettlr, a Markdown editor for academic writing. Also co-writes Bits&Volts.
 url: https://bitsandvolts.org/
 email: contact@bitsandvolts.org
 image: /media/people/kirthihan-yasotharan.jpg
@@ -15,7 +16,7 @@ state: active
 featured: no
 source: tools/zettlr
 added: 2026-12-23
-updated: 2026-12-24
+updated: 2026-12-27
 organizations:
   - 
 tags:

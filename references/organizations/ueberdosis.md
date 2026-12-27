@@ -1,6 +1,7 @@
 ---
 type: Organization
 slug: ueberdosis
+card: Makes Tiptap, a text editor framework with Markdown support.
 title: ueberdosis
 aliases:
   - Tiptap GmbH
@@ -14,7 +15,7 @@ country: Germany
 state: active
 source: tools/tiptap
 added: 2026-12-11
-updated: 
+updated: 2026-12-27
 people:
   - sven-adlung
   - dominik-biedebach

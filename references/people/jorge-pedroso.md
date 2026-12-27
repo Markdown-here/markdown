@@ -5,6 +5,7 @@ last_name: Pedroso
 aliases:
   - 
 slug: jorge-pedroso
+card: Co-creator of Byword, a Markdown editor for Mac, iPhone, and iPad. Founder of Metaclassy.
 url: https://metaclassy.com/
 image: https://david-sparks.squarespace.com/static/5008676d84aeae82b8acdd8c/500867d2e4b06f363737209e/500867d5e4b06f3637373853/1316145250467/1000w
 x_id: jpedroso
@@ -12,7 +13,7 @@ country: Portugal
 state: active
 source: tools/byword
 added: 2026-12-03
-updated: 2026-12-06
+updated: 2026-12-27
 organizations:
   - metaclassy
 tags:

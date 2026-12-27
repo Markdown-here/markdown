@@ -5,7 +5,7 @@ last_name: Pearson
 aliases:
   - 
 slug: dave-pearson
-card: Developer of terminal and Python tools, including the Markdown browser Hike and the blog generator BlogMore.
+card: Creator of Hike, a terminal Markdown browser, and the BlogMore blog generator.
 url: https://davep.at/
 image: https://avatars.githubusercontent.com/u/28237?v=4
 github_id: davep
@@ -14,7 +14,7 @@ youtube_id: davep-codes
 state: active
 source: https://md-handbook.com/
 added: 2026-11-29
-updated: 2026-12-24
+updated: 2026-12-27
 organizations:
   - 
 tags:

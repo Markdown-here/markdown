@@ -1,6 +1,7 @@
 ---
 type: Organization
 slug: musashino-software
+card: Makes merge2md, which combines files into one Markdown file. Also makes Obsidian plugins.
 title: Musashino Software
 aliases:
   - 
@@ -11,7 +12,7 @@ country: Japan
 state: active
 source: tools/merge2md
 added: 2026-12-20
-updated: 
+updated: 2026-12-27
 people:
   - 
 tags:

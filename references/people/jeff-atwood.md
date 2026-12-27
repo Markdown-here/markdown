@@ -5,6 +5,7 @@ last_name: Atwood
 aliases:
   - codinghorror
 slug: jeff-atwood
+card: Helped launch CommonMark in 2014 to give Markdown a standard spec. Co-founder of Stack Overflow and Discourse.
 url: https://blog.codinghorror.com/
 image: /media/people/jeff-atwood.jpg
 linkedin_id: jeff-atwood-1bab6b354
@@ -19,7 +20,7 @@ featured: yes
 featured_order: 3
 tagline: Stack Overflow, CommonMark
 added: 2026-12-13
-updated: 2026-12-26
+updated: 2026-12-27
 organizations:
   - commonmark
 tags:

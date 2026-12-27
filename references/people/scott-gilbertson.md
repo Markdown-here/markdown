@@ -5,13 +5,14 @@ last_name: Gilbertson
 aliases:
   - 
 slug: scott-gilbertson
+card: Author of The Eternal Truth of Markdown and a writer at Wired.
 url: https://www.wired.com/author/scott-gilbertson/
 image: /media/people/scott-gilbertson.jpg
 linkedin_id: luxagraf
 state: active
 source: "c:\notes"
 added: 2026-11-22
-updated: 2026-12-12
+updated: 2026-12-27
 organizations:
   - wired
 tags:

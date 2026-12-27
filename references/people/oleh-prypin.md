@@ -5,6 +5,7 @@ last_name: Prypin
 aliases:
   - 
 slug: oleh-prypin
+card: Current or past maintainer of MkDocs, which builds docs from Markdown.
 url: http://pryp.in/
 image: https://avatars.githubusercontent.com/u/371383?v=4
 github_id: oprypin
@@ -13,7 +14,7 @@ country: Germany
 state: active
 source: https://www.mkdocs.org/about/release-notes/#maintenance-team
 added: 2026-11-29
-updated: 2026-12-19
+updated: 2026-12-27
 organizations:
   - 
 tags:

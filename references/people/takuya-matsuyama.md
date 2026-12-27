@@ -5,6 +5,7 @@ last_name: Matsuyama
 aliases:
   -
 slug: takuya-matsuyama
+card: Creator of Inkdrop, a Markdown notes app for developers. Indie developer in Osaka.
 url: https://www.craftz.dog/
 image: /media/people/takuya-matsuyama.jpg
 github_id: craftzdog
@@ -15,7 +16,7 @@ country: Japan
 state: active
 source: https://www.noteapps.ca/
 added: 2026-11-29
-updated: 2026-12-06
+updated: 2026-12-27
 organizations:
   - 
 tags:

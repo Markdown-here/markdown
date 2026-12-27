@@ -5,6 +5,7 @@ last_name: Lee
 aliases:
   - 
 slug: abner-lee
+card: Creator of Typora, a Markdown editor that shows formatted text as you type. Developer in Shanghai who founded appmakes.
 url: https://github.com/abnerlee
 image: 
 github_id: abnerlee
@@ -16,7 +17,7 @@ featured: no
 tagline: Typora
 source: https://www.fastcompany.com/90702638/typora-distraction-free-writing
 added: 2026-11-29
-updated: 2026-12-18
+updated: 2026-12-27
 organizations:
   - appmakes
 tags:

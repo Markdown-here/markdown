@@ -5,6 +5,7 @@ last_name: Karssenberg
 aliases:
   - jaap-karssenberg
 slug: jaap-karssenberg
+card: Creator of Zim, a desktop wiki that keeps notes as plain text files. Engineer at ASML.
 url: https://github.com/jaap-karssenberg
 image: https://avatars.githubusercontent.com/jaap-karssenberg
 github_id: jaap-karssenberg
@@ -16,7 +17,7 @@ country: Netherlands
 state: active
 source: tools/zim
 added: 2026-12-06
-updated:
+updated: 2026-12-27
 organizations:
   - 
 tags:

@@ -5,6 +5,7 @@ last_name: Muse
 aliases:
   - 
 slug: isaac-muse
+card: Creator of PyMdown Extensions and a maintainer of Python-Markdown.
 url: https://github.com/facelessuser
 image: https://avatars.githubusercontent.com/u/1055125?v=4
 github_id: facelessuser
@@ -13,7 +14,7 @@ country: United States
 state: active
 source: https://python-markdown.github.io/authors/
 added: 2026-12-22
-updated:
+updated: 2026-12-27
 organizations:
   - 
 tags:

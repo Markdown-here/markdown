@@ -5,6 +5,7 @@ last_name: Sidhu
 aliases:
   - SidhuK
 slug: karat-sidhu
+card: Creator of Glyph, a local-first Markdown notes app for the Mac. Biochemist in Vermont.
 url: https://karat.rbind.io/
 image: /media/people/karat-sidhu.jpg
 github_id: SidhuK
@@ -13,7 +14,7 @@ linkedin_id: karatsidhu
 state: active
 source: tools/glyph
 added: 2026-12-03
-updated: 2026-12-07
+updated: 2026-12-27
 organizations:
   - 
 tags:

@@ -5,6 +5,7 @@ last_name: Cutych
 aliases:
   - 
 slug: johan-cutych
+card: Co-founder of Kanwas, a team workspace that stores everything as Markdown.
 url: 
 image: /media/people/johan-cutych.jpg
 github_id: johancutych
@@ -18,7 +19,7 @@ country: Czechia
 state: active
 source: tools/kanwas
 added: 2026-12-12
-updated:
+updated: 2026-12-27
 organizations:
   - 
 tags:

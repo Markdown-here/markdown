@@ -5,7 +5,7 @@ last_name: Haverbeke
 aliases:
   -
 slug: marijn-haverbeke
-card: Made the CodeMirror code editor and the ProseMirror rich-text editor toolkit, and wrote Eloquent JavaScript.
+card: Creator of CodeMirror, the editor inside Obsidian and many apps, and ProseMirror. Wrote Eloquent JavaScript.
 url: https://marijnhaverbeke.nl/
 mastodon: https://mastodon.social/@marijn
 email: marijn@haverbeke.berlin
@@ -14,7 +14,7 @@ featured: no
 tagline: CodeMirror and ProseMirror
 source: tools/prosemirror
 added: 2026-11-29
-updated: 2026-12-19
+updated: 2026-12-27
 organizations:
   - 
 tags:

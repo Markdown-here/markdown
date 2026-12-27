@@ -1,6 +1,7 @@
 ---
 type: Organization
 slug: hbcse
+card: Science education centre whose Gnowledge Lab made nodeBook for Markdown.
 title: Homi Bhabha Centre for Science Education
 aliases:
   - HBCSE
@@ -17,7 +18,7 @@ country: India
 state: active
 source: tools/nodebook
 added: 2026-12-03
-updated:
+updated: 2026-12-27
 people:
   - nagarjuna-g
 tags:

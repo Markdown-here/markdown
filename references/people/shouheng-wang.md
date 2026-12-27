@@ -6,6 +6,7 @@ aliases:
   - Shouheng Wang
   - wyuhuan
 slug: shouheng-wang
+card: Creator of Leaf Note, MarkNote, and the EasyMark library for Android.
 url: https://ailecode.com/
 image:
 github_id: Shouheng88
@@ -15,7 +16,7 @@ medium: https://wyuhuan.medium.com
 state: active
 source: https://www.noteapps.ca/
 added: 2026-11-29
-updated: 2026-12-22
+updated: 2026-12-27
 organizations:
   - 
 tags:

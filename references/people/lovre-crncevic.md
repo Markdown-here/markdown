@@ -13,9 +13,9 @@ city: Frankfurt
 country: Germany
 state: active
 source: tools/editorio
-card: Software engineer in Frankfurt who created the Markdown apps Editorio and Valutorio.
+card: Creator of the Markdown apps Editorio and Valutorio. Software engineer in Frankfurt.
 added: 2026-12-24
-updated: 
+updated: 2026-12-27
 organizations:
   - 
 tags:

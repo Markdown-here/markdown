@@ -6,6 +6,7 @@ aliases:
   - François
   - Iko-jdr
 slug: iko
+card: Creator of Pixel and Paper, for laying out print pages with Markdown and CSS.
 url: https://www.ateliereffe.com/
 image: https://cdn.masto.host/mastodondesign/accounts/avatars/114/632/999/497/715/578/original/60cf0239d57b4797.jpg
 email: contact@ateliereffe.com
@@ -15,7 +16,7 @@ mastodon: https://mastodon.design/@iko
 state: active
 source: tools/pixel-and-paper
 added: 2026-12-06
-updated: 2026-12-06
+updated: 2026-12-27
 organizations:
   - 
 tags:

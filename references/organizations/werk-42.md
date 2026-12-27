@@ -1,6 +1,7 @@
 ---
 type: Organization
 slug: werk-42
+card: Makes Nodes, a Markdown writing app for the Mac, and its open source editor.
 title: Werk 42
 aliases:
   - Werk
@@ -14,7 +15,7 @@ country: Germany
 state: active
 source: tools/nodes
 added: 2026-12-14
-updated: 2026-12-14
+updated: 2026-12-27
 people:
   - nicolas-von-mallinckrodt
   - luca-chen

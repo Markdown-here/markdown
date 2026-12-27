@@ -1,6 +1,7 @@
 ---
 type: Organization
 slug: noteplan
+card: Makes NotePlan, for daily notes and tasks in plain Markdown files. Works with calendars too.
 title: NotePlan
 aliases:
   - 
@@ -11,7 +12,7 @@ discord: https://discord.gg/D4268MT
 state: active
 source: tools/noteplan
 added: 2026-12-07
-updated: 
+updated: 2026-12-27
 people:
   - 
 tags:

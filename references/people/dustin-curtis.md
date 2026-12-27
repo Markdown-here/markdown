@@ -5,6 +5,7 @@ last_name: Curtis
 aliases:
   -
 slug: dustin-curtis
+card: Designer of the Markdown Mark and founder of Svbtle.
 url: https://dcurt.is/
 image:
 github_id: dcurtis
@@ -12,7 +13,7 @@ x_id: dcurtis
 state: active
 source: tools/nppmarkdownpanel
 added: 2026-11-29
-updated: 2026-12-25
+updated: 2026-12-27
 organizations:
   - 
 tags:

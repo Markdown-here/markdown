@@ -5,6 +5,7 @@ last_name:
 aliases:
   - 
 slug:
+card: 
 birthday:
 title:
 skills:

@@ -6,13 +6,14 @@ aliases:
   - sanjuMaren
   - sanjithmsk
 slug: sanjith-msk
+card: Developer on AnySlate, which saves AI chats as Markdown documents.
 url: https://github.com/sanjithmsk
 image: https://avatars.githubusercontent.com/u/46193060?v=4
 github_id: sanjithmsk
 state: active
 source: tools/anyslate
 added: 2026-12-04
-updated: 2026-12-06
+updated: 2026-12-27
 organizations:
   - 
 tags:

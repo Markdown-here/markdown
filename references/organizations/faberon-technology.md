@@ -1,6 +1,7 @@
 ---
 type: Organization
 slug: faberon-technology
+card: Makes MiaoYan, a Markdown notebook for Mac, iPhone, and iPad.
 title: Faberon Technology
 aliases:
   - Faberon
@@ -9,7 +10,7 @@ x_id: HiTw93
 state: active
 source: tools/miaoyan
 added: 2026-12-23
-updated: 
+updated: 2026-12-27
 people:
   - tang-wei
 tags:

@@ -1,6 +1,7 @@
 ---
 type: Organization
 slug: freron-software
+card: Makes MailMate, a Mac email app that lets you write in Markdown. Based in Copenhagen.
 title: Freron Software
 aliases:
   - 
@@ -14,7 +15,7 @@ people:
 state: active
 source: https://brettterpstra.com/2026/12/01/bretts-favorites-2026/
 added: 2026-12-04
-updated: 2026-12-11
+updated: 2026-12-27
 tags:
   - company
   - macos

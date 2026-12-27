@@ -5,6 +5,7 @@ last_name: Abenz
 aliases:
   - Sen
 slug: djonny-stevens-abenz
+card: Creator of Drafting, a quick-capture Markdown notes app for Android. Android developer.
 url: https://sensen.dev/
 image: /media/people/djonny-stevens-abenz.jpg
 linkedin_id: djonnystevensabenz
@@ -15,7 +16,7 @@ country: Indonesia
 state: active
 source: tools/drafting
 added: 2026-12-22
-updated:
+updated: 2026-12-27
 organizations:
   - 
 tags:

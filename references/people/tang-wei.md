@@ -5,6 +5,7 @@ last_name: Wei
 aliases:
   - Tw93
 slug: tang-wei
+card: Creator of MiaoYan, a Markdown notebook for Mac, iPhone, and iPad.
 url: https://tw93.fun/
 image: https://avatars.githubusercontent.com/u/8736212?v=4
 github_id: tw93
@@ -13,7 +14,7 @@ state: active
 featured: no
 source: tools/miaoyan
 added: 2026-12-23
-updated: 
+updated: 2026-12-27
 organizations:
   - faberon-technology
 tags:

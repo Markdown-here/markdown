@@ -5,6 +5,7 @@ last_name: Villar
 aliases:
   - gamosoft
 slug: guillermo-villar
+card: Creator of NoteDiscovery, a self-hosted Markdown knowledge base. Developer in Madrid, known as Gamosoft.
 url: https://www.gamosoft.com/
 image:
 github_id: gamosoft
@@ -16,7 +17,7 @@ country: Spain
 state: active
 source: tools/notediscovery
 added: 2026-12-11
-updated: 2026-12-25
+updated: 2026-12-27
 organizations:
   - 
 tags:

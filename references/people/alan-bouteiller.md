@@ -5,6 +5,7 @@ last_name: Bouteiller
 aliases:
   - a2n
 slug: alan-bouteiller
+card: Creator of Tape, a no-frills Markdown notes app for Linux, Windows, and macOS.
 url: https://alanbouteiller.pm
 image: https://avatars.githubusercontent.com/u/30547569?v=4
 github_id: bouteillerAlan
@@ -19,7 +20,7 @@ country: France
 state: active
 source: tools/tape
 added: 2026-12-11
-updated:
+updated: 2026-12-27
 organizations:
   - 
 tags:

@@ -6,11 +6,12 @@ aliases:
   - Natacha Porté
   - faelys
 slug: natasha-kerensikova
+card: Author of the C parser that became Sundown, which GitHub used for Markdown. Wrote it as Upskirt in 2009.
 url: https://fossil.instinctive.eu/
 github_id: faelys
 state: active
 added: 2026-12-23
-updated: 2026-12-24
+updated: 2026-12-27
 organizations:
   - 
 tags:

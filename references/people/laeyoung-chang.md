@@ -5,6 +5,7 @@ last_name: Chang
 aliases:
   - 
 slug: laeyoung-chang
+card: Co-creator of MarkSlides, a web app that turns Markdown into slides.
 url: https://laeyoung.com/
 image: https://avatars.githubusercontent.com/u/1391299?v=4
 email: gadise@gmail.com
@@ -15,7 +16,7 @@ country: South Korea
 state: active
 source: tools/markslides
 added: 2026-12-08
-updated: 
+updated: 2026-12-27
 organizations:
   - 
 tags:

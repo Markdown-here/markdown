@@ -1,6 +1,7 @@
 ---
 type: Organization
 slug: egroup-labs
+card: Makes Kept, which saves AI chats as Markdown files you can search. Based in Hungary.
 title: E-Group Labs
 aliases:
   - 
@@ -10,7 +11,7 @@ country: Hungary
 state: active
 source: tools/kept
 added: 2026-12-03
-updated: 2026-12-13
+updated: 2026-12-27
 people:
   - 
 tags:

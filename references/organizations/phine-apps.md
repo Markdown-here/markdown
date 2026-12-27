@@ -1,6 +1,7 @@
 ---
 type: Organization
 slug: phine-apps
+card: Makes two VS Code extensions, Markdown Link Assistant and Rich Markdown Diff.
 title: Phine Apps
 aliases:
   - phine-apps
@@ -12,7 +13,7 @@ people:
 state: active
 source: tools/markdown-link-assistant
 added: 2026-12-26
-updated: 
+updated: 2026-12-27
 tags:
   - indie
   - open-source

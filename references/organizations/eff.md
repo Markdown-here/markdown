@@ -1,6 +1,7 @@
 ---
 type: Organization
 slug: eff
+card: Digital rights nonprofit that uses Markdown in its open source projects.
 title: Electronic Frontier Foundation
 aliases:
   - EFF
@@ -8,7 +9,7 @@ url: https://www.eff.org/
 state: active
 source: people/anil-dash
 added: 2026-12-13
-updated: 2026-12-13
+updated: 2026-12-27
 people:
   - anil-dash
   - aaron-swartz

@@ -1,6 +1,7 @@
 ---
 type: Organization
 slug: shirokuma-make
+card: Makes Kosshi, an outliner with Markdown formatting. Junichi Sato's studio in Japan.
 title: Shirokuma MAKE
 aliases:
   - 
@@ -14,7 +15,7 @@ country: Japan
 state: active
 source: tools/kosshi
 added: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-27
 people:
   - junichi-sato
 tags:

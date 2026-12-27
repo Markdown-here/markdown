@@ -5,6 +5,7 @@ last_name: Shen
 aliases:
   - 
 slug: min-shen
+card: Co-founder and CTO of Effie, a minimalist writing app that uses Markdown.
 url: 
 image: /media/people/min-shen.jpg
 linkedin_id: tshenmin
@@ -14,7 +15,7 @@ country: China
 state: active
 source: tools/effie
 added: 2026-12-09
-updated: 2026-12-24
+updated: 2026-12-27
 organizations:
   - 
 tags:

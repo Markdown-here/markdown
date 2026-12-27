@@ -1,6 +1,7 @@
 ---
 type: Organization
 slug: notion
+card: Makes Notion, a workspace that imports and exports Markdown. San Francisco company.
 title: Notion
 aliases:
   - Notion Labs
@@ -10,7 +11,7 @@ city: San Francisco
 state: active
 source: tools/notion
 added: 2026-12-07
-updated: 
+updated: 2026-12-27
 people:
   - 
 tags:

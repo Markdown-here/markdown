@@ -5,6 +5,7 @@ last_name: Lee
 aliases:
   - bigmacfive
 slug: minkyu-lee
+card: Co-creator of Kuku, a local-first Markdown editor for macOS. Works with GyeongTaek Kim.
 url: 
 image: https://avatars.githubusercontent.com/u/28479028?v=4
 github_id: bigmacfive
@@ -12,7 +13,7 @@ linkedin_id: minkyu-lee-833343282
 state: active
 source: tools/kuku
 added: 2026-12-12
-updated:
+updated: 2026-12-27
 organizations:
   - 
 tags:

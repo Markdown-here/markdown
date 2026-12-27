@@ -5,6 +5,7 @@ last_name: Ismail
 aliases:
   - doctorniz
 slug: nizar-ismail
+card: Creator of Mentis, which keeps Markdown notes, PDFs, and drawings as files.
 url: 
 image: /media/people/nizar-ismail.jpg
 email: niz.ismail@gmail.com
@@ -16,7 +17,7 @@ country: Australia
 state: active
 source: tools/mentis
 added: 2026-12-24
-updated:
+updated: 2026-12-27
 organizations:
   - 
 tags:

@@ -5,6 +5,7 @@ last_name: Tanaike
 aliases:
   - 棚池 祐樹
 slug: yuki-tanaike
+card: Creator of Simple Markdown Editor, a Markdown notes app for Android.
 url: https://tanaike.jp/
 email: yuki.tanaike@gmail.com
 image: https://pbs.twimg.com/profile_images/1562020868410118145/FEQXQQ0A_400x400.jpg
@@ -17,7 +18,7 @@ state: active
 featured: no
 source: tools/simple-markdown-editor
 added: 2026-12-09
-updated: 
+updated: 2026-12-27
 organizations:
   - 
 tags:

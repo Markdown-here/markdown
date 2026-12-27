@@ -5,6 +5,7 @@ last_name: Reichenstein
 aliases:
   - 
 slug: oliver-reichenstein
+card: Founder of Information Architects, which makes iA Writer for Markdown.
 image: /media/people/oliver-reichenstein.jpg
 linkedin_id: informationarchitect
 threads: https://www.threads.com/@oreichenstein
@@ -17,7 +18,7 @@ country: Switzerland
 state: active
 source: https://www.linkedin.com/in/informationarchitect
 added: 2026-12-20
-updated: 2026-12-22
+updated: 2026-12-27
 organizations:
   - information-architects
 tags:

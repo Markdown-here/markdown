@@ -5,6 +5,7 @@ last_name: Wormer
 aliases:
   -
 slug: titus-wormer
+card: Maintainer of unified, remark, micromark, and markdown-rs, which parse Markdown. Developer in Amsterdam.
 url: https://wooorm.com/
 image:
 github_id: wooorm
@@ -14,7 +15,7 @@ email: tituswormer@gmail.com
 state: active
 source: tools/micromark
 added: 2026-11-29
-updated: 2026-12-22
+updated: 2026-12-27
 organizations:
   - unified-collective
 tags:

@@ -5,6 +5,7 @@ last_name: Bartwal
 aliases:
   - htcni
 slug: nitin-bartwal
+card: Developer of Typed and Simple Markdown Editor for Android. Works at Mazze Studios.
 url: https://www.mazzestudios.com/
 email: help@mazzestudios.com
 image: https://avatars.githubusercontent.com/u/17424605?v=4
@@ -15,7 +16,7 @@ country: India
 state: active
 featured: no
 added: 2026-12-09
-updated: 
+updated: 2026-12-27
 organizations:
   - mazze-studios
 tags:

@@ -5,13 +5,14 @@ last_name: Pollock
 aliases:
   - rufuspollock
 slug: rufus-pollock
+card: Founder of Flowershow, which publishes Markdown files as websites.
 url: https://flowershow.app/people/rufuspollock
 image: https://avatars.githubusercontent.com/rufuspollock
 github_id: rufuspollock
 state: active
 source: tools/flowershow
 added: 2026-12-06
-updated: 2026-12-19
+updated: 2026-12-27
 organizations:
   - datopian
 tags:

@@ -1,6 +1,7 @@
 ---
 type: Organization
 slug: bright-light
+card: Makes Mark-us-Down, a free Markdown editor with live preview. Studio in New Zealand.
 title: Bright Light
 aliases:
   - Brightlight
@@ -14,7 +15,7 @@ year: 2019
 state: active
 source: tools/mark-us-down
 added: 2026-11-29
-updated: 2026-12-12
+updated: 2026-12-27
 people:
   - markus-hofer
 tags:

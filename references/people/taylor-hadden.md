@@ -5,6 +5,7 @@ last_name: Hadden
 aliases:
   - 
 slug: taylor-hadden
+card: Creator of Tangent Notes, an open source Markdown notes app. Programmer at Epic Games.
 url: https://everything-abridged.com/me
 image: https://avatars.githubusercontent.com/u/15878743?v=4
 github_id: taylorhadden
@@ -13,7 +14,7 @@ mastodon: https://mastodon.social/@taylorhadden
 state: active
 source: tools/tangent-notes
 added: 2026-12-11
-updated:
+updated: 2026-12-27
 organizations:
   - 
 tags:

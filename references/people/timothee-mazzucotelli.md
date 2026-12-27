@@ -5,6 +5,7 @@ last_name: Mazzucotelli
 aliases:
   - pawamoy
 slug: timothee-mazzucotelli
+card: Creator of mkdocstrings, which adds API docs to MkDocs sites. Core developer at Zensical.
 url: https://pawamoy.github.io/
 image: https://zensical.org/assets/team/tim.jpg
 email: dev@pawamoy.fr
@@ -16,7 +17,7 @@ country: France
 state: active
 source: tools/zensical
 added: 2026-12-06
-updated: 
+updated: 2026-12-27
 organizations:
   - zensical-llc
 tags:

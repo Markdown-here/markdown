@@ -5,6 +5,7 @@ last_name: Hosey
 aliases:
   - KevinHosey
 slug: kevin-hosey
+card: DevOps engineer at Tiptap, a text editor framework with Markdown support.
 url: https://kevinhosey.com/
 image: https://avatars.githubusercontent.com/u/33280637?v=4
 email: mail@kevinhosey.com
@@ -14,7 +15,7 @@ country: Spain
 state: active
 source: tools/tiptap
 added: 2026-12-11
-updated: 
+updated: 2026-12-27
 organizations:
   - ueberdosis
 tags:

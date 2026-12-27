@@ -1,6 +1,7 @@
 ---
 type: Organization
 slug: floof-logic
+card: Makes Mardo, a native Markdown viewer for the Mac. Independent software lab.
 title: Floof Logic
 aliases:
   - Floof Logic LLC
@@ -13,7 +14,7 @@ country: USA
 state: active
 source: tools/mardo
 added: 2026-12-04
-updated: 2026-12-05
+updated: 2026-12-27
 people:
   - 
 tags:

@@ -1,6 +1,7 @@
 ---
 type: Organization
 slug: zed-industries
+card: Makes Zed, a code editor with Markdown preview. Founded by former members of the Atom team.
 title: Zed Industries
 aliases:
   -
@@ -14,7 +15,7 @@ instagram_id: zed.industries
 state: active
 source: personal use
 added: 2026-11-29
-updated:
+updated: 2026-12-27
 people:
   - nathan-sobo
   - antonio-scandurra

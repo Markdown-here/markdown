@@ -5,6 +5,7 @@ last_name: Sharma
 aliases:
   - damionx7
 slug: rohit-sharma
+card: Creator of Zettel Notes, an Android app that keeps Markdown files. Android developer in India.
 url: https://thedoc.eu.org/
 image: https://avatars.githubusercontent.com/u/6530843?v=4
 github_id: damionx7
@@ -15,7 +16,7 @@ country: India
 state: active
 source: tools/zettel-notes
 added: 2026-12-06
-updated: 2026-12-09
+updated: 2026-12-27
 organizations:
   - 
 tags:

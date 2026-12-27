@@ -1,6 +1,7 @@
 ---
 type: Organization
 slug: red-sweater
+card: Makes MarsEdit, a Mac blogging app with Markdown preview. Founded by Daniel Jalkut.
 title: Red Sweater
 aliases:
   - Red Sweater Software
@@ -13,7 +14,7 @@ country: USA
 state: active
 source: tools/marsedit
 added: 2026-11-29
-updated: 2026-12-03
+updated: 2026-12-27
 people:
   - daniel-jalkut
 tags:

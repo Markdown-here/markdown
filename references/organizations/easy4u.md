@@ -1,6 +1,7 @@
 ---
 type: Organization
 slug: easy4u
+card: Publishes Writer Plus, a Markdown writing app for Android.
 title: Easy4U
 aliases:
   -
@@ -8,7 +9,7 @@ url: https://play.google.com/store/apps/details?id=co.easy4u.writer
 state: active
 source: https://www.noteapps.ca/
 added: 2026-11-29
-updated:
+updated: 2026-12-27
 people:
   - eric-lu
 tags:

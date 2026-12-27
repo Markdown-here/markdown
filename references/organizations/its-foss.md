@@ -1,6 +1,7 @@
 ---
 type: Organization
 slug: its-foss
+card: Linux and open source site with Markdown tutorials and editor roundups.
 title: It's FOSS
 aliases:
   - 
@@ -13,7 +14,7 @@ youtube_id: itsfoss
 state: active
 source: resources/best-markdown-editors-linux-itsfoss
 added: 2026-11-29
-updated: 2026-12-25
+updated: 2026-12-27
 people:
   - abhishek-prakash
   - sourav-rudra

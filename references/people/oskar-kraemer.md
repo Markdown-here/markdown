@@ -5,6 +5,7 @@ last_name: Krämer
 aliases:
   - oskarkraemer
 slug: oskar-kraemer
+card: Creator of Notanic, an infinite-canvas app with Markdown notes. Web developer in Germany.
 url: https://oskarkraemer.me/
 image: https://avatars.githubusercontent.com/u/42745862?v=4
 github_id: oskarkraemer
@@ -16,7 +17,7 @@ country: Germany
 state: active
 source: tools/notanic
 added: 2026-12-06
-updated: 2026-12-06
+updated: 2026-12-27
 organizations:
   - 
 tags:

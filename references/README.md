@@ -46,13 +46,23 @@ Everything is also exported to [`references.json`](references.json) for AI agent
 | `image` | no | People only. URL of a photo the person publishes on their own site, like `https://bob1german.com/wp-content/uploads/2015/02/bob-german-3.jpg`. Shown as a tall rectangle (4:5) at the top of the box, so the sides of a square photo are trimmed a little. Link it, don't copy it into the repo |
 | `email` | no | A plain address, like `office@marespopa.com`. Shown as a mail link in the box, so only use an address the person or organization publishes |
 | `featured` | no | People, organizations, tools, and resources. `yes` or `no`, default `no`. A featured entry comes first on its list page and gets a green star beside its name in the left-hand list, on its card, and on its own page. On the Tools and Resources pages, featured entries sit in a Featured group above the others. The JSON has it as `true` or `false` |
-| `card` | no | Plain text for the entry's card on list and tag pages, in place of the first sentence of its Summary or Bio. Use it when that first sentence alone says too little |
+| `card` | no | Plain text for the entry's card on list and tag pages, in place of the first sentence of its Summary or Bio. On tools and resources, use it when that first sentence alone says too little. **People and organizations need one**, unless they're featured: see [Card text for people and organizations](#card-text-for-people-and-organizations) |
 | `tagline` | no | People and organizations. A few words for a featured entry's card in the right-hand column of its list page, like `Pandoc, CommonMark`. Without it, the card shows the first sentence of the Bio or Summary |
 | `featured_order` | no | Featured people and organizations only. Their place among the featured cards at the top of the list page and in its right-hand column: `1` comes first. The column shows 7 at a time, and its arrow buttons page through the rest. Entries without one come after, by name |
 | `appstore_rating` | no | Tools only. The Apple App Store star rating out of 5, like `4.0`. Shown in the box as "4.0*", to the right of the App Store link. A tool's first App Store link shows in the box even without a rating |
 | `playstore_rating` | no | Tools only. The Google Play star rating out of 5, like `3.7`. Shown in the box as "3.7*", to the right of the Play Store link. For either store, the link is `url` or the first link to that store on the page; with no link, the box shows "Play Store: 3.7*" |
 
 Each template also keeps its HAL_md-specific fields (`organizations`, `people`, `integrations`, `skills`, and so on) and body sections (`## Summary`, `## Bio`, `## References`, `## Positions`, and so on).
+
+## Card text for people and organizations
+
+The card says what they did for Markdown, not what their job is now.
+
+- Start with the role and the work, then say what the work is: `Creator of Paste as Markdown, a LibreOffice extension.` For an organization: `Makes Glow, a Markdown reader for the terminal.`
+- If that leaves the third line empty, use it for a little more about them, like their day job, city, or another project: `Creator of OrgMode and Professor at the Anton Pannekoek Institute for Astronomy.`
+- Fit 3 lines: aim for 80 characters beside a photo or logo, 110 without one. `build_references.py` stops with an error if the card is missing, or over 95 (120 without a photo or logo).
+- Featured people and organizations can run longer.
+- Use only facts already in the entry. The Bio or Summary stays as it is.
 
 ## States
 

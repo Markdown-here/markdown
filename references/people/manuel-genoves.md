@@ -5,12 +5,13 @@ last_name: Genovés
 aliases:
   - somas
 slug: manuel-genoves
+card: Maintainer of Apostrophe, the GNOME Markdown editor. Spanish physicist and artist turned programmer.
 url: https://gitlab.gnome.org/somas
 gitlab: https://gitlab.gnome.org/somas
 state: active
 source: tools/apostrophe
 added: 2026-11-29
-updated: 2026-12-08
+updated: 2026-12-27
 organizations:
   - 
 tags:

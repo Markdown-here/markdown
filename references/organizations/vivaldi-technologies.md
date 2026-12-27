@@ -1,6 +1,7 @@
 ---
 type: Organization
 slug: vivaldi-technologies
+card: Makes the Vivaldi browser, whose built-in Notes support Markdown. Based in Oslo.
 title: Vivaldi Technologies
 aliases:
   - Vivaldi Technologies AS
@@ -18,7 +19,7 @@ country: Norway
 state: active
 source: resources/what-is-markdown-vivaldi
 added: 2026-11-29
-updated: 2026-11-30
+updated: 2026-12-27
 people:
   - 
 tags:

@@ -5,13 +5,14 @@ last_name: White-Sullivan
 aliases:
   - Conaw
 slug: conor-white-sullivan
+card: Co-founder and CEO of Roam Research, an outliner for linked notes. Also co-founded HuffPost Labs.
 x_id: Conaw
 province: New Hampshire
 country: USA
 state: active
 source: tools/roam-research
 added: 2026-12-05
-updated: 
+updated: 2026-12-27
 organizations:
   - 
 tags:

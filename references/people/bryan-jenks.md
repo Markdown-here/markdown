@@ -5,6 +5,7 @@ last_name: Jenks
 aliases:
   - tallguyjenks
 slug: bryan-jenks
+card: Creator of the Comprehensive Markdown Crash Course and Obsidian videos.
 url: https://www.bryanjenks.dev/
 image: https://avatars.githubusercontent.com/u/29872822?v=4
 email: bryanjenks@protonmail.com
@@ -23,7 +24,7 @@ country: USA
 state: active
 source: personal use
 added: 2026-12-05
-updated: 2026-12-06
+updated: 2026-12-27
 organizations:
   - 
 tags:

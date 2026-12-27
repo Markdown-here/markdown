@@ -5,13 +5,14 @@ last_name: Ahmed
 aliases:
   -
 slug: ammar-ahmed
+card: Developer of Notesnook, an encrypted notes app with Markdown shortcuts.
 url: https://github.com/ammarahm-ed
 image: https://avatars.githubusercontent.com/u/40239442?v=4
 github_id: ammarahm-ed
 state: active
 source: https://www.noteapps.ca/
 added: 2026-11-29
-updated: 2026-12-24
+updated: 2026-12-27
 organizations:
   - 
 tags:

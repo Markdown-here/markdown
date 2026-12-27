@@ -5,6 +5,7 @@ last_name: Heyward
 aliases:
   - 
 slug: antone-heyward
+card: Creator of Pellet, a notes, tasks, and calendar app that keeps Markdown files.
 url: https://productivematters.com/
 image: /media/people/antone-heyward.jpg
 linkedin_id: antoneheyward
@@ -12,7 +13,7 @@ youtube_id: antoneheyward
 state: active
 source: tools/pellet
 added: 2026-12-06
-updated: 
+updated: 2026-12-27
 organizations:
   - 
 tags:

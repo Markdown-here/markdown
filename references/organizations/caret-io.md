@@ -1,6 +1,7 @@
 ---
 type: Organization
 slug: caret-io
+card: Makes the Caret Markdown editor for Windows, Mac, and Linux. Based in Sofia, Bulgaria.
 title: Caret.io
 aliases:
   - Caret.io Ltd
@@ -11,7 +12,7 @@ country: Bulgaria
 state: active
 source: https://caret.io/about
 added: 2026-11-29
-updated:
+updated: 2026-12-27
 people:
   - antonio-stoilkov
   - emanuil-rusev

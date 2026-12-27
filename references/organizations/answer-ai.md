@@ -1,6 +1,7 @@
 ---
 type: Organization
 slug: answer-ai
+card: AI research lab that published the llms.txt proposal. Co-founded by Jeremy Howard.
 title: Answer.AI
 aliases:
   -
@@ -9,7 +10,7 @@ x_id: answerdotai
 state: active
 source: resources/llms-txt
 added: 2026-11-29
-updated:
+updated: 2026-12-27
 people:
   - jeremy-howard
 tags:

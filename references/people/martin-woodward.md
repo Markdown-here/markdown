@@ -5,6 +5,7 @@ last_name: Woodward
 aliases:
   - 
 slug: martin-woodward
+card: Member of the CommonMark group who set up Microsoft's GitHub presence.
 url: https://www.woodwardweb.com/
 email: hello@woodwardweb.com
 image: https://avatars.githubusercontent.com/u/856858?v=4
@@ -19,7 +20,7 @@ city: Randalstown
 country: UK
 state: active
 added: 2026-12-13
-updated: 2026-12-26
+updated: 2026-12-27
 organizations:
   - commonmark
   - github

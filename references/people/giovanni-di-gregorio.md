@@ -5,6 +5,7 @@ last_name: Di Gregorio
 aliases:
   - 
 slug: giovanni-di-gregorio
+card: Creator of Finis, a book-writing app that stores chapters as Markdown.
 url: https://www.linkedin.com/in/giovannidigregorio
 image: https://avatars.githubusercontent.com/u/315168?v=4
 github_id: shaithana
@@ -16,7 +17,7 @@ country: Italy
 state: active
 source: https://brettterpstra.com/2026/12/01/bretts-favorites-2026/
 added: 2026-12-04
-updated: 2026-12-08
+updated: 2026-12-27
 organizations:
   - 
 tags:

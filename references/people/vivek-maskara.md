@@ -6,6 +6,7 @@ aliases:
   - maskaravivek
   - Vivek Kumar Maskara
 slug: vivek-maskara
+card: Creator of mdedit.ai and the MarkdownList directory of Markdown software.
 url: https://www.maskaravivek.com/
 image: https://avatars.githubusercontent.com/u/3069373?v=4
 github_id: maskaravivek
@@ -19,7 +20,7 @@ country: Canada
 state: active
 featured: no
 added: 2026-12-11
-updated:
+updated: 2026-12-27
 organizations:
   - mango-app-studio
 tags:

@@ -5,6 +5,7 @@ last_name: Smieja
 aliases:
   - 
 slug: tomasz-smieja
+card: Creator of Skein, a Markdown notes app, and the Verso Writer word processor.
 url: https://www.teze.app/
 image: https://www.skeinnotes.app/_next/image?url=%2Ftomasz.jpg&w=128&q=75&dpl=dpl_7zK6kRyQ2YBmdop7Ep3VunR3sHyL
 city: Brighton
@@ -12,7 +13,7 @@ country: United Kingdom
 state: active
 source: tools/skein
 added: 2026-12-11
-updated: 2026-12-24
+updated: 2026-12-27
 organizations:
   - teze
 tags:

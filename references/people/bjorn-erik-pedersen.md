@@ -5,6 +5,7 @@ last_name: Pedersen
 aliases:
   - bep
 slug: bjorn-erik-pedersen
+card: Lead developer of Hugo, which turns Markdown into websites, since 2015. Also a saxophonist.
 url: https://bep.is/en
 email: bjorn.erik.pedersen@gmail.com
 image: /media/people/bjorn-erik-pedersen.jpg
@@ -16,7 +17,7 @@ state: active
 featured: no
 source: tools/hugo
 added: 2026-12-22
-updated: 2026-12-24
+updated: 2026-12-27
 organizations:
   - 
 tags:

@@ -5,6 +5,7 @@ last_name: G.
 aliases:
   - gnowgi
 slug: nagarjuna-g
+card: Creator of nodeBook, a Markdown notebook for building knowledge graphs.
 url: https://www.gnowledge.org/team/nagarjuna-g.html
 image: https://avatars.githubusercontent.com/u/1177117?v=4
 email: nagarjun@gnowledge.org
@@ -16,7 +17,7 @@ country: India
 state: active
 source: tools/nodebook
 added: 2026-12-03
-updated:
+updated: 2026-12-27
 organizations:
   - gnowledge-lab
   - hbcse

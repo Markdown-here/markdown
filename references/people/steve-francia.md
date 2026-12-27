@@ -5,6 +5,7 @@ last_name: Francia
 aliases:
   - spf13
 slug: steve-francia
+card: Creator of Hugo, a static site generator that turns Markdown into websites.
 url: https://spf13.com
 image: /media/people/steve-francia.jpg
 x_id: spf13
@@ -17,7 +18,7 @@ state: active
 featured: no
 source: tools/hugo
 added: 2026-12-22
-updated: 2026-12-24
+updated: 2026-12-27
 organizations:
   - 
 tags:

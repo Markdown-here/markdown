@@ -5,6 +5,7 @@ last_name: Hasanli
 aliases:
   -
 slug: hasan-hasanli
+card: Creator of Metn, a native Mac Markdown editor. Software developer in Warsaw.
 url: https://bolm.app/
 image: /media/people/hasan-hasanli.jpg
 email: gasanello@gmail.com
@@ -16,7 +17,7 @@ country: Poland
 state: active
 source: tools/metn
 added: 2026-12-11
-updated:
+updated: 2026-12-27
 organizations:
   - 
 tags:

@@ -5,6 +5,7 @@ last_name: Quirk
 aliases:
   - 
 slug: kev-quirk
+card: Creator of Pure Blog, a small blogging system built on Markdown files.
 url: https://kevquirk.com/
 image: https://avatars.githubusercontent.com/u/16818377?v=4
 github_id: kevquirk
@@ -13,7 +14,7 @@ signal: https://signal.me/#eu/U5fSzR5xPFlshrQHBrheyXACsno8UtuCjnP85lhPmSDj_PAEMl
 state: active
 source: https://md-handbook.com/
 added: 2026-11-29
-updated: 2026-12-06
+updated: 2026-12-27
 organizations:
   - 
 tags:

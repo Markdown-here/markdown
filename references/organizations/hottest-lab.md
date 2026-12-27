@@ -1,6 +1,7 @@
 ---
 type: Organization
 slug: hottest-lab
+card: Makes MarkSlides, a web app that turns Markdown into slides. App studio in Seoul.
 title: Hottest Lab
 aliases:
   - HottestLab
@@ -18,7 +19,7 @@ people:
 state: active
 source: tools/markslides
 added: 2026-12-08
-updated: 
+updated: 2026-12-27
 tags:
   - indie
   - ios

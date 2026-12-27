@@ -5,6 +5,7 @@ last_name: Luyckx
 aliases:
   - maluyckx
 slug: marco-luyckx
+card: Contributor to HedgeDoc, a self-hosted Markdown editor for writing together.
 url: https://marco.luyckx.dev/
 image: https://avatars.githubusercontent.com/u/57415729?v=4
 github_id: maluyckx
@@ -15,7 +16,7 @@ country: Belgium
 state: active
 source: tools/hedgedoc
 added: 2026-12-03
-updated: 2026-12-06
+updated: 2026-12-27
 organizations:
   - 
 tags:

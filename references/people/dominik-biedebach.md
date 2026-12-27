@@ -5,6 +5,7 @@ last_name: Biedebach
 aliases:
   - bdbch
 slug: dominik-biedebach
+card: Core maintainer of Tiptap, a text editor framework with Markdown support.
 url: https://bdbch.com/
 image: https://avatars.githubusercontent.com/u/6538827?v=4
 email: dominik@bdbch.com
@@ -16,7 +17,7 @@ country: Germany
 state: active
 source: tools/tiptap
 added: 2026-12-11
-updated: 
+updated: 2026-12-27
 organizations:
   - ueberdosis
 tags:

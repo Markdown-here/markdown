@@ -6,6 +6,7 @@ aliases:
   - balpha
   - Ben
 slug: benjamin-dumke-von-der-ehe
+card: Represented Stack Overflow in the group that started CommonMark in 2014.
 url: https://balpha.de/
 image: https://avatars.githubusercontent.com/u/1763000?v=4
 linkedin_id: benjamin-dumke-von-der-ehe
@@ -15,7 +16,7 @@ city: Berlin
 country: Germany
 state: active
 added: 2026-12-13
-updated: 2026-12-24
+updated: 2026-12-27
 organizations:
   - commonmark
 tags:

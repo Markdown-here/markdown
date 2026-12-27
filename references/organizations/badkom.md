@@ -1,6 +1,7 @@
 ---
 type: Organization
 slug: badkom
+card: Makes Telescopo, a Markdown editor for Mac, iPhone, and iPad. Also makes Chessboard.
 title: Badkom
 aliases:
   - Bad Command AI
@@ -9,7 +10,7 @@ email: support@badcommand.ai
 state: active
 source: tools/telescopo
 added: 2026-12-11
-updated: 
+updated: 2026-12-27
 people:
   - 
 tags:

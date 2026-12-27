@@ -1,6 +1,7 @@
 ---
 type: Organization
 slug: streetwriters
+card: Makes Notesnook, an encrypted notes app with Markdown shortcuts.
 title: Streetwriters
 aliases:
   -
@@ -14,7 +15,7 @@ country: Pakistan
 state: active
 source: https://www.noteapps.ca/
 added: 2026-11-29
-updated: 2026-12-03
+updated: 2026-12-27
 people:
   - abdullah-atta
   - ammar-ahmed

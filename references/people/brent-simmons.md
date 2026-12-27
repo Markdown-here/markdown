@@ -5,6 +5,7 @@ last_name: Simmons
 aliases:
   - 
 slug: brent-simmons
+card: Author of the first versions of MarsEdit, a Mac blogging app with Markdown.
 url: https://inessential.com/
 image: https://avatars.githubusercontent.com/u/1297121?v=4
 github_id: brentsimmons
@@ -15,7 +16,7 @@ country: USA
 state: active
 source: tools/marsedit
 added: 2026-12-03
-updated: 2026-12-06
+updated: 2026-12-27
 organizations:
   - 
 tags:

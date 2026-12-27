@@ -5,6 +5,7 @@ last_name: Porter
 aliases:
   - Wordius
 slug: jeff-porter
+card: Creator of The Markdown Handbook and a journalist who writes in Markdown.
 url: https://wordius.com/
 image: https://avatars.githubusercontent.com/u/1343791?v=4
 github_id: Wordius
@@ -14,7 +15,7 @@ email: info@wordius.com
 state: active
 source: https://md-handbook.com/about/
 added: 2026-11-29
-updated: 2026-12-06
+updated: 2026-12-27
 organizations:
   - 
 tags:

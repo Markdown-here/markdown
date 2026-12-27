@@ -5,6 +5,7 @@ last_name: Preston-Werner
 aliases:
   - mojombo
 slug: tom-preston-werner
+card: Creator of Jekyll, which builds blogs from Markdown, and co-founder of GitHub.
 url: https://tom.preston-werner.com/
 image: https://avatars.githubusercontent.com/u/1?v=4
 github_id: mojombo
@@ -12,7 +13,7 @@ x_id: mojombo
 state: active
 source: tools/jekyll
 added: 2026-12-05
-updated: 2026-12-06
+updated: 2026-12-27
 organizations:
   - github
 tags:

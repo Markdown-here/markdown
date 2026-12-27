@@ -5,6 +5,7 @@ last_name: Smith
 aliases:
   - 
 slug: eddie-smith
+card: Co-author of The MacSparky Markdown Field Guide with David Sparks. Actuary who wrote the blog Practically Efficient.
 url: http://www.practicallyefficient.com/
 x_id: eddie_smith
 email: j.eddie.smith.iv+pe@gmail.com
@@ -14,7 +15,7 @@ country: USA
 state: active
 source: "c:\notes"
 added: 2026-11-22
-updated: 2026-12-24
+updated: 2026-12-27
 organizations:
   - 
 tags:

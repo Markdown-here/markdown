@@ -5,12 +5,13 @@ last_name: Christie
 aliases:
   - 
 slug: tom-christie
+card: Creator of MkDocs, which builds documentation sites from Markdown. Started it in 2014.
 url: https://github.com/tomchristie
 github_id: tomchristie
 state: active
 source: https://www.mkdocs.org/about/release-notes/#maintenance-team
 added: 2026-11-29
-updated: 2026-12-19
+updated: 2026-12-27
 organizations:
   - 
 tags:

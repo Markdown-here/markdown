@@ -1,6 +1,7 @@
 ---
 type: Organization
 slug: rfrmd-word-labs
+card: Makes MarkSchrift, a writing workspace with a live Markdown editor.
 title: RFRMD Word Labs
 aliases:
   - RFRMD Word Labs LLC
@@ -9,7 +10,7 @@ province: Texas
 country: USA
 state: active
 added: 2026-12-24
-updated: 
+updated: 2026-12-27
 people:
   - 
 tags:

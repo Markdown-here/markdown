@@ -5,6 +5,7 @@ last_name: Bokor
 aliases:
   - devslovecoffee
 slug: peter-bokor
+card: Creator of keycheck, made at acreom, a Markdown knowledge base.
 url: https://www.devslovecoffee.com/
 image: https://avatars.githubusercontent.com/u/22456373?v=4
 email: hi@devslovecoffee.com
@@ -16,7 +17,7 @@ country: Czechia
 state: active
 source: tools/acreom
 added: 2026-12-04
-updated: 2026-12-06
+updated: 2026-12-27
 organizations:
   - 
 tags:

@@ -1,6 +1,7 @@
 ---
 type: Organization
 slug: teze
+card: Makes Skein, a Markdown notes app, and the Verso Writer word processor.
 title: TeZe
 aliases:
   - TeZe Ltd
@@ -14,7 +15,7 @@ people:
 state: active
 source: https://brettterpstra.com/2026/12/01/bretts-favorites-2026/
 added: 2026-12-04
-updated: 2026-12-11
+updated: 2026-12-27
 tags:
   - indie
   - macos

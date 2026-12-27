@@ -5,6 +5,7 @@ last_name: Wong
 aliases:
   - mimoo
 slug: david-wong
+card: Creator of GhostMD, a Mac notes app that keeps plain Markdown files. Cryptographer.
 url: https://www.davidwong.fr
 image: /media/people/david-wong.jpg
 github_id: mimoo
@@ -17,7 +18,7 @@ state: active
 featured: no
 source: tools/ghostmd
 added: 2026-12-21
-updated: 
+updated: 2026-12-27
 organizations:
   - 
 tags:

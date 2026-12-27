@@ -1,6 +1,7 @@
 ---
 type: Organization
 slug: apple
+card: Maker of Apple Notes, which reads and writes Markdown since the 26 releases.
 title: Apple
 aliases:
   - 
@@ -8,7 +9,7 @@ url: https://www.apple.com/
 state: active
 source: tools/apple-notes
 added: 2026-12-05
-updated: 2026-12-22
+updated: 2026-12-27
 people:
   - 
 tags:

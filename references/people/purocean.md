@@ -5,6 +5,7 @@ last_name:
 aliases:
   - 
 slug: purocean
+card: Developer of Yank Note, a Markdown editor you extend with plugins.
 url: https://blog-purocean.vercel.app
 image: https://avatars.githubusercontent.com/u/7115690?v=4
 github_id: purocean
@@ -16,7 +17,7 @@ country: China
 state: active
 source: tools/yank-note
 added: 2026-12-11
-updated:
+updated: 2026-12-27
 organizations:
   - 
 tags:

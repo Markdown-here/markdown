@@ -5,6 +5,7 @@ last_name: Abell
 aliases:
   - 
 slug: tim-abell
+card: Creator of Markdown Neuraxis, for personal notes, and Markdown Outliner.
 url: https://0x5.uk/
 image: /media/people/tim-abell.jpg
 github_id: timabell
@@ -16,7 +17,7 @@ state: active
 featured: no
 source: tools/markdown-neuraxis
 added: 2026-12-23
-updated: 2026-12-24
+updated: 2026-12-27
 organizations:
   - 
 tags:

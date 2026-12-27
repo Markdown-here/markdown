@@ -5,6 +5,7 @@ last_name: Leks
 aliases:
   - Paweł Grzegorz Leks
 slug: pawel-leks
+card: Creator of PilcrowMD, a Markdown reader and editor for Android and Mac.
 url: 
 email: pilcrowmd@gmail.com
 image: /media/people/pawel-leks.jpg
@@ -15,7 +16,7 @@ state: active
 featured: no
 source: tools/pilcrowmd
 added: 2026-12-09
-updated: 2026-12-24
+updated: 2026-12-27
 organizations:
   - 
 tags:

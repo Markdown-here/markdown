@@ -5,12 +5,13 @@ last_name: Li
 aliases:
   - licat
 slug: shida-li
+card: Co-founder and CTO of Obsidian, a notes app built on plain Markdown files.
 url: https://obsidian.md/about
 image: https://obsidian.md/images/team/licat.png
 state: active
 source: https://www.noteapps.ca/
 added: 2026-11-29
-updated: 2026-12-20
+updated: 2026-12-27
 organizations:
   - university-of-waterloo
 tags:

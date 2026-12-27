@@ -6,6 +6,7 @@ aliases:
   - Sebastian Schuermanns
   - trendschau
 slug: sebastian-schuermanns
+card: Creator of Typemill, a flat-file CMS for Markdown. Runs Trendschau Digital.
 url: https://trendschau.net/
 image: https://avatars.githubusercontent.com/u/2714547?v=4
 github_id: trendschau
@@ -17,7 +18,7 @@ country: Germany
 state: active
 source: tools/typemill
 added: 2026-12-11
-updated:
+updated: 2026-12-27
 organizations:
   - trendschau-digital
 tags:

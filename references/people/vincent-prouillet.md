@@ -5,6 +5,7 @@ last_name: Prouillet
 aliases:
   - Keats
 slug: vincent-prouillet
+card: Creator of Zola, a static site generator that builds sites from Markdown.
 url: https://www.vincentprouillet.com/
 image: /media/people/vincent-prouillet.jpg
 email: hello@vincentprouillet.com
@@ -15,7 +16,7 @@ country: France
 state: active
 source: tools/zola
 added: 2026-12-24
-updated:
+updated: 2026-12-27
 organizations:
   - 
 tags:

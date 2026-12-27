@@ -1,6 +1,7 @@
 ---
 type: Organization
 slug: mazze-studios
+card: Makes the Android Markdown apps Typed and Simple Markdown Editor.
 title: Mazze Studios
 aliases:
   - 
@@ -12,7 +13,7 @@ country: India
 state: active
 featured: no
 added: 2026-12-09
-updated: 
+updated: 2026-12-27
 people:
   - nitin-bartwal
 tags:

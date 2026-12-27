@@ -5,6 +5,7 @@ last_name: Gaņģis
 aliases:
   - knagis
 slug: karlis-gangis
+card: Creator of CommonMark.NET and one of the authors of cmark. Software architect and developer.
 url: https://github.com/knagis
 image: /media/people/karlis-gangis.jpg
 linkedin_id: karlisgangis
@@ -13,7 +14,7 @@ city: Rīga
 country: Latvia
 state: active
 added: 2026-12-13
-updated:
+updated: 2026-12-27
 organizations:
   - 
 tags:

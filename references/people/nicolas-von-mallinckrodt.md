@@ -7,6 +7,7 @@ aliases:
   - Nicolas Mallinckrodt
   - Nicolas-Py
 slug: nicolas-von-mallinckrodt
+card: Developer of Nodes, a Markdown writing app for the Mac. Runs Werk 42 in Munich.
 url: https://nicolas-py.github.io/portfolio-m/
 image: https://avatars.githubusercontent.com/u/80885367?v=4
 github_id: Nicolas-Py
@@ -16,7 +17,7 @@ country: Germany
 state: active
 source: tools/nodes
 added: 2026-12-14
-updated: 2026-12-24
+updated: 2026-12-27
 organizations:
   - werk-42
 tags:

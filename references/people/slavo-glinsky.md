@@ -6,6 +6,7 @@ aliases:
   - Slavomir Glinsky
   - slavomier
 slug: slavo-glinsky
+card: Co-founder and designer of acreom, a Markdown knowledge base.
 url: https://www.slavoglinsky.com/
 image: https://pbs.twimg.com/profile_images/1589923737423564801/8xc9MIUj_400x400.jpg
 email: hello@slavoglinsky.com
@@ -14,7 +15,7 @@ x_id: slavomier
 state: active
 source: tools/acreom
 added: 2026-12-04
-updated: 2026-12-13
+updated: 2026-12-27
 organizations:
   - 
 tags:

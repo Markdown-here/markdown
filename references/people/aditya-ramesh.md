@@ -6,6 +6,7 @@ aliases:
   - adeeteya
   - Aditya R
 slug: aditya-ramesh
+card: Creator of Flutter Markdown Editor, built mainly for phones. Software engineer.
 url: https://adeeteya.me
 image: https://avatars.githubusercontent.com/adeeteya?v=4
 github_id: adeeteya
@@ -20,7 +21,7 @@ country: United States
 state: active
 source: tools/flutter-markdown-editor
 added: 2026-12-08
-updated: 2026-12-13
+updated: 2026-12-27
 organizations:
   - 
 tags:

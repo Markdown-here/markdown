@@ -5,6 +5,7 @@ last_name: Mills
 aliases:
   - leemills83
 slug: lee-mills
+card: Led the community for Backstage, whose TechDocs builds docs from Markdown.
 image: /media/people/lee-mills.jpg
 linkedin_id: leeam
 github_id: leemills83
@@ -13,7 +14,7 @@ country: UK
 state: active
 source: tools/backstage
 added: 2026-12-20
-updated:
+updated: 2026-12-27
 organizations:
   - 
 tags:

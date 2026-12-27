@@ -5,6 +5,7 @@ last_name: Churazova
 aliases:
   - 
 slug: anastasia-churazova
+card: Product marketer at Nuclino, a team workspace that imports and exports Markdown.
 url: 
 image: /media/people/anastasia-churazova.jpg
 linkedin_id: anastasia-churazova
@@ -15,7 +16,7 @@ state: active
 featured: no
 source: tools/nuclino
 added: 2026-12-09
-updated: 2026-12-12
+updated: 2026-12-27
 organizations:
   - 
 tags:

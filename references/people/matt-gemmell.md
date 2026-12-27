@@ -5,11 +5,12 @@ last_name: Gemmell
 aliases:
   - 
 slug: matt-gemmell
+card: Writer and author of the book Writing in Markdown.
 url: https://mattgemmell.com/
 state: active
 source: "c:\notes"
 added: 2026-11-22
-updated: 2026-11-24
+updated: 2026-12-27
 organizations:
   - 
 tags:

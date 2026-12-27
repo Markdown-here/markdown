@@ -5,6 +5,7 @@ last_name: Michelsen
 aliases:
   - 
 slug: bjorn-michelsen
+card: Co-founder of Nuclino, a team workspace that imports and exports Markdown.
 url: 
 image: /media/people/bjorn-michelsen.jpg
 linkedin_id: bjoernmichelsen
@@ -15,7 +16,7 @@ state: active
 featured: no
 source: tools/nuclino
 added: 2026-12-09
-updated: 2026-12-12
+updated: 2026-12-27
 organizations:
   - 
 tags:

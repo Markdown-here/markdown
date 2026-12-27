@@ -1,6 +1,7 @@
 ---
 type: Organization
 slug: datopian
+card: Makes Flowershow, which publishes Markdown as websites, and MarkdownDB.
 title: Datopian
 aliases:
   - Viderum
@@ -13,7 +14,7 @@ year: 2014
 state: active
 source: tools/markdowndb
 added: 2026-12-06
-updated: 2026-12-06
+updated: 2026-12-27
 people:
   - rufus-pollock
 tags:

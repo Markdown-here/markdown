@@ -1,6 +1,7 @@
 ---
 type: Organization
 slug: stripe
+card: Payments company that created Markdoc to power its public docs.
 title: Stripe
 aliases:
   - 
@@ -10,7 +11,7 @@ people:
 state: active
 source: "c:\notes"
 added: 2026-11-22
-updated: 2026-11-24
+updated: 2026-12-27
 tags:
   - company
 ---

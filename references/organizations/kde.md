@@ -1,6 +1,7 @@
 ---
 type: Organization
 slug: kde
+card: Open source community that makes the Markdown apps ghostwriter and Marknote.
 title: KDE
 aliases:
   -
@@ -8,7 +9,7 @@ url: https://kde.org/
 state: active
 source: tools/ghostwriter
 added: 2026-11-29
-updated: 2026-12-26
+updated: 2026-12-27
 people:
   - 
 tags:

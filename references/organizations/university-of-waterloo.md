@@ -1,6 +1,7 @@
 ---
 type: Organization
 slug: university-of-waterloo
+card: Where Obsidian's founders, Shida Li and Erica Xu, met as students.
 title: University of Waterloo
 aliases:
   - UWaterloo
@@ -11,7 +12,7 @@ country: Canada
 state: active
 source: people/adam-fourney
 added: 2026-12-20
-updated: 2026-12-21
+updated: 2026-12-27
 people:
   - shida-li
   - erica-xu

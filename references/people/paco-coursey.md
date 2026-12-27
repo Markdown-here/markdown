@@ -5,6 +5,7 @@ last_name: Coursey
 aliases:
   - 
 slug: paco-coursey
+card: Co-creator of Nextra, for building sites from Markdown, with Shu Ding.
 url: https://paco.me/
 email: p@paco.me
 image: https://avatars.githubusercontent.com/u/34928425?v=4
@@ -14,7 +15,7 @@ linkedin_id: pacocoursey
 state: active
 source: tools/nextra
 added: 2026-12-24
-updated:
+updated: 2026-12-27
 organizations:
   - 
 tags:

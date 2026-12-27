@@ -6,6 +6,7 @@ aliases:
   - J-Krush
   - jkrush
 slug: john-kreisher
+card: Creator of Wrangle, a Mac Markdown editor for working with AI agents.
 url: https://jkrush.dev
 image: https://avatars.githubusercontent.com/u/22059594?v=4
 github_id: J-Krush
@@ -16,7 +17,7 @@ province: North Carolina
 country: United States
 state: active
 added: 2026-12-11
-updated:
+updated: 2026-12-27
 organizations:
   - 
 tags:

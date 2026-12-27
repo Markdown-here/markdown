@@ -1,6 +1,7 @@
 ---
 type: Organization
 slug: zensical-llc
+card: Makes Zensical, a site generator for Markdown docs. Founded by Martin Donath.
 title: Zensical LLC
 aliases:
   - Zensical
@@ -13,7 +14,7 @@ mastodon: https://fosstodon.org/@zensical
 state: active
 source: tools/zensical
 added: 2026-12-06
-updated: 
+updated: 2026-12-27
 people:
   - martin-donath
   - timothee-mazzucotelli

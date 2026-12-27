@@ -1,6 +1,7 @@
 ---
 type: Organization
 slug: ideapunch
+card: Makes Breveto, a writing app that imports and exports Markdown. Also makes ColorSlurp.
 title: IdeaPunch
 aliases:
   - 
@@ -10,7 +11,7 @@ x_id: IdeaPunchLLC
 state: active
 source: tools/breveto
 added: 2026-12-07
-updated: 
+updated: 2026-12-27
 people:
   - 
 tags:

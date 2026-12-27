@@ -1,6 +1,7 @@
 ---
 type: Organization
 slug: rocketmade-productions
+card: Makes Markdown Heaven, guides and tools for converting Markdown.
 title: RocketMade Productions
 aliases:
   - RocketMade Productions AB
@@ -11,7 +12,7 @@ country: Sweden
 state: active
 source: resources/markdown-heaven
 added: 2026-12-06
-updated: 
+updated: 2026-12-27
 people:
   - mattias-linder
 tags:

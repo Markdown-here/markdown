@@ -1,6 +1,7 @@
 ---
 type: Organization
 slug: information-architects
+card: Design company that makes iA Writer, a Markdown writing app, from Zurich and Tokyo.
 title: Information Architects
 aliases:
   - iA
@@ -14,7 +15,7 @@ state: active
 featured: yes
 source: https://www.noteapps.ca/
 added: 2026-11-29
-updated: 2026-12-20
+updated: 2026-12-27
 people:
   - oliver-reichenstein
 tags:

@@ -5,6 +5,7 @@ last_name: Puzrin
 aliases:
   - puzrin
 slug: vitaly-puzrin
+card: Creator of markdown-it, a fast CommonMark parser for JavaScript.
 url: https://hackaday.io/projects/hacker/440909
 image: https://avatars.githubusercontent.com/u/319465?v=4
 github_id: puzrin
@@ -16,7 +17,7 @@ country: Israel
 state: active
 source: tools/markdown-it
 added: 2026-12-06
-updated: 2026-12-06
+updated: 2026-12-27
 organizations:
   - 
 tags:

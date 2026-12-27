@@ -5,6 +5,7 @@ last_name: Venkateswaran
 aliases:
   - 
 slug: sri-venkateswaran
+card: Contributor to HedgeDoc, a self-hosted Markdown editor for writing together.
 url: https://github.com/srivenkateswaran6002
 image: https://lh3.googleusercontent.com/a/ACg8ocLnHIt97rvbhXQhu--mGHO-NrSd77iwV9hau3qEhCtXB-EVRg4=s96-c
 github_id: srivenkateswaran6002
@@ -15,7 +16,7 @@ country: India
 state: active
 source: tools/hedgedoc
 added: 2026-12-03
-updated: 2026-12-19
+updated: 2026-12-27
 organizations:
   - 
 tags:

@@ -5,6 +5,7 @@ last_name: Stoeckli
 aliases:
   -
 slug: martin-stoeckli
+card: Creator of SilentNotes, a private notes app that converts to and from Markdown.
 url: https://www.martinstoeckli.ch/misc/aboutme.html
 image: /media/people/martin-stoeckli.jpg
 github_id: martinstoeckli
@@ -14,7 +15,7 @@ country: Switzerland
 state: active
 source: https://www.noteapps.ca/
 added: 2026-11-29
-updated: 2026-12-23
+updated: 2026-12-27
 organizations:
   - 
 tags:

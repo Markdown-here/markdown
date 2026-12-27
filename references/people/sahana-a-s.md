@@ -5,6 +5,7 @@ last_name: A S
 aliases:
   - 
 slug: sahana-a-s
+card: Developer of Markdown Editor & MD Viewer and the other CosmoVex apps. Based in Udupi, India.
 url: https://cosmovexapps.com/
 email: trionapps@gmail.com
 city: Udupi
@@ -13,7 +14,7 @@ country: India
 state: active
 source: tools/mdvedit
 added: 2026-12-08
-updated: 
+updated: 2026-12-27
 organizations:
   - cosmovex
 tags:

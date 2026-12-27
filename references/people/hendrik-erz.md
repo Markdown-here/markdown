@@ -5,6 +5,7 @@ last_name: Erz
 aliases:
   - nathanlesage
 slug: hendrik-erz
+card: Creator of Zettlr, a Markdown editor for academic writing. Postdoctoral researcher at GESIS.
 url: https://www.hendrik-erz.de/
 image: /media/people/hendrik-erz.jpg
 github_id: nathanlesage
@@ -17,7 +18,7 @@ state: active
 featured: no
 source: tools/zettlr
 added: 2026-12-23
-updated: 2026-12-24
+updated: 2026-12-27
 organizations:
   - 
 tags:

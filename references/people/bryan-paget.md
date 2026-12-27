@@ -5,6 +5,7 @@ last_name: Paget
 aliases:
   - bryanpaget
 slug: bryan-paget
+card: Creator of markdown-to-pdf, a GitHub Action that makes PDFs from Markdown.
 url: https://bryanpaget.com/
 image: https://avatars.githubusercontent.com/u/8212170?v=4
 email: vazt357ja@mozmail.com
@@ -19,7 +20,7 @@ country: Canada
 state: active
 source: tools/markdown-to-pdf
 added: 2026-12-06
-updated: 2026-12-06
+updated: 2026-12-27
 organizations:
   - 
 tags:

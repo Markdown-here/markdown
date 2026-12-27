@@ -5,6 +5,7 @@ last_name: Carstensen
 aliases:
   - 
 slug: simon-carstensen
+card: Co-creator of Jottit, a Markdown-based site maker, with Aaron Swartz.
 url: https://simonbc.com/
 image: https://pbs.twimg.com/profile_images/1348944443844472832/RP9WOxbq_400x400.jpg
 linkedin_id: simoncarstensen
@@ -15,7 +16,7 @@ country: Denmark
 state: active
 source: "c:\notes"
 added: 2026-11-22
-updated: 2026-12-06
+updated: 2026-12-27
 organizations:
   - 
 tags:

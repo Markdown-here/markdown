@@ -1,6 +1,7 @@
 ---
 type: Organization
 slug: metaclassy
+card: Makes Byword, a Markdown editor for Mac, iPhone, and iPad. Founded in 2010.
 title: Metaclassy
 aliases:
   - Metaclassy, Lda.
@@ -13,7 +14,7 @@ country: Portugal
 state: active
 source: tools/byword
 added: 2026-11-29
-updated: 2026-12-03
+updated: 2026-12-27
 people:
   - jorge-pedroso
 tags:

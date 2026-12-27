@@ -5,6 +5,7 @@ last_name: Brawner
 aliases:
   - wbrawner
 slug: william-brawner
+card: Creator of Simple Markdown, an open source Android editor. Senior software engineer at Ford.
 url: https://wbrawner.com
 image: /media/people/william-brawner.jpg
 github_id: wbrawner
@@ -17,7 +18,7 @@ state: active
 featured: no
 source: tools/simple-markdown
 added: 2026-12-23
-updated: 
+updated: 2026-12-27
 organizations:
   - 
 tags:

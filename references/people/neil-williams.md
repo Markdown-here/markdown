@@ -5,6 +5,7 @@ last_name: Williams
 aliases:
   - spladug
 slug: neil-williams
+card: Maintainer of Snudown, Reddit's Markdown parser, from 2012 to 2015.
 url: https://spladug.net/
 image: /media/people/neil-williams.jpg
 linkedin_id: ndwilliams
@@ -14,7 +15,7 @@ province: California
 country: USA
 state: active
 added: 2026-12-13
-updated: 2026-12-24
+updated: 2026-12-27
 organizations:
   - commonmark
 tags:

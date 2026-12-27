@@ -5,6 +5,7 @@ last_name: Mukhortov
 aliases:
   - 
 slug: peter-mukhortov
+card: Creator of Abyss, a free Markdown editor for Mac, iPhone, and iPad. Engineering manager.
 url: https://www.mukhortov.com/
 github_id: mukhortov
 linkedin_id: mukhortov
@@ -15,7 +16,7 @@ country: Finland
 state: active
 source: https://www.mukhortov.com/
 added: 2026-12-04
-updated: 2026-12-06
+updated: 2026-12-27
 organizations:
   - 
 tags:

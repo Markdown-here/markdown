@@ -1,6 +1,7 @@
 ---
 type: Organization
 slug: ma-kom-agentur
+card: Makes AnnexEdit, a native Markdown editor for macOS. German agency in Vellberg.
 title: ma-kom agentur
 aliases:
   - ma-kom
@@ -12,7 +13,7 @@ country: Germany
 state: active
 source: tools/annexedit
 added: 2026-12-04
-updated:
+updated: 2026-12-27
 people:
   - 
 tags:
