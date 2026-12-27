@@ -7,7 +7,7 @@ aliases:
 slug: mattias-linder
 card: Developer at the company behind Markdown Heaven.
 url: 
-image: https://avatars.githubusercontent.com/u/123074190?v=4
+image:
 github_id: MattiasLinder
 linkedin_id: mattias-linder-b6621126
 city: Ulricehamn
