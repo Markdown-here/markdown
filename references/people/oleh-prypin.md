@@ -7,7 +7,7 @@ aliases:
 slug: oleh-prypin
 card: Has helped maintain MkDocs, for Markdown docs sites.
 url: http://pryp.in/
-image: https://avatars.githubusercontent.com/u/371383?v=4
+image:
 github_id: oprypin
 city: Munich
 country: Germany
