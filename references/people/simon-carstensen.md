@@ -28,7 +28,7 @@ tags:
 
 ## Bio
 
-> Developer who co-founded Infogami with [Aaron Swartz](aaron-swartz.md) in Y Combinator's first batch (2005). In 2007 the two built [Jottit](../tools/jottit.md), a Markdown-based site maker. He now writes about building software with AI coding agents. [1] [2]
+> Developer who co-founded Infogami with [Aaron Swartz](aaron-swartz.md) in Y Combinator's first batch (2005). In 2007 the two built Jottit, a Markdown-based site maker. He now writes about building software with AI coding agents. [1] [2]
 
 ## References
 
@@ -39,7 +39,7 @@ tags:
 
 ## Products
 
-- [Jottit](../tools/jottit.md) - Service
+- Jottit - Service
 
 ## Positions
 

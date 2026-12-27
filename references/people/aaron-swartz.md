@@ -36,7 +36,7 @@ tags:
 
 - [Markdown](../resources/daring-fireball-markdown.md) - Resource
 - [html2text](../tools/html2text.md) - Technology
-- [Jottit](../tools/jottit.md) - Service
+- Jottit - Service
 
 ## Positions
 

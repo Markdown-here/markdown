@@ -31,7 +31,7 @@ tags:
 
 ## Summary
 
-Free, extensible text editor for Linux, the BSDs, Windows, macOS, and Android. Edit Markdown with [markdown-mode](markdown-mode.md). [Org mode](../resources/org-mode.md) comes built in.
+Free, extensible text editor for Linux, the BSDs, Windows, macOS, and Android. Edit Markdown with [markdown-mode](markdown-mode.md). [Org mode](https://orgmode.org/) comes built in.
 
 ## Quotes
 

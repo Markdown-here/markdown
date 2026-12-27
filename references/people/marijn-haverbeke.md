@@ -28,7 +28,7 @@ tags:
 
 > Programmer, tech writer [1]
 
-Made the [CodeMirror](../tools/codemirror.md) code editor and the [ProseMirror](../tools/prosemirror.md) rich-text editor toolkit, plus the Acorn JavaScript parser and the Lezer parsing system. He also wrote *Eloquent JavaScript*, a JavaScript textbook that's free to read online. His projects are hosted on his own Forgejo server. [1] [2]
+Made the [CodeMirror](https://codemirror.net/) code editor and the [ProseMirror](../tools/prosemirror.md) rich-text editor toolkit, plus the Acorn JavaScript parser and the Lezer parsing system. He also wrote *Eloquent JavaScript*, a JavaScript textbook that's free to read online. His projects are hosted on his own Forgejo server. [1] [2]
 
 ## References
 
@@ -38,7 +38,7 @@ Made the [CodeMirror](../tools/codemirror.md) code editor and the [ProseMirror](
 
 ## Products
 
-- [CodeMirror](../tools/codemirror.md) - Technology
+- [CodeMirror](https://codemirror.net/) - Technology
 - [ProseMirror](../tools/prosemirror.md) - Technology
 
 ## Positions
