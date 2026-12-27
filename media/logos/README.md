@@ -110,6 +110,7 @@ To add one, save it in its section's folder as `<slug>.svg`, `<slug>.png`, or `<
 | github-pages |  |
 | gitjournal |  |
 | gitwriter |  |
+| glance | <https://glance.md/app-icon.png> |
 | glow |  |
 | glyph |  |
 | gnu-emacs |  |

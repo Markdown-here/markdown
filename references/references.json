@@ -6724,6 +6724,35 @@
   },
   {
     "type": "Person",
+    "first_name": "Klim",
+    "last_name": "Falkenberg",
+    "aliases": [],
+    "slug": "klim-falkenberg",
+    "card": "Creator of Glance, a Markdown viewer for Mac.",
+    "url": "https://www.threads.com/@progerguy",
+    "image": "/media/people/klim-falkenberg.jpg",
+    "threads": "https://www.threads.com/@progerguy",
+    "producthunt": "https://www.producthunt.com/@sexydev",
+    "linkedin_id": "klimf",
+    "city": "Barcelona",
+    "province": "Catalonia",
+    "country": "Spain",
+    "state": "active",
+    "source": "tools/glance",
+    "added": "2026-12-27",
+    "updated": "2026-12-27",
+    "organizations": [],
+    "tags": [
+      "founder",
+      "developer"
+    ],
+    "featured": false,
+    "id": "people/klim-falkenberg",
+    "title": "Klim Falkenberg",
+    "path": "references/people/klim-falkenberg.md"
+  },
+  {
+    "type": "Person",
     "first_name": "Kumar",
     "last_name": "Ujjawal",
     "aliases": [],
@@ -15676,6 +15705,37 @@
     "featured": false,
     "id": "tools/gitwriter",
     "path": "references/tools/gitwriter.md"
+  },
+  {
+    "type": "App",
+    "slug": "glance",
+    "card": "Mac viewer with rendered previews in Finder.",
+    "title": "Glance",
+    "aliases": [],
+    "url": "https://glance.md/",
+    "github_id": "maging-studio/glance",
+    "producthunt": "https://www.producthunt.com/products/glance-native-macos-markdown-viewer",
+    "organizations": [],
+    "people": [
+      "klim-falkenberg"
+    ],
+    "integrations": [],
+    "state": "active",
+    "source": "https://glance.md/",
+    "added": "2026-12-27",
+    "updated": "2026-12-27",
+    "tags": [
+      "tool",
+      "editor",
+      "renderer",
+      "macos",
+      "swift",
+      "offline",
+      "freemium"
+    ],
+    "featured": false,
+    "id": "tools/glance",
+    "path": "references/tools/glance.md"
   },
   {
     "type": "App",
