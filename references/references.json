@@ -4986,7 +4986,7 @@
     "aliases": [],
     "slug": "fletcher-penney",
     "url": "https://fletcherpenney.net/",
-    "image": "https://avatars.githubusercontent.com/u/97321?v=4",
+    "image": "",
     "github_id": "fletcher",
     "x_id": "multimarkdown",
     "state": "active",
@@ -4995,7 +4995,7 @@
     "tagline": "MultiMarkdown",
     "source": "c:\notes",
     "added": "2026-11-22",
-    "updated": "2026-12-24",
+    "updated": "2026-12-27",
     "organizations": [],
     "tags": [
       "developer"

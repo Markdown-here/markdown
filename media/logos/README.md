@@ -410,7 +410,6 @@ To add one, save it in its section's folder as `<slug>.svg`, `<slug>.png`, or `<
 | brian-casel |  |
 | dave-pearson | <https://github.com/davep.png> |
 | david-sparks | <https://www.macsparky.com/wp-content/uploads/2026/05/cropped-MacSparky-Bolt-1-180x180.png> |
-| fletcher-penney | <https://github.com/fletcher.png> |
 | jeff-porter | <https://github.com/Wordius.png> |
 | jesse-grosjean | <https://github.com/jessegrosjean.png> |
 | john-gruber | <https://daringfireball.net/graphics/apple-touch-icon.png> |
