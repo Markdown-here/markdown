@@ -148,6 +148,7 @@ To add one, save it in its section's folder as `<slug>.svg`, `<slug>.png`, or `<
 | lettera |  |
 | lobster-js |  |
 | localeditor | <https://localeditor.app/assets/localeditor-icon-256.png> |
+| locus |  |
 | logseq | <https://asset.logseq.com/static/img/logo.png> |
 | lumen | <https://lumentodo.com/assets/app-icon.png> |
 | lumina | <https://www.luminaeditor.com/apple-icon.png> |

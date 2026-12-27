@@ -8558,6 +8558,37 @@
   },
   {
     "type": "Person",
+    "first_name": "Pavel",
+    "last_name": "Maček",
+    "aliases": [],
+    "slug": "pavel-macek",
+    "card": "Creator of Locus, visual Markdown notes for Mac.",
+    "url": "https://pavelmacek.me",
+    "image": "/media/people/pavel-macek.jpg",
+    "email": "pavel@pavelmacek.me",
+    "x_id": "pavel_macek",
+    "threads": "https://www.threads.com/@pavel_macek",
+    "instagram_id": "pavel_macek",
+    "linkedin_id": "pavelmacek",
+    "city": "Brno",
+    "province": "South Moravia",
+    "country": "Czechia",
+    "state": "active",
+    "source": "tools/locus",
+    "added": "2026-12-27",
+    "updated": "2026-12-27",
+    "organizations": [],
+    "tags": [
+      "designer",
+      "developer"
+    ],
+    "featured": false,
+    "id": "people/pavel-macek",
+    "title": "Pavel Maček",
+    "path": "references/people/pavel-macek.md"
+  },
+  {
+    "type": "Person",
     "first_name": "Paweł",
     "last_name": "Leks",
     "aliases": [
@@ -17408,6 +17439,33 @@
     "featured": false,
     "id": "tools/localeditor",
     "path": "references/tools/localeditor.md"
+  },
+  {
+    "type": "App",
+    "slug": "locus",
+    "card": "Visual notebook for Mac that keeps plain files.",
+    "title": "Locus",
+    "aliases": [],
+    "url": "https://locusnotebook.com/",
+    "email": "hello@locusnotebook.com",
+    "x_id": "locusnotebook",
+    "organizations": [],
+    "people": [
+      "pavel-macek"
+    ],
+    "integrations": [],
+    "state": "active",
+    "source": "https://locusnotebook.com/",
+    "added": "2026-12-27",
+    "updated": "2026-12-27",
+    "tags": [
+      "tool",
+      "notes",
+      "macos"
+    ],
+    "featured": false,
+    "id": "tools/locus",
+    "path": "references/tools/locus.md"
   },
   {
     "type": "App",
