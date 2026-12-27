@@ -7,7 +7,7 @@ aliases:
 slug: marco-kammradt
 card: Creator of Plainva, a workspace of Markdown files.
 url: https://github.com/MaKammi
-image: https://avatars.githubusercontent.com/u/3381922?v=4
+image:
 github_id: MaKammi
 country: Germany
 city: Fredersdorf-Vogelsdorf
