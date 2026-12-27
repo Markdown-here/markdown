@@ -7,7 +7,7 @@ aliases:
 slug: marco-luyckx
 card: Contributor to HedgeDoc, a shared Markdown editor.
 url: https://marco.luyckx.dev/
-image: https://avatars.githubusercontent.com/u/57415729?v=4
+image:
 github_id: maluyckx
 linkedin_id: marco-luyckx
 email: contact@luyckx.dev
