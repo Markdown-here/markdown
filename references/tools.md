@@ -341,7 +341,7 @@ Editors, converters, libraries, and services. 430 entries, last updated 2026-12-
 | [Read the Docs](tools/read-the-docs.md) | Service | active | `#static-site` `#web` `#freemium` | <https://about.readthedocs.com/> |
 | [Readdown](tools/readdown.md) | App | active | `#macos` | <https://heya.studio/readdown/> |
 | [Redcarpet](tools/redcarpet.md) | Technology | active | `#cli` `#library` `#parser` `#ruby` `#open-source` | <https://github.com/vmg/redcarpet> |
-| [Reflect Open](tools/reflect-open.md) | App | active | `#notes` `#macos` `#ios` `#ipados` `#windows` `#linux` `#chromeos` `#typescript` `#free` `#open-source` `#ai` | <https://reflect.app/download> |
+| [Reflect Open](tools/reflect-open.md) | App | active | `#notes` `#macos` `#ios` `#ipados` `#windows` `#linux` `#typescript` `#freemium` `#open-source` `#ai` | <https://reflect.app/download> |
 | [remark (slideshow)](tools/remark.md) | Technology | stale | `#stale` `#slides` `#library` `#web` `#free` `#open-source` | <https://remarkjs.com/> |
 | [remark (unified)](tools/remark-unified.md) | Technology | active | `#library` `#parser` `#cli` `#open-source` | <https://github.com/remarkjs/remark> |
 | [Remarkable](tools/remarkable.md) | App | stale | `#stale` `#editor` `#linux` `#windows` `#open-source` | <https://remarkableapp.github.io/> |

@@ -29,9 +29,8 @@ tags:
   - ipados
   - windows
   - linux
-  - chromeos
   - typescript
-  - free
+  - freemium
   - open-source
   - ai
 ---
