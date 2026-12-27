@@ -8,7 +8,7 @@ aliases:
 slug: john-kreisher
 card: Creator of Wrangle, a Markdown editor for AI work.
 url: https://jkrush.dev
-image: https://avatars.githubusercontent.com/u/22059594?v=4
+image:
 github_id: J-Krush
 linkedin_id: john-kreisher-792aa34b
 instagram_id: __jkrush__
