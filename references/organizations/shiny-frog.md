@@ -25,7 +25,7 @@ tags:
 
 ## Summary
 
-Small app company that makes [Bear](../tools/bear.md) and the Lettera app. Its team now works from Italy, Ireland, Sweden, Germany, the UK, and Japan, and says it cares about open standards, privacy, and quality. [1]
+Small app company that makes [Bear](../tools/bear.md) and [Lettera](../tools/lettera.md). Its team now works from Italy, Ireland, Sweden, Germany, the UK, and Japan, and says it cares about open standards, privacy, and quality. [1]
 
 ## References
 
@@ -36,6 +36,7 @@ Small app company that makes [Bear](../tools/bear.md) and the Lettera app. Its t
 ## Products
 
 - [Bear](../tools/bear.md) - App
+- [Lettera](../tools/lettera.md) - App
 
 ## People
 

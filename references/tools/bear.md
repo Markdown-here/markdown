@@ -52,6 +52,10 @@ Markdown notes app for Mac, iPhone, and iPad, organized with tags. Made by [Shin
 
 - [Shiny Frog](../organizations/shiny-frog.md) - maker
 
+## Tools
+
+- [Lettera](lettera.md) - from the same maker
+
 ## Notes
 
 -

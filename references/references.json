@@ -17008,6 +17008,31 @@
     "path": "references/tools/lemonize.md"
   },
   {
+    "type": "App",
+    "slug": "lettera",
+    "title": "Lettera",
+    "aliases": [],
+    "url": "https://lettera.md/",
+    "email": "lettera-support@shinyfrog.net",
+    "organizations": [
+      "shiny-frog"
+    ],
+    "people": [],
+    "integrations": [],
+    "state": "active",
+    "source": "https://lettera.md/",
+    "added": "2026-12-27",
+    "updated": "2026-12-27",
+    "tags": [
+      "tool",
+      "editor",
+      "macos"
+    ],
+    "featured": false,
+    "id": "tools/lettera",
+    "path": "references/tools/lettera.md"
+  },
+  {
     "type": "Technology",
     "slug": "libsoldout",
     "card": "Small Markdown parser in C, first called Upskirt.",
