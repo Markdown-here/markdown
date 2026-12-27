@@ -8081,6 +8081,32 @@
   },
   {
     "type": "Person",
+    "first_name": "Niraj",
+    "last_name": "Khatiwada",
+    "aliases": [
+      "Code For Real"
+    ],
+    "slug": "niraj-khatiwada",
+    "card": "Creator of Enso, a native Markdown reader and editor.",
+    "url": "https://codeforreal.com",
+    "image": "/media/people/niraj-khatiwada.jpg",
+    "github_id": "niraj-khatiwada",
+    "threads": "https://www.threads.com/@codeforreal",
+    "state": "active",
+    "featured": false,
+    "source": "tools/enso",
+    "added": "2026-12-27",
+    "updated": "2026-12-27",
+    "organizations": [],
+    "tags": [
+      "developer"
+    ],
+    "id": "people/niraj-khatiwada",
+    "title": "Niraj Khatiwada",
+    "path": "references/people/niraj-khatiwada.md"
+  },
+  {
+    "type": "Person",
     "first_name": "Nitin",
     "last_name": "Bartwal",
     "aliases": [
@@ -14979,6 +15005,40 @@
     "featured": false,
     "id": "tools/ekphos",
     "path": "references/tools/ekphos.md"
+  },
+  {
+    "type": "App",
+    "slug": "enso",
+    "card": "Native Markdown reader and editor, drawn by the GPU.",
+    "title": "Enso",
+    "aliases": [],
+    "url": "https://enso.codeforreal.com/",
+    "github_id": "niraj-khatiwada/enso",
+    "organizations": [],
+    "people": [
+      "niraj-khatiwada"
+    ],
+    "integrations": [],
+    "state": "active",
+    "featured": false,
+    "source": "https://www.threads.com/@codeforreal/post/Dhaw82loO0u",
+    "added": "2026-12-27",
+    "updated": "2026-12-27",
+    "tags": [
+      "tool",
+      "editor",
+      "renderer",
+      "notes",
+      "windows",
+      "macos",
+      "linux",
+      "rust",
+      "offline",
+      "free",
+      "open-source"
+    ],
+    "id": "tools/enso",
+    "path": "references/tools/enso.md"
   },
   {
     "type": "App",

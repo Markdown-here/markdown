@@ -90,6 +90,7 @@ To add one, save it in its section's folder as `<slug>.svg`, `<slug>.png`, or `<
 | edmund | <https://edmund.md/apple-touch-icon.png> |
 | effie |  |
 | ekphos |  |
+| enso |  |
 | enwrite |  |
 | eziwiki |  |
 | ferrite |  |
