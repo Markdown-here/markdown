@@ -5117,6 +5117,36 @@
   },
   {
     "type": "Person",
+    "first_name": "Gerald",
+    "last_name": "",
+    "aliases": [
+      "gera2ld"
+    ],
+    "slug": "gerald-gera2ld",
+    "card": "Creator of Markmap, which turns Markdown into mind maps.",
+    "url": "https://gera2ld.space/",
+    "email": "i@gera2ld.space",
+    "image": "",
+    "x_id": "gera2ld",
+    "github_id": "gera2ld",
+    "city": "Yokohama",
+    "province": "Kanagawa",
+    "country": "Japan",
+    "state": "active",
+    "source": "tools/markmap",
+    "added": "2026-12-27",
+    "updated": "2026-12-27",
+    "organizations": [],
+    "tags": [
+      "developer"
+    ],
+    "featured": false,
+    "id": "people/gerald-gera2ld",
+    "title": "Gerald",
+    "path": "references/people/gerald-gera2ld.md"
+  },
+  {
+    "type": "Person",
     "first_name": "Gianluca",
     "last_name": "Esposito",
     "aliases": [],
@@ -18797,6 +18827,40 @@
     "featured": false,
     "id": "tools/markln",
     "path": "references/tools/markln.md"
+  },
+  {
+    "type": "App",
+    "slug": "markmap",
+    "card": "Turns a Markdown outline into an interactive mind map.",
+    "title": "Markmap",
+    "aliases": [],
+    "url": "https://markmap.js.org/",
+    "github_id": "markmap/markmap",
+    "organizations": [],
+    "people": [
+      "gerald-gera2ld"
+    ],
+    "integrations": [
+      "vs-code"
+    ],
+    "state": "active",
+    "featured": false,
+    "source": "https://markmap.js.org/",
+    "added": "2026-12-27",
+    "updated": "2026-12-27",
+    "tags": [
+      "tool",
+      "diagram",
+      "renderer",
+      "library",
+      "cli",
+      "web",
+      "typescript",
+      "free",
+      "open-source"
+    ],
+    "id": "tools/markmap",
+    "path": "references/tools/markmap.md"
   },
   {
     "type": "App",

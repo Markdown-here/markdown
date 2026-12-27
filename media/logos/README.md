@@ -174,6 +174,7 @@ To add one, save it in its section's folder as `<slug>.svg`, `<slug>.png`, or `<
 | marked |  |
 | marked-ql |  |
 | markedit |  |
+| markmap |  |
 | marknote |  |
 | markor |  |
 | markpad | <https://markpad.sftwr.dev/icon.png> |
