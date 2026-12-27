@@ -7,7 +7,7 @@ aliases:
 slug: takuya-matsuyama
 card: Creator of Inkdrop, a Markdown notes app for developers.
 url: https://www.craftz.dog/
-image: /media/people/takuya-matsuyama.jpg
+image:
 github_id: craftzdog
 x_id: craftzdog
 instagram_id: craftzdog
