@@ -11364,6 +11364,30 @@
     "path": "references/resources/dive-into-markdown.md"
   },
   {
+    "type": "Article",
+    "slug": "edit-markdown-files-in-google-docs",
+    "card": "Edit a .md file in Google Docs and keep it as .md.",
+    "title": "How to Edit Markdown Files in Google Docs Without Converting Them",
+    "url": "https://saganote.com/edit-markdown-files-in-google-docs",
+    "people": [],
+    "organizations": [],
+    "date": "2026-10-06",
+    "state": "active",
+    "best_for": "authoring",
+    "source": "https://saganote.com/edit-markdown-files-in-google-docs",
+    "added": "2026-12-27",
+    "updated": "",
+    "tags": [
+      "article",
+      "tutorial",
+      "web",
+      "free"
+    ],
+    "featured": false,
+    "id": "resources/edit-markdown-files-in-google-docs",
+    "path": "references/resources/edit-markdown-files-in-google-docs.md"
+  },
+  {
     "type": "Video",
     "slug": "epic-story-of-markdown-vergecast",
     "card": "Podcast with John Gruber on how Markdown came to be.",
