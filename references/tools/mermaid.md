@@ -40,6 +40,61 @@ Diagrams and charts written as text in fenced code blocks; renders natively on [
 
 - 
 
+## Tools
+
+These render Mermaid diagrams:
+
+- [Antalogy](antalogy.md)
+- [Bokuchi](bokuchi.md)
+- [Clearly](clearly.md)
+- [Coffee](coffee.md)
+- [Curio](curio.md)
+- [Dackel](dackel.md)
+- [Docmost](docmost.md)
+- [dodeca](dodeca.md)
+- [Enso](enso.md)
+- [FullBleed](fullbleed.md)
+- [Glance](glance.md)
+- [HermesMarkdown](hermesmarkdown.md)
+- [JotBird](../resources/jotbird.md)
+- [KeenWrite](keenwrite.md)
+- [MacMD Viewer](macmd-viewer.md)
+- [Markdific](markdific.md)
+- [Markdown Editor & MD Viewer](mdvedit.md)
+- [Markdown Reader & Editor](markdown-reader-and-editor.md)
+- [MarkdownPaper](markdownpaper.md)
+- [MarkdownViewer](markdownviewer.md)
+- [Marked](marked.md)
+- [Marked QL](marked-ql.md)
+- [Markpad](markpad.md)
+- [MarkSlides](markslides.md)
+- [MarkText](marktext.md)
+- [MarkView](markview.md)
+- [massCode](masscode.md)
+- [mddoco](mddoco.md)
+- [mdedit.ai](mdedit-ai.md)
+- [Metn](metn.md)
+- [Mud](mud.md)
+- [Notable](notable.md)
+- [NoteDiscovery](notediscovery.md)
+- [NotesHub](noteshub.md)
+- [Obsidian](obsidian.md)
+- [Paperling](paperling.md)
+- [PilcrowMD](pilcrowmd.md)
+- [Poe](poe.md)
+- [Poznote](poznote.md)
+- [presenterm](presenterm.md)
+- [RenderMD](rendermd.md)
+- [Rich Markdown Diff](rich-markdown-diff.md)
+- [Sarala](sarala.md)
+- [Simple Markdown Editor](simple-markdown-editor-mazze.md)
+- [SvelteMark](sveltemark.md)
+- [VB Notes](vb-notes.md)
+- [Verso Writer](verso-writer.md)
+- [Writer Computer](writer-computer.md)
+- [WriteRoom](writeroom.md)
+- [Yay](yay.md)
+
 ## Integrations
 
 - 
