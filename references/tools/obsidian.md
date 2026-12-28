@@ -7,9 +7,10 @@ aliases:
 url: https://obsidian.md/
 state: active
 featured: yes
+tagline: Local-first notes app built on a folder of plain Markdown files.
 source: personal use
 added: 2026-11-22
-updated: 2026-12-27
+updated: 2026-12-28
 organizations:
   - 
 people:
