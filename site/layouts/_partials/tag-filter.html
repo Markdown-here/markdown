@@ -66,7 +66,7 @@
     // Each card's line in the A to Z list, so the list narrows with the cards
     const lines = new Map(list && panel ? [...panel.querySelectorAll("li")].map((li) => [li.querySelector("a")?.pathname, li]) : []);
     cards.forEach((c) => { c.line = lines.get((c.el.matches("a") ? c.el : c.el.querySelector("a"))?.pathname); });
-    const az = Object.assign(document.createElement("div"), { className: "mdh-filter-label mdh-filter-az", textContent: "A to Z" });
+    const az = Object.assign(document.createElement("div"), { className: "mdh-filter-label mdh-filter-az", textContent: "From A to Z" });
     let open = false;
 
     const chips = new Map(tags.map((t) => {
@@ -168,9 +168,12 @@
       if (side) {
         const groups = Object.entries(GROUPS).map(([name, list]) => [name, list.split(" ")]);
         const groupOf = (t) => (groups.find(([, list]) => list.includes(t)) || ["Topic"])[0];
-        groups.forEach(([name]) => {
-          const mine = tags.filter((t) => groupOf(t) === name);
+        // On People every tag is a Person tag, so that one heading just says Tags
+        const people = tags.every((t) => groupOf(t) === "Person");
+        groups.forEach(([group]) => {
+          const mine = tags.filter((t) => groupOf(t) === group);
           if (!mine.length) return;
+          const name = people ? "Tags" : group;
           const g = Object.assign(document.createElement("div"), { className: "mdh-filter-group" });
           g.setAttribute("role", "group");
           g.setAttribute("aria-label", name);
@@ -179,8 +182,11 @@
           box.append(g);
         });
       } else box.append(...chips.values(), more);
-      // In the panel the count goes on top, so a long list of tags doesn't push it out of view
-      side ? bar.prepend(clear.parentElement) : bar.append(clear.parentElement);
+      // In the panel the count goes on top, so a long list of tags doesn't push it out
+      // of view. With just the one Tags heading, it goes right under that.
+      const only = side && box.children.length === 1 && box.querySelector(".mdh-filter-label");
+      if (only && only.textContent === "Tags") only.after(clear.parentElement);
+      else side ? bar.prepend(clear.parentElement) : bar.append(clear.parentElement);
       if (side) list ? panel.prepend(bar, az) : panel.append(bar);
       else if (first) (heading && heading.matches("h2") ? heading : first).before(bar);
       if (!side) az.remove();
