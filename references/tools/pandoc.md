@@ -7,9 +7,10 @@ aliases:
 url: https://pandoc.org/
 state: active
 featured: yes
+tagline: The universal document converter to and from Markdown.
 source: personal use
 added: 2026-11-22
-updated: 2026-12-07
+updated: 2026-12-28
 organizations:
   - 
 people:
