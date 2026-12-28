@@ -25381,6 +25381,33 @@
   },
   {
     "type": "App",
+    "slug": "writermd",
+    "card": "Local-first Markdown editor in your browser.",
+    "title": "WriterMD",
+    "aliases": [],
+    "url": "https://writermd.vercel.app/",
+    "threads": "https://www.threads.com/@writermd_app",
+    "country": "India",
+    "organizations": [],
+    "people": [],
+    "integrations": [],
+    "state": "active",
+    "source": "https://www.threads.com/@writermd_app/post/DhQI6phjDVv",
+    "added": "2026-12-28",
+    "updated": "2026-12-28",
+    "tags": [
+      "tool",
+      "editor",
+      "web",
+      "offline",
+      "freemium"
+    ],
+    "featured": false,
+    "id": "tools/writermd",
+    "path": "references/tools/writermd.md"
+  },
+  {
+    "type": "App",
     "slug": "writeroom",
     "title": "WriteRoom",
     "aliases": [],

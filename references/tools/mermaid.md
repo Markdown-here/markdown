@@ -95,6 +95,7 @@ These render Mermaid diagrams:
 - [VB Notes](vb-notes.md)
 - [Verso Writer](verso-writer.md)
 - [Writer Computer](writer-computer.md)
+- [WriterMD](writermd.md)
 - [WriteRoom](writeroom.md)
 - [Yay](yay.md)
 
