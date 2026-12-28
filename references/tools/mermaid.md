@@ -10,7 +10,7 @@ state: active
 featured: no
 source: personal use
 added: 2026-11-22
-updated: 2026-12-27
+updated: 2026-12-28
 organizations:
   - 
 people:
@@ -80,6 +80,7 @@ These render Mermaid diagrams:
 - [NoteDiscovery](notediscovery.md)
 - [NotesHub](noteshub.md)
 - [Obsidian](obsidian.md)
+- [Outerline](outerline.md)
 - [Paperling](paperling.md)
 - [PilcrowMD](pilcrowmd.md)
 - [Poe](poe.md)

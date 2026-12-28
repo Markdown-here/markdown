@@ -2509,6 +2509,32 @@
   {
     "type": "Person",
     "first_name": "Adam",
+    "last_name": "Goehrig-Bawany",
+    "aliases": [],
+    "slug": "adam-goehrig-bawany",
+    "card": "Creator of Outerline, a Markdown editor for Mac and iPhone.",
+    "github_id": "bawanyadam",
+    "threads": "https://www.threads.com/@adambawany",
+    "instagram_id": "adambawany",
+    "city": "Seattle",
+    "province": "Washington",
+    "country": "United States",
+    "state": "active",
+    "source": "tools/outerline",
+    "added": "2026-12-28",
+    "updated": "2026-12-28",
+    "organizations": [],
+    "tags": [
+      "developer"
+    ],
+    "featured": false,
+    "id": "people/adam-goehrig-bawany",
+    "title": "Adam Goehrig-Bawany",
+    "path": "references/people/adam-goehrig-bawany.md"
+  },
+  {
+    "type": "Person",
+    "first_name": "Adam",
     "last_name": "Pavlisin",
     "aliases": [
       "hackal_"
@@ -20016,7 +20042,7 @@
     "featured": false,
     "source": "personal use",
     "added": "2026-11-22",
-    "updated": "2026-12-27",
+    "updated": "2026-12-28",
     "organizations": [],
     "people": [],
     "integrations": [],
@@ -21627,6 +21653,36 @@
     "featured": false,
     "id": "tools/otterwiki",
     "path": "references/tools/otterwiki.md"
+  },
+  {
+    "type": "App",
+    "slug": "outerline",
+    "card": "Native Markdown editor for Mac and iPhone.",
+    "title": "Outerline",
+    "aliases": [],
+    "url": "https://outerline.so/",
+    "email": "help@outerline.so",
+    "github_id": "outerlineso",
+    "threads": "https://www.threads.com/@outerlineso",
+    "organizations": [],
+    "people": [
+      "adam-goehrig-bawany"
+    ],
+    "integrations": [],
+    "state": "active",
+    "source": "https://outerline.so/",
+    "added": "2026-12-28",
+    "updated": "2026-12-28",
+    "tags": [
+      "tool",
+      "editor",
+      "macos",
+      "ios",
+      "paid"
+    ],
+    "featured": false,
+    "id": "tools/outerline",
+    "path": "references/tools/outerline.md"
   },
   {
     "type": "App",

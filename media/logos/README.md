@@ -235,6 +235,7 @@ To add one, save it in its section's folder as `<slug>.svg`, `<slug>.png`, or `<
 | oryx |  |
 | otterwiki | <https://otterwiki.com/static/img/otterhead-up-180.png> |
 | outl | <https://outl.app/apple-touch-icon.png> |
+| outerline |  |
 | pandoc | <https://pandoc.org/pandoc-icon.svg?v=20261007184000> |
 | paper | <https://paper.pro/favicon-1024.png> |
 | paperling |  |
