@@ -20021,6 +20021,38 @@
     "path": "references/tools/mdvedit.md"
   },
   {
+    "type": "App",
+    "slug": "mdviewer",
+    "card": "Native Markdown viewer for Mac, iPhone, and iPad.",
+    "title": "MDViewer",
+    "aliases": [],
+    "url": "https://getmd.ma/",
+    "email": "support@getmd.ma",
+    "x_id": "MDViewer",
+    "linkedin_id": "mdviewer",
+    "city": "Tallinn",
+    "province": "Harjumaa",
+    "country": "Estonia",
+    "organizations": [],
+    "people": [],
+    "integrations": [],
+    "state": "active",
+    "source": "https://getmd.ma/",
+    "added": "2026-12-28",
+    "updated": "2026-12-28",
+    "tags": [
+      "tool",
+      "macos",
+      "ios",
+      "ipados",
+      "swift",
+      "freemium"
+    ],
+    "featured": false,
+    "id": "tools/mdviewer",
+    "path": "references/tools/mdviewer.md"
+  },
+  {
     "type": "Technology",
     "slug": "mdx",
     "card": "Markdown with JSX, for components in your content.",

@@ -197,6 +197,7 @@ To add one, save it in its section's folder as `<slug>.svg`, `<slug>.png`, or `<
 | mdbook | <https://github.com/rust-lang/mdBook/blob/main/crates/mdbook-html/front-end/images/favicon.svg> |
 | mdedit-ai |  |
 | mdvedit |  |
+| mdviewer | <https://getmd.ma/icon.png> |
 | mdx |  |
 | memos | <https://usememos.com/brand/apple-touch-icon.png?v=celadon> |
 | merge2md |  |

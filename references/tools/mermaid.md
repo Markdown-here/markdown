@@ -75,6 +75,7 @@ These render Mermaid diagrams:
 - [massCode](masscode.md)
 - [mddoco](mddoco.md)
 - [mdedit.ai](mdedit-ai.md)
+- [MDViewer](mdviewer.md)
 - [Metn](metn.md)
 - [Mud](mud.md)
 - [Notable](notable.md)

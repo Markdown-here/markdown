@@ -160,6 +160,7 @@
  "tools/mdash",
  "tools/mdedit-ai",
  "tools/mdvedit",
+ "tools/mdviewer",
  "tools/mdx",
  "tools/mentis",
  "tools/merge2md",
