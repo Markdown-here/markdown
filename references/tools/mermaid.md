@@ -53,6 +53,7 @@ These render Mermaid diagrams:
 - [Docmost](docmost.md)
 - [dodeca](dodeca.md)
 - [Enso](enso.md)
+- [Folra](folra.md)
 - [FullBleed](fullbleed.md)
 - [Glance](glance.md)
 - [HermesMarkdown](hermesmarkdown.md)

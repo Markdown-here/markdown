@@ -15581,6 +15581,30 @@
   },
   {
     "type": "App",
+    "slug": "folra",
+    "title": "Folra",
+    "aliases": [],
+    "url": "https://folra.app/",
+    "email": "contact@folra.app",
+    "organizations": [],
+    "people": [],
+    "integrations": [],
+    "state": "active",
+    "added": "2026-12-28",
+    "updated": "2026-12-28",
+    "tags": [
+      "tool",
+      "editor",
+      "notes",
+      "macos",
+      "free"
+    ],
+    "featured": false,
+    "id": "tools/folra",
+    "path": "references/tools/folra.md"
+  },
+  {
+    "type": "App",
     "slug": "formatarc",
     "card": "Browser tools for formatting and converting data.",
     "title": "FormatArc",
