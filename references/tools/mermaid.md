@@ -94,6 +94,7 @@ These render Mermaid diagrams:
 - [Silica Editor](silica-editor.md)
 - [Simple Markdown Editor](simple-markdown-editor-mazze.md)
 - [SvelteMark](sveltemark.md)
+- [The Markdown Editor](the-markdown-editor.md)
 - [VB Notes](vb-notes.md)
 - [Verso Writer](verso-writer.md)
 - [Writer Computer](writer-computer.md)

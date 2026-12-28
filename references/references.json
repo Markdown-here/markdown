@@ -8246,6 +8246,30 @@
   },
   {
     "type": "Person",
+    "first_name": "Nino",
+    "last_name": "",
+    "aliases": [
+      "Nino Code"
+    ],
+    "slug": "nino-code",
+    "card": "Creator of The Markdown Editor, a Mac app.",
+    "instagram_id": "nino.code",
+    "threads": "https://www.threads.com/@nino.code",
+    "state": "active",
+    "source": "tools/the-markdown-editor",
+    "added": "2026-12-28",
+    "updated": "2026-12-28",
+    "organizations": [],
+    "tags": [
+      "developer"
+    ],
+    "featured": false,
+    "id": "people/nino-code",
+    "title": "Nino",
+    "path": "references/people/nino-code.md"
+  },
+  {
+    "type": "Person",
     "first_name": "Niraj",
     "last_name": "Khatiwada",
     "aliases": [
@@ -24456,6 +24480,36 @@
     ],
     "id": "tools/texts",
     "path": "references/tools/texts.md"
+  },
+  {
+    "type": "App",
+    "slug": "the-markdown-editor",
+    "card": "Mac Markdown editor that keeps files in your folders.",
+    "title": "The Markdown Editor",
+    "aliases": [
+      "TMDE"
+    ],
+    "url": "https://themarkdowneditor.app/",
+    "email": "help@themarkdowneditor.app",
+    "organizations": [],
+    "people": [
+      "nino-code"
+    ],
+    "integrations": [],
+    "state": "active",
+    "featured": false,
+    "source": "https://themarkdowneditor.app/",
+    "added": "2026-12-28",
+    "updated": "2026-12-28",
+    "tags": [
+      "tool",
+      "editor",
+      "macos",
+      "paid",
+      "ai"
+    ],
+    "id": "tools/the-markdown-editor",
+    "path": "references/tools/the-markdown-editor.md"
   },
   {
     "type": "App",
