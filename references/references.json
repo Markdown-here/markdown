@@ -11084,6 +11084,35 @@
     "path": "references/people/zef-hemel.md"
   },
   {
+    "type": "Person",
+    "first_name": "Zidni Ridwan",
+    "last_name": "Nulmuarif",
+    "aliases": [],
+    "slug": "zidni-ridwan-nulmuarif",
+    "card": "Creator of Lembar, a Markdown notes app.",
+    "url": "https://zidniryi.space/",
+    "image": "/media/people/zidni-ridwan-nulmuarif.jpg",
+    "github_id": "zidniryi",
+    "x_id": "zidniryi",
+    "linkedin_id": "zidni-ridwan-nulmuarif",
+    "facebook_id": "zidniridwan.nulmuarif",
+    "email": "me@zidniryi.my.id",
+    "city": "Jakarta",
+    "country": "Indonesia",
+    "state": "active",
+    "source": "tools/lembar",
+    "added": "2026-12-28",
+    "updated": "2026-12-28",
+    "organizations": [],
+    "tags": [
+      "developer"
+    ],
+    "featured": false,
+    "id": "people/zidni-ridwan-nulmuarif",
+    "title": "Zidni Ridwan Nulmuarif",
+    "path": "references/people/zidni-ridwan-nulmuarif.md"
+  },
+  {
     "type": "Article",
     "slug": "a-book-called-markdown",
     "card": "Eddie Smith announces the book with David Sparks.",
@@ -17319,6 +17348,43 @@
     "featured": false,
     "id": "tools/leif",
     "path": "references/tools/leif.md"
+  },
+  {
+    "type": "App",
+    "slug": "lembar",
+    "card": "Small, fast Markdown notes app with a graph view.",
+    "title": "Lembar",
+    "aliases": [
+      "Lembar MD"
+    ],
+    "url": "https://zidniryi.my.id/lembar/",
+    "github_id": "zidniryi/lembar",
+    "producthunt": "https://www.producthunt.com/products/lembar",
+    "organizations": [],
+    "people": [
+      "zidni-ridwan-nulmuarif"
+    ],
+    "integrations": [],
+    "state": "active",
+    "source": "https://www.threads.com/@konsepkoding/post/DhY5edIE1Xz",
+    "added": "2026-12-28",
+    "updated": "2026-12-28",
+    "tags": [
+      "tool",
+      "editor",
+      "notes",
+      "windows",
+      "macos",
+      "linux",
+      "android",
+      "free",
+      "rust",
+      "typescript",
+      "open-source"
+    ],
+    "featured": false,
+    "id": "tools/lembar",
+    "path": "references/tools/lembar.md"
   },
   {
     "type": "App",

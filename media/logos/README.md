@@ -145,6 +145,7 @@ To add one, save it in its section's folder as `<slug>.svg`, `<slug>.png`, or `<
 | kova | <https://kova.md/assets/apple-touch-icon.png> |
 | kuku |  |
 | leif |  |
+| lembar | <https://github.com/zidniryi/lembar/blob/main/src-tauri/icons/icon.png> |
 | lettera |  |
 | lobster-js |  |
 | localeditor | <https://localeditor.app/assets/localeditor-icon-256.png> |
