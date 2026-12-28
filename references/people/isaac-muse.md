@@ -31,7 +31,7 @@ tags:
 >
 > From [LinkedIn](https://www.linkedin.com/in/isaac-muse)
 
-Helps maintain [Python-Markdown](../tools/python-markdown.md), reviewing pull requests and triaging tickets. Also makes PyMdown Extensions, a set of add-ons for it. [1] [2]
+Based in Colorado. Helps maintain [Python-Markdown](../tools/python-markdown.md), reviewing pull requests and triaging tickets. Also makes PyMdown Extensions, a set of add-ons for it. [1] [2]
 
 ## References
 
