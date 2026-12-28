@@ -4466,6 +4466,31 @@
   },
   {
     "type": "Person",
+    "first_name": "Dexter",
+    "last_name": "Leng",
+    "aliases": [],
+    "slug": "dexter-leng",
+    "card": "Creator of ProNotes, a Markdown add-on for Apple Notes.",
+    "image": "/media/people/dexter-leng.jpg",
+    "github_id": "dexterleng",
+    "x_id": "dexterleng",
+    "linkedin_id": "dexter-leng",
+    "country": "Singapore",
+    "state": "active",
+    "source": "tools/pronotes",
+    "added": "2026-12-28",
+    "updated": "2026-12-28",
+    "organizations": [],
+    "tags": [
+      "developer"
+    ],
+    "featured": false,
+    "id": "people/dexter-leng",
+    "title": "Dexter Leng",
+    "path": "references/people/dexter-leng.md"
+  },
+  {
+    "type": "Person",
     "first_name": "Dimitri",
     "last_name": "Postolov",
     "aliases": [
@@ -22434,6 +22459,36 @@
     "featured": false,
     "id": "tools/prettier",
     "path": "references/tools/prettier.md"
+  },
+  {
+    "type": "App",
+    "slug": "pronotes",
+    "card": "Type Markdown shortcuts right inside Apple Notes.",
+    "title": "ProNotes",
+    "aliases": [],
+    "url": "https://www.pronotes.app/",
+    "email": "hello@pronotes.app",
+    "organizations": [],
+    "people": [
+      "dexter-leng"
+    ],
+    "integrations": [
+      "apple-notes"
+    ],
+    "state": "active",
+    "source": "https://www.pronotes.app/",
+    "added": "2026-12-28",
+    "updated": "2026-12-28",
+    "tags": [
+      "tool",
+      "notes",
+      "macos",
+      "freemium",
+      "ai"
+    ],
+    "featured": false,
+    "id": "tools/pronotes",
+    "path": "references/tools/pronotes.md"
   },
   {
     "type": "Technology",
