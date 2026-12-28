@@ -15,9 +15,10 @@ tiktok: https://www.tiktok.com/@vscode
 youtube_id: code
 state: active
 featured: yes
+tagline: Code editor with built-in Markdown preview.
 source: personal use
 added: 2026-11-22
-updated: 2026-12-06
+updated: 2026-12-28
 organizations:
   - microsoft
 people:
