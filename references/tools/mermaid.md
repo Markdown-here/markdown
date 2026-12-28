@@ -68,6 +68,7 @@ These render Mermaid diagrams:
 - [MarkdownViewer](markdownviewer.md)
 - [Marked](marked.md)
 - [Marked QL](marked-ql.md)
+- [MarkMello](markmello.md)
 - [Markpad](markpad.md)
 - [MarkSlides](markslides.md)
 - [MarkText](marktext.md)

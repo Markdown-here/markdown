@@ -227,7 +227,7 @@ Editors, converters, libraries, and services. 447 entries, last updated 2026-12-
 | [Markjason](tools/markjason.md) | App | active | `#editor` `#macos` | <https://markjason.sh/> |
 | [Markln](tools/markln.md) | App | active | `#editor` `#cli` `#python` | <https://cp737.net/blog/markln-markdown-editor-for-the-terminal> |
 | [Markmap](tools/markmap.md) | App | active | `#diagram` `#renderer` `#library` `#cli` `#web` `#typescript` `#free` `#open-source` | <https://markmap.js.org/> |
-| [MarkMello](tools/markmello.md) | App | active | `#open-source` | <https://github.com/dartdavros/MarkMello> |
+| [MarkMello](tools/markmello.md) | App | active | `#editor` `#windows` `#macos` `#linux` `#free` `#open-source` | <https://markmello.ru/> |
 | [MarkNote](tools/marknote-android.md) | App | stale | `#stale` `#notes` `#android` `#open-source` | <https://github.com/Shouheng88/MarkNote> |
 | [Marknote](tools/marknote.md) | App | active | `#notes` `#linux` `#open-source` | <https://apps.kde.org/marknote/> |
 | [Markor](tools/markor.md) | App | active | `#editor` `#notes` `#android` `#open-source` `#offline` | <https://github.com/gsantner/markor> |
