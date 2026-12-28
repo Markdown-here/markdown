@@ -132,17 +132,24 @@
   {{- $appIcon := false -}}
   {{- with resources.Get "logos/icons.json" }}{{ $appIcon = in (. | transform.Unmarshal) $logoId }}{{ end -}}
 
-  {{- if or $tags $links $unlinked .Params.image $logo }}
+  {{- /* No photo or logo, but `initials:` is set: a box with those in the photo's spot */ -}}
+  {{- $initials := "" -}}
+  {{- if not (or .Params.image $logo) }}{{ $initials = .Params.initials | default "" }}{{ end -}}
+
+  {{- if or $tags $links $unlinked .Params.image $logo $initials }}
 <div class="mdh-head">
-  {{- $pic := or $logo .Params.image -}}
+  {{- $pic := or $logo .Params.image $initials -}}
   {{- /* Without a photo or logo, all links share one row, as before */ -}}
   {{- if not $pic }}{{ $links = $all }}{{ $wide = slice }}{{ end -}}
   {{- if or $links $pic }}
   {{- /* Two links beside a photo get a row each, with the tags lower down, so the
        text fills the height of the photo */}}
-  <div class="mdh-head-top{{ if and .Params.image (eq (len $all) 2) }} mdh-head-two{{ end }}">
+  <div class="mdh-head-top{{ if and (or .Params.image $initials) (eq (len $all) 2) }} mdh-head-two{{ end }}">
     {{- with .Params.image }}
     <img class="mdh-photo" src="{{ . }}" alt="{{ $.Title }}" width="96" height="120" loading="lazy" referrerpolicy="no-referrer">
+    {{- end }}
+    {{- with $initials }}
+    <span class="mdh-photo mdh-photo-initials" aria-hidden="true">{{ . }}</span>
     {{- end }}
     {{- with $logo }}
     <img class="mdh-logo{{ if $appIcon }} mdh-logo-icon{{ end }}" src="{{ relURL (strings.TrimPrefix "/" .) }}" alt="{{ $.Title }} logo" width="80" height="80" loading="lazy">

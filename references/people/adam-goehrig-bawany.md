@@ -5,6 +5,7 @@ last_name: Goehrig-Bawany
 aliases:
   - 
 slug: adam-goehrig-bawany
+initials: AGB
 card: Creator of Outerline, a Markdown editor for Mac and iPhone.
 github_id: bawanyadam
 threads: https://www.threads.com/@adambawany
