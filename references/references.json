@@ -5584,6 +5584,33 @@
   },
   {
     "type": "Person",
+    "first_name": "Hieu",
+    "last_name": "Dinh",
+    "aliases": [],
+    "slug": "hieu-dinh",
+    "card": "Creator of Silica Editor, a Mac code editor.",
+    "url": "https://hieudinh.com/",
+    "image": "/media/people/hieu-dinh.jpg",
+    "github_id": "dqhieu",
+    "x_id": "hieudinh_",
+    "linkedin_id": "dinhquanghieu",
+    "producthunt": "https://www.producthunt.com/@hieudinh",
+    "country": "Singapore",
+    "state": "active",
+    "source": "tools/silica-editor",
+    "added": "2026-12-27",
+    "updated": "2026-12-27",
+    "organizations": [],
+    "tags": [
+      "developer"
+    ],
+    "featured": false,
+    "id": "people/hieu-dinh",
+    "title": "Hieu Dinh",
+    "path": "references/people/hieu-dinh.md"
+  },
+  {
+    "type": "Person",
     "first_name": "Hilthart",
     "last_name": "Pedersen",
     "aliases": [
@@ -23292,6 +23319,36 @@
     "featured": false,
     "id": "tools/silentnotes",
     "path": "references/tools/silentnotes.md"
+  },
+  {
+    "type": "App",
+    "slug": "silica-editor",
+    "card": "Native Mac code editor with a Markdown preview.",
+    "title": "Silica Editor",
+    "aliases": [
+      "Silica"
+    ],
+    "url": "https://silicaeditor.com/",
+    "organizations": [],
+    "people": [
+      "hieu-dinh"
+    ],
+    "integrations": [],
+    "state": "active",
+    "source": "https://www.linkedin.com/posts/dinhquanghieu_silica-v012-my-free-and-open-source-code-activity-7542228177717301248-yXK6",
+    "added": "2026-12-27",
+    "updated": "2026-12-27",
+    "tags": [
+      "tool",
+      "editor",
+      "macos",
+      "swift",
+      "open-source",
+      "free"
+    ],
+    "featured": false,
+    "id": "tools/silica-editor",
+    "path": "references/tools/silica-editor.md"
   },
   {
     "type": "App",

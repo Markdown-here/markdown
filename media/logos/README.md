@@ -270,6 +270,7 @@ To add one, save it in its section's folder as `<slug>.svg`, `<slug>.png`, or `<
 | sidenotes | <https://www.apptorium.com/public/products/sidenotes/icon-700.png> |
 | silentnotes | <https://github.com/martinstoeckli/SilentNotes/blob/HEAD/fastlane/metadata/android/en-US/images/icon.png> |
 | silverbullet | <https://silverbullet.md/apple-touch-icon.png> |
+| silica-editor | <https://github.com/dqhieu/Silica/blob/main/Silica/AppIcon.icon/Assets/flower.png> |
 | simple-markdown |  |
 | simple-markdown-editor |  |
 | simple-markdown-editor-mazze | <https://www.mazzestudios.com/_astro/simple-markdown-editor.B_RzKfqd_NyTfv.webp> |

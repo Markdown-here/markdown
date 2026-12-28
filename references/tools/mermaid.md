@@ -89,6 +89,7 @@ These render Mermaid diagrams:
 - [RenderMD](rendermd.md)
 - [Rich Markdown Diff](rich-markdown-diff.md)
 - [Sarala](sarala.md)
+- [Silica Editor](silica-editor.md)
 - [Simple Markdown Editor](simple-markdown-editor-mazze.md)
 - [SvelteMark](sveltemark.md)
 - [VB Notes](vb-notes.md)
