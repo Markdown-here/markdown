@@ -1,7 +1,7 @@
 {{- /* The right-hand column on the People and Organizations list pages. Takes the
    section name, "people" or "organizations". Shows the featured entries
-   (`featured: yes` in references.json) as small cards: name and tagline, plus a photo
-   for people (no logos for organizations: the main cards show them larger), in place of the empty table of contents, ranked by `featured_order:` (entries without one
+   (`featured: yes` in references.json) as small cards: name and tagline (no photos
+   or logos: the main cards show them larger), in place of the empty table of contents, ranked by `featured_order:` (entries without one
    come after, by name). It shows 7 at a time; the < > buttons beside the
    heading page through the rest. < hides on the first page, > on the last. Uses Hextra's toc column classes so it sits in the
    same place and hides on narrow screens. Styles in custom.css (.mdh-side). */ -}}
@@ -22,7 +22,7 @@
     {{- with $entry.fm.tagline -}}{{- $desc = . -}}{{- end -}}
     {{- /* Sort key: the order number, zero-padded, else "z" and the name */ -}}
     {{- $key := cond (gt (int ($entry.fm.featured_order | default 0)) 0) (printf "%04d" (int $entry.fm.featured_order)) (printf "z%s" (lower .title)) -}}
-    {{- $entries = $entries | append (dict "sort" $key "title" .title "href" (relURL (printf "%s/" .id)) "photo" .image "desc" $desc) -}}
+    {{- $entries = $entries | append (dict "sort" $key "title" .title "href" (relURL (printf "%s/" .id)) "desc" $desc) -}}
   {{- end -}}
 {{- end -}}
 <nav class="hextra-toc hx:order-last hx:hidden hx:w-64 hx:shrink-0 hx:xl:block hx:print:hidden hx:px-4" aria-label="Featured {{ $section }}">
@@ -43,7 +43,6 @@
       {{- range $i, $p := sort . "sort" }}
       {{- with $p }}
       <li{{ if ge $i $per }} hidden{{ end }}><a href="{{ .href }}">
-        {{- if eq $section "people" }}{{ with .photo }}<img src="{{ if hasPrefix . "/" }}{{ relURL (strings.TrimPrefix "/" .) }}{{ else }}{{ . }}{{ end }}" alt="" width="44" height="55" loading="lazy" referrerpolicy="no-referrer">{{ else }}<span class="mdh-side-nophoto"></span>{{ end }}{{ end -}}
         <span class="mdh-side-text"><span class="mdh-side-name">{{ .title }}</span>{{ with .desc }}<span class="mdh-side-desc">{{ . }}</span>{{ end }}</span></a></li>
       {{- end }}
       {{- end }}
