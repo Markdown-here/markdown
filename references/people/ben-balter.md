@@ -5,7 +5,7 @@ last_name: Balter
 aliases:
   - 
 slug: ben-balter
-card: Creator of Word to Markdown. Led a rewrite of GitHub Pages and maintained Jekyll in over a decade at GitHub.
+card: Creator of Word to Markdown. Led a GitHub Pages rewrite.
 url: https://ben.balter.com/
 image: /media/people/ben-balter.jpg
 vcard: https://ben.balter.com/vcard.vcf
@@ -18,7 +18,7 @@ featured_order: 11
 tagline: ex-GitHub
 source: "c:\notes"
 added: 2026-11-22
-updated: 2026-12-27
+updated: 2026-12-28
 organizations:
   - 
 tags:

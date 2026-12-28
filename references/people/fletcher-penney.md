@@ -4,6 +4,7 @@ first_name: Fletcher
 last_name: Penney
 aliases:
   - 
+card: Creator of MultiMarkdown and the MultiMarkdown Composer editor.
 slug: fletcher-penney
 url: https://fletcherpenney.net/
 image:
@@ -15,7 +16,7 @@ featured_order: 5
 tagline: MultiMarkdown
 source: "c:\notes"
 added: 2026-11-22
-updated: 2026-12-27
+updated: 2026-12-28
 organizations:
   - 
 tags:

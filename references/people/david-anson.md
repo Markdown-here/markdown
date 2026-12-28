@@ -5,6 +5,7 @@ last_name: Anson
 aliases:
   -
 slug: david-anson
+card: Creator of markdownlint and its VS Code extension.
 url: https://dlaa.me/
 image: /media/people/david-anson.jpg
 linkedin_id: david-anson-01314425
@@ -17,7 +18,7 @@ featured_order: 12
 tagline: markdownlint
 source: tools/markdownlint
 added: 2026-11-29
-updated: 2026-12-24
+updated: 2026-12-28
 organizations:
   - microsoft
 tags:

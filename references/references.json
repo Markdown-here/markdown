@@ -2316,7 +2316,7 @@
     "last_name": "Swartz",
     "aliases": [],
     "slug": "aaron-swartz",
-    "card": "Helped John Gruber design the original Markdown syntax, and was its first beta tester.",
+    "card": "Helped John Gruber design the original Markdown syntax.",
     "url": "https://en.wikipedia.org/wiki/Aaron_Swartz",
     "image": "/media/people/aaron-swartz.jpg",
     "state": "active",
@@ -2325,7 +2325,7 @@
     "tagline": "Co-designer of Markdown",
     "source": "personal use",
     "added": "2026-11-22",
-    "updated": "2026-12-27",
+    "updated": "2026-12-28",
     "organizations": [
       "eff"
     ],
@@ -3114,7 +3114,7 @@
     "last_name": "Dash",
     "aliases": [],
     "slug": "anil-dash",
-    "card": "Author of How Markdown Took Over the World. Tech entrepreneur who has blogged since 1999.",
+    "card": "Author of How Markdown Took Over the World.",
     "url": "https://www.anildash.com/",
     "image": "/media/people/anil-dash.jpg",
     "linkedin_id": "anildash",
@@ -3128,7 +3128,7 @@
     "tagline": "Entrepreneur and writer",
     "source": "tools/gitwriter",
     "added": "2026-11-29",
-    "updated": "2026-12-27",
+    "updated": "2026-12-28",
     "organizations": [
       "eff"
     ],
@@ -3387,7 +3387,7 @@
     "last_name": "Balter",
     "aliases": [],
     "slug": "ben-balter",
-    "card": "Creator of Word to Markdown. Led a rewrite of GitHub Pages and maintained Jekyll in over a decade at GitHub.",
+    "card": "Creator of Word to Markdown. Led a GitHub Pages rewrite.",
     "url": "https://ben.balter.com/",
     "image": "/media/people/ben-balter.jpg",
     "vcard": "https://ben.balter.com/vcard.vcf",
@@ -3400,7 +3400,7 @@
     "tagline": "ex-GitHub",
     "source": "c:\notes",
     "added": "2026-11-22",
-    "updated": "2026-12-27",
+    "updated": "2026-12-28",
     "organizations": [],
     "tags": [
       "developer",
@@ -4296,6 +4296,7 @@
     "last_name": "Anson",
     "aliases": [],
     "slug": "david-anson",
+    "card": "Creator of markdownlint and its VS Code extension.",
     "url": "https://dlaa.me/",
     "image": "/media/people/david-anson.jpg",
     "linkedin_id": "david-anson-01314425",
@@ -4308,7 +4309,7 @@
     "tagline": "markdownlint",
     "source": "tools/markdownlint",
     "added": "2026-11-29",
-    "updated": "2026-12-24",
+    "updated": "2026-12-28",
     "organizations": [
       "microsoft"
     ],
@@ -4327,7 +4328,7 @@
       "dgreensp"
     ],
     "slug": "david-greenspan",
-    "card": "CommonMark co-founder who worked out cmark's block parsing algorithm with John MacFarlane. Before that he co-founded AppJet, which made Etherpad.",
+    "card": "CommonMark co-founder who helped design cmark's parser.",
     "url": "https://github.com/dgreensp",
     "image": "/media/people/david-greenspan.jpg",
     "linkedin_id": "david-greenspan-b7b2b21b2",
@@ -4340,7 +4341,7 @@
     "featured_order": 9,
     "tagline": "CommonMark",
     "added": "2026-12-13",
-    "updated": "2026-12-24",
+    "updated": "2026-12-28",
     "organizations": [
       "commonmark"
     ],
@@ -5095,6 +5096,7 @@
     "first_name": "Fletcher",
     "last_name": "Penney",
     "aliases": [],
+    "card": "Creator of MultiMarkdown and the MultiMarkdown Composer editor.",
     "slug": "fletcher-penney",
     "url": "https://fletcherpenney.net/",
     "image": "",
@@ -5106,7 +5108,7 @@
     "tagline": "MultiMarkdown",
     "source": "c:\notes",
     "added": "2026-11-22",
-    "updated": "2026-12-27",
+    "updated": "2026-12-28",
     "organizations": [],
     "tags": [
       "developer"
@@ -6245,6 +6247,7 @@
     "last_name": "MacFarlane",
     "aliases": [],
     "slug": "john-macfarlane",
+    "card": "Author of Pandoc and editor of the CommonMark spec.",
     "url": "https://johnmacfarlane.net/",
     "email": "jgm@berkeley.edu",
     "image": "/media/people/john-macfarlane.jpg",
@@ -6259,7 +6262,7 @@
     "tagline": "Pandoc, CommonMark",
     "source": "personal use",
     "added": "2026-11-22",
-    "updated": "2026-12-24",
+    "updated": "2026-12-28",
     "organizations": [
       "commonmark"
     ],
@@ -7877,7 +7880,7 @@
     "last_name": "Fortin",
     "aliases": [],
     "slug": "michel-fortin",
-    "card": "Creator of PHP Markdown and PHP Markdown Extra, which added tables, footnotes, and more to Markdown.",
+    "card": "Creator of PHP Markdown and PHP Markdown Extra.",
     "url": "https://michelf.ca/",
     "image": "/media/people/michel-fortin.jpg",
     "github_id": "michelf",
@@ -7887,7 +7890,7 @@
     "tagline": "PHP Markdown",
     "source": "resources/daring-fireball-markdown",
     "added": "2026-11-29",
-    "updated": "2026-12-27",
+    "updated": "2026-12-28",
     "organizations": [],
     "tags": [
       "developer"
@@ -9911,6 +9914,7 @@
     "last_name": "",
     "aliases": [],
     "slug": "stone",
+    "card": "Made NoteApps.ca, which reviews mobile note-taking apps.",
     "url": "https://github.com/thephm",
     "image": "/media/people/stone.jpg",
     "github_id": "thephm",
@@ -9924,7 +9928,7 @@
     "tagline": "NoteApps.ca",
     "source": "personal use",
     "added": "2026-11-29",
-    "updated": "2026-12-23",
+    "updated": "2026-12-28",
     "organizations": [],
     "tags": [
       "writer"
@@ -10582,7 +10586,7 @@
       "vmg"
     ],
     "slug": "vicent-marti",
-    "card": "Creator of Sundown, the Markdown parser GitHub used, and Redcarpet, the Ruby library on top of it.",
+    "card": "Creator of Sundown, the Markdown parser GitHub used.",
     "url": "https://strn.cat/",
     "email": "vmg@strn.cat",
     "x_id": "vmg",
@@ -10594,7 +10598,7 @@
     "featured_order": 8,
     "tagline": "Sundown, Redcarpet",
     "added": "2026-12-13",
-    "updated": "2026-12-27",
+    "updated": "2026-12-28",
     "organizations": [
       "commonmark",
       "github"

@@ -5,7 +5,7 @@ last_name: Fortin
 aliases:
   -
 slug: michel-fortin
-card: Creator of PHP Markdown and PHP Markdown Extra, which added tables, footnotes, and more to Markdown.
+card: Creator of PHP Markdown and PHP Markdown Extra.
 url: https://michelf.ca/
 image: /media/people/michel-fortin.jpg
 github_id: michelf
@@ -15,7 +15,7 @@ featured_order: 6
 tagline: PHP Markdown
 source: resources/daring-fireball-markdown
 added: 2026-11-29
-updated: 2026-12-27
+updated: 2026-12-28
 organizations:
   - 
 tags:

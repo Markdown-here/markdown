@@ -5,6 +5,7 @@ last_name:
 aliases:
   - 
 slug: stone
+card: Made NoteApps.ca, which reviews mobile note-taking apps.
 url: https://github.com/thephm
 image: /media/people/stone.jpg
 github_id: thephm
@@ -18,7 +19,7 @@ featured_order: 7
 tagline: NoteApps.ca
 source: personal use
 added: 2026-11-29
-updated: 2026-12-23
+updated: 2026-12-28
 organizations:
   - 
 tags:

@@ -5,7 +5,7 @@ last_name: Martí
 aliases:
   - vmg
 slug: vicent-marti
-card: Creator of Sundown, the Markdown parser GitHub used, and Redcarpet, the Ruby library on top of it.
+card: Creator of Sundown, the Markdown parser GitHub used.
 url: https://strn.cat/
 email: vmg@strn.cat
 x_id: vmg
@@ -17,7 +17,7 @@ featured: yes
 featured_order: 8
 tagline: Sundown, Redcarpet
 added: 2026-12-13
-updated: 2026-12-27
+updated: 2026-12-28
 organizations:
   - commonmark
   - github

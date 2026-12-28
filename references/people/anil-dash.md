@@ -5,7 +5,7 @@ last_name: Dash
 aliases:
   -
 slug: anil-dash
-card: Author of How Markdown Took Over the World. Tech entrepreneur who has blogged since 1999.
+card: Author of How Markdown Took Over the World.
 url: https://www.anildash.com/
 image: /media/people/anil-dash.jpg
 linkedin_id: anildash
@@ -19,7 +19,7 @@ featured_order: 10
 tagline: Entrepreneur and writer
 source: tools/gitwriter
 added: 2026-11-29
-updated: 2026-12-27
+updated: 2026-12-28
 organizations:
   - eff
 tags:

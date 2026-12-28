@@ -5,7 +5,7 @@ last_name: Swartz
 aliases:
   - 
 slug: aaron-swartz
-card: Helped John Gruber design the original Markdown syntax, and was its first beta tester.
+card: Helped John Gruber design the original Markdown syntax.
 url: https://en.wikipedia.org/wiki/Aaron_Swartz
 image: /media/people/aaron-swartz.jpg
 state: active
@@ -14,7 +14,7 @@ featured_order: 2
 tagline: Co-designer of Markdown
 source: personal use
 added: 2026-11-22
-updated: 2026-12-27
+updated: 2026-12-28
 organizations:
   - eff
 tags:

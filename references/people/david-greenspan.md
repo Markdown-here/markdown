@@ -5,7 +5,7 @@ last_name: Greenspan
 aliases:
   - dgreensp
 slug: david-greenspan
-card: CommonMark co-founder who worked out cmark's block parsing algorithm with John MacFarlane. Before that he co-founded AppJet, which made Etherpad.
+card: CommonMark co-founder who helped design cmark's parser.
 url: https://github.com/dgreensp
 image: /media/people/david-greenspan.jpg
 linkedin_id: david-greenspan-b7b2b21b2
@@ -18,7 +18,7 @@ featured: yes
 featured_order: 9
 tagline: CommonMark
 added: 2026-12-13
-updated: 2026-12-24
+updated: 2026-12-28
 organizations:
   - commonmark
 tags:

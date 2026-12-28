@@ -5,6 +5,7 @@ last_name: MacFarlane
 aliases:
   - 
 slug: john-macfarlane
+card: Author of Pandoc and editor of the CommonMark spec.
 url: https://johnmacfarlane.net/
 email: jgm@berkeley.edu
 image: /media/people/john-macfarlane.jpg
@@ -19,7 +20,7 @@ featured_order: 4
 tagline: Pandoc, CommonMark
 source: personal use
 added: 2026-11-22
-updated: 2026-12-24
+updated: 2026-12-28
 organizations:
   - commonmark
 tags:
