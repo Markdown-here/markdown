@@ -6,6 +6,7 @@ title: Silica Editor
 aliases:
   - Silica
 url: https://silicaeditor.com/
+github_id: dqhieu/Silica
 organizations:
   - 
 people:
