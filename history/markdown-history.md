@@ -93,15 +93,15 @@ Not all of these follow CommonMark. Each one supports its own dialect.
 
 | Implementation | Who | Language | First release | Dialect | Extras | Status |
 |---|---|---|---|---|---|---|
-| Markdown.pl | [John Gruber](../references/people/john-gruber.md) | Perl | Mar 2004 [1] | Original Markdown | None | Last updated Dec 2004 [2] |
-| [PHP Markdown](../references/tools/php-markdown.md) | [Michel Fortin](../references/people/michel-fortin.md) | PHP | 2004 [3] | Markdown, Markdown Extra | Tables, footnotes, special attributes | Version 2.0.0, Sep 2022 [14] |
-| [MultiMarkdown](../references/tools/multimarkdown.md) | [Fletcher Penney](../references/people/fletcher-penney.md) | Perl, then C from version 3 | 2005 [4] | [MultiMarkdown](../references/tools/multimarkdown.md) | Tables, footnotes, citations, metadata | Version 6 updated in 2025, version 7 in progress [4] |
-| [Pandoc](../references/tools/pandoc.md) | [John MacFarlane](../references/people/john-macfarlane.md) | Haskell | Aug 2006 [5] | [Pandoc](../references/tools/pandoc.md) Markdown, [CommonMark](../references/organizations/commonmark.md), GFM and more | Converts to and from dozens of formats | Version 3.14, Nov 2026 [5] |
-| [Sundown](../references/tools/sundown.md) | [Vicent Martí](../references/people/vicent-marti.md), from [Natasha Kerensikova](../references/people/natasha-kerensikova.md)'s [Upskirt](../references/tools/libsoldout.md) | C | On GitHub from Apr 2011 [6] | Markdown with extensions | Fenced code, tables, autolinks, strikethrough | Last commit Nov 2012 [6] |
-| [Redcarpet](../references/tools/redcarpet.md) | [Vicent Martí](../references/people/vicent-marti.md); maintained by Robin Dupret and Matt Rogers | Ruby over C | Gem 1.0, Mar 2011; 2.0 on Sundown, Dec 2011 [15] | Markdown with extensions | Sundown's extensions | Version 3.6.1, Feb 2025 [15] |
-| Snudown | Reddit; first version by [Vicent Martí](../references/people/vicent-marti.md), maintained by [Neil Williams](../references/people/neil-williams.md) | C, for Python | On GitHub from Oct 2011 [8] | Reddit's Markdown | Subreddit and user links | Last commit May 2025 [8] |
-| [cmark](../references/tools/cmark.md) | [John MacFarlane](../references/people/john-macfarlane.md), [CommonMark](../references/organizations/commonmark.md) | C | First commit Jul 2014 [16] | [CommonMark](../references/organizations/commonmark.md) | None | Version 0.31.2 [16] |
-| commonmark.js | [CommonMark](../references/organizations/commonmark.md) | JavaScript | Nov 2014 [11] | [CommonMark](../references/organizations/commonmark.md) | None | Version 0.31.2 [11] |
+| Markdown.pl | [John Gruber](../references/people/john-gruber.md) | Perl | Mar 2004 | Original Markdown | None | Last updated Dec 2004 |
+| [PHP Markdown](../references/tools/php-markdown.md) | [Michel Fortin](../references/people/michel-fortin.md) | PHP | 2004 | Markdown, Markdown Extra | Tables, footnotes, special attributes | Version 2.0.0, Sep 2022 |
+| [MultiMarkdown](../references/tools/multimarkdown.md) | [Fletcher Penney](../references/people/fletcher-penney.md) | Perl, then C from version 3 | 2005 | [MultiMarkdown](../references/tools/multimarkdown.md) | Tables, footnotes, citations, metadata | Version 6 updated in 2025, version 7 in progress |
+| [Pandoc](../references/tools/pandoc.md) | [John MacFarlane](../references/people/john-macfarlane.md) | Haskell | Aug 2006 | [Pandoc](../references/tools/pandoc.md) Markdown, [CommonMark](../references/organizations/commonmark.md), GFM and more | Converts to and from dozens of formats | Version 3.14, Nov 2026 |
+| [Sundown](../references/tools/sundown.md) | [Vicent Martí](../references/people/vicent-marti.md), from [Natasha Kerensikova](../references/people/natasha-kerensikova.md)'s [Upskirt](../references/tools/libsoldout.md) | C | On GitHub from Apr 2011 | Markdown with extensions | Fenced code, tables, autolinks, strikethrough | Last commit Nov 2012 |
+| [Redcarpet](../references/tools/redcarpet.md) | [Vicent Martí](../references/people/vicent-marti.md); maintained by Robin Dupret and Matt Rogers | Ruby over C | Gem 1.0, Mar 2011; 2.0 on Sundown, Dec 2011 | Markdown with extensions | Sundown's extensions | Version 3.6.1, Feb 2025 |
+| Snudown | Reddit; first version by [Vicent Martí](../references/people/vicent-marti.md), maintained by [Neil Williams](../references/people/neil-williams.md) | C, for Python | On GitHub from Oct 2011 | Reddit's Markdown | Subreddit and user links | Last commit May 2025 |
+| [cmark](../references/tools/cmark.md) | [John MacFarlane](../references/people/john-macfarlane.md), [CommonMark](../references/organizations/commonmark.md) | C | First commit Jul 2014 | [CommonMark](../references/organizations/commonmark.md) | None | Version 0.31.2 |
+| commonmark.js | [CommonMark](../references/organizations/commonmark.md) | JavaScript | Nov 2014 | [CommonMark](../references/organizations/commonmark.md) | None | Version 0.31.2 |
 
 ## References
 
