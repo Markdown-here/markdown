@@ -7,7 +7,7 @@ aliases:
 slug: ran-luo
 card: Creator of MarkText, an open source Markdown editor.
 url: https://www.jocs.me/
-image: https://avatars.githubusercontent.com/u/9712830?v=4
+image: /media/people/ran-luo.jpg
 github_id: Jocs
 x_id: ransixi
 email: ransixi@gmail.com

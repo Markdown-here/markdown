@@ -7,7 +7,7 @@ aliases:
 slug: zef-hemel
 card: Creator of SilverBullet, a Markdown knowledge base.
 url: https://zef.me/
-image: https://avatars.githubusercontent.com/u/59073?v=4
+image: /media/people/zef-hemel.jpg
 github_id: zefhemel
 linkedin_id: zefhemel
 mastodon: https://fosstodon.org/@silverbulletmd

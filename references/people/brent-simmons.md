@@ -7,7 +7,7 @@ aliases:
 slug: brent-simmons
 card: Author of the first MarsEdit, a blogging app with Markdown.
 url: https://inessential.com/
-image: https://avatars.githubusercontent.com/u/1297121?v=4
+image: /media/people/brent-simmons.jpg
 github_id: brentsimmons
 mastodon: https://indieweb.social/@brentsimmons
 bsky_id: inessential.com

@@ -7,7 +7,7 @@ aliases:
 slug: william-dyer
 card: Author of Using Markdown and Getting Started With Markdown.
 url: http://www.dyrobooks.com/
-image: https://secure.gravatar.com/avatar/9a8f0a6b5adf63b59f0e17fae44f5987?s=512&d=mm&r=g
+image: /media/people/william-dyer.jpg
 state: active
 source: "c:\notes"
 added: 2026-11-22

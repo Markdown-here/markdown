@@ -7,7 +7,7 @@ aliases:
 slug: jesse-grosjean
 card: Creator of WriteRoom, a Mac writing app with Markdown.
 url: https://www.hogbaysoftware.com/
-image: https://avatars.githubusercontent.com/u/21868?v=4
+image: /media/people/jesse-grosjean.jpg
 github_id: jessegrosjean
 x_id: jessegrosjean
 mastodon: https://mastodon.social/@jessegrosjean

@@ -7,7 +7,7 @@ aliases:
 slug: anil-dash
 card: Author of How Markdown Took Over the World. Tech entrepreneur who has blogged since 1999.
 url: https://www.anildash.com/
-image: https://www.anildash.com/images/2025-headshot-square-1600.jpeg
+image: /media/people/anil-dash.jpg
 linkedin_id: anildash
 email: a@anildash.com
 mastodon: https://me.dm/@anildash

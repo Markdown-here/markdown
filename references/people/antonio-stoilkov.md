@@ -7,7 +7,7 @@ aliases:
 slug: antonio-stoilkov
 card: Co-founder of Caret.io, maker of the Caret editor.
 url: https://astoilkov.com/
-image: https://avatars.githubusercontent.com/u/884810?v=4
+image: /media/people/antonio-stoilkov.jpg
 github_id: astoilkov
 x_id: antoniostoilkov
 state: active

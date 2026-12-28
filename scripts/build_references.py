@@ -48,6 +48,7 @@ DOC_TYPES = {"Readme", "Instructions", "Brainstorm", "Course", "Presentation", "
 TEMPLATE_TYPES = {"Resource", "Book", "App", "Person", "Organization"}
 SKIP_DIRS = {".git", "node_modules"}
 SLUG_RE = re.compile(r"^[a-z0-9]+(?:-[a-z0-9]+)*$")
+REMOTE_IMAGE_RE = re.compile(r"!\[[^\]]*\]\(<?(?:https?:)?//|<img[^>]*\ssrc=[\"']?(?:https?:)?//", re.I)
 FM_RE = re.compile(r"\A---\r?\n(.*?)\r?\n---\r?\n", re.S)
 
 
@@ -147,6 +148,14 @@ def collect():
                     errors.append(f"{where}: card is {len(card)} characters, the limit is {CARD_MAX} (2 lines)")
                 elif not card and len(first_sentence(path)) > CARD_MAX:
                     errors.append(f"{where}: the Summary's first sentence is too long for a card. Add `card`, in at most {CARD_MAX} characters")
+            # Pictures live in this repo, so the site never depends on another one.
+            image = str(e.get("image") or "")
+            if image.startswith(("http:", "https:", "//")):
+                errors.append(f"{where}: image is on another site. Run `python scripts/cache_images.py {path.stem}` to save our own copy")
+            elif image and not (re.fullmatch(r"/media/people/[\w-]+\.(jpg|png)", image) and (ROOT / image[1:]).is_file()):
+                errors.append(f"{where}: image `{image}` should be a file in this repo, like /media/people/{path.stem}.jpg")
+            if REMOTE_IMAGE_RE.search(path.read_text(encoding="utf-8")):
+                errors.append(f"{where}: a picture in the text is on another site. Save it in media/ and link to that")
             if folder in FEATURED_SECTIONS:
                 e["featured"] = featured is True
             else:

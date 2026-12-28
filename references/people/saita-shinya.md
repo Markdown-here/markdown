@@ -7,7 +7,7 @@ aliases:
 slug: saita-shinya
 card: Creator of Bokuchi, an open source Markdown editor.
 url: https://shinya.dev/
-image: https://shinya.dev/img/profile.jpg
+image: /media/people/saita-shinya.jpg
 github_id: shinya
 x_id: saita_shinya
 state: active

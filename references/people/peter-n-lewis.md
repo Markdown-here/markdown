@@ -8,7 +8,7 @@ aliases:
 slug: peter-n-lewis
 card: Developer of Keyboard Maestro, a Mac automation app.
 url: https://www.stairways.com/main/history
-image: https://files.mastodon.social/accounts/avatars/000/411/451/original/2069019deefa0518.jpg
+image: /media/people/peter-n-lewis.jpg
 mastodon: https://mastodon.social/@PeterNLewis
 country: Australia
 state: active

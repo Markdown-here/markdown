@@ -8,7 +8,7 @@ aliases:
 slug: vivek-maskara
 card: Creator of mdedit.ai and the MarkdownList directory.
 url: https://www.maskaravivek.com/
-image: https://avatars.githubusercontent.com/u/3069373?v=4
+image: /media/people/vivek-maskara.jpg
 github_id: maskaravivek
 x_id: maskaravivek
 linkedin_id: maskaravivek

@@ -7,7 +7,7 @@ aliases:
 slug: joshua-brown
 card: Co-founder and CTO of Roam Research, a notes outliner.
 github_id: panterarocks49
-image: https://avatars.githubusercontent.com/u/23647837?v=4
+image: /media/people/joshua-brown.jpg
 linkedin_id: joshua-brown-44412210a
 city: Fremont
 province: California

@@ -8,7 +8,7 @@ slug: richard-littauer
 card: Core contributor to unified, for Markdown and more.
 url: https://burntfen.com/
 email: richard@burntfen.com
-image: https://avatars.githubusercontent.com/u/910753?v=4
+image: /media/people/richard-littauer.jpg
 linkedin_id: richard-littauer-130026138
 instagram_id: richlittv3
 bsky_id: richlitt.bsky.social

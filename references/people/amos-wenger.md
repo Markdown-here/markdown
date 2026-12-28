@@ -7,7 +7,7 @@ aliases:
 slug: amos-wenger
 card: Creator of dodeca, a static site generator for Markdown.
 url: https://fasterthanli.me/
-image: https://cdn.fasterthanli.me/content/about/amos-poetic-nolight~4d44c24f04a6ac58.w800.webp
+image: /media/people/amos-wenger.jpg
 github_id: fasterthanlime
 linkedin_id: fasterthanlime
 youtube_id: fasterthanlime

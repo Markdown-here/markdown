@@ -7,7 +7,7 @@ aliases:
 slug: dave-pearson
 card: Creator of Hike, a terminal Markdown browser.
 url: https://davep.at/
-image: https://avatars.githubusercontent.com/u/28237?v=4
+image: /media/people/dave-pearson.jpg
 github_id: davep
 mastodon: https://fosstodon.org/@davep
 youtube_id: davep-codes

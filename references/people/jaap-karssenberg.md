@@ -7,7 +7,7 @@ aliases:
 slug: jaap-karssenberg
 card: Creator of Zim, a desktop wiki in plain text files.
 url: https://github.com/jaap-karssenberg
-image: https://avatars.githubusercontent.com/jaap-karssenberg
+image: /media/people/jaap-karssenberg.jpg
 github_id: jaap-karssenberg
 linkedin_id: jaap-karssenberg-b7657121
 email: jaap.karssenberg@gmail.com

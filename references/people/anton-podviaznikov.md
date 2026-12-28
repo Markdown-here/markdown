@@ -7,7 +7,7 @@ aliases:
 slug: anton-podviaznikov
 card: Creator of Wander, a Markdown editor for folders of notes.
 url: https://podviaznikov.com/
-image: https://avatars.githubusercontent.com/u/429706?v=4
+image: /media/people/anton-podviaznikov.jpg
 github_id: podviaznikov
 x_id: podviaznikov
 linkedin_id: podviaznikov

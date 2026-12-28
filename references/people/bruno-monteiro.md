@@ -6,7 +6,7 @@ aliases:
   - workingbruno
 slug: bruno-monteiro
 url: https://workingbruno.com/
-image: https://avatars.githubusercontent.com/u/4186030?v=4
+image: /media/people/bruno-monteiro.jpg
 email: workingbruno@proton.me
 github_id: BrunoMiguelMonteiro
 linkedin_id: bruno

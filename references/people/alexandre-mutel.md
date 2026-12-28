@@ -7,7 +7,7 @@ aliases:
 slug: alexandre-mutel
 card: Creator of Markdig, for .NET, and Babelmark 3.
 url: https://xoofx.github.io/
-image: https://avatars.githubusercontent.com/u/715038?v=4
+image: /media/people/alexandre-mutel.jpg
 github_id: xoofx
 mastodon: https://mastodon.social/@xoofx
 state: active

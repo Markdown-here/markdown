@@ -7,7 +7,7 @@ aliases:
 slug: pedro-thomaz
 card: Creator of Coffee, a Markdown editor for Apple devices.
 url: https://pedrothomaz.pt/
-image: https://pedrothomaz.pt/assets/img/pedro-thomaz-portrait-night-1120.webp
+image: /media/people/pedro-thomaz.png
 email: ola@pedrothomaz.pt
 linkedin_id: pedrothomaz
 city: Leiria

@@ -8,7 +8,7 @@ aliases:
 slug: ana-gelez
 card: Software engineer on the Typst typesetting system.
 url: https://ana.gelez.xyz/
-image: https://ana.gelez.xyz/avatar.png
+image: /media/people/ana-gelez.jpg
 github_id: elegaanz
 mastodon: https://pipou.academy/@na
 state: active

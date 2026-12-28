@@ -7,7 +7,7 @@ aliases:
 slug: kumar-ujjawal
 card: Creator of Aster, a Markdown editor written in Rust.
 url: https://github.com/kumarUjjawal
-image: https://avatars.githubusercontent.com/u/10569915?v=4
+image: /media/people/kumar-ujjawal.jpg
 github_id: kumarUjjawal
 linkedin_id: kumar-ujjawal-286978b1
 country: India

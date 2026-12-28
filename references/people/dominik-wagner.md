@@ -7,7 +7,7 @@ aliases:
 slug: dominik-wagner
 card: Started SubEthaEdit, which has a Markdown mode.
 url: https://rant.monkeydom.de/
-image: https://avatars.githubusercontent.com/u/5106?v=4
+image: /media/people/dominik-wagner.jpg
 mastodon: https://mastodon.social/@monkeydom
 github_id: monkeydom
 country: Germany

@@ -6,7 +6,7 @@ aliases:
   - benjdlambert
 slug: ben-lambert
 card: Core maintainer of Backstage, which has Markdown docs.
-image: https://avatars.githubusercontent.com/u/3645856?v=4
+image: /media/people/ben-lambert.png
 linkedin_id: benlambert1
 github_id: benjdlambert
 city: Stockholm

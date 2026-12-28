@@ -7,7 +7,7 @@ aliases:
 slug: hacksalot
 card: Creator of HackMyResume, which exports to Markdown.
 url: https://github.com/hacksalot
-image: https://avatars.githubusercontent.com/u/8078272?v=4
+image: /media/people/hacksalot.jpg
 github_id: hacksalot
 state: active
 source: tools/hackmyresume

@@ -7,7 +7,7 @@ aliases:
 slug: antonio-scandurra
 card: Co-founder of Zed, a code editor with Markdown preview.
 url: https://zed.dev/team
-image: https://avatars.githubusercontent.com/u/482957?v=4
+image: /media/people/antonio-scandurra.jpg
 linkedin_id: antonio-scandurra-41975b26a
 x_id: as__cii
 github_id: as-cii

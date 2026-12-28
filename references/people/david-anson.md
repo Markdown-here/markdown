@@ -6,7 +6,7 @@ aliases:
   -
 slug: david-anson
 url: https://dlaa.me/
-image: https://avatars.githubusercontent.com/u/1828270?v=4
+image: /media/people/david-anson.jpg
 linkedin_id: david-anson-01314425
 github_id: DavidAnson
 mastodon: https://mastodon.social/@DavidAnson

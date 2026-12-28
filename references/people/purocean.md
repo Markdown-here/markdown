@@ -7,7 +7,7 @@ aliases:
 slug: purocean
 card: Developer of Yank Note, an extensible Markdown editor.
 url: https://blog-purocean.vercel.app
-image: https://avatars.githubusercontent.com/u/7115690?v=4
+image: /media/people/purocean.jpg
 github_id: purocean
 bilibili: https://m.bilibili.com/space/54262925
 email: purocean@outlook.com

@@ -7,7 +7,7 @@ aliases:
 slug: giorgio-garofalo
 card: Creator of Quarkdown, for typesetting with Markdown.
 url: https://iamgio.eu/
-image: https://avatars.githubusercontent.com/u/16124324?v=4
+image: /media/people/giorgio-garofalo.jpg
 github_id: iamgio
 x_id: iiamgio
 linkedin_id: giorgio-garofalo

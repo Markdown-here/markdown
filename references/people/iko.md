@@ -8,7 +8,7 @@ aliases:
 slug: iko
 card: Creator of Pixel and Paper, for print pages in Markdown.
 url: https://www.ateliereffe.com/
-image: https://cdn.masto.host/mastodondesign/accounts/avatars/114/632/999/497/715/578/original/60cf0239d57b4797.jpg
+image: /media/people/iko.jpg
 email: contact@ateliereffe.com
 github_id: Iko-jdr
 bsky_id: thelostbaystudio.com

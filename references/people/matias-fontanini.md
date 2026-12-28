@@ -7,7 +7,7 @@ aliases:
 slug: matias-fontanini
 card: Creator of presenterm, for Markdown slides in a terminal.
 url: https://github.com/mfontanini
-image: https://avatars.githubusercontent.com/u/969090?v=4
+image: /media/people/matias-fontanini.jpg
 github_id: mfontanini
 linkedin_id: matiasfontanini
 city: Walnut Creek

@@ -8,7 +8,8 @@ Source images for slides and handouts: photos, screenshots, and diagram exports.
 
 - Use descriptive, lowercase, hyphenated names: `teams-markdown-shortcuts.png`.
 - Prefer SVG for diagrams and PNG for screenshots. Keep files small.
-- No real names, faces, or internal details without permission.
+- No real names, faces, or internal details without permission. The exception is [people/](people/): photos that people in our references publish themselves. Add those with `python scripts/cache_images.py`, see the `image` field in [references/README.md](../references/README.md).
+- Never load a picture from another site. Save a copy here.
 
 ## Diagrams
 

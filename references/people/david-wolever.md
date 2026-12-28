@@ -7,7 +7,7 @@ aliases:
 slug: david-wolever
 card: Refactored the extension API in Python-Markdown.
 url: https://github.com/wolever
-image: https://avatars.githubusercontent.com/u/59575?v=4
+image: /media/people/david-wolever.jpg
 github_id: wolever
 x_id: wolever
 city: Toronto

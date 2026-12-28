@@ -7,7 +7,7 @@ aliases:
 slug: vitaly-puzrin
 card: Creator of markdown-it, a JavaScript Markdown parser.
 url: https://hackaday.io/projects/hacker/440909
-image: https://avatars.githubusercontent.com/u/319465?v=4
+image: /media/people/vitaly-puzrin.jpg
 github_id: puzrin
 linkedin_id: vitaly-puzrin-045618396
 email: vitaly.puzrin@gmail.com

@@ -7,7 +7,7 @@ aliases:
 slug: christian-visintin
 card: Creator of Blogatto, which builds blogs from Markdown.
 url: https://veeso.dev/
-image: https://avatars.githubusercontent.com/u/27995909?v=4
+image: /media/people/christian-visintin.jpg
 github_id: veeso
 x_id: veeso_dev
 linkedin_id: christian-visintin

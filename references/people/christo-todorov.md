@@ -7,7 +7,7 @@ aliases:
 slug: christo-todorov
 card: Creator of Haptic, an open source Markdown notes app.
 url: https://www.chroxify.com/
-image: https://pbs.twimg.com/profile_images/1957442656268693505/Ei7j1tS7_400x400.jpg
+image: /media/people/christo-todorov.jpg
 github_id: chroxify
 x_id: chroxify
 linkedin_id: chroxify

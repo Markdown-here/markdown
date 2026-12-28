@@ -7,7 +7,7 @@ aliases:
 slug: ultrabug
 card: Creator of mkdocs-static-i18n, for translated sites.
 url: https://www.ultrabug.fr
-image: https://avatars.githubusercontent.com/u/474389?v=4
+image: /media/people/ultrabug.jpg
 github_id: ultrabug
 state: active
 source: https://www.mkdocs.org/about/release-notes/#maintenance-team

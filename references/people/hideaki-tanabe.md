@@ -7,7 +7,7 @@ aliases:
 slug: hideaki-tanabe
 card: Creator of Markdown Live Preview, an online editor.
 url: https://kaihatsubu.com/
-image: https://avatars.githubusercontent.com/u/14134?v=4
+image: /media/people/hideaki-tanabe.jpg
 github_id: tanabe
 x_id: tanabe
 country: Japan

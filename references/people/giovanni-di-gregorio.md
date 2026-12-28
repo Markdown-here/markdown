@@ -7,7 +7,7 @@ aliases:
 slug: giovanni-di-gregorio
 card: Creator of Finis, for writing books in Markdown.
 url: https://www.linkedin.com/in/giovannidigregorio
-image: https://avatars.githubusercontent.com/u/315168?v=4
+image: /media/people/giovanni-di-gregorio.jpg
 github_id: shaithana
 x_id: shaithana
 facebook_id: shaithana

@@ -7,7 +7,7 @@ aliases:
 slug: peter-bokor
 card: Creator of keycheck, made at acreom.
 url: https://www.devslovecoffee.com/
-image: https://avatars.githubusercontent.com/u/22456373?v=4
+image: /media/people/peter-bokor.jpg
 email: hi@devslovecoffee.com
 github_id: devslovecoffee
 linkedin_id: peter-bokor-92a969213

@@ -7,7 +7,7 @@ aliases:
 slug: katharina-linnenkugel
 card: Runs community at Zensical, for Markdown docs sites.
 url: https://zensical.org/about/team/
-image: https://zensical.org/assets/team/kathi.jpg
+image: /media/people/katharina-linnenkugel.jpg
 city: Cologne
 country: Germany
 state: active

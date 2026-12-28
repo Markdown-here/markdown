@@ -7,7 +7,7 @@ aliases:
 slug: stuart-marshall
 card: Creator of Traverse, an outliner with Markdown.
 url: https://shakingthehabitual.com/about.html
-image: https://shakingthehabitual.com/sth-resources/stuart-marshall-portrait.png
+image: /media/people/stuart-marshall.jpg
 email: stuart@shakingthehabitual.com
 gitlab: https://gitlab.com/habitualshaker
 city: Glasgow

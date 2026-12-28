@@ -7,7 +7,7 @@ aliases:
 slug: kat-bram
 card: Co-founder of Caret.io, maker of the Caret editor.
 url: 
-image: https://caret.io/team-square/k-fb.jpg
+image: /media/people/kat-bram.jpg
 state: active
 source: https://caret.io/about
 added: 2026-11-29

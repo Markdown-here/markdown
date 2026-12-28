@@ -7,7 +7,7 @@ aliases:
 slug: schuyler-erle
 card: Creator of MacDown 3000, a Markdown editor for the Mac.
 url: https://en.wikipedia.org/wiki/Schuyler_Erle
-image: https://www.ardc.net/wp-content/uploads/schuyler-erle-headshot.png
+image: /media/people/schuyler-erle.jpg
 github_id: schuyler
 linkedin_id: schuylererle
 bsky_id: schuyler.info

@@ -7,7 +7,7 @@ aliases:
 slug: markus-hofer
 card: Creator of Mark-us-Down, a small Markdown editor.
 url: https://markus.hofer.rocks/
-image: https://avatars.githubusercontent.com/u/110910?v=4
+image: /media/people/markus-hofer.jpg
 linkedin_id: markushofer
 github_id: col000r
 mastodon: https://mastodon.gamedev.place/@col000r

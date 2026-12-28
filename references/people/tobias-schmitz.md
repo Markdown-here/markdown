@@ -7,7 +7,7 @@ aliases:
 slug: tobias-schmitz
 card: Software engineer on the Typst typesetting system.
 url: https://github.com/saecki
-image: https://avatars.githubusercontent.com/u/43008152?v=4
+image: /media/people/tobias-schmitz.jpg
 email: tobiasschmitz2001@gmail.com
 github_id: saecki
 state: active

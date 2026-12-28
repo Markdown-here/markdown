@@ -7,7 +7,7 @@ aliases:
 slug: bryan-jenks
 card: Creator of the Comprehensive Markdown Crash Course.
 url: https://www.bryanjenks.dev/
-image: https://avatars.githubusercontent.com/u/29872822?v=4
+image: /media/people/bryan-jenks.jpg
 email: bryanjenks@protonmail.com
 github_id: tallguyjenks
 linkedin_id: bryanjenks

@@ -9,7 +9,7 @@ aliases:
 slug: nicolas-von-mallinckrodt
 card: Developer of Nodes, a Markdown writing app.
 url: https://nicolas-py.github.io/portfolio-m/
-image: https://avatars.githubusercontent.com/u/80885367?v=4
+image: /media/people/nicolas-von-mallinckrodt.jpg
 github_id: Nicolas-Py
 city: Munich
 province: Bavaria

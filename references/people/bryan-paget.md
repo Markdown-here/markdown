@@ -7,7 +7,7 @@ aliases:
 slug: bryan-paget
 card: Creator of markdown-to-pdf, a GitHub Action.
 url: https://bryanpaget.com/
-image: https://avatars.githubusercontent.com/u/8212170?v=4
+image: /media/people/bryan-paget.jpg
 email: vazt357ja@mozmail.com
 github_id: bryanpaget
 linkedin_id: bryanpaget

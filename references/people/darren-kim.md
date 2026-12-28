@@ -8,7 +8,7 @@ slug: darren-kim
 card: Creator of Deckless, a web app that turns Markdown into slides.
 url: https://deckless.app/
 email: darren@deckless.app
-image: https://deckless.app/images/darren-head.png
+image: /media/people/darren-kim.png
 state: active
 added: 2026-12-08
 updated: 2026-12-27

@@ -8,7 +8,7 @@ slug: nitin-bartwal
 card: Developer of Typed and Simple Markdown Editor for Android.
 url: https://www.mazzestudios.com/
 email: help@mazzestudios.com
-image: https://avatars.githubusercontent.com/u/17424605?v=4
+image: /media/people/nitin-bartwal.jpg
 linkedin_id: nitinbartwal
 github_id: htcni
 x_id: bartwalX

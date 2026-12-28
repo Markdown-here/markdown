@@ -7,7 +7,7 @@ aliases:
 slug: ammar-ahmed
 card: Developer of Notesnook, an encrypted Markdown notes app.
 url: https://github.com/ammarahm-ed
-image: https://avatars.githubusercontent.com/u/40239442?v=4
+image: /media/people/ammar-ahmed.jpg
 github_id: ammarahm-ed
 state: active
 source: https://www.noteapps.ca/

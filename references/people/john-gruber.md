@@ -6,7 +6,7 @@ aliases:
   - 
 slug: john-gruber
 url: https://daringfireball.net/
-image: https://s3.amazonaws.com/daringfireball/iphone-xs-review/jg-portrait-b-xs_thumb.jpg
+image: /media/people/john-gruber.jpg
 state: active
 featured: yes
 featured_order: 1

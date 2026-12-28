@@ -7,7 +7,7 @@ aliases:
 slug: sven-adlung
 card: Co-founder and CTO of the Tiptap editor framework.
 url: https://tiptap.dev/
-image: https://avatars.githubusercontent.com/u/11420688?v=4
+image: /media/people/sven-adlung.jpg
 github_id: svenadlung
 linkedin_id: sven-adlung
 x_id: svenadlung

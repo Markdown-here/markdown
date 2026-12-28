@@ -8,7 +8,7 @@ aliases:
 slug: christian-tietze
 card: Creator of TableFlip, a Mac editor for Markdown tables.
 url: https://christiantietze.de/
-image: https://christiantietze.de/contact/profile-square.jpg
+image: /media/people/christian-tietze.jpg
 github_id: DivineDominion
 mastodon: https://mastodon.social/@ctietze
 email: hi@christiantietze.de

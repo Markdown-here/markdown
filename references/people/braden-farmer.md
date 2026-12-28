@@ -7,7 +7,7 @@ aliases:
 slug: braden-farmer
 card: Creator of Notepad, an Android app with Markdown.
 url: https://github.com/farmerbb
-image: https://avatars.githubusercontent.com/u/6822476?v=4
+image: /media/people/braden-farmer.jpg
 github_id: farmerbb
 state: active
 source: https://www.noteapps.ca/

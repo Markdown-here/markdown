@@ -7,7 +7,7 @@ aliases:
 slug: mayuri-phad
 card: Contributor to HedgeDoc, a shared Markdown editor.
 url: https://mayuri.tech/
-image: https://avatars.githubusercontent.com/u/163738104?v=4
+image: /media/people/mayuri-phad.jpg
 github_id: mayuriphad
 linkedin_id: mayuriphad
 email: mayuriphad5@gmail.com

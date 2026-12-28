@@ -7,7 +7,7 @@ aliases:
 slug: justin-pot
 card: Editor of Learning Markdown and a tech writer.
 url: https://justinpot.com/
-image: https://cdn.bsky.app/img/avatar/plain/did:plc:ppt4dvvtdbpoaac6pofdsnit/bafkreihmckgi3wiovtqo33jqvcwgtauhnrr4ot24nku7l4w25ksebpzehi
+image: /media/people/justin-pot.jpg
 bsky_id: justinpot.com
 linkedin_id: justin-pot-9a532b219
 state: active

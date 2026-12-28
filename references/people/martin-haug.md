@@ -7,7 +7,7 @@ aliases:
 slug: martin-haug
 card: Founder of Typst, a markup-based typesetting system.
 url: https://mha.ug/
-image: https://avatars.githubusercontent.com/u/3874949?v=4
+image: /media/people/martin-haug.jpg
 email: mhaug@live.de
 github_id: reknih
 linkedin_id: martin-ernst-haug-074021135

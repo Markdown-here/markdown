@@ -7,7 +7,7 @@ aliases:
 slug: nagarjuna-g
 card: Creator of nodeBook, a Markdown notebook.
 url: https://www.gnowledge.org/team/nagarjuna-g.html
-image: https://avatars.githubusercontent.com/u/1177117?v=4
+image: /media/people/nagarjuna-g.jpg
 email: nagarjun@gnowledge.org
 github_id: gnowgi
 linkedin_id: nagarjunag

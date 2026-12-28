@@ -6,7 +6,7 @@ aliases:
   - Rugvip
 slug: patrik-oldsberg
 card: Core maintainer of Backstage, which has Markdown docs.
-image: https://avatars.githubusercontent.com/u/4984472?v=4
+image: /media/people/patrik-oldsberg.jpg
 linkedin_id: patrik-oldsberg
 github_id: Rugvip
 state: active

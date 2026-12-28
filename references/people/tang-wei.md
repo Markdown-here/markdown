@@ -7,7 +7,7 @@ aliases:
 slug: tang-wei
 card: Creator of MiaoYan, a Markdown notebook.
 url: https://tw93.fun/
-image: https://avatars.githubusercontent.com/u/8736212?v=4
+image: /media/people/tang-wei.jpg
 github_id: tw93
 x_id: HiTw93
 state: active

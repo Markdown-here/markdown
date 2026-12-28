@@ -7,7 +7,7 @@ aliases:
 slug: ola-rubaj
 card: Engineer on Flowershow, which publishes Markdown.
 url: https://flowershow.app/people/olayway
-image: https://avatars.githubusercontent.com/olayway
+image: /media/people/ola-rubaj.jpg
 github_id: olayway
 city: Warsaw
 country: Poland

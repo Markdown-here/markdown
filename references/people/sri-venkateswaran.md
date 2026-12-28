@@ -7,7 +7,7 @@ aliases:
 slug: sri-venkateswaran
 card: Contributor to HedgeDoc, a shared Markdown editor.
 url: https://github.com/srivenkateswaran6002
-image: https://lh3.googleusercontent.com/a/ACg8ocLnHIt97rvbhXQhu--mGHO-NrSd77iwV9hau3qEhCtXB-EVRg4=s96-c
+image: /media/people/sri-venkateswaran.jpg
 github_id: srivenkateswaran6002
 linkedin_id: srivenkateswaransrinivasan
 email: srivenkateswaran6002@gmail.com

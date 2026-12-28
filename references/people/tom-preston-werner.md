@@ -7,7 +7,7 @@ aliases:
 slug: tom-preston-werner
 card: Creator of Jekyll and co-founder of GitHub.
 url: https://tom.preston-werner.com/
-image: https://avatars.githubusercontent.com/u/1?v=4
+image: /media/people/tom-preston-werner.jpg
 github_id: mojombo
 x_id: mojombo
 state: active

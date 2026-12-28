@@ -7,7 +7,7 @@ aliases:
 slug: joelbqz
 card: Creator of Writer Computer, a Markdown editor for macOS.
 url: https://github.com/joelbqz
-image: https://avatars.githubusercontent.com/u/19965325?v=4
+image: /media/people/joelbqz.jpg
 github_id: joelbqz
 x_id: joelbqz
 state: active

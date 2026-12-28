@@ -7,7 +7,7 @@ aliases:
 slug: josh-pigford
 card: Creator of Clearly, a Markdown editor for Mac and iPhone.
 url: https://joshpigford.com/
-image: https://avatars.githubusercontent.com/u/35243?v=4
+image: /media/people/josh-pigford.jpg
 github_id: Shpigford
 x_id: Shpigford
 state: active

@@ -7,7 +7,7 @@ aliases:
 slug: yuri-karamian
 card: Creator of HelixNotes, a Markdown notes app.
 url: https://karamian.am/
-image: https://pbs.twimg.com/profile_images/2125649726691225600/2T7x3O_D_400x400.jpg
+image: /media/people/yuri-karamian.jpg
 linkedin_id: yuri-karamian
 x_id: LastTyper88
 city: Yerevan

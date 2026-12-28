@@ -7,7 +7,7 @@ aliases:
 slug: patrizio-bekerle
 card: Creator of QOwnNotes, an open source Markdown notes app.
 url: https://bekerle.com/
-image: https://avatars.githubusercontent.com/u/1798101?v=4
+image: /media/people/patrizio-bekerle.jpg
 github_id: pbek
 linkedin_id: patrizio-bekerle-5498aba5
 x_id: PatrizioBekerle

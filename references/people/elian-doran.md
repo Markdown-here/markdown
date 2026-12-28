@@ -7,7 +7,7 @@ aliases:
 slug: elian-doran
 card: Main developer of Trilium Notes, a knowledge base.
 url: 
-image: https://avatars.githubusercontent.com/u/21236836?v=4
+image: /media/people/elian-doran.jpg
 email: contact@eliandoran.me
 github_id: eliandoran
 linkedin_id: eliandoran

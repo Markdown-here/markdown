@@ -7,7 +7,7 @@ aliases:
 slug: martin-donath
 card: Creator of Material for MkDocs and founder of Zensical.
 url: https://github.com/squidfunk
-image: https://zensical.org/assets/team/martin.jpg
+image: /media/people/martin-donath.jpg
 github_id: squidfunk
 x_id: squidfunk
 bsky_id: squidfunk.com

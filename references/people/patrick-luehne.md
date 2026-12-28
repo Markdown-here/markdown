@@ -7,7 +7,7 @@ aliases:
 slug: patrick-luehne
 card: Contributor to HedgeDoc, a shared Markdown editor.
 url: https://www.luehne.de/
-image: https://avatars.githubusercontent.com/u/3244280?v=4
+image: /media/people/patrick-luehne.jpg
 github_id: pluehne
 state: active
 source: tools/hedgedoc

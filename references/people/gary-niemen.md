@@ -6,7 +6,7 @@ aliases:
   - garyniemen
 slug: gary-niemen
 card: Helped open source TechDocs, Backstage's Markdown docs.
-image: https://avatars.githubusercontent.com/u/65337273?v=4
+image: /media/people/gary-niemen.jpg
 linkedin_id: garyniemen
 github_id: garyniemen
 city: Katrineholm

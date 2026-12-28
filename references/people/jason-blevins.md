@@ -7,7 +7,7 @@ aliases:
 slug: jason-blevins
 card: Creator of markdown-mode for Emacs and its guide.
 url: https://jblevins.org/
-image: https://avatars.githubusercontent.com/u/12706530?v=4
+image: /media/people/jason-blevins.jpg
 email: blevins.141@osu.edu
 github_id: jrblevin
 orcid: https://orcid.org/0009-0001-3325-6059

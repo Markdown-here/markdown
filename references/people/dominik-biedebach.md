@@ -7,7 +7,7 @@ aliases:
 slug: dominik-biedebach
 card: Core maintainer of the Tiptap editor framework.
 url: https://bdbch.com/
-image: https://avatars.githubusercontent.com/u/6538827?v=4
+image: /media/people/dominik-biedebach.jpg
 email: dominik@bdbch.com
 github_id: bdbch
 linkedin_id: dominik-biedebach-195a5062

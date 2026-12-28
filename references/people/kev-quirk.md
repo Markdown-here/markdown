@@ -7,7 +7,7 @@ aliases:
 slug: kev-quirk
 card: Creator of Pure Blog, a blogging system for Markdown.
 url: https://kevquirk.com/
-image: https://avatars.githubusercontent.com/u/16818377?v=4
+image: /media/people/kev-quirk.jpg
 github_id: kevquirk
 mastodon: https://fosstodon.org/@kev
 signal: https://signal.me/#eu/U5fSzR5xPFlshrQHBrheyXACsno8UtuCjnP85lhPmSDj_PAEMldJwIw55DzOZIHY

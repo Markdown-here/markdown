@@ -8,7 +8,7 @@ aliases:
 slug: benjamin-dumke-von-der-ehe
 card: Helped start CommonMark for Stack Overflow.
 url: https://balpha.de/
-image: https://avatars.githubusercontent.com/u/1763000?v=4
+image: /media/people/benjamin-dumke-von-der-ehe.jpg
 linkedin_id: benjamin-dumke-von-der-ehe
 mastodon: https://social.balpha.de/@balpha
 github_id: balpha

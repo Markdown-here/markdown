@@ -7,7 +7,7 @@ aliases:
 slug: nikita-prokopov
 card: Creator of Fira Code. Worked on Roam Research.
 url: https://tonsky.me/
-image: https://avatars.githubusercontent.com/u/285292?v=4
+image: /media/people/nikita-prokopov.jpg
 github_id: tonsky
 linkedin_id: prokopov
 mastodon: https://mastodon.online/@nikitonsky

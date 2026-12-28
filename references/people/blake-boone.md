@@ -7,7 +7,7 @@ aliases:
 slug: blake-boone
 card: Runs community for HelixNotes, a Markdown app.
 url: https://blakeboone.me/
-image: https://gitlab.com/uploads/-/system/user/avatar/10905956/avatar.png?v=1796545805
+image: /media/people/blake-boone.jpg
 x_id: RockyRoad226
 gitlab: https://gitlab.com/RockyRoad226
 email: hello@blakeboone.me

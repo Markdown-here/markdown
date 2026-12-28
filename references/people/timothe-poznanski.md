@@ -7,7 +7,7 @@ aliases:
 slug: timothe-poznanski
 card: Creator of Poznote, a self-hosted Markdown notes app.
 url:
-image: https://avatars.githubusercontent.com/u/8541705?v=4
+image: /media/people/timothe-poznanski.jpg
 github_id: timothepoznanski
 linkedin_id: timothe-poznanski
 city: Angers

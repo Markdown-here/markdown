@@ -7,7 +7,7 @@ aliases:
 slug: naoki-mori
 card: Creator of FormatArc, for converting Markdown and more.
 url: https://m-naoki-m.com
-image: https://avatars.githubusercontent.com/u/194503836?v=4
+image: /media/people/naoki-mori.jpg
 github_id: m-naoki-m
 x_id: _m_naoki_m_
 qiita: https://qiita.com/m-naoki-m

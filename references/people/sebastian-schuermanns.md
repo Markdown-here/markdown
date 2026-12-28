@@ -8,7 +8,7 @@ aliases:
 slug: sebastian-schuermanns
 card: Creator of Typemill, a flat-file CMS for Markdown.
 url: https://trendschau.net/
-image: https://avatars.githubusercontent.com/u/2714547?v=4
+image: /media/people/sebastian-schuermanns.jpg
 github_id: trendschau
 linkedin_id: sebastian-schuermanns-7b340230
 email: hallo@trendschau.net

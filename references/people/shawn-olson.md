@@ -7,7 +7,7 @@ aliases:
 slug: shawn-olson
 card: Contributor to HelixNotes, a Markdown notes app.
 url:
-image: https://gitlab.com/uploads/-/system/user/avatar/10830441/avatar.png?v=1795534981&width=800
+image: /media/people/shawn-olson.jpg
 linkedin_id: shawn-olson-cissp-lead-cca-74b14b8
 gitlab: https://gitlab.com/locodarwin
 city: Las Vegas

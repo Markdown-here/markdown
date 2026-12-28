@@ -8,7 +8,7 @@ slug: erica-xu
 card: Co-founder of Obsidian, a Markdown notes app.
 url: https://ericaxu.com/
 email: iam@ericaxu.com
-image: https://obsidian.md/images/team/silver.jpg
+image: /media/people/erica-xu.jpg
 state: active
 source: https://www.noteapps.ca/
 added: 2026-11-29

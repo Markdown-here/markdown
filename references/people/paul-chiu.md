@@ -7,7 +7,7 @@ aliases:
 slug: paul-chiu
 card: Creator of Poe, a Markdown editor that runs in the browser.
 url: https://paulchiu.net/
-image: https://avatars.githubusercontent.com/u/3478672?v=4
+image: /media/people/paul-chiu.jpg
 github_id: paulchiu
 linkedin_id: paulchiu1
 city: Runcorn

@@ -8,7 +8,7 @@ aliases:
 slug: slavo-glinsky
 card: Co-founder of acreom, a Markdown knowledge base.
 url: https://www.slavoglinsky.com/
-image: https://pbs.twimg.com/profile_images/1589923737423564801/8xc9MIUj_400x400.jpg
+image: /media/people/slavo-glinsky.jpg
 email: hello@slavoglinsky.com
 linkedin_id: slavomier
 x_id: slavomier

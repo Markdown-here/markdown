@@ -7,7 +7,7 @@ aliases:
 slug: adam-pavlisin
 card: Co-founder of acreom, a Markdown knowledge base.
 url: https://modeinspect.com/
-image: https://pbs.twimg.com/profile_images/1669824762669932546/oGuF_Ir3_400x400.jpg
+image: /media/people/adam-pavlisin.jpg
 linkedin_id: adampavlisin
 x_id: hackal_
 state: active

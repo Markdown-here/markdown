@@ -7,7 +7,7 @@ aliases:
 slug: xavier-tobin
 card: Creator of Bundled Notes, an app with Markdown.
 url: 
-image: https://avatars.githubusercontent.com/u/17561822?v=4
+image: /media/people/xavier-tobin.jpg
 github_id: xaviertobin
 linkedin_id: xavier-tobin
 state: active

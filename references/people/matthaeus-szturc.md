@@ -6,7 +6,7 @@ aliases:
   - MSzturc
 slug: matthaeus-szturc
 url: https://mszturc.lernende-organisation.org/en/
-image: https://mszturc.lernende-organisation.org/assets/images/matt.jpg
+image: /media/people/matthaeus-szturc.jpg
 github_id: MSzturc
 email: matthaeus@lernende-organisation.org
 city: Cologne

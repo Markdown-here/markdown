@@ -7,7 +7,7 @@ aliases:
 slug: bill-farmer
 card: Creator of Diary and Notes, Markdown apps for Android.
 url: https://billthefarmer.github.io/
-image: https://avatars.githubusercontent.com/u/3448386?v=4
+image: /media/people/bill-farmer.jpg
 github_id: billthefarmer
 state: active
 source: https://www.noteapps.ca/

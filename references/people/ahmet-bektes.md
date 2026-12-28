@@ -7,7 +7,7 @@ aliases:
 slug: ahmet-bektes
 card: Creator of Divan, a free Markdown editor for the Mac.
 url: 
-image: https://avatars.githubusercontent.com/u/3226152?v=4
+image: /media/people/ahmet-bektes.jpg
 github_id: abektes
 linkedin_id: ahmetbektes
 x_id: abektes

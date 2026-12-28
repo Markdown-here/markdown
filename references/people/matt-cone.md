@@ -7,7 +7,7 @@ aliases:
 slug: matt-cone
 card: Creator of the Markdown Guide website and book.
 url: https://www.mattcone.com/
-image: https://avatars.githubusercontent.com/u/40424?v=4
+image: /media/people/matt-cone.jpg
 linkedin_id: matthewcone
 github_id: mattcone
 state: active

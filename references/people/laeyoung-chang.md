@@ -7,7 +7,7 @@ aliases:
 slug: laeyoung-chang
 card: Co-creator of MarkSlides, which makes Markdown slides.
 url: https://laeyoung.com/
-image: https://avatars.githubusercontent.com/u/1391299?v=4
+image: /media/people/laeyoung-chang.jpg
 email: gadise@gmail.com
 linkedin_id: laeyoung
 github_id: Laeyoung

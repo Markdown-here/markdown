@@ -7,7 +7,7 @@ aliases:
 slug: joseph-pearson
 card: Creator of Mud, a Markdown viewer for macOS.
 url: https://apps.josephpearson.org
-image: https://avatars.githubusercontent.com/u/900?v=4
+image: /media/people/joseph-pearson.png
 github_id: joseph
 city: New York
 country: United States

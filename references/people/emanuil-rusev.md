@@ -7,7 +7,7 @@ aliases:
 slug: emanuil-rusev
 card: Creator of the Parsedown parser and the Nota notes app.
 url: https://erusev.com/
-image: https://avatars.githubusercontent.com/u/184170?v=4
+image: /media/people/emanuil-rusev.jpg
 github_id: erusev
 x_id: erusev
 email: hello@erusev.com

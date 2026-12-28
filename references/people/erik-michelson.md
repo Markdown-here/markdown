@@ -7,7 +7,7 @@ aliases:
 slug: erik-michelson
 card: Core developer of HedgeDoc, a shared Markdown editor.
 url: https://erik.michelson.eu/
-image: https://avatars.githubusercontent.com/u/52606896?v=4
+image: /media/people/erik-michelson.jpg
 github_id: ErikMichelson
 linkedin_id: ErikMichelson
 matrix: https://matrix.to/#/@erik:michelson.eu

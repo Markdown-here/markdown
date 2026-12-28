@@ -8,7 +8,7 @@ slug: yuki-tanaike
 card: Creator of Simple Markdown Editor for Android.
 url: https://tanaike.jp/
 email: yuki.tanaike@gmail.com
-image: https://pbs.twimg.com/profile_images/1562020868410118145/FEQXQQ0A_400x400.jpg
+image: /media/people/yuki-tanaike.jpg
 linkedin_id: yuki-tanaike-20873b33
 x_id: yuki_tanaike
 facebook_id: yuki.tanaike

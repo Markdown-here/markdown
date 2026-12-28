@@ -8,7 +8,7 @@ slug: saqlain-razee
 card: Creator of Paperling, a no-setup Markdown reader and editor.
 url: https://saqlainabbas.me/
 email: saqlainrazee@gmail.com
-image: https://github.com/Razee4315.png
+image: /media/people/saqlain-razee.jpg
 github_id: Razee4315
 linkedin_id: saqlainrazee
 gitlab: https://gitlab.com/saqlainrazee

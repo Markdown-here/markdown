@@ -7,7 +7,7 @@ aliases:
 slug: chikhna-diouf
 card: Author of the book Professional Markdown.
 url: https://www.cheikhnadiouf.com/
-image: https://avatars.githubusercontent.com/u/6173466?v=4
+image: /media/people/chikhna-diouf.png
 email: contact@cheikhnadiouf.com
 github_id: cheikhnadiouf
 linkedin_id: cheikhna-diouf-754006404

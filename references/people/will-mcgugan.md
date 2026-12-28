@@ -7,7 +7,7 @@ aliases:
 slug: will-mcgugan
 card: Creator of Dinkus, a Markdown studio for the Mac.
 url: https://willmcgugan.github.io/
-image: https://willmcgugan.github.io/images/will2025.jpeg
+image: /media/people/will-mcgugan.jpg
 x_id: willmcgugan
 mastodon: https://mastodon.social/@willmcgugan
 bsky_id: willmcgugan.bsky.social

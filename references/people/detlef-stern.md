@@ -7,7 +7,7 @@ aliases:
   - t73fde
 slug: detlef-stern
 url: https://t73f.de/
-image: https://avatars.githubusercontent.com/u/830929?v=4
+image: /media/people/detlef-stern.jpg
 github_id: t73fde
 mastodon: https://yoyod.de/@t73fde
 email: s@t73f.de

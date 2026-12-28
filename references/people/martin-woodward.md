@@ -8,7 +8,7 @@ slug: martin-woodward
 card: Member of the group that runs CommonMark.
 url: https://www.woodwardweb.com/
 email: hello@woodwardweb.com
-image: https://avatars.githubusercontent.com/u/856858?v=4
+image: /media/people/martin-woodward.jpg
 linkedin_id: martinwoodward
 x_id: martinwoodward
 bsky_id: martin.social

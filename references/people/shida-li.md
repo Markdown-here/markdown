@@ -7,7 +7,7 @@ aliases:
 slug: shida-li
 card: Co-founder and CTO of Obsidian, for Markdown notes.
 url: https://obsidian.md/about
-image: https://obsidian.md/images/team/licat.png
+image: /media/people/shida-li.jpg
 state: active
 source: https://www.noteapps.ca/
 added: 2026-11-29

@@ -7,7 +7,7 @@ aliases:
 slug: dougal-matthews
 card: Has helped maintain MkDocs, for Markdown docs sites.
 url: http://dougalmatthews.com
-image: https://avatars.githubusercontent.com/u/48211?v=4
+image: /media/people/dougal-matthews.jpg
 github_id: d0ugal
 mastodon: https://hachyderm.io/@d0ugal
 city: Glasgow

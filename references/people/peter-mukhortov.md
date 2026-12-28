@@ -9,7 +9,7 @@ card: Creator of Abyss, a free Markdown editor.
 url: https://www.mukhortov.com/
 github_id: mukhortov
 linkedin_id: mukhortov
-image: https://avatars.githubusercontent.com/u/770278?v=4
+image: /media/people/peter-mukhortov.jpg
 city: Helsinki
 province: Uusimaa
 country: Finland

@@ -7,7 +7,7 @@ aliases:
 slug: arumugam-jeganathan
 card: Developer of Quillpad, for Markdown notes on Android.
 url: https://arumugam.net/
-image: https://avatars.githubusercontent.com/u/2518805?v=4
+image: /media/people/arumugam-jeganathan.jpg
 github_id: jsixface
 state: active
 source: https://www.noteapps.ca/

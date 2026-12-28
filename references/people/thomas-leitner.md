@@ -8,7 +8,7 @@ slug: thomas-leitner
 card: Creator of kramdown, a Markdown converter for Ruby.
 url: https://gettalong.org/
 email: t_leitner@gmx.at
-image: https://avatars.githubusercontent.com/u/4104?v=4
+image: /media/people/thomas-leitner.jpg
 github_id: gettalong
 x_id: _gettalong
 patreon: https://www.patreon.com/gettalong

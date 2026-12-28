@@ -7,7 +7,7 @@ aliases:
 slug: alan-bouteiller
 card: Creator of Tape, a no-frills Markdown notes app.
 url: https://alanbouteiller.pm
-image: https://avatars.githubusercontent.com/u/30547569?v=4
+image: /media/people/alan-bouteiller.jpg
 github_id: bouteillerAlan
 linkedin_id: a2n
 devto: https://dev.to/a2nof

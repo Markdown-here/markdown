@@ -7,7 +7,7 @@ aliases:
 slug: carsten-dominik
 card: Creator of OrgMode and astronomy professor.
 url: https://staff.fnwi.uva.nl/c.dominik/
-image: https://staff.fnwi.uva.nl/c.dominik/img/Dominik5.jpg
+image: /media/people/carsten-dominik.jpg
 email: dominik@uva.nl
 city: Amsterdam
 country: Netherlands

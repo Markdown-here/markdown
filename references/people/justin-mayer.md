@@ -7,7 +7,7 @@ aliases:
 slug: justin-mayer
 card: Lead maintainer of Pelican, a Markdown site generator.
 url: https://justinmayer.com/
-image: https://avatars.githubusercontent.com/u/1503700?v=4
+image: /media/people/justin-mayer.jpg
 github_id: justinmayer
 x_id: jmayer
 mastodon: https://ramble.space/@justin

@@ -7,7 +7,7 @@ aliases:
 slug: sindre-sorhus
 card: Creator of github-markdown-css, for GitHub-style pages.
 url: https://sindresorhus.com/
-image: https://avatars.githubusercontent.com/u/170270?v=4
+image: /media/people/sindre-sorhus.jpg
 github_id: sindresorhus
 x_id: sindresorhus
 state: active

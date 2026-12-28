@@ -7,7 +7,7 @@ aliases:
 slug: fabrizio-rinaldi
 card: Creator of Cogito, a minimal Mac app for Markdown files.
 url: https://fabrizio.so/
-image: https://www.fabrizio.so/_next/static/immutable/media/avatar.1u1-zo13wv3v0.jpeg
+image: /media/people/fabrizio-rinaldi.jpg
 x_id: linuz90
 city: Lisbon
 country: Portugal

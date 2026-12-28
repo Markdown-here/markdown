@@ -8,7 +8,7 @@ slug: stephane-goetz
 card: Maintainer of Daux.io, which builds docs from Markdown.
 url: https://onigoetz.ch/
 email: stephane.goetz@onigoetz.ch
-image: https://images.ctfassets.net/burifsk12ngh/3AZQgFLB2eJIUWxMezzA5W/dc62829a8bb3ef4c9878582d71ad0fb3/oie_aOZw5pee5Y2N.png?w=640&q=75
+image: /media/people/stephane-goetz.jpg
 github_id: onigoetz
 linkedin_id: stephanegoetz
 bsky_id: onigoetz.bsky.social

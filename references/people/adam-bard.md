@@ -7,7 +7,7 @@ aliases:
 slug: adam-bard
 card: Creator of Learn X in Y Minutes, which covers Markdown.
 url: https://adambard.com/
-image: https://avatars.githubusercontent.com/u/515720?v=4
+image: /media/people/adam-bard.jpg
 github_id: adambard
 linkedin_id: adambard
 x_id: adambard

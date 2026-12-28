@@ -7,7 +7,7 @@ aliases:
 slug: rufus-pollock
 card: Founder of Flowershow, which publishes Markdown.
 url: https://flowershow.app/people/rufuspollock
-image: https://avatars.githubusercontent.com/rufuspollock
+image: /media/people/rufus-pollock.jpg
 github_id: rufuspollock
 state: active
 source: tools/flowershow
