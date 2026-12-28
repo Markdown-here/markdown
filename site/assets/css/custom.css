@@ -474,10 +474,11 @@ a[class~="hx:bg-primary-600"]:is(:hover, :focus-visible) { background-color: var
   mask: var(--mdh-star) center / contain no-repeat;
 }
 
-/* Featured entries in the right-hand column of the People and Organizations lists
+/* Featured entries in the right-hand column of the main list pages
    (featured-side.html): small cards with the name a little larger and a short tagline */
+.mdh-side + .mdh-side-toc { margin-top: 2rem; }
 .mdh-side-head { display: flex; align-items: center; justify-content: space-between; margin-bottom: 0.75rem; }
-.mdh-side-title { font-weight: 600; color: var(--mdh-green); }
+.mdh-side-title { font-weight: 600; }
 .mdh-side-note { font-size: 0.78rem; line-height: 1.35; color: var(--mdh-muted); margin: 0 0 0.6rem; }
 .mdh-side-pager { display: flex; gap: 0.25rem; }
 .mdh-side-pager button { display: flex; align-items: center; justify-content: center; width: 1.6rem; height: 1.6rem; color: var(--mdh-muted); cursor: pointer; transition: color 0.15s; }

@@ -29,7 +29,7 @@ SECTIONS = {
 URL_OPTIONAL = {"Person", "Book"}
 # `featured: yes` highlights an entry on the site. Default no.
 FEATURED_SECTIONS = {"people", "organizations", "tools", "resources"}
-# Sections whose page lists featured entries in the right column, ranked by `featured_order`.
+# Sections whose featured entries can be ranked with `featured_order`.
 ORDERED_SECTIONS = {"people", "organizations"}
 # Longest text that fits 2 lines on a card. Featured entries can run longer.
 CARD_MAX = 70
