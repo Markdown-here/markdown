@@ -1,5 +1,6 @@
 {{- /* One card for the index pages (Tools, Resources, People, Organizations, tags,
-   Courses): name, a one-sentence description, then a bottom row with the tags.
+   Courses): name, a one-sentence description, then a bottom row with the
+   first 3 tags, and a count like "+3" if there are more (the entry's page shows them all).
    The logo sits on the left, or a person's photo, or a box with the initials if
    there's neither, with the text and tags beside it. No address: the
    card itself is the link, to the entry's page. Returns HTML.
@@ -13,6 +14,12 @@
    only with, or only without, the featured column on the right. See .mdh-wide in custom.css). */ -}}
 {{- $tags := slice -}}
 {{- range .tags -}}{{- if and . (ne . "tool") -}}{{- $tags = $tags | append (printf `<span class="mdh-tag%s">%s</span>` (cond (eq . "eol") " mdh-tag-alert" (cond (eq . "stale") " mdh-tag-warn" "")) (htmlEscape .)) -}}{{- end -}}{{- end -}}
+{{- /* Past 3 tags, the rest are hidden, not left out: the tag filter reads them from here */ -}}
+{{- $shown := 3 -}}
+{{- $chips := delimit (first $shown $tags) "" -}}
+{{- with after $shown $tags -}}
+  {{- $chips = printf `%s<span class="mdh-tag-more" role="img" aria-label="%d more" title="%d more"><span class="mdh-plus">+</span>%d</span><span hidden>%s</span>` $chips (len .) (len .) (len .) (delimit . "") -}}
+{{- end -}}
 {{- $img := "" -}}
 {{- $photo := "" -}}
 {{- with .photo -}}
@@ -40,7 +47,7 @@
 {{- $desc := "" -}}
 {{- with .desc -}}{{- $desc = printf `<span class="mdh-card-desc">%s</span>` (htmlEscape .) -}}{{- end -}}
 {{- $foot := "" -}}
-{{- if or $tags $img -}}{{- $foot = printf `<span class="mdh-card-foot"><span class="mdh-card-tags">%s</span>%s</span>` (delimit $tags "") $img -}}{{- end -}}
+{{- if or $tags $img -}}{{- $foot = printf `<span class="mdh-card-foot"><span class="mdh-card-tags">%s</span>%s</span>` $chips $img -}}{{- end -}}
 {{- $star := cond (eq (printf "%v" .featured) "true") `<span class="mdh-featured" role="img" aria-label="Featured" title="Featured"></span>` "" -}}
 {{- $class := printf "%s%s" (cond (ne $photo "") " mdh-card-has-photo" "") (cond (ne $star "") " mdh-card-featured" "") -}}
 {{- with .only -}}{{- $class = printf "%s mdh-%s" $class . -}}{{- end -}}

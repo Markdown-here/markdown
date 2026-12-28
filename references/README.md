@@ -57,7 +57,7 @@ Each template also keeps its HAL_md-specific fields (`organizations`, `people`, 
 
 ## Card text
 
-On the People, Organizations, Tools, and Resources pages, each card has a picture (or the initials), the name, 2 lines of text, and the tags.
+On the People, Organizations, Tools, and Resources pages, each card has a picture (or the initials), the name, 2 lines of text, and the first 3 tags. If there are more, a count like `+3` follows them, and the entry's page shows them all.
 
 - Fit 2 lines, so everything lines up: aim for 52 characters. `build_references.py` stops with an error if the text is over 70.
 - Featured entries can run longer.

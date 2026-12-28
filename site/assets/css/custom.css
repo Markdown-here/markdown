@@ -396,7 +396,8 @@ a[class~="hx:bg-primary-600"]:is(:hover, :focus-visible) { background-color: var
   background: #08303f; border: 1px solid var(--mdh-line);
 }
 .mdh-card-tags { display: flex; flex-wrap: wrap; gap: 0.25rem; }
-.mdh-card-tags .mdh-tag {
+/* .mdh-tag-more is the "+3" after the third tag, when an entry has 3 more */
+.mdh-card-tags :is(.mdh-tag, .mdh-tag-more) {
   display: inline-block;
   padding: 0 0.4rem;
   border-radius: 0.25rem;
@@ -406,6 +407,8 @@ a[class~="hx:bg-primary-600"]:is(:hover, :focus-visible) { background-color: var
   background: #08303f;
   border: 1px solid var(--mdh-line);
 }
+/* The font draws + low, for lowercase letters: raise it to the middle of the digit */
+.mdh-plus { position: relative; top: -0.12em; }
 
 /* A tip after "You get:" in a lesson, set apart from the result.
    Same as .tip in design/markdown101.css */
