@@ -44,9 +44,14 @@
   };
   const start = () => {
     const root = bar.parentElement;
-    const cards = [...root.querySelectorAll(".mdh-cards > .mdh-card")].map((el) => ({
-      el, tags: new Set([...el.querySelectorAll(".mdh-tag")].map((t) => t.textContent)),
-    }));
+    // A featured entry has two cards, one for wide screens and one for narrow, so count it once
+    const byLink = new Map();
+    root.querySelectorAll(".mdh-cards > .mdh-card").forEach((el) => {
+      const c = byLink.get(el.pathname);
+      if (c) return c.els.push(el);
+      byLink.set(el.pathname, { els: [el], tags: new Set([...el.querySelectorAll(".mdh-tag")].map((t) => t.textContent)) });
+    });
+    const cards = [...byLink.values()];
     const totals = new Map();
     cards.forEach((c) => c.tags.forEach((t) => totals.set(t, (totals.get(t) || 0) + 1)));
     const own = bar.dataset.own; // on a tag page, its own tag
@@ -65,7 +70,7 @@
     };
     // Each card's line in the A to Z list, so the list narrows with the cards
     const lines = new Map(list && panel ? [...panel.querySelectorAll("li")].map((li) => [li.querySelector("a")?.pathname, li]) : []);
-    cards.forEach((c) => { c.line = lines.get((c.el.matches("a") ? c.el : c.el.querySelector("a"))?.pathname); });
+    cards.forEach((c) => { c.line = lines.get(c.els[0].pathname); });
     const az = Object.assign(document.createElement("div"), { className: "mdh-filter-label mdh-filter-az", textContent: "From A to Z" });
     let open = false;
 
@@ -113,13 +118,13 @@
       let n = 0;
       cards.forEach((c) => {
         const show = [...picked].every((t) => c.tags.has(t));
-        c.el.classList.toggle("mdh-filtered", !show);
+        c.els.forEach((el) => el.classList.toggle("mdh-filtered", !show));
         c.line?.classList.toggle("mdh-filtered", !show);
         if (show) { n++; c.tags.forEach((t) => counts.set(t, (counts.get(t) || 0) + 1)); }
       });
       // A group with no cards left hides, along with its heading
       root.querySelectorAll(".mdh-cards").forEach((g) => {
-        const empty = !g.querySelector(".mdh-card:not(.mdh-filtered)");
+        const empty = ![...g.children].some((el) => getComputedStyle(el).display !== "none");
         g.classList.toggle("mdh-filtered", empty);
         const h = g.previousElementSibling;
         if (!h || !h.matches("h2")) return;
@@ -199,6 +204,8 @@
       wide.addEventListener("change", () => { place(); align(); update(); });
       addEventListener("resize", align);
     }
+    // Featured entries change places when the right-hand column comes and goes
+    matchMedia("(min-width: 80rem)").addEventListener("change", () => update());
     // What fits changes with the width of the page and when the web font arrives
     let width = box.offsetWidth;
     addEventListener("resize", () => { if (box.offsetWidth !== width) { width = box.offsetWidth; update(); } });

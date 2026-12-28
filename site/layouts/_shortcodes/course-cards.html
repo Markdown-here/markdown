@@ -2,16 +2,19 @@
   Cards on the Courses page.
 
   {{< course-cards "featured" >}}  our own courses with `featured: true` in their
-                                   _index.md, ranked by `featured_order`
+                                   _index.md, ranked by `featured_order`. For narrow
+                                   screens: wide ones have them in the right-hand column
   {{< course-cards "more" >}}      our other courses, by weight, then published
-                                   resources tagged `course`, by title
+                                   resources tagged `course`, by title. On wide screens
+                                   our featured courses come first
 */ -}}
-<div class="mdh-cards">
-{{- if eq (.Get 0) "featured" -}}
-  {{- range sort (where (site.GetPage "/courses").Sections "Params.featured" true) "Params.featured_order" -}}
-    {{- partial "card.html" (dict "href" .RelPermalink "title" .Title "desc" .Params.card "tags" (.Params.tags | default slice) "logo" "/media/logos/site/markdown-here.svg" "featured" true) | safeHTML -}}
-  {{- end -}}
-{{- else -}}
+{{- $featured := sort (where (site.GetPage "/courses").Sections "Params.featured" true) "Params.featured_order" -}}
+{{- $lead := eq (.Get 0) "featured" -}}
+<div class="mdh-cards{{ if $lead }} mdh-narrow{{ end }}">
+{{- range $featured -}}
+  {{- partial "card.html" (dict "href" .RelPermalink "title" .Title "desc" .Params.card "tags" (.Params.tags | default slice) "logo" "/media/logos/site/markdown-here.svg" "featured" true "only" (cond $lead "narrow" "wide")) | safeHTML -}}
+{{- end -}}
+{{- if not $lead -}}
   {{- range where (site.GetPage "/courses").Sections.ByWeight "Params.featured" "ne" true -}}
     {{- partial "card.html" (dict "href" .RelPermalink "title" .Title "desc" .Params.card "tags" (.Params.tags | default slice) "logo" "/media/logos/site/markdown-here.svg") | safeHTML -}}
   {{- end -}}

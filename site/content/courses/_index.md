@@ -9,6 +9,8 @@ title: Courses
 
 ## More courses
 
-The Microsoft edition of Markdown 101, then courses by other people from the [Resources](/resources/) list.
+<p class="mdh-narrow">The Microsoft edition of Markdown 101, then courses by other people from the <a href="/resources/">Resources</a> list.</p>
+
+<p class="mdh-wide">Our own courses, then courses by other people from the <a href="/resources/">Resources</a> list.</p>
 
 {{< course-cards "more" >}}

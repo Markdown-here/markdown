@@ -474,6 +474,11 @@ a[class~="hx:bg-primary-600"]:is(:hover, :focus-visible) { background-color: var
   mask: var(--mdh-star) center / contain no-repeat;
 }
 
+/* Featured entries have two cards on the list pages. Wide screens, where the right-hand
+   column lists them, show the one in its usual place. Narrow ones show the one at the top. */
+@media (min-width: 80rem) { .content .mdh-narrow, .content h2:has(+ .mdh-narrow) { display: none !important; } }
+@media not all and (min-width: 80rem) { .content .mdh-wide, .content h2:has(+ .mdh-wide) { display: none !important; } }
+
 /* Featured entries in the right-hand column of the main list pages
    (featured-side.html): small cards with the name a little larger and a short tagline */
 .mdh-side + .mdh-side-toc { margin-top: 2rem; }

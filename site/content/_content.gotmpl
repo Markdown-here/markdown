@@ -160,8 +160,11 @@
              short list of links instead of cards. */ -}}
         {{- $groups = slice (dict "types" slice "best" "spec" "title" "Canonical specs") (dict "types" slice "best" "authoring" "title" "Practical authoring") (dict "types" slice "best" "history" "title" "Historical context") (dict "types" slice "best" "directory" "title" "Directories and other links" "links" true) -}}
       {{- end -}}
-      {{- /* Pages with groups: the featured entries (`featured: yes`) come first, in a
-           group of their own, and aren't repeated in the groups below */ -}}
+      {{- /* Featured entries (`featured: yes`) are on the page twice, and CSS shows one of the
+           two (.mdh-wide and .mdh-narrow in custom.css). On wide screens they're in the
+           right-hand column (featured-side.html), so their card sits in its usual place, A to Z.
+           On narrow ones, without that column, they come first: in a Featured group on
+           pages with groups, else at the top */ -}}
       {{- $grouped := gt (len $groups) 1 -}}
       {{- if $grouped -}}{{- $groups = slice (dict "types" slice "title" "Featured" "featured" true) | append $groups -}}{{- end -}}
       {{- /* Tools: unmaintained ones (tag `stale`), then ones that have ended (tag `eol`), close the page */ -}}
@@ -176,32 +179,37 @@
           {{- $p := partial "site-path.html" $key -}}
           {{- $desc := $page.summary | default "" | replaceRE `\[([^\]]+)\]\([^)]*\)` "$1" -}}
           {{- with $page.card -}}{{- $desc = . -}}{{- end -}}
-          {{- $card := partial "card.html" (dict "href" (relURL (printf "%s/" $p.path)) "title" $page.title "desc" $desc "tags" slice "logo" "/media/logos/site/markdown-here.svg" "featured" $page.featured) -}}
-          {{- /* With `featured: true`, a pinned page leads the Featured group instead. With
-               `best_for`, it sits in that group, alphabetical like the entries there */ -}}
-          {{- if and $grouped $page.featured -}}
-            {{- $pinnedFeatured = $pinnedFeatured | append (dict "sort" (printf "0 %s" (lower $page.title)) "card" $card) -}}
-          {{- else if and $grouped $page.best_for -}}
-            {{- $pinnedGroup = $pinnedGroup | append (dict "best" $page.best_for "sort" (printf "2 %s" (lower $page.title)) "card" $card) -}}
+          {{- $data := dict "href" (relURL (printf "%s/" $p.path)) "title" $page.title "desc" $desc "tags" slice "logo" "/media/logos/site/markdown-here.svg" "featured" $page.featured -}}
+          {{- $card := partial "card.html" $data -}}
+          {{- /* With `featured: true`, a pinned page leads the Featured group on narrow screens.
+               With `best_for`, it sits in that group, alphabetical like the entries there */ -}}
+          {{- $only := "" -}}
+          {{- if and $grouped $page.featured $page.best_for -}}
+            {{- $pinnedFeatured = $pinnedFeatured | append (dict "sort" (printf "0 %s" (lower $page.title)) "only" "narrow" "card" (partial "card.html" (merge $data (dict "only" "narrow")))) -}}
+            {{- $only = "wide" -}}
+          {{- end -}}
+          {{- if and $grouped $page.best_for -}}
+            {{- $pinnedGroup = $pinnedGroup | append (dict "best" $page.best_for "sort" (printf "2 %s" (lower $page.title)) "only" $only "card" (partial "card.html" (merge $data (dict "only" $only)))) -}}
           {{- else -}}
             {{- $pinned = $pinned | append $card -}}
           {{- end -}}
         {{- end -}}
       {{- end -}}
-      {{- /* Resources: our own featured courses are in the Featured group, right after
-           the pinned pages (the space in their sort key comes before 0). Their title,
-           `card` text, and `featured_order` come from each course's _index.md. Our
-           other courses, and those with `featured_on_resources: false`, go under Practical authoring, alphabetical like the entries there */ -}}
+      {{- /* Resources: our own courses go under Practical authoring, alphabetical like the
+           entries there. On narrow screens the featured ones, except those with
+           `featured_on_resources: false`, are in the Featured group instead, before the
+           entries. Title, `card` text, and `featured_order` come from each course's _index.md */ -}}
       {{- if eq $folder "resources" -}}
         {{- range site.Params.courses -}}
           {{- $fm := (partial "parse.html" (os.ReadFile (printf "site/content/%s/_index.md" .path))).fm -}}
+          {{- $data := dict "href" (relURL (printf "%s/" .path)) "title" $fm.title "desc" $fm.card "tags" ($fm.tags | default slice) "logo" "/media/logos/site/markdown-here.svg" -}}
+          {{- $only := "" -}}
           {{- if and $fm.featured (ne $fm.featured_on_resources false) -}}
-            {{- $card := partial "card.html" (dict "href" (relURL (printf "%s/" .path)) "title" $fm.title "desc" $fm.card "tags" ($fm.tags | default slice) "logo" "/media/logos/site/markdown-here.svg" "featured" true) -}}
-            {{- $pinnedFeatured = $pinnedFeatured | append (dict "sort" (printf "00 %04d" (int $fm.featured_order)) "card" $card) -}}
-          {{- else -}}
-            {{- $card := partial "card.html" (dict "href" (relURL (printf "%s/" .path)) "title" $fm.title "desc" $fm.card "tags" ($fm.tags | default slice) "logo" "/media/logos/site/markdown-here.svg") -}}
-            {{- $pinnedGroup = $pinnedGroup | append (dict "best" "authoring" "sort" (printf "2 %s" (lower $fm.title)) "card" $card) -}}
+            {{- $data = merge $data (dict "featured" true) -}}
+            {{- $pinnedFeatured = $pinnedFeatured | append (dict "sort" (printf "00 %04d" (int $fm.featured_order)) "only" "narrow" "card" (partial "card.html" (merge $data (dict "only" "narrow")))) -}}
+            {{- $only = "wide" -}}
           {{- end -}}
+          {{- $pinnedGroup = $pinnedGroup | append (dict "best" "authoring" "sort" (printf "2 %s" (lower $fm.title)) "only" $only "card" (partial "card.html" (merge $data (dict "only" $only)))) -}}
         {{- end -}}
       {{- end -}}
       {{- with $pinned }}{{ $out = $out | append "" (printf `<div class="mdh-cards">%s</div>` (delimit . "")) }}{{ end -}}
@@ -210,11 +218,11 @@
         {{- $cards := cond (default false $g.featured) $pinnedFeatured slice -}}
         {{- range $pinnedGroup }}{{ if eq .best $g.best }}{{ $cards = $cards | append . }}{{ end }}{{ end -}}
         {{- range $refs -}}
-          {{- /* On pages with groups, an entry goes in one only: Graveyard, else Stale, else Featured, else its own */ -}}
+          {{- /* On pages with groups, an entry goes in one only: Graveyard, else Stale, else its own. Featured ones are also in Featured, for narrow screens */ -}}
           {{- $eol := and (eq $folder "tools") (in (.tags | default slice) "eol") -}}
           {{- $stale := and (eq $folder "tools") (not $eol) (in (.tags | default slice) "stale") -}}
           {{- $lead := and (not $eol) (not $stale) (default false .featured) -}}
-          {{- if and (hasPrefix .id (printf "%s/" $folder)) (or (not $g.types) (in $g.types .type)) (or (not $g.best) (eq .best_for $g.best)) (or (not $grouped) (and (eq $eol (default false $g.eol)) (eq $stale (default false $g.stale)) (eq $lead (default false $g.featured)))) (not (in $hide .state)) -}}
+          {{- if and (hasPrefix .id (printf "%s/" $folder)) (or (not $g.types) (in $g.types .type)) (or (not $g.best) (eq .best_for $g.best)) (or (not $grouped) (and (eq $eol (default false $g.eol)) (eq $stale (default false $g.stale)) (or $lead (not $g.featured)))) (not (in $hide .state)) -}}
             {{- $e := . -}}
             {{- $entry := partial "parse.html" (resources.Get (printf "src/%s" $e.path)).Content -}}
             {{- $summary := partial "summary.html" $entry.body | replaceRE `\[([^\]]+)\]\([^)]*\)` "$1" | replaceRE "[`*]" "" -}}
@@ -224,25 +232,33 @@
             {{- $summary = replace $summary "\x00" "." -}}
             {{- /* `card:` in an entry's frontmatter replaces the first-sentence card text */ -}}
             {{- with $entry.fm.card -}}{{- $summary = . -}}{{- end -}}
-            {{- $card := partial "card.html" (dict "href" (relURL (printf "%s/" $e.id)) "title" $e.title "desc" $summary "tags" ($e.tags | default slice) "logo" (partial "logo-path.html" $e.id) "photo" (cond (hasPrefix $e.id "people/") ($e.image | default "") "") "initials" ($entry.fm.initials | default "") "featured" $e.featured) -}}
-            {{- /* Featured first, by `featured_order` (those without one after, alphabetical), then the rest, alphabetical */ -}}
-            {{- $first := "2" -}}
-            {{- if eq (printf "%v" $e.featured) "true" -}}
+            {{- $data := dict "href" (relURL (printf "%s/" $e.id)) "title" $e.title "desc" $summary "tags" ($e.tags | default slice) "logo" (partial "logo-path.html" $e.id) "photo" (cond (hasPrefix $e.id "people/") ($e.image | default "") "") "initials" ($entry.fm.initials | default "") "featured" $e.featured -}}
+            {{- /* Alphabetical. The narrow copies of featured ones come first, by `featured_order` (those without one after, alphabetical) */ -}}
+            {{- if and $lead (or $g.featured (not $grouped)) -}}
               {{- $order := int ($entry.fm.featured_order | default 0) -}}
-              {{- $first = cond (gt $order 0) (printf "1 %04d" $order) "1 z" -}}
+              {{- $first := cond (gt $order 0) (printf "1 %04d" $order) "1 z" -}}
+              {{- $cards = $cards | append (dict "sort" (printf "%s %s" $first (lower $e.title)) "only" "narrow" "card" (partial "card.html" (merge $data (dict "only" "narrow")))) -}}
             {{- end -}}
-            {{- if $g.links -}}{{- $card = printf `<li><a href="%s">%s</a></li>` (relURL (printf "%s/" $e.id)) (htmlEscape $e.title) -}}{{- end -}}
-            {{- $cards = $cards | append (dict "sort" (printf "%s %s" $first (lower $e.title)) "card" $card) -}}
+            {{- if not $g.featured -}}
+              {{- $only := cond $lead "wide" "" -}}
+              {{- $card := partial "card.html" (merge $data (dict "only" $only)) -}}
+              {{- if $g.links -}}{{- $card = printf `<li%s><a href="%s">%s</a></li>` (cond $lead ` class="mdh-wide"` "") (relURL (printf "%s/" $e.id)) (htmlEscape $e.title) -}}{{- end -}}
+              {{- $cards = $cards | append (dict "sort" (printf "2 %s" (lower $e.title)) "only" $only "card" $card) -}}
+            {{- end -}}
           {{- end -}}
         {{- end -}}
         {{- with $cards -}}
           {{- $html := slice -}}
+          {{- /* A group whose cards all show at one width only hides at the other, with its heading */ -}}
+          {{- $only := index (index . 0) "only" | default "" -}}
+          {{- range . -}}{{- if ne (.only | default "") $only -}}{{- $only = "" -}}{{- end -}}{{- end -}}
+          {{- $hide := cond (ne $only "") (printf " mdh-%s" $only) "" -}}
           {{- range sort . "sort" -}}{{- $html = $html | append .card -}}{{- end -}}
           {{- with $g.title }}{{ $out = $out | append "" (printf "## %s" .) }}{{ end -}}
           {{- if $g.links -}}
-            {{- $out = $out | append "" (printf `<ul class="mdh-links">%s</ul>` (delimit $html "")) -}}
+            {{- $out = $out | append "" (printf `<ul class="mdh-links%s">%s</ul>` $hide (delimit $html "")) -}}
           {{- else -}}
-            {{- $out = $out | append "" (printf `<div class="mdh-cards">%s</div>` (delimit $html "")) -}}
+            {{- $out = $out | append "" (printf `<div class="mdh-cards%s">%s</div>` $hide (delimit $html "")) -}}
           {{- end -}}
         {{- end -}}
       {{- end -}}
