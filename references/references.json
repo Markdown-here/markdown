@@ -7981,6 +7981,35 @@
   },
   {
     "type": "Person",
+    "first_name": "Moshe",
+    "last_name": "Weitzman",
+    "aliases": [],
+    "slug": "moshe-weitzman",
+    "card": "Maintainer of Markdown with SmartyPants for Drupal.",
+    "url": "https://weitzman.github.io/",
+    "image": "/media/people/moshe-weitzman.jpg",
+    "email": "weitzman@tejasa.com",
+    "github_id": "weitzman",
+    "x_id": "weitzman",
+    "city": "Boston",
+    "province": "Massachusetts",
+    "country": "USA",
+    "state": "active",
+    "source": "https://classic.drupal.org/project/marksmarty",
+    "added": "2026-12-28",
+    "updated": "2026-12-28",
+    "organizations": [],
+    "tags": [
+      "developer",
+      "maintainer"
+    ],
+    "featured": false,
+    "id": "people/moshe-weitzman",
+    "title": "Moshe Weitzman",
+    "path": "references/people/moshe-weitzman.md"
+  },
+  {
+    "type": "Person",
     "first_name": "Nagarjuna",
     "last_name": "G.",
     "aliases": [
@@ -12064,7 +12093,7 @@
     "best_for": "history",
     "source": "c:\notes",
     "added": "2026-11-22",
-    "updated": "2026-12-27",
+    "updated": "2026-12-28",
     "tags": [
       "article",
       "history"
@@ -15094,6 +15123,34 @@
     "featured": false,
     "id": "tools/drafts",
     "path": "references/tools/drafts.md"
+  },
+  {
+    "type": "Technology",
+    "slug": "drupal-markdown",
+    "card": "Drupal module that turns Markdown into HTML.",
+    "title": "Drupal Markdown",
+    "aliases": [
+      "Markdown"
+    ],
+    "url": "https://classic.drupal.org/project/markdown",
+    "organizations": [],
+    "people": [
+      "moshe-weitzman"
+    ],
+    "integrations": [],
+    "state": "active",
+    "source": "https://classic.drupal.org/project/markdown",
+    "added": "2026-12-28",
+    "updated": "2026-12-28",
+    "tags": [
+      "tool",
+      "converter",
+      "web",
+      "open-source"
+    ],
+    "featured": false,
+    "id": "tools/drupal-markdown",
+    "path": "references/tools/drupal-markdown.md"
   },
   {
     "type": "App",
@@ -19487,6 +19544,35 @@
     "featured": false,
     "id": "tools/markslides",
     "path": "references/tools/markslides.md"
+  },
+  {
+    "type": "Technology",
+    "slug": "marksmarty",
+    "card": "Drupal module for Markdown and curly quotes.",
+    "title": "Markdown with SmartyPants",
+    "aliases": [
+      "marksmarty"
+    ],
+    "url": "https://classic.drupal.org/project/marksmarty",
+    "organizations": [],
+    "people": [
+      "moshe-weitzman"
+    ],
+    "integrations": [],
+    "state": "stale",
+    "source": "resources/markdown-1-0",
+    "added": "2026-12-28",
+    "updated": "2026-12-28",
+    "tags": [
+      "stale",
+      "tool",
+      "converter",
+      "web",
+      "open-source"
+    ],
+    "featured": false,
+    "id": "tools/marksmarty",
+    "path": "references/tools/marksmarty.md"
   },
   {
     "type": "App",
