@@ -1,0 +1,198 @@
+{{- /*
+  The preview image for a tool's page: what X, Mastodon, LinkedIn, and others
+  show when someone shares the link. Logo, name, card text, who makes it, what
+  it runs on, and what it costs. Built from the entry, so there's nothing to
+  fill in. Sized to read on a phone. How it works: docs/website.md.
+  Takes { fm, title, body, slug }. Returns { src, alt }.
+*/ -}}
+{{- $fm := .fm -}}
+{{- $title := .title -}}
+{{- $regular := resources.Get "fonts/asap-regular.ttf" -}}
+{{- $bold := resources.Get "fonts/asap-bold.ttf" -}}
+{{- $condensed := resources.Get "fonts/asap-condensed-bold.ttf" -}}
+{{- $tags := $fm.tags | default slice -}}
+{{- $filters := slice -}}
+
+{{- /* What it is: the card text, or the summary's first sentence */ -}}
+{{- $card := $fm.card | default "" -}}
+{{- if not $card -}}
+  {{- $card = partial "summary.html" .body | replaceRE `\[([^\]]+)\]\([^)]*\)` "$1" | replaceRE "[`*]" "" -}}
+  {{- with findRESubmatch `^(.+?[.!?])(\s|$)` $card 1 }}{{ $card = index (index . 0) 1 }}{{ end -}}
+{{- end -}}
+{{- $card = strings.TrimSuffix "." $card -}}
+
+{{- /* Who makes it: people listed as creator, maker, founder, author, or
+     developer, else an organization listed as maker. Contributors and
+     maintainers aren't credited as makers. */ -}}
+{{- $makers := slice -}}
+{{- $countries := slice -}}
+{{- $people := partialCached "people-by-id.html" "x" -}}
+{{- with findRESubmatch `(?s)\n## People\n(.*?)(?:\n## |\z)` .body 1 -}}
+  {{- range findRESubmatch `(?m)^- (?:\[([^\]]+)\]\(([^)]*)\)|([^\[\n]+?)) - ((?i:co-)?(?i:creator|maker|founder|author|developer)\b|(?i:original|main|lead) (?:author|developer)\b)([^\n]*)` (index (index . 0) 1) -1 -}}
+    {{- if not (and (eq (index . 4) "author") (hasPrefix (index . 5) " of")) -}}
+      {{- $makers = $makers | append (or (index . 1) (index . 3)) -}}
+      {{- $from := "" -}}
+      {{- with index $people (printf "people/%s" (path.BaseName (index . 2))) }}{{ $from = .country | default "" }}{{ end -}}
+      {{- $countries = $countries | append $from -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+{{- if not $makers -}}
+  {{- with findRESubmatch `(?s)\n## Organizations\n(.*?)(?:\n## |\z)` .body 1 -}}
+    {{- range findRESubmatch `(?m)^- (?:\[([^\]]+)\]\([^)]*\)|([^\[\n]+?)) - maker\b` (index (index . 0) 1) -1 -}}
+      {{- $makers = $makers | append (or (index . 1) (index . 2)) -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+{{- /* The country, when every maker named is in the same one */ -}}
+{{- $country := "" -}}
+{{- if and (le (len $makers) 2) (eq (len (uniq $countries)) 1) }}{{ $country = index $countries 0 }}{{ end -}}
+{{- $country = index (dict "USA" "the USA" "United States" "the USA" "UK" "the UK" "United Kingdom" "the UK" "Netherlands" "the Netherlands") $country | default $country -}}
+{{- $by := "" -}}
+{{- with $makers -}}
+  {{- $by = index . 0 -}}
+  {{- if eq (len .) 2 }}{{ $by = printf "%s and %s" (index . 0) (index . 1) }}{{ end -}}
+  {{- if gt (len .) 2 }}{{ $by = printf "%s and others" (index . 0) }}{{ end -}}
+{{- end -}}
+
+{{- /* What it runs on and what it costs, from the tags. Left out for tools that are gone. */ -}}
+{{- $facts := slice -}}
+{{- $cost := slice -}}
+{{- if not (in $tags "eol") -}}
+  {{- $on := slice -}}
+  {{- range slice (slice "windows" "Windows") (slice "macos" "Mac") (slice "linux" "Linux") (slice "ios" "iPhone") (slice "ipados" "iPad") (slice "android" "Android") (slice "web" "the web") -}}
+    {{- if in $tags (index . 0) }}{{ $on = $on | append (index . 1) }}{{ end -}}
+  {{- end -}}
+  {{- with $on }}{{ $facts = $facts | append (printf "For %s" (delimit . ", " (cond (gt (len .) 2) ", and " " and "))) }}{{ end -}}
+  {{- range slice "free" "freemium" "paid" "open-source" -}}
+    {{- if in $tags . }}{{ $cost = $cost | append . }}{{ end -}}
+  {{- end -}}
+{{- end -}}
+{{- /* Layout. About 48 pixels, the space above the logo, between the header
+     (logo, name, card text) and the lines under it. The bottom row (tags and
+     markdown.here) sits lower: 30 pixels under it and more room above. Logos
+     are all the same size. With no logo and fewer lines, the header grows to
+     fill the space; with a logo and no lines, the card text goes under it. */ -}}
+{{- $top := 58 -}}
+{{- $bottom := 542 -}}
+{{- $extra := 14 -}}
+{{- $n := len $facts -}}
+{{- if $by }}{{ $n = add $n 1 }}{{ end -}}
+{{- $side := 240 -}}
+
+{{- /* Logo, on a white tile unless it's a full app icon or has a background of
+     its own, which gets rounded corners. Hugo can't draw an SVG, so those go
+     without. */ -}}
+{{- $x := 52 -}}
+{{- $id := printf "tools/%s" .slug -}}
+{{- $logo := false -}}
+{{- range slice "png" "jpg" }}{{ with resources.Get (printf "logos/%s.%s" $id .) }}{{ $logo = . }}{{ end }}{{ end -}}
+{{- with $logo -}}
+  {{- $x = add 52 $side 44 -}}
+  {{- $full := printf "%dx%d png Lanczos" $side $side -}}
+  {{- if in (resources.Get "logos/icons.json" | transform.Unmarshal) $id -}}
+    {{- $filters = $filters | append (images.Overlay (.Resize $full) 52 $top) -}}
+  {{- else if in (resources.Get "logos/filled.json" | transform.Unmarshal) $id -}}
+    {{- $mask := (resources.Get "images/logo-mask.png").Resize $full -}}
+    {{- $filters = $filters | append (images.Overlay (.Resize $full | images.Filter (images.Mask $mask)) 52 $top) -}}
+  {{- else -}}
+    {{- $inner := int (mul $side 0.8) -}}
+    {{- $pad := div (sub $side $inner) 2 -}}
+    {{- $filters = $filters | append (images.Overlay ((resources.Get "images/logo-tile.png").Resize $full) 52 $top) -}}
+    {{- $filters = $filters | append (images.Overlay (.Resize (printf "%dx%d png Lanczos" $inner $inner)) (add 52 $pad) (add $top $pad)) -}}
+  {{- end -}}
+{{- end -}}
+{{- $room := float (sub 1148 $x) -}}
+{{- $under := and $logo (eq $n 0) -}}
+{{- if not $logo }}{{ $side = index (slice 380 320 240) $n }}{{ end -}}
+
+{{- /* Name on one line, smaller if it's long; then the card text, as large as fits */ -}}
+{{- $size := index (slice 160.0 150.0 132.0) $n -}}
+{{- $w := partial "text-width.html" (dict "text" $title "font" "asap-condensed-bold" "size" $size) -}}
+{{- if gt $w $room }}{{ $size = math.Floor (div (mul $size $room) $w) }}{{ end -}}
+{{- $max := cond $logo 2 (index (slice 4 3 2) $n) -}}
+{{- $textRoom := cond $under 1096.0 $room -}}
+{{- $space := 24 -}}
+{{- $cardSize := 0 -}}
+{{- $lines := slice -}}
+{{- range slice 60 56 52 48 44 42 -}}
+  {{- if not $cardSize -}}
+    {{- $try := partial "wrap-text.html" (dict "text" $card "font" "asap-regular" "size" . "width" $textRoom) -}}
+    {{- $tall := add $size $space (mul (len $try) (add . 8)) -}}
+    {{- if or (eq . 42) (and (le (len $try) $max) (or $under (le $tall (add $side 22)))) -}}
+      {{- $cardSize = . -}}
+      {{- $lines = $try -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+{{- if gt (len $lines) $max -}}
+  {{- $last := index $lines (sub $max 1) | replaceRE `[,;:]?( (and|or|with|for|to|a|the|of|in))*$` "" -}}
+  {{- $lines = first (sub $max 1) $lines | append (printf "%s…" $last) -}}
+{{- end -}}
+{{- $step := add $cardSize 8 -}}
+{{- $height := cond $under $size (add $size $space (mul (len $lines) $step)) -}}
+{{- $y := int (math.Max 30 (sub (add $top (div $side 2)) (div $height 2))) -}}
+{{- $filters = $filters | append (images.Text $title (dict "font" $condensed "size" $size "color" "#ffffff" "x" $x "y" $y)) -}}
+{{- $y = int (add $y $size $space) -}}
+{{- if $under -}}
+  {{- $x = 52 -}}
+  {{- $y = int (sub (add $top $side (div (sub $bottom $top $side (mul (len $lines) $step)) 2)) 6) -}}
+{{- end -}}
+{{- range $lines -}}
+  {{- $filters = $filters | append (images.Text . (dict "font" $regular "size" $cardSize "color" "#a8c0b8" "x" $x "y" $y)) -}}
+  {{- $y = add $y $step -}}
+{{- end -}}
+
+{{- /* The maker and platforms, with equal gaps above and
+     between, and $extra more below. Text
+     is drawn from the top of its line, and capitals start about 0.22 of the
+     font size below that and are 0.69 tall. */ -}}
+{{- $bySize := 62.0 -}}
+{{- $factSize := cond (eq $n 1) 60.0 52.0 -}}
+{{- $ink := mul 0.69 $factSize (len $facts) -}}
+{{- if $by }}{{ $ink = add $ink (mul 0.69 $bySize) }}{{ end -}}
+{{- $gap := div (sub $bottom $extra $top $side $ink) (add $n 1.0) -}}
+{{- $y = add $top $side $gap -}}
+{{- with $by -}}
+  {{- $size := $bySize -}}
+  {{- $tail := "" -}}
+  {{- with $country }}{{ $tail = printf " from %s" . }}{{ end -}}
+  {{- $a := partial "text-width.html" (dict "text" "by " "font" "asap-regular" "size" $size) -}}
+  {{- $b := partial "text-width.html" (dict "text" . "font" "asap-bold" "size" $size) -}}
+  {{- $c := partial "text-width.html" (dict "text" $tail "font" "asap-regular" "size" $size) -}}
+  {{- /* Hugo drops the space at the start of the tail, so move it over by one */ -}}
+  {{- $space := partial "text-width.html" (dict "text" " " "font" "asap-regular" "size" $size) -}}
+  {{- $fit := math.Min 1 (div 1096.0 (add $a $b $c)) -}}
+  {{- $size = mul $size $fit -}}
+  {{- $line := int (sub $y (mul 0.22 $size)) -}}
+  {{- $filters = $filters | append (images.Text "by" (dict "font" $regular "size" $size "color" "#e8edeb" "x" 52 "y" $line)) -}}
+  {{- $filters = $filters | append (images.Text . (dict "font" $bold "size" $size "color" "#00ed64" "x" (int (add 52 (mul $a $fit))) "y" $line)) -}}
+  {{- with $tail -}}
+    {{- $filters = $filters | append (images.Text (strings.TrimLeft " " .) (dict "font" $regular "size" $size "color" "#e8edeb" "x" (int (add 52 (mul (add $a $b $space) $fit))) "y" $line)) -}}
+  {{- end -}}
+  {{- $y = add $y (mul 0.69 $bySize) $gap -}}
+{{- end -}}
+{{- range $facts -}}
+  {{- $fw := partial "text-width.html" (dict "text" . "font" "asap-regular" "size" $factSize) -}}
+  {{- $size := mul $factSize (math.Min 1 (div 1096.0 $fw)) -}}
+  {{- $filters = $filters | append (images.Text . (dict "font" $regular "size" $size "color" "#e8edeb" "x" 52 "y" (int (sub $y (mul 0.22 $size))))) -}}
+{{- end -}}
+
+{{- /* Cost tags at the bottom left, level with the markdown.here logo. Hugo
+     can't draw boxes, so each tag is a picture. */ -}}
+{{- $x = 52 -}}
+{{- range $cost -}}
+  {{- $tag := resources.Get (printf "images/tag-%s.png" .) -}}
+  {{- $filters = $filters | append (images.Overlay $tag $x $bottom) -}}
+  {{- $x = add $x $tag.Width 14 -}}
+{{- end -}}
+
+{{- $filters = $filters | append (images.Process "jpg q88") -}}
+{{- $image := resources.Get "images/share-card.png" | images.Filter $filters | resources.Copy (printf "images/tools/%s.jpg" .slug) -}}
+
+{{- /* The same facts in words, for screen readers */ -}}
+{{- $alt := printf "%s: %s." $title $card -}}
+{{- with $by }}{{ $alt = printf "%s By %s." $alt . }}{{ end -}}
+{{- range $facts }}{{ $alt = printf "%s %s." $alt . }}{{ end -}}
+{{- with $cost }}{{ $alt = printf "%s Tags: %s." $alt (delimit . ", ") }}{{ end -}}
+{{- return dict "src" $image.RelPermalink "alt" $alt -}}

@@ -1,0 +1,15 @@
+{{- /* Splits text into lines that fit a width in pixels. Takes { text, font,
+   size, width }, returns the lines. */ -}}
+{{- $lines := slice -}}
+{{- $line := "" -}}
+{{- range split .text " " -}}
+  {{- $try := strings.TrimSpace (printf "%s %s" $line .) -}}
+  {{- if and $line (gt (partial "text-width.html" (dict "text" $try "font" $.font "size" $.size)) $.width) -}}
+    {{- $lines = $lines | append $line -}}
+    {{- $line = . -}}
+  {{- else -}}
+    {{- $line = $try -}}
+  {{- end -}}
+{{- end -}}
+{{- with $line }}{{ $lines = $lines | append . }}{{ end -}}
+{{- return $lines -}}

@@ -1,0 +1,6 @@
+{{- /* Every person in references.json, by id, like people/brett-terpstra */ -}}
+{{- $people := dict -}}
+{{- range where (resources.Get "src/references/references.json" | transform.Unmarshal) "id" "like" `^people/` -}}
+  {{- $people = merge $people (dict .id .) -}}
+{{- end -}}
+{{- return $people -}}

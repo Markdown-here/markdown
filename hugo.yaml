@@ -43,8 +43,9 @@ module:
     - { source: references, target: assets/src/references }
     - { source: microsoft-atlassian, target: assets/src/microsoft-atlassian }
     - { source: history, target: assets/src/history }
-    # Logos that are full app icons get no white tile (scripts/logo_shapes.py)
-    - { source: media/logos, target: assets/logos, files: ["icons.json"] }
+    # Logos that are full app icons get no white tile (scripts/logo_shapes.py).
+    # Tool logos also go on the preview images (tool-image.html).
+    - { source: media/logos, target: assets/logos, files: ["icons.json", "filled.json", "tools/*.png", "tools/*.jpg"] }
     - { source: media, target: static/media, files: ["*.svg", "*.png", "*.jpg", "logos/*/*.svg", "logos/*/*.png", "logos/*/*.jpg", "people/*.jpg", "people/*.png"] }
 
 menu:

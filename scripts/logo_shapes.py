@@ -6,6 +6,10 @@ background, and the white tile shows in its corners. This script finds those
 icons (corners transparent, and a solid, roughly square shape) and writes their
 ids to media/logos/icons.json. The header leaves the white tile off for them.
 
+It also lists square logos with a colored background of their own (Obsidian's
+is black) in media/logos/filled.json. The preview images round their corners
+and leave the tile off.
+
 Run it after adding or replacing a PNG logo:
 
     python scripts/logo_shapes.py          # rewrite the list
@@ -24,6 +28,7 @@ from PIL import Image
 ROOT = Path(__file__).resolve().parent.parent
 LOGOS = ROOT / "media" / "logos"
 OUT = LOGOS / "icons.json"
+FILLED = LOGOS / "filled.json"
 
 # Pillow can't read SVGs, so list the ones that are full app icons by hand
 SVG_ICONS = ["resources/markdown-org", "tools/composer-md", "tools/dodeca",
@@ -81,20 +86,34 @@ def is_app_icon(path):
     return sum(hist[201:]) / (bw * bh) > 0.7
 
 
+def is_filled(path):
+    """True if every edge is solid and not white."""
+    with Image.open(path) as im:
+        im = im.convert("RGBA")
+    w, h = im.size
+    edge = [(x, y) for x in (1, w // 2, w - 2) for y in (1, h // 2, h - 2)
+            if (x, y) != (w // 2, h // 2)]
+    pixels = [im.getpixel(p) for p in edge]
+    return all(p[3] > 200 and min(p[:3]) < 235 for p in pixels)
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--check", action="store_true")
     args = ap.parse_args()
     ids = [f"{p.parent.name}/{p.stem}" for p in LOGOS.glob("*/*.png") if is_app_icon(p)]
     ids = sorted(ids + SVG_ICONS + ROUND_ICONS + FILLED_MARKS)
-    text = json.dumps(ids, indent=1) + "\n"
-    if args.check:
-        if not OUT.exists() or OUT.read_text(encoding="utf-8") != text:
+    filled = sorted(f"{p.parent.name}/{p.stem}" for p in LOGOS.glob("*/*.*")
+                    if p.suffix in (".png", ".jpg") and is_filled(p))
+    filled = [i for i in filled if i not in ids]
+    for out, found in ((OUT, ids), (FILLED, filled)):
+        text = json.dumps(found, indent=1) + "\n"
+        if not args.check:
+            out.write_text(text, encoding="utf-8", newline="\n")
+        elif not out.exists() or out.read_text(encoding="utf-8") != text:
             print("Out of date, run scripts/logo_shapes.py", file=sys.stderr)
             return 1
-    else:
-        OUT.write_text(text, encoding="utf-8", newline="\n")
-    print(f"OK: {len(ids)} app icons")
+    print(f"OK: {len(ids)} app icons, {len(filled)} with their own background")
     return 0
 
 

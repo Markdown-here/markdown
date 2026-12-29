@@ -1,0 +1,8 @@
+{{- /* The width in pixels of a line of text, to lay out preview images.
+   Takes { text, font, size }. site/assets/fonts/widths.json has each
+   character's width as a share of the font size. */ -}}
+{{- $widths := index (partialCached "font-widths.html" "x") .font -}}
+{{- $w := 0.0 -}}
+{{- range split .text "" -}}{{- $w = add $w (index $widths . | default 0.5) -}}{{- end -}}
+{{- $w = mul $w .size -}}
+{{- return $w -}}

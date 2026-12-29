@@ -1,0 +1,2 @@
+{{- $widths := resources.Get "fonts/widths.json" | transform.Unmarshal -}}
+{{- return $widths -}}

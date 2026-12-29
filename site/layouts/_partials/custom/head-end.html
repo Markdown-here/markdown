@@ -29,3 +29,8 @@
 {{- with $featured }}<style>{{ delimit . ", " | safeCSS }} { content: ""; display: inline-block; width: 0.8em; height: 0.8em; margin-left: 0.35em; vertical-align: -0.05em; background: var(--mdh-green); -webkit-mask: var(--mdh-star) center / contain no-repeat; mask: var(--mdh-star) center / contain no-repeat; }</style>{{ end }}
 {{- /* Lets Mastodon verify that this site belongs to the profile. Not visible on the page. */ -}}
 <link rel="me" href="https://mastodon.social/@markdown_here">
+{{- /* Describes a tool's preview image to screen readers */ -}}
+{{- with .Params.imageAlt }}
+<meta property="og:image:alt" content="{{ . }}">
+<meta name="twitter:image:alt" content="{{ . }}">
+{{- end }}
