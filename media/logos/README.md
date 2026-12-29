@@ -298,6 +298,7 @@ To add one, save it in its section's folder as `<slug>.svg`, `<slug>.png`, or `<
 | tangent-notes | <https://www.tangentnotes.com/favicon.svg> |
 | tape | <https://tape.a2n.dev/favicons/apple-touch-icon.png> |
 | telescopo | <https://www.telescopo.app/images/apple-touch-icon.png> |
+| tevli | <https://tevli.app/art/logo.png> |
 | textexpander | <https://textexpander.com/wp-content/themes/textexpander-web/images/icons/apple-touch-icon-180x180.png> |
 | texts |  |
 | the-markdown-editor | <https://themarkdowneditor.app/> |
