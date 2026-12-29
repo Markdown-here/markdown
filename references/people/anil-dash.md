@@ -43,11 +43,11 @@ tags:
 1. <https://www.anildash.com/about/>
 2. <https://www.linkedin.com/in/anildash>
 3. <https://www.anildash.com/>
+4. [The epic story of Markdown](../resources/epic-story-of-markdown-vergecast.md) - Video
 
 ## Products
 
 - [How Markdown Took Over the World](../resources/how-markdown-took-over-the-world.md) - Article
-- [The epic story of Markdown](../resources/epic-story-of-markdown-vergecast.md) - Video
 
 ## Positions
 
