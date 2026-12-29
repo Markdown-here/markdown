@@ -25556,6 +25556,35 @@
     "path": "references/tools/wordmark.md"
   },
   {
+    "type": "Technology",
+    "slug": "words",
+    "card": "Renders Markdown as it streams in, like AI replies.",
+    "title": "Words",
+    "aliases": [
+      "@pierre/words"
+    ],
+    "url": "https://diffs.com/words",
+    "github_id": "pierrecomputer/pierre",
+    "organizations": [],
+    "people": [],
+    "integrations": [],
+    "state": "active",
+    "featured": false,
+    "source": "https://diffs.com/words",
+    "added": "2026-12-28",
+    "updated": "2026-12-28",
+    "tags": [
+      "tool",
+      "library",
+      "renderer",
+      "web",
+      "free",
+      "open-source"
+    ],
+    "id": "tools/words",
+    "path": "references/tools/words.md"
+  },
+  {
     "type": "App",
     "slug": "wrangle",
     "card": "Free Mac Markdown editor for work with AI agents.",

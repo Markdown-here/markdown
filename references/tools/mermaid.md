@@ -98,6 +98,7 @@ These render Mermaid diagrams:
 - [The Markdown Editor](the-markdown-editor.md)
 - [VB Notes](vb-notes.md)
 - [Verso Writer](verso-writer.md)
+- [Words](words.md)
 - [Writer Computer](writer-computer.md)
 - [WriterMD](writermd.md)
 - [WriteRoom](writeroom.md)
