@@ -1520,7 +1520,9 @@
     "source": "tools/words",
     "added": "2026-12-28",
     "updated": "2026-12-28",
-    "people": [],
+    "people": [
+      "ian-ownbey"
+    ],
     "tags": [
       "company",
       "open-source"
@@ -5775,6 +5777,33 @@
     "id": "people/ian-chen",
     "title": "Ian Chen",
     "path": "references/people/ian-chen.md"
+  },
+  {
+    "type": "Person",
+    "first_name": "Ian",
+    "last_name": "Ownbey",
+    "aliases": [],
+    "slug": "ian-ownbey",
+    "card": "Co-founder of Pierre, the company that makes Words.",
+    "image": "/media/people/ian-ownbey.jpg",
+    "linkedin_id": "ian-ownbey-4aa5ba117",
+    "city": "New York",
+    "province": "New York",
+    "country": "USA",
+    "state": "active",
+    "featured": false,
+    "source": "organizations/pierre-computer-company",
+    "added": "2026-12-28",
+    "updated": "2026-12-28",
+    "organizations": [
+      "pierre-computer-company"
+    ],
+    "tags": [
+      "founder"
+    ],
+    "id": "people/ian-ownbey",
+    "title": "Ian Ownbey",
+    "path": "references/people/ian-ownbey.md"
   },
   {
     "type": "Person",

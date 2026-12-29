@@ -22,7 +22,7 @@ source: tools/words
 added: 2026-12-28
 updated: 2026-12-28
 people:
-  - 
+  - ian-ownbey
 tags:
   - company
   - open-source
@@ -36,7 +36,11 @@ Software company in San Francisco, founded in 2023, that makes [Words](../tools/
 
 ## Quotes
 
+> Pierre Computer Company, Inc. is a software company that produces low level, composable product infrastructure for machine work.
 >
+> We're building [code.storage](https://code.storage).
+>
+> From [1]
 
 ## References
 
@@ -50,7 +54,7 @@ Software company in San Francisco, founded in 2023, that makes [Words](../tools/
 
 ## People
 
-- 
+- [Ian Ownbey](../people/ian-ownbey.md) - co-founder
 
 ## Notes
 

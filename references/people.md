@@ -130,6 +130,7 @@ People who shape, teach, or build for Markdown. 315 entries, last updated 2026-1
 | [Hilthart Pedersen](people/hilthart-pedersen.md) | Person | active | `#developer` | <https://h3p.me> |
 | [Hust Gock](people/hust-gock.md) | Person | active | `#developer` |  |
 | [Ian Chen](people/ian-chen.md) | Person | active | `#developer` | <https://www.linkedin.com/in/ianchen83/> |
+| [Ian Ownbey](people/ian-ownbey.md) | Person | active | `#founder` |  |
 | [Ian Shen](people/ian-shen.md) | Person | active | `#developer` `#writer` | <https://github.com/2b3pro> |
 | [Iko](people/iko.md) | Person | active | `#developer` `#maintainer` `#designer` | <https://www.ateliereffe.com/> |
 | [Ina Tang](people/ina-tang.md) | Person | active | `#developer` | <https://i7t5.com> |
