@@ -8,10 +8,11 @@ slug: shida-li
 card: Co-founder and CTO of Obsidian, for Markdown notes.
 url: https://obsidian.md/about
 image: /media/people/shida-li.jpg
+country: Canada
 state: active
 source: https://www.noteapps.ca/
 added: 2026-11-29
-updated: 2026-12-27
+updated: 2026-12-29
 organizations:
   - university-of-waterloo
 tags:

@@ -9,10 +9,11 @@ card: Co-founder of Obsidian, a Markdown notes app.
 url: https://ericaxu.com/
 email: iam@ericaxu.com
 image: /media/people/erica-xu.jpg
+country: Canada
 state: active
 source: https://www.noteapps.ca/
 added: 2026-11-29
-updated: 2026-12-27
+updated: 2026-12-29
 organizations:
   - university-of-waterloo
 tags:
