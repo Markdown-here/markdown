@@ -1,0 +1,53 @@
+---
+type: Organization
+slug: pierre-computer-company
+card: Makes Words, a library for streaming Markdown.
+title: Pierre Computer Company
+aliases:
+  - Pierre
+  - The Pierre Computer Co.
+  - Pierre Computer Company, Inc.
+url: https://pierre.computer/
+email: pierre@pierre.co
+github_id: pierredotco
+x_id: pierrecomputer
+discord: https://discord.com/invite/pierre
+state: active
+featured: no
+source: tools/words
+added: 2026-12-28
+updated: 2026-12-28
+people:
+  - 
+tags:
+  - company
+  - open-source
+---
+
+# Pierre Computer Company
+
+## Summary
+
+Software company that makes [Words](../tools/words.md), an open source library that renders Markdown as it streams in. Its main product is Code Storage, a Git hosting service for apps and AI agents that need to store a lot of code. It also makes Diffs, an open source library for showing code changes. [1] [2] [3]
+
+## Quotes
+
+>
+
+## References
+
+1. <https://pierre.computer/>
+2. [Code Storage](https://code.storage/)
+3. [Open source code](https://github.com/pierrecomputer) on GitHub
+
+## Products
+
+- [Words](../tools/words.md) - Technology
+
+## People
+
+- 
+
+## Notes
+
+-

@@ -8,7 +8,7 @@ aliases:
 url: https://diffs.com/words
 github_id: pierrecomputer/pierre
 organizations:
-  - 
+  - pierre-computer-company
 people:
   - 
 integrations:
@@ -50,7 +50,7 @@ It supports [CommonMark](../resources/commonmark-spec.md) and [GitHub Flavored M
 
 ## Organizations
 
-- The Pierre Computer Co. - maker
+- [Pierre Computer Company](../organizations/pierre-computer-company.md) - maker
 
 ## Notes
 

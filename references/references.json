@@ -1498,6 +1498,34 @@
   },
   {
     "type": "Organization",
+    "slug": "pierre-computer-company",
+    "card": "Makes Words, a library for streaming Markdown.",
+    "title": "Pierre Computer Company",
+    "aliases": [
+      "Pierre",
+      "The Pierre Computer Co.",
+      "Pierre Computer Company, Inc."
+    ],
+    "url": "https://pierre.computer/",
+    "email": "pierre@pierre.co",
+    "github_id": "pierredotco",
+    "x_id": "pierrecomputer",
+    "discord": "https://discord.com/invite/pierre",
+    "state": "active",
+    "featured": false,
+    "source": "tools/words",
+    "added": "2026-12-28",
+    "updated": "2026-12-28",
+    "people": [],
+    "tags": [
+      "company",
+      "open-source"
+    ],
+    "id": "organizations/pierre-computer-company",
+    "path": "references/organizations/pierre-computer-company.md"
+  },
+  {
+    "type": "Organization",
     "slug": "ramarya",
     "card": "Publishes VB Notes, a notes app that keeps plain Markdown files.",
     "title": "Ramarya Technologies",
@@ -25565,7 +25593,9 @@
     ],
     "url": "https://diffs.com/words",
     "github_id": "pierrecomputer/pierre",
-    "organizations": [],
+    "organizations": [
+      "pierre-computer-company"
+    ],
     "people": [],
     "integrations": [],
     "state": "active",
