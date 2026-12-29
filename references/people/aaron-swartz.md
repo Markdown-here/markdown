@@ -35,7 +35,7 @@ tags:
 
 1. [Wikipedia](https://en.wikipedia.org/wiki/Aaron_Swartz)
 2. [Aaron Swartz in 2011](https://commons.wikimedia.org/wiki/File:Aaron_Swartz_in_2011.jpg), Wikimedia Commons
-3. [Post on X](https://x.com/gruber/status/2119465900826918992) - Post, by [John Gruber](john-gruber.md), X, 2026-11-08
+3. [Post on X](https://x.com/gruber/status/2119465900826918992), by [John Gruber](john-gruber.md), 2026-11-08
 4. [Daring Fireball: Markdown](https://daringfireball.net/projects/markdown/)
 
 ## Products
