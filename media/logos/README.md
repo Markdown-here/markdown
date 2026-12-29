@@ -148,6 +148,7 @@ To add one, save it in its section's folder as `<slug>.svg`, `<slug>.png`, or `<
 | leif |  |
 | lembar | <https://github.com/zidniryi/lembar/blob/main/src-tauri/icons/icon.png> |
 | lettera |  |
+| librepaper | <https://github.com/LibrePaper/librepaper/blob/main/desktop/icons/icon.png> |
 | lobster-js |  |
 | localeditor | <https://localeditor.app/assets/localeditor-icon-256.png> |
 | locus |  |

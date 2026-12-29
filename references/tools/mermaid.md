@@ -10,7 +10,7 @@ state: active
 featured: no
 source: personal use
 added: 2026-11-22
-updated: 2026-12-28
+updated: 2026-12-29
 organizations:
   - 
 people:
@@ -59,6 +59,7 @@ These render Mermaid diagrams:
 - [HermesMarkdown](hermesmarkdown.md)
 - [JotBird](../resources/jotbird.md)
 - [KeenWrite](keenwrite.md)
+- [LibrePaper](librepaper.md)
 - [MacMD Viewer](macmd-viewer.md)
 - [Markdific](markdific.md)
 - [Markdown Editor & MD Viewer](mdvedit.md)
