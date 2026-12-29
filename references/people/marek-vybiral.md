@@ -10,7 +10,6 @@ url: https://marekv.com/
 image: /media/people/marek-vybiral.jpg
 github_id: marek-vybiral
 linkedin_id: marek-vybiral
-x_id: marek_vybiral
 producthunt: https://www.producthunt.com/@marek_vybiral
 hackernews: https://news.ycombinator.com/user?id=SiNTEx
 city: Prague
@@ -19,7 +18,7 @@ country: Czechia
 state: active
 source: tools/kanwas
 added: 2026-12-12
-updated: 2026-12-27
+updated: 2026-12-29
 organizations:
   - 
 tags:
@@ -42,9 +41,8 @@ Software engineer and founder in Prague. [1] Co-founder of [Kanwas](../tools/kan
 1. <https://marekv.com/>
 2. <https://github.com/marek-vybiral>
 3. <https://www.linkedin.com/in/marek-vybiral>
-4. <https://x.com/marek_vybiral>
-5. [Product Hunt](https://www.producthunt.com/@marek_vybiral)
-6. [Hacker News](https://news.ycombinator.com/user?id=SiNTEx)
+4. [Product Hunt](https://www.producthunt.com/@marek_vybiral)
+5. [Hacker News](https://news.ycombinator.com/user?id=SiNTEx)
 
 ## Products
 

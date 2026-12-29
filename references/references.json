@@ -7469,7 +7469,6 @@
     "image": "/media/people/marek-vybiral.jpg",
     "github_id": "marek-vybiral",
     "linkedin_id": "marek-vybiral",
-    "x_id": "marek_vybiral",
     "producthunt": "https://www.producthunt.com/@marek_vybiral",
     "hackernews": "https://news.ycombinator.com/user?id=SiNTEx",
     "city": "Prague",
@@ -7478,7 +7477,7 @@
     "state": "active",
     "source": "tools/kanwas",
     "added": "2026-12-12",
-    "updated": "2026-12-27",
+    "updated": "2026-12-29",
     "organizations": [],
     "tags": [
       "founder",
@@ -24030,7 +24029,6 @@
     "aliases": [],
     "url": "https://b3log.org/siyuan/en/",
     "github_id": "siyuan-note/siyuan",
-    "x_id": "b3logos",
     "organizations": [
       "yunnan-liandi-technology"
     ],
@@ -24039,7 +24037,7 @@
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-40/",
     "added": "2026-11-29",
-    "updated": "2026-12-27",
+    "updated": "2026-12-29",
     "tags": [
       "tool",
       "notes",

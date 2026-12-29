@@ -7,7 +7,6 @@ aliases:
   - 
 url: https://b3log.org/siyuan/en/
 github_id: siyuan-note/siyuan
-x_id: b3logos
 organizations:
   - yunnan-liandi-technology
 people:
@@ -17,7 +16,7 @@ integrations:
 state: active
 source: https://md-handbook.com/blog/markdown-link-no-40/
 added: 2026-11-29
-updated: 2026-12-27
+updated: 2026-12-29
 tags:
   - tool
   - notes
@@ -36,7 +35,7 @@ tags:
 
 Note-taking and personal knowledge app that keeps your notes on your own device. The editor is block-based Markdown, shown as you type: every paragraph, heading, or list item is a block you can reference, embed, or link from another note, with links working both ways. It also has database tables, flashcards with spaced repetition, PDF annotation, and export to Markdown, PDF, Word, and HTML. [1] [2]
 
-Most features are free, even for commercial use. A one-time PRO purchase adds sync and backup to your own S3 or WebDAV storage, and a subscription adds SiYuan's own cloud sync and storage. [2] [4]
+Most features are free, even for commercial use. A one-time PRO purchase adds sync and backup to your own S3 or WebDAV storage, and a subscription adds SiYuan's own cloud sync and storage. [2] [3]
 
 ## Quotes
 
@@ -46,16 +45,15 @@ Most features are free, even for commercial use. A one-time PRO purchase adds sy
 
 > SiYuan is a privacy-first personal knowledge management system, support fine-grained block-level reference and Markdown WYSIWYG.
 >
-> From [6]
+> From [5]
 
 ## References
 
 1. <https://b3log.org/siyuan/en/>
 2. <https://github.com/siyuan-note/siyuan>
-3. <https://x.com/b3logos>
-4. [Pricing](https://b3log.org/siyuan/en/pricing.html)
-5. [LiuYun](https://liuyun.io/) - SiYuan's English discussion forum
-6. [Google Play](https://play.google.com/store/apps/details?id=org.b3log.siyuan)
+3. [Pricing](https://b3log.org/siyuan/en/pricing.html)
+4. [LiuYun](https://liuyun.io/) - SiYuan's English discussion forum
+5. [Google Play](https://play.google.com/store/apps/details?id=org.b3log.siyuan)
 
 ## Organizations
 
