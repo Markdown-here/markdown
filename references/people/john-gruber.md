@@ -8,6 +8,7 @@ slug: john-gruber
 url: https://daringfireball.net/
 image: /media/people/john-gruber.jpg
 x_id: gruber
+bsky_id: gruber.foo
 mastodon: https://mastodon.social/@gruber
 state: active
 featured: yes
