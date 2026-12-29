@@ -13,6 +13,9 @@ github_id: pierredotco
 linkedin_id: pierrecomputer
 x_id: pierrecomputer
 discord: https://discord.com/invite/pierre
+city: San Francisco
+province: California
+country: USA
 state: active
 featured: no
 source: tools/words
@@ -29,7 +32,7 @@ tags:
 
 ## Summary
 
-Software company, founded in 2023, that makes [Words](../tools/words.md), an open source library that renders Markdown as it streams in. Its main product is Code Storage, a Git hosting service for apps and AI agents that need to store a lot of code. It also makes Diffs, an open source library for showing code changes. [1] [2] [3]
+Software company in San Francisco, founded in 2023, that makes [Words](../tools/words.md), an open source library that renders Markdown as it streams in. Its main product is Code Storage, a Git hosting service for apps and AI agents that need to store a lot of code. It also makes Diffs, an open source library for showing code changes. [1] [2] [3]
 
 ## Quotes
 
