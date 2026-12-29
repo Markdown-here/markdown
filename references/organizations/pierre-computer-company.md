@@ -23,6 +23,7 @@ added: 2026-12-28
 updated: 2026-12-28
 people:
   - ian-ownbey
+  - jacob-thornton
 tags:
   - company
   - open-source
@@ -47,6 +48,7 @@ Software company in San Francisco, founded in 2023, that makes [Words](../tools/
 1. <https://pierre.computer/>
 2. [Code Storage](https://code.storage/)
 3. [Open source code](https://github.com/pierrecomputer) on GitHub
+4. [Jacob Thornton](https://www.ycombinator.com/founders/jacob-thornton), Y Combinator
 
 ## Products
 
@@ -55,6 +57,7 @@ Software company in San Francisco, founded in 2023, that makes [Words](../tools/
 ## People
 
 - [Ian Ownbey](../people/ian-ownbey.md) - co-founder
+- [Jacob Thornton](../people/jacob-thornton.md) - CEO and co-founder [4]
 
 ## Notes
 

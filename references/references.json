@@ -1521,7 +1521,8 @@
     "added": "2026-12-28",
     "updated": "2026-12-28",
     "people": [
-      "ian-ownbey"
+      "ian-ownbey",
+      "jacob-thornton"
     ],
     "tags": [
       "company",
@@ -6012,6 +6013,38 @@
     "id": "people/jaap-karssenberg",
     "title": "Jaap Karssenberg",
     "path": "references/people/jaap-karssenberg.md"
+  },
+  {
+    "type": "Person",
+    "first_name": "Jacob",
+    "last_name": "Thornton",
+    "aliases": [
+      "fat"
+    ],
+    "slug": "jacob-thornton",
+    "card": "CEO of Pierre, the company that makes Words.",
+    "image": "/media/people/jacob-thornton.jpg",
+    "github_id": "fat",
+    "linkedin_id": "jacob-thornton-13a6a5162",
+    "x_id": "fat",
+    "city": "Oakland",
+    "province": "California",
+    "country": "USA",
+    "state": "active",
+    "featured": false,
+    "source": "organizations/pierre-computer-company",
+    "added": "2026-12-28",
+    "updated": "2026-12-28",
+    "organizations": [
+      "pierre-computer-company"
+    ],
+    "tags": [
+      "founder",
+      "developer"
+    ],
+    "id": "people/jacob-thornton",
+    "title": "Jacob Thornton",
+    "path": "references/people/jacob-thornton.md"
   },
   {
     "type": "Person",
