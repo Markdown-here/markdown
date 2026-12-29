@@ -1,7 +1,8 @@
-{{- /* Footer credit, as for slides and handouts. On course pages the link
-   opens that page's own source file on GitHub; elsewhere, the repo.
+{{- /* Footer credit, as for slides and handouts. On course pages the GitHub
+   link opens that page's own source file on GitHub; elsewhere, the repo.
    Below it: the site's own social accounts (X is its icon alone, since the
-   name would repeat it), what the site is built with, and where it is hosted. */ -}}
+   name would repeat it), what the site is built with, where it is hosted,
+   and the GitHub link. */ -}}
 {{- $page := .context -}}
 {{- $href := site.Params.repo -}}
 {{- with $page -}}
@@ -13,7 +14,7 @@
   {{- end -}}
 {{- end -}}
 <div class="hx:text-sm">
-  Made in Markdown by a human with oodles of help from <a class="hx:underline" href="https://claude.ai" target="_blank" rel="noopener">Claude</a>. To contribute, use <a class="hx:underline" href="{{ $href }}" target="_blank" rel="noopener">GitHub</a>.
+  Made in Markdown by a human with oodles of help from <a class="hx:underline" href="https://claude.ai" target="_blank" rel="noopener">Claude</a>.
   <div class="hx:mt-2">
     Follow on
     {{ range $i, $a := slice
@@ -33,5 +34,8 @@
   </div>
   <div class="hx:mt-2">
     Hosted on <a class="hx:underline" href="{{ "tools/github-pages/" | relURL }}">GitHub Pages</a>.
+  </div>
+  <div class="hx:mt-2">
+    Contribute via <a class="hx:underline" href="{{ $href }}" target="_blank" rel="noopener">GitHub</a>.
   </div>
 </div>
