@@ -100,6 +100,8 @@
   /* Without min-width: 0 the text keeps its full width and runs over the picture;
      with it, text that still doesn't fit wraps inside its own column */
   .content .mdh-head-top .mdh-links .mdh-link-text { min-width: 0; }
+  /* Long LinkedIn names are cut with … to stay beside the picture */
+  .content .mdh-head-top .mdh-links a.mdh-link-trim .mdh-link-text { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 }
 @media (max-width: 380px) {
   .content .mdh-head-top .mdh-link-rated { font-size: 0.9em; gap: 0.4em; }

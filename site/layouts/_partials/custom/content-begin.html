@@ -109,11 +109,14 @@
          so they start below it (class mdh-link-long). Text of 15 to 20 characters
          gets slightly smaller type there (class mdh-link-snug) */ -}}
     {{- $long := or (eq . ($.Params.mastodon | default "")) (gt (strings.RuneCount $text) 20) -}}
-    {{- $link := printf `<a href="%s"%s target="_blank" rel="noopener">%s<span class="mdh-link-text">%s</span></a>` . (cond $long ` class="mdh-link-long"` (cond (ge (strings.RuneCount $text) 15) ` class="mdh-link-snug"` "")) (partial "social-icon.html" (dict "url" . "any" true "kind" (cond (eq . ($.Params.mastodon | default "")) "mastodon" (cond (eq . ($.Params.pixelfed | default "")) "pixelfed" (cond (eq . ($.Params.fluxer | default "")) "fluxer" ""))))) $text -}}
+    {{- /* A LinkedIn name of 15 characters or more is cut with … on a phone when there
+         isn't room beside the picture (class mdh-link-trim), so it never drops below */ -}}
+    {{- $trim := and (strings.Contains . "linkedin.com/") (ge (strings.RuneCount $text) 15) -}}
+    {{- $link := printf `<a href="%s"%s target="_blank" rel="noopener">%s<span class="mdh-link-text">%s</span></a>` . (cond $trim ` class="mdh-link-snug mdh-link-trim"` (cond $long ` class="mdh-link-long"` (cond (ge (strings.RuneCount $text) 15) ` class="mdh-link-snug"` ""))) (partial "social-icon.html" (dict "url" . "any" true "kind" (cond (eq . ($.Params.mastodon | default "")) "mastodon" (cond (eq . ($.Params.pixelfed | default "")) "pixelfed" (cond (eq . ($.Params.fluxer | default "")) "fluxer" ""))))) $text -}}
     {{- with $rating }}{{ $link = printf `<span class="mdh-link-rated">%s<span aria-label="rated %s out of 5">%s</span></span>` $link (strings.TrimSuffix "*" .) . }}{{ end -}}
     {{- /* The entry's own site, store links, email and long links get their own full-width row
          under the photo or logo (see below) */ -}}
-    {{- if or $long $rating (eq . $appStore) (eq . ($.Params.url | default "")) (hasPrefix . "mailto:") }}{{ $wide = $wide | append $link }}{{ $wideShort = $wideShort | append (not $long) }}{{ else }}{{ $links = $links | append $link }}{{ end -}}
+    {{- if or $long $rating (eq . $appStore) (eq . ($.Params.url | default "")) (hasPrefix . "mailto:") }}{{ $wide = $wide | append $link }}{{ $wideShort = $wideShort | append (or $trim (not $long)) }}{{ else }}{{ $links = $links | append $link }}{{ end -}}
     {{- $all = $all | append $link -}}
     {{- /* On phones a long website address starts below the logo. The store link would
          follow it down and leave an empty space, so it gets a phone-only copy beside
