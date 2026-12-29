@@ -7,13 +7,14 @@ aliases:
 slug: john-gruber
 url: https://daringfireball.net/
 image: /media/people/john-gruber.jpg
+x_id: gruber
 state: active
 featured: yes
 featured_order: 1
 tagline: Creator of Markdown
 source: personal use
 added: 2026-11-22
-updated: 2026-12-26
+updated: 2026-12-28
 organizations:
   - 
 tags:
