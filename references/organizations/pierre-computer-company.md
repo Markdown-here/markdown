@@ -10,6 +10,7 @@ aliases:
 url: https://pierre.computer/
 email: pierre@pierre.co
 github_id: pierredotco
+linkedin_id: pierrecomputer
 x_id: pierrecomputer
 discord: https://discord.com/invite/pierre
 state: active
