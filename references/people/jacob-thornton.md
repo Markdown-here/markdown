@@ -46,6 +46,10 @@ CEO and co-founder of [Pierre Computer Company](../organizations/pierre-computer
 
 - CEO, [Pierre Computer Company](../organizations/pierre-computer-company.md), 2023 to present
 
+## People
+
+- [Ian Ownbey](ian-ownbey.md) - Pierre co-founder
+
 ## Organizations
 
 - [Pierre Computer Company](../organizations/pierre-computer-company.md) - CEO and co-founder

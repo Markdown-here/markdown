@@ -41,6 +41,10 @@ Co-founder of [Pierre Computer Company](../organizations/pierre-computer-company
 
 - Co-founder, [Pierre Computer Company](../organizations/pierre-computer-company.md)
 
+## People
+
+- [Jacob Thornton](jacob-thornton.md) - Pierre co-founder and CEO
+
 ## Organizations
 
 - [Pierre Computer Company](../organizations/pierre-computer-company.md) - co-founder
