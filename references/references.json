@@ -12748,6 +12748,30 @@
     "path": "references/resources/md-handbook.md"
   },
   {
+    "type": "Article",
+    "slug": "move-markdown-notes-between-linux-machines",
+    "card": "Move Markdown notes with rsync and fix broken links.",
+    "title": "How to Move Markdown Notes Between Linux Machines",
+    "url": "https://www.tecmint.com/move-markdown-notes-between-linux-machines/",
+    "people": [],
+    "organizations": [],
+    "date": "2026-12-28",
+    "state": "active",
+    "best_for": "authoring",
+    "source": "https://www.tecmint.com/move-markdown-notes-between-linux-machines/",
+    "added": "2026-12-28",
+    "updated": "",
+    "tags": [
+      "article",
+      "tutorial",
+      "linux",
+      "free"
+    ],
+    "featured": false,
+    "id": "resources/move-markdown-notes-between-linux-machines",
+    "path": "references/resources/move-markdown-notes-between-linux-machines.md"
+  },
+  {
     "type": "Resource",
     "slug": "open-knowledge-format",
     "card": "Spec for knowledge kept as a folder of Markdown files.",
