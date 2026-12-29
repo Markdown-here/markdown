@@ -97,6 +97,7 @@
   {{- $urls = $uniq -}}
   {{- $links := slice -}}
   {{- $wide := slice -}}
+  {{- $wideShort := slice -}}
   {{- $phoneFirst := "" -}}
   {{- $all := slice -}}
   {{- /* The entry's own site shows just its domain; the link keeps the full URL */ -}}
@@ -112,7 +113,7 @@
     {{- with $rating }}{{ $link = printf `<span class="mdh-link-rated">%s<span aria-label="rated %s out of 5">%s</span></span>` $link (strings.TrimSuffix "*" .) . }}{{ end -}}
     {{- /* The entry's own site, store links, email and long links get their own full-width row
          under the photo or logo (see below) */ -}}
-    {{- if or $long $rating (eq . $appStore) (eq . ($.Params.url | default "")) (hasPrefix . "mailto:") }}{{ $wide = $wide | append $link }}{{ else }}{{ $links = $links | append $link }}{{ end -}}
+    {{- if or $long $rating (eq . $appStore) (eq . ($.Params.url | default "")) (hasPrefix . "mailto:") }}{{ $wide = $wide | append $link }}{{ $wideShort = $wideShort | append (not $long) }}{{ else }}{{ $links = $links | append $link }}{{ end -}}
     {{- $all = $all | append $link -}}
     {{- /* On phones a long website address starts below the logo. The store link would
          follow it down and leave an empty space, so it gets a phone-only copy beside
@@ -141,6 +142,29 @@
   {{- $pic := or $logo .Params.image $initials -}}
   {{- /* Without a photo or logo, all links share one row, as before */ -}}
   {{- if not $pic }}{{ $links = $all }}{{ $wide = slice }}{{ end -}}
+  {{- /* On phones a long link starts below the picture and takes the links after it
+       down too, leaving an empty space. Short ones that fit (two rows beside a logo,
+       three beside a photo) get a phone-only copy above the first long link, and
+       the original shows on wider screens only */ -}}
+  {{- if and $pic (in $wideShort false) -}}
+    {{- $room := sub (cond (ne $logo "") 2 3) (len $links) (cond (ne $phoneFirst "") 1 0) -}}
+    {{- $above := slice -}}
+    {{- $below := slice -}}
+    {{- $moved := slice -}}
+    {{- range $i, $link := $wide -}}
+      {{- if and (not $below) (index $wideShort $i) -}}
+        {{- $above = $above | append $link -}}
+        {{- if not (strings.Contains $link "mdh-desktop-only") }}{{ $room = sub $room 1 }}{{ end -}}
+      {{- else if and (index $wideShort $i) (gt $room 0) (not (strings.Contains $link "mdh-desktop-only")) -}}
+        {{- $moved = $moved | append (printf `<span class="mdh-phone-only">%s</span>` $link) -}}
+        {{- $below = $below | append (printf `<span class="mdh-desktop-only">%s</span>` $link) -}}
+        {{- $room = sub $room 1 -}}
+      {{- else -}}
+        {{- $below = $below | append $link -}}
+      {{- end -}}
+    {{- end -}}
+    {{- $wide = $above | append $moved | append $below -}}
+  {{- end -}}
   {{- if or $links $pic }}
   {{- /* Two links beside a photo get a row each, with the tags lower down, so the
        text fills the height of the photo */}}
