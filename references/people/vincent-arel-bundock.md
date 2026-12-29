@@ -12,6 +12,8 @@ image: /media/people/vincent-arel-bundock.jpg
 github_id: vincentarelbundock
 x_id: VincentAB
 linkedin_id: vincent-arel-bundock-76439a280
+bsky_id: vincentab.bsky.social
+mastodon: https://fosstodon.org/@vincentab
 city: Montréal
 country: Canada
 state: active
@@ -42,7 +44,9 @@ tags:
 4. <https://github.com/vincentarelbundock>
 5. <https://x.com/VincentAB>
 6. [LinkedIn](https://www.linkedin.com/in/vincent-arel-bundock-76439a280/)
-7. [Post on X](https://x.com/VincentAB/status/2119891977118306671), by Vincent Arel-Bundock, 2026-11-09
+7. <https://bsky.app/profile/vincentab.bsky.social>
+8. <https://fosstodon.org/@vincentab>
+9. [Post on X](https://x.com/VincentAB/status/2119891977118306671), by Vincent Arel-Bundock, 2026-11-09
 
 ## Products
 
