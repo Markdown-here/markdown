@@ -1,8 +1,7 @@
 {{- /* Footer credit, as for slides and handouts. On course pages the link
    opens that page's own source file on GitHub; elsewhere, the repo.
-   Below it: what the site is built with, and where it is hosted.
-   Last, the site's own social accounts. X is
-   its icon alone, since the name would repeat it. */ -}}
+   Below it: the site's own social accounts (X is its icon alone, since the
+   name would repeat it), what the site is built with, and where it is hosted. */ -}}
 {{- $page := .context -}}
 {{- $href := site.Params.repo -}}
 {{- with $page -}}
@@ -16,12 +15,6 @@
 <div class="hx:text-sm">
   Made in Markdown by a human with oodles of help from <a class="hx:underline" href="https://claude.ai" target="_blank" rel="noopener">Claude</a>. To contribute, use <a class="hx:underline" href="{{ $href }}" target="_blank" rel="noopener">GitHub</a>.
   <div class="hx:mt-2">
-    Built with <a class="hx:underline" href="{{ "tools/hugo/" | relURL }}">Hugo</a>, <a class="hx:underline" href="https://github.com/imfing/hextra" target="_blank" rel="noopener">Hextra</a>, <a class="hx:underline" href="{{ "tools/marp/" | relURL }}">Marp</a>, and <a class="hx:underline" href="{{ "tools/mermaid/" | relURL }}">Mermaid</a>.
-  </div>
-  <div class="hx:mt-2">
-    Hosted on <a class="hx:underline" href="{{ "tools/github-pages/" | relURL }}">GitHub Pages</a>.
-  </div>
-  <div class="hx:mt-2">
     Follow on
     {{ range $i, $a := slice
       (dict "name" "Instagram" "url" "https://www.instagram.com/markdown.here/")
@@ -34,5 +27,11 @@
     {{- if eq .name "X" }}<span style="white-space: nowrap">and <a href="{{ .url }}" target="_blank" rel="me noopener">{{ $icon }}</a></span>
     {{- else }}<span style="white-space: nowrap">{{ $icon }}<a class="hx:underline" href="{{ .url }}" target="_blank" rel="me noopener">{{ .name }}</a></span>{{ end }}
     {{- end }}
+  </div>
+  <div class="hx:mt-2">
+    Built with <a class="hx:underline" href="{{ "tools/hugo/" | relURL }}">Hugo</a>, <a class="hx:underline" href="https://github.com/imfing/hextra" target="_blank" rel="noopener">Hextra</a>, <a class="hx:underline" href="{{ "tools/marp/" | relURL }}">Marp</a>, and <a class="hx:underline" href="{{ "tools/mermaid/" | relURL }}">Mermaid</a>.
+  </div>
+  <div class="hx:mt-2">
+    Hosted on <a class="hx:underline" href="{{ "tools/github-pages/" | relURL }}">GitHub Pages</a>.
   </div>
 </div>

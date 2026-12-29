@@ -223,6 +223,8 @@ div:has(> .mdh-hero) { align-items: center; max-width: 48rem; margin-inline: aut
   background-color: var(--mdh-bg) !important;
   color: var(--mdh-ink);
 }
+/* A green line across the page, so the left panel does not run into the footer */
+:root .hextra-footer { border-top: 1px solid var(--mdh-green); padding-top: 1rem; }
 :root .hextra-toc [class~="hx:dark:bg-dark"] { box-shadow: 0 -12px 16px var(--mdh-bg) !important; }
 :root body {
   font-family: var(--mdh-font);
