@@ -24,7 +24,7 @@ tags:
 
 ## Bio
 
-Co-founder and CTO of [Obsidian](../tools/obsidian.md). Goes by @licat. [1]
+Co-founder and CTO of [Obsidian](../tools/obsidian.md), based in Canada. Goes by @licat. [1]
 
 > Shida makes Obsidian work, work well, and work fast.
 >

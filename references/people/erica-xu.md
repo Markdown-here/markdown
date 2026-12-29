@@ -24,6 +24,8 @@ tags:
 
 ## Bio
 
+Co-founder and COO of [Obsidian](../tools/obsidian.md), based in Canada. [1]
+
 > "Erica started Obsidian in 2020 to build the perfect note-taking app™ for her notes." (from [Obsidian's About page](https://obsidian.md/about)) [1]
 
 ## References
