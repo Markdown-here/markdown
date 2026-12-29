@@ -7,6 +7,7 @@ aliases:
   - "@pierre/words"
 url: https://diffs.com/words
 github_id: pierrecomputer/pierre
+discord: https://discord.com/invite/pierre
 organizations:
   - pierre-computer-company
 people:
