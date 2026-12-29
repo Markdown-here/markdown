@@ -27,10 +27,15 @@ tags:
 
 > Collaborated with [John Gruber](john-gruber.md) on the design of the original Markdown syntax, and was its first beta tester. [1] He had strong ties to the [Electronic Frontier Foundation](../organizations/eff.md) through digital rights activism and was posthumously awarded the EFF Pioneer Award in 2013.
 
+> Markdown is my sole creation. Aaron Swartz was my best, by far, beta tester and the first person other than me to get excited about it.
+>
+> From [John Gruber](john-gruber.md) [3]
+
 ## References
 
 1. [Wikipedia](https://en.wikipedia.org/wiki/Aaron_Swartz)
 2. [Aaron Swartz in 2011](https://commons.wikimedia.org/wiki/File:Aaron_Swartz_in_2011.jpg), Wikimedia Commons
+3. [Post on X](https://x.com/gruber/status/2119465900826918992) - Post, by [John Gruber](john-gruber.md), X, 2026-11-08
 
 ## Products
 
