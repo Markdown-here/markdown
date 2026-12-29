@@ -36,6 +36,7 @@ CEO and co-founder of [Pierre Computer Company](../organizations/pierre-computer
 1. <https://www.linkedin.com/in/jacob-thornton-13a6a5162>
 2. [Jacob Thornton](https://www.ycombinator.com/founders/jacob-thornton), Y Combinator
 3. <https://github.com/fat>
+4. [Crunchbase](https://www.crunchbase.com/person/jacob-thornton-6ba1)
 
 ## Products
 
