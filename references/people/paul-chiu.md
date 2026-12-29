@@ -41,7 +41,7 @@ tags:
 
 ## Positions
 
-- Engineering Lead, Mr Yum #current [3]
+- Engineering Lead, Mr Yum [3]
 
 ## Education
 

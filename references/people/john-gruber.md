@@ -54,7 +54,7 @@ tags:
 
 ## Positions
 
-- Author, Daring Fireball #current
+- Author, Daring Fireball
 
 ## People
 
