@@ -10,6 +10,7 @@ image: /media/people/john-gruber.jpg
 x_id: gruber
 bsky_id: gruber.foo
 mastodon: https://mastodon.social/@gruber
+threads: https://www.threads.com/@gruber
 state: active
 featured: yes
 featured_order: 1
