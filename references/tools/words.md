@@ -11,7 +11,8 @@ discord: https://discord.com/invite/pierre
 organizations:
   - pierre-computer-company
 people:
-  - 
+  - ian-ownbey
+  - jacob-thornton
 integrations:
   - 
 state: active
@@ -47,7 +48,8 @@ It supports [CommonMark](../resources/commonmark-spec.md) and [GitHub Flavored M
 
 ## People
 
-- 
+- [Ian Ownbey](../people/ian-ownbey.md) - co-founder of Pierre
+- [Jacob Thornton](../people/jacob-thornton.md) - co-founder and CEO of Pierre
 
 ## Organizations
 

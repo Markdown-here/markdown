@@ -35,7 +35,7 @@ Co-founder of [Pierre Computer Company](../organizations/pierre-computer-company
 
 ## Products
 
-- 
+- [Words](../tools/words.md) - Technology
 
 ## Positions
 

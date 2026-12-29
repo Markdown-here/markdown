@@ -40,7 +40,7 @@ CEO and co-founder of [Pierre Computer Company](../organizations/pierre-computer
 
 ## Products
 
-- 
+- [Words](../tools/words.md) - Technology
 
 ## Positions
 

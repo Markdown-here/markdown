@@ -25745,7 +25745,10 @@
     "organizations": [
       "pierre-computer-company"
     ],
-    "people": [],
+    "people": [
+      "ian-ownbey",
+      "jacob-thornton"
+    ],
     "integrations": [],
     "state": "active",
     "featured": false,
