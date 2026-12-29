@@ -94,8 +94,9 @@
   /* Links of 15 to 20 characters are a little smaller, to fit beside the picture
      without breaking mid-word */
   .content .mdh-head-top .mdh-links a.mdh-link-snug { font-size: 0.9em; }
-  /* A Mastodon handle or other long link starts below the picture to get the full width */
-  .content .mdh-head-top .mdh-links a.mdh-link-long { clear: right; }
+  /* A Mastodon handle or other long link sits beside the picture when its full text
+     fits there. When it doesn't, its set width makes the browser start it below */
+  .content .mdh-head-top .mdh-links a.mdh-link-long { width: max-content; max-width: 100%; }
   /* Without min-width: 0 the text keeps its full width and runs over the picture;
      with it, text that still doesn't fit wraps inside its own column */
   .content .mdh-head-top .mdh-links .mdh-link-text { min-width: 0; }
