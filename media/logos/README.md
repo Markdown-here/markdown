@@ -498,6 +498,7 @@ To add one, save it in its section's folder as `<slug>.svg`, `<slug>.png`, or `<
 | nurtured-bits |  |
 | peter-producing |  |
 | phine-apps |  |
+| pierre-computer-company |  |
 | ramarya |  |
 | red-sweater |  |
 | rfrmd-word-labs |  |
