@@ -1,6 +1,7 @@
 {{- /* Footer credit, as for slides and handouts. On course pages the link
    opens that page's own source file on GitHub; elsewhere, the repo.
-   Below it, on one line: what the site is built with, and who makes it. */ -}}
+   Below it, on one line: what the site is built with, and who makes it.
+   Last, the site's own social accounts. */ -}}
 {{- $page := .context -}}
 {{- $href := site.Params.repo -}}
 {{- with $page -}}
@@ -16,5 +17,17 @@
   <div class="hx:mt-2">
     Built with <a class="hx:underline" href="{{ "tools/hugo/" | relURL }}">Hugo</a>, <a class="hx:underline" href="https://github.com/imfing/hextra" target="_blank" rel="noopener">Hextra</a>, <a class="hx:underline" href="{{ "tools/marp/" | relURL }}">Marp</a>, and <a class="hx:underline" href="{{ "tools/mermaid/" | relURL }}">Mermaid</a>. Hosted on <a class="hx:underline" href="{{ "tools/github-pages/" | relURL }}">GitHub Pages</a>.
     By <a class="hx:underline" href="{{ "people/the-phm/" | relURL }}">The PHM</a> (<a class="hx:underline" href="https://github.com/thephm" target="_blank" rel="noopener">GitHub</a>)
+  </div>
+  <div class="hx:mt-2">
+    Follow markdown.here on
+    {{ range $i, $a := slice
+      (dict "name" "Instagram" "url" "https://www.instagram.com/markdown.here/")
+      (dict "name" "Mastodon" "url" "https://mastodon.social/@markdown_here" "kind" "mastodon")
+      (dict "name" "Threads" "url" "https://www.threads.com/@markdown.here")
+      (dict "name" "X" "url" "https://x.com/MarkdownDotHere")
+    -}}
+    {{- if $i }}, {{ if eq $i 3 }}and {{ end }}{{ end -}}
+    <span style="white-space: nowrap">{{ partial "social-icon.html" (dict "url" .url "any" false "kind" (.kind | default "")) }}<a class="hx:underline" href="{{ .url }}" target="_blank" rel="me noopener">{{ .name }}</a></span>
+    {{- end }}
   </div>
 </div>
