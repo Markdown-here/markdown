@@ -6196,6 +6196,7 @@
     "url": "https://daringfireball.net/",
     "image": "/media/people/john-gruber.jpg",
     "x_id": "gruber",
+    "mastodon": "https://mastodon.social/@gruber",
     "state": "active",
     "featured": true,
     "featured_order": 1,
