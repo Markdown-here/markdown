@@ -10740,6 +10740,35 @@
   {
     "type": "Person",
     "first_name": "Vincent",
+    "last_name": "Arel-Bundock",
+    "aliases": [],
+    "slug": "vincent-arel-bundock",
+    "card": "Creator of LibrePaper, a collaborative writing app.",
+    "url": "https://arelbundock.com/",
+    "email": "vincent.arel-bundock@umontreal.ca",
+    "image": "/media/people/vincent-arel-bundock.jpg",
+    "github_id": "vincentarelbundock",
+    "x_id": "VincentAB",
+    "linkedin_id": "vincent-arel-bundock-76439a280",
+    "city": "Montréal",
+    "country": "Canada",
+    "state": "active",
+    "featured": false,
+    "source": "tools/librepaper",
+    "added": "2026-12-29",
+    "updated": "2026-12-29",
+    "organizations": [],
+    "tags": [
+      "developer",
+      "researcher"
+    ],
+    "id": "people/vincent-arel-bundock",
+    "title": "Vincent Arel-Bundock",
+    "path": "references/people/vincent-arel-bundock.md"
+  },
+  {
+    "type": "Person",
+    "first_name": "Vincent",
     "last_name": "Prouillet",
     "aliases": [
       "Keats"
@@ -17739,8 +17768,11 @@
     "aliases": [],
     "url": "https://librepaper.org/",
     "github_id": "LibrePaper/librepaper",
+    "email": "admin@librepaper.org",
     "organizations": [],
-    "people": [],
+    "people": [
+      "vincent-arel-bundock"
+    ],
     "integrations": [],
     "state": "active",
     "featured": false,

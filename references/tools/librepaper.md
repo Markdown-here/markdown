@@ -7,10 +7,11 @@ aliases:
   - 
 url: https://librepaper.org/
 github_id: LibrePaper/librepaper
+email: admin@librepaper.org
 organizations:
   - 
 people:
-  - 
+  - vincent-arel-bundock
 integrations:
   - 
 state: active
@@ -48,7 +49,7 @@ Use it in the browser at librepaper.org or host your own. The desktop app adds r
 
 ## People
 
-- Vincent Arel-Bundock - maker
+- [Vincent Arel-Bundock](../people/vincent-arel-bundock.md) - developer
 
 ## Notes
 
