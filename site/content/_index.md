@@ -22,10 +22,10 @@ description: Learn Markdown and find everything else worth knowing about it.
 </div>
 
 {{< hextra/feature-grid cols="2" >}}
-  {{< home-card title="Resources" link="resources/" folder="resources" subtitle="Books, specs, guides, articles, and videos." >}}
-  {{< home-card title="Tools" link="tools/" folder="tools" subtitle="Editors, converters, libraries, and services." >}}
-  {{< home-card title="People" link="people/" folder="people" subtitle="People who shape, teach, or build for Markdown." >}}
-  {{< home-card title="Organizations" link="organizations/" folder="organizations" subtitle="Spec bodies, app developers, companies, and organizations." >}}
+  {{< home-card title="Resources" link="resources/" folder="resources" subtitle="Learn the basics, then go deeper." >}}
+  {{< home-card title="Tools" link="tools/" folder="tools" subtitle="Find an editor, converter, or library." >}}
+  {{< home-card title="People" link="people/" folder="people" subtitle="See who created the apps and specs." >}}
+  {{< home-card title="Organizations" link="organizations/" folder="organizations" subtitle="Explore the companies and spec groups." >}}
 {{< /hextra/feature-grid >}}
 
 {{< ref-stats >}}
