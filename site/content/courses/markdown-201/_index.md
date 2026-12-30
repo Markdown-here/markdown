@@ -6,6 +6,10 @@ featured: true
 featured_order: 2
 featured_on_resources: false
 card: Tables, callouts, diagrams, and more, after Markdown 101.
+tags:
+  - course
+  - free
+  - open-source
 downloads:
   - { file: markdown-201.pdf, label: "Slides (PDF)" }
   - { file: markdown-201.pptx, label: "Slides (PowerPoint)" }
