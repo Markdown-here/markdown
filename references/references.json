@@ -5012,6 +5012,33 @@
   {
     "type": "Person",
     "first_name": "Erik",
+    "last_name": "Hellman",
+    "aliases": [],
+    "slug": "erik-hellman",
+    "card": "Creator of Kiri, a text editor for Mac.",
+    "url": "https://hellsoft.se/",
+    "email": "erik.hellman@hellsoft.se",
+    "image": "/media/people/erik-hellman.jpg",
+    "github_id": "ErikHellman",
+    "linkedin_id": "erik-hellman",
+    "city": "Stockholm",
+    "country": "Sweden",
+    "state": "active",
+    "featured": false,
+    "source": "tools/kiri",
+    "added": "2026-12-30",
+    "updated": "2026-12-30",
+    "organizations": [],
+    "tags": [
+      "developer"
+    ],
+    "id": "people/erik-hellman",
+    "title": "Erik Hellman",
+    "path": "references/people/erik-hellman.md"
+  },
+  {
+    "type": "Person",
+    "first_name": "Erik",
     "last_name": "Michelson",
     "aliases": [],
     "slug": "erik-michelson",
@@ -17462,6 +17489,34 @@
     "featured": false,
     "id": "tools/kinetic-notes",
     "path": "references/tools/kinetic-notes.md"
+  },
+  {
+    "type": "App",
+    "slug": "kiri",
+    "card": "Fast Mac text editor that opens almost any file.",
+    "title": "Kiri",
+    "aliases": [],
+    "url": "https://kiri.hellsoft.se/",
+    "github_id": "ErikHellman/kiri",
+    "organizations": [],
+    "people": [
+      "erik-hellman"
+    ],
+    "integrations": [],
+    "state": "active",
+    "added": "2026-12-30",
+    "updated": "2026-12-30",
+    "tags": [
+      "tool",
+      "editor",
+      "macos",
+      "free",
+      "open-source",
+      "swift"
+    ],
+    "featured": false,
+    "id": "tools/kiri",
+    "path": "references/tools/kiri.md"
   },
   {
     "type": "App",

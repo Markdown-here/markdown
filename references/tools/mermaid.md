@@ -60,6 +60,7 @@ These render Mermaid diagrams:
 - [HermesMarkdown](hermesmarkdown.md)
 - [JotBird](../resources/jotbird.md)
 - [KeenWrite](keenwrite.md)
+- [Kiri](kiri.md)
 - [LibrePaper](librepaper.md)
 - [MacMD Viewer](macmd-viewer.md)
 - [Markdific](markdific.md)
