@@ -80,6 +80,7 @@ These render Mermaid diagrams:
 - [MDViewer](mdviewer.md)
 - [Metn](metn.md)
 - [Mud](mud.md)
+- [Nomo](nomo.md)
 - [Notable](notable.md)
 - [NoteDiscovery](notediscovery.md)
 - [NotesHub](noteshub.md)

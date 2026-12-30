@@ -21248,6 +21248,39 @@
   },
   {
     "type": "App",
+    "slug": "nomo",
+    "card": "Free editor with a Rust engine, made for Typora fans.",
+    "title": "Nomo",
+    "aliases": [
+      "Nomo Markdown"
+    ],
+    "url": "https://nomo-md.github.io/en/",
+    "github_id": "nomo-md/nomo",
+    "discord": "https://discord.gg/XbWaJDMkQ2",
+    "organizations": [],
+    "people": [],
+    "integrations": [],
+    "state": "active",
+    "source": "https://apps.microsoft.com/detail/9p1g24gk650z",
+    "added": "2026-12-29",
+    "updated": "2026-12-29",
+    "tags": [
+      "tool",
+      "editor",
+      "windows",
+      "macos",
+      "linux",
+      "free",
+      "rust",
+      "offline",
+      "open-source"
+    ],
+    "featured": false,
+    "id": "tools/nomo",
+    "path": "references/tools/nomo.md"
+  },
+  {
+    "type": "App",
     "slug": "nota",
     "card": "Free app for local Markdown, from notes to wikis.",
     "title": "Nota",

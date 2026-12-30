@@ -216,6 +216,7 @@ To add one, save it in its section's folder as `<slug>.svg`, `<slug>.png`, or `<
 | nimbalyst | <https://nimbalyst.com/apple-touch-icon.png> |
 | neon-vision-editor |  |
 | nodes | <https://nodes-web.com/favicon.svg> |
+| nomo | <https://github.com/nomo-md/nomo/blob/main/assets/128x128.png> |
 | nota | <https://nota.md/assets/icon-safari.png> |
 | notanic | <https://notanic.com/logoOnWhite.svg> |
 | notchpad | <https://notchpad.cashewcrate.com/favicon.svg> |
