@@ -9,11 +9,11 @@ people:
 organizations:
   - 
 date: 
-state: active
+state: retired
 best_for: authoring
 source: "c:\notes"
 added: 2026-11-22
-updated: 2026-12-27
+updated: 2026-12-29
 tags:
   - article
   - android
