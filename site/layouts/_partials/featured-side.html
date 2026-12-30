@@ -1,12 +1,12 @@
 {{- /* The right-hand column on the Courses, Resources, Tools, People, and Organizations
    list pages. Takes the page. Shows the featured entries (`featured: yes` in
-   references.json) as small cards: name and tagline (no photos or
-   logos: the main cards show them larger), ranked by `featured_order:` (entries
+   references.json) as a bullet list of names (the main cards have the logos,
+   photos, and text), ranked by `featured_order:` (entries
    without one come after, by name). Our own featured courses come from their
    _index.md: on Courses, and first on Resources unless `featured_on_resources: false`,
    as do pages pinned with `featured: true` in params.pages. It shows 7 at a time; the
    < > buttons beside the heading page through the rest. < hides on the first page,
-   > on the last. Pages with headings keep their "On this page" links below the cards.
+   > on the last. Pages with headings keep their "On this page" links below the list.
    Uses Hextra's toc column classes so it sits in the same place and hides on narrow
    screens. Styles in custom.css (.mdh-side). */ -}}
 {{- $hide := site.Params.hideStates | default slice -}}
@@ -22,13 +22,13 @@
 {{- /* Our own pages and courses: "0" and "00" sort them before the entries, as in _content.gotmpl */ -}}
 {{- range $key, $page := site.Params.pages -}}
   {{- if and $page.featured (eq $page.list $section) -}}
-    {{- $entries = $entries | append (dict "sort" (printf "0 %s" (lower $page.title)) "title" $page.title "href" (relURL (printf "%s/" (partial "site-path.html" $key).path)) "desc" ($page.card | default "")) -}}
+    {{- $entries = $entries | append (dict "sort" (printf "0 %s" (lower $page.title)) "title" $page.title "href" (relURL (printf "%s/" (partial "site-path.html" $key).path))) -}}
   {{- end -}}
 {{- end -}}
 {{- if in (slice "courses" "resources") $section -}}
   {{- range where (site.GetPage "/courses").Sections "Params.featured" true -}}
     {{- if or (eq $section "courses") (ne .Params.featured_on_resources false) -}}
-      {{- $entries = $entries | append (dict "sort" (printf "00 %04d" (int .Params.featured_order)) "title" .Title "href" .RelPermalink "desc" .Params.card) -}}
+      {{- $entries = $entries | append (dict "sort" (printf "00 %04d" (int .Params.featured_order)) "title" .Title "href" .RelPermalink) -}}
     {{- end -}}
   {{- end -}}
 {{- end -}}
@@ -36,17 +36,10 @@
   {{- /* Tools that are stale or have ended sit in their own groups, not in Featured */ -}}
   {{- $ended := and (eq $section "tools") (intersect (.tags | default slice) (slice "stale" "eol")) -}}
   {{- if and .featured (hasPrefix .id (printf "%s/" $section)) (not $ended) (not (in $hide .state)) -}}
-    {{- /* A few words: `tagline:`, or else the first sentence of the Bio */ -}}
     {{- $entry := partial "parse.html" (resources.Get (printf "src/%s" .path)).Content -}}
-    {{- $desc := partial "summary.html" $entry.body | replaceRE `\[([^\]]+)\]\([^)]*\)` "$1" | replaceRE "[`*]" "" -}}
-    {{- $desc = $desc | replaceRE `\b(Prof|Dr|Mr|Mrs|Ms|St|Jr|Sr|vs|Inc|Ltd|e\.g|i\.e|[A-Z])\.` "$1\x00" -}}
-    {{- with findRESubmatch `^(.+?[.!?])(\s|$)` $desc 1 -}}{{- $desc = index (index . 0) 1 -}}{{- end -}}
-    {{- $desc = replace $desc "\x00" "." -}}
-    {{- if in (slice "tools" "resources") $section -}}{{- with $entry.fm.card -}}{{- $desc = . -}}{{- end -}}{{- end -}}
-    {{- with $entry.fm.tagline -}}{{- $desc = . -}}{{- end -}}
     {{- /* Sort key: the order number, zero-padded, else "z" and the name */ -}}
     {{- $key := cond (gt (int ($entry.fm.featured_order | default 0)) 0) (printf "1 %04d" (int $entry.fm.featured_order)) (printf "1 z%s" (lower .title)) -}}
-    {{- $entries = $entries | append (dict "sort" $key "title" .title "href" (relURL (printf "%s/" .id)) "desc" $desc) -}}
+    {{- $entries = $entries | append (dict "sort" $key "title" .title "href" (relURL (printf "%s/" .id))) -}}
   {{- end -}}
 {{- end -}}
 <nav class="hextra-toc hx:order-last hx:hidden hx:w-64 hx:shrink-0 hx:xl:block hx:print:hidden hx:px-4" aria-label="Featured {{ $section }}">
@@ -67,8 +60,7 @@
     <ul data-per="{{ $per }}">
       {{- range $i, $p := sort . "sort" }}
       {{- with $p }}
-      <li{{ if ge $i $per }} hidden{{ end }}><a href="{{ .href }}">
-        <span class="mdh-side-text"><span class="mdh-side-name">{{ .title }}</span>{{ with .desc }}<span class="mdh-side-desc">{{ . }}</span>{{ end }}</span></a></li>
+      <li{{ if ge $i $per }} hidden{{ end }}><a href="{{ .href }}">{{ .title }}</a></li>
       {{- end }}
       {{- end }}
     </ul>
