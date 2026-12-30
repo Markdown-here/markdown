@@ -10,13 +10,15 @@ card: Creator of Paste as Markdown, a LibreOffice extension.
 image: /media/people/craig-lambie.jpg
 github_id: cclambie
 linkedin_id: craiglambie42
+x_id: craiglambie42
+instagram_id: craiglambie42
 youtube_id: craiglambie
 bsky_id: craiglambie.com
 mastodon: https://fosstodon.org/@craiglambie42
 state: active
 source: tools/paste-as-markdown
 added: 2026-12-06
-updated: 2026-12-27
+updated: 2026-12-30
 organizations:
   - 
 tags:
@@ -38,6 +40,8 @@ tags:
 5. <https://www.youtube.com/@craiglambie>
 6. <https://bsky.app/profile/craiglambie.com>
 7. <https://fosstodon.org/@craiglambie42>
+8. <https://x.com/craiglambie42>
+9. <https://www.instagram.com/craiglambie42>
 
 ## Products
 
