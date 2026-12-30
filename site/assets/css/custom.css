@@ -593,6 +593,9 @@ a[class~="hx:bg-primary-600"]:is(:hover, :focus-visible) { background-color: var
 .mdh-filter-clear { margin-left: 0.5rem; padding: 0.35rem 0.25rem; }
 .mdh-filter button:focus-visible { outline: 2px solid var(--mdh-green); outline-offset: 2px; }
 @media (hover: hover) { .mdh-filter-tag:not([aria-pressed="true"]):hover { border-color: var(--mdh-green); } }
+/* The left panel reaches the bottom of the window. Hextra leaves room there for its
+   light/dark switch, which this site doesn't show */
+.hextra-sidebar-container { --menu-height: 0px; }
 /* In the left panel on wide screens: groups of tags, each as
    wide as its text, as many per row as fit, without counts */
 /* A little wider than Hextra's panel, into the empty gap before the cards, so more tags fit on a row */
