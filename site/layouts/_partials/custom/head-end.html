@@ -32,5 +32,5 @@
 {{- /* Describes a tool's preview image to screen readers */ -}}
 {{- with .Params.imageAlt }}
 <meta property="og:image:alt" content="{{ . }}">
-<meta name="twitter:image:alt" content="{{ . }}">
+<meta name="twitter:image:alt" content="{{ $.Params.xImageAlt | default . }}">
 {{- end }}

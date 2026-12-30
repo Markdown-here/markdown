@@ -384,7 +384,7 @@
     {{- /* Tools: a preview image of their own when the page is shared */ -}}
     {{- if hasPrefix $target.path "tools/" -}}
       {{- with partial "tool-image.html" (dict "fm" $fm "title" $title "body" $body "slug" (path.Base $target.path)) -}}
-        {{- $params = merge $params (dict "images" (slice .src) "imageAlt" .alt) -}}
+        {{- $params = merge $params (dict "images" (slice .src) "imageAlt" .alt "xImage" .xSrc "xImageAlt" .xAlt) -}}
       {{- end -}}
     {{- end -}}
     {{- $page := dict

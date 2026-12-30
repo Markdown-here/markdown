@@ -3,7 +3,8 @@
   show when someone shares the link. Logo, name, card text, who makes it, what
   it runs on, and what it costs. Built from the entry, so there's nothing to
   fill in. Sized to read on a phone. How it works: docs/website.md.
-  Takes { fm, title, body, slug }. Returns { src, alt }.
+  Takes { fm, title, body, slug }. Returns { src, alt, xSrc, xAlt }: X gets a
+  picture without the cost tags, because it prints the page title over them.
 */ -}}
 {{- $fm := .fm -}}
 {{- $title := .title -}}
@@ -180,6 +181,7 @@
 
 {{- /* Cost tags at the bottom left, level with the markdown.here logo. Hugo
      can't draw boxes, so each tag is a picture. */ -}}
+{{- $plain := $filters -}}
 {{- $x = 52 -}}
 {{- range $cost -}}
   {{- $tag := resources.Get (printf "images/tag-%s.png" .) -}}
@@ -187,12 +189,18 @@
   {{- $x = add $x $tag.Width 14 -}}
 {{- end -}}
 
-{{- $filters = $filters | append (images.Process "jpg q88") -}}
-{{- $image := resources.Get "images/share-card.png" | images.Filter $filters | resources.Copy (printf "images/tools/%s.jpg" .slug) -}}
+{{- $jpg := images.Process "jpg q88" -}}
+{{- $base := resources.Get "images/share-card.png" -}}
+{{- $image := $base | images.Filter ($filters | append $jpg) | resources.Copy (printf "images/tools/%s.jpg" .slug) -}}
+{{- $xImage := $image -}}
+{{- if $cost -}}
+  {{- $xImage = $base | images.Filter ($plain | append $jpg) | resources.Copy (printf "images/tools/x/%s.jpg" .slug) -}}
+{{- end -}}
 
 {{- /* The same facts in words, for screen readers */ -}}
 {{- $alt := printf "%s: %s." $title $card -}}
 {{- with $by }}{{ $alt = printf "%s By %s." $alt . }}{{ end -}}
 {{- range $facts }}{{ $alt = printf "%s %s." $alt . }}{{ end -}}
+{{- $xAlt := $alt -}}
 {{- with $cost }}{{ $alt = printf "%s Tags: %s." $alt (delimit . ", ") }}{{ end -}}
-{{- return dict "src" $image.RelPermalink "alt" $alt -}}
+{{- return dict "src" $image.RelPermalink "alt" $alt "xSrc" $xImage.RelPermalink "xAlt" $xAlt -}}
