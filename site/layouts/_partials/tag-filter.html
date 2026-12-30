@@ -7,14 +7,15 @@
    hidden, and the number on each tag is how many entries you'd see.
    The script reads the tags already on the cards, so there is no second list
    to keep up to date, and without JavaScript the page shows every card.
-   On narrow screens, Tools starts with just the platforms and the rest behind "more".
+   On narrow screens, Tools starts with just the platforms, and
+   Organizations with just the kinds (indie, company...). The rest are behind "more".
    On wide screens, all of these pages show the filter in the left panel,
    in groups like Platform and Cost, without the numbers, and it scrolls on its own. On the
    lists, the A to Z list comes below the tags, and narrows with the cards.
    The picks go in the address (?tag=macos&tag=free), so a filtered list can be
    shared, and Back from an entry returns to it. Styles in custom.css (.mdh-filter). */ -}}
 {{- $list := in (slice "references/tools.md" "references/people.md" "references/organizations.md") .Params.source -}}
-<div class="mdh-filter" role="group" aria-label="Filter by tag"{{ if $list }} data-side data-list{{ if eq .Params.source "references/tools.md" }} data-platforms{{ end }}{{ else if eq .Kind "term" }} data-side data-own="{{ .Title }}" data-all="{{ .Parent.RelPermalink }}"{{ end }} hidden>
+<div class="mdh-filter" role="group" aria-label="Filter by tag"{{ if $list }} data-side data-list{{ with index (dict "references/tools.md" "Platform" "references/organizations.md" "Organization") .Params.source }} data-lead="{{ . }}"{{ end }}{{ else if eq .Kind "term" }} data-side data-own="{{ .Title }}" data-all="{{ .Parent.RelPermalink }}"{{ end }} hidden>
   <div class="mdh-filter-tags"></div>
   <p class="mdh-filter-status"><span aria-live="polite"></span> <button type="button" class="mdh-filter-clear" hidden>Clear all</button></p>
 </div>
@@ -60,8 +61,8 @@
     const few = cards.length < FEW;
     // Most used first, without tags that every card has, unless they're picked. The order never changes, so tags don't jump around as you tap.
     const tags = [...totals.keys()].filter((t) => t !== own && (asked.includes(t) || (!few && totals.get(t) < cards.length))).sort((a, b) => totals.get(b) - totals.get(a) || a.localeCompare(b));
-    // On Tools the platforms come first, and without the panel only they show until you tap "more"
-    const lead = "platforms" in bar.dataset ? GROUPS.Platform.split(" ") : null;
+    // On Tools and Organizations one group comes first, and without the panel only it shows until you tap "more"
+    const lead = GROUPS[bar.dataset.lead]?.split(" ");
     if (lead) tags.sort((a, b) => lead.includes(b) - lead.includes(a));
     if (own) tags.unshift(own);
     if (!tags.length) return;
