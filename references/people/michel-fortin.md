@@ -41,6 +41,7 @@ tags:
 ## Products
 
 - [PHP Markdown](../tools/php-markdown.md) - Technology
+- [SCENiCA](https://sceni.ca/en/) - a system of apps for on-set playback
 
 ## Positions
 
