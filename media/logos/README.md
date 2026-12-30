@@ -88,6 +88,7 @@ To add one, save it in its section's folder as `<slug>.svg`, `<slug>.png`, or `<
 | drafts |  |
 | dumbnote |  |
 | dynalist | <https://dynalist.io/assets/icon/android-chrome-192x192.png> |
+| edgeever | <https://github.com/tianma-if/edgeever/blob/main/apps/site/public/favicon.svg> |
 | edgemark |  |
 | editor-md |  |
 | editorial |  |
@@ -272,6 +273,7 @@ To add one, save it in its section's folder as `<slug>.svg`, `<slug>.png`, or `<
 | quarto |  |
 | read-the-docs | <https://about.readthedocs.com/theme/img/apple-touch-icon.png> |
 | readdown | <https://heya.studio/readdown/icon.png> |
+| recipes | <https://recipesapp.dev/assets/app-icon-256.png> |
 | reflect-open | <https://github.com/team-reflect/reflect-open/blob/master/design-system/assets/reflect-app-icon.png> |
 | remark-unified | <https://github.com/remarkjs.png> |
 | rendermd | <https://www.rendermd.link/icon.png?icon.2qujp74ymy0r1.png> |
@@ -331,6 +333,7 @@ To add one, save it in its section's folder as `<slug>.svg`, `<slug>.png`, or `<
 | upnote |  |
 | valutorio | <https://valutorio.com/img/icon-480.png> |
 | vb-notes |  |
+| vaultbook | <https://www.vaultbook.app/site-img/icon-512.png> |
 | verso-writer |  |
 | voiden | <https://voiden.md/icon-192.png> |
 | vs-code | <https://code.visualstudio.com/assets/apple-touch-icon.png> |

@@ -32,6 +32,7 @@ FILLED = LOGOS / "filled.json"
 
 # Pillow can't read SVGs, so list the ones that are full app icons by hand
 SVG_ICONS = ["resources/markdown-org", "tools/composer-md", "tools/dodeca",
+             "tools/edgeever",
              "tools/kolada",
              "tools/markjason", "tools/markset",
              "tools/mermaid", "tools/nodes", "tools/pdf-markdown",

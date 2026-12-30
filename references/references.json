@@ -15585,6 +15585,42 @@
   },
   {
     "type": "App",
+    "slug": "edgeever",
+    "card": "Open-source notes app you can host yourself.",
+    "title": "EdgeEver",
+    "aliases": [],
+    "url": "https://edgeever.org/en/",
+    "email": "support@edgeever.org",
+    "github_id": "tianma-if/edgeever",
+    "producthunt": "https://www.producthunt.com/products/edgeever",
+    "organizations": [],
+    "people": [],
+    "integrations": [],
+    "state": "active",
+    "featured": false,
+    "reviewed": false,
+    "source": "https://md-handbook.com/blog/markdown-link-no-84/",
+    "added": "2026-12-30",
+    "updated": "2026-12-30",
+    "tags": [
+      "tool",
+      "notes",
+      "open-source",
+      "windows",
+      "macos",
+      "linux",
+      "ios",
+      "android",
+      "web",
+      "freemium",
+      "typescript",
+      "offline"
+    ],
+    "id": "tools/edgeever",
+    "path": "references/tools/edgeever.md"
+  },
+  {
+    "type": "App",
     "slug": "edgemark",
     "title": "EdgeMark",
     "card": "Notes that slide in from the screen edge, open-source.",
@@ -23594,6 +23630,38 @@
     "path": "references/tools/readdown.md"
   },
   {
+    "type": "App",
+    "slug": "recipes",
+    "card": "Recipe app that keeps each recipe as a Markdown file.",
+    "title": "Recipes",
+    "aliases": [
+      "Recipes: Markdown Cookbook"
+    ],
+    "url": "https://recipesapp.dev/",
+    "email": "recipesappdev@gmail.com",
+    "instagram_id": "recipesappdev",
+    "bsky_id": "recipesapp.bsky.social",
+    "organizations": [],
+    "people": [],
+    "integrations": [],
+    "state": "active",
+    "featured": false,
+    "reviewed": false,
+    "source": "https://md-handbook.com/blog/markdown-link-no-83/",
+    "added": "2026-12-30",
+    "updated": "2026-12-30",
+    "tags": [
+      "tool",
+      "notes",
+      "macos",
+      "ios",
+      "ipados",
+      "paid"
+    ],
+    "id": "tools/recipes",
+    "path": "references/tools/recipes.md"
+  },
+  {
     "type": "Technology",
     "slug": "redcarpet",
     "title": "Redcarpet",
@@ -25856,6 +25924,37 @@
     "featured": false,
     "id": "tools/valutorio",
     "path": "references/tools/valutorio.md"
+  },
+  {
+    "type": "App",
+    "slug": "vaultbook",
+    "card": "Journal app that saves each entry as a Markdown file.",
+    "title": "Vaultbook",
+    "aliases": [],
+    "url": "https://www.vaultbook.app/",
+    "email": "hello@vaultbook.app",
+    "reddit_id": "r/Vaultbookapp",
+    "organizations": [],
+    "people": [],
+    "integrations": [
+      "obsidian"
+    ],
+    "state": "active",
+    "featured": false,
+    "reviewed": false,
+    "source": "https://md-handbook.com/blog/markdown-link-no-81/",
+    "added": "2026-12-30",
+    "updated": "2026-12-30",
+    "tags": [
+      "tool",
+      "notes",
+      "macos",
+      "ios",
+      "ipados",
+      "freemium"
+    ],
+    "id": "tools/vaultbook",
+    "path": "references/tools/vaultbook.md"
   },
   {
     "type": "App",
