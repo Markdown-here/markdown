@@ -242,7 +242,7 @@
             {{- if not $g.featured -}}
               {{- $only := cond $lead "wide" "" -}}
               {{- $card := partial "card.html" (merge $data (dict "only" $only)) -}}
-              {{- if $g.links -}}{{- $card = printf `<li%s><a href="%s">%s</a></li>` (cond $lead ` class="mdh-wide"` "") (relURL (printf "%s/" $e.id)) (htmlEscape $e.title) -}}{{- end -}}
+              {{- if $g.links -}}{{- $card = printf `<li%s data-tags="%s"><a href="%s">%s</a></li>` (cond $lead ` class="mdh-wide"` "") (delimit ($e.tags | default slice) " ") (relURL (printf "%s/" $e.id)) (htmlEscape $e.title) -}}{{- end -}}
               {{- $cards = $cards | append (dict "sort" (printf "2 %s" (lower $e.title)) "only" $only "card" $card) -}}
             {{- end -}}
           {{- end -}}
