@@ -373,6 +373,8 @@ a[class~="hx:bg-primary-600"]:is(:hover, :focus-visible) { background-color: var
 .content a.mdh-card:hover { border-color: var(--mdh-green); }
 .mdh-card-name { font-family: var(--mdh-display); font-size: 1.2rem; font-weight: 700; line-height: 1.2; color: #fff; margin-bottom: 0.55rem; }
 .mdh-card-desc { font-size: 0.9rem; line-height: 1.45; color: var(--mdh-muted); margin-bottom: 0.45rem; }
+/* A title of three or more lines says enough on its own (card-lines.html) */
+.mdh-card-long .mdh-card-desc { display: none; }
 /* Tags, right under the text */
 .mdh-card-foot { margin-top: auto; display: flex; align-items: flex-end; justify-content: space-between; gap: 0.75rem; }
 /* The picture sits on the left, with the name, two lines of text, and the tags

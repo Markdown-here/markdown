@@ -21,6 +21,7 @@
           {{ partial "custom/content-begin.html" . }}
           {{- if in (slice "references/tools.md" "references/people.md" "references/organizations.md" "references/resources.md") .Params.source }}{{ partial "tag-filter.html" . }}{{ end }}
           {{ .Content }}
+          {{- if in (slice "references/tools.md" "references/people.md" "references/organizations.md" "references/resources.md") .Params.source }}{{ partial "card-lines.html" . }}{{ end }}
           {{ partial "custom/content-end.html" . }}
         </div>
         {{ partial "components/last-updated.html" . }}

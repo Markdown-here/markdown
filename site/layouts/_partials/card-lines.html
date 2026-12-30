@@ -1,0 +1,20 @@
+{{- /* Hides the description on cards whose title takes three or more lines: a title that
+   long already says what the page is, and with both the card gets too tall.
+   How many lines a title takes depends on the width of the card, so the browser counts them,
+   again whenever the title's box changes: a resized window, the web font arriving, or the tag filter
+   showing the card. Without JavaScript every description shows.
+   Goes after the cards, on the Tools, People, Organizations, and Resources lists and on
+   tag pages. Style in custom.css (.mdh-card-long). */ -}}
+<script>
+(() => {
+  const count = new ResizeObserver((entries) => entries.forEach(({ target }) => {
+    if (!target.offsetHeight) return; // the card is hidden
+    // Just the title's text: a featured star that wraps by itself isn't a line of title
+    const text = document.createRange();
+    text.selectNodeContents(target.firstChild);
+    const lines = new Set([...text.getClientRects()].map((r) => Math.round(r.top))).size;
+    target.parentElement.classList.toggle("mdh-card-long", lines >= 3);
+  }));
+  document.querySelectorAll(".mdh-card-name").forEach((name) => count.observe(name));
+})();
+</script>
