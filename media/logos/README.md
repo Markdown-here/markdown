@@ -66,6 +66,7 @@ To add one, save it in its section's folder as `<slug>.svg`, `<slug>.png`, or `<
 | curio |  |
 | cyberwriter | <https://cyberwriter.app/images/icon.png> |
 | dackel | <https://dackelapp.com/assets/dackel-apple-touch-icon-c06fd930.png> |
+| daino-notes | <https://www.get-notes.com/favicon.ico> |
 | daracms |  |
 | daux-io |  |
 | deckless | <https://deckless.app/apple-touch-icon.png> |
@@ -86,6 +87,7 @@ To add one, save it in its section's folder as `<slug>.svg`, `<slug>.png`, or `<
 | drafting |  |
 | drafts |  |
 | dumbnote |  |
+| dynalist | <https://dynalist.io/assets/icon/android-chrome-192x192.png> |
 | edgemark |  |
 | editor-md |  |
 | editorial |  |
@@ -338,6 +340,7 @@ To add one, save it in its section's folder as `<slug>.svg`, `<slug>.png`, or `<
 | webgen | <https://github.com/gettalong/webgen/blob/master/misc/logo.svg> |
 | windows-notepad |  |
 | word-to-markdown | <https://word2md.com/apple-touch-icon.png> |
+| workflowy | <https://workflowy.com/apple-touch-icon.png> |
 | wrangle | <https://www.wrangleapp.dev/images/wrangle-logo-13.png> |
 | writermd | <https://writermd.vercel.app/logo.png> |
 | writeroom | <https://www.hogbaysoftware.com/apple-touch-icon.png> |

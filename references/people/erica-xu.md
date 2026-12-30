@@ -13,7 +13,7 @@ country: Canada
 state: active
 source: https://www.noteapps.ca/
 added: 2026-11-29
-updated: 2026-12-29
+updated: 2026-12-30
 organizations:
   - university-of-waterloo
 tags:
@@ -35,6 +35,7 @@ Co-founder and COO of [Obsidian](../tools/obsidian.md), based in Canada. [1]
 
 ## Products
 
+- [Dynalist](../tools/dynalist.md) - App
 - [Obsidian](../tools/obsidian.md) - Markdown knowledge base
 
 ## Positions

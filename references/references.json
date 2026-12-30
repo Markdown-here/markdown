@@ -4997,7 +4997,7 @@
     "state": "active",
     "source": "https://www.noteapps.ca/",
     "added": "2026-11-29",
-    "updated": "2026-12-29",
+    "updated": "2026-12-30",
     "organizations": [
       "university-of-waterloo"
     ],
@@ -9686,7 +9686,7 @@
     "state": "active",
     "source": "https://www.noteapps.ca/",
     "added": "2026-11-29",
-    "updated": "2026-12-29",
+    "updated": "2026-12-30",
     "organizations": [
       "university-of-waterloo"
     ],
@@ -14883,6 +14883,40 @@
     "path": "references/tools/dackel.md"
   },
   {
+    "type": "App",
+    "slug": "daino-notes",
+    "card": "Block editor that stores your notes as Markdown.",
+    "title": "Daino Notes",
+    "aliases": [
+      "Plume"
+    ],
+    "url": "https://www.get-notes.com/",
+    "github_id": "nuttyartist/daino-notes-public",
+    "x_id": "dainonotes",
+    "reddit_id": "r/dainoNotes",
+    "discord": "https://discord.gg/rDP7xSQZW9",
+    "organizations": [],
+    "people": [],
+    "integrations": [],
+    "state": "active",
+    "featured": false,
+    "source": "https://toolfinder.com/categories/note-taking-apps/pkm",
+    "added": "2026-12-30",
+    "updated": "2026-12-30",
+    "tags": [
+      "tool",
+      "editor",
+      "notes",
+      "windows",
+      "macos",
+      "linux",
+      "freemium",
+      "offline"
+    ],
+    "id": "tools/daino-notes",
+    "path": "references/tools/daino-notes.md"
+  },
+  {
     "type": "Service",
     "slug": "daracms",
     "card": "Web editor for sites kept as Markdown in Git.",
@@ -15482,6 +15516,43 @@
     "featured": false,
     "id": "tools/dumbnote",
     "path": "references/tools/dumbnote.md"
+  },
+  {
+    "type": "App",
+    "slug": "dynalist",
+    "card": "Outliner that formats your lists with Markdown.",
+    "title": "Dynalist",
+    "aliases": [],
+    "url": "https://dynalist.io/",
+    "x_id": "DynalistHQ",
+    "facebook_id": "dynalist",
+    "discord": "https://discord.gg/cUQMdgR",
+    "organizations": [],
+    "people": [
+      "shida-li",
+      "erica-xu"
+    ],
+    "integrations": [],
+    "state": "active",
+    "featured": false,
+    "source": "https://toolfinder.com/categories/note-taking-apps/pkm",
+    "added": "2026-12-30",
+    "updated": "2026-12-30",
+    "tags": [
+      "tool",
+      "notes",
+      "web",
+      "windows",
+      "macos",
+      "linux",
+      "ios",
+      "ipados",
+      "android",
+      "freemium",
+      "offline"
+    ],
+    "id": "tools/dynalist",
+    "path": "references/tools/dynalist.md"
   },
   {
     "type": "Technology",
@@ -26187,6 +26258,40 @@
     ],
     "id": "tools/words",
     "path": "references/tools/words.md"
+  },
+  {
+    "type": "App",
+    "slug": "workflowy",
+    "card": "Outliner that imports and exports Markdown.",
+    "title": "Workflowy",
+    "aliases": [],
+    "url": "https://workflowy.com/",
+    "x_id": "workflowy",
+    "linkedin_id": "workflowy",
+    "reddit_id": "r/Workflowy",
+    "telegram": "https://t.me/workflowy",
+    "tiktok": "https://www.tiktok.com/@workflowyapp",
+    "organizations": [],
+    "people": [],
+    "integrations": [],
+    "state": "active",
+    "featured": false,
+    "source": "https://toolfinder.com/categories/note-taking-apps/pkm",
+    "added": "2026-12-30",
+    "updated": "2026-12-30",
+    "tags": [
+      "tool",
+      "notes",
+      "web",
+      "windows",
+      "macos",
+      "linux",
+      "ios",
+      "android",
+      "freemium"
+    ],
+    "id": "tools/workflowy",
+    "path": "references/tools/workflowy.md"
   },
   {
     "type": "App",
