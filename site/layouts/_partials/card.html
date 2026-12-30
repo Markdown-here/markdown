@@ -32,8 +32,9 @@
     {{- $photo = printf `<img class="mdh-card-photo mdh-card-logo%s" src="%s" alt="" width="70" height="70" loading="lazy">` (cond $icon " mdh-card-icon" "") (relURL (strings.TrimPrefix "/" .)) -}}
   {{- end -}}
 {{- end -}}
-{{- /* No photo or logo: a box with the initials (`initials`, else first and last
-       word of the name) in its place, so names and text line up */ -}}
+{{- /* No photo or logo: a box with the initials (`initials`, else for tools the ones
+       from tool-initials.html, else first and last word of the name) in its place,
+       so names and text line up */ -}}
 {{- if not $photo -}}
   {{- $words := findRE `[\p{L}\p{N}][^\s]*` .title -}}
   {{- $initials := "" -}}
@@ -41,6 +42,7 @@
     {{- $initials = substr (index . 0) 0 1 -}}
     {{- if gt (len .) 1 -}}{{- $initials = print $initials (substr (index (last 1 .) 0) 0 1) -}}{{- end -}}
   {{- end -}}
+  {{- if in .href "/tools/" -}}{{- $initials = partial "tool-initials.html" .title -}}{{- end -}}
   {{- with .initials -}}{{- $initials = . -}}{{- end -}}
   {{- $photo = printf `<span class="mdh-card-photo%s mdh-card-nophoto" aria-hidden="true">%s</span>` (cond (in .href "/people/") "" " mdh-card-logo") (htmlEscape (upper $initials)) -}}
 {{- end -}}

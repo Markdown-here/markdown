@@ -33,12 +33,13 @@
 /* A person's photo, from the image field: a URL on their own site. Photos of
    people are tall rectangles (4:5) everywhere; logos are square. */
 .content .mdh-head .mdh-photo { flex: none; width: 96px; height: 120px; object-fit: cover; border-radius: 0.6rem; margin: 0 0 0 auto; }
-/* No photo: the entry's `initials:` in the same spot */
+/* No photo or logo: the initials in the same spot */
 .content .mdh-head .mdh-photo-initials {
   display: flex; align-items: center; justify-content: center;
   font-size: 2.1rem; font-weight: 700; line-height: 1; color: var(--mdh-muted);
   background: #08303f; border: 1px solid var(--mdh-line);
 }
+.content .mdh-head .mdh-logo.mdh-photo-initials { font-size: 1.8rem; background: #08303f; }
 /* The picture floats at the top right */
 .mdh-head-top::after { content: ""; display: block; clear: both; }
 /* Links and tags fill the room beside the picture, and tags that don't fit

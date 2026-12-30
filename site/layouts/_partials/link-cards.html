@@ -50,7 +50,8 @@
             {{- if $target -}}{{- $entry = index $entries $target.path -}}{{- end -}}
           {{- end -}}
           {{- if $entry -}}
-            {{- /* People: photo, else logo. Others: logo. Neither: `initials`, else the first letter. */ -}}
+            {{- /* People: photo, else logo. Others: logo. Neither: `initials`, else
+                 the ones from tool-initials.html for tools, or the first letter for the rest. */ -}}
             {{- $isPerson := hasPrefix $entry.id "people/" -}}
             {{- $class := printf "mdh-mini-pic%s" (cond $isPerson " mdh-mini-person" "") -}}
             {{- $pic := "" -}}
@@ -64,6 +65,7 @@
               {{- $pic = printf `<img class="%s" src="%s" alt="" width="44" height="44" loading="lazy">` $class (relURL (strings.TrimPrefix "/" $logo)) -}}
             {{- else -}}
               {{- $letter := $entry.initials | default (index (findRE `[\p{L}\p{N}]` $name 1) 0 | default "" | upper) -}}
+              {{- if and (hasPrefix $entry.id "tools/") (not $entry.initials) -}}{{- $letter = partial "tool-initials.html" $entry.title -}}{{- end -}}
               {{- if gt (strings.RuneCount $letter) 2 -}}{{- $class = printf "%s mdh-mini-initials" $class -}}{{- end -}}
               {{- $pic = printf `<span class="%s mdh-mini-letter" aria-hidden="true">%s</span>` $class $letter -}}
             {{- end -}}

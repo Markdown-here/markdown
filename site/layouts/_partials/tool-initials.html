@@ -1,0 +1,23 @@
+{{- /* The 2 or 3 letters shown for a tool with no logo, taken from its name:
+   the first letter of each word, where a capital, a digit, a space, or a mark
+   like _ or - starts a word. SearchLink is SL, signal_jsonl_md is SJM.
+   A name that is a single word gives its first 2 letters (Zim is ZI). With more
+   than 3 words, small ones like "for" are skipped.
+   An entry's `initials:` replaces these (see references/README.md).
+   Takes the name. Returns text. */ -}}
+{{- $name := . -}}
+{{- $name = $name | replaceRE `(\p{Ll})(\p{Lu})` "$1 $2" | replaceRE `(\p{Lu})(\p{Lu}\p{Ll})` "$1 $2" -}}
+{{- $name = $name | replaceRE `(\p{L})(\p{N})` "$1 $2" | replaceRE `(\p{N})(\p{L})` "$1 $2" -}}
+{{- $words := findRE `[\p{L}\p{N}]+` $name -}}
+{{- if gt (len $words) 3 -}}
+  {{- $main := slice -}}
+  {{- range $words -}}{{- if not (in (slice "a" "an" "and" "as" "for" "of" "the" "to" "with") (lower .)) -}}{{- $main = $main | append . -}}{{- end -}}{{- end -}}
+  {{- if gt (len $main) 1 -}}{{- $words = $main -}}{{- end -}}
+{{- end -}}
+{{- $initials := "" -}}
+{{- if eq (len $words) 1 -}}
+  {{- $initials = substr (index $words 0) 0 2 -}}
+{{- else -}}
+  {{- range first 3 $words -}}{{- $initials = print $initials (substr . 0 1) -}}{{- end -}}
+{{- end -}}
+{{- return upper $initials -}}

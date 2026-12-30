@@ -136,9 +136,11 @@
   {{- $appIcon := false -}}
   {{- with resources.Get "logos/icons.json" }}{{ $appIcon = in (. | transform.Unmarshal) $logoId }}{{ end -}}
 
-  {{- /* No photo or logo, but `initials:` is set: a box with those in the photo's spot */ -}}
+  {{- /* No photo or logo: a box with the `initials:` in the picture's spot. Tools
+       without that field get the ones from tool-initials.html, in a square like a logo */ -}}
   {{- $initials := "" -}}
-  {{- if not (or .Params.image $logo) }}{{ $initials = .Params.initials | default "" }}{{ end -}}
+  {{- if not (or .Params.image $logo) }}{{ $initials = .Params.initials | default (cond (eq $kind "tools") (partial "tool-initials.html" .Title) "") }}{{ end -}}
+  {{- $square := or $logo (and $initials (eq $kind "tools")) -}}
 
   {{- if or $tags $links $unlinked .Params.image $logo $initials }}
 <div class="mdh-head">
@@ -150,7 +152,7 @@
        three beside a photo) get a phone-only copy above the first long link, and
        the original shows on wider screens only */ -}}
   {{- if and $pic (in $wideShort false) -}}
-    {{- $room := sub (cond (ne $logo "") 2 3) (len $links) (cond (ne $phoneFirst "") 1 0) -}}
+    {{- $room := sub (cond (ne $square "") 2 3) (len $links) (cond (ne $phoneFirst "") 1 0) -}}
     {{- $above := slice -}}
     {{- $below := slice -}}
     {{- $moved := slice -}}
@@ -171,12 +173,12 @@
   {{- if or $links $pic }}
   {{- /* Two links beside a photo get a row each, with the tags lower down, so the
        text fills the height of the photo */}}
-  <div class="mdh-head-top{{ if and (or .Params.image $initials) (eq (len $all) 2) }} mdh-head-two{{ end }}">
+  <div class="mdh-head-top{{ if and (or .Params.image $initials) (not $square) (eq (len $all) 2) }} mdh-head-two{{ end }}">
     {{- with .Params.image }}
     <img class="mdh-photo" src="{{ . }}" alt="{{ $.Title }}" width="96" height="120" loading="lazy" referrerpolicy="no-referrer">
     {{- end }}
     {{- with $initials }}
-    <span class="mdh-photo mdh-photo-initials" aria-hidden="true">{{ . }}</span>
+    <span class="{{ cond (eq $kind "tools") "mdh-logo" "mdh-photo" }} mdh-photo-initials" aria-hidden="true">{{ . }}</span>
     {{- end }}
     {{- with $logo }}
     <img class="mdh-logo{{ if $appIcon }} mdh-logo-icon{{ end }}" src="{{ relURL (strings.TrimPrefix "/" .) }}" alt="{{ $.Title }} logo" width="80" height="80" loading="lazy">
