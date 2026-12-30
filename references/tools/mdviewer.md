@@ -15,13 +15,13 @@ country: Estonia
 organizations:
   - 
 people:
-  - 
+  - victor-denisov
 integrations:
   - 
 state: active
 source: https://getmd.ma/
 added: 2026-12-28
-updated: 2026-12-28
+updated: 2026-12-30
 tags:
   - tool
   - macos
@@ -56,7 +56,7 @@ The free Mac version, Lite, is for personal use. Pro is a one-time purchase that
 
 ## People
 
-- 
+- [Victor Denisov](../people/victor-denisov.md) - Founder & Lead Engineer, Crocopliers
 
 ## Organizations
 

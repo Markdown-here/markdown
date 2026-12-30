@@ -10740,6 +10740,33 @@
   },
   {
     "type": "Person",
+    "first_name": "Victor",
+    "last_name": "Denisov",
+    "aliases": [],
+    "slug": "victor-denisov",
+    "card": "Founder of Crocopliers, the maker of MDViewer.",
+    "url": "https://www.crocopliers.com/#about",
+    "image": "/media/people/victor-denisov.jpg",
+    "linkedin_id": "victor-denisov",
+    "city": "Tallinn",
+    "province": "Harjumaa",
+    "country": "Estonia",
+    "state": "active",
+    "source": "tools/mdviewer",
+    "added": "2026-12-30",
+    "updated": "2026-12-30",
+    "organizations": [],
+    "tags": [
+      "founder",
+      "developer"
+    ],
+    "featured": false,
+    "id": "people/victor-denisov",
+    "title": "Victor Denisov",
+    "path": "references/people/victor-denisov.md"
+  },
+  {
+    "type": "Person",
     "first_name": "Vincent",
     "last_name": "Arel-Bundock",
     "aliases": [],
@@ -20373,12 +20400,14 @@
     "province": "Harjumaa",
     "country": "Estonia",
     "organizations": [],
-    "people": [],
+    "people": [
+      "victor-denisov"
+    ],
     "integrations": [],
     "state": "active",
     "source": "https://getmd.ma/",
     "added": "2026-12-28",
-    "updated": "2026-12-28",
+    "updated": "2026-12-30",
     "tags": [
       "tool",
       "macos",
