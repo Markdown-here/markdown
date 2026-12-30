@@ -4,9 +4,7 @@
    photos, and text), ranked by `featured_order:` (entries
    without one come after, by name). Our own featured courses come from their
    _index.md: on Courses, and first on Resources unless `featured_on_resources: false`,
-   as do pages pinned with `featured: true` in params.pages. It shows 7 at a time; the
-   < > buttons beside the heading page through the rest. < hides on the first page,
-   > on the last. Pages with headings keep their "On this page" links below the list.
+   as do pages pinned with `featured: true` in params.pages. Pages with headings keep their "On this page" links below the list.
    Uses Hextra's toc column classes so it sits in the same place and hides on narrow
    screens. Styles in custom.css (.mdh-side). */ -}}
 {{- $hide := site.Params.hideStates | default slice -}}
@@ -46,43 +44,13 @@
   <div class="hextra-scrollbar hx:sticky hx:top-[var(--hextra-navbar-height)] hx:overflow-y-auto hx:pt-6 hx:pb-8 hx:text-sm hx:max-h-[calc(100vh-var(--hextra-navbar-height))]">
   {{- with $entries }}
   <div class="mdh-side">
-    {{- $per := 7 }}
-    <div class="mdh-side-head">
-      <p class="mdh-side-title">Featured {{ $section }}<span class="mdh-featured" aria-hidden="true"></span></p>
-      {{- if gt (len .) $per }}
-      <span class="mdh-side-pager">
-        <button type="button" data-step="-1" aria-label="Previous featured {{ $section }}" hidden><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg></button>
-        <button type="button" data-step="1" aria-label="Next featured {{ $section }}"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button>
-      </span>
-      {{- end }}
-    </div>
+    <p class="mdh-side-title">Featured {{ $section }}<span class="mdh-featured" aria-hidden="true"></span></p>
     <p class="mdh-side-note">{{ index $note $section }}</p>
-    <ul data-per="{{ $per }}">
-      {{- range $i, $p := sort . "sort" }}
-      {{- with $p }}
-      <li{{ if ge $i $per }} hidden{{ end }}><a href="{{ .href }}">{{ .title }}</a></li>
-      {{- end }}
+    <ul>
+      {{- range sort . "sort" }}
+      <li><a href="{{ .href }}">{{ .title }}</a></li>
       {{- end }}
     </ul>
-    {{- if gt (len .) $per }}
-    <script>
-    (() => {
-      const side = document.currentScript.closest(".mdh-side");
-      const items = [...side.querySelectorAll("li")];
-      const per = +side.querySelector("ul").dataset.per;
-      const pages = Math.ceil(items.length / per);
-      const [prev, next] = side.querySelectorAll(".mdh-side-pager button");
-      let page = 0;
-      [prev, next].forEach((b) => b.addEventListener("click", () => {
-        page = Math.min(pages - 1, Math.max(0, page + +b.dataset.step));
-        items.forEach((li, i) => { li.hidden = Math.floor(i / per) !== page; });
-        prev.hidden = page === 0;
-        next.hidden = page === pages - 1;
-        (prev.hidden ? next : next.hidden ? prev : b).focus();
-      }));
-    })();
-    </script>
-    {{- end }}
   </div>
   {{- end }}
   {{- /* The groups on the page, linked as in Hextra's own table of contents. The Featured
