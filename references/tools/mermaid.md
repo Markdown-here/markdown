@@ -10,7 +10,7 @@ state: active
 featured: no
 source: personal use
 added: 2026-11-22
-updated: 2026-12-29
+updated: 2026-12-30
 organizations:
   - 
 people:
@@ -56,6 +56,7 @@ These render Mermaid diagrams:
 - [Folra](folra.md)
 - [FullBleed](fullbleed.md)
 - [Glance](glance.md)
+- [Glimpse](glimpse.md)
 - [HermesMarkdown](hermesmarkdown.md)
 - [JotBird](../resources/jotbird.md)
 - [KeenWrite](keenwrite.md)

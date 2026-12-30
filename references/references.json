@@ -16282,6 +16282,34 @@
   },
   {
     "type": "App",
+    "slug": "glimpse",
+    "card": "Mac Markdown reader and editor with Finder previews.",
+    "title": "Glimpse",
+    "aliases": [
+      "Glimpse: Markdown Editor"
+    ],
+    "url": "https://aduman.github.io/glimpse-support/",
+    "email": "membrain.app@gmail.com",
+    "organizations": [],
+    "people": [],
+    "integrations": [],
+    "state": "active",
+    "source": "https://apps.apple.com/gb/app/glimpse-markdown-editor/id6761304904",
+    "added": "2026-12-30",
+    "updated": "2026-12-30",
+    "tags": [
+      "tool",
+      "editor",
+      "macos",
+      "swift",
+      "freemium"
+    ],
+    "featured": false,
+    "id": "tools/glimpse",
+    "path": "references/tools/glimpse.md"
+  },
+  {
+    "type": "App",
     "slug": "glow",
     "title": "Glow",
     "aliases": [],
@@ -20585,7 +20613,7 @@
     "featured": false,
     "source": "personal use",
     "added": "2026-11-22",
-    "updated": "2026-12-29",
+    "updated": "2026-12-30",
     "organizations": [],
     "people": [],
     "integrations": [],
