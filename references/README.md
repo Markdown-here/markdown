@@ -21,7 +21,7 @@ Everything is also exported to [`references.json`](references.json) for AI agent
 
 - The **`slug`** is the unique ID: lowercase, hyphenated, and the same as the filename (`pandoc` → `tools/pandoc.md`).
 - The **ID** is `<section>/<slug>`, e.g. `tools/pandoc`. That's the deep link in the repo, and it'll be the site URL (`/tools/pandoc`).
-- **Slugs are permanent.** Never rename or reuse one. To retire an entry, set `state: retired` and keep the file.
+- **Slugs are permanent.** Never rename or reuse one. To deprecate an entry, set `state: deprecated` and keep the file.
 - Cross-references use slugs: `people: [john-macfarlane]`, `organizations: [commonmark]`. The build fails if a slug doesn't exist.
 - Every entry with `people:` also has a `## People` section, after `## References`, with one line per person and their role, like `- [Kev Quirk](../people/kev-quirk.md) - creator`. Use a role the sources support (author, creator, maintainer, editor) or leave it off. The site shows people there, not in the box under the title.
 - Likewise, every entry with `organizations:` has a `## Organizations` section, after `## People` (or `## References`), like `- [Microsoft](../organizations/microsoft.md) - maker`. Roles: publisher, maker, maintainer, founder, and so on, only where the sources support them.
@@ -47,6 +47,7 @@ Everything is also exported to [`references.json`](references.json) for AI agent
 | `initials` | no | For a person with no photo or a tool with no logo: up to 3 letters, like `AGB`. Shown in a box in the picture's spot on their page and on cards. Tools without it get 2 or 3 letters from the name on their own (`SearchLink` is SL, `signal_jsonl_md` is SJM), so only set it to change those. People without it get their first and last initials, on cards only |
 | `email` | no | A plain address, like `office@marespopa.com`. Shown as a mail link in the box, so only use an address the person or organization publishes |
 | `featured` | no | People, organizations, tools, and resources. `yes` or `no`, default `no`. A featured entry gets a green star beside its name in the left-hand list, on its card, and on its own page. On wide screens, its list page shows it in the right-hand column, and its card sits in its usual place. On phones and narrow windows, which don't have that column, it comes first on the list page: in a Featured group on Tools and Resources. The JSON has it as `true` or `false` |
+| `reviewed` | no | Tools only. `yes` or `no`, default `no`. `yes` means the tool has a review on [NoteApps.ca](https://www.noteapps.ca/), linked in its References. Being listed doesn't mean a tool was reviewed. Not shown on the site for now |
 | `card` | no | Plain text for the entry's card on list and tag pages, in place of the first sentence of its Summary or Bio. **People and organizations need one**, unless they're featured. Tools and resources need one when that first sentence doesn't fit 2 lines: see [Card text](#card-text) |
 | `tagline` | no | A few words about a featured entry, like `Pandoc, CommonMark`. Not shown on the site now: the right-hand column lists names only |
 | `featured_order` | no | Featured people and organizations only. Their place among the featured names in the list page's right-hand column, and at the top of the page on phones: `1` comes first. Entries without one come after, by name |
@@ -69,12 +70,12 @@ On the People, Organizations, Tools, and Resources pages, each card has a pictur
 
 | State | Meaning |
 |:---|:---|
-| `draft` | Captured, not yet reviewed |
-| `active` | Reviewed and recommended |
+| `draft` | Captured, not ready to show on the site |
+| `active` | Current, and shown on the site |
 | `watch` | Interesting, keeping an eye on it |
 | `stale` | Unmaintained or outdated, kept for context |
 | `broken` | Link is dead, needs attention |
-| `retired` | No longer recommended, hidden from lists; slug kept forever |
+| `deprecated` | No longer recommended, hidden from lists; slug kept forever |
 
 ## Tag vocabulary
 

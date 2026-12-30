@@ -6,7 +6,7 @@ aliases:
   - 
 slug: angela-alcorn
 url: 
-state: retired
+state: deprecated
 source: "c:\notes"
 added: 2026-11-22
 updated: 2026-11-29

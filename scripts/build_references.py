@@ -41,7 +41,7 @@ BEST_FOR = {
     "history": "Historical context",
     "directory": "Directories and other links",
 }
-STATES = {"draft", "active", "watch", "stale", "broken", "retired"}
+STATES = {"draft", "active", "watch", "stale", "broken", "deprecated"}
 REQUIRED = ["type", "slug", "state", "added"]
 # Types for documents that aren't reference entries. We define these; see docs/conventions.md.
 DOC_TYPES = {"Readme", "Instructions", "Brainstorm", "Course", "Presentation", "List", "Inbox", "Context", "Exercise", "Cheatsheet", "Reference", "Slide", "Guide"}
@@ -134,13 +134,21 @@ def collect():
                 errors.append(f"{where}: featured must be yes or no")
             elif featured is True and folder not in FEATURED_SECTIONS:
                 errors.append(f"{where}: featured is only for {', '.join(sorted(FEATURED_SECTIONS))}")
+            # `reviewed: yes` marks a tool with a review on NoteApps.ca. Default no.
+            reviewed = e.get("reviewed", "")
+            if reviewed not in (True, False, ""):
+                errors.append(f"{where}: reviewed must be yes or no")
+            elif reviewed is True and folder != "tools":
+                errors.append(f"{where}: reviewed is only for tools")
+            elif reviewed is True and "noteapps.ca/" not in path.read_text(encoding="utf-8"):
+                errors.append(f"{where}: reviewed tools need a link to their NoteApps.ca review in References")
             # `featured_order` ranks featured entries in the People and Organizations pages' right column.
             order = e.get("featured_order", "")
             if order != "" and (folder not in ORDERED_SECTIONS or featured is not True or isinstance(order, bool)
                                 or not isinstance(order, int) or order < 1):
                 errors.append(f"{where}: featured_order must be a whole number from 1, on featured people and organizations only")
             # Cards on the list pages hold 2 lines.
-            if featured is not True and e.get("state") != "retired":
+            if featured is not True and e.get("state") != "deprecated":
                 card = str(e.get("card") or "")
                 if not card and folder in ORDERED_SECTIONS:
                     errors.append(f"{where}: add `card`: what they did for Markdown, in at most {CARD_MAX} characters")
@@ -176,9 +184,9 @@ def collect():
 
 def render_list(folder, es):
     title, _, intro = SECTIONS[folder]
-    # The count matches the table rows (retired entries aren't listed), and the
+    # The count matches the table rows (deprecated entries aren't listed), and the
     # date is the newest `added` or `updated`, so both change only with the entries.
-    listed = [e for e in es if e.get("state") != "retired"]
+    listed = [e for e in es if e.get("state") != "deprecated"]
     updated = max((str(e.get(k) or "") for e in listed for k in ("added", "updated")), default="") or "never"
     lines = [
         "---",
@@ -194,7 +202,7 @@ def render_list(folder, es):
         "| Name | Type | State | Tags | Link |",
         "|:---|:---|:---|:---|:---|",
     ]
-    shown = [e for e in sorted(es, key=lambda e: title_of(e).lower()) if e.get("state") != "retired"]
+    shown = [e for e in sorted(es, key=lambda e: title_of(e).lower()) if e.get("state") != "deprecated"]
     if folder != "resources":
         return "\n".join(lines + table_rows(shown)) + "\n"
     # Resources: one table per best_for group, then the directories as a short list.

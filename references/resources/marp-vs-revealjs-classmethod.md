@@ -8,7 +8,7 @@ people:
 organizations:
   - 
 date: 
-state: retired
+state: deprecated
 best_for: authoring
 source: web search
 added: 2026-11-22

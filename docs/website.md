@@ -49,7 +49,7 @@ You never edit web pages and you never commit them. The workflow builds them fre
 
 **Reference entry pages:** tags sit under the title, then the entry's link with its icon (GitHub, LinkedIn and so on, or a globe), then a facts box with people, organizations, profiles, and work. The type (App, Book, and so on) is in the breadcrumb, like Tools > Apps > Haptic.
 
-**Reference entries left out:** entries with `state: draft`, `broken`, or `retired`. The list is `hideStates` in [`hugo.yaml`](../hugo.yaml).
+**Reference entries left out:** entries with `state: draft`, `broken`, or `deprecated`. The list is `hideStates` in [`hugo.yaml`](../hugo.yaml).
 
 **Sections left out:** none. Every section shows, `## Notes` included, so write notes that are fine for learners to read. To hide a section again, list it under `hideSections` in `hugo.yaml`, like `hideSections: [Notes]`.
 
@@ -208,7 +208,7 @@ Then preview the site, and commit `go.mod` and `go.sum`. Our copied templates, `
 | Build fails at **Check links inside the website** | A link in `site/` points at a page that doesn't exist | Fix the path it prints |
 | Build fails at **Get the site address** | GitHub Pages isn't turned on yet | Follow [Website setup](website-setup.md) |
 | A new slide doesn't show up as a lesson | It isn't in the deck, or it's marked `_class: lead` or `break` | Add it to the deck, or remove the class |
-| A new reference doesn't show up | Its state is `draft`, `broken`, or `retired` | Set `state: active` when it's ready |
+| A new reference doesn't show up | Its state is `draft`, `broken`, or `deprecated` | Set `state: active` when it's ready |
 | A page has the wrong title | The title comes from the first heading | Change the heading, or set `title` under `pages` in `hugo.yaml` |
 | `hugo server` says `module "github.com/imfing/hextra" not found` | Go isn't installed, or no internet | Install Go, then try again online |
 | `hugo server` says it needs the extended version | You installed plain Hugo | Install `Hugo.Hugo.Extended` |

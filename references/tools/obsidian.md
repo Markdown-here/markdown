@@ -6,6 +6,7 @@ aliases:
   - 
 url: https://obsidian.md/
 state: active
+reviewed: yes
 featured: yes
 tagline: Local-first notes app built on a folder of plain Markdown files.
 source: personal use

@@ -19,6 +19,7 @@ people:
 integrations:
   - 
 state: active
+reviewed: yes
 featured: no
 source: https://www.noteapps.ca/nuclino/
 added: 2026-12-09

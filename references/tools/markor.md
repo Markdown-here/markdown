@@ -13,6 +13,7 @@ people:
 integrations:
   - 
 state: active
+reviewed: yes
 source: "c:\notes"
 added: 2026-11-29
 updated: 2026-12-27

@@ -16,6 +16,7 @@ people:
 integrations:
   - github
 state: active
+reviewed: yes
 featured: no
 source: https://www.noteapps.ca/
 added: 2026-11-29

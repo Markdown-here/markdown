@@ -9,7 +9,7 @@ people:
 organizations:
   - 
 date: 
-state: retired
+state: deprecated
 best_for: authoring
 source: "c:\notes"
 added: 2026-11-22

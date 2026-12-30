@@ -39,6 +39,7 @@ Maker of [Visual Studio Code](../tools/vs-code.md), one of the most popular Mark
 - [MarkItDown](../tools/markitdown.md) - App
 - [PowerToys File Explorer add-ons](../tools/powertoys-file-explorer.md) - App
 - [Visual Studio Code](../tools/vs-code.md) - App
+- [Windows Notepad](../tools/windows-notepad.md) - App
 
 ## People
 

@@ -36,12 +36,14 @@ To add one, save it in its section's folder as `<slug>.svg`, `<slug>.png`, or `<
 | apostrophe |  |
 | apple-notes |  |
 | aster |  |
+| astro |  |
 | atom |  |
 | autype | <https://autype.com/apple-touch-icon.png> |
 | babelmark |  |
 | backstage | <https://github.com/backstage/backstage/blob/master/microsite/static/img/favicon.svg> |
 | bbedit |  |
 | bear | <https://bear.app/images/website-icons/apple-touch-icon.png> |
+| bear-blog |  |
 | binderus | <https://www.binderus.com/apple-touch-icon.png> |
 | blackbear |  |
 | blogbook |  |
@@ -77,6 +79,7 @@ To add one, save it in its section's folder as `<slug>.svg`, `<slug>.png`, or `<
 | divan | <https://divan.lumaform.xyz/apple-touch-icon.png> |
 | docmd |  |
 | docmost |  |
+| docsify |  |
 | docusaurus | <https://docusaurus.io/img/docusaurus.png> |
 | dodeca | <https://dodeca.bearcove.eu/favicon.634o024e1e41.svg> |
 | downright | <https://downright.cc/apple-touch-icon.png> |
@@ -91,6 +94,7 @@ To add one, save it in its section's folder as `<slug>.svg`, `<slug>.png`, or `<
 | edmund | <https://edmund.md/apple-touch-icon.png> |
 | effie |  |
 | ekphos |  |
+| eleventy |  |
 | enso |  |
 | enwrite |  |
 | eziwiki |  |
@@ -150,6 +154,7 @@ To add one, save it in its section's folder as `<slug>.svg`, `<slug>.png`, or `<
 | leif |  |
 | lembar | <https://github.com/zidniryi/lembar/blob/main/src-tauri/icons/icon.png> |
 | lettera |  |
+| libreoffice |  |
 | librepaper | <https://github.com/LibrePaper/librepaper/blob/main/desktop/icons/icon.png> |
 | lobster-js |  |
 | localeditor | <https://localeditor.app/assets/localeditor-icon-256.png> |
@@ -237,6 +242,7 @@ To add one, save it in its section's folder as `<slug>.svg`, `<slug>.png`, or `<
 | nuclino |  |
 | nvultra | <https://nvultra.com/favicon/apple-icon-180x180.png?ckcachebust=327F396DADDF7E5951B1F9033DD237DC> |
 | obsidian | <https://obsidian.md/apple-touch-icon.png> |
+| obsidian-web-clipper |  |
 | octarine | <https://octarine.app/img/meta/apple-touch-icon.png> |
 | openknowledge | <https://openknowledge.ai/marketing-assets/ok-logo.png> |
 | openmarkdown | <https://openmarkdown.dev/assets/apple-touch-icon.png> |
@@ -330,6 +336,7 @@ To add one, save it in its section's folder as `<slug>.svg`, `<slug>.png`, or `<
 | vuepress | <https://vuepress.vuejs.org/images/icons/apple-touch-icon.png> |
 | wander | <https://wander.md/apple-touch-icon.png> |
 | webgen | <https://github.com/gettalong/webgen/blob/master/misc/logo.svg> |
+| windows-notepad |  |
 | word-to-markdown | <https://word2md.com/apple-touch-icon.png> |
 | wrangle | <https://www.wrangleapp.dev/images/wrangle-logo-13.png> |
 | writermd | <https://writermd.vercel.app/logo.png> |

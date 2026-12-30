@@ -13,6 +13,7 @@ people:
 integrations: 
   - 
 state: draft
+reviewed: no
 featured: no
 source: 
 added: 

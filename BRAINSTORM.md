@@ -52,7 +52,7 @@ type: Brainstorm
 
 - **Markdown is the source of truth**: everything else is generated
 - **Every entry has:** unique ID, deep link, state, source, and is well formed (lintable)
-- **IDs are permanent**: never renumbered, never reused; retired entries keep their ID with state `retired`
+- **IDs are permanent**: never renumbered, never reused; deprecated entries keep their ID with state `deprecated`
 - Validate with a script in CI (required fields, unique IDs, valid states, link checks)
 
 ## Roadmap (rough)

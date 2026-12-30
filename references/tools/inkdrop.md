@@ -14,6 +14,7 @@ people:
 integrations:
   - 
 state: active
+reviewed: yes
 source: https://md-handbook.com/blog/markdown-link-no-10/
 added: 2026-11-29
 updated: 2026-12-27

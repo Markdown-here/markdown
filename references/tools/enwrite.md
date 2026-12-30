@@ -12,6 +12,7 @@ people:
 integrations:
   - 
 state: stale
+reviewed: yes
 source: https://www.noteapps.ca/
 added: 2026-11-29
 updated: 2026-12-22
