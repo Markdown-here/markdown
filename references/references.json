@@ -3563,6 +3563,32 @@
   },
   {
     "type": "Person",
+    "first_name": "Berzan",
+    "last_name": "Mikaili",
+    "aliases": [],
+    "slug": "berzan-mikaili",
+    "card": "Creator of Sumi, a Markdown outliner for Apple devices.",
+    "url": "https://berzanmikaili.com/",
+    "email": "hi@mikaili.io",
+    "image": "/media/people/berzan-mikaili.jpg",
+    "linkedin_id": "bmikaili",
+    "city": "Berlin",
+    "country": "Germany",
+    "state": "active",
+    "featured": false,
+    "source": "tools/sumi",
+    "added": "2026-12-30",
+    "updated": "2026-12-30",
+    "organizations": [],
+    "tags": [
+      "developer"
+    ],
+    "id": "people/berzan-mikaili",
+    "title": "Berzan Mikaili",
+    "path": "references/people/berzan-mikaili.md"
+  },
+  {
+    "type": "Person",
     "first_name": "Bill",
     "last_name": "Farmer",
     "aliases": [],
@@ -25546,7 +25572,9 @@
     "url": "https://sumi.mikaili.io/",
     "email": "sumifeedback@mikaili.io",
     "organizations": [],
-    "people": [],
+    "people": [
+      "berzan-mikaili"
+    ],
     "integrations": [],
     "state": "active",
     "source": "https://apps.apple.com/us/app/sumi-markdown-outliner-notes/id6820425374",

@@ -10,7 +10,7 @@ email: sumifeedback@mikaili.io
 organizations:
   - 
 people:
-  - 
+  - berzan-mikaili
 integrations:
   - 
 state: active
@@ -50,7 +50,7 @@ Native outliner for Mac, iPhone, and iPad that keeps your notes as plain Markdow
 
 ## People
 
-- Berzan Mikaili - maker
+- [Berzan Mikaili](../people/berzan-mikaili.md) - maker
 
 ## Notes
 
