@@ -11,6 +11,7 @@ email: hi@mikaili.io
 image: /media/people/berzan-mikaili.jpg
 github_id: bmikaili
 linkedin_id: bmikaili
+x_id: berzan_mikaili
 city: Berlin
 country: Germany
 state: active
@@ -37,6 +38,7 @@ tags:
 1. <https://berzanmikaili.com/>
 2. [LinkedIn](https://www.linkedin.com/in/bmikaili)
 3. <https://github.com/bmikaili>
+4. <https://x.com/berzan_mikaili>
 
 ## Products
 
