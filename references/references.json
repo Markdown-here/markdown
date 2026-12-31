@@ -16321,6 +16321,33 @@
   },
   {
     "type": "App",
+    "slug": "ephe",
+    "card": "One Markdown page for today's to-dos and notes.",
+    "title": "Ephe",
+    "aliases": [],
+    "url": "https://ephe.app/",
+    "github_id": "unvalley/ephe",
+    "organizations": [],
+    "people": [],
+    "integrations": [],
+    "state": "active",
+    "featured": false,
+    "reviewed": false,
+    "added": "2026-12-31",
+    "updated": "2026-12-31",
+    "tags": [
+      "tool",
+      "editor",
+      "web",
+      "free",
+      "typescript",
+      "open-source"
+    ],
+    "id": "tools/ephe",
+    "path": "references/tools/ephe.md"
+  },
+  {
+    "type": "App",
     "slug": "eziwiki",
     "card": "Builds a wiki site from Markdown, with graph views.",
     "title": "eziwiki",
