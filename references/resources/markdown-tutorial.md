@@ -12,7 +12,7 @@ state: active
 best_for: authoring
 source: https://markdowntutorial.com/
 added: 2026-12-30
-updated:
+updated: 2026-12-30
 tags:
   - course
   - tutorial
@@ -34,7 +34,7 @@ Seven short interactive lessons for beginners. Each one introduces a single Mark
 
 ## People
 
-- Garen Torikian - creator
+- [Garen Torikian](https://gjtorikian.online/) - creator
 
 ## Notes
 
