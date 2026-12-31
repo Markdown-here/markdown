@@ -20,7 +20,7 @@ integrations:
 state: active
 source: https://md-handbook.com/blog/markdown-link-no-30/
 added: 2026-11-29
-updated: 2026-12-03
+updated: 2026-12-30
 tags:
   - tool
   - editor
@@ -36,7 +36,7 @@ tags:
 
 Markdown editor you host on your own server. Several people edit the same note in the browser at once, and anyone with the link can join. It also does diagrams, revision history, per-note permissions, and slides through [reveal.js](reveal-js.md). [1]
 
-It started as the community edition of HackMD, was renamed CodiMD in 2018, and became HedgeDoc in 2020. A community runs it, not a company. [2] Free under AGPL-3.0. Runs with Docker or a manual install. [1] [4]
+It started as the community edition of [HackMD](hackmd.md), was renamed CodiMD in 2018, and became HedgeDoc in 2020. A community runs it, not a company. [2] Free under AGPL-3.0. Runs with Docker or a manual install. [1] [4]
 
 HedgeDoc 1.x only gets fixes now. HedgeDoc 2 is a full rewrite, still in development, with an alpha demo at [hedgedoc.dev](https://hedgedoc.dev). [3]
 

@@ -31,14 +31,16 @@ OUT = LOGOS / "icons.json"
 FILLED = LOGOS / "filled.json"
 
 # Pillow can't read SVGs, so list the ones that are full app icons by hand
-SVG_ICONS = ["resources/markdown-org", "tools/composer-md", "tools/dodeca",
+SVG_ICONS = ["resources/markdown-org", "tools/appflowy",
+             "tools/composer-md", "tools/dodeca",
              "tools/edgeever",
              "tools/kolada",
              "tools/markjason", "tools/markset",
              "tools/mermaid", "tools/nodes", "tools/pdf-markdown",
              "tools/pellet", "tools/solomd",
              "tools/tangent-notes", "tools/tine", "tools/trilium-notes",
-             "tools/vscodium"]
+             "tools/vitepress",
+             "tools/vscodium", "tools/wiki-js"]
 
 # PNG icons that need no tile but whose soft shadow, spiky edge, or open shape
 # keeps the check below from spotting them
@@ -58,13 +60,15 @@ ROUND_ICONS = ["organizations/agile-tortoise", "organizations/freron-software",
                "tools/nuclino", "tools/paperling",
                "tools/portable-markdown", "tools/quarto",
                "tools/simplenote", "tools/tagspaces", "tools/upnote",
-               "tools/vs-code", "tools/zensical"]
+               "tools/vs-code", "tools/zensical",
+               "tools/bookstack", "tools/gollum", "tools/hackmd"]
 
 # Wide marks with their own background baked in, so the space above and
 # below them stays see-through
 FILLED_MARKS = ["organizations/commonmark", "resources/commonmark-reference",
                 "resources/commonmark-spec", "resources/commonmark-tutorial",
-                "tools/markdownlint", "tools/mdx"]
+                "tools/markdown-all-in-one", "tools/markdownlint",
+                "tools/mdx"]
 
 
 def is_app_icon(path):

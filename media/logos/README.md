@@ -34,6 +34,7 @@ To add one, save it in its section's folder as `<slug>.svg`, `<slug>.png`, or `<
 | anytype |  |
 | apex |  |
 | apostrophe |  |
+| appflowy | <https://raw.githubusercontent.com/AppFlowy-IO/AppFlowy/main/frontend/resources/flowy_icons/40x/app_logo.svg> |
 | apple-notes |  |
 | aster |  |
 | astro |  |
@@ -48,6 +49,7 @@ To add one, save it in its section's folder as `<slug>.svg`, `<slug>.png`, or `<
 | blackbear |  |
 | blogbook |  |
 | bokuchi | <https://bokuchi.com/favicon.svg> |
+| bookstack | <https://raw.githubusercontent.com/BookStackApp/BookStack/HEAD/public/icon.png> |
 | breveto |  |
 | bundled-notes |  |
 | byword |  |
@@ -61,6 +63,7 @@ To add one, save it in its section's folder as `<slug>.svg`, `<slug>.png`, or `<
 | collabmd |  |
 | composer-md | <https://usecomposer.md/favicon.svg> |
 | cordelia |  |
+| coteditor | <https://avatars.githubusercontent.com/u/4069840?v=4> |
 | criticmarkup |  |
 | csv-to-markdown | <https://csvtomarkdown.com/apple-touch-icon.png> |
 | curio |  |
@@ -107,6 +110,7 @@ To add one, save it in its section's folder as `<slug>.svg`, `<slug>.png`, or `<
 | flowershow |  |
 | flutter-markdown-editor |  |
 | flywrite |  |
+| foam | <https://raw.githubusercontent.com/foambubble/foam/main/packages/foam-vscode/assets/icon/FOAM_ICON_256.png> |
 | foldnotes |  |
 | folra |  |
 | formatarc | <https://formatarc.com/apple-icon.png> |
@@ -114,6 +118,7 @@ To add one, save it in its section's folder as `<slug>.svg`, `<slug>.png`, or `<
 | fsnotes |  |
 | fullbleed | <https://raw.githubusercontent.com/afomera/fullbleed/HEAD/fullbleed-icon.png> |
 | futo-notes | <https://notes.futo.tech/screenshots/icon.svg> |
+| ghost | <https://avatars.githubusercontent.com/u/2178663?v=4> |
 | gitbook | <https://framerusercontent.com/images/RixubGcwFjRRIx4k36fKy7kV8Y.png> |
 | ghostwriter |  |
 | github-pages |  |
@@ -124,7 +129,10 @@ To add one, save it in its section's folder as `<slug>.svg`, `<slug>.png`, or `<
 | glow |  |
 | glyph |  |
 | gnu-emacs |  |
+| gollum | <https://avatars.githubusercontent.com/u/3840027?v=4> |
 | gramax |  |
+| grav | <https://avatars.githubusercontent.com/u/8237355?v=4> |
+| hackmd | <https://avatars.githubusercontent.com/u/13574138?v=4> |
 | haptic |  |
 | header | <https://headernotes.com/assets/header-mark.png> |
 | hedgedoc |  |
@@ -178,9 +186,11 @@ To add one, save it in its section's folder as `<slug>.svg`, `<slug>.png`, or `<
 | markd | <https://github.com/starc007/markd/blob/main/src-tauri/icons/icon.png> |
 | markdific |  |
 | markdoc |  |
+| markdown-all-in-one | <https://raw.githubusercontent.com/yzhang-gh/vscode-markdown/master/images/Markdown-mark.png> |
 | markdown-link-assistant |  |
 | markdown-mermaid-viewer | <https://mdmermaid.fenglife.xyz/img/apple-touch-icon.png> |
 | markdown-monster | <https://markdownmonster.west-wind.com/favicon-192x192.png> |
+| markdown-preview-enhanced | <https://raw.githubusercontent.com/shd101wyy/vscode-markdown-preview-enhanced/develop/media/mpe.png> |
 | markdowndb |  |
 | markdownlint |  |
 | markdownmate | <https://markdownmate.homielab.com/assets/app-icon.png?v=2> |
@@ -253,6 +263,7 @@ To add one, save it in its section's folder as `<slug>.svg`, `<slug>.png`, or `<
 | otterwiki | <https://otterwiki.com/static/img/otterhead-up-180.png> |
 | outl | <https://outl.app/apple-touch-icon.png> |
 | outerline |  |
+| outline | <https://raw.githubusercontent.com/outline/outline/main/public/images/icon-512.png> |
 | pandoc | <https://pandoc.org/pandoc-icon.svg?v=20261007184000> |
 | paper | <https://paper.pro/favicon-1024.png> |
 | paperling |  |
@@ -286,6 +297,7 @@ To add one, save it in its section's folder as `<slug>.svg`, `<slug>.png`, or `<
 | scratch |  |
 | scrivener | <https://www.literatureandlatte.com/wp-content/uploads/2023/05/favicon.svg> |
 | shoin |  |
+| showdown | <https://avatars.githubusercontent.com/u/2754978?v=4> |
 | sidenotes | <https://www.apptorium.com/public/products/sidenotes/icon-700.png> |
 | silentnotes | <https://github.com/martinstoeckli/SilentNotes/blob/HEAD/fastlane/metadata/android/en-US/images/icon.png> |
 | silverbullet | <https://silverbullet.md/apple-touch-icon.png> |
@@ -335,16 +347,20 @@ To add one, save it in its section's folder as `<slug>.svg`, `<slug>.png`, or `<
 | vb-notes |  |
 | vaultbook | <https://www.vaultbook.app/site-img/icon-512.png> |
 | verso-writer |  |
+| vitepress | <https://raw.githubusercontent.com/vuejs/vitepress/main/art/vitepress-logo.svg> |
+| vnote | <https://raw.githubusercontent.com/vnotex/vnote/master/src/data/core/logo/256x256/vnote.png> |
 | voiden | <https://voiden.md/icon-192.png> |
 | vs-code | <https://code.visualstudio.com/assets/apple-touch-icon.png> |
 | vscodium | <https://github.com/VSCodium/vscodium/blob/master/icons/stable/codium_cnl.svg> |
 | vuepress | <https://vuepress.vuejs.org/images/icons/apple-touch-icon.png> |
 | wander | <https://wander.md/apple-touch-icon.png> |
 | webgen | <https://github.com/gettalong/webgen/blob/master/misc/logo.svg> |
+| wiki-js | <https://raw.githubusercontent.com/requarks/wiki/scarlett/frontend/public/_assets/logo-wikijs.svg> |
 | windows-notepad |  |
 | word-to-markdown | <https://word2md.com/apple-touch-icon.png> |
 | workflowy | <https://workflowy.com/apple-touch-icon.png> |
 | wrangle | <https://www.wrangleapp.dev/images/wrangle-logo-13.png> |
+| writefreely | <https://avatars.githubusercontent.com/u/45876560?v=4> |
 | writermd | <https://writermd.vercel.app/logo.png> |
 | writeroom | <https://www.hogbaysoftware.com/apple-touch-icon.png> |
 | writez |  |
