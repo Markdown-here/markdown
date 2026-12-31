@@ -13,7 +13,7 @@ state: active
 best_for: history
 source: https://www.ericholscher.com/blog/2016/mar/15/dont-use-markdown-for-technical-docs/
 added: 2026-12-30
-updated:
+updated: 2026-12-30
 tags:
   - article
   - free
@@ -31,7 +31,7 @@ Argues that Markdown is a poor fit for large documentation sets: its flavors cla
 
 ## People
 
-- Eric Holscher - author
+- [Eric Holscher](https://ericholscher.com/) - author
 
 ## Notes
 
