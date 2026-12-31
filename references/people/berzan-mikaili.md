@@ -9,6 +9,7 @@ card: Creator of Sumi, a Markdown outliner for Apple devices.
 url: https://berzanmikaili.com/
 email: hi@mikaili.io
 image: /media/people/berzan-mikaili.jpg
+github_id: bmikaili
 linkedin_id: bmikaili
 city: Berlin
 country: Germany
@@ -35,6 +36,7 @@ tags:
 
 1. <https://berzanmikaili.com/>
 2. [LinkedIn](https://www.linkedin.com/in/bmikaili)
+3. <https://github.com/bmikaili>
 
 ## Products
 
