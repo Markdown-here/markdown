@@ -15,7 +15,7 @@ integrations:
 state: active
 source: resources/best-markdown-editors-linux-itsfoss
 added: 2026-11-29
-updated: 2026-12-27
+updated: 2026-12-30
 tags:
   - tool
   - converter
@@ -45,4 +45,4 @@ tags:
 
 ## Notes
 
-- Its wiki has a Markdown cheat sheet that It's FOSS links to from [11 Best Markdown Editors for Linux](../resources/best-markdown-editors-linux-itsfoss.md).
+- Its wiki has a [Markdown Cheatsheet](../resources/markdown-cheatsheet.md) that It's FOSS links to from [11 Best Markdown Editors for Linux](../resources/best-markdown-editors-linux-itsfoss.md).

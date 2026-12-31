@@ -13,7 +13,7 @@ linkedin_id: adampritchard
 state: active
 source: tools/markdown-here
 added: 2026-11-29
-updated: 2026-12-27
+updated: 2026-12-30
 organizations:
   - 
 tags:
@@ -33,6 +33,7 @@ tags:
 ## Products
 
 - [Markdown Here](../tools/markdown-here.md) - App
+- [Markdown Cheatsheet](../resources/markdown-cheatsheet.md) - Resource, on the Markdown Here wiki
 
 ## Positions
 

@@ -20,7 +20,7 @@ featured_order: 4
 tagline: Pandoc, CommonMark
 source: personal use
 added: 2026-11-22
-updated: 2026-12-28
+updated: 2026-12-30
 organizations:
   - commonmark
 tags:
@@ -44,6 +44,8 @@ tags:
 - [Pandoc](../tools/pandoc.md) - App
 - [Pandoc for People](https://pandoc.org/app/) - Web-based drag n' drop converter
 - [CommonMark Spec](../resources/commonmark-spec.md) - Resource
+- [Pandoc's Markdown](../resources/pandocs-markdown.md) - Resource
+- [Beyond Markdown](../resources/beyond-markdown.md) - Article, 2018-04
 - [cmark](../tools/cmark.md) - Technology
 - [Djot](https://djot.net/) - created a light markup syntax
 - [yst](https://github.com/jgm/yst) - static websites from YAML and string templates, written in Haskell

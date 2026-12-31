@@ -20,7 +20,7 @@ featured: yes
 featured_order: 3
 tagline: Stack Overflow, CommonMark
 added: 2026-12-13
-updated: 2026-12-27
+updated: 2026-12-30
 organizations:
   - commonmark
 tags:
@@ -57,7 +57,7 @@ In 2012 his essay "The Future of Markdown" warned that sites were "accidentally 
 ## Products
 
 - [MarkdownSharp](https://github.com/StackExchange/MarkdownSharp) - Technology, maintainer
-- [The Future of Markdown](https://blog.codinghorror.com/the-future-of-markdown/) - Article, 2012-10-25
+- [The Future of Markdown](../resources/the-future-of-markdown.md) - Article, 2012-10-25
 - [Toward a Better Markdown Tutorial](https://blog.codinghorror.com/toward-a-better-markdown-tutorial/) - Article, 2015-03-27
 - [TWiT Off by One](https://twit.tv/obo) - Jeff and Leo Laporte are co-hosts and friends, launched in spring 2026 after Wesley Faulkner introduced them
 - [Club TWiT: Off By One With Jeff Atwood #5 - Markdown Mayhem With John MacFarlane](https://www.youtube.com/watch?v=oVIQ0rR_BF0&t=165s) - Video, with [John MacFarlane](john-macfarlane.md), Leo Laporte, 2026-08-28

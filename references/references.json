@@ -2609,7 +2609,7 @@
     "state": "active",
     "source": "tools/markdown-here",
     "added": "2026-11-29",
-    "updated": "2026-12-27",
+    "updated": "2026-12-30",
     "organizations": [],
     "tags": [
       "developer"
@@ -6126,7 +6126,7 @@
     "featured_order": 3,
     "tagline": "Stack Overflow, CommonMark",
     "added": "2026-12-13",
-    "updated": "2026-12-27",
+    "updated": "2026-12-30",
     "organizations": [
       "commonmark"
     ],
@@ -6390,7 +6390,7 @@
     "tagline": "Pandoc, CommonMark",
     "source": "personal use",
     "added": "2026-11-22",
-    "updated": "2026-12-28",
+    "updated": "2026-12-30",
     "organizations": [
       "commonmark"
     ],
@@ -11579,6 +11579,30 @@
     "path": "references/resources/best-markdown-editors-linux-itsfoss.md"
   },
   {
+    "type": "Article",
+    "slug": "beyond-markdown",
+    "card": "How the CommonMark editor would simplify Markdown.",
+    "title": "Beyond Markdown",
+    "url": "https://johnmacfarlane.net/beyond-markdown.html",
+    "people": [
+      "john-macfarlane"
+    ],
+    "organizations": [],
+    "date": "2018-04",
+    "state": "active",
+    "best_for": "history",
+    "source": "https://johnmacfarlane.net/beyond-markdown.html",
+    "added": "2026-12-30",
+    "updated": "",
+    "tags": [
+      "article",
+      "free"
+    ],
+    "featured": false,
+    "id": "resources/beyond-markdown",
+    "path": "references/resources/beyond-markdown.md"
+  },
+  {
     "type": "Book",
     "slug": "commonmark-ready-reference",
     "card": "A 44-page desk reference on CommonMark.",
@@ -11965,6 +11989,29 @@
     "featured": false,
     "id": "resources/github-for-beginners-markdown",
     "path": "references/resources/github-for-beginners-markdown.md"
+  },
+  {
+    "type": "Resource",
+    "slug": "google-markdown-style-guide",
+    "card": "Google's rules for simple, readable Markdown.",
+    "title": "Google Markdown Style Guide",
+    "url": "https://google.github.io/styleguide/docguide/style.html",
+    "people": [],
+    "organizations": [],
+    "state": "active",
+    "best_for": "authoring",
+    "source": "https://google.github.io/styleguide/docguide/style.html",
+    "added": "2026-12-30",
+    "updated": "",
+    "tags": [
+      "style-guide",
+      "guide",
+      "free",
+      "open-source"
+    ],
+    "featured": false,
+    "id": "resources/google-markdown-style-guide",
+    "path": "references/resources/google-markdown-style-guide.md"
   },
   {
     "type": "Article",
@@ -12371,6 +12418,30 @@
     "path": "references/resources/markdown-cheat-sheet-wds.md"
   },
   {
+    "type": "Resource",
+    "slug": "markdown-cheatsheet",
+    "card": "Quick reference from the Markdown Here wiki.",
+    "title": "Markdown Cheatsheet",
+    "url": "https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet",
+    "people": [
+      "adam-pritchard"
+    ],
+    "organizations": [],
+    "state": "active",
+    "best_for": "authoring",
+    "source": "https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet",
+    "added": "2026-12-30",
+    "updated": "",
+    "tags": [
+      "cheatsheet",
+      "beginner",
+      "free"
+    ],
+    "featured": false,
+    "id": "resources/markdown-cheatsheet",
+    "path": "references/resources/markdown-cheatsheet.md"
+  },
+  {
     "type": "Article",
     "slug": "markdown-considered-harmful",
     "card": "Critique by a writer who goes by bowerbird.",
@@ -12540,6 +12611,29 @@
     "featured": false,
     "id": "resources/markdown-dreams",
     "path": "references/resources/markdown-dreams.md"
+  },
+  {
+    "type": "Resource",
+    "slug": "markdown-extra",
+    "card": "The syntax PHP Markdown Extra adds to Markdown.",
+    "title": "Markdown Extra",
+    "url": "https://michelf.ca/projects/php-markdown/extra/",
+    "people": [
+      "michel-fortin"
+    ],
+    "organizations": [],
+    "state": "active",
+    "best_for": "spec",
+    "source": "https://michelf.ca/projects/php-markdown/extra/",
+    "added": "2026-12-30",
+    "updated": "",
+    "tags": [
+      "spec",
+      "free"
+    ],
+    "featured": false,
+    "id": "resources/markdown-extra",
+    "path": "references/resources/markdown-extra.md"
   },
   {
     "type": "Resource",
@@ -12738,6 +12832,30 @@
     "path": "references/resources/markdown-org.md"
   },
   {
+    "type": "Resource",
+    "slug": "markdown-tutorial",
+    "card": "Seven short interactive lessons, in 12 languages.",
+    "title": "Markdown Tutorial",
+    "url": "https://markdowntutorial.com/",
+    "people": [],
+    "organizations": [],
+    "state": "active",
+    "best_for": "authoring",
+    "source": "https://markdowntutorial.com/",
+    "added": "2026-12-30",
+    "updated": "",
+    "tags": [
+      "course",
+      "tutorial",
+      "beginner",
+      "free",
+      "open-source"
+    ],
+    "featured": false,
+    "id": "resources/markdown-tutorial",
+    "path": "references/resources/markdown-tutorial.md"
+  },
+  {
     "type": "Article",
     "slug": "markdown-yaml-cheat-sheet",
     "card": "One page of Markdown basics and frontmatter YAML.",
@@ -12930,6 +13048,31 @@
     "path": "references/resources/org-mode.md"
   },
   {
+    "type": "Resource",
+    "slug": "pandocs-markdown",
+    "card": "The reference for Pandoc's extended Markdown.",
+    "title": "Pandoc's Markdown",
+    "url": "https://pandoc.org/MANUAL.html#pandocs-markdown",
+    "people": [
+      "john-macfarlane"
+    ],
+    "organizations": [],
+    "state": "active",
+    "best_for": "spec",
+    "source": "https://pandoc.org/MANUAL.html#pandocs-markdown",
+    "added": "2026-12-30",
+    "updated": "",
+    "tags": [
+      "spec",
+      "guide",
+      "free",
+      "open-source"
+    ],
+    "featured": false,
+    "id": "resources/pandocs-markdown",
+    "path": "references/resources/pandocs-markdown.md"
+  },
+  {
     "type": "Video",
     "slug": "power-automate-markdown-to-html",
     "title": "Convert Markdown to HTML with Power Automate",
@@ -13019,6 +13162,50 @@
     "featured": false,
     "id": "resources/r-markdown",
     "path": "references/resources/r-markdown.md"
+  },
+  {
+    "type": "Resource",
+    "slug": "rfc-7763",
+    "card": "The document that made text/markdown official.",
+    "title": "RFC 7763: The text/markdown Media Type",
+    "url": "https://www.rfc-editor.org/info/rfc7763",
+    "people": [],
+    "organizations": [],
+    "date": "2016-03",
+    "state": "active",
+    "best_for": "spec",
+    "source": "https://www.rfc-editor.org/info/rfc7763",
+    "added": "2026-12-30",
+    "updated": "",
+    "tags": [
+      "spec",
+      "free"
+    ],
+    "featured": false,
+    "id": "resources/rfc-7763",
+    "path": "references/resources/rfc-7763.md"
+  },
+  {
+    "type": "Resource",
+    "slug": "rfc-7764",
+    "card": "Background on Markdown, and names for 8 flavors.",
+    "title": "RFC 7764: Guidance on Markdown",
+    "url": "https://www.rfc-editor.org/info/rfc7764",
+    "people": [],
+    "organizations": [],
+    "date": "2016-03",
+    "state": "active",
+    "best_for": "spec",
+    "source": "https://www.rfc-editor.org/info/rfc7764",
+    "added": "2026-12-30",
+    "updated": "",
+    "tags": [
+      "spec",
+      "free"
+    ],
+    "featured": false,
+    "id": "resources/rfc-7764",
+    "path": "references/resources/rfc-7764.md"
   },
   {
     "type": "Resource",
@@ -13135,6 +13322,30 @@
     "featured": false,
     "id": "resources/the-eternal-truth-of-markdown",
     "path": "references/resources/the-eternal-truth-of-markdown.md"
+  },
+  {
+    "type": "Article",
+    "slug": "the-future-of-markdown",
+    "card": "The 2012 call for an official Markdown spec.",
+    "title": "The Future of Markdown",
+    "url": "https://blog.codinghorror.com/the-future-of-markdown/",
+    "people": [
+      "jeff-atwood"
+    ],
+    "organizations": [],
+    "date": "2012-10-25",
+    "state": "active",
+    "best_for": "history",
+    "source": "https://blog.codinghorror.com/the-future-of-markdown/",
+    "added": "2026-12-30",
+    "updated": "",
+    "tags": [
+      "article",
+      "free"
+    ],
+    "featured": false,
+    "id": "resources/the-future-of-markdown",
+    "path": "references/resources/the-future-of-markdown.md"
   },
   {
     "type": "Book",
@@ -13310,6 +13521,28 @@
     "featured": false,
     "id": "resources/whats-up-with-markdown",
     "path": "references/resources/whats-up-with-markdown.md"
+  },
+  {
+    "type": "Article",
+    "slug": "why-you-shouldnt-use-markdown-for-documentation",
+    "card": "The case against Markdown for large docs.",
+    "title": "Why You Shouldn't Use “Markdown” for Documentation",
+    "url": "https://www.ericholscher.com/blog/2016/mar/15/dont-use-markdown-for-technical-docs/",
+    "people": [],
+    "organizations": [],
+    "date": "2016-03-15",
+    "state": "active",
+    "best_for": "history",
+    "source": "https://www.ericholscher.com/blog/2016/mar/15/dont-use-markdown-for-technical-docs/",
+    "added": "2026-12-30",
+    "updated": "",
+    "tags": [
+      "article",
+      "free"
+    ],
+    "featured": false,
+    "id": "resources/why-you-shouldnt-use-markdown-for-documentation",
+    "path": "references/resources/why-you-shouldnt-use-markdown-for-documentation.md"
   },
   {
     "type": "Book",
@@ -19231,7 +19464,7 @@
     "state": "active",
     "source": "resources/best-markdown-editors-linux-itsfoss",
     "added": "2026-11-29",
-    "updated": "2026-12-27",
+    "updated": "2026-12-30",
     "tags": [
       "tool",
       "converter",
