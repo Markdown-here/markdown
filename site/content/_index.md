@@ -13,7 +13,7 @@ description: Learn Markdown and find everything else worth knowing about it.
 
 <div class="hx:mb-12">
 {{< hextra/hero-subtitle >}}
-  Learn Markdown and find everything else worth knowing about it.
+  Plain text that works in GitHub, Obsidian, and AI chats. Learn it free in 30 minutes.
 {{< /hextra/hero-subtitle >}}
 </div>
 
@@ -26,6 +26,8 @@ description: Learn Markdown and find everything else worth knowing about it.
   {{< home-card title="Tools" link="tools/" folder="tools" subtitle="Find an editor, converter, or library." >}}
   {{< home-card title="People" link="people/" folder="people" subtitle="See who created the apps and specs." >}}
   {{< home-card title="Organizations" link="organizations/" folder="organizations" subtitle="Explore the companies and spec groups." >}}
+  {{< home-card title="What works where" link="resources/what-works-where/" subtitle="Check what your app supports." >}}
+  {{< home-card title="History" link="history/" subtitle="See how Markdown got here." >}}
 {{< /hextra/feature-grid >}}
 
 {{< ref-stats >}}

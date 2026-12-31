@@ -39,7 +39,7 @@ A Microsoft shop.
 
 Neither Teams nor Confluence follows a spec. Teams has its own chat shortcuts. Confluence turns some Markdown into rich text as you type or paste, and stores pages in its own format, so the docs-as-code pipeline converts GFM on publish.
 
-For what works where, feature by feature, across GitHub, VS Code, OneDrive, SharePoint, Teams, and Confluence: **[Markdown at work: what works where](markdown-support.md)**.
+For what works where, feature by feature, across GitHub, VS Code, OneDrive, SharePoint, Teams, and Confluence: **[What works where](markdown-support.md)**.
 
 ## Teams is not Markdown
 
