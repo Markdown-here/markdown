@@ -25536,6 +25536,37 @@
     "path": "references/tools/sublime-text.md"
   },
   {
+    "type": "App",
+    "slug": "sumi",
+    "card": "Apple outliner for Obsidian and Logseq folders.",
+    "title": "Sumi",
+    "aliases": [
+      "Sumi: Markdown Outliner Notes"
+    ],
+    "url": "https://sumi.mikaili.io/",
+    "email": "sumifeedback@mikaili.io",
+    "organizations": [],
+    "people": [],
+    "integrations": [],
+    "state": "active",
+    "source": "https://apps.apple.com/us/app/sumi-markdown-outliner-notes/id6820425374",
+    "added": "2026-12-30",
+    "updated": "2026-12-30",
+    "tags": [
+      "tool",
+      "notes",
+      "macos",
+      "ios",
+      "ipados",
+      "swift",
+      "paid",
+      "offline"
+    ],
+    "featured": false,
+    "id": "tools/sumi",
+    "path": "references/tools/sumi.md"
+  },
+  {
     "type": "Technology",
     "slug": "sundown",
     "title": "Sundown",

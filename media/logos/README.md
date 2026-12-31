@@ -316,6 +316,7 @@ To add one, save it in its section's folder as `<slug>.svg`, `<slug>.png`, or `<
 | steelnote |  |
 | subethaedit |  |
 | sublime-text | <https://www.sublimetext.com/images/icon.png> |
+| sumi | <https://apps.apple.com/us/app/sumi-markdown-outliner-notes/id6820425374> |
 | supernotes | <https://supernotes.app/icons/icon-512x512.png?v=550124671f228f529f9a4ac5da88675b> |
 | swift-markdown-engine | <https://github.com/werk-42/swift-markdown-engine/blob/main/media/logo.png> |
 | tablacognita | <https://www.tablacognita.com/favicon.svg> |
