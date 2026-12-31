@@ -10,7 +10,7 @@ state: active
 featured: no
 source: personal use
 added: 2026-11-22
-updated: 2026-12-30
+updated: 2026-12-31
 organizations:
   - 
 people:
@@ -102,6 +102,7 @@ These render Mermaid diagrams:
 - [RenderMD](rendermd.md)
 - [Rich Markdown Diff](rich-markdown-diff.md)
 - [Sarala](sarala.md)
+- [SharePoint Knowledge Base](sharepoint-knowledge-base.md)
 - [Silica Editor](silica-editor.md)
 - [Simple Markdown Editor](simple-markdown-editor-mazze.md)
 - [SvelteMark](sveltemark.md)

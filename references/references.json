@@ -1265,7 +1265,7 @@
     "featured": true,
     "source": "personal use",
     "added": "2026-11-22",
-    "updated": "2026-12-26",
+    "updated": "2026-12-31",
     "people": [
       "david-anson",
       "bob-german",
@@ -21553,7 +21553,7 @@
     "featured": false,
     "source": "personal use",
     "added": "2026-11-22",
-    "updated": "2026-12-30",
+    "updated": "2026-12-31",
     "organizations": [],
     "people": [],
     "integrations": [],
@@ -24861,6 +24861,33 @@
     "featured": false,
     "id": "tools/seychl",
     "path": "references/tools/seychl.md"
+  },
+  {
+    "type": "Service",
+    "slug": "sharepoint-knowledge-base",
+    "card": "Team wiki in SharePoint, with pages stored as Markdown.",
+    "title": "SharePoint Knowledge Base",
+    "aliases": [],
+    "url": "https://learn.microsoft.com/sharepoint/sharepoint-knowledge-base",
+    "organizations": [
+      "microsoft"
+    ],
+    "people": [],
+    "integrations": [],
+    "state": "active",
+    "featured": false,
+    "reviewed": false,
+    "initials": "SKB",
+    "added": "2026-12-31",
+    "updated": "",
+    "tags": [
+      "tool",
+      "wiki",
+      "web",
+      "ai"
+    ],
+    "id": "tools/sharepoint-knowledge-base",
+    "path": "references/tools/sharepoint-knowledge-base.md"
   },
   {
     "type": "App",

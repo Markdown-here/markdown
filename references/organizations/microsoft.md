@@ -9,7 +9,7 @@ state: active
 featured: yes
 source: personal use
 added: 2026-11-22
-updated: 2026-12-26
+updated: 2026-12-31
 people:
   - david-anson
   - bob-german
@@ -38,6 +38,7 @@ Maker of [Visual Studio Code](../tools/vs-code.md), one of the most popular Mark
 - [GitHub](github.md) - Organization, owned since 2018
 - [MarkItDown](../tools/markitdown.md) - App
 - [PowerToys File Explorer add-ons](../tools/powertoys-file-explorer.md) - App
+- [SharePoint Knowledge Base](../tools/sharepoint-knowledge-base.md) - Service
 - [Visual Studio Code](../tools/vs-code.md) - App
 - [Windows Notepad](../tools/windows-notepad.md) - App
 
