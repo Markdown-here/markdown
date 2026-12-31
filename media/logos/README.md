@@ -233,6 +233,7 @@ To add one, save it in its section's folder as `<slug>.svg`, `<slug>.png`, or `<
 | mote | <https://www.getmote.md/icon.png> |
 | mud |  |
 | mweb | <https://www.mweb.im/asset/icon_192.png> |
+| nextcloud-notes | <https://github.com/nextcloud/android/blob/master/app/src/main/ic_launcher-web.png> |
 | nextra |  |
 | nimbalyst | <https://nimbalyst.com/apple-touch-icon.png> |
 | neon-vision-editor |  |
