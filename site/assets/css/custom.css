@@ -491,13 +491,12 @@ a[class~="hx:bg-primary-600"]:is(:hover, :focus-visible) { background-color: var
 @media not all and (min-width: 80rem) { .content .mdh-wide, .content h2:has(+ .mdh-wide) { display: none !important; } }
 
 /* Featured entries in the right-hand column of the main list pages
-   (featured-side.html): a bullet list of names */
+   (featured-side.html): a plain list of names, no bullets */
 .mdh-side + .mdh-side-toc { margin-top: 2rem; }
 .mdh-side-title { font-weight: 600; margin-bottom: 0.75rem; }
 .mdh-side-note { font-size: 0.78rem; line-height: 1.35; color: var(--mdh-muted); margin: 0 0 0.6rem; }
-.mdh-side ul { list-style: disc; padding-left: 1.1rem; }
+.mdh-side ul { list-style: none; padding-left: 0; }
 .mdh-side li { margin: 0.4rem 0; line-height: 1.35; }
-.mdh-side li::marker { color: var(--mdh-muted); }
 .mdh-side a { color: inherit; text-decoration: none; transition: color 0.15s; }
 .mdh-side a:hover, .mdh-side a:focus-visible { color: var(--mdh-green); }
 
