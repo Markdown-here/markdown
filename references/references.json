@@ -26109,6 +26109,39 @@
   },
   {
     "type": "App",
+    "slug": "things",
+    "card": "Apple to-do app with Markdown in its notes.",
+    "title": "Things",
+    "aliases": [
+      "Things 3"
+    ],
+    "url": "https://culturedcode.com/things/",
+    "x_id": "culturedcode",
+    "bsky_id": "things.app",
+    "instagram_id": "things.app",
+    "mastodon": "https://mastodon.online/@things",
+    "threads": "https://www.threads.com/@things.app",
+    "appstore_rating": 4.8,
+    "organizations": [],
+    "people": [],
+    "integrations": [],
+    "state": "active",
+    "source": "https://culturedcode.com/things/",
+    "added": "2026-12-31",
+    "updated": "2026-12-31",
+    "tags": [
+      "tool",
+      "macos",
+      "ios",
+      "ipados",
+      "paid"
+    ],
+    "featured": false,
+    "id": "tools/things",
+    "path": "references/tools/things.md"
+  },
+  {
+    "type": "App",
     "slug": "tine",
     "card": "Fast outliner that shares its files with Logseq.",
     "title": "Tine",

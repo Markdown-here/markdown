@@ -32,7 +32,7 @@ tags:
 
 ## Summary
 
-Mac menu bar app for quick capture. A shortcut opens a panel over any app, and the note goes straight into [Obsidian](obsidian.md), [Bear](bear.md), [DEVONthink](devonthink.md), Things 3, or Mimir, each with its own folder, template, and tags. Obsidian gets plain Markdown notes or daily note entries. Apple Shortcuts can send captures to any other app. Dictation runs on the Mac, and the free Pocket app for iPhone and iPad sends captures to the Mac through iCloud. [1] [2]
+Mac menu bar app for quick capture. A shortcut opens a panel over any app, and the note goes straight into [Obsidian](obsidian.md), [Bear](bear.md), [DEVONthink](devonthink.md), [Things 3](things.md), or Mimir, each with its own folder, template, and tags. Obsidian gets plain Markdown notes or daily note entries. Apple Shortcuts can send captures to any other app. Dictation runs on the Mac, and the free Pocket app for iPhone and iPad sends captures to the Mac through iCloud. [1] [2]
 
 The first 20 captures are free, then Pro is a one-time purchase or a monthly subscription. No account needed. [1] [2]
 

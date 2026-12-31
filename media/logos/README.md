@@ -330,6 +330,7 @@ To add one, save it in its section's folder as `<slug>.svg`, `<slug>.png`, or `<
 | textexpander | <https://textexpander.com/wp-content/themes/textexpander-web/images/icons/apple-touch-icon-180x180.png> |
 | texts |  |
 | the-markdown-editor | <https://themarkdowneditor.app/> |
+| things | <https://culturedcode.com/things/2024-01-20/images/hero-logo-things-io90.png> |
 | tine | <https://tine.page/favicon.svg> |
 | tiptap | <https://cdn.prod.website-files.com/645a9acecda2e0594fac6126/657b06d9fe0642a8d7efeabc_tiptap_webclip.png> |
 | tokyo-notes |  |
