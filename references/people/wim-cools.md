@@ -7,6 +7,7 @@ aliases:
 slug: wim-cools
 card: Maker of Markdown Mirror, two-way sync for Thymer.
 url: https://thymer.com/
+image: /media/people/wim-cools.jpg
 x_id: wcools
 producthunt: https://www.producthunt.com/@wcools
 state: active
