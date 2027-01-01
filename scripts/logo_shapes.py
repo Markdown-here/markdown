@@ -37,7 +37,7 @@ SVG_ICONS = ["resources/markdown-org", "tools/appflowy",
              "tools/kolada",
              "tools/markjason", "tools/markset",
              "tools/mermaid", "tools/nodes", "tools/pdf-markdown",
-             "tools/pellet", "tools/solomd",
+             "tools/pellet", "tools/solomd", "tools/tablacognita",
              "tools/tangent-notes", "tools/tine", "tools/trilium-notes",
              "tools/vitepress",
              "tools/vscodium", "tools/wiki-js"]
