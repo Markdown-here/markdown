@@ -161,6 +161,7 @@
  "tools/markdown-mermaid-viewer",
  "tools/markdown-mirror",
  "tools/markdown-monster",
+ "tools/markdown-preview",
  "tools/markdown-preview-enhanced",
  "tools/markdownlint",
  "tools/markdownmate",

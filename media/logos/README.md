@@ -192,6 +192,7 @@ To add one, save it in its section's folder as `<slug>.svg`, `<slug>.png`, or `<
 | markdown-mermaid-viewer | <https://mdmermaid.fenglife.xyz/img/apple-touch-icon.png> |
 | markdown-mirror | <https://thymer.com/assets/thymer128.png> |
 | markdown-monster | <https://markdownmonster.west-wind.com/favicon-192x192.png> |
+| markdown-preview | <https://raw.githubusercontent.com/pluk-inc/markdown-preview/HEAD/docs/markdown-logo.svg> |
 | markdown-preview-enhanced | <https://raw.githubusercontent.com/shd101wyy/vscode-markdown-preview-enhanced/develop/media/mpe.png> |
 | markdowndb |  |
 | markdownlint |  |

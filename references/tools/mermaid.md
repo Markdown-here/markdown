@@ -10,7 +10,7 @@ state: active
 featured: no
 source: personal use
 added: 2026-11-22
-updated: 2026-12-31
+updated: 2027-01-01
 organizations:
   - 
 people:
@@ -68,6 +68,7 @@ These render Mermaid diagrams:
 - [MacMD Viewer](macmd-viewer.md)
 - [Markdific](markdific.md)
 - [Markdown Editor & MD Viewer](mdvedit.md)
+- [Markdown Preview](markdown-preview.md)
 - [Markdown Preview Enhanced](markdown-preview-enhanced.md)
 - [Markdown-Mermaid Viewer](markdown-mermaid-viewer.md)
 - [Markdown Reader & Editor](markdown-reader-and-editor.md)

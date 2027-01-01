@@ -8141,6 +8141,35 @@
   },
   {
     "type": "Person",
+    "first_name": "Mohamed",
+    "last_name": "Fauzaan",
+    "aliases": [
+      "mfauzaan"
+    ],
+    "slug": "mohamed-fauzaan",
+    "card": "Creator of Markdown Preview, a Mac app for reading Markdown.",
+    "url": "https://mfauzaan.com/",
+    "image": "/media/people/mohamed-fauzaan.jpg",
+    "github_id": "mfauzaan",
+    "linkedin_id": "mfauzaan",
+    "x_id": "mfauzaan",
+    "city": "Kuala Lumpur",
+    "country": "Malaysia",
+    "state": "active",
+    "featured": false,
+    "source": "https://x.com/mfauzaan",
+    "added": "2027-01-01",
+    "updated": "2027-01-01",
+    "organizations": [],
+    "tags": [
+      "developer"
+    ],
+    "id": "people/mohamed-fauzaan",
+    "title": "Mohamed Fauzaan",
+    "path": "references/people/mohamed-fauzaan.md"
+  },
+  {
+    "type": "Person",
     "first_name": "Moshe",
     "last_name": "Weitzman",
     "aliases": [],
@@ -19877,6 +19906,38 @@
   },
   {
     "type": "App",
+    "slug": "markdown-preview",
+    "card": "Free Mac app for reading Markdown files.",
+    "title": "Markdown Preview",
+    "aliases": [],
+    "url": "https://markdownpreview.app/",
+    "github_id": "pluk-inc/markdown-preview",
+    "discord": "https://discord.gg/NUtNMK7re2",
+    "buymeacoffee": "https://buymeacoffee.com/pluk",
+    "organizations": [],
+    "people": [
+      "mohamed-fauzaan"
+    ],
+    "integrations": [],
+    "state": "active",
+    "featured": false,
+    "reviewed": false,
+    "source": "https://markdownpreview.app/",
+    "added": "2027-01-01",
+    "updated": "2027-01-01",
+    "tags": [
+      "tool",
+      "macos",
+      "linux",
+      "swift",
+      "free",
+      "open-source"
+    ],
+    "id": "tools/markdown-preview",
+    "path": "references/tools/markdown-preview.md"
+  },
+  {
+    "type": "App",
     "slug": "markdown-preview-enhanced",
     "card": "VS Code preview with diagrams, math, and export.",
     "title": "Markdown Preview Enhanced",
@@ -21635,7 +21696,7 @@
     "featured": false,
     "source": "personal use",
     "added": "2026-11-22",
-    "updated": "2026-12-31",
+    "updated": "2027-01-01",
     "organizations": [],
     "people": [],
     "integrations": [],
