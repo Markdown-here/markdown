@@ -12,6 +12,8 @@
    On wide screens, all of these pages show the filter in the left panel,
    in groups like Platform and Cost, without the numbers, and it scrolls on its own. On the
    lists, the A to Z list comes below the tags, and narrows with the cards.
+   Tools with `reviewed: yes` also get a "reviewed" button, first in the row. It isn't a
+   tag: there is no page for it, and the cards don't show it.
    The picks go in the address (?tag=macos&tag=free), so a filtered list can be
    shared, and Back from an entry returns to it. Styles in custom.css (.mdh-filter). */ -}}
 {{- $list := in (slice "references/tools.md" "references/people.md" "references/organizations.md" "references/resources.md") .Params.source -}}
@@ -34,6 +36,7 @@
   // Groups in the left panel, in this order. A tag that isn't listed goes under Topic.
   // Keep in step with "Tag vocabulary" in references/README.md
   const GROUPS = {
+    Reviews: "reviewed", // not a tag: from `reviewed: yes` (data-reviewed on the card)
     Platform: "windows macos linux ios ipados android chromeos web cli",
     Type: "editor notes wiki converter linter renderer static-site diagram slides library parser format",
     Cost: "free freemium paid open-source",
@@ -54,7 +57,9 @@
       const path = (el.matches("a") ? el : el.querySelector("a")).pathname;
       const c = byLink.get(path);
       if (c) return c.els.push(el);
-      byLink.set(path, { path, els: [el], tags: new Set(el.dataset.tags?.split(" ").filter(Boolean) ?? [...el.querySelectorAll(".mdh-tag")].map((t) => t.textContent)) });
+      const card = { path, els: [el], tags: new Set(el.dataset.tags?.split(" ").filter(Boolean) ?? [...el.querySelectorAll(".mdh-tag")].map((t) => t.textContent)) };
+      if ("reviewed" in el.dataset) card.tags.add("reviewed");
+      byLink.set(path, card);
     });
     const cards = [...byLink.values()];
     const totals = new Map();
@@ -65,8 +70,8 @@
     // Most used first, without tags that every card has, unless they're picked. The order never changes, so tags don't jump around as you tap.
     const tags = [...totals.keys()].filter((t) => t !== own && (asked.includes(t) || (!few && totals.get(t) < cards.length))).sort((a, b) => totals.get(b) - totals.get(a) || a.localeCompare(b));
     // On Tools, Organizations, and Resources one group comes first, and without the panel only its most used tags show until you tap "more"
-    const lead = GROUPS[bar.dataset.lead]?.split(" ");
-    if (lead) tags.sort((a, b) => lead.includes(b) - lead.includes(a));
+    const lead = bar.dataset.lead && ["reviewed", ...GROUPS[bar.dataset.lead].split(" ")];
+    if (lead) tags.sort((a, b) => lead.includes(b) - lead.includes(a) || (b === "reviewed") - (a === "reviewed"));
     if (own) tags.unshift(own);
     if (!tags.length) return;
     const picked = new Set(asked);
@@ -86,6 +91,7 @@
       const b = document.createElement("button");
       b.type = "button";
       b.className = "mdh-filter-tag";
+      if (t === "reviewed") b.title = "Has a review on NoteApps.ca";
       b.append(t, Object.assign(document.createElement("span"), { className: "mdh-filter-n" }));
       b.addEventListener("click", () => { if (t === own) return leave(); picked.has(t) ? picked.delete(t) : picked.add(t); update(true); });
       box.append(b);
@@ -154,7 +160,7 @@
       });
       fit(tail);
       clear.parentElement.hidden = few && !picked.size;
-      status.textContent = picked.size ? `Showing ${n} of ${cards.length}` : bar.classList.contains("mdh-filter-side") ? "Pick one or more tags" : "Pick one or more tags to narrow the list.";
+      status.textContent = picked.has("reviewed") ? `${n} on NoteApps.ca` : picked.size ? `Showing ${n} of ${cards.length}` : bar.classList.contains("mdh-filter-side") ? "Pick one or more tags" : "Pick one or more tags to narrow the list.";
       clear.hidden = !picked.size;
       if (save) {
         const q = new URLSearchParams([...picked].map((t) => ["tag", t])).toString();

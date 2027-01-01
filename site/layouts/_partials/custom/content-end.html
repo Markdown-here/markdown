@@ -1,0 +1,9 @@
+{{- /* Shown below the page content. Hextra calls this partial on every page.
+   Markdown 101 lessons: a "Try it" button on each example (assets/js/try-it.js).
+   Only slides in the core course, which the Microsoft edition shares. Markdown 201
+   uses callouts, footnotes, and diagrams, which its parser doesn't draw. */ -}}
+{{- if hasPrefix (.Params.source | default "") "course/markdown-101/slides/" -}}
+  {{- $parser := resources.Get "js/vendor/markdown-it.min.js" | fingerprint -}}
+  {{- $js := resources.Get "js/try-it.js" | minify | fingerprint -}}
+  <script src="{{ $js.RelPermalink }}" integrity="{{ $js.Data.Integrity }}" data-parser="{{ $parser.RelPermalink }}"></script>
+{{- end -}}
