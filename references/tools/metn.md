@@ -44,7 +44,7 @@ Native Mac editor that opens the folders of `.md` files you already have and edi
 
 1. <https://metn.app/>
 2. <https://github.com/hasan-li/metn-releases>
-3. [I built the Markdown editor I wanted (LinkedIn)](https://www.linkedin.com/posts/hasan-hasanli-b2419740_i-built-the-markdown-editor-i-wanted-on-my-activity-7536796162394177536-vSqZ)
+3. [I built the Markdown editor I wanted](https://www.linkedin.com/posts/hasan-hasanli-b2419740_i-built-the-markdown-editor-i-wanted-on-my-activity-7536796162394177536-vSqZ) - Post, LinkedIn
 
 ## People
 

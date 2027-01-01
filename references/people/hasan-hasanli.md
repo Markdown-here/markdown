@@ -42,7 +42,7 @@ Software developer at Papaya Global, based in Warsaw, working mostly in JavaScri
 2. <https://bolm.app/>
 3. <https://www.linkedin.com/in/hasan-hasanli-b2419740>
 4. <https://github.com/hasan-li>
-5. [I built the Markdown editor I wanted (LinkedIn)](https://www.linkedin.com/posts/hasan-hasanli-b2419740_i-built-the-markdown-editor-i-wanted-on-my-activity-7536796162394177536-vSqZ)
+5. [I built the Markdown editor I wanted](https://www.linkedin.com/posts/hasan-hasanli-b2419740_i-built-the-markdown-editor-i-wanted-on-my-activity-7536796162394177536-vSqZ) - Post, LinkedIn
 6. <https://marketplace.visualstudio.com/items?itemName=HasanHasanli.qara>
 7. <mailto:gasanello@gmail.com>
 

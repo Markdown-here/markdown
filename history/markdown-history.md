@@ -122,7 +122,7 @@ Not all of these follow CommonMark. Each one supports its own dialect.
 15. [redcarpet on RubyGems](https://rubygems.org/gems/redcarpet)
 16. <https://github.com/commonmark/cmark>
 17. [The Future of Markdown](https://blog.codinghorror.com/the-future-of-markdown/) - Article, Coding Horror, 2012-10-25
-18. [The story behind Markdown](https://techinch.com/blog/markdown-history) - Post by [Matthew Guay](../references/people/matthew-guay.md), Techinch, 2026-03-27 (first published on the Capiche blog, 2020-10-22)
+18. [The story behind Markdown](https://techinch.com/blog/markdown-history) - Post by [Matthew Guay](../references/people/matthew-guay.md), Techinch, 2026-03-27, first published on the Capiche blog, 2020-10-22
 19. [atx, the true structured text format](http://www.aaronsw.com/2002/atx/intro) - Aaron Swartz, 2002
 20. [Markdown'd, Textile'd Readmes](https://github.blog/news-insights/the-library/markdown-d-textile-d-readmes/) - Post, GitHub Blog, 2008-03-10
 21. [GFM Everywhere!](https://github.blog/news-insights/the-library/gfm-everywhere/) - Post by [Tom Preston-Werner](../references/people/tom-preston-werner.md), GitHub Blog, 2009-04-20
