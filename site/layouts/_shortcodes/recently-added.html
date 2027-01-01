@@ -1,0 +1,25 @@
+{{- /*
+  One line with the newest tools and resources, as links, from the `added` date
+  in references.json. No dates and no "this week", so a quiet month looks the
+  same as a busy one. Leaves out hidden entries and ones tagged `stale` or `eol`.
+  Entries added on the same day are in a fixed, mixed order (a hash of the ID),
+  so names early in the alphabet don't always win.
+
+  {{< recently-added 5 >}}
+*/ -}}
+{{- $max := int (.Get 0 | default 5) -}}
+{{- $hide := site.Params.hideStates | default slice -}}
+{{- $new := slice -}}
+{{- range resources.Get "src/references/references.json" | transform.Unmarshal -}}
+  {{- $old := intersect (.tags | default slice) (slice "stale" "eol") -}}
+  {{- if and (or (hasPrefix .id "tools/") (hasPrefix .id "resources/")) (not (in $hide .state)) (ne .state "stale") (not $old) .added -}}
+    {{- $new = $new | append (dict "sort" (printf "%s %s" .added (md5 .id)) "id" .id "title" .title) -}}
+  {{- end -}}
+{{- end -}}
+{{- with first $max (sort $new "sort" "desc") -}}
+<p class="mdh-recent"><strong>Recently added:</strong>
+  {{- range $i, $e := . -}}
+    {{- if $i }},{{ end }} <a href="{{ relURL (printf "%s/" $e.id) }}">{{ $e.title }}</a>
+  {{- end -}}
+</p>
+{{- end -}}

@@ -30,4 +30,6 @@ description: Learn Markdown and find everything else worth knowing about it.
   {{< home-card title="History" link="history/" subtitle="See how Markdown got here." >}}
 {{< /hextra/feature-grid >}}
 
+{{< recently-added 5 >}}
+
 {{< ref-stats >}}

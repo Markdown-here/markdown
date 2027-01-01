@@ -647,3 +647,9 @@ a[class~="hx:bg-primary-600"]:is(:hover, :focus-visible) { background-color: var
 .content .mdh-start summary:is(:hover, :focus-visible) { color: var(--mdh-soft); }
 .content .mdh-start p { margin: 0.25rem 0 0; padding-left: 1.1rem; line-height: 1.6; }
 .content .mdh-start a { color: var(--mdh-soft); text-decoration: underline; text-underline-offset: 3px; }
+
+/* Home page: "Recently added", a line of links under the cards */
+.mdh-recent { margin-top: 1.5rem; font-size: 0.9375rem; line-height: 1.7; color: var(--mdh-muted); }
+.mdh-recent strong { font-weight: 600; color: var(--mdh-ink); }
+.mdh-recent a { color: var(--mdh-soft); text-decoration: underline; text-underline-offset: 3px; }
+.mdh-recent + .mdh-home-stats { margin-top: 0.5rem; }

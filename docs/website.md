@@ -41,7 +41,7 @@ You never edit web pages and you never commit them. The workflow builds them fre
 | `/tools/pandoc/` and the other entries | Each entry file in `references/`. In its People, Organizations, and Products sections, a bullet that starts with a link to another entry becomes a small card with the picture, name, and role ([`link-cards.html`](../site/layouts/_partials/link-cards.html)). Citation numbers like `[3]` don't show on the cards, but keep them in the source. Outside links stay bullets. Write plain bullets in the source |
 | `/resources/what-works-where/` | [`markdown-support.md`](../microsoft-atlassian/markdown-support.md), listed under Practical authoring on Resources |
 | `/history/` | [`markdown-history.md`](../history/markdown-history.md): in the menu as History. The old address, `/wip/`, forwards here (`site/static/wip/index.html`) |
-| `/` | The home page in [`site/content/_index.md`](../site/content/_index.md). Its card counts and total come from the published entries ([`ref-stats.html`](../site/layouts/_partials/ref-stats.html)) |
+| `/` | The home page in [`site/content/_index.md`](../site/content/_index.md). "Recently added" is the newest 5 tools and resources by their `added` date ([`recently-added.html`](../site/layouts/_shortcodes/recently-added.html)), so there's nothing to update by hand. Its card counts and total come from the published entries ([`ref-stats.html`](../site/layouts/_partials/ref-stats.html)) |
 
 **Not on the site:** the course plans (`course/markdown-101/README.md`, `editions/microsoft.md`), `extending.md`, `docs/`, `RELEASING.md`, `references/README.md`, `inbox.md`, `templates/`, and the rest of `microsoft-atlassian/`. Links to them from the site open them on GitHub.
 
