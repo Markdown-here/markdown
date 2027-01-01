@@ -7,6 +7,7 @@ aliases:
 slug: diederik-van-houten
 card: Maker of Markdown Mirror, two-way sync for Thymer.
 url: https://thymer.com/
+image: /media/people/diederik-van-houten.jpg
 x_id: jdvhouten
 state: active
 featured: no
