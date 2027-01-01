@@ -32,7 +32,7 @@ The slides and handouts are also available as PDF and PowerPoint on the [Release
 
 | Page | What it covers |
 |---|---|
-| [What works where](microsoft-atlassian/markdown-support.md) | Which Markdown features work in GitHub, VS Code, OneDrive, SharePoint, Teams, and Confluence |
+| [What works where](microsoft-atlassian/markdown-support.md) | Which Markdown features work in GitHub, Obsidian, Slack, Teams, and seven other apps |
 | [Work context](microsoft-atlassian/README.md) | Our tools, our house flavor, and the plan to publish docs from Git to Confluence |
 
 ## Contribute

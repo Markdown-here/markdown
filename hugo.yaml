@@ -133,8 +133,8 @@ params:
       weight: 1
       list: resources
       best_for: authoring
-      card: Which Markdown features work in GitHub, Teams, and more.
-      summary: Which Markdown features work in [GitHub](/organizations/github/), [VS Code](/tools/vs-code/), OneDrive, SharePoint, Teams, and Confluence.
+      card: Which Markdown features work in Slack, Teams, and more.
+      summary: Which Markdown features work in [GitHub](/organizations/github/), [Obsidian](/tools/obsidian/), [Notion](/tools/notion/), Slack, Teams, and more.
 
   navbar:
     displayTitle: true

@@ -5,84 +5,125 @@ width: full
 
 # What works where
 
-The same Markdown can look different in each app. Check here before you paste a table into Teams or a diagram into Confluence.
+The same Markdown can look different in each app. Find your app in the table, then tap its name for the details.
 
-[GitHub](../references/organizations/github.md) is the baseline, because its flavor, [GitHub Flavored Markdown (GFM)](../references/resources/gfm-spec.md), is one that many other tools follow.
+> Last checked: 2027-01-01, mostly against each app's documentation.
 
-> Last checked: 2026-12-31, mostly against each app's documentation.
+## Find your app
 
-## At a glance
+✔️ works · ⚠️ works differently · ✖️ doesn't work
 
-| | Write Markdown? | Where | Flavor |
-|:---|:---|:---|:---|
-| **GitHub** | ✔️ Files, issues, pull requests | Browser | Full GFM, plus Mermaid |
-| **VS Code** | ✔️ `.md` files, with live preview | Desktop | CommonMark plus GFM tables and strikethrough, and Mermaid. More through extensions |
-| **OneDrive** | ✔️ `.md` files: view, edit, or split view | Browser, iPhone, Android | Built in since 2026. Microsoft doesn't name the flavor |
-| **SharePoint** | ✔️ `.md` files in libraries, and the Markdown web part on pages | Browser | Files: same editor as OneDrive. Web part: [Marked.js](https://marked.js.org/) |
-| **Teams chat** | ⚠️ Typing shortcuts only | Desktop and web. Mobile can show it but not create it | Its own "Markdown-style" rules |
-| **Confluence Cloud** | ⚠️ Typing shortcuts, and pasting sometimes | Browser | None. Pages are stored in Confluence's own format |
+| App | Basics | Tables | Tasks | Mermaid |
+|---|---|---|---|---|
+| [Confluence](#confluence) | ✔️ | ✖️ | ⚠️ | ⚠️ |
+| [Discord](#discord) | ✔️ | ✖️ | ✖️ | ✖️ |
+| [GitHub](#github) | ✔️ | ✔️ | ✔️ | ✔️ |
+| [Notion](#notion) | ⚠️ | ⚠️ | ⚠️ | ✔️ |
+| [Obsidian](#obsidian) | ✔️ | ✔️ | ✔️ | ✔️ |
+| [OneDrive](#onedrive) | ✔️ | ✔️ | ✔️ | ✖️ |
+| [Reddit](#reddit) | ✔️ | ✔️ | ✖️ | ✖️ |
+| [SharePoint](#sharepoint) | ✔️ | ✔️ | ✔️ | ✖️ |
+| [Slack](#slack) | ⚠️ | ✖️ | ✖️ | ✖️ |
+| [Teams chat](#teams-chat) | ⚠️ | ✖️ | ✖️ | ✖️ |
+| [VS Code](#vs-code) | ✔️ | ✔️ | ✖️ | ✔️ |
 
-## Feature by feature
+**Basics** means headings, bold, italic, lists, links, code, and quotes. **Tasks** means checkboxes, `- [ ] task`. **Mermaid** means diagrams written as text.
 
-✔️ works · ⚠️ works differently · ✖️ doesn't work · ❓ not documented
+## App by app
 
-In Teams chat and Confluence Cloud, the formatting appears as you type.
+### Confluence
 
-| Feature | You type | GitHub | VS Code | OneDrive and SharePoint files | SharePoint web part | Teams chat | Confluence Cloud |
-|:---|:---|:---|:---|:---|:---|:---|:---|
-| Headings | `# Title` | ✔️ | ✔️ | ✔️ | ✔️ | ✔️ Levels 1 to 3 | ✔️ |
-| Bold | `**bold**` | ✔️ | ✔️ | ✔️ | ✔️ | ⚠️ Use `*bold*` | ✔️ |
-| Italic | `*italic*` | ✔️ | ✔️ | ✔️ | ✔️ | ⚠️ Use `_italic_` | ✔️ |
-| Strikethrough | `~~text~~` | ✔️ | ✔️ | ✔️ | ✔️ | ⚠️ Use `~text~` | ✔️ |
-| Lists | `- item`, `1. item` | ✔️ | ✔️ | ✔️ | ✔️ | ✔️ | ✔️ Use `*` for bullets |
-| Links | `[text](url)` | ✔️ | ✔️ | ✔️ | ✔️ | ✔️ | ✔️ |
-| Images | `![alt](file.png)` | ✔️ | ✔️ | ✔️ | ✔️ | ✖️ Paste the image instead | ✖️ Insert the image instead |
-| Inline code | `` `code` `` | ✔️ | ✔️ | ✔️ | ✔️ | ✔️ | ✔️ |
-| Code block | Three backticks | ✔️ Highlighted | ✔️ Highlighted | ✔️ Highlighted | ✔️ | ✔️ | ✔️ |
-| Blockquote | `> quote` | ✔️ | ✔️ | ❓ | ✔️ | ✔️ | ✔️ |
-| Table | Pipes and dashes | ✔️ | ✔️ | ✔️ | ✔️ | ✖️ | ✖️ Use the table button |
-| Task list | `- [ ] task` | ✔️ Tickable | ✖️ Shows `[ ]` as text. Needs an extension | ✔️ Checkboxes | ✔️ | ✖️ | ⚠️ Type `[]` and a space for an action item |
-| Mermaid diagram | ` ```mermaid ` | ✔️ | ✔️ Since version 1.121 | ✖️ Shows the code | ✖️ | ✖️ | ⚠️ With a Marketplace app |
-| Frontmatter | `---` block at the top | ⚠️ Shown as a table | ⚠️ Shown as a table. You can hide it in settings | ⚠️ Can display badly | ✖️ Turns into a heading | ✖️ | ✖️ |
+Confluence Cloud has no Markdown mode. What you type turns into formatting, and the page is stored in Confluence's own format.
 
-## Notes per app
+- **Works as you type:** headings, `**bold**`, `*italic*`, `~~strikethrough~~`, numbered lists, links, code, and quotes.
+- **Different:** use `*` for bullets. Type `[]` and a space for an action item. Mermaid needs a Marketplace app.
+- **Doesn't work:** images and tables. Use the toolbar.
+- **Watch out:** pasted Markdown converts only some of the time. If you'll need the Markdown again, keep the original somewhere else.
 
-### VS Code
+### Discord
 
-- Preview with `Ctrl+Shift+V`, or side by side with `Ctrl+K V`.
-- Built on CommonMark. Since version 1.121 (May 2026) the preview draws Mermaid diagrams and shows frontmatter as a table. To hide the table, change the `markdown.preview.frontMatter` setting.
-- Extensions add more, for example style checks with [markdownlint](../references/tools/markdownlint.md).
+- **Works:** `**bold**`, `*italic*`, `~~strikethrough~~`, lists, links, code, quotes, and headings with one to three `#`.
+- **Different:** `__text__` underlines. In standard Markdown it's bold.
+- **Only in Discord:** `||spoiler||`, `-# small text`, and `>>>` to quote everything after it.
+- **Doesn't work:** tables, checkboxes, and images in Markdown. Attach the image instead.
+
+### GitHub
+
+[GitHub](../references/organizations/github.md) supports everything in the table, plus images, in files, issues, pull requests, and comments. Its flavor, [GitHub Flavored Markdown (GFM)](../references/resources/gfm-spec.md), is one that many other tools follow.
+
+- **Different:** frontmatter shows as a small table at the top of the file.
+
+### Notion
+
+[Notion](../references/tools/notion.md) turns what you type into its own blocks. Pasting Markdown gets you more than typing it.
+
+- **Works as you type:** `**bold**`, `*italic*`, lists, inline code, and headings with one to three `#`.
+- **Different:** type `"` and a space for a quote, because `>` makes a toggle. Type `~text~` for strikethrough and `[]` and a space for a checkbox.
+- **Works only when pasted:** links, images, and tables.
+- **Mermaid:** add a code block and pick Mermaid as its language.
+
+### Obsidian
+
+[Obsidian](../references/tools/obsidian.md) supports everything in the table, plus images, and your notes stay plain `.md` files.
+
+- **Different:** frontmatter shows as a form called Properties.
+- **Extras other apps may not show:** `[[links between notes]]`, `==highlights==`, and `%%comments%%`.
 
 ### OneDrive
 
-- Since 2026, `.md` files open in a built-in editor in the browser. It has View, Edit, and Split modes, and a formatting toolbar.
-- To create one: *+ Create or upload* › *Markdown document* on the web, or *Add New* › *Markdown Document* in the iPhone app.
-- Tables, checkboxes, links, and highlighted code blocks work. Mermaid diagrams show as code.
-- It's on by default.
+Since 2026, `.md` files open in a built-in editor with View, Edit, and Split modes. It works in the browser and on iPhone and Android.
+
+- **Works:** headings, bold, italic, strikethrough, lists, links, images, tables, checkboxes, and highlighted code.
+- **Different:** frontmatter can display badly.
+- **Doesn't work:** Mermaid diagrams show as code.
+- **Not documented:** quotes.
+- **To create a file:** *+ Create or upload* › *Markdown document* on the web, or *Add New* › *Markdown Document* in the iPhone app.
+
+### Reddit
+
+- **First:** on the web, switch the editor to Markdown. New posts start in the rich text editor.
+- **Works:** headings, `**bold**`, `*italic*`, `~~strikethrough~~`, lists, links, tables, code, and quotes.
+- **Only on Reddit:** `>!spoiler!<` and `^superscript`.
+- **Doesn't work:** checkboxes, and images in Markdown. Use the rich text editor for images.
+- **Watch out:** old Reddit doesn't show code blocks made with three backticks. Indent each line by four spaces instead.
 
 ### SharePoint
 
-- **`.md` files** in a document library use the same editor as OneDrive.
-- **Markdown web part** shows Markdown on a SharePoint page. It uses Marked.js, which handles tables, task lists, and strikethrough. It isn't available in SharePoint Server 2019.
+- **`.md` files** in a document library use the same editor as [OneDrive](#onedrive).
+- **The Markdown web part** shows Markdown on a SharePoint page. It uses [Marked.js](https://marked.js.org/), which handles tables, checkboxes, and strikethrough, but not Mermaid. Frontmatter turns into a heading. It isn't available in SharePoint Server 2019.
+
+### Slack
+
+Slack has its own rules that look like Markdown.
+
+- **Works:** `` `code` ``, code blocks, and `> quote`.
+- **Different:** `*bold*` with one asterisk, `_italic_`, and `~strikethrough~`. Type `*` or `1.` and a space to start a list.
+- **Doesn't work:** headings, checkboxes, images, and typed tables. Drag the image in instead.
+- **Links:** `[text](url)` works once you turn on *Preferences* › *Advanced* › *Format messages with markup*. Lists then stop formatting as you type.
 
 ### Teams chat
 
-- Teams calls it Markdown, but Microsoft says it "doesn't fully match standard Markdown".
-- The big trap is `*text*`, which means **bold** in Teams but *italic* in Markdown.
-- No tables, task lists, or images in chat.
-- On mobile you can read formatted messages but not write them.
+Microsoft says the formatting in Teams "doesn't fully match standard Markdown".
 
-### Confluence Cloud
+- **Works:** lists, links, `` `code` ``, code blocks, quotes, and headings with one to three `#`.
+- **Different:** `*bold*` with one asterisk, `_italic_`, and `~strikethrough~`.
+- **Doesn't work:** tables, checkboxes, and images in Markdown. Paste the image instead.
+- **On mobile** you can read formatted messages but not write them.
 
-- No Markdown mode. Markdown turns into formatting as you type. Pasted Markdown converts only some of the time, depending on the browser and the editor.
-- Pages are stored in Confluence's own format, so Markdown isn't kept. If you want to keep the Markdown, write it somewhere else and copy or publish it to Confluence.
+### VS Code
+
+[VS Code](../references/tools/vs-code.md) edits `.md` files. Preview with `Ctrl+Shift+V`, or side by side with `Ctrl+K V`.
+
+- **Works:** the basics, strikethrough, images, tables, and Mermaid (since version 1.121, May 2026).
+- **Different:** frontmatter shows as a table. To hide it, change the `markdown.preview.frontMatter` setting.
+- **Doesn't work:** checkboxes show as `[ ]`. An extension adds them.
 
 ## What to do
 
-1. **Write files in GitHub Flavored Markdown.** Most of it works in GitHub, VS Code, OneDrive, and SharePoint.
-2. **In Teams, stick to the basics:** `_italic_`, `` `code` ``, code blocks, lists, and links. Watch out for `*`.
-3. **Keep the original outside Confluence** if you'll need it as Markdown again.
-4. **For diagrams, use Mermaid on GitHub and in VS Code.** Export an image for places that can't draw it.
+1. **For files, write GitHub Flavored Markdown.** Most of it works in GitHub, Obsidian, VS Code, OneDrive, and SharePoint.
+2. **In Slack and Teams, watch out for `*`.** One asterisk makes text bold there, and italic in Markdown.
+3. **In chat apps, don't type tables.** Put the text in a code block, or send a picture.
+4. **Use Mermaid where it's drawn for you,** and export an image for everywhere else.
 
 ## Sources
 
@@ -97,3 +138,11 @@ In Teams chat and Confluence Cloud, the formatting appears as you type.
 - [Visual Studio Code 1.121](https://code.visualstudio.com/updates/v1_121) (VS Code release notes, 2026)
 - [Keyboard shortcuts and autocomplete](https://support.atlassian.com/confluence-cloud/docs/keyboard-shortcuts-markdown-and-autocomplete) (Atlassian Support)
 - [How to insert Markdown text into my Confluence page](https://community.atlassian.com/forums/Confluence-questions/How-to-insert-markdown-text-into-my-Confluence-Page/qaa-p/3037606) (Atlassian Community)
+- [Markdown Text 101](https://support.discord.com/hc/en-us/articles/210298617) (Discord Support)
+- [Keyboard shortcuts](https://www.notion.com/help/keyboard-shortcuts) (Notion Help)
+- [Obsidian Flavored Markdown](https://obsidian.md/help/obsidian-flavored-markdown) (Obsidian Help)
+- [Reddit-flavored Markdown](https://reddit.rtrace.io/wiki/markdown) (copy of Reddit's wiki)
+- [Format your messages in Slack with markup](https://slack.com/help/articles/360039953113-Use-markup-to-format-your-messages) (Slack Help)
+- [Format your messages](https://slack.com/intl/en-sg/help/articles/202288908-Format-your-messages) (Slack Help)
+- [Markdown Guide](https://www.markdownguide.org/tools/): its [Discord](https://www.markdownguide.org/tools/discord/), [Notion](https://www.markdownguide.org/tools/notion/), [Reddit](https://www.markdownguide.org/tools/reddit/), and [Slack](https://www.markdownguide.org/tools/slack/) pages
+- [Embed Mermaid in Notion](https://dev.to/levi_liu/embed-mermaid-in-notion-the-4-working-approaches-in-2026-257f) (DEV Community, 2026)
