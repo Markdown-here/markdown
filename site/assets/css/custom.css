@@ -639,8 +639,11 @@ a[class~="hx:bg-primary-600"]:is(:hover, :focus-visible) { background-color: var
 .content .mdh-yes-no td strong { color: var(--mdh-soft); font-weight: 500; }
 .content .mdh-yes-no td em { color: #ffc857; font-style: normal; }
 
-/* "Not sure? Start here" box on a list page (params.startHere in hugo.yaml) */
-.content .mdh-start { margin-top: 1.5rem; padding: 1rem 1.25rem; border-left: 3px solid var(--mdh-soft); border-radius: 0 0.5rem 0.5rem 0; background: #00283a; }
-.content .mdh-start p { margin: 0 0 0.5rem; line-height: 1.6; }
-.content .mdh-start strong { color: #fff; }
+/* "Not sure? Start here" on a list page (params.startHere in hugo.yaml): one
+   bold line that opens when clicked */
+.content .mdh-start { margin: 1rem 0 0; }
+.content .mdh-start summary { width: fit-content; padding: 0.25rem 0; font-weight: 700; color: #fff; cursor: pointer; }
+.content .mdh-start summary::marker { color: var(--mdh-soft); }
+.content .mdh-start summary:is(:hover, :focus-visible) { color: var(--mdh-soft); }
+.content .mdh-start p { margin: 0.25rem 0 0; padding-left: 1.1rem; line-height: 1.6; }
 .content .mdh-start a { color: var(--mdh-soft); text-decoration: underline; text-underline-offset: 3px; }

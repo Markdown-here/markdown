@@ -174,9 +174,9 @@
       {{- /* Tools: unmaintained ones (tag `stale`), then ones that have ended (tag `eol`), close the page */ -}}
       {{- if eq $folder "tools" -}}{{- $groups = $groups | append (dict "types" slice "title" "Stale" "stale" true) (dict "types" slice "title" "Graveyard" "eol" true) -}}{{- end -}}
       {{- $out := slice $intro -}}
-      {{- /* The "Not sure? Start here" box, from params.startHere in hugo.yaml */ -}}
+      {{- /* The "Not sure? Start here" line, closed until clicked, from params.startHere in hugo.yaml */ -}}
       {{- with index (site.Params.startHere | default dict) $folder -}}
-        {{- $out = $out | append "" (printf `<div class="mdh-start not-prose"><p><strong>Not sure? Start here.</strong> %s</p><a href="%s">%s</a></div>` (htmlEscape .text) (relURL .link) (htmlEscape .button)) -}}
+        {{- $out = $out | append "" (printf `<details class="mdh-start not-prose"><summary>Not sure? Start here</summary><p>%s <a href="%s">%s</a></p></details>` (htmlEscape .text) (relURL .link) (htmlEscape .linkText)) -}}
       {{- end -}}
       {{- /* Pinned pages: our own, so they carry the markdown.here M↓ */ -}}
       {{- $pinned := slice -}}
