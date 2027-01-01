@@ -156,6 +156,7 @@ To add one, save it in its section's folder as `<slug>.svg`, `<slug>.png`, or `<
 | joplin |  |
 | jotterpad |  |
 | kanwas |  |
+| karu | <https://karu.day/karu-icon.png> |
 | keenwrite | <https://keenwrite.com/images/logo/title.svg> |
 | kept | <https://kept.work/static/logo.png> |
 | khi |  |

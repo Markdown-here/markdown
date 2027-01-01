@@ -6133,6 +6133,39 @@
   },
   {
     "type": "Person",
+    "first_name": "Javo",
+    "last_name": "Esquivel",
+    "aliases": [
+      "Javier Esquivel"
+    ],
+    "slug": "javo-esquivel",
+    "card": "Creator of Karu, a daily notes app for Apple devices.",
+    "url": "https://javiero.me/",
+    "email": "hi@javiero.me",
+    "image": "/media/people/javo-esquivel.jpg",
+    "github_id": "jovotrox",
+    "linkedin_id": "javo-esquivel",
+    "x_id": "jovotrox",
+    "instagram_id": "jovotrox",
+    "medium": "https://medium.com/@javo-esquivel",
+    "city": "Santiago",
+    "country": "Chile",
+    "state": "active",
+    "featured": false,
+    "source": "tools/karu",
+    "added": "2027-01-01",
+    "updated": "2027-01-01",
+    "organizations": [],
+    "tags": [
+      "designer",
+      "developer"
+    ],
+    "id": "people/javo-esquivel",
+    "title": "Javo Esquivel",
+    "path": "references/people/javo-esquivel.md"
+  },
+  {
+    "type": "Person",
     "first_name": "Jeff",
     "last_name": "Atwood",
     "aliases": [
@@ -18220,6 +18253,39 @@
     "featured": false,
     "id": "tools/kanwas",
     "path": "references/tools/kanwas.md"
+  },
+  {
+    "type": "App",
+    "slug": "karu",
+    "card": "One page a day for Apple devices, in plain Markdown.",
+    "title": "Karu",
+    "aliases": [
+      "Karu: Daily Notes & Planner"
+    ],
+    "url": "https://karu.day/",
+    "email": "contact@karu.day",
+    "x_id": "karudotday",
+    "appstore_rating": 4.8,
+    "organizations": [],
+    "people": [
+      "javo-esquivel"
+    ],
+    "integrations": [],
+    "state": "active",
+    "source": "https://karu.day/",
+    "added": "2027-01-01",
+    "updated": "2027-01-01",
+    "tags": [
+      "tool",
+      "notes",
+      "macos",
+      "ios",
+      "ipados",
+      "freemium"
+    ],
+    "featured": false,
+    "id": "tools/karu",
+    "path": "references/tools/karu.md"
   },
   {
     "type": "App",
