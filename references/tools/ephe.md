@@ -10,14 +10,14 @@ github_id: unvalley/ephe
 organizations:
   - 
 people:
-  - 
+  - hiroki-ihoriya
 integrations:
   - 
 state: active
 featured: no
 reviewed: no
 added: 2026-12-31
-updated: 2026-12-31
+updated: 2027-01-01
 tags:
   - tool
   - editor
@@ -41,6 +41,10 @@ Markdown editor in the browser that gives you a single page for the day's to-dos
 
 1. <https://ephe.app/landing>
 2. <https://github.com/unvalley/ephe>
+
+## People
+
+- [Hiroki Ihoriya](../people/hiroki-ihoriya.md) - maker
 
 ## Notes
 
