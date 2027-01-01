@@ -91,6 +91,7 @@ To add one, save it in its section's folder as `<slug>.svg`, `<slug>.png`, or `<
 | drafts |  |
 | dumbnote |  |
 | dynalist | <https://dynalist.io/assets/icon/android-chrome-192x192.png> |
+| echo | <https://github.com/JOYCEQL/Echo/blob/HEAD/docs/images/echo-icon.png> |
 | edgeever | <https://github.com/tianma-if/edgeever/blob/main/apps/site/public/favicon.svg> |
 | edgemark |  |
 | editor-md |  |

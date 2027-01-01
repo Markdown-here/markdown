@@ -52,6 +52,7 @@ These render Mermaid diagrams:
 - [Dackel](dackel.md)
 - [Docmost](docmost.md)
 - [dodeca](dodeca.md)
+- [Echo](echo.md)
 - [EdgeEver](edgeever.md)
 - [Enso](enso.md)
 - [Folra](folra.md)
