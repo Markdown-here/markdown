@@ -110,13 +110,9 @@ It's `startHere` in `hugo.yaml`, keyed by the list's folder (`tools`). The line 
 
 ### Count visitors
 
-The site can count page views with [GoatCounter](https://www.goatcounter.com/), which is free for reasonable public use and says it needs no cookies. It's off until you give it a site code.
+The site counts page views with [GoatCounter](https://www.goatcounter.com/), which is free for reasonable public use and says it needs no cookies. The counts are at [markdown-here.goatcounter.com](https://markdown-here.goatcounter.com).
 
-1. Sign up at [goatcounter.com](https://www.goatcounter.com/signup) and pick a code. Visitors can see the code in the page source, so don't use a private name.
-2. In `hugo.yaml`, set `goatcounter: yourcode` under `params`, and push.
-3. Open `https://yourcode.goatcounter.com` to see the counts. Check in its settings who else can see them.
-
-To stop counting, set it back to `""`. Local previews with `hugo server` aren't counted.
+The site code is `goatcounter` under `params` in `hugo.yaml`. Set it to `""` to stop counting. Local previews with `hugo server` aren't counted.
 
 ### Make a yes/no table
 

@@ -146,7 +146,7 @@ params:
 
   # Visitor counts with GoatCounter (docs/website.md). Put the site code here, like
   # `goatcounter: mysite` for mysite.goatcounter.com. Empty means no counting.
-  goatcounter: ""
+  goatcounter: markdown-here
 
   navbar:
     displayTitle: true
