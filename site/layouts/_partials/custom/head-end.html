@@ -29,6 +29,14 @@
 {{- with $featured }}<style>{{ delimit . ", " | safeCSS }} { content: ""; display: inline-block; width: 0.8em; height: 0.8em; margin-left: 0.35em; vertical-align: -0.05em; background: var(--mdh-green); -webkit-mask: var(--mdh-star) center / contain no-repeat; mask: var(--mdh-star) center / contain no-repeat; }</style>{{ end }}
 {{- /* Lets Mastodon verify that this site belongs to the profile. Not visible on the page. */ -}}
 <link rel="me" href="https://mastodon.social/@markdown_here">
+{{- /* The page's plain Markdown copy, for AI tools (page.markdown.md) */ -}}
+{{- with .OutputFormats.Get "markdown" }}
+<link rel="alternate" type="text/markdown" href="{{ .Permalink }}">
+{{- end }}
+{{- /* Visitor counts, once `goatcounter` is set in hugo.yaml. Not on local previews. */ -}}
+{{- with site.Params.goatcounter }}{{ if hugo.IsProduction }}
+<script data-goatcounter="https://{{ . }}.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+{{- end }}{{ end -}}
 {{- /* Describes a tool's preview image to screen readers */ -}}
 {{- with .Params.imageAlt }}
 <meta property="og:image:alt" content="{{ . }}">

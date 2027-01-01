@@ -1,0 +1,21 @@
+# {{ site.Title }}
+
+> {{ site.Params.description }}
+
+Every page on this site also has a plain Markdown copy. The links below go to those copies. From a page's own address, swap the last `/` for `.md`: `/tools/pandoc/` is at `/tools/pandoc.md`. Main pages, like `/tools/`, are at `/tools/index.md`.
+{{- range site.Sections }}
+{{ template "llms-section" (dict "page" . "level" "##") }}
+{{- end }}
+{{ define "llms-section" }}
+{{ .level }} {{ .page.Title }}
+
+{{ partial "markdown-line.html" .page }}
+{{- /* Lessons shared by two courses are listed once */ -}}
+{{- range where .page.RegularPages "Params.excludeSearch" "ne" true }}
+{{ partial "markdown-line.html" . }}
+{{- end }}
+{{- $level := .level }}
+{{- range .page.Sections }}
+{{ template "llms-section" (dict "page" . "level" (printf "%s#" $level)) }}
+{{- end }}
+{{- end -}}

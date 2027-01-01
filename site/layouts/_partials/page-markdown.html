@@ -1,0 +1,77 @@
+{{- /*
+  A page as plain Markdown, for AI tools: published beside it, like
+  /tools/pandoc.md (page.markdown.md, section.markdown.md). Starts with frontmatter: the page's
+  address, and for a reference entry its type, website, and tags. Links go to other
+  pages' Markdown copies, with full addresses. Website-only HTML is taken out.
+  Takes the page, returns text.
+*/ -}}
+{{- $page := . -}}
+{{- $source := .Params.source | default "" -}}
+{{- $text := .RawContent -}}
+{{- /* Set code aside, so examples stay exactly as written (same patterns as _content.gotmpl) */ -}}
+{{- $kept := slice -}}
+{{- if not (findRE `mdh-cards` $text 1) -}}
+  {{- range slice "(?ms)^ {0,3}\x60{5}[^\n]*\n.*?^ {0,3}\x60{5}[ \t]*$|^ {0,3}\x60{4}[^\n]*\n.*?^ {0,3}\x60{4}[ \t]*$|^ {0,3}\x60{3}[^\x60\n]*\n.*?^ {0,3}\x60{3}[ \t]*$|^ {0,3}~~~[^\n]*\n.*?^ {0,3}~~~[ \t]*$" "\x60\x60[^\n]*?\x60\x60" "\x60[^\x60\n]+\x60" -}}
+    {{- range findRE . $text -}}
+      {{- $text = replace $text . (printf "\x00code%d\x00" (len $kept)) 1 -}}
+      {{- $kept = $kept | append . -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+{{- /* Cards for linked entries (link-cards.html) and timeline dates go back to plain text */ -}}
+{{- $text = $text | replaceRE `<img class="mdh-mini-pic[^>]*>` "" | replaceRE `<span class="mdh-mini-pic[^>]*>[^<]*</span>` "" | replaceRE `<span class="mdh-mini-role">` "- " -}}
+{{- $text = $text | replaceRE `<span class="mdh-when">([^<]*)</span>` "**$1:**" -}}
+{{- $text = $text | replaceRE `(?s)<p class="mdh-(?:wide|narrow)">.*?</p>` "" -}}
+{{- $text = $text | replaceRE `(?s)<style\b.*?</style>` "" | replaceRE `(?s)<details\b.*?</details>` "" -}}
+{{- /* Headings over course cards: the list under Pages takes their place */ -}}
+{{- if findRE `\{\{< *course-cards` $text 1 -}}{{- $text = $text | replaceRE `(?m)^## .*$` "" -}}{{- end -}}
+{{- $text = $text | replaceRE `(?s)\{\{[<%].*?[%>]\}\}` "" -}}
+{{- $text = $text | replaceRE `(?s)<!--.*?-->` "" | replaceRE `</?(?:div|span)\b[^>]*>` "" -}}
+
+{{- /* Links */ -}}
+{{- $done := dict -}}
+{{- range findRESubmatch `\]\(([^)\s]+)` $text -1 -}}
+  {{- $dest := index . 1 -}}
+  {{- if not (or (findRE `^(?:[a-z][a-z0-9+.-]*:|//|#)` $dest 1) (index $done $dest)) -}}
+    {{- $done = merge $done (dict $dest true) -}}
+    {{- $path := index (split $dest "#") 0 -}}
+    {{- $target := false -}}
+    {{- $new := "" -}}
+    {{- if hasPrefix $path "/" -}}
+      {{- $target = site.GetPage (strings.TrimSuffix "/" $path) -}}
+      {{- $new = absURL (strings.TrimPrefix "/" $dest) -}}
+    {{- else -}}
+      {{- $repoPath := path.Join (path.Dir $source) $path -}}
+      {{- $file := cond (strings.HasSuffix $repoPath ".md") $repoPath (path.Join $repoPath "README.md") -}}
+      {{- $mapped := partial "site-path.html" $file -}}
+      {{- if $mapped -}}{{- $target = site.GetPage (printf "/%s" $mapped.path) -}}{{- end -}}
+      {{- if hasPrefix $repoPath "media/" -}}{{- $new = absURL $repoPath -}}
+      {{- else -}}{{- $new = printf "%s/blob/%s/%s" site.Params.repo site.Params.branch $repoPath -}}{{- end -}}
+    {{- end -}}
+    {{- if $target -}}{{- $new = partial "markdown-url.html" $target -}}{{- end -}}
+    {{- $text = replace $text (printf "](%s)" $dest) (printf "](%s)" $new) -}}
+    {{- $text = replace $text (printf "](%s " $dest) (printf "](%s " $new) -}}
+  {{- end -}}
+{{- end -}}
+{{- /* Put the code back, last first: a span found later can hold one found earlier */ -}}
+{{- $n := len $kept -}}
+{{- range collections.Reverse $kept -}}{{- $n = sub $n 1 -}}{{- $text = replace $text (printf "\x00code%d\x00" $n) . 1 -}}{{- end -}}
+
+{{- /* Reference lists are cards on the site: here, one line per entry instead */ -}}
+{{- if findRE `mdh-cards` .RawContent 1 -}}{{- $text = .Params.description | default "" -}}{{- end -}}
+{{- if eq .Kind "section" -}}
+  {{- with union .Sections .RegularPages -}}
+    {{- $lines := slice -}}
+    {{- range . -}}{{- $lines = $lines | append (partial "markdown-line.html" .) -}}{{- end -}}
+    {{- $text = printf "%s\n\n## Pages\n\n%s" (strings.TrimSpace $text) (delimit $lines "\n") -}}
+  {{- end -}}
+{{- end -}}
+
+{{- $head := slice "---" -}}
+{{- with .Params.docType -}}{{- $head = $head | append (printf "type: %s" .) -}}{{- end -}}
+{{- $head = $head | append (printf "title: %s" (jsonify .Title)) (printf "page: %s" .Permalink) -}}
+{{- with .Params.url -}}{{- $head = $head | append (printf "website: %s" .) -}}{{- end -}}
+{{- with .Params.github_id -}}{{- $head = $head | append (printf "github: https://github.com/%v" .) -}}{{- end -}}
+{{- with .Params.tags -}}{{- $head = $head | append (printf "tags: [%s]" (delimit . ", ")) -}}{{- end -}}
+{{- $head = $head | append "---" -}}
+{{- return printf "%s\n\n# %s\n\n%s\n" (delimit $head "\n") .Title (strings.TrimSpace (replaceRE `\n{3,}` "\n\n" $text)) -}}

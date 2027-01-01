@@ -653,3 +653,21 @@ a[class~="hx:bg-primary-600"]:is(:hover, :focus-visible) { background-color: var
 .mdh-recent strong { font-weight: 600; color: var(--mdh-ink); }
 .mdh-recent a { color: var(--mdh-soft); text-decoration: underline; text-underline-offset: 3px; }
 .mdh-recent + .mdh-home-stats { margin-top: 0.5rem; }
+
+/* "Try it" on the Markdown 101 examples (assets/js/try-it.js) */
+.content .mdh-try { display: flex; align-items: center; justify-content: space-between; gap: 1rem; margin-top: 1.5rem; }
+.content .mdh-try > p { margin: 0; }
+.content .mdh-try > button:only-child { margin-left: auto; }
+.content .mdh-try + .hextra-code-block, .content .mdh-try ~ .mdh-try-box { margin-top: 0.75rem; }
+.mdh-try-btn { min-height: 2.25rem; padding: 0.3rem 0.9rem; border: 1px solid #367386; border-radius: 0.4rem; background: #08303f; color: var(--mdh-ink); font-size: 0.9rem; cursor: pointer; }
+.mdh-try-btn:focus-visible { outline: 2px solid var(--mdh-green); outline-offset: 2px; }
+@media (hover: hover) { .mdh-try-btn:hover { border-color: var(--mdh-green); } }
+/* 16px, so iPhones don't zoom in when you tap it */
+.mdh-try-box { display: block; width: 100%; padding: 1rem; border: 1px solid var(--mdh-green); border-radius: 0.75rem; background: var(--mdh-code-bg); color: var(--mdh-ink); font: 1rem/1.5 ui-monospace, Menlo, Consolas, monospace; resize: vertical; }
+.mdh-try-box:focus { outline: 1px solid var(--mdh-green); }
+.mdh-try-live { min-height: 1.75rem; overflow-wrap: anywhere; }
+.mdh-try-live > :first-child { margin-top: 0; }
+.mdh-try-live > :last-child { margin-bottom: 0; }
+.mdh-try-live pre { padding: 1rem; border-radius: 0.5rem; background: var(--mdh-code-bg); overflow-x: auto; }
+.content .mdh-try-live pre code { padding: 0; border: 0; background: none; font-size: 0.9em; }
+.content .mdh-try-live li.mdh-task { list-style: none; margin-left: -1.25rem; }

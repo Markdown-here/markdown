@@ -248,6 +248,8 @@ def check_all_docs(entry_paths):
         rel = p.relative_to(ROOT)
         if SKIP_DIRS & set(rel.parts) or (rel.parent.name == "references" and p.stem in SECTIONS):
             continue  # generated lists are checked by the out-of-date check
+        if rel.parts[:2] == ("site", "layouts"):
+            continue  # Hugo templates that write Markdown, not documents
         m = FM_RE.match(p.read_text(encoding="utf-8"))
         first = m.group(1).splitlines()[0] if m and m.group(1).strip() else ""
         key, _, value = first.partition(":")

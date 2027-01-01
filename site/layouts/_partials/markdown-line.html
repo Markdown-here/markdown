@@ -1,0 +1,4 @@
+{{- /* Takes a page. Returns its line in llms.txt and in a section's Markdown copy. */ -}}
+{{- $line := printf "- [%s](%s)" .Title (partial "markdown-url.html" .) -}}
+{{- with .Params.card | default .Params.description -}}{{- $line = printf "%s: %s" $line (replaceRE `\s+` " " .) -}}{{- end -}}
+{{- return $line -}}

@@ -35,12 +35,14 @@ You never edit web pages and you never commit them. The workflow builds them fre
 | `/courses/markdown-101/exercise-before/`, `exercise-after/` | The exercise files, shown as text to copy |
 | `/courses/markdown-101/cheatsheet/` | [`cheatsheet.md`](../course/markdown-101/cheatsheet.md) |
 | `/courses/markdown-101-microsoft/…` | The same, from the Microsoft edition's deck, slides, cheat sheet, and Teams recap exercise |
-| `/tools/`, `/resources/`, `/people/`, `/organizations/` | Cards built from [`references.json`](../references/references.json): the cached logo from [`media/logos/`](../media/logos/README.md) if there is one, the name, the first sentence of the summary, and the first 3 tags (`+3` means there are 3 more, on the entry's page). Tools and resources are grouped by type. On wide screens the right-hand column lists the names of the featured entries ([`featured-side.html`](../site/layouts/_partials/featured-side.html)), here and on `/courses/`, and their cards sit in their usual places. Narrow screens don't have that column, so featured entries come first there instead. On Tools, People, and Organizations, a [tag filter](../site/layouts/_partials/tag-filter.html) sits above the cards (on wide screens, in the left panel, above the A to Z list): each tag you pick narrows the list, and the picks go in the address, like `/tools/?tag=macos&tag=free` |
+| `/tools/`, `/resources/`, `/people/`, `/organizations/` | Cards built from [`references.json`](../references/references.json): the cached logo from [`media/logos/`](../media/logos/README.md) if there is one, the name, the first sentence of the summary, and the first 3 tags (`+3` means there are 3 more, on the entry's page). Tools and resources are grouped by type. On wide screens the right-hand column lists the names of the featured entries ([`featured-side.html`](../site/layouts/_partials/featured-side.html)), here and on `/courses/`, and their cards sit in their usual places. Narrow screens don't have that column, so featured entries come first there instead. On Tools, People, and Organizations, a [tag filter](../site/layouts/_partials/tag-filter.html) sits above the cards (on wide screens, in the left panel, above the A to Z list): each tag you pick narrows the list, and the picks go in the address, like `/tools/?tag=macos&tag=free`. On Tools, `reviewed` comes first: it shows the tools with `reviewed: yes`, which have a review on NoteApps.ca |
 | `/tags/` | Cards too: one per tag with its count. A tag's own page, like `/tags/android/`, lists featured entries first, then the rest, each A to Z. It has the same tag filter once it has 6 or more entries. On wide screens it sits in the left panel, grouped by platform, type, cost, and so on (the groups are listed at the top of the same file) |
 | `/courses/` | Our own featured courses first, in the right-hand column on wide screens and under Featured on narrow ones (`featured: true`, `featured_order`, and the `card` text in each course's `_index.md`, which also features them on Resources unless it has `featured_on_resources: false`). More courses has our courses without `featured`, which sit under Practical authoring on Resources, then the [resources](../references/README.md#tag-vocabulary) tagged `course` |
 | `/tools/pandoc/` and the other entries | Each entry file in `references/`. In its People, Organizations, and Products sections, a bullet that starts with a link to another entry becomes a small card with the picture, name, and role ([`link-cards.html`](../site/layouts/_partials/link-cards.html)). Citation numbers like `[3]` don't show on the cards, but keep them in the source. Outside links stay bullets. Write plain bullets in the source |
 | `/resources/what-works-where/` | [`markdown-support.md`](../microsoft-atlassian/markdown-support.md), listed under Practical authoring on Resources |
 | `/history/` | [`markdown-history.md`](../history/markdown-history.md): in the menu as History. The old address, `/wip/`, forwards here (`site/static/wip/index.html`) |
+| `/tools/pandoc.md`, `/tools/index.md`, and so on | A plain Markdown copy of every page except the home page and tag pages, for AI tools ([`page-markdown.html`](../site/layouts/_partials/page-markdown.html)). Website-only HTML is taken out and links point at the other copies |
+| `/llms.txt` | The index for AI tools: every page with its one-line description, linking to the Markdown copies ([`llms.txt`](../site/layouts/llms.txt)) |
 | `/` | The home page in [`site/content/_index.md`](../site/content/_index.md). "Recently added" is the newest 5 tools and resources by their `added` date ([`recently-added.html`](../site/layouts/_shortcodes/recently-added.html)), so there's nothing to update by hand. Its card counts and total come from the published entries ([`ref-stats.html`](../site/layouts/_partials/ref-stats.html)) |
 
 **Not on the site:** the course plans (`course/markdown-101/README.md`, `editions/microsoft.md`), `extending.md`, `docs/`, `RELEASING.md`, `references/README.md`, `inbox.md`, `templates/`, and the rest of `microsoft-atlassian/`. Links to them from the site open them on GitHub.
@@ -80,6 +82,12 @@ Edit the slide file and push. The slide's `## heading` is the lesson's title. Ev
 - Link to other files the same way you do for GitHub: `[Pandoc](../../../references/tools/pandoc.md)`. The site turns that into `/tools/pandoc/`. A link to a file that isn't on the site opens it on GitHub.
 - A link to a `.md` file that doesn't exist stops the build, so a typo can't reach the site.
 
+### The "Try it" box
+
+Every `markdown` code block in the core Markdown 101 slides gets a "Try it" button on the site. It turns the example into a text box, and the "You get" pane follows what you type. There's nothing to add to the slide. An example that links to a picture in an `images/` folder has no button, because the site doesn't have that picture.
+
+The script is [`try-it.js`](../site/assets/js/try-it.js). It uses [markdown-it](../references/tools/markdown-it.md), saved in `site/assets/js/vendor/`. To upgrade it, run `npm pack markdown-it`, and replace everything after the license comment in our copy with `dist/browser/markdown-it.umd.min.js`. Markdown 201 doesn't have the button: markdown-it on its own doesn't draw callouts, footnotes, or Mermaid.
+
 ### Add, move, or drop a lesson
 
 Change the deck, as you would for the slides (see [Extending Markdown 101](../course/markdown-101/extending.md)). The website follows the deck: a new slide becomes a new lesson in the same place, and a removed slide disappears from the site.
@@ -99,6 +107,12 @@ Put `<!-- timeline -->` and `<!-- /timeline -->` around part of a page, each on 
 ### Change "Not sure? Start here"
 
 It's `startHere` in `hugo.yaml`, keyed by the list's folder (`tools`). The line is closed until someone clicks it. Change the text, the link's words, or where it goes. Remove the entry to remove the line.
+
+### Count visitors
+
+The site counts page views with [GoatCounter](https://www.goatcounter.com/), which is free for reasonable public use and says it needs no cookies. The counts are at [markdown-here.goatcounter.com](https://markdown-here.goatcounter.com).
+
+The site code is `goatcounter` under `params` in `hugo.yaml`. Set it to `""` to stop counting. Local previews with `hugo server` aren't counted.
 
 ### Make a yes/no table
 

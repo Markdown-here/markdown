@@ -11,7 +11,8 @@
    used in the box in place of the ones taken from the title), and optional
    featured (true for `featured: yes`: a green star right after the name,
    clear of the photo), and optional only ("wide" or "narrow": this copy shows
-   only with, or only without, the featured column on the right. See .mdh-wide in custom.css). */ -}}
+   only with, or only without, the featured column on the right. See .mdh-wide in custom.css),
+   and optional reviewed (true for `reviewed: yes`: not shown, but the tag filter reads it). */ -}}
 {{- $tags := slice -}}
 {{- range .tags -}}{{- if and . (ne . "tool") -}}{{- $tags = $tags | append (printf `<span class="mdh-tag%s">%s</span>` (cond (eq . "eol") " mdh-tag-alert" (cond (eq . "stale") " mdh-tag-warn" "")) (htmlEscape .)) -}}{{- end -}}{{- end -}}
 {{- /* Past 3 tags, the rest are hidden, not left out: the tag filter reads them from here */ -}}
@@ -53,4 +54,4 @@
 {{- $star := cond (eq (printf "%v" .featured) "true") `<span class="mdh-featured" role="img" aria-label="Featured" title="Featured"></span>` "" -}}
 {{- $class := printf "%s%s" (cond (ne $photo "") " mdh-card-has-photo" "") (cond (ne $star "") " mdh-card-featured" "") -}}
 {{- with .only -}}{{- $class = printf "%s mdh-%s" $class . -}}{{- end -}}
-{{- return printf `<a class="mdh-card%s" href="%s"><span class="mdh-card-name">%s%s</span>%s%s%s</a>` $class .href (htmlEscape .title) $star $photo $desc $foot -}}
+{{- return printf `<a class="mdh-card%s" href="%s"%s><span class="mdh-card-name">%s%s</span>%s%s%s</a>` $class .href (cond (eq (printf "%v" .reviewed) "true") ` data-reviewed` "") (htmlEscape .title) $star $photo $desc $foot -}}

@@ -15,8 +15,8 @@ taxonomies:
 
 outputs:
   home: [html, llms]
-  page: [html]
-  section: [html]
+  page: [html, markdown] # markdown: a plain copy at <page>.md, for AI tools
+  section: [html, markdown]
 
 markup:
   goldmark:
@@ -143,6 +143,10 @@ params:
       best_for: authoring
       card: Which Markdown features work in Slack, Teams, and more.
       summary: Which Markdown features work in [GitHub](/organizations/github/), [Obsidian](/tools/obsidian/), [Notion](/tools/notion/), Slack, Teams, and more.
+
+  # Visitor counts with GoatCounter (docs/website.md). Put the site code here, like
+  # `goatcounter: mysite` for mysite.goatcounter.com. Empty means no counting.
+  goatcounter: markdown-here
 
   navbar:
     displayTitle: true
