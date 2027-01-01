@@ -190,6 +190,7 @@ To add one, save it in its section's folder as `<slug>.svg`, `<slug>.png`, or `<
 | markdown-all-in-one | <https://raw.githubusercontent.com/yzhang-gh/vscode-markdown/master/images/Markdown-mark.png> |
 | markdown-link-assistant |  |
 | markdown-mermaid-viewer | <https://mdmermaid.fenglife.xyz/img/apple-touch-icon.png> |
+| markdown-mirror | <https://thymer.com/assets/thymer128.png> |
 | markdown-monster | <https://markdownmonster.west-wind.com/favicon-192x192.png> |
 | markdown-preview-enhanced | <https://raw.githubusercontent.com/shd101wyy/vscode-markdown-preview-enhanced/develop/media/mpe.png> |
 | markdowndb |  |

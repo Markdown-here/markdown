@@ -11143,6 +11143,30 @@
   },
   {
     "type": "Person",
+    "first_name": "Wim",
+    "last_name": "Cools",
+    "aliases": [],
+    "slug": "wim-cools",
+    "card": "Maker of Markdown Mirror, two-way sync for Thymer.",
+    "url": "https://thymer.com/",
+    "x_id": "wcools",
+    "producthunt": "https://www.producthunt.com/@wcools",
+    "state": "active",
+    "featured": false,
+    "source": "tools/markdown-mirror",
+    "added": "2027-01-01",
+    "updated": "2027-01-01",
+    "organizations": [],
+    "tags": [
+      "founder",
+      "developer"
+    ],
+    "id": "people/wim-cools",
+    "title": "Wim Cools",
+    "path": "references/people/wim-cools.md"
+  },
+  {
+    "type": "Person",
     "first_name": "Xander",
     "last_name": "",
     "aliases": [
@@ -19671,6 +19695,37 @@
     ],
     "id": "tools/markdown-mermaid-viewer",
     "path": "references/tools/markdown-mermaid-viewer.md"
+  },
+  {
+    "type": "App",
+    "slug": "markdown-mirror",
+    "card": "Two-way sync between Thymer and a Markdown folder.",
+    "title": "Markdown Mirror",
+    "aliases": [],
+    "url": "https://thymer.com/markdown-mirror",
+    "email": "team@thymer.com",
+    "discord": "https://discord.gg/zBSUWK2dvy",
+    "organizations": [],
+    "people": [
+      "wim-cools"
+    ],
+    "integrations": [],
+    "state": "active",
+    "featured": false,
+    "reviewed": false,
+    "added": "2027-01-01",
+    "updated": "2027-01-01",
+    "tags": [
+      "tool",
+      "notes",
+      "macos",
+      "windows",
+      "linux",
+      "free",
+      "offline"
+    ],
+    "id": "tools/markdown-mirror",
+    "path": "references/tools/markdown-mirror.md"
   },
   {
     "type": "App",
