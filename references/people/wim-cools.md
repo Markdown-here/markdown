@@ -43,11 +43,11 @@ tags:
 ## Positions
 
 - Co-founder, [Papyrs](https://papyrs.com/) [3]
-- Maker, [Thymer](https://thymer.com/), with Diederik van Houten [1]
+- Maker, [Thymer](https://thymer.com/), with [Diederik van Houten](diederik-van-houten.md) [1]
 
 ## People
 
-- 
+- [Diederik van Houten](diederik-van-houten.md) - co-maker of Thymer
 
 ## Notes
 

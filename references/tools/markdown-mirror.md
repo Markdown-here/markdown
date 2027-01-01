@@ -12,6 +12,7 @@ organizations:
   - 
 people:
   - wim-cools
+  - diederik-van-houten
 integrations:
   - 
 state: active
@@ -50,6 +51,7 @@ If a page changes in both places at once, the edits are merged. When the same li
 ## People
 
 - [Wim Cools](../people/wim-cools.md) - maker
+- [Diederik van Houten](../people/diederik-van-houten.md) - maker
 
 ## Notes
 
