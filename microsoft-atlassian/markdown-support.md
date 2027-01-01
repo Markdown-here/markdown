@@ -11,23 +11,25 @@ The same Markdown can look different in each app. Find your app in the table, th
 
 ## Find your app
 
-✔️ works · ⚠️ works differently · ✖️ doesn't work
+<!-- yes-no -->
 
 | App | Basics | Tables | Tasks | Mermaid |
 |---|---|---|---|---|
-| [Confluence](#confluence) | ✔️ | ✖️ | ⚠️ | ⚠️ |
-| [Discord](#discord) | ✔️ | ✖️ | ✖️ | ✖️ |
-| [GitHub](#github) | ✔️ | ✔️ | ✔️ | ✔️ |
-| [Notion](#notion) | ⚠️ | ⚠️ | ⚠️ | ✔️ |
-| [Obsidian](#obsidian) | ✔️ | ✔️ | ✔️ | ✔️ |
-| [OneDrive](#onedrive) | ✔️ | ✔️ | ✔️ | ✖️ |
-| [Reddit](#reddit) | ✔️ | ✔️ | ✖️ | ✖️ |
-| [SharePoint](#sharepoint) | ✔️ | ✔️ | ✔️ | ✖️ |
-| [Slack](#slack) | ⚠️ | ✖️ | ✖️ | ✖️ |
-| [Teams chat](#teams-chat) | ⚠️ | ✖️ | ✖️ | ✖️ |
-| [VS Code](#vs-code) | ✔️ | ✔️ | ✖️ | ✔️ |
+| [Confluence](#confluence) | **Yes** | No | *Partly* | *Partly* |
+| [Discord](#discord) | **Yes** | No | No | No |
+| [GitHub](#github) | **Yes** | **Yes** | **Yes** | **Yes** |
+| [Notion](#notion) | *Partly* | *Partly* | *Partly* | **Yes** |
+| [Obsidian](#obsidian) | **Yes** | **Yes** | **Yes** | **Yes** |
+| [OneDrive](#onedrive) | **Yes** | **Yes** | **Yes** | No |
+| [Reddit](#reddit) | **Yes** | **Yes** | No | No |
+| [SharePoint](#sharepoint) | **Yes** | **Yes** | **Yes** | No |
+| [Slack](#slack) | *Partly* | No | No | No |
+| [Teams chat](#teams-chat) | *Partly* | No | No | No |
+| [VS Code](#vs-code) | **Yes** | **Yes** | No | **Yes** |
 
-**Basics** means headings, bold, italic, lists, links, code, and quotes. **Tasks** means checkboxes, `- [ ] task`. **Mermaid** means diagrams written as text.
+<!-- /yes-no -->
+
+**Partly** means it works, but not in the usual way. **Basics** means headings, bold, italic, lists, links, code, and quotes. **Tasks** means checkboxes, `- [ ] task`. **Mermaid** means diagrams written as text.
 
 ## App by app
 

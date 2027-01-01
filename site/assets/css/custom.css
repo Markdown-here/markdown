@@ -630,3 +630,11 @@ a[class~="hx:bg-primary-600"]:is(:hover, :focus-visible) { background-color: var
   .mdh-timeline { --mdh-gap: 1.625rem; --mdh-when: 0rem; }
   .mdh-when { position: relative; display: block; margin-bottom: 0.4rem; }
 }
+
+/* Yes/no tables: answers and their headings centered, **Yes** green, *Partly*
+   amber, No dimmed. Made from <!-- yes-no --> in the Markdown, by _content.gotmpl */
+.content .mdh-yes-no { margin-top: 1.5rem; }
+.content .mdh-yes-no :is(th, td):not(:first-child) { text-align: center; }
+.content .mdh-yes-no td:not(:first-child) { color: var(--mdh-muted); }
+.content .mdh-yes-no td strong { color: var(--mdh-green); font-weight: 600; }
+.content .mdh-yes-no td em { color: #ffc857; font-style: normal; }

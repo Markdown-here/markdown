@@ -127,6 +127,10 @@
       {{- $content = printf "Copy this into your editor, or [download the file](%s/raw/%s/%s).\n\n<div class=\"mdh-exercise\">\n\n`````markdown\n%s\n`````\n\n</div>\n\n<details>\n<summary>See how it renders</summary>\n\n%s\n\n</details>\n" $repo $branch $repoPath $raw $raw -}}
     {{- end -}}
 
+    {{- /* Yes/no tables: what sits between <!-- yes-no --> and <!-- /yes-no --> gets a
+         box, so custom.css (.mdh-yes-no) can center the answers and color them */ -}}
+    {{- $content = replace $content "<!-- yes-no -->" `<div class="mdh-yes-no">` -}}
+    {{- $content = replace $content "<!-- /yes-no -->" "</div>" -}}
     {{- /* Timelines: what sits between <!-- timeline --> and <!-- /timeline --> gets
          a line down its left side. A bullet that starts with a bold date and colon,
          like "- **Mar 2008:** ...", is an event: a dot on the line, the date, then
