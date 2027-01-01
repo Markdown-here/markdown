@@ -96,6 +96,10 @@ Give the image the title `expand`, like `![Subway map](../media/markdown-subway.
 
 Put `<!-- timeline -->` and `<!-- /timeline -->` around part of a page, each on its own line with a blank line before and after. The site draws a line down the left side. Bullets that start with a bold date and a colon, like `- **Mar 2008:** GitHub started...`, become dots on it. On GitHub it stays a normal list. The [Markdown history](../history/markdown-history.md) uses it.
 
+### Change the "Not sure? Start here" box
+
+It's `startHere` in `hugo.yaml`, keyed by the list's folder (`tools`). Change the text, the link's words, or where it goes. Remove the entry to remove the box.
+
 ### Make a yes/no table
 
 Put `<!-- yes-no -->` and `<!-- /yes-no -->` around a table, each on its own line with a blank line before and after. Write the answers as `**Yes**`, `*Partly*`, and `No`. The site centers every column but the first and colors the answers. [What works where](../microsoft-atlassian/markdown-support.md) uses it.

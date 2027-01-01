@@ -109,6 +109,14 @@ params:
   # list it, like [Notes].
   hideSections: []
 
+  # "Not sure? Start here" box at the top of a reference list, keyed by folder.
+  # `text` is one or two sentences. `link` is where the button goes.
+  startHere:
+    tools:
+      text: Use Obsidian. It’s free, works on phones and computers, and keeps your notes as plain Markdown files.
+      button: Get started with Obsidian
+      link: tools/obsidian/#getting-started
+
   # Titles and sidebar order for the files above, keyed by repo path. Without a
   # title, a page takes its first `# heading`. `after: <slide>` puts a page
   # right after that lesson (`order` sorts pages after the same lesson).
