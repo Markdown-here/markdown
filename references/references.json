@@ -19712,6 +19712,27 @@
   },
   {
     "type": "App",
+    "slug": "markdown-fold",
+    "card": "Markdown viewer for local folders and ZIP files.",
+    "title": "Markdown Fold",
+    "url": "https://markdownfold.com/",
+    "state": "active",
+    "featured": false,
+    "reviewed": false,
+    "added": "2027-01-02",
+    "updated": "2027-01-02",
+    "tags": [
+      "tool",
+      "web",
+      "renderer",
+      "editor",
+      "free"
+    ],
+    "id": "tools/markdown-fold",
+    "path": "references/tools/markdown-fold.md"
+  },
+  {
+    "type": "App",
     "slug": "markdown-here",
     "card": "Browser extension for writing email in Markdown.",
     "title": "Markdown Here",
