@@ -9085,6 +9085,39 @@
   },
   {
     "type": "Person",
+    "first_name": "Pete",
+    "last_name": "Marchetti",
+    "aliases": [
+      "PStryder",
+      "Peter Marchetti"
+    ],
+    "slug": "pete-marchetti",
+    "card": "Creator of TablaCognita, an editor you share with AI.",
+    "url": "https://www.pstryder.com/about.html",
+    "email": "pstryder@gmail.com",
+    "image": "",
+    "github_id": "PStryder",
+    "linkedin_id": "peter-marchetti-7b6b0045",
+    "medium": "https://medium.com/@pstryder",
+    "city": "Floyd",
+    "province": "Virginia",
+    "country": "United States",
+    "state": "active",
+    "source": "tools/tablacognita",
+    "added": "2027-01-02",
+    "updated": "2027-01-02",
+    "organizations": [],
+    "tags": [
+      "founder",
+      "developer"
+    ],
+    "featured": false,
+    "id": "people/pete-marchetti",
+    "title": "Pete Marchetti",
+    "path": "references/people/pete-marchetti.md"
+  },
+  {
+    "type": "Person",
     "first_name": "Peter",
     "last_name": "Bokor",
     "aliases": [
@@ -26051,13 +26084,17 @@
     "title": "TablaCognita",
     "aliases": [],
     "url": "https://www.tablacognita.com/",
+    "email": "support@tablacognita.com",
+    "github_id": "PStryder/TablaCognita",
     "organizations": [],
-    "people": [],
+    "people": [
+      "pete-marchetti"
+    ],
     "integrations": [],
     "state": "active",
     "source": "https://md-handbook.com/blog/markdown-link-no-11/",
     "added": "2026-11-29",
-    "updated": "2026-12-27",
+    "updated": "2027-01-02",
     "tags": [
       "tool",
       "editor",
